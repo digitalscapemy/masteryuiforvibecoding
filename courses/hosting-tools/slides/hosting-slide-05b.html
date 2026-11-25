@@ -154,6 +154,11 @@ html[data-fam=self]{--acc:#4BF03C;--acc-soft:#9BF56B;--acc-glow:rgba(75,240,60,.
 /* verdict lines */
 .verdict{display:flex;align-items:center;gap:16px;margin-top:14px;font-size:26px;line-height:32px;font-weight:600}
 .verdict .st{flex:none}
+
+/* real tool logos */
+.lg{display:inline-block;width:1em;height:1em;object-fit:contain;flex:none}
+.tlogo{display:inline-block;width:78px;height:78px;object-fit:contain;vertical-align:-10px;margin-right:26px;filter:drop-shadow(0 0 14px rgba(255,255,255,.12))}
+.tn{white-space:nowrap}.tn .lg{width:.95em;height:.95em;margin-right:.28em;vertical-align:-.14em}
 </style>
 <style>.tbl td:first-child{width:470px}.tbl td:nth-child(2){width:200px}.vd{margin:0 0 26px;font-size:36px;line-height:44px;font-weight:800;letter-spacing:-.025em}.sc li{font-size:26px;line-height:34px;margin-bottom:18px}.sc{margin-bottom:22px!important}</style>
 </head>
@@ -161,7 +166,7 @@ html[data-fam=self]{--acc:#4BF03C;--acc-soft:#9BF56B;--acc-glow:rgba(75,240,60,.
 <div class="stage" id="stage">
   <div class="label"><span>Hosting Tools for Vibe Coders</span></div>
   <div class="fam"><i></i>Self-hosted on your VPS</div>
-  <h1 class="title"><span>Easypanel: <em>what runs here?</em></span></h1>
+  <h1 class="title"><span><img class="tlogo" data-asset="assets/logos/easypanel.svg" src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDUgMjQ1IiB3aWR0aD0iMjQ1IiBoZWlnaHQ9IjI0NSI+CiAgPGcgY2xpcC1wYXRoPSJ1cmwoI2EpIj4KICAgIDxwYXRoCiAgICAgIGZpbGwtcnVsZT0iZXZlbm9kZCIKICAgICAgY2xpcC1ydWxlPSJldmVub2RkIgogICAgICBkPSJNMjQyLjMgMTEwLjM4YTE1IDE1IDAgMCAwIDAtMTVMMTk0LjIgMTIuMWExNSAxNSAwIDAgMC0xMi45OS03LjVIODUuMDdhMTUgMTUgMCAwIDAtMTMgNy41bC0zMSA1My43LS4wMS4wMS0zOC42IDY2Ljg1YTE1IDE1IDAgMCAwIDAgMTVsNDguMDggODMuMjhhMTUgMTUgMCAwIDAgMTIuOTkgNy41aDk2LjE1YTE1IDE1IDAgMCAwIDEzLTcuNWwzMS01My43MWguMDFsMzguNi02Ni44NlptLTM4LjYyIDY2Ljg2IDMuMjYtNS42NmExNSAxNSAwIDAgMCAwLTE1bC00OC4wNy04My4yN2ExNSAxNSAwIDAgMC0xMy03LjVINDEuMDhsLTMuMjYgNS42NmExNSAxNSAwIDAgMCAwIDE1bDQ4LjA3IDgzLjI3YTE1IDE1IDAgMCAwIDEzIDcuNWgxMDQuOFoiCiAgICAgIGZpbGw9InVybCgjYikiCiAgICAvPgogIDwvZz4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYiIgeDE9IjE4OC43MiIgeTE9IjYuNjEiIHgyPSI1Ni4wMyIgeTI9IjIzNi40NCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjMTJDRDg3IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxMkFCQ0QiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGNsaXBQYXRoIGlkPSJhIj4KICAgICAgPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgyNDV2MjQ1SDB6IiAvPgogICAgPC9jbGlwUGF0aD4KICA8L2RlZnM+Cjwvc3ZnPgo=" alt="">Easypanel: <em>what runs here?</em></span></h1>
   <div class="bar"></div>
   
   <div class="abs in" style="left:54px;top:290px;width:1120px;animation-delay:.9s"><table class="tbl"><thead><tr><th>Framework</th><th>Support</th><th>Note</th></tr></thead><tbody><tr style="animation-delay:1.10s"><td>Laravel, WordPress, plain PHP</td><td><span class="st ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Yes</span></td><td class="note">Template, Dockerfile or buildpack</td></tr><tr style="animation-delay:1.22s"><td>Next.js, Nuxt, SvelteKit, Astro, Remix</td><td><span class="st ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Yes</span></td><td class="note"></td></tr><tr style="animation-delay:1.34s"><td>Express, NestJS, Hono</td><td><span class="st ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Yes</span></td><td class="note">Full long-running server</td></tr><tr style="animation-delay:1.46s"><td>WebSocket, cron, queue worker</td><td><span class="st ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Yes</span></td><td class="note"></td></tr><tr style="animation-delay:1.58s"><td>MySQL, Postgres, Redis, Mongo</td><td><span class="st ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Yes</span></td><td class="note">One-click</td></tr></tbody></table></div>

@@ -154,6 +154,11 @@ html[data-fam=self]{--acc:#4BF03C;--acc-soft:#9BF56B;--acc-glow:rgba(75,240,60,.
 /* verdict lines */
 .verdict{display:flex;align-items:center;gap:16px;margin-top:14px;font-size:26px;line-height:32px;font-weight:600}
 .verdict .st{flex:none}
+
+/* real tool logos */
+.lg{display:inline-block;width:1em;height:1em;object-fit:contain;flex:none}
+.tlogo{display:inline-block;width:78px;height:78px;object-fit:contain;vertical-align:-10px;margin-right:26px;filter:drop-shadow(0 0 14px rgba(255,255,255,.12))}
+.tn{white-space:nowrap}.tn .lg{width:.95em;height:.95em;margin-right:.28em;vertical-align:-.14em}
 </style>
 <style>.tbl td:first-child{width:470px}.tbl td:nth-child(2){width:200px}.vd{margin:0 0 26px;font-size:36px;line-height:44px;font-weight:800;letter-spacing:-.025em}.sc li{font-size:26px;line-height:34px;margin-bottom:18px}.sc{margin-bottom:22px!important}</style>
 </head>
@@ -161,7 +166,7 @@ html[data-fam=self]{--acc:#4BF03C;--acc-soft:#9BF56B;--acc-glow:rgba(75,240,60,.
 <div class="stage" id="stage">
   <div class="label"><span>Hosting Tools for Vibe Coders</span></div>
   <div class="fam"><i></i>Self-hosted on your VPS</div>
-  <h1 class="title"><span>Coolify: <em>what runs here?</em></span></h1>
+  <h1 class="title"><span><img class="tlogo" data-asset="assets/logos/coolify.svg" src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZmlsbD0iIzlCNkJGRiIgZD0iTTQuMzY0IDQuMzY0VjBoMTcuNDU0djQuMzY0em0wIDEzLjA5SDBWNC4zNjVoNC4zNjR6bTAgMGgxNy40NTR2NC4zNjRINC4zNjRaTTYuNTQ1IDYuNTQ2di0xLjdIMjIuM1YyLjE4MkgyNHY0LjM2M3ptMCAwdjEwLjRoLTEuN3YtMTAuNFpNMy44ODIgMTcuOTM2djEuN2gtMS43di0xLjdaTTI0IDI0SDYuNTQ1di0xLjdIMjIuM3YtMi42NjRIMjRaIi8+PC9zdmc+" alt="">Coolify: <em>what runs here?</em></span></h1>
   <div class="bar"></div>
   
   <div class="abs in" style="left:54px;top:290px;width:1120px;animation-delay:.9s"><table class="tbl"><thead><tr><th>Framework</th><th>Support</th><th>Note</th></tr></thead><tbody><tr style="animation-delay:1.10s"><td>Laravel, WordPress, plain PHP</td><td><span class="st ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Yes</span></td><td class="note">Nixpacks, Dockerfile or template</td></tr><tr style="animation-delay:1.22s"><td>Next.js, Nuxt, SvelteKit, Astro, Remix</td><td><span class="st ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Yes</span></td><td class="note"></td></tr><tr style="animation-delay:1.34s"><td>Express, NestJS, Hono, Python, Go</td><td><span class="st ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Yes</span></td><td class="note"></td></tr><tr style="animation-delay:1.46s"><td>WebSocket, cron, queue worker</td><td><span class="st ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Yes</span></td><td class="note">Scheduled tasks built in</td></tr><tr style="animation-delay:1.58s"><td>Docker Compose</td><td><span class="st ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Yes</span></td><td class="note"></td></tr></tbody></table></div>

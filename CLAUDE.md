@@ -75,7 +75,7 @@ Contoh tetap sepanjang kelas (sama dengan Super Stack): domain `sitiscakes.com`,
 
 ## 4b. Hosting Tools for Vibe Coders (DRAF) — `courses/hosting-tools/`
 
-Fakta & harga: `slide-content.md`. Slide **dijana**: edit teks dalam `slides/tools/data.py` (atau susun atur dalam `slides/tools/build.py`), kemudian `python -I tools/build.py` dari `slides/`. Jangan edit `hosting-slide-*.html` terus, ia akan ditimpa. Deck: launch config `hosting-slides` → http://localhost:8766/hosting-deck.html. Setiap tool 5 slide: `N` apa, `NA` pros & cons, `NB` framework + scale, `NC` kos + resources, `ND` sesuai untuk siapa (free, student, pro, SaaS) + app paling kecil / paling power. Teks `ND` dalam `FIT` di `data.py`.
+Fakta & harga: `slide-content.md`. Slide **dijana**: edit teks dalam `slides/tools/data.py` (atau susun atur dalam `slides/tools/build.py`), kemudian `python -I tools/build.py` dari `slides/`. Jangan edit `hosting-slide-*.html` terus, ia akan ditimpa. Deck: launch config `hosting-slides` → http://localhost:8766/hosting-deck.html. Setiap tool 5 slide: `N` apa, `NA` pros & cons, `NB` framework + scale, `NC` kos + resources, `ND` sesuai untuk siapa (free, student, pro, SaaS) + app paling kecil / paling power. Teks `ND` dalam `FIT` di `data.py`. Logo sebenar tool: `slides/assets/logos/<key>.svg` (Simple Icons + ikon rasmi Easypanel/Dokploy), muncul di tajuk setiap slide tool, cover 00, jadual 08 dan 08A.
 
 ## 5. Video pendek — `short-videos/`
 

@@ -154,6 +154,11 @@ html[data-fam=self]{--acc:#4BF03C;--acc-soft:#9BF56B;--acc-glow:rgba(75,240,60,.
 /* verdict lines */
 .verdict{display:flex;align-items:center;gap:16px;margin-top:14px;font-size:26px;line-height:32px;font-weight:600}
 .verdict .st{flex:none}
+
+/* real tool logos */
+.lg{display:inline-block;width:1em;height:1em;object-fit:contain;flex:none}
+.tlogo{display:inline-block;width:78px;height:78px;object-fit:contain;vertical-align:-10px;margin-right:26px;filter:drop-shadow(0 0 14px rgba(255,255,255,.12))}
+.tn{white-space:nowrap}.tn .lg{width:.95em;height:.95em;margin-right:.28em;vertical-align:-.14em}
 </style>
 <style>.bl li{font-size:27px;line-height:35px;margin-bottom:20px}.tip{position:absolute;left:40px;right:40px;bottom:34px;padding:18px 24px;border-radius:18px;background:rgba(255,255,255,.05);border:1.5px dashed var(--acc);font-size:25px;line-height:32px;font-weight:600}.tip b{display:inline-block;margin-right:14px;color:var(--acc-soft);text-transform:uppercase;letter-spacing:.08em;font-size:20px}.pn{font-size:18px;opacity:.75}.res{position:absolute;left:74px;top:880px;width:1772px;height:130px;display:flex;align-items:center;gap:32px;padding:0 40px}.rk{flex:none;display:flex;align-items:center;gap:14px;font-size:22px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc-soft)}.rk svg{width:38px;height:38px;stroke:var(--acc-soft);fill:none;stroke-width:2;stroke-linecap:round}.res p{margin:0;font-size:28px;line-height:36px;font-weight:500;color:var(--body)}.res b{color:#fff;font-weight:800}</style>
 </head>
@@ -161,7 +166,7 @@ html[data-fam=self]{--acc:#4BF03C;--acc-soft:#9BF56B;--acc-glow:rgba(75,240,60,.
 <div class="stage" id="stage">
   <div class="label"><span>Hosting Tools for Vibe Coders</span></div>
   <div class="fam"><i></i>Self-hosted on your VPS</div>
-  <h1 class="title"><span>Easypanel: <em>what does it cost?</em></span></h1>
+  <h1 class="title"><span><img class="tlogo" data-asset="assets/logos/easypanel.svg" src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDUgMjQ1IiB3aWR0aD0iMjQ1IiBoZWlnaHQ9IjI0NSI+CiAgPGcgY2xpcC1wYXRoPSJ1cmwoI2EpIj4KICAgIDxwYXRoCiAgICAgIGZpbGwtcnVsZT0iZXZlbm9kZCIKICAgICAgY2xpcC1ydWxlPSJldmVub2RkIgogICAgICBkPSJNMjQyLjMgMTEwLjM4YTE1IDE1IDAgMCAwIDAtMTVMMTk0LjIgMTIuMWExNSAxNSAwIDAgMC0xMi45OS03LjVIODUuMDdhMTUgMTUgMCAwIDAtMTMgNy41bC0zMSA1My43LS4wMS4wMS0zOC42IDY2Ljg1YTE1IDE1IDAgMCAwIDAgMTVsNDguMDggODMuMjhhMTUgMTUgMCAwIDAgMTIuOTkgNy41aDk2LjE1YTE1IDE1IDAgMCAwIDEzLTcuNWwzMS01My43MWguMDFsMzguNi02Ni44NlptLTM4LjYyIDY2Ljg2IDMuMjYtNS42NmExNSAxNSAwIDAgMCAwLTE1bC00OC4wNy04My4yN2ExNSAxNSAwIDAgMC0xMy03LjVINDEuMDhsLTMuMjYgNS42NmExNSAxNSAwIDAgMCAwIDE1bDQ4LjA3IDgzLjI3YTE1IDE1IDAgMCAwIDEzIDcuNWgxMDQuOFoiCiAgICAgIGZpbGw9InVybCgjYikiCiAgICAvPgogIDwvZz4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYiIgeDE9IjE4OC43MiIgeTE9IjYuNjEiIHgyPSI1Ni4wMyIgeTI9IjIzNi40NCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjMTJDRDg3IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxMkFCQ0QiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGNsaXBQYXRoIGlkPSJhIj4KICAgICAgPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGgyNDV2MjQ1SDB6IiAvPgogICAgPC9jbGlwUGF0aD4KICA8L2RlZnM+Cjwvc3ZnPgo=" alt="">Easypanel: <em>what does it cost?</em></span></h1>
   <div class="bar"></div>
   
   <div class="abs in" style="left:54px;top:290px;width:1060px;animation-delay:.9s"><table class="tbl"><thead><tr><th>Plan</th><th>Monthly</th><th>Annual (per month)</th></tr></thead><tbody><tr style="animation-delay:1.10s"><td>Free (3 projects)</td><td><b>$0</b></td><td>$0</td></tr><tr style="animation-delay:1.22s"><td>Hobby</td><td><b>$14.90</b></td><td>$10.90</td></tr><tr style="animation-delay:1.34s"><td>Growth</td><td><b>$23.90</b></td><td>$16.90</td></tr><tr style="animation-delay:1.46s"><td>Business</td><td><b>$37.90</b></td><td>$29.90</td></tr></tbody></table><p class="foot">Every paid plan is per server. 30-day money-back guarantee.</p><p class="foot pn">Prices in USD, as of Nov 2026. Check the official page before you buy.</p></div>

@@ -154,6 +154,11 @@ html[data-fam=self]{--acc:#4BF03C;--acc-soft:#9BF56B;--acc-glow:rgba(75,240,60,.
 /* verdict lines */
 .verdict{display:flex;align-items:center;gap:16px;margin-top:14px;font-size:26px;line-height:32px;font-weight:600}
 .verdict .st{flex:none}
+
+/* real tool logos */
+.lg{display:inline-block;width:1em;height:1em;object-fit:contain;flex:none}
+.tlogo{display:inline-block;width:78px;height:78px;object-fit:contain;vertical-align:-10px;margin-right:26px;filter:drop-shadow(0 0 14px rgba(255,255,255,.12))}
+.tn{white-space:nowrap}.tn .lg{width:.95em;height:.95em;margin-right:.28em;vertical-align:-.14em}
 </style>
 <style>.tbl td:first-child{width:470px}.tbl td:nth-child(2){width:200px}.vd{margin:0 0 26px;font-size:36px;line-height:44px;font-weight:800;letter-spacing:-.025em}.sc li{font-size:26px;line-height:34px;margin-bottom:18px}.sc{margin-bottom:22px!important}</style>
 </head>
@@ -161,7 +166,7 @@ html[data-fam=self]{--acc:#4BF03C;--acc-soft:#9BF56B;--acc-glow:rgba(75,240,60,.
 <div class="stage" id="stage">
   <div class="label"><span>Hosting Tools for Vibe Coders</span></div>
   <div class="fam"><i></i>Managed platform</div>
-  <h1 class="title"><span>Netlify: <em>what runs here?</em></span></h1>
+  <h1 class="title"><span><img class="tlogo" data-asset="assets/logos/netlify.svg" src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZmlsbD0iIzMyRTZFMiIgZD0ibTkuNzkzIDEyLjQwNSAxMC4yOTkgMy4xM2MuMzQ3LjEwNi41NjEuMDUzLjc3NS0uMTYxbDIuOTQzLTIuOTE2YS42MTYuNjE2IDAgMCAwIDAtLjkxbC0yLjk0My0yLjkxNWMtLjIxNC0uMjE0LS40MjgtLjI2OC0uNzc2LS4xNjFsLTEwLjI5OCAzLjEzYy0uNDI4LjEzMy0uNDI4LjY2OCAwIC44MDJtLTEuODQ2IDEuMzkxTDcuOTIgMTkuMzZjMCAuNTYyLjEwNy44NTUuMzc0IDEuMTIzbDMuMjkgMy4zMTZjLjI2OC4yNjguNTg5LjI2OC44MyAwbDIuODM1LTIuODM1Yy4yNjgtLjI2Ny4yNjgtLjU2MiAwLS44M2wtNi42MDctNi42MDZjLS4yOTQtLjI5NS0uNjk1LS4xMzQtLjY5NS4yNjdtMC0zLjU4NWMtLjAyNy40MDIuNDAxLjU2Mi42OTYuMjY4bDYuNjA3LTYuNjA3Yy4yNjctLjI2OC4yNjctLjU4OSAwLS44M0wxMi40MTUuMThjLS4yNC0uMjQtLjU2Mi0uMjQtLjgzIDBsLTMuMjkgMy4zMTdjLS4yNjcuMjY3LS4zNzQuNDgxLS4zNzQuODN6bS00LjA5MiA1LjAzYy0uMjY4LjI2OC0uNTYyLjI2OC0uODMgMEwuMTkgMTIuNDA1Yy0uMjY3LS4yNC0uMjY3LS41NjIgMC0uODNMMy4wMjUgOC43NGMuMjY4LS4yNjcuNTYyLS4yNjcuODMgMGwyLjgzNSAyLjgzNWMuMjY3LjI2OC4yNjcuNTg5IDAgLjgzeiIvPjwvc3ZnPg==" alt="">Netlify: <em>what runs here?</em></span></h1>
   <div class="bar"></div>
   
   <div class="abs in" style="left:54px;top:290px;width:1120px;animation-delay:.9s"><table class="tbl"><thead><tr><th>Framework</th><th>Support</th><th>Note</th></tr></thead><tbody><tr style="animation-delay:1.10s"><td>Static HTML, Vite React/Vue, Astro</td><td><span class="st ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Yes</span></td><td class="note">Best fit</td></tr><tr style="animation-delay:1.22s"><td>Next.js, Nuxt, SvelteKit, Remix</td><td><span class="st ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Yes</span></td><td class="note">Via adapter, auto-detected</td></tr><tr style="animation-delay:1.34s"><td>Express / Node API</td><td><span class="st part"><svg viewBox="0 0 24 24"><path d="M12 7v6M12 17h.01"/></svg>Partly</span></td><td class="note">Only as Functions (10 s limit)</td></tr><tr style="animation-delay:1.46s"><td>WebSocket, 24/7 worker</td><td><span class="st no"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>No</span></td><td class="note"></td></tr><tr style="animation-delay:1.58s"><td>PHP: WordPress, Laravel</td><td><span class="st no"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>No</span></td><td class="note">Not supported</td></tr></tbody></table></div>

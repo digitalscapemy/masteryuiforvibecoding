@@ -154,6 +154,11 @@ html[data-fam=self]{--acc:#4BF03C;--acc-soft:#9BF56B;--acc-glow:rgba(75,240,60,.
 /* verdict lines */
 .verdict{display:flex;align-items:center;gap:16px;margin-top:14px;font-size:26px;line-height:32px;font-weight:600}
 .verdict .st{flex:none}
+
+/* real tool logos */
+.lg{display:inline-block;width:1em;height:1em;object-fit:contain;flex:none}
+.tlogo{display:inline-block;width:78px;height:78px;object-fit:contain;vertical-align:-10px;margin-right:26px;filter:drop-shadow(0 0 14px rgba(255,255,255,.12))}
+.tn{white-space:nowrap}.tn .lg{width:.95em;height:.95em;margin-right:.28em;vertical-align:-.14em}
 </style>
 <style>.bl li{font-size:27px;line-height:35px;margin-bottom:20px}.tip{position:absolute;left:40px;right:40px;bottom:34px;padding:18px 24px;border-radius:18px;background:rgba(255,255,255,.05);border:1.5px dashed var(--acc);font-size:25px;line-height:32px;font-weight:600}.tip b{display:inline-block;margin-right:14px;color:var(--acc-soft);text-transform:uppercase;letter-spacing:.08em;font-size:20px}.pn{font-size:18px;opacity:.75}.res{position:absolute;left:74px;top:880px;width:1772px;height:130px;display:flex;align-items:center;gap:32px;padding:0 40px}.rk{flex:none;display:flex;align-items:center;gap:14px;font-size:22px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc-soft)}.rk svg{width:38px;height:38px;stroke:var(--acc-soft);fill:none;stroke-width:2;stroke-linecap:round}.res p{margin:0;font-size:28px;line-height:36px;font-weight:500;color:var(--body)}.res b{color:#fff;font-weight:800}</style>
 </head>
@@ -161,7 +166,7 @@ html[data-fam=self]{--acc:#4BF03C;--acc-soft:#9BF56B;--acc-glow:rgba(75,240,60,.
 <div class="stage" id="stage">
   <div class="label"><span>Hosting Tools for Vibe Coders</span></div>
   <div class="fam"><i></i>Managed platform</div>
-  <h1 class="title"><span>Vercel: <em>what does it cost?</em></span></h1>
+  <h1 class="title"><span><img class="tlogo" data-asset="assets/logos/vercel.svg" src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0ibTEyIDEuNjA4IDEyIDIwLjc4NEgwWiIvPjwvc3ZnPg==" alt="">Vercel: <em>what does it cost?</em></span></h1>
   <div class="bar"></div>
   
   <div class="abs in" style="left:54px;top:290px;width:1060px;animation-delay:.9s"><table class="tbl"><thead><tr><th>Plan</th><th>Price / month</th><th>What you get</th></tr></thead><tbody><tr style="animation-delay:1.10s"><td>Hobby</td><td><b>$0</b></td><td>Fixed quota, personal use, can't buy more</td></tr><tr style="animation-delay:1.22s"><td>Pro</td><td><b>$20 / user</b></td><td>$20 usage credit, then pay on demand</td></tr><tr style="animation-delay:1.34s"><td>Enterprise</td><td><b>Custom</b></td><td></td></tr></tbody></table><p class="foot">Hobby = personal, non-commercial. Any business use needs Pro.</p><p class="foot pn">Prices in USD, as of Nov 2026. Check the official page before you buy.</p></div>

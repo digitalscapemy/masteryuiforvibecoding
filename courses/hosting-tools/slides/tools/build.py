@@ -36,6 +36,16 @@ def md(t):
 def icon(name, cls=''):
     return '<svg class="%s" viewBox="0 0 24 24">%s</svg>' % (cls, ICONS[name])
 
+NAME2KEY = {t['name']: t['key'] for t in TOOLS}
+
+def logo(key, cls='lg'):
+    """real tool logo, from assets/logos/<key>.svg (inline.py turns it into a data: URL)"""
+    return '<img class="%s" src="assets/logos/%s.svg" alt="">' % (cls, key)
+
+def with_logos(h):
+    """put a small logo in front of every tool name in an HTML snippet"""
+    return re.sub(r'\b(%s)\b' % '|'.join(map(re.escape, NAME2KEY)), lambda m: '<span class="tn">%s%s</span>' % (logo(NAME2KEY[m[1]]), m[1]), h)
+
 def pill(st, text=None):
     if not st: return '<span class="plain">%s</span>' % md(text)
     path, word = ST[st]
@@ -119,7 +129,7 @@ def s_what(t):
            '.ana{display:flex;gap:22px;align-items:center}.ana svg{flex:none;width:64px;height:64px;stroke:var(--acc-soft);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}'
            '.ana p{margin:0;font-size:32px;line-height:40px;font-weight:700;letter-spacing:-.02em}'
            '.best{margin:0;font-size:30px;line-height:40px;font-weight:500;color:var(--body)}')
-    return write(t['no'], page(t['no'], '%s: <em>what is it?</em>' % t['name'], body, t['fam'], t['tagline'], css))
+    return write(t['no'], page(t['no'], '%s: <em>what is it?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], t['tagline'], css))
 
 def s_proscons(t):
     def col(items, x, kind, title, ic, d):
@@ -133,7 +143,7 @@ def s_proscons(t):
            '.dot{width:64px;height:64px;border-radius:50%;display:grid;place-items:center}.dot svg{width:34px;height:34px;fill:none;stroke-width:3.4;stroke-linecap:round}'
            '.dot.g{background:rgba(75,240,60,.14);border:3px solid var(--green)}.dot.g svg{stroke:var(--green)}'
            '.dot.r{background:rgba(240,55,60,.14);border:3px solid var(--red)}.dot.r svg{stroke:#ff8a8d}')
-    return write(t['no'] + 'a', page(t['no'] + 'a', '%s: <em>pros &amp; cons</em>' % t['name'], body, t['fam'], '', css))
+    return write(t['no'] + 'a', page(t['no'] + 'a', '%s: <em>pros &amp; cons</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css))
 
 def s_runs(t):
     rows = [[md(n), pill(st), md(note)] for n, st, note in t['fw']]
@@ -154,7 +164,7 @@ def s_runs(t):
            '.sc li{font-size:26px;line-height:34px;margin-bottom:18px}.sc{margin-bottom:22px!important}')
     if len(t['fw']) > 6:
         css += '.tbl td{padding-top:13px;padding-bottom:13px}'
-    return write(t['no'] + 'b', page(t['no'] + 'b', '%s: <em>what runs here?</em>' % t['name'], body, t['fam'], '', css))
+    return write(t['no'] + 'b', page(t['no'] + 'b', '%s: <em>what runs here?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css))
 
 def s_cost(t):
     rows = [[('<b>%s</b>' % md(c)) if i == 1 else md(c) for i, c in enumerate(r)] for r in t['cost']]
@@ -178,7 +188,7 @@ def s_cost(t):
            '.res p{margin:0;font-size:28px;line-height:36px;font-weight:500;color:var(--body)}.res b{color:#fff;font-weight:800}')
     if len(t['cost']) >= 5:
         css += '.tbl td{padding-top:13px;padding-bottom:13px}'
-    return write(t['no'] + 'c', page(t['no'] + 'c', '%s: <em>what does it cost?</em>' % t['name'], body, t['fam'], '', css))
+    return write(t['no'] + 'c', page(t['no'] + 'c', '%s: <em>what does it cost?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css))
 
 FIT_WORD = {'ok': 'Great fit', 'part': 'Okay', 'no': 'Not for you'}
 
@@ -201,7 +211,7 @@ def s_fit(t):
            '.mm .kick{display:flex;align-items:center;gap:12px}.mm .kick svg{width:28px;height:28px;stroke:var(--acc-soft);fill:none;stroke-width:3;stroke-linecap:round}'
            '.mm h3{margin:0 0 14px;font-size:36px;line-height:42px;font-weight:800;letter-spacing:-.025em}'
            '.mm p:last-child{margin:0;font-size:26px;line-height:34px;font-weight:500;color:var(--body)}.mm b{color:#fff;font-weight:800}')
-    return write(t['no'] + 'd', page(t['no'] + 'd', '%s: <em>who is it for?</em>' % t['name'], body, t['fam'], '', css))
+    return write(t['no'] + 'd', page(t['no'] + 'd', '%s: <em>who is it for?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css))
 
 # ---------- opening & closing ----------
 GROUPS = [
@@ -216,7 +226,7 @@ def s_cover():
     for i, (fam, ana, desc, tools, manage) in enumerate(GROUPS):
         c, g = FAM_COL[fam]
         x = 74 + i * 604
-        tl = ''.join('<span>%s</span>' % n for n in tools)
+        tl = ''.join('<span>%s%s</span>' % (logo(NAME2KEY[n]), n) for n in tools)
         cards.append('''<div class="fc glass in-card" style="left:%dpx;--c:%s;--g:%s;animation-delay:%.1fs">
     <div class="fh">%s<div><small>%s</small><h3>%s</h3></div></div>
     <p>%s</p><div class="tl">%s</div>
@@ -226,7 +236,7 @@ def s_cover():
            '.fh small{display:block;font-size:20px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}'
            '.fh h3{margin:4px 0 0;font-size:38px;line-height:44px;font-weight:800;letter-spacing:-.025em}'
            '.fc p{margin:0 0 30px;font-size:29px;line-height:38px;font-weight:500;color:var(--body)}'
-           '.tl{display:flex;flex-wrap:wrap;gap:14px}.tl span{padding:12px 24px;border-radius:999px;border:2px solid var(--c);font-size:28px;font-weight:800}'
+           '.tl{display:flex;flex-wrap:wrap;gap:14px}.tl span{display:inline-flex;align-items:center;gap:12px;padding:12px 24px;border-radius:999px;border:2px solid var(--c);font-size:28px;font-weight:800}.tl .lg{width:32px;height:32px}'
            '.mg{position:absolute;left:40px;bottom:36px;font-size:26px;font-weight:600;color:var(--soft)}.mg b{color:#fff}'
            '.hook{font-size:40px}')
     return write('00', page('00', 'Where should my app <em>live?</em>', '\n'.join(cards),
@@ -260,14 +270,14 @@ def s_compare():
     head = ['']
     for t in TOOLS:
         c = FAM_COL[t['fam']][0]
-        head.append('<span style="color:%s">%s</span>' % (c, t['name']))
+        head.append('%s<span style="color:%s">%s</span>' % (logo(t['key'], 'lg hl'), c, t['name']))
     th = ''.join('<th>%s</th>' % h for h in head)
     trs = []
     for i, (q, cells) in enumerate(COMPARE):
         tds = '<td class="q">%s</td>' % q + ''.join('<td>%s</td>' % pill(st, txt) for st, txt in cells)
         trs.append('<tr style="animation-delay:%.2fs">%s</tr>' % (1 + i * .12, tds))
     body = '  <div class="abs in" style="left:54px;top:280px;width:1812px;animation-delay:.8s"><table class="tbl cmp"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (th, ''.join(trs))
-    css = ('.cmp th{font-size:26px;letter-spacing:-.01em;text-transform:none;font-weight:800;text-align:center}'
+    css = ('.cmp th .hl{display:block;margin:0 auto 10px;width:46px;height:46px}.cmp th{font-size:26px;letter-spacing:-.01em;text-transform:none;font-weight:800;text-align:center}'
            '.cmp td{text-align:center;padding:24px 10px}.cmp td.q{text-align:left;font-size:27px;width:290px;padding-left:20px}'
            '.cmp .st{font-size:20px;padding:7px 14px;gap:7px}.cmp .st svg{width:18px;height:18px}'
            '.plain{font-size:22px;font-weight:700;color:var(--body)}')
@@ -275,8 +285,8 @@ def s_compare():
 
 def s_choose():
     qs = ''.join('<div class="cq glass in-card" style="top:%dpx;animation-delay:%.2fs"><span class="n">%d</span><div><h3>%s</h3><p>%s</p></div></div>'
-                 % (290 + i * 186, 1 + i * .2, i + 1, md(q), md(a)) for i, (q, a) in enumerate(CHOOSE))
-    steps = ''.join('<li><b>%s</b><span>%s</span></li>' % (md(a), md(b)) for a, b in PATH)
+                 % (290 + i * 186, 1 + i * .2, i + 1, md(q), with_logos(md(a))) for i, (q, a) in enumerate(CHOOSE))
+    steps = ''.join('<li><b>%s</b><span>%s</span></li>' % (md(a), with_logos(md(b))) for a, b in PATH)
     body = '''  %s
   <div class="card glass g in-card" style="left:1180px;top:290px;width:666px;height:560px;animation-delay:1.8s">
     <p class="kick" style="color:var(--green-soft)">My path for beginners</p><ol class="path">%s</ol>

@@ -184,7 +184,7 @@ What is it · Pros · Cons · Long-term scale · PHP & JS support · Subscriptio
 - **No PHP officially.**
 - **Lock-in risk:** some Next.js features behave best only on Vercel.
 
-**Pro note:** No persistent process: no WebSocket server, functions have max duration. Use an external DB (Neon, Supabase) via Marketplace.
+**Pro note:** WebSockets (on Functions) and Daemons (24/7 workers) are public beta; Workflows (long jobs) GA since Apr 2026. Functions still have a max duration. Use an external DB (Neon, Supabase) via Marketplace.
 
 ---
 
@@ -207,7 +207,7 @@ What is it · Pros · Cons · Long-term scale · PHP & JS support · Subscriptio
 | Nuxt, SvelteKit, Astro, Remix / React Router, Vite | ✅ |
 | Express / Hono / Node API | ✅ as functions (Express: zero config; static files must go in `public/`) |
 | Python, Go functions | ✅ |
-| WebSocket server, 24/7 worker | ❌ |
+| WebSocket, 24/7 worker | ⚠️ public beta (WebSockets, Daemons) |
 | **PHP** | ⚠️ community runtime only (`vercel-php`), not official |
 | WordPress, Laravel (full) | ❌ not practical (no persistent disk, no queue worker) |
 
