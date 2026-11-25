@@ -224,7 +224,7 @@ GROUPS = [
 ]
 FAM_COL = {'managed': ('#4FA8FF', 'rgba(79,168,255,.5)'), 'panel': ('#FF9F3C', 'rgba(255,159,60,.5)'), 'self': ('#4BF03C', 'rgba(75,240,60,.5)')}
 
-def s_cover():
+def s_families():
     cards = []
     for i, (fam, ana, desc, tools, manage) in enumerate(GROUPS):
         c, g = FAM_COL[fam]
@@ -242,8 +242,111 @@ def s_cover():
            '.tl{display:flex;flex-wrap:wrap;gap:14px}.tl span{display:inline-flex;align-items:center;gap:12px;padding:12px 24px;border-radius:999px;border:2px solid var(--c);font-size:28px;font-weight:800}.tl .lg{width:32px;height:32px}'
            '.mg{position:absolute;left:40px;bottom:36px;font-size:26px;font-weight:600;color:var(--soft)}.mg b{color:#fff}'
            '.hook{font-size:40px}')
-    return write('00', page('00', 'Where should my app <em>live?</em>', '\n'.join(cards),
+    return write('00b', page('00b', 'Where should my app <em>live?</em>', '\n'.join(cards),
                             hook='Seven hosting tools, <b>three families</b>, one question.', css=css))
+
+# ---------- opening: cover + road map ----------
+GO_JS = '''<script>
+document.querySelectorAll('[data-go]').forEach(function(b){
+  b.addEventListener('click', function(){ if(window.top !== window) parent.postMessage({deck:'goto', slide:b.dataset.go}, '*'); });
+});
+</script>
+'''
+
+def s_title():
+    """full cover: the course title on the left, the seven real logos grouped by family on the right"""
+    rows = []
+    for r, (fam, _, _, tools, _) in enumerate(GROUPS):
+        c, g = FAM_COL[fam]
+        tiles = ''.join('<div class="tile" style="--t:%s;animation-delay:%.2fs,%.2fs"><img src="assets/logos/%s.svg" alt=""><span>%s</span></div>'
+                        % (TOOL_SOFT[NAME2KEY[n]], .9 + (r * 3 + i) * .12, 2 + (r * 3 + i) * .4, NAME2KEY[n], n) for i, n in enumerate(tools))
+        rows.append('<div class="row" style="top:%dpx;--c:%s;--g:%s"><small style="animation-delay:%.1fs"><i></i>%s</small><div class="tiles">%s</div></div>'
+                    % (150 + r * 280, c, g, .7 + r * .3, FAMILIES[fam][0], tiles))
+    body = '''  <div class="glow"></div>
+  <div class="hero">
+    <div class="eyebrow"><i></i>E-course for beginners</div>
+    <h2><span class="l1"><b class="seven">7</b> Hosting Tools</span><span class="l2">Every Vibe Coder</span><span class="l3">Should <em>Know</em></span></h2>
+    <div class="ul"></div>
+    <p>From <b>push-to-deploy</b> to <b>your own VPS</b>: pick the right home for your app.</p>
+  </div>
+  <div class="logos">%s</div>''' % ''.join(rows)
+    css = ('.label,.title,.bar{display:none}'
+           '.glow{position:absolute;inset:0;background:radial-gradient(700px 500px at 78% 30%,rgba(79,168,255,.13),transparent 70%),'
+           'radial-gradient(600px 420px at 78% 58%,rgba(255,159,60,.11),transparent 70%),radial-gradient(700px 460px at 78% 86%,rgba(75,240,60,.12),transparent 70%),'
+           'radial-gradient(800px 600px at 20% 50%,rgba(75,240,60,.07),transparent 70%)}'
+           '.hero{position:absolute;left:110px;top:0;height:1080px;width:960px;display:flex;flex-direction:column;justify-content:center}'
+           '.eyebrow{display:inline-flex;align-self:flex-start;align-items:center;gap:14px;padding:12px 26px;border-radius:999px;border:2px solid var(--green);'
+           'box-shadow:0 0 18px var(--green-glow);font-size:26px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green-soft);animation:fadeRight .7s .2s var(--ease) both}'
+           '.eyebrow i{width:14px;height:14px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}'
+           '.hero h2{margin:40px 0 0;font-weight:900;letter-spacing:-.045em;line-height:1}'
+           '.hero h2 > span{display:block;overflow:hidden;padding-bottom:8px}'
+           '.l1{font-size:118px;animation:fadeUp .9s .35s var(--ease) both}.l2{font-size:104px;animation:fadeUp .9s .5s var(--ease) both}.l3{font-size:104px;animation:fadeUp .9s .65s var(--ease) both}'
+           '.seven{font-size:1.32em;margin-right:12px;background:linear-gradient(135deg,#9BF56B,#32E6E2 55%,#4FA8FF);-webkit-background-clip:text;background-clip:text;color:transparent;'
+           'filter:drop-shadow(0 0 24px rgba(75,240,60,.45))}'
+           '.hero em{font-style:normal;color:var(--green)}'
+           '.ul{width:260px;height:14px;border-radius:7px;margin:30px 0 34px;background:var(--green);box-shadow:0 0 20px var(--green-glow);transform-origin:left;animation:growX .8s 1s var(--ease) both}'
+           '.hero p{margin:0;font-size:38px;line-height:50px;font-weight:500;color:var(--body);letter-spacing:-.02em;animation:fadeUp .8s 1.2s var(--ease) both}.hero p b{color:#fff}'
+           '.logos{position:absolute;left:1150px;top:0;width:700px;height:1080px}'
+           '.row{position:absolute;left:0;width:700px}'
+           '.row small{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-size:22px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--c);animation:fadeIn .6s both}'
+           '.row small i{width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}'
+           '.tiles{display:flex;gap:30px}'
+           '.tile{width:200px;height:200px;border-radius:36px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;'
+           'background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02) 50%,rgba(0,0,0,.45));border:2.5px solid var(--c);'
+           'box-shadow:0 0 26px var(--g),inset 0 0 30px rgba(255,255,255,.05);animation:pop .7s var(--pop) both,float 5s ease-in-out infinite}'
+           '.tile img{width:92px;height:92px;object-fit:contain;filter:drop-shadow(0 0 14px rgba(255,255,255,.15))}'
+           '.tile span{font-size:24px;font-weight:800;letter-spacing:-.01em;color:var(--t)}'
+           '@keyframes float{50%{transform:translateY(-10px)}}')
+    return write('00', page('00', COURSE, body, css=css))
+
+ROUTE = [
+  ('START HERE', 'The map', 'Before the trip: how the tools are grouped and how we judge them.', None,
+   [('00b', 'Three families'), ('00c', 'Same 9 questions')]),
+  ('PART ONE', 'Managed platform', 'Push code, it goes live. No server to look after.', 'managed', None),
+  ('PART TWO', 'Control panel', 'Classic shared hosting. PHP, email, database.', 'panel', None),
+  ('PART THREE', 'Self-hosted', 'Rent a VPS, install a panel, run it yourself.', 'self', None),
+  ('FINISH', 'Decide', 'Put them side by side, then pick yours.', None,
+   [('08', 'All seven, side by side'), ('08a', 'Which one to choose?')]),
+]
+
+def s_route():
+    """road map of the class (like the Cloudflare deck's slide 02): five stops, each card's lessons jump to the slide"""
+    by_fam = {}
+    for t in TOOLS: by_fam.setdefault(t['fam'], []).append(t)
+    stations, cards = [], []
+    for i, (kick, name, desc, fam, links) in enumerate(ROUTE):
+        x = 66 + i * 362
+        c, g = FAM_COL[fam] if fam else ('#FFFFFF', 'rgba(255,255,255,.35)')
+        stations.append('<span class="stn" style="left:%dpx;--c:%s;--g:%s;animation-delay:%.1fs">%s</span>' % (x + 170, c, g, 1.4 + i * .2, i if fam else ('&#9873;' if i else '&#9654;')))
+        if fam:
+            btns = ''.join('<button class="l" data-go="%s"><img src="assets/logos/%s.svg" alt="">%s<span class="no">%s</span></button>'
+                           % (t['no'], t['key'], t['name'], '%s&ndash;%sD' % (t['no'], t['no'])) for t in by_fam[fam])
+        else:
+            btns = ''.join('<button class="l" data-go="%s"><span class="no">%s</span>%s</button>' % (n, n.upper(), md(l)) for n, l in links)
+        cards.append('<div class="rc glass" style="left:%dpx;--c:%s;--g:%s;animation-delay:%.1fs"><small>%s</small><h2>%s</h2><p>%s</p>%s</div>'
+                     % (x, c, g, 1.5 + i * .2, kick, name, desc, btns))
+    body = '  <i class="road"></i><i class="runner"></i>\n  %s\n  %s' % (''.join(stations), '\n  '.join(cards))
+    css = ('.road{position:absolute;left:110px;top:352px;width:1700px;height:10px;border-radius:5px;'
+           'background:linear-gradient(90deg,#fff 0 12%,#4FA8FF 22% 34%,#FF9F3C 44% 56%,#4BF03C 66% 78%,#fff 88%);box-shadow:0 0 18px rgba(255,255,255,.3);'
+           'transform-origin:left;animation:growX 1.3s 1s cubic-bezier(.6,0,.3,1) both}'
+           '.runner{position:absolute;left:100px;top:345px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 0 18px 8px rgba(255,255,255,.45);opacity:0;animation:run 7s 2.6s linear infinite}'
+           '@keyframes run{0%{transform:none;opacity:0}4%{opacity:1}90%{opacity:1;transform:translateX(1700px)}100%{opacity:0;transform:translateX(1700px)}}'
+           '.stn{position:absolute;top:322px;width:70px;height:70px;margin-left:-35px;border-radius:50%;display:grid;place-items:center;background:#0b0b0c;border:4px solid var(--c);'
+           'font:900 30px Inter,sans-serif;color:var(--c);box-shadow:0 0 18px var(--g);animation:pop .6s var(--pop) both}'
+           '.rc{position:absolute;top:420px;width:340px;height:624px;padding:30px 22px 22px;border-color:var(--c);box-shadow:0 0 22px var(--g),inset 0 0 30px rgba(255,255,255,.04);animation:cardIn .8s var(--ease) both}'
+           '.rc::before{content:"";position:absolute;left:50%;top:-30px;width:3px;height:30px;margin-left:-1.5px;background:linear-gradient(var(--c),transparent)}'
+           '.rc small{font-size:17px;font-weight:900;letter-spacing:.12em;color:var(--c)}'
+           '.rc h2{margin:6px 0 12px;font-size:33px;line-height:42px;white-space:nowrap;font-weight:900;letter-spacing:-.025em}'
+           '.rc p{margin:0 0 10px;font-size:21px;line-height:28px;font-weight:500;color:var(--soft);min-height:84px}.rc .l{padding:18px 14px}'
+           '.l{display:flex;align-items:center;gap:14px;width:100%;margin-top:14px;padding:15px 14px;border-radius:14px;background:rgba(255,255,255,.04);border:2px solid transparent;'
+           'color:#fff;font:800 25px/1.2 Inter,sans-serif;letter-spacing:-.015em;text-align:left;cursor:pointer;transition:background .2s,border-color .2s,transform .2s var(--ease)}'
+           '.l:hover{background:rgba(255,255,255,.08);border-color:var(--c);transform:translateX(5px)}'
+           '.l img{flex:none;width:34px;height:34px;object-fit:contain}'
+           '.l .no{flex:none;min-width:52px;padding:4px 8px;border-radius:8px;text-align:center;font:800 16px Inter,sans-serif;letter-spacing:.02em;background:#1b1c20;border:1.5px solid rgba(255,255,255,.4)}'
+           '.l img ~ .no{margin-left:auto}'
+           '.l img ~ .no{color:var(--soft)}')
+    return write('00a', page('00a', 'Your hosting <em>road map</em>', body,
+                             hook='Seven tools, <b>three families</b>, one road. Tap any stop to jump to it.', css=css, extra=GO_JS))
 
 QUESTIONS = [('What is it?', 'Plain words + the idea'), ('Pros', 'Why people love it'), ('Cons', 'Where it hurts'),
              ('Long-term scale', 'Still OK when you grow?'), ('PHP & JS support', 'Laravel, WordPress, Next.js…'),
@@ -266,7 +369,7 @@ def s_questions():
            '.map > b{font-size:19px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-right:8px}'
            '.map span{padding:12px 16px;border-radius:18px;border:2px solid rgba(255,255,255,.4)}.map span b{color:var(--green-soft);margin-right:6px}.map i{font-style:normal;color:var(--soft);font-size:19px}')
     body = '\n'.join(cells) + '\n  <div class="map"><b>Every tool = 5 slides</b>%s</div>' % strip
-    return write('00a', page('00a', 'Same <em>9 questions</em>, every tool', body,
+    return write('00c', page('00c', 'Same <em>9 questions</em>, every tool', body,
                              hook='So you can compare them side by side.', css=css))
 
 def s_compare():
@@ -309,7 +412,7 @@ def s_choose():
     return write('08a', page('08a', 'Which one should I <em>choose?</em>', body, css=css))
 
 if __name__ == '__main__':
-    made = [s_cover(), s_questions()]
+    made = [s_title(), s_route(), s_families(), s_questions()]
     for t in TOOLS:
         made += [s_what(t), s_proscons(t), s_runs(t), s_cost(t), s_fit(t)]
     made += [s_compare(), s_choose()]

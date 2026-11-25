@@ -3,7 +3,7 @@ Source of the facts: ../slide-content.md (prices checked 25 Nov 2026).
 Text supports **bold**. Status codes: ok / part / no.
 """
 
-COURSE = 'Hosting Tools for Vibe Coders'
+COURSE = '7 Hosting Tools Every Vibe Coder Should Know'
 PRICE_NOTE = 'Prices in USD, as of Nov 2026. Check the official page before you buy.'
 
 FAMILIES = {
