@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" data-slide="02">
+<html lang="en" data-slide="02a">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Class Agenda</title>
+<title>In Front, Not Instead</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
@@ -116,78 +116,109 @@ svg *{transform-box:fill-box}
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}
 }
 </style>
+<style data-src="assets/dock.css">
+/* Bottom bar shared by the topic slides: [>_] AI Prompt: "…" [Copy]  |  [cloud] Remember: …
+   Markup:
+   <div class="dock" style="top:912px">
+     <div class="d-term"><svg viewBox="0 0 60 40"><path d="M6 6l16 14L6 34"/><path class="cur" d="M30 34h24"/></svg></div>
+     <p class="d-prompt" id="pr"><b>AI Prompt:</b> “…”</p>
+     <button class="d-copy" data-copy="#pr q">Copy</button>
+     <div class="d-sep"></div>
+     <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b><br>…</p></div>
+   </div>
+   The cloud symbol comes from assets/cloud.svg via <script src="assets/cloud.js">. Set --dock-at to shift its entrance. */
+.dock{position:absolute;left:52px;width:1816px;height:132px;border-radius:44px;display:flex;align-items:center;
+  border:2.5px solid rgba(255,255,255,.85);background:linear-gradient(90deg,rgba(246,130,31,.08),rgba(255,255,255,.02) 55%,rgba(255,255,255,.05));
+  box-shadow:0 0 24px rgba(255,255,255,.24),inset 0 0 26px rgba(255,255,255,.05);
+  animation:dockIn 1s var(--dock-at,2.4s) cubic-bezier(.2,.8,.2,1) both}
+.d-term{flex:none;margin-left:40px;width:92px;height:68px;border-radius:14px;border:4px solid #F6821F;
+  box-shadow:0 0 16px rgba(246,130,31,.55);display:grid;place-items:center}
+.d-term svg{width:56px;height:36px;stroke:#F6821F;fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.d-term .cur{animation:dockCaret 1s steps(1) infinite}
+.d-prompt{flex:1;margin:0 0 0 26px;font-size:25px;line-height:33px;font-weight:500;color:#E8E8EC;letter-spacing:-.02em;
+  clip-path:inset(0 100% 0 0);animation:dockReveal 1.4s calc(var(--dock-at,2.4s) + .4s) cubic-bezier(.5,0,.3,1) forwards}
+.d-prompt b{color:#FFB25E;font-weight:800}
+.d-copy{flex:none;margin-left:20px;font:800 20px/1 Inter,system-ui,sans-serif;color:#FFB25E;cursor:pointer;padding:12px 18px;border-radius:999px;
+  background:#0b0b0c;border:2px solid rgba(246,130,31,.7);transition:background .2s,color .2s;animation:dockFade .7s calc(var(--dock-at,2.4s) + 1s) both}
+.d-copy:hover,.d-copy.on{background:#F6821F;color:#160800}
+.d-sep{flex:none;width:2px;height:84px;background:rgba(255,255,255,.7);margin:0 28px}
+.d-rem{flex:none;display:flex;align-items:center;gap:22px;margin-right:44px;
+  animation:dockFade .7s calc(var(--dock-at,2.4s) + .6s) cubic-bezier(.2,.8,.2,1) both}
+.d-rem svg{flex:none;width:84px;height:54px;fill:#F6821F;filter:drop-shadow(0 0 10px rgba(246,130,31,.5));
+  animation:dockGlow 3s calc(var(--dock-at,2.4s) + 1.2s) ease-in-out infinite}
+.d-rem p{margin:0;font-size:29px;line-height:36px;font-weight:500;letter-spacing:-.025em;white-space:nowrap}
+.d-rem p b{font-weight:800}
+@keyframes dockIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes dockFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes dockReveal{to{clip-path:inset(0 0 0 0)}}
+@keyframes dockCaret{50%{opacity:0}}
+@keyframes dockGlow{50%{filter:drop-shadow(0 0 22px rgba(246,130,31,.9))}}
+@media (prefers-reduced-motion:reduce){
+  .dock,.d-prompt,.d-rem,.d-rem svg,.d-term .cur,.d-copy{animation:none!important;clip-path:none!important}
+}
+</style>
 <style>
-/* LAYOUT: a road map. One orange road with 4 stations + a finish flag; each station drops a card of lessons you can tap to jump */
-.road{position:absolute;left:110px;top:352px;width:1700px;height:10px;border-radius:5px;background:var(--or);box-shadow:0 0 18px var(--or-glow);transform-origin:left;animation:growX 1.3s 1s cubic-bezier(.6,0,.3,1) both}
-.runner{position:absolute;left:100px;top:345px;width:24px;height:24px;border-radius:50%;background:#fff6ec;box-shadow:0 0 18px 8px var(--or-glow);opacity:0;animation:run 7s 2.6s linear infinite}
-@keyframes run{0%{transform:none;opacity:0}4%{opacity:1}90%{opacity:1;transform:translateX(1700px)}100%{opacity:0;transform:translateX(1700px)}}
-.stn{position:absolute;top:322px;width:70px;height:70px;margin-left:-35px;border-radius:50%;display:grid;place-items:center;background:#0b0b0c;border:4px solid var(--or);
-  font:900 32px Inter,sans-serif;color:var(--or);box-shadow:0 0 18px var(--or-glow);animation:pop .6s var(--pop) both}
-.s1{left:240px;animation-delay:1.4s}.s2{left:680px;animation-delay:1.6s}.s3{left:1120px;animation-delay:1.8s}.s4{left:1560px;animation-delay:2s}
-.flag{position:absolute;left:1790px;top:280px;animation:pop .6s 2.2s var(--pop) both}
-.flag svg{width:60px;height:80px;stroke:#fff;fill:none;stroke-width:3;stroke-linecap:round}
-.flag svg .f{fill:var(--or);stroke:none}
+/* LAYOUT: a request flow across the top, the cloud drops into it; 3 'stays / moves / new' cards below */
+.flow{position:absolute;left:74px;top:324px;width:1776px;height:250px}
+.node{position:absolute;top:40px;width:220px;text-align:center;animation:fadeUp .7s var(--ease) both}
+.node .ibox{margin:0 auto;width:110px;height:110px;border-radius:28px}
+.node .ibox svg{width:58px;height:58px}
+.node b{display:block;margin-top:16px;font-size:28px;font-weight:800;letter-spacing:-.02em}
+.node small{display:block;margin-top:4px;font-size:21px;font-weight:600;color:var(--soft)}
+.n1{left:0;animation-delay:1.1s}.n2{left:330px;animation-delay:1.2s}.n4{left:1220px;animation-delay:1.3s}.n5{left:1556px;animation-delay:1.4s}
+.wire{position:absolute;top:95px;height:4px;border-radius:2px;background:rgba(255,255,255,.5);transform-origin:left;animation:growX .6s var(--ease) both}
+.w1{left:200px;width:150px;animation-delay:1.5s}.w2{left:530px;width:300px;animation-delay:1.6s}.w3{left:1080px;width:160px;animation-delay:1.6s}.w4{left:1420px;width:156px;animation-delay:1.7s}
+.cfnode{position:absolute;left:800px;top:0;width:300px;text-align:center;animation:drop 1s 2s var(--pop) both}
+.cfnode svg{width:300px;height:190px;fill:var(--or);filter:drop-shadow(0 0 30px rgba(246,130,31,.7))}
+.cfnode b{display:block;margin-top:-6px;font-size:30px;font-weight:900;color:var(--or-soft)}
+@keyframes drop{from{opacity:0;transform:translateY(-120px) scale(.8)}to{opacity:1;transform:none}}
+.stay{position:absolute;left:1210px;top:-16px;animation:fadeIn .6s 2.6s both}
+.r2{position:absolute;left:1226px;top:246px;font-size:21px;font-weight:800;color:var(--or-soft);display:flex;align-items:center;gap:10px;animation:fadeUp .6s 2.8s var(--ease) both}
+.r2::before{content:"";width:22px;height:18px;border:3px solid var(--or);border-top:0;border-radius:0 0 4px 4px}
 
-.card{position:absolute;top:420px;width:410px;min-height:450px;padding:24px 22px 20px;animation:cardIn .8s var(--ease) both}
-.card::before{content:"";position:absolute;left:50%;top:-30px;width:3px;height:30px;margin-left:-1.5px;background:linear-gradient(var(--or),rgba(246,130,31,.2))}
-.c1{left:35px;animation-delay:1.5s}.c2{left:475px;animation-delay:1.7s}.c3{left:915px;animation-delay:1.9s}.c4{left:1355px;animation-delay:2.1s}
-.card small{font-size:17px;font-weight:900;letter-spacing:.12em;color:var(--or-soft)}
-.card h2{margin:4px 0 6px;font-size:36px;line-height:42px;font-weight:900;letter-spacing:-.025em}
-.card p{margin:0 0 14px;font-size:21px;line-height:28px;font-weight:500;color:var(--soft)}
-.l{display:flex;align-items:center;gap:12px;width:100%;margin-top:8px;padding:11px 12px;border-radius:14px;background:rgba(255,255,255,.04);border:2px solid transparent;
-  color:#fff;font:700 22px/1.2 Inter,sans-serif;letter-spacing:-.015em;text-align:left;cursor:pointer;transition:background .2s,border-color .2s,transform .2s var(--ease)}
-.l:hover{background:var(--or-dim);border-color:var(--or);transform:translateX(5px)}
-.l .no{flex:none;min-width:52px;padding:4px 6px;border-radius:8px;text-align:center;font:900 16px 'JetBrains Mono',monospace;background:#1b1c20;border:1.5px solid rgba(255,255,255,.4)}
-.l.sub{padding-left:24px;font-size:20px;font-weight:600;color:var(--body);background:none}
-.l.sub .no{min-width:46px;font-size:14px;background:none;color:var(--soft)}
-.l .go{margin-left:auto;font-size:18px;color:var(--or-soft);opacity:0;transition:opacity .2s}
-.l:hover .go{opacity:1}
-
-.start{position:absolute;left:74px;top:946px;display:flex;align-items:center;gap:18px;animation:fadeUp .8s 2.4s var(--ease) both}
-.start .l{width:auto;margin:0;padding:14px 20px;font-size:23px}
-.start .l.fin{background:var(--or-dim);border-color:var(--or);box-shadow:0 0 18px var(--or-glow)}
-.start .arrow{font-size:28px;color:var(--soft)}
-.start .tap-hint{margin-left:30px}
+.roles{position:absolute;left:74px;top:604px;width:1776px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.role{height:270px;padding:26px 30px;display:flex;flex-direction:column;justify-content:center;animation:cardIn .8s var(--ease) both}
+.role:nth-child(1){animation-delay:1.8s}.role:nth-child(2){animation-delay:1.95s}.role:nth-child(3){animation-delay:2.1s}
+.role small{font-size:18px;font-weight:900;letter-spacing:.12em;color:var(--soft)}
+.role.o small{color:var(--or-soft)}
+.role h2{margin:10px 0 14px;font-size:36px;line-height:40px;font-weight:900;letter-spacing:-.025em}
+.role .tags{display:flex;flex-wrap:wrap;gap:10px}
+.role .tags span{padding:8px 14px;border-radius:10px;font-size:21px;font-weight:700;background:#0b0b0c;border:2px solid rgba(255,255,255,.35)}
+.role.o .tags span{border-color:var(--or);color:var(--or-soft)}
 </style>
 </head>
 <body>
 <div class="stage" id="stage">
   <div class="label"><span>Cloudflare Gatekeeper for Vibe Coders · <b class="part">Start here</b></span></div>
-  <h1 class="title"><span>Class <em>agenda</em></span></h1>
+  <div class="pro"><button>PRO</button><div class="note" data-tap><small>PRO NOTE</small>
+    <p>We use Cloudflare as a <b>reverse proxy, DNS and storage</b>, not as a hosting platform. Pages and Workers are out of scope for this class.</p></div></div>
+  <h1 class="title"><span>Cloudflare stands <em>in front</em>, not instead</span></h1>
   <div class="bar"></div>
-  <p class="hook">Four stops on the road from <b>sitiscakes.com</b> to your server. Tap any lesson to jump to it.</p>
+  <p class="hook">Your app stays on your server. Cloudflare guards <b>the road to it.</b></p>
 
-  <i class="road"></i><i class="runner"></i>
-  <span class="stn s1">1</span><span class="stn s2">2</span><span class="stn s3">3</span><span class="stn s4">4</span>
-  <div class="flag"><svg viewBox="0 0 60 80"><path d="M10 76V6"/><path class="f" d="M12 8h40l-10 14 10 14H12z"/></svg></div>
+  <div class="flow">
+    <div class="node n1"><div class="ibox"><svg viewBox="0 0 48 48" style="stroke:none;fill:none;color:#fff"><use href="#user"/></svg></div><b>Visitor</b><small>types the address</small></div>
+    <div class="node n2"><div class="ibox"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></div><b>Domain</b><small>sitiscakes.com</small></div>
+    <div class="cfnode"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><b>Cloudflare</b></div>
+    <div class="node n4"><div class="ibox o"><svg viewBox="0 0 48 48" style="stroke:none;color:var(--or)"><use href="#server"/></svg></div><b>Your server</b><small>VPS + EasyPanel</small></div>
+    <div class="node n5"><div class="ibox"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><b>Database</b><small>stays with your app</small></div>
+    <i class="wire w1"></i><i class="wire w2"></i><i class="wire w3"></i><i class="wire w4"></i>
+    <span class="chip o stay">Your app stays here</span>
+    <div class="r2">R2 cloud storage for files docks here</div>
+  </div>
 
-  <div class="card glass c1"><small>PART ONE</small><h2>Domain &amp; DNS</h2>
-    <button class="l" data-go="03"><span class="no">03</span>Rent it, lock it<span class="go">↗</span></button>
-    <button class="l" data-go="04"><span class="no">04</span>Nameservers<span class="go">↗</span></button>
-    <button class="l sub" data-go="04a"><span class="no">04A</span>Demo: move it over<span class="go">↗</span></button></div>
+  <div class="roles">
+    <div class="role glass"><small>STAYS ON YOUR SERVER</small><h2>Your app</h2><div class="tags"><span>code</span><span>database</span><span>EasyPanel</span><span>.env secrets</span></div></div>
+    <div class="role glass o"><small>MOVES TO CLOUDFLARE</small><h2>The road to it</h2><div class="tags"><span>DNS</span><span>SSL / https</span><span>cache</span><span>security rules</span></div></div>
+    <div class="role glass o"><small>NEW, ALSO ON CLOUDFLARE</small><h2>A place for files</h2><div class="tags"><span>R2 cloud storage</span><span>uploads</span><span>backups</span></div></div>
+  </div>
 
-  <div class="card glass c2"><small>PART TWO</small><h2>Proxy &amp; SSL</h2>
-    <button class="l" data-go="05"><span class="no">05</span>The orange cloud<span class="go">↗</span></button>
-    <button class="l sub" data-go="05a"><span class="no">05A</span>SSL modes<span class="go">↗</span></button>
-    <button class="l sub" data-go="05b"><span class="no">05B</span>Cache &amp; purge<span class="go">↗</span></button></div>
-
-  <div class="card glass c3"><small>PART THREE</small><h2>Security</h2>
-    <button class="l" data-go="06"><span class="no">06</span>Free security guard<span class="go">↗</span></button>
-    <button class="l sub" data-go="06a"><span class="no">06A</span>WAF &amp; rate limiting<span class="go">↗</span></button>
-    <button class="l sub" data-go="06b"><span class="no">06B</span>Turnstile on forms<span class="go">↗</span></button>
-    <button class="l sub" data-go="06c"><span class="no">06C</span>Lock the back door<span class="go">↗</span></button>
-    <button class="l sub" data-go="06d"><span class="no">06D</span>Secure your account<span class="go">↗</span></button></div>
-
-  <div class="card glass c4"><small>PART FOUR</small><h2>R2 Cloud Storage</h2>
-    <button class="l" data-go="07"><span class="no">07</span>R2: no exit toll<span class="go">↗</span></button>
-    <button class="l sub" data-go="07a"><span class="no">07A</span>Public or private files<span class="go">↗</span></button>
-    <button class="l sub" data-go="07b"><span class="no">07B</span>Backups every night<span class="go">↗</span></button></div>
-
-  <div class="start">
-    <button class="l" data-go="02a"><span class="no">02A</span>First: Cloudflare stands in front<span class="go">↗</span></button>
-    <span class="arrow">→ … →</span>
-    <button class="l" data-go="08"><span class="no">08</span>The real setup<span class="go">↗</span></button>
-    <button class="l fin" data-go="09"><span class="no">09</span>Your Cloudflare checklist<span class="go">↗</span></button>
+  <div class="dock" style="top:912px">
+    <div class="d-term"><svg viewBox="0 0 60 40"><path d="M6 6l16 14L6 34"/><path class="cur" d="M30 34h24"/></svg></div>
+    <p class="d-prompt"><b>AI Prompt:</b> <q id="pr">My app runs on a VPS with EasyPanel. Explain what Cloudflare will do in front of it, and what stays on my server.</q></p>
+    <button class="d-copy" data-copy="#pr">Copy</button>
+    <div class="d-sep"></div>
+    <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b><br>The app stays. The gate moves in.</p></div>
   </div>
 </div>
 <script data-src="assets/cf.js">

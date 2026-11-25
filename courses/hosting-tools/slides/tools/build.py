@@ -37,6 +37,9 @@ def icon(name, cls=''):
     return '<svg class="%s" viewBox="0 0 24 24">%s</svg>' % (cls, ICONS[name])
 
 NAME2KEY = {t['name']: t['key'] for t in TOOLS}
+# slides are numbered straight through, cover = 01 (like the Super Stack deck); ids like '01a' are only internal
+ORDER = ['00', '00a', '00b', '00c'] + [t['no'] + x for t in TOOLS for x in ('', 'a', 'b', 'c', 'd')] + ['08', '08a']
+SEQ = {k: '%02d' % i for i, k in enumerate(ORDER)}  # cover = 00 (no number shown), road map = 01
 # soft accent of each tool (same as html[data-tool] in assets/hosting.css)
 TOOL_SOFT = {'netlify': '#8FF3F1', 'vercel': '#D4D4D4', 'cloudflare': '#FBAD41', 'cpanel': '#FFA27A',
              'easypanel': '#5FD4EA', 'coolify': '#C4A6FF', 'dokploy': '#D4D4D4'}
@@ -92,17 +95,19 @@ def page(no, title, body, fam=None, hook='', css='', extra='', tool=None):
 </div>
 %(extra)s<script src="assets/base.js"></script>
 <script src="assets/slide-no.js"></script>
+<script src="assets/fit.js"></script>
 </body>
 </html>
-''' % dict(no=no, fam=fam_attr, plain=html.escape(html.unescape(re.sub('<[^>]+>', '', title))), css=css, course=COURSE,
+''' % dict(no=SEQ[no], fam=fam_attr, plain=html.escape(html.unescape(re.sub('<[^>]+>', '', title))), css=css, course=COURSE,
            chip=chip, title=title, hook=hook_html, body=body, extra=extra)
 
 def write(no, doc):
-    fn = os.path.join(ROOT, 'hosting-slide-%s.html' % no)
+    fn = os.path.join(ROOT, 'hosting-slide-%s.html' % SEQ[no])
     open(fn, 'w', encoding='utf-8', newline='\n').write(doc)
     return os.path.basename(fn)
 
 def nav(t, on):
+    return ''  # no bottom navigation strip
     labels = [(t['no'], 'What is it'), (t['no'] + 'A', 'Pros & cons'), (t['no'] + 'B', 'What runs + scale'), (t['no'] + 'C', 'Cost + resources'), (t['no'] + 'D', 'Who is it for')]
     return '<div class="next">' + ''.join('<span class="%s">%s · %s</span>' % ('on' if i == on else '', n, l) for i, (n, l) in enumerate(labels)) + '</div>'
 
@@ -119,10 +124,10 @@ def s_what(t):
     pts = ''.join('<li>%s</li>' % md(p) for p in t['points'])
     fam_name, fam_icon = FAMILIES[t['fam']]
     body = '''  %s
-  <div class="card glass in-card" style="left:74px;top:520px;width:1080px;height:430px;animation-delay:2s">
+  <div class="card glass in-card" data-fit="1.4" style="left:74px;top:500px;width:1080px;height:530px;animation-delay:2s">
     <p class="kick">What it is</p><ul class="big">%s</ul>
   </div>
-  <div class="card glass a in-card" style="left:1190px;top:520px;width:656px;height:430px;animation-delay:2.2s">
+  <div class="card glass a in-card" data-fit="1.4" style="left:1190px;top:500px;width:656px;height:530px;animation-delay:2.2s">
     <div class="ana">%s<p>%s</p></div>
     <p class="kick" style="margin-top:34px">Best for</p>
     <p class="best">%s</p>
@@ -137,7 +142,7 @@ def s_what(t):
 def s_proscons(t):
     def col(items, x, kind, title, ic, d):
         lis = ''.join('<li style="animation-delay:%.2fs">%s</li>' % (d + .3 + i * .18, md(p)) for i, p in enumerate(items))
-        return ('<div class="card glass %s in-card pc" style="left:%dpx;top:300px;width:870px;height:650px;animation-delay:%.1fs">'
+        return ('<div class="card glass %s in-card pc" data-fit="1.25" style="left:%dpx;top:290px;width:870px;height:740px;animation-delay:%.1fs">'
                 '<div class="pch"><span class="dot %s">%s</span>%s</div><ul>%s</ul></div>') % (kind, x, d, kind, icon(ic), title, lis)
     body = col(t['pros'], 74, 'g', 'Pros', 'plus', 1.0) + col(t['cons'], 976, 'r', 'Cons', 'minus', 1.3) + nav(t, 1)
     css = ('.pc li{font-size:33px;line-height:43px;margin-bottom:34px;animation:fadeUp .6s var(--ease) both}'
@@ -152,8 +157,8 @@ def s_runs(t):
     rows = [[md(n), pill(st), md(note)] for n, st, note in t['fw']]
     verdict, bullets, good, warn = t['scale']
     lis = ''.join('<li>%s</li>' % md(b) for b in bullets)
-    body = '''  <div class="abs in" style="left:54px;top:290px;width:1120px;animation-delay:.9s">%s</div>
-  <div class="card glass a in-card" style="left:1210px;top:290px;width:636px;height:670px;animation-delay:1.6s">
+    body = '''  <div class="abs in" data-fit="1.25" style="left:54px;top:290px;width:1120px;height:740px;animation-delay:.9s">%s</div>
+  <div class="card glass a in-card" data-fit="1.3" style="left:1210px;top:290px;width:636px;height:740px;animation-delay:1.6s">
     <p class="kick">Long-term scale</p>
     <p class="vd">%s</p>
     <ul class="sc">%s</ul>
@@ -172,8 +177,8 @@ def s_runs(t):
 def s_cost(t):
     rows = [[('<b>%s</b>' % md(c)) if i == 1 else md(c) for i, c in enumerate(r)] for r in t['cost']]
     bill = ''.join('<li>%s</li>' % md(b) for b in t['bill'])
-    body = '''  <div class="abs in" style="left:54px;top:290px;width:1060px;animation-delay:.9s">%s<p class="foot">%s</p><p class="foot pn">%s</p></div>
-  <div class="card glass a in-card" style="left:1150px;top:290px;width:696px;height:560px;animation-delay:1.6s">
+    body = '''  <div class="abs in" data-fit="1.25" style="left:54px;top:290px;width:1060px;height:580px;animation-delay:.9s">%s<p class="foot">%s</p><p class="foot pn">%s</p></div>
+  <div class="card glass a in-card" data-fit="1.25" style="left:1150px;top:290px;width:696px;height:580px;animation-delay:1.6s">
     <p class="kick">What makes the bill go up</p>
     <ul class="bl">%s</ul>
     <div class="tip"><b>Tip</b>%s</div>
@@ -185,10 +190,10 @@ def s_cost(t):
            'border:1.5px dashed var(--acc);font-size:25px;line-height:32px;font-weight:600}'
            '.tip b{display:inline-block;margin-right:14px;color:var(--acc-soft);text-transform:uppercase;letter-spacing:.08em;font-size:20px}'
            '.pn{font-size:18px;opacity:.75}'
-           '.res{position:absolute;left:74px;top:880px;width:1772px;height:130px;display:flex;align-items:center;gap:32px;padding:0 40px}'
+           '.res{position:absolute;left:74px;top:894px;width:1772px;height:140px;display:flex;align-items:center;gap:32px;padding:0 40px}'
            '.rk{flex:none;display:flex;align-items:center;gap:14px;font-size:22px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc-soft)}'
            '.rk svg{width:38px;height:38px;stroke:var(--acc-soft);fill:none;stroke-width:2;stroke-linecap:round}'
-           '.res p{margin:0;font-size:28px;line-height:36px;font-weight:500;color:var(--body)}.res b{color:#fff;font-weight:800}')
+           '.res p{margin:0;font-size:30px;line-height:39px;font-weight:500;color:var(--body)}.res b{color:#fff;font-weight:800}')
     if len(t['cost']) >= 5:
         css += '.tbl td{padding-top:13px;padding-bottom:13px}'
     return write(t['no'] + 'c', page(t['no'] + 'c', '%s: <em>what does it cost?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css, tool=t['key']))
@@ -200,14 +205,14 @@ def s_fit(t):
     rows = []
     for i, (k, label) in enumerate(PERSONAS):
         st, note = f['who'][k]
-        rows.append('<div class="pr glass in-card" style="top:%dpx;animation-delay:%.2fs"><div class="ph"><h3>%s</h3>%s</div><p>%s</p></div>'
-                    % (290 + i * 168, 1 + i * .18, label, pill(st, FIT_WORD[st]), md(note)))
+        rows.append('<div class="pr glass in-card" data-fit="1.2" style="top:%dpx;animation-delay:%.2fs"><div class="ph"><h3>%s</h3>%s</div><p>%s</p></div>'
+                    % (290 + i * 186, 1 + i * .18, label, pill(st, FIT_WORD[st]), md(note)))
     def box(top, kick, ic, val, d):
         head, detail = val
-        return ('<div class="card glass a in-card mm" style="left:1190px;top:%dpx;width:656px;height:322px;animation-delay:%.1fs">'
+        return ('<div class="card glass a in-card mm" data-fit="1.3" style="left:1190px;top:%dpx;width:656px;height:358px;animation-delay:%.1fs">'
                 '<p class="kick">%s %s</p><h3>%s</h3><p>%s</p></div>') % (top, d, icon(ic), kick, md(head), md(detail))
-    body = ''.join(rows) + box(290, 'Smallest app you can build', 'minus', f['min'], 1.8) + box(628, 'Most powerful app', 'plus', f['max'], 2.1) + nav(t, 4)
-    css = ('.pr{position:absolute;left:74px;width:1080px;height:150px;padding:22px 34px}'
+    body = ''.join(rows) + box(290, 'Smallest app you can build', 'minus', f['min'], 1.8) + box(670, 'Most powerful app', 'plus', f['max'], 2.1) + nav(t, 4)
+    css = ('.pr{position:absolute;left:74px;width:1080px;height:168px;padding:22px 34px}'
            '.ph{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}'
            '.ph h3{margin:0;font-size:34px;font-weight:800;letter-spacing:-.025em}'
            '.pr p{margin:0;font-size:27px;line-height:35px;font-weight:500;color:var(--body)}.pr p b{color:#fff}'
@@ -234,13 +239,30 @@ def s_families():
     <div class="fh">%s<div><small>%s</small><h3>%s</h3></div></div>
     <p>%s</p><div class="tl">%s</div>
     <div class="mg">You manage: <b>%s</b></div></div>''' % (x, c, g, 1.2 + i * .25, icon(FAMILIES[fam][1]), FAMILIES[fam][0], ana, desc, tl, manage))
-    css = ('.fc{position:absolute;top:340px;width:564px;height:620px;padding:40px;border-color:var(--c);box-shadow:0 0 26px var(--g),inset 0 0 30px rgba(255,255,255,.04)}'
-           '.fh{display:flex;gap:24px;align-items:center;margin-bottom:28px}.fh svg{flex:none;width:84px;height:84px;stroke:var(--c);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 10px var(--g))}'
+    # big "pick ONE, not all" notice under the three families
+    dots = ''.join('<img src="assets/logos/%s.svg" alt=""%s>' % (t['key'], ' class="on"' if i == 0 else '') for i, t in enumerate(TOOLS))
+    cards.append('''<div class="one" style="animation-delay:2s">
+    <div class="one-n">1</div>
+    <div class="one-t"><h3>You only need <em>ONE</em>. Not all seven.</h3>
+    <p>Pick <b>one</b> hosting tool for your app. We look at all 7 so you can choose the one that fits.</p></div>
+    <div class="one-d">%s</div></div>''' % dots)
+    css = ('.one{position:absolute;left:74px;top:812px;width:1772px;height:190px;display:flex;align-items:center;gap:36px;padding:0 44px;border-radius:28px;'
+           'background:linear-gradient(100deg,rgba(255,210,60,.16),rgba(255,210,60,.04) 60%,rgba(0,0,0,.2));border:3px solid #FFD23C;'
+           'box-shadow:0 0 34px rgba(255,210,60,.45),inset 0 0 40px rgba(255,210,60,.08);animation:fadeUp .8s var(--ease) both}'
+           '.one-n{flex:none;display:grid;place-items:center;width:118px;height:118px;border-radius:50%;background:#FFD23C;color:#111;font:900 76px Inter,sans-serif;'
+           'box-shadow:0 0 30px rgba(255,210,60,.7);animation:pulse1 2.4s 2.8s ease-in-out infinite}'
+           '@keyframes pulse1{50%{transform:scale(1.08);box-shadow:0 0 50px rgba(255,210,60,.95)}}'
+           '.one-t h3{margin:0 0 8px;font-size:52px;line-height:60px;font-weight:900;letter-spacing:-.035em;white-space:nowrap}.one-t em{font-style:normal;color:#FFD23C}'
+           '.one-t p{margin:0;font-size:27px;line-height:36px;font-weight:500;color:var(--body)}.one-t p b{color:#FFD23C}'
+           '.one-d{flex:none;margin-left:auto;display:flex;gap:10px}.one-d img{width:40px;height:40px;object-fit:contain;opacity:.22;filter:grayscale(1)}'
+           '.one-d img.on{opacity:1;filter:drop-shadow(0 0 10px rgba(255,210,60,.9))}'
+           '.fc{position:absolute;top:310px;width:564px;height:476px;padding:34px 40px;border-color:var(--c);box-shadow:0 0 26px var(--g),inset 0 0 30px rgba(255,255,255,.04)}'
+           '.fh{display:flex;gap:24px;align-items:center;margin-bottom:20px}.fh svg{flex:none;width:72px;height:72px;stroke:var(--c);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 10px var(--g))}'
            '.fh small{display:block;font-size:20px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}'
            '.fh h3{margin:4px 0 0;font-size:38px;line-height:44px;font-weight:800;letter-spacing:-.025em}'
-           '.fc p{margin:0 0 30px;font-size:29px;line-height:38px;font-weight:500;color:var(--body)}'
+           '.fc p{margin:0 0 22px;font-size:27px;line-height:36px;font-weight:500;color:var(--body)}'
            '.tl{display:flex;flex-wrap:wrap;gap:14px}.tl span{display:inline-flex;align-items:center;gap:12px;padding:12px 24px;border-radius:999px;border:2px solid var(--c);font-size:28px;font-weight:800}.tl .lg{width:32px;height:32px}'
-           '.mg{position:absolute;left:40px;bottom:36px;font-size:26px;font-weight:600;color:var(--soft)}.mg b{color:#fff}'
+           '.mg{position:absolute;left:40px;bottom:28px;font-size:26px;font-weight:600;color:var(--soft)}.mg b{color:#fff}'
            '.hook{font-size:40px}')
     return write('00b', page('00b', 'Where should my app <em>live?</em>', '\n'.join(cards),
                             hook='Seven hosting tools, <b>three families</b>, one question.', css=css))
@@ -297,7 +319,13 @@ def s_title():
            '.tile img{width:92px;height:92px;object-fit:contain;filter:drop-shadow(0 0 14px rgba(255,255,255,.15))}'
            '.tile span{font-size:24px;font-weight:800;letter-spacing:-.01em;color:var(--t)}'
            '@keyframes float{50%{transform:translateY(-10px)}}')
+    if os.path.exists(os.path.join(ROOT, 'assets', 'cover.png')):  # ready-made cover image wins
+        body = '  <img class="cover" src="assets/cover.png" alt="%s">' % COURSE
+        css = '.label,.title,.bar{display:none}.cover{position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover;animation:fadeIn .8s both}'
     return write('00', page('00', COURSE, body, css=css))
+
+SHORT = {'netlify': 'Frontends, drag &amp; drop', 'vercel': 'Home of Next.js', 'cloudflare': 'Hosting + CDN + storage',
+         'cpanel': 'PHP, WordPress, email', 'easypanel': 'Pretty panel on your VPS', 'coolify': 'Open-source Vercel', 'dokploy': 'Lighter Coolify'}
 
 ROUTE = [
   ('START HERE', 'The map', 'Before the trip: how the tools are grouped and how we judge them.', None,
@@ -319,10 +347,13 @@ def s_route():
         c, g = FAM_COL[fam] if fam else ('#FFFFFF', 'rgba(255,255,255,.35)')
         stations.append('<span class="stn" style="left:%dpx;--c:%s;--g:%s;animation-delay:%.1fs">%s</span>' % (x + 170, c, g, 1.4 + i * .2, i if fam else ('&#9873;' if i else '&#9654;')))
         if fam:
-            btns = ''.join('<button class="l" data-go="%s"><img src="assets/logos/%s.svg" alt="">%s<span class="no">%s</span></button>'
-                           % (t['no'], t['key'], t['name'], '%s&ndash;%sD' % (t['no'], t['no'])) for t in by_fam[fam])
+            btns = ''.join('<button class="l t" data-go="%s"><img src="assets/logos/%s.svg" alt=""><span class="nm">%s<small>%s</small></span><span class="no">%s</span></button>'
+                           % (SEQ[t['no']], t['key'], t['name'], SHORT[t['key']], '%s&ndash;%s' % (SEQ[t['no']], SEQ[t['no'] + 'd'])) for t in by_fam[fam])
+            grp = [x for x in GROUPS if x[0] == fam][0]
+            btns += '<div class="mgf"><span class="an">%s%s</span>You manage: <b>%s</b></div>' % (icon('home'), grp[1].replace(' + contractor', ''), grp[4])
         else:
-            btns = ''.join('<button class="l" data-go="%s"><span class="no">%s</span>%s</button>' % (n, n.upper(), md(l)) for n, l in links)
+            btns = ''.join('<button class="l" data-go="%s"><span class="no">%s</span>%s</button>' % (SEQ[n], SEQ[n], md(l)) for n, l in links)
+            btns += '<div class="mgf">%s</div>' % ('5 slides per tool: what, pros &amp; cons, runs, cost, who' if i == 0 else 'Your pick: <b>one</b> tool, not all seven')
         cards.append('<div class="rc glass" style="left:%dpx;--c:%s;--g:%s;animation-delay:%.1fs"><small>%s</small><h2>%s</h2><p>%s</p>%s</div>'
                      % (x, c, g, 1.5 + i * .2, kick, name, desc, btns))
     body = '  <i class="road"></i><i class="runner"></i>\n  %s\n  %s' % (''.join(stations), '\n  '.join(cards))
@@ -333,7 +364,7 @@ def s_route():
            '@keyframes run{0%{transform:none;opacity:0}4%{opacity:1}90%{opacity:1;transform:translateX(1700px)}100%{opacity:0;transform:translateX(1700px)}}'
            '.stn{position:absolute;top:322px;width:70px;height:70px;margin-left:-35px;border-radius:50%;display:grid;place-items:center;background:#0b0b0c;border:4px solid var(--c);'
            'font:900 30px Inter,sans-serif;color:var(--c);box-shadow:0 0 18px var(--g);animation:pop .6s var(--pop) both}'
-           '.rc{position:absolute;top:420px;width:340px;height:624px;padding:30px 22px 22px;border-color:var(--c);box-shadow:0 0 22px var(--g),inset 0 0 30px rgba(255,255,255,.04);animation:cardIn .8s var(--ease) both}'
+           '.rc{position:absolute;top:420px;width:340px;height:624px;padding:30px 22px 22px;display:flex;flex-direction:column;border-color:var(--c);box-shadow:0 0 22px var(--g),inset 0 0 30px rgba(255,255,255,.04);animation:cardIn .8s var(--ease) both}'
            '.rc::before{content:"";position:absolute;left:50%;top:-30px;width:3px;height:30px;margin-left:-1.5px;background:linear-gradient(var(--c),transparent)}'
            '.rc small{font-size:17px;font-weight:900;letter-spacing:.12em;color:var(--c)}'
            '.rc h2{margin:6px 0 12px;font-size:33px;line-height:42px;white-space:nowrap;font-weight:900;letter-spacing:-.025em}'
@@ -344,7 +375,11 @@ def s_route():
            '.l img{flex:none;width:34px;height:34px;object-fit:contain}'
            '.l .no{flex:none;min-width:52px;padding:4px 8px;border-radius:8px;text-align:center;font:800 16px Inter,sans-serif;letter-spacing:.02em;background:#1b1c20;border:1.5px solid rgba(255,255,255,.4)}'
            '.l img ~ .no{margin-left:auto}'
-           '.l img ~ .no{color:var(--soft)}')
+           '.l img ~ .no{color:var(--soft)}'
+           '.rc .l{flex:1 1 auto;max-height:150px}.rc .l.t{padding:10px 14px;margin-top:10px}.nm{display:flex;flex-direction:column;gap:4px;min-width:0}'
+           '.nm small{font:600 17px/1.25 Inter,sans-serif;letter-spacing:0;color:var(--soft);white-space:normal}'
+           '.an{display:flex;align-items:center;gap:10px;margin-bottom:6px;font-size:22px;font-weight:800;color:#fff}.an svg{flex:none;width:28px;height:28px;stroke:var(--c);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}'
+           '.mgf{flex:none;margin-top:auto;padding-top:12px;border-top:1.5px solid rgba(255,255,255,.14);font-size:20px;line-height:27px;font-weight:600;color:var(--soft)}.mgf b{color:var(--c)}')
     return write('00a', page('00a', 'Your hosting <em>road map</em>', body,
                              hook='Seven tools, <b>three families</b>, one road. Tap any stop to jump to it.', css=css, extra=GO_JS))
 
@@ -356,16 +391,16 @@ QUESTIONS = [('What is it?', 'Plain words + the idea'), ('Pros', 'Why people lov
 def s_questions():
     cells = []
     for i, (q, d) in enumerate(QUESTIONS):
-        x = 74 + (i % 3) * 598; y = 300 + (i // 3) * 172
+        x = 74 + (i % 3) * 598; y = 296 + (i // 3) * 200
         cells.append('<div class="q glass in-card" style="left:%dpx;top:%dpx;animation-delay:%.2fs"><span class="n">%d</span><h3>%s</h3><p>%s</p></div>'
                      % (x, y, 1 + i * .12, i + 1, q, d))
-    maps = [('1', 'What is it', '1'), ('1A', 'Pros & cons', '2 + 3'), ('1B', 'What runs + scale', '4 + 5'), ('1C', 'Cost + resources', '6 + 7 + 8'), ('1D', 'Who is it for', '9')]
+    maps = [('1', 'What is it', 'Q1'), ('2', 'Pros & cons', 'Q2&ndash;3'), ('3', 'What runs + scale', 'Q4&ndash;5'), ('4', 'Cost + resources', 'Q6&ndash;8'), ('5', 'Who is it for', 'Q9')]
     strip = ''.join('<span><b>%s</b> %s <i>(%s)</i></span>' % m for m in maps)
-    css = ('.q{position:absolute;width:574px;height:150px;padding:0 30px;display:grid;grid-template-columns:52px 1fr;column-gap:24px;align-content:center}'
+    css = ('.q{position:absolute;width:574px;height:178px;padding:0 30px;display:grid;grid-template-columns:52px 1fr;column-gap:24px;align-content:center}'
            '.q .n{grid-row:span 2;align-self:center;margin:0!important}'
            '.q .n{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;border:2px solid var(--green);color:var(--green-soft);font-size:26px;font-weight:800;margin-bottom:18px}'
-           '.q h3{margin:0 0 6px;font-size:32px;font-weight:800;letter-spacing:-.025em}.q p{margin:0;font-size:25px;color:var(--soft);font-weight:500}'
-           '.map{position:absolute;left:74px;top:842px;width:1772px;display:flex;align-items:center;gap:12px;font-size:22px;white-space:nowrap;font-weight:600;color:var(--body);animation:fadeUp .7s 2.3s var(--ease) both}'
+           '.q h3{margin:0 0 6px;font-size:36px;font-weight:800;letter-spacing:-.025em}.q p{margin:0;font-size:28px;color:var(--soft);font-weight:500}'
+           '.map{position:absolute;left:74px;top:924px;width:1772px;display:flex;align-items:center;gap:12px;font-size:22px;white-space:nowrap;font-weight:600;color:var(--body);animation:fadeUp .7s 2.3s var(--ease) both}'
            '.map > b{font-size:19px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-right:8px}'
            '.map span{padding:12px 16px;border-radius:18px;border:2px solid rgba(255,255,255,.4)}.map span b{color:var(--green-soft);margin-right:6px}.map i{font-style:normal;color:var(--soft);font-size:19px}')
     body = '\n'.join(cells) + '\n  <div class="map"><b>Every tool = 5 slides</b>%s</div>' % strip
@@ -391,18 +426,18 @@ def s_compare():
 
 def s_choose():
     qs = ''.join('<div class="cq glass in-card" style="top:%dpx;animation-delay:%.2fs"><span class="n">%d</span><div><h3>%s</h3><p>%s</p></div></div>'
-                 % (290 + i * 186, 1 + i * .2, i + 1, md(q), with_logos(md(a))) for i, (q, a) in enumerate(CHOOSE))
+                 % (290 + i * 196, 1 + i * .2, i + 1, md(q), with_logos(md(a))) for i, (q, a) in enumerate(CHOOSE))
     steps = ''.join('<li><b>%s</b><span>%s</span></li>' % (md(a), with_logos(md(b))) for a, b in PATH)
     body = '''  %s
-  <div class="card glass g in-card" style="left:1180px;top:290px;width:666px;height:560px;animation-delay:1.8s">
+  <div class="card glass g in-card" data-fit="1.25" style="left:1180px;top:290px;width:666px;height:568px;animation-delay:1.8s">
     <p class="kick" style="color:var(--green-soft)">My path for beginners</p><ol class="path">%s</ol>
   </div>
-  <div class="ask abs" style="left:74px;top:868px;width:1772px;animation:fadeUp .8s 2.4s var(--ease) both">
+  <div class="ask abs" style="left:74px;top:896px;width:1772px;animation:fadeUp .8s 2.4s var(--ease) both">
     <div class="term"><svg viewBox="0 0 60 40"><path d="M6 6l16 14L6 34"/><path class="cur" d="M30 34h24"/></svg></div>
     <div class="q"><small>Ask your AI</small><p id="p1">%s</p></div>
     <button class="btn copy" data-copy="#p1">Copy</button>
   </div>''' % (qs, steps, html.escape(PROMPT))
-    css = ('.cq{position:absolute;left:74px;width:1070px;height:160px;display:flex;align-items:center;gap:28px;padding:0 36px}'
+    css = ('.cq{position:absolute;left:74px;width:1070px;height:176px;display:flex;align-items:center;gap:28px;padding:0 36px}'
            '.cq .n{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;border:3px solid #fff;font-size:30px;font-weight:800}'
            '.cq h3{margin:0 0 6px;font-size:34px;font-weight:800;letter-spacing:-.025em}.cq p{margin:0;font-size:26px;line-height:33px;color:var(--body);font-weight:500}'
            '.path{margin:0;padding:0;list-style:none;counter-reset:p}.path li{counter-increment:p;position:relative;padding:0 0 16px 70px;margin-bottom:0}'
@@ -412,6 +447,8 @@ def s_choose():
     return write('08a', page('08a', 'Which one should I <em>choose?</em>', body, css=css))
 
 if __name__ == '__main__':
+    for old in os.listdir(ROOT):  # generated files: clear them so renumbered ones don't linger
+        if re.match(r'hosting-slide-.+\.html$', old): os.remove(os.path.join(ROOT, old))
     made = [s_title(), s_route(), s_families(), s_questions()]
     for t in TOOLS:
         made += [s_what(t), s_proscons(t), s_runs(t), s_cost(t), s_fit(t)]

@@ -27,9 +27,10 @@ body:hover .count{opacity:1}
 
 <script>
 // Order of the deck. Add new slides here.
-const SLIDES = ['hosting-slide-00.html','hosting-slide-00a.html','hosting-slide-00b.html','hosting-slide-00c.html','hosting-slide-01.html','hosting-slide-01a.html','hosting-slide-01b.html','hosting-slide-01c.html','hosting-slide-01d.html','hosting-slide-02.html','hosting-slide-02a.html','hosting-slide-02b.html','hosting-slide-02c.html','hosting-slide-02d.html','hosting-slide-03.html','hosting-slide-03a.html','hosting-slide-03b.html','hosting-slide-03c.html','hosting-slide-03d.html','hosting-slide-04.html','hosting-slide-04a.html','hosting-slide-04b.html','hosting-slide-04c.html','hosting-slide-04d.html','hosting-slide-05.html','hosting-slide-05a.html','hosting-slide-05b.html','hosting-slide-05c.html','hosting-slide-05d.html','hosting-slide-06.html','hosting-slide-06a.html','hosting-slide-06b.html','hosting-slide-06c.html','hosting-slide-06d.html','hosting-slide-07.html','hosting-slide-07a.html','hosting-slide-07b.html','hosting-slide-07c.html','hosting-slide-07d.html','hosting-slide-08.html','hosting-slide-08a.html'];
+const SLIDES = ['hosting-slide-00.html','hosting-slide-01.html','hosting-slide-02.html','hosting-slide-03.html','hosting-slide-04.html','hosting-slide-05.html','hosting-slide-06.html','hosting-slide-07.html','hosting-slide-08.html','hosting-slide-09.html','hosting-slide-10.html','hosting-slide-11.html','hosting-slide-12.html','hosting-slide-13.html','hosting-slide-14.html','hosting-slide-15.html','hosting-slide-16.html','hosting-slide-17.html','hosting-slide-18.html','hosting-slide-19.html','hosting-slide-20.html','hosting-slide-21.html','hosting-slide-22.html','hosting-slide-23.html','hosting-slide-24.html','hosting-slide-25.html','hosting-slide-26.html','hosting-slide-27.html','hosting-slide-28.html','hosting-slide-29.html','hosting-slide-30.html','hosting-slide-31.html','hosting-slide-32.html','hosting-slide-33.html','hosting-slide-34.html','hosting-slide-35.html','hosting-slide-36.html','hosting-slide-37.html','hosting-slide-38.html','hosting-slide-39.html','hosting-slide-40.html'];
 
 // the number printed on each slide: 00, 01, 02, 02A ... (taken from the file name)
+const V = Date.now();
 const NUM = SLIDES.map(src=>src.replace(/^hosting-slide-|\.html$/g,'').toUpperCase());
 const frames = SLIDES.map((src,i)=>{
   const f = document.createElement('iframe');
@@ -54,7 +55,7 @@ function go(i){
   });
   // fresh load = the slide's entrance animation plays from the start
   const f = frames[i];
-  f.src = f.dataset.src;
+  f.src = f.dataset.src + '?v=' + V;  // fresh copy each deck load, so a renumbered slide never shows a cached old one
   f.onload = ()=>{ if(frames[cur]===f){ f.classList.add('on'); try{ f.contentWindow.focus(); }catch(_){} } };
   // free the slide we left once it has faded out
   const old = frames[cur];
