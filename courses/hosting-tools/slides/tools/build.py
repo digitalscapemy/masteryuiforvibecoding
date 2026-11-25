@@ -37,6 +37,9 @@ def icon(name, cls=''):
     return '<svg class="%s" viewBox="0 0 24 24">%s</svg>' % (cls, ICONS[name])
 
 NAME2KEY = {t['name']: t['key'] for t in TOOLS}
+# soft accent of each tool (same as html[data-tool] in assets/hosting.css)
+TOOL_SOFT = {'netlify': '#8FF3F1', 'vercel': '#D4D4D4', 'cloudflare': '#FBAD41', 'cpanel': '#FFA27A',
+             'easypanel': '#5FD4EA', 'coolify': '#C4A6FF', 'dokploy': '#D4D4D4'}
 
 def logo(key, cls='lg'):
     """real tool logo, from assets/logos/<key>.svg (inline.py turns it into a data: URL)"""
@@ -59,8 +62,8 @@ def table(head, rows, delay=1.1, step=.12, note_col=None):
         out.append('<tr style="animation-delay:%.2fs">%s</tr>' % (delay + i * step, tds))
     return '<table class="tbl"><thead><tr>%s</tr></thead><tbody>%s</tbody></table>' % (th, ''.join(out))
 
-def page(no, title, body, fam=None, hook='', css='', extra=''):
-    fam_attr = ' data-fam="%s"' % fam if fam else ''
+def page(no, title, body, fam=None, hook='', css='', extra='', tool=None):
+    fam_attr = (' data-fam="%s"' % fam if fam else '') + (' data-tool="%s"' % tool if tool else '')
     chip = ''
     if fam:
         chip = '<div class="fam"><i></i>%s</div>' % FAMILIES[fam][0]
@@ -129,7 +132,7 @@ def s_what(t):
            '.ana{display:flex;gap:22px;align-items:center}.ana svg{flex:none;width:64px;height:64px;stroke:var(--acc-soft);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}'
            '.ana p{margin:0;font-size:32px;line-height:40px;font-weight:700;letter-spacing:-.02em}'
            '.best{margin:0;font-size:30px;line-height:40px;font-weight:500;color:var(--body)}')
-    return write(t['no'], page(t['no'], '%s: <em>what is it?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], t['tagline'], css))
+    return write(t['no'], page(t['no'], '%s: <em>what is it?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], t['tagline'], css, tool=t['key']))
 
 def s_proscons(t):
     def col(items, x, kind, title, ic, d):
@@ -143,7 +146,7 @@ def s_proscons(t):
            '.dot{width:64px;height:64px;border-radius:50%;display:grid;place-items:center}.dot svg{width:34px;height:34px;fill:none;stroke-width:3.4;stroke-linecap:round}'
            '.dot.g{background:rgba(75,240,60,.14);border:3px solid var(--green)}.dot.g svg{stroke:var(--green)}'
            '.dot.r{background:rgba(240,55,60,.14);border:3px solid var(--red)}.dot.r svg{stroke:#ff8a8d}')
-    return write(t['no'] + 'a', page(t['no'] + 'a', '%s: <em>pros &amp; cons</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css))
+    return write(t['no'] + 'a', page(t['no'] + 'a', '%s: <em>pros &amp; cons</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css, tool=t['key']))
 
 def s_runs(t):
     rows = [[md(n), pill(st), md(note)] for n, st, note in t['fw']]
@@ -164,7 +167,7 @@ def s_runs(t):
            '.sc li{font-size:26px;line-height:34px;margin-bottom:18px}.sc{margin-bottom:22px!important}')
     if len(t['fw']) > 6:
         css += '.tbl td{padding-top:13px;padding-bottom:13px}'
-    return write(t['no'] + 'b', page(t['no'] + 'b', '%s: <em>what runs here?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css))
+    return write(t['no'] + 'b', page(t['no'] + 'b', '%s: <em>what runs here?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css, tool=t['key']))
 
 def s_cost(t):
     rows = [[('<b>%s</b>' % md(c)) if i == 1 else md(c) for i, c in enumerate(r)] for r in t['cost']]
@@ -188,7 +191,7 @@ def s_cost(t):
            '.res p{margin:0;font-size:28px;line-height:36px;font-weight:500;color:var(--body)}.res b{color:#fff;font-weight:800}')
     if len(t['cost']) >= 5:
         css += '.tbl td{padding-top:13px;padding-bottom:13px}'
-    return write(t['no'] + 'c', page(t['no'] + 'c', '%s: <em>what does it cost?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css))
+    return write(t['no'] + 'c', page(t['no'] + 'c', '%s: <em>what does it cost?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css, tool=t['key']))
 
 FIT_WORD = {'ok': 'Great fit', 'part': 'Okay', 'no': 'Not for you'}
 
@@ -211,7 +214,7 @@ def s_fit(t):
            '.mm .kick{display:flex;align-items:center;gap:12px}.mm .kick svg{width:28px;height:28px;stroke:var(--acc-soft);fill:none;stroke-width:3;stroke-linecap:round}'
            '.mm h3{margin:0 0 14px;font-size:36px;line-height:42px;font-weight:800;letter-spacing:-.025em}'
            '.mm p:last-child{margin:0;font-size:26px;line-height:34px;font-weight:500;color:var(--body)}.mm b{color:#fff;font-weight:800}')
-    return write(t['no'] + 'd', page(t['no'] + 'd', '%s: <em>who is it for?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css))
+    return write(t['no'] + 'd', page(t['no'] + 'd', '%s: <em>who is it for?</em>' % (logo(t['key'], 'tlogo') + t['name']), body, t['fam'], '', css, tool=t['key']))
 
 # ---------- opening & closing ----------
 GROUPS = [
@@ -270,7 +273,7 @@ def s_compare():
     head = ['']
     for t in TOOLS:
         c = FAM_COL[t['fam']][0]
-        head.append('%s<span style="color:%s">%s</span>' % (logo(t['key'], 'lg hl'), c, t['name']))
+        head.append('%s<span style="color:%s">%s</span>' % (logo(t['key'], 'lg hl'), TOOL_SOFT[t['key']], t['name']))
     th = ''.join('<th>%s</th>' % h for h in head)
     trs = []
     for i, (q, cells) in enumerate(COMPARE):

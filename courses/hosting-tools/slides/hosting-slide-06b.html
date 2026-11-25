@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-slide="06b" data-fam="self">
+<html lang="en" data-slide="06b" data-fam="self" data-tool="coolify">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -103,6 +103,14 @@ svg *{transform-box:fill-box}
 html[data-fam=managed]{--acc:#4FA8FF;--acc-soft:#A6D2FF;--acc-glow:rgba(79,168,255,.5)}
 html[data-fam=panel]{--acc:#FF9F3C;--acc-soft:#FFC98F;--acc-glow:rgba(255,159,60,.5)}
 html[data-fam=self]{--acc:#4BF03C;--acc-soft:#9BF56B;--acc-glow:rgba(75,240,60,.5)}
+/* each tool slide takes the colour of its own logo (overrides the family colour) */
+html[data-tool=netlify]{--acc:#32E6E2;--acc-soft:#8FF3F1;--acc-glow:rgba(50,230,226,.45)}
+html[data-tool=vercel]{--acc:#FFFFFF;--acc-soft:#D4D4D4;--acc-glow:rgba(255,255,255,.35)}
+html[data-tool=cloudflare]{--acc:#F38020;--acc-soft:#FBAD41;--acc-glow:rgba(243,128,32,.5)}
+html[data-tool=cpanel]{--acc:#FF6C2C;--acc-soft:#FFA27A;--acc-glow:rgba(255,108,44,.5)}
+html[data-tool=easypanel]{--acc:#12CD87;--acc-soft:#5FD4EA;--acc-glow:rgba(18,190,170,.5)}
+html[data-tool=coolify]{--acc:#8A4DFF;--acc-soft:#C4A6FF;--acc-glow:rgba(138,77,255,.55)}
+html[data-tool=dokploy]{--acc:#FFFFFF;--acc-soft:#D4D4D4;--acc-glow:rgba(255,255,255,.35)}
 
 .title em{color:var(--acc-soft)}
 .bar{background:var(--acc);box-shadow:0 0 18px var(--acc-glow)}
