@@ -18,7 +18,7 @@ Kelas vibe coding untuk beginner · bahagian "server management tools"
 | `NF` | Kos penggunaan (apa yang buat bil naik) |
 | `NG` | Penggunaan resources (RAM, CPU, kuota) |
 
-**Dalam slide sebenar (v2, 32 slide), subtopik digabung jadi 4 slide setiap tool:** `N` = apa · `NA` = kelebihan + kekurangan · `NB` = framework + scale · `NC` = kos langganan + kos penggunaan + resources. Pembuka `00`–`00A`, penutup `08`–`08A`. Teks slide dalam `slides/tools/data.py`; draf ini kekal sebagai rujukan fakta.
+**Dalam slide sebenar (v3, 39 slide), subtopik digabung jadi 5 slide setiap tool:** `N` = apa · `NA` = kelebihan + kekurangan · `NB` = framework + scale · `NC` = kos langganan + kos penggunaan + resources · `ND` = sesuai untuk siapa (nak free, student, professional, SaaS serius) + web app paling minimum / paling power. Pembuka `00`–`00A`, penutup `08`–`08A`. Teks slide dalam `slides/tools/data.py`; draf ini kekal sebagai rujukan fakta.
 
 **Teks slide dalam English** (ikut kelas Cloudflare). Kotak **Pro note** = ayat tepat untuk developer pro, beginner boleh langkau.
 

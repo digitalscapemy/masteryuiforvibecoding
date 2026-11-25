@@ -7,7 +7,7 @@ import html, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-from data import COURSE, PRICE_NOTE, FAMILIES, TOOLS, COMPARE, CHOOSE, PATH, PROMPT  # noqa: E402
+from data import COURSE, PRICE_NOTE, FAMILIES, TOOLS, COMPARE, CHOOSE, PATH, PROMPT, PERSONAS, FIT  # noqa: E402
 
 ICONS = {
   'branch': '<circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 7.5v9M18 10.5c0 4.5-7 3.5-11 6.5"/>',
@@ -90,7 +90,7 @@ def write(no, doc):
     return os.path.basename(fn)
 
 def nav(t, on):
-    labels = [(t['no'], 'What is it'), (t['no'] + 'A', 'Pros & cons'), (t['no'] + 'B', 'What runs + scale'), (t['no'] + 'C', 'Cost + resources')]
+    labels = [(t['no'], 'What is it'), (t['no'] + 'A', 'Pros & cons'), (t['no'] + 'B', 'What runs + scale'), (t['no'] + 'C', 'Cost + resources'), (t['no'] + 'D', 'Who is it for')]
     return '<div class="next">' + ''.join('<span class="%s">%s · %s</span>' % ('on' if i == on else '', n, l) for i, (n, l) in enumerate(labels)) + '</div>'
 
 # ---------- per-tool slides ----------
@@ -180,6 +180,29 @@ def s_cost(t):
         css += '.tbl td{padding-top:13px;padding-bottom:13px}'
     return write(t['no'] + 'c', page(t['no'] + 'c', '%s: <em>what does it cost?</em>' % t['name'], body, t['fam'], '', css))
 
+FIT_WORD = {'ok': 'Great fit', 'part': 'Okay', 'no': 'Not for you'}
+
+def s_fit(t):
+    f = FIT[t['key']]
+    rows = []
+    for i, (k, label) in enumerate(PERSONAS):
+        st, note = f['who'][k]
+        rows.append('<div class="pr glass in-card" style="top:%dpx;animation-delay:%.2fs"><div class="ph"><h3>%s</h3>%s</div><p>%s</p></div>'
+                    % (290 + i * 168, 1 + i * .18, label, pill(st, FIT_WORD[st]), md(note)))
+    def box(top, kick, ic, val, d):
+        head, detail = val
+        return ('<div class="card glass a in-card mm" style="left:1190px;top:%dpx;width:656px;height:322px;animation-delay:%.1fs">'
+                '<p class="kick">%s %s</p><h3>%s</h3><p>%s</p></div>') % (top, d, icon(ic), kick, md(head), md(detail))
+    body = ''.join(rows) + box(290, 'Smallest app you can build', 'minus', f['min'], 1.8) + box(628, 'Most powerful app', 'plus', f['max'], 2.1) + nav(t, 4)
+    css = ('.pr{position:absolute;left:74px;width:1080px;height:150px;padding:22px 34px}'
+           '.ph{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}'
+           '.ph h3{margin:0;font-size:34px;font-weight:800;letter-spacing:-.025em}'
+           '.pr p{margin:0;font-size:27px;line-height:35px;font-weight:500;color:var(--body)}.pr p b{color:#fff}'
+           '.mm .kick{display:flex;align-items:center;gap:12px}.mm .kick svg{width:28px;height:28px;stroke:var(--acc-soft);fill:none;stroke-width:3;stroke-linecap:round}'
+           '.mm h3{margin:0 0 14px;font-size:36px;line-height:42px;font-weight:800;letter-spacing:-.025em}'
+           '.mm p:last-child{margin:0;font-size:26px;line-height:34px;font-weight:500;color:var(--body)}.mm b{color:#fff;font-weight:800}')
+    return write(t['no'] + 'd', page(t['no'] + 'd', '%s: <em>who is it for?</em>' % t['name'], body, t['fam'], '', css))
+
 # ---------- opening & closing ----------
 GROUPS = [
   ('managed', 'Furnished condo', 'Push code, it goes live. No server. Pay for usage.', ['Netlify', 'Vercel', 'Cloudflare'], 'Nothing'),
@@ -209,26 +232,28 @@ def s_cover():
     return write('00', page('00', 'Where should my app <em>live?</em>', '\n'.join(cards),
                             hook='Seven hosting tools, <b>three families</b>, one question.', css=css))
 
-QUESTIONS = [('What is it?', 'Plain words + who it is for'), ('Pros', 'Why people love it'), ('Cons', 'Where it hurts'),
+QUESTIONS = [('What is it?', 'Plain words + the idea'), ('Pros', 'Why people love it'), ('Cons', 'Where it hurts'),
              ('Long-term scale', 'Still OK when you grow?'), ('PHP & JS support', 'Laravel, WordPress, Next.js…'),
-             ('Subscription cost', 'The monthly plan'), ('Usage cost', 'What makes the bill go up'), ('Resources', 'RAM, CPU, quota')]
+             ('Subscription cost', 'The monthly plan'), ('Usage cost', 'What makes the bill go up'), ('Resources', 'RAM, CPU, quota'),
+             ('Who is it for?', 'Free, student, pro, SaaS')]
 
 def s_questions():
     cells = []
     for i, (q, d) in enumerate(QUESTIONS):
-        x = 74 + (i % 4) * 448; y = 320 + (i // 4) * 250
+        x = 74 + (i % 3) * 598; y = 300 + (i // 3) * 172
         cells.append('<div class="q glass in-card" style="left:%dpx;top:%dpx;animation-delay:%.2fs"><span class="n">%d</span><h3>%s</h3><p>%s</p></div>'
                      % (x, y, 1 + i * .12, i + 1, q, d))
-    maps = [('1', 'What is it', '1'), ('1A', 'Pros & cons', '2 + 3'), ('1B', 'What runs + scale', '4 + 5'), ('1C', 'Cost + resources', '6 + 7 + 8')]
+    maps = [('1', 'What is it', '1'), ('1A', 'Pros & cons', '2 + 3'), ('1B', 'What runs + scale', '4 + 5'), ('1C', 'Cost + resources', '6 + 7 + 8'), ('1D', 'Who is it for', '9')]
     strip = ''.join('<span><b>%s</b> %s <i>(%s)</i></span>' % m for m in maps)
-    css = ('.q{position:absolute;width:420px;height:220px;padding:30px 32px}'
+    css = ('.q{position:absolute;width:574px;height:150px;padding:0 30px;display:grid;grid-template-columns:52px 1fr;column-gap:24px;align-content:center}'
+           '.q .n{grid-row:span 2;align-self:center;margin:0!important}'
            '.q .n{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;border:2px solid var(--green);color:var(--green-soft);font-size:26px;font-weight:800;margin-bottom:18px}'
-           '.q h3{margin:0 0 8px;font-size:34px;font-weight:800;letter-spacing:-.025em}.q p{margin:0;font-size:25px;color:var(--soft);font-weight:500}'
-           '.map{position:absolute;left:74px;top:850px;width:1772px;display:flex;align-items:center;gap:20px;font-size:26px;font-weight:600;color:var(--body);animation:fadeUp .7s 2.3s var(--ease) both}'
-           '.map > b{font-size:22px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-right:8px}'
-           '.map span{padding:16px 24px;border-radius:18px;border:2px solid rgba(255,255,255,.4)}.map span b{color:var(--green-soft);margin-right:6px}.map i{font-style:normal;color:var(--soft);font-size:22px}')
-    body = '\n'.join(cells) + '\n  <div class="map"><b>Every tool = 4 slides</b>%s</div>' % strip
-    return write('00a', page('00a', 'Same <em>8 questions</em>, every tool', body,
+           '.q h3{margin:0 0 6px;font-size:32px;font-weight:800;letter-spacing:-.025em}.q p{margin:0;font-size:25px;color:var(--soft);font-weight:500}'
+           '.map{position:absolute;left:74px;top:842px;width:1772px;display:flex;align-items:center;gap:12px;font-size:22px;white-space:nowrap;font-weight:600;color:var(--body);animation:fadeUp .7s 2.3s var(--ease) both}'
+           '.map > b{font-size:19px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-right:8px}'
+           '.map span{padding:12px 16px;border-radius:18px;border:2px solid rgba(255,255,255,.4)}.map span b{color:var(--green-soft);margin-right:6px}.map i{font-style:normal;color:var(--soft);font-size:19px}')
+    body = '\n'.join(cells) + '\n  <div class="map"><b>Every tool = 5 slides</b>%s</div>' % strip
+    return write('00a', page('00a', 'Same <em>9 questions</em>, every tool', body,
                              hook='So you can compare them side by side.', css=css))
 
 def s_compare():
@@ -273,7 +298,7 @@ def s_choose():
 if __name__ == '__main__':
     made = [s_cover(), s_questions()]
     for t in TOOLS:
-        made += [s_what(t), s_proscons(t), s_runs(t), s_cost(t)]
+        made += [s_what(t), s_proscons(t), s_runs(t), s_cost(t), s_fit(t)]
     made += [s_compare(), s_choose()]
     print('wrote %d slides' % len(made))
     # keep the deck order in sync

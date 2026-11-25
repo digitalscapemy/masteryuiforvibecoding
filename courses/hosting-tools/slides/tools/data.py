@@ -278,6 +278,62 @@ TOOLS = [
 ]
 
 # comparison slide (08): one row per question, one cell per tool in TOOLS order
+
+# Slide ND: who is it for + smallest / biggest app. Personas in this order:
+PERSONAS = [('free', 'Wants it free'), ('student', 'Student'), ('pro', 'Professional / freelancer'), ('saas', 'Serious SaaS builder')]
+# per tool: who = {persona: (status, note)}, min / max = (headline, detail)
+FIT = {
+  'netlify': dict(
+    who={'free': ('ok', 'Free plan, 300 credits. Big traffic can pause the site.'),
+         'student': ('ok', 'Easiest first deploy: drag a folder, live in seconds.'),
+         'pro': ('ok', 'Client landing pages and marketing sites, $9–$20.'),
+         'saas': ('part', 'Frontend only. Backend + database live somewhere else.')},
+    min=('One HTML page', 'Drop a folder with **index.html** in the browser. Live in seconds.'),
+    max=('Big frontend + small serverless backend', 'React / Next.js + Functions (**10 s** limit) + an outside database like Supabase. No 24/7 server.')),
+  'vercel': dict(
+    who={'free': ('part', 'Hobby is free, but **non-commercial only.**'),
+         'student': ('ok', 'Learn Next.js, portfolio, AI side projects on Hobby.'),
+         'pro': ('ok', 'Client Next.js apps on Pro, $20 per user.'),
+         'saas': ('ok', 'Many SaaS start here. Set a spend limit, watch the bill.')},
+    min=('A Next.js starter', '**create-next-app**, push to GitHub, it\'s live.'),
+    max=('Full Next.js SaaS with AI', 'Login, payments, AI chat streaming, Postgres from a partner. Long jobs need an extra service.')),
+  'cloudflare': dict(
+    who={'free': ('ok', 'Most generous free tier. Static is free, 100k requests / day.'),
+         'student': ('part', 'Cheap and powerful, but Workers takes time to learn.'),
+         'pro': ('ok', 'One $5 plan covers sites, APIs and storage for many clients.'),
+         'saas': ('ok', 'Global and cheap at scale, if you build the Workers way.')},
+    min=('A static site', 'Free hosting, free SSL, your own domain, no bandwidth bill.'),
+    max=('Global full-stack app on the edge', 'Workers + **D1** database + **R2** files + **Durable Objects** for realtime + Containers. Some Node code needs rewriting.')),
+  'cpanel': dict(
+    who={'free': ('no', 'No real free plan. Local hosting ≈ RM10–RM27 / month promo.'),
+         'student': ('part', 'Good to learn PHP and WordPress. Weak for modern JS.'),
+         'pro': ('ok', 'Client WordPress sites + business email in one plan.'),
+         'saas': ('no', 'Shared server, no Docker, hard to scale. Move to a VPS.')},
+    min=('A WordPress site', 'One-click install, plus email on your own domain.'),
+    max=('Small Laravel app or WooCommerce shop', 'Capped by the shared plan\'s CPU and RAM. No queue worker, no Docker.')),
+  'easypanel': dict(
+    who={'free': ('part', 'Free plan (3 projects), but you still pay for the VPS.'),
+         'student': ('ok', 'Friendliest way to learn your own server.'),
+         'pro': ('ok', 'Many client apps on one VPS, one fixed bill.'),
+         'saas': ('part', 'Grows with a bigger VPS. Many servers is still alpha.')},
+    min=('One app from a template', 'WordPress, n8n or a Node app in a few clicks.'),
+    max=('Full SaaS stack on one strong VPS', 'App + Postgres + Redis + worker + cron, any language in Docker. Limit = your VPS size.')),
+  'coolify': dict(
+    who={'free': ('ok', 'Self-hosted is free forever. You only pay the VPS.'),
+         'student': ('part', 'Open source, big community. More settings to learn.'),
+         'pro': ('ok', 'Many client servers in one dashboard.'),
+         'saas': ('ok', 'Many servers, PR previews, DB backups. You are the ops team.')},
+    min=('One app from GitHub', 'Point it at your repo. Coolify builds and adds SSL.'),
+    max=('SaaS spread over many servers', 'Apps and databases on several VPS, backups to S3 / R2, previews per pull request.')),
+  'dokploy': dict(
+    who={'free': ('ok', 'Self-hosted is free forever. You only pay the VPS.'),
+         'student': ('part', 'Clean UI, but still a server to look after.'),
+         'pro': ('ok', 'Cloud from $4.50 per server to manage client VPS.'),
+         'saas': ('ok', 'Docker Swarm across servers, monitoring, backups.')},
+    min=('One app from GitHub', 'Deploy from your repo or a Docker Compose file.'),
+    max=('SaaS running copies on many servers', 'Docker Swarm spreads your app across nodes. Databases still need your own care.')),
+}
+
 COMPARE = [
   ('Free start', [('ok', 'Yes'), ('part', 'Personal only'), ('ok', 'Best'), ('no', 'No'), ('ok', '3 projects'), ('ok', 'Yes'), ('ok', 'Yes')]),
   ('PHP / WordPress', [('no', 'No'), ('no', 'No'), ('no', 'No'), ('ok', 'Best'), ('ok', 'Yes'), ('ok', 'Yes'), ('ok', 'Yes')]),
