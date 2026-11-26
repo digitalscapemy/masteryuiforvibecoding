@@ -1,0 +1,52 @@
+# Idea yang DAH DIGUNA, tema ev (jangan ulang konsep, susun atur, sudut pandang atau palet yang sama)
+
+- E01-ChargeNight (batch lama)
+- E02-WindHills (batch lama)
+- E03-SolarField (batch lama)
+- E04-BatteryCell (batch lama)
+- E05-IsoGreenCity (batch lama)
+- E06-CircuitLeaf (batch lama)
+- E07-HydroDam (batch lama)
+- E08-StudioEV (batch lama)
+- E09-SmartGrid (batch lama)
+- E10-GreenGlobe (batch lama)
+- E11-PlugMacro (batch lama)
+- E12-ElectricBus (batch lama)
+- E13-WaveEnergy (batch lama)
+- E14-SolarHomeCutaway (batch lama)
+- E15-ForestAerial (batch lama)
+- E16-Geothermal (batch lama)
+- E17-RecycleLoop (batch lama)
+- E18-BlueprintChassis (batch lama)
+- E19-HydrogenBubbles (batch lama)
+- E20-ChargingLotAerial (batch lama)
+- E021-EBikeDock: basikal elektrik di dok kongsi tepi jalan, ilustrasi flat sisi, subuh pastel lilac-pic-peach, LED dok berdenyut bergilir; copy space langit atas.
+- E022-NeonHighway: lebuh raya synthwave perspektif, EV line-art dari belakang, grid lantai mengalir, matahari berjalur, ungu-magenta-cyan; copy space langit kiri atas.
+- E023-PapercutHills: landskap papercut berlapis mint-teal atas krim, EV kecil mengecas atas bukit, jalan berliku, turbin kertas berputar; copy space kanan.
+- E024-BatteryModulesIso: pek bateri isometrik 12 modul, sel menyala gelombang pepenjuru, bar bas tembaga dengan denyut, biru laut gelap; copy space kiri.
+- E025-WirelessPad: atas-bawah pad cas tanpa wayar di petak hijau atas asfalt, gegelung tembaga, riak cyan, cincin LED berputar; copy space kanan.
+- E026-WatercolorVine: cat air, kabel pengecas menjadi pokok menjalar berdaun, titik tenaga hijau mengalir, kertas krim; copy space kanan.
+- E027-MotorCutaway: keratan rentas motor elektrik dari depan, gegelung tembaga menyala ikut fasa, rotor magnet merah/biru berputar, keluli gelap; copy space kiri.
+- E028-AlpineCharger: landskap luas malam, aurora hijau, gunung salji, tasik beku memantul, EV di pengecas tunggal; copy space langit kiri atas.
+- E029-ElectricFerry: feri elektrik di jeti pagi, lengan cas atas ke bumbung solar, feri beralun, pantulan air, biru pastel + karang; copy space langit kanan atas.
+- E030-PodiumCharger: still life studio karang pastel, pengecas pedestal + kabel bergelung + penyambung + blok bateri atas podium silinder, daun monstera, gerbang; copy space kiri.
+- E031-ScooterLineArt: skuter elektrik line art minimal tinta biru + aksen emas atas kertas krim, roda berputar, arus dalam kabel ke soket dinding, bar bateri bergilir; copy space kiri.
+- E032-UndergroundGarage: garaj bawah tanah perspektif satu titik, tiang konkrit, pengecas dinding dua sisi bercincin teal, panel lampu siling, lantai epoxy gelap; copy space tengah (dinding hujung).
+- E033-TopDownRoundabout: pandangan atas bulatan jalan bandar, EV pastel beredar dua lorong, petak cas sudut bercincin hijau, pokok bulat, palet peta pasir-sage; copy space pulau rumput tengah.
+- E034-DesertTruckCharger: landskap gurun senja luas, trak elektrik generik di kanopi solar, mesa terakota, langit ungu-jingga, gelombang haba, kaktus; copy space langit kanan atas.
+- E035-GlassBatteryLiquid: kapsul bateri kaca 3D-look dengan cecair tenaga hijau beralun + gelembung, studio mint, pantulan lantai, satu daun; copy space kiri.
+- E036-CockpitDusk: pandangan pemandu dalam kokpit EV waktu senja, cermin depan jalan lurus mengalir, skrin UI abstrak (laluan, bar bateri), stereng gelap, ambien teal; copy space langit tengah atas.
+- E037-SocketPattern: corak grafik jubin soket pengecas pandangan atas atas biru laut, cincin mint/karang/emas menyala gelombang pepenjuru, jubin hanyut; copy space panel krim tengah.
+- E038-StainedGlassEV: tingkap kaca berwarna bergerbang (nilam, ambar, zamrud) dengan EV merah, matahari berjejari, tiang cas, jalur kilau menyapu; copy space panel kaca beku kanan.
+- E039-BatteryFactoryLine: barisan pemasangan pek bateri dalam kilang bersih pandangan sisi, konveyor bergerak, gantri robot turun-naik, kon cahaya, keluli biru + oren keselamatan; copy space jalur dinding atas.
+- E040-OrigamiEV: EV origami low-poly karang di tiang cas kertas, pokok origami bergoyang, matahari kertas berbucu berputar, latar sage berlipat; copy space kiri.
+- E041-RainyCurbCharger: jalan bandar malam dalam hujan pandangan sisi, EV merah gelap di tiang cas tepi jalan bercincin teal, jalan basah memantul, titis hujan + riak lopak, biru malam + ambar; copy space langit kiri atas.
+- E042-ElectricTractorField: traktor elektrik generik bumbung solar membajak ladang gandum senja emas, landskap sisi luas, bukit & gandum beralih (pan), matahari rendah kiri; copy space langit kanan atas.
+- E043-TramCatenary: trem elektrik di hentian bandar senja biru pandangan sisi, pantograf + percikan berkala, arus dalam wayar atas, tingkap hangat kosong; copy space langit atas wayar.
+- E044-BatterySwapWall: dinding stesen tukar bateri pandangan depan, 20 loker kaca dengan pek bateri skuter, bar LED cas naik turun, slate + limau; copy space dinding kiri.
+- E045-EnergyDialAbstract: dail tenaga abstrak tanpa angka, lengkok kecerunan cyan-limau-kuning bercahaya, cincin tik berputar, teras kilat, biru dakwat gelap; copy space kiri.
+- E046-VertiportRooftop: teksi udara eVTOL 4 rotor mengecas di pad atas bumbung waktu matahari terbenam, lampu tepi pad bergilir, skyline siluet, pic-merah jambu-ungu; copy space langit kiri atas.
+- E047-EMotoStudio: motosikal elektrik generik dalam studio gelap merah wain, lampu sorot atas, pek bateri amber berdenyut, kilau menyapu, pantulan lantai; copy space kanan.
+- E048-PixelCharge: seni piksel 8-bit EV merah jambu mengecas di jalan bandar malam, langit dither ungu, bintang piksel, bulan, ikon bateri piksel mengisi; copy space langit tengah atas.
+- E049-BauhausEV: poster geometri Bauhaus, EV dari segi empat + separuh bulatan, tiang cas hitam, matahari mustard, suku bulatan merah/biru berayun atas kertas krim; copy space kiri.
+- E050-TropicalCoastCharger: jalan pantai tropika pagi cerah, EV putih mengecas bawah pokok kelapa bergoyang, laut firus berombak + buih, pasir; copy space langit tengah atas.

@@ -1,0 +1,15 @@
+{%- comment -%} Args: name (search, user, cart, truck, bolt, shield, arrow, chat, box). Line icons. {%- endcomment -%}
+<svg class="px-ico{% if class %} {{ class }}{% endif %}" viewBox="0 0 24 24" aria-hidden="true">
+{%- case name -%}
+  {%- when 'search' -%}<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>
+  {%- when 'user' -%}<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/>
+  {%- when 'cart' -%}<path d="M3 4h2.5l2.2 11h10.6L20.5 8H7"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/>
+  {%- when 'truck' -%}<path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/><path d="M4 9h5M4 12h3"/>
+  {%- when 'bolt' -%}<path d="M13 2L5 14h6l-1 8 8-12h-6z"/>
+  {%- when 'shield' -%}<path d="M12 3l8 3v6c0 5-3.4 8-8 9-4.6-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>
+  {%- when 'arrow' -%}<path d="M4 12h15M13 6l6 6-6 6"/>
+  {%- when 'chat' -%}<path d="M4 5h16v11H9l-5 4z"/>
+  {%- when 'box' -%}<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>
+  {%- else -%}<circle cx="12" cy="12" r="8"/>
+{%- endcase -%}
+</svg>

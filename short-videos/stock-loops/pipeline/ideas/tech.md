@@ -1,0 +1,22 @@
+# Idea yang DAH DIGUNA, tema tech (jangan ulang konsep, susun atur, sudut pandang atau palet yang sama)
+
+- T001-KeyboardGlow: makro sudut rendah papan kekunci mekanikal keycap kosong dengan gelombang RGB pelangi bawah kekunci, grafit gelap, copy space atas.
+- T002-CloudSync: ilustrasi flat pastel awan cloud + ikon sync disambung garis putus-putus ke laptop/telefon/tablet/monitor dengan paket data, mint/pic/krim, copy space kanan.
+- T003-FlatlayDesk: flat lay pandangan atas meja kayu oak (laptop terbuka dengan carta, telefon, fon kepala, jam, tetikus, kopi, daun), kayu hangat + sage, copy space tengah kanan.
+- T004-CyberShield: neon perisai bermangga dengan gelang berputar & garis imbas atas grid heksagon berdenyut, ungu gelap/magenta/sian, copy space kiri.
+- T005-GlobeNetwork: glob titik berputar (benua abstrak) dengan lengkung rangkaian emas & paket cahaya, biru laut malam + bintang, glob kanan, copy space kiri.
+- T006-ClayRouter: gaya 3D clay router wifi koral atas pedestal bulat, gelombang isyarat tiub tanah liat, bola terapung, biru langit pastel/kuning mentega, copy space kiri.
+- T007-ExplodedPhone: exploded view telefon (casing, bateri, papan litar, skrin, kaca) berdiri dalam perspektif sisi renggang-rapat, studio koral-pic 3D-look, copy space kanan.
+- T008-FactoryLine: kilang elektronik pandangan sisi, tali sawat papan litar, gantri pick-and-place letak cip, gerbang pengimbas, putih/kelabu biru/oren, copy space atas.
+- T009-WatchMarble: still life jam pintar bulat emas atas marmar hijau gelap urat emas, tolok & gelombang denyut, zamrud + emas, copy space kiri.
+- T010-RetroComputer: still life komputer retro 80-an krim dengan CRT kiub wireframe hijau fosfor, cakera liut & kaktus, dinding mustard meja teal, copy space kanan.
+- T011-ServerAisle: lorong pusat data perspektif satu titik, rak server dengan LED berkelip & lampu siling berdenyut, biru ais/sian gelap, copy space tengah (kabus hujung lorong).
+- T012-ChipIso: isometrik cip pemproses atas PCB navy, laluan tembaga dengan nadi ambar & komponen SMD, navy/tembaga/ambar, copy space kiri.
+- T013-FiberOptics: makro berkas gentian optik keluar dari sarung hitam bawah kiri, hujung bercahaya ungu/biru/magenta + nadi cahaya, latar hitam, copy space kanan.
+- T014-SatelliteOrbit: satelit kerajang emas dengan panel solar atas lengkung bumi berawan, gelang isyarat & bintang, angkasa gelap + biru bumi, copy space atas kiri.
+- T015-SmartHomeLine: line art keratan rentas rumah pintar dua tingkat (lampu, router, speaker, termostat, kamera, TV) dengan garis data putus-putus, krim/biru tua/koral/teal, copy space kiri.
+- T016-PapercutTowers: landskap papercut bukit teal berlapis dengan menara telekom kekisi & gelang isyarat kertas, langit pic matahari terbenam, copy space atas.
+- T017-DroneField: pandangan atas dron quadcopter putih atas barisan tanaman hijau pepenjuru, kipas berputar, bayang & gelang imbasan, hijau/kuning siang, copy space kanan.
+- T018-QuantumCore: chandelier komputer kuantum emas bertingkat dengan kabel koaksial & nadi biru ke teras bercahaya, latar burgundy gelap, copy space kiri.
+- T019-SmartSpeaker: still life speaker pintar berkain sage dengan cincin cahaya sian di meja beige, cahaya pagi & bayang daun beralun, copy space kanan.
+- T020-GlassUI: kad UI glassmorphism (carta garis, donut, bar, suis, slider) di empat bucu atas aurora biru/ungu/merah jambu, copy space tengah.

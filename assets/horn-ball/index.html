@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ms">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horn Ball Mascot 3D - dengan media sosial</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  } }
+</script>
+<!-- versi DENGAN logo media sosial (Facebook, Instagram, Threads, X, TikTok). Kod: app.js -->
+<div class="bar">
+  <button id="idle" class="on">Animasi</button>
+  <button id="spin">Putar</button>
+  <button id="look" class="on">Ikut mouse</button>
+  <button id="reset">Reset</button>
+  <button id="png">Simpan PNG</button>
+  <button id="logos" class="on">Logo</button>
+  <button id="cmp">Banding</button>
+</div>
+<img id="ref" src="ref/reference.png" alt="">
+<script>window.MASCOT = { logos: true };</script>
+<script type="module" src="app.js"></script>
+</html>

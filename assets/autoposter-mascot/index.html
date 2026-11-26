@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ms">
+<meta charset="utf-8">
+<title>AutoPoster Mascot - Vector Sheet</title>
+<style>
+  body { font-family: system-ui, "Segoe UI", sans-serif; margin: 0; padding: 24px; background: #fafafa; color: #111; }
+  h1 { margin: 0 0 4px; font-size: 28px; }
+  p.sub { margin: 0 0 20px; color: #666; }
+  .hero { display: flex; gap: 24px; align-items: center; margin-bottom: 20px; }
+  .hero img { height: 300px; }
+  section { background: #fff; border: 1px solid #e5e5e5; border-radius: 16px; padding: 14px 18px 18px; margin-bottom: 16px; }
+  h2 { margin: 0 0 12px; font-size: 16px; }
+  .row { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-end; }
+  figure { margin: 0; text-align: center; font-size: 13px; }
+  figure img { display: block; margin: 0 auto 6px; }
+  figcaption code { color: #888; font-size: 11px; display: block; }
+  .pal { display: flex; gap: 14px; }
+  .pal span { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+  .pal i { width: 26px; height: 26px; border-radius: 6px; border: 1px solid #ccc; }
+</style>
+<div class="hero">
+  <img src="traced/mascot.svg" alt="AutoPoster mascot">
+  <div>
+    <h1>AutoPoster Mascot</h1>
+    <p class="sub">Vector SVG, ditrace dari character sheet asal. 18 file dalam <code>traced/</code>.</p>
+    <div class="pal">
+      <span><i style="background:#FF6A00"></i>#FF6A00</span>
+      <span><i style="background:#111111"></i>#111111</span>
+      <span><i style="background:#FFFFFF"></i>#FFFFFF</span>
+      <span><i style="background:#FFE2C6"></i>#FFE2C6</span>
+    </div>
+  </div>
+</div>
+<section><h2>Core View</h2><div class="row" data-items="view-front:Front,view-3-4-left:3/4 Left,view-side:Side,view-3-4-right:3/4 Right,view-back:Back"></div></section>
+<section><h2>Emotions / Expressions</h2><div class="row" data-items="expr-happy:Happy,expr-wink:Wink,expr-excited:Excited,expr-surprised:Surprised,expr-thinking:Thinking,expr-cool:Cool,expr-love:Love"></div></section>
+<section class="actions"><h2>Actions / Use Cases</h2><div class="row" data-items="action-create-post:Create Post,action-schedule:Schedule,action-multi-platform:Multi Platform,action-auto-publish:Auto Publish,action-success:Success"></div></section>
+<script>
+  document.querySelectorAll("[data-items]").forEach(row => {
+    row.innerHTML = row.dataset.items.split(",").map(p => {
+      const [f, label] = p.split(":");
+      return `<figure><img src="traced/${f}.svg" alt="${label}"><figcaption>${label}<code>${f}.svg</code></figcaption></figure>`;
+    }).join("");
+  });
+</script>
+</html>

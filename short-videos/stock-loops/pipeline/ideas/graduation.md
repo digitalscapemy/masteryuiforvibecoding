@@ -1,0 +1,22 @@
+# Idea yang DAH DIGUNA, tema graduation (jangan ulang konsep, susun atur, sudut pandang atau palet yang sama)
+
+- G001-TasselMacro: makro bucu topi twill biru gelap dengan jumbai emas besar berayun dan sapuan cahaya; navy + emas; copy space kiri.
+- G002-DiplomaDesk: still life meja walnut, timbunan buku kulit + topi hitam + skrol reben merah + pen, cahaya tingkap di dinding; ambar/coklat hangat; copy space kanan atas.
+- G003-EmptyHall: dewan konvokesyen kosong perspektif satu titik, kerusi merah, pentas tirai baldu + podium, lampu sorot menyapu; burgundy + emas; copy space atas.
+- G004-PastelFlatlay: flat-lay dari atas, topi + skrol reben pic + eucalyptus + confetti foil, bayang daun bergerak; mint + pic; copy space tengah-kanan.
+- G005-PapercutCampus: papercut berlapis kampus (dewan berkubah, menara jam tanpa angka, pokok, bunting), matahari kertas berputar, awan hanyut; teal + krim; copy space langit atas.
+- G006-NeonOutline: papan neon line-art topi/skrol/laurel/bintang pada dinding ungu dengan pantulan lantai; magenta/cyan/hijau neon; copy space kanan.
+- G007-IsoBookStack: ilustrasi isometrik pelantar, buku bertimbun + topi + glob berputar + pokok pasu + skrol; biru langit + koral + mustard; copy space kiri.
+- G008-TasselCurtain: tirai jumbai emas/marun/perak tiga lapisan kedalaman berayun gelombang dari rel atas; latar hitam sorotan hangat; copy space bawah.
+- G009-WatercolorScroll: cat air atas kertas tekstur, topi ungu + skrol reben pic + lavender + percikan daun emas; lilac/pic/sage; copy space kiri.
+- G010-MoonlitBalcony: malam bulan purnama, topi + skrol di langkan balustrad batu, siluet kampus, bintang & awan hanyut; biru gelap + perak; copy space langit kiri.
+- G011-ChalkboardSketch: papan hitam hijau berbingkai kayu, lakaran kapur line-art topi/skrol/buku/laurel/mentol di kiri, kapur di birai; hijau papan + putih kapur + pastel; copy space kanan.
+- G012-SkyCaps: sudut rendah ke langit biru cerah, topi-topi tergantung berayun di udara, sinar matahari berputar dari bucu kiri atas, awan hanyut, confetti; biru langit + emas; copy space kanan bawah.
+- G013-EmeraldLaurel: medalion laurel kerajang emas + topi di tengah atas baldu zamrud bercorak damask, kilauan berkelip; zamrud + emas; copy space kanan.
+- G014-MemphisFlat: ilustrasi flat Memphis, kad kosong besar di tengah dikelilingi topi, skrol, buku, pensel, bintang & bentuk geometri bergoyang; kuning mentega + hitam + teal + koral; copy space panel tengah.
+- G015-LawnCeremony: landskap luas majlis luar waktu fajar, barisan kerusi lipat putih di laman menghala gerbang bunga, pokok, kabus rendah; pic/merah jambu/hijau; copy space langit atas.
+- G016-WaxSealMacro: makro cop lilin emas timbul laurel + bintang atas sijil parchment, reben satin teal, cahaya bergerak; krim + teal + emas; copy space kanan.
+- G017-BlueprintCap: lukisan teknikal blueprint topi exploded view, garis dimensi tanpa angka, grid, pengukur sudut berputar, garis imbasan; biru blueprint + putih; copy space kiri.
+- G018-PastelPedestal: paparan produk gaya 3D pastel, topi koral melayang atas pelantar silinder, skrol di pelantar rendah, gerbang & bola; mint + koral + krim; copy space kiri.
+- G019-StainedGlass: dewan batu lama, tingkap gerbang kaca berwarna memancar sinar & habuk ke bangku kayu dengan topi + buku; batu gelap + permata; copy space kanan.
+- G020-SatinWaves: abstrak gelombang satin biru diraja + jalur emas beralun di bawah, topi hitam berkilat di atas lipatan kanan; biru diraja + emas; copy space kiri atas.

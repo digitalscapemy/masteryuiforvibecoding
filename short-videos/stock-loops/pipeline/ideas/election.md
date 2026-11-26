@@ -1,0 +1,22 @@
+# Idea yang DAH DIGUNA, tema election (jangan ulang konsep, susun atur, sudut pandang atau palet yang sama)
+
+- V001-BallotBoxGlow: peti undi akrilik lutsinar tudung navy, kertas undi di slot, still life 3/4 atas meja, slate + cahaya kunci hangat, copy space kanan.
+- V002-InkDropMacro: makro dakwat undi ungu menitis dari penitis ke kolam dakwat sebelah botol kaca, kertas krim, copy space kiri.
+- V003-BallotFlatlay: flat lay top-down kertas undi kosong, sampul kraf, pensel, cop & pad dakwat atas meja hijau sage dengan bayang bidai, copy space kiri.
+- V004-IsoBooths: diorama isometrik terapung tiga bilik mengundi bertirai + meja peti undi, pastel pic/biru kapur, copy space kiri atas.
+- V005-RegionMap: peta benua rekaan dibahagi petak kawasan teal bercahaya + pin amber berdenyut, navy gelap, copy space kanan.
+- V006-EmptyPodium: podium kayu kosong + 2 mikrofon atas pentas, sudut rendah, tirai baldu kelabu-biru, lampu sorot menyapu, copy space kiri.
+- V007-GenericFlags: sudut rendah lima tiang bendera warna polos berkibar ke langit subuh pic-biru, copy space kiri bawah.
+- V008-PapercutStamp: ilustrasi papercut cop getah menekan pangkah dalam bulatan atas kertas undi, teal pudar/krim/mustard, copy space kanan.
+- V009-NeonBallot: papan neon garis peti undi + kertas bertanda semak (siaan/merah jambu/lime) atas dinding bata gelap, copy space atas.
+- V010-PollingHall: dewan mengundi kosong perspektif satu titik, sinar pagi dari tingkap, bilik undi & meja peti undi, kipas siling, krim/kayu madu, copy space dinding belakang.
+- V011-LineArtBallot: ilustrasi line art monoline navy peti undi + kertas undi + pasu pokok + pensel atas blok pastel mustard/blush/sage, kertas putih hangat, penyurih cahaya sepanjang garisan, copy space kanan.
+- V012-SteelBoxRow: sudut rendah barisan 4 peti undi keluli kelabu bermeterai merah atas meja panjang perspektif, sinar tingkap blue hour + debu, copy space atas.
+- V013-BallotFan: kipas 14 kertas undi kosong berputar perlahan di paksi bucu kiri bawah, 3D-look lembut, gradient biru langit ke lilac, copy space kanan.
+- V014-HexDistricts: peta abstrak tiang heksagon isometrik naik turun (carta keputusan), coral/plum/krim atas kelabu hangat terang, copy space kiri.
+- V015-SlotMacro: makro ekstrem slot peti undi bingkai loyang + bucu kertas undi atas tudung hitam matte, kilauan emas & bokeh hangat, hitam-emas, copy space atas.
+- V016-CheckGrid: corak flat grid kotak semak atas mint, pangkah coral & semak navy muncul dalam gelombang pepenjuru, panel krim kosong, copy space tengah.
+- V017-BoothNight: satu bilik undi kayu bertirai biru bercahaya hangat dari dalam dalam bilik gelap biru malam, tirai beralun, cahaya tumpah lantai, copy space kanan.
+- V018-WatercolorBox: ilustrasi cat air peti undi biru berdebu tudung oker + kertas undi, ranting daun terracotta/sage bergoyang, percikan cat, copy space kanan atas.
+- V019-InkBloom: top-down mangkuk porselin air dengan dakwat ungu-indigo berpusar 5 lengan atas batu arang + botol dakwat, copy space kiri.
+- V020-PencilPendulum: pandangan sisi rak bilik undi, pensel bertali berayun macam bandul dengan bayang tajam di dinding beige, cahaya petang serong, beige/zaitun/terracotta, copy space kiri.

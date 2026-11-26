@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ms">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horn Ball - loop 15 s (preview)</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  } }
+</script>
+<!-- animasi cute 15 s, looping, square. Preview di sini; render: node tools/render.mjs. Kod: app.js -->
+<body class="loop">
+<div id="stage"></div>
+<div class="tl">
+  <button id="play" class="on">Pause</button>
+  <button id="slow">0.5x</button>
+  <input id="scrub" type="range" min="0" max="15" step="0.001" value="0">
+  <span id="time">0.00 / 15.00 s</span>
+</div>
+<script>window.MASCOT = { logos: false, mode: 'loop' };</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

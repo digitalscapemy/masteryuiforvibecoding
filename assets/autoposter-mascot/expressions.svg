@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 210" width="1120" height="210">
+  <title>AutoPoster Mascot Expressions</title>
+  <defs>
+    <g id="head" stroke="#111111" stroke-linejoin="round">
+      <rect x="5" y="10" width="130" height="115" rx="40" fill="#FF6A00" stroke-width="7"/>
+      <rect x="25" y="30" width="90" height="70" rx="26" fill="#FFFFFF" stroke-width="6"/>
+    </g>
+    <path id="mouth" d="M60 74 H80 Q78 89 70 89 Q62 89 60 74 Z" fill="#FF8A9A" stroke="#111111" stroke-width="4" stroke-linejoin="round"/>
+    <path id="heart" d="M0 12 C-13 3 -13 -9 -6 -9 C-3 -9 0 -6 0 -3 C0 -6 3 -9 6 -9 C13 -9 13 3 0 12 Z" fill="#FF4D6D"/>
+    <g id="sparks" stroke="#FF6A00" stroke-width="6" stroke-linecap="round">
+      <path d="M104 4 L110 -10"/><path d="M118 10 L132 0"/><path d="M124 24 L140 22"/>
+    </g>
+  </defs>
+
+  <g font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600" fill="#111111" text-anchor="middle">
+    <g fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+
+      <!-- Happy -->
+      <g transform="translate(10 30)">
+        <use href="#head"/>
+        <path d="M44 62 Q52 50 60 62 M80 62 Q88 50 96 62"/>
+        <use href="#mouth"/>
+      </g>
+
+      <!-- Wink -->
+      <g transform="translate(170 30)">
+        <use href="#head"/>
+        <ellipse cx="52" cy="60" rx="6" ry="8" fill="#111111" stroke="none"/>
+        <path d="M97 51 Q81 53 82 60 Q81 67 97 69"/>
+        <use href="#mouth"/>
+      </g>
+
+      <!-- Excited -->
+      <g transform="translate(330 30)">
+        <use href="#sparks"/>
+        <use href="#head"/>
+        <path d="M43 51 Q59 53 58 60 Q59 67 43 69 M97 51 Q81 53 82 60 Q81 67 97 69"/>
+        <use href="#mouth"/>
+      </g>
+
+      <!-- Surprised -->
+      <g transform="translate(490 30)">
+        <use href="#sparks"/>
+        <use href="#head"/>
+        <circle cx="52" cy="58" r="7" fill="#111111" stroke="none"/>
+        <circle cx="88" cy="58" r="7" fill="#111111" stroke="none"/>
+        <ellipse cx="70" cy="82" rx="6" ry="7" fill="#FF8A9A" stroke-width="4"/>
+      </g>
+
+      <!-- Thinking -->
+      <g transform="translate(650 30)">
+        <use href="#head"/>
+        <path d="M42 52 Q49 43 59 47 M81 46 Q90 41 98 50"/>
+        <circle cx="52" cy="62" r="5" fill="#111111" stroke="none"/>
+        <circle cx="88" cy="62" r="5" fill="#111111" stroke="none"/>
+        <path d="M58 82 H76"/>
+        <circle cx="94" cy="102" r="15" fill="#FF6A00" stroke-width="6"/>
+      </g>
+
+      <!-- Cool -->
+      <g transform="translate(810 30)">
+        <use href="#head"/>
+        <rect x="34" y="48" width="32" height="20" rx="7" fill="#111111" stroke="none"/>
+        <rect x="74" y="48" width="32" height="20" rx="7" fill="#111111" stroke="none"/>
+        <path d="M64 54 H76 M34 52 H28 M106 52 H112"/>
+        <path d="M58 80 Q70 90 82 80"/>
+      </g>
+
+      <!-- Love -->
+      <g transform="translate(970 30)">
+        <use href="#head"/>
+        <use href="#heart" transform="translate(52 60)"/>
+        <use href="#heart" transform="translate(88 60)"/>
+        <path d="M60 80 Q70 88 80 80"/>
+      </g>
+    </g>
+
+    <text x="80" y="195">Happy</text>
+    <text x="240" y="195">Wink</text>
+    <text x="400" y="195">Excited</text>
+    <text x="560" y="195">Surprised</text>
+    <text x="720" y="195">Thinking</text>
+    <text x="880" y="195">Cool</text>
+    <text x="1040" y="195">Love</text>
+  </g>
+</svg>

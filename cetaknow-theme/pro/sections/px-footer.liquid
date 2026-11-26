@@ -1,0 +1,78 @@
+{%- comment -%} Pro footer: navy, brand + socials | Produk | Bantuan | Syarikat, bottom bar with legal links and payment badges. {%- endcomment -%}
+{%- assign s = section.settings -%}
+<footer class="px-ft">
+  <div class="px-shell px-ft-top">
+    <div class="px-ft-brand">
+      {% render 'px-logo', light: true %}
+      <p>{{ s.text | default: shop.tagline }}</p>
+      {%- if shop.phone != blank or shop.email != blank -%}
+        <ul class="px-ft-contact">
+          {%- if shop.phone != blank -%}<li><a href="tel:{{ shop.phone | remove: ' ' }}">{{ shop.phone }}</a></li>{%- endif -%}
+          {%- if shop.email != blank -%}<li><a href="mailto:{{ shop.email }}">{{ shop.email }}</a></li>{%- endif -%}
+        </ul>
+      {%- endif -%}
+      <div class="px-socials">
+        {%- for social in shop.socials -%}
+          {%- if social[1] != blank -%}<a href="{{ social[1] }}" rel="noopener" target="_blank" aria-label="{{ social[0] | capitalize }}">{% render 'px-social', name: social[0] %}</a>{%- endif -%}
+        {%- endfor -%}
+        {%- if shop.whatsapp_url != blank -%}<a href="{{ shop.whatsapp_url }}" rel="noopener" target="_blank" aria-label="WhatsApp">{% render 'px-social', name: 'whatsapp' %}</a>{%- endif -%}
+      </div>
+    </div>
+
+    <div>
+      <div class="px-ft-title">Produk</div>
+      <ul class="px-links">
+        <li><a href="/products">Semua produk</a></li>
+        {%- assign lines = s.product_links | newline_to_br | replace: '<br />', '<br>' | split: '<br>' -%}
+        {%- for line in lines -%}
+          {%- assign parts = line | strip | split: '|' -%}
+          {%- if parts.size > 1 -%}<li><a href="{{ parts[1] | strip }}">{{ parts[0] | strip }}</a></li>{%- endif -%}
+        {%- endfor -%}
+      </ul>
+    </div>
+
+    <div>
+      <div class="px-ft-title">Bantuan</div>
+      <ul class="px-links">
+        {%- for link in menus.footer_support -%}<li><a href="{{ link.url }}">{{ link.title }}</a></li>{%- endfor -%}
+        <li><a href="/account">Akaun saya</a></li>
+        <li><a href="/cart">Troli</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="px-ft-title">Syarikat</div>
+      <ul class="px-links">
+        {%- for link in menus.footer_company -%}<li><a href="{{ link.url }}">{{ link.title }}</a></li>{%- endfor -%}
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="px-shell">
+    <div class="px-ft-bottom">
+      <div class="px-ft-legal">
+        <span>&copy; {{ 'now' | date: '%Y' }} {{ shop.name }}. Hak cipta terpelihara.</span>
+        <a href="/terms">Terma &amp; Syarat</a>
+        <a href="/privacy">Polisi Privasi</a>
+      </div>
+      {%- if s.payments != blank -%}
+        <div class="px-pay" aria-label="Kaedah bayaran">
+          {%- assign pays = s.payments | split: ',' -%}
+          {%- for p in pays -%}<span>{{ p | strip }}</span>{%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer Pro",
+  "settings": [
+    { "type": "textarea", "id": "text", "label": "Teks bawah logo", "default": "Kedai cetak online sehenti di Malaysia." },
+    { "type": "textarea", "id": "product_links", "label": "Pautan produk (Nama|/url)" },
+    { "type": "text", "id": "payments", "label": "Kaedah bayaran (asingkan dengan koma)", "default": "FPX, VISA, Mastercard" }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,11 @@
+{
+  "name": "horn-ball-mascot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node tools/render.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}

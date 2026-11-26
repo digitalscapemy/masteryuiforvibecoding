@@ -1,0 +1,162 @@
+CLOUDFLARE GATEKEEPER FOR VIBE CODERS
+Tajuk dan description YouTube (video 01 hingga 08)
+
+========================================
+PLAYLIST
+
+TAJUK:
+Cloudflare Gatekeeper for Vibe Coders
+
+DESCRIPTION:
+App dah live di VPS, tapi domain, keselamatan dan storage masih dibiarkan begitu sahaja? Kelas ini dibina untuk vibe coder yang nak letak Cloudflare di depan app mereka. Hampir semuanya guna plan percuma.
+
+Dalam playlist ini, kita akan belajar dalam 4 bahagian iaitu Domain & DNS, Proxy & SSL, Security dan R2 Cloud Storage. Kita mula dengan apa itu Cloudflare, kemudian kunci domain, pindah nameservers, faham orange cloud, mod SSL dan cache, pasang pengawal percuma seperti WAF, Turnstile, Tunnel dan Access, sampailah simpan file dan backup database dalam R2.
+
+Setiap topik diterangkan dengan slide yang mudah, page penerangan beranimasi, dan contoh sebenar sample.com di VPS dengan EasyPanel. App kekal di server, Cloudflare jaga jalan ke app tu.
+
+Cloudflare in front, your app stays home! 🚀
+
+#VibeCoding #Cloudflare #WebSecurity #VPS #EasyPanel
+
+========================================
+File: 01-Welcome-What-Is-Cloudflare.mp4 | 01-Welcome-What-Is-Cloudflare.png
+
+TAJUK:
+01 - Welcome: What Is Cloudflare?
+
+DESCRIPTION:
+Welcome to Cloudflare Gatekeeper for Vibe Coders! Kelas ini untuk sesiapa yang dah ada app di VPS atau mana-mana host, dan nak jaga domain, lindungi app, dan simpan file dengan murah.
+
+Dalam video ini, kita akan tengok agenda kelas dalam 4 bahagian iaitu Domain & DNS, Proxy & SSL, Security dan R2 Cloud Storage. Kemudian kita jawab soalan paling asas: apa itu Cloudflare? Satu perisai di depan website. Visitor sampai ke Cloudflare dulu, trafik bersih dihantar ke server, dan yang jahat disekat.
+
+Dengan satu akaun percuma, kita dapat 7 tool iaitu DNS, Proxy dan cache, SSL percuma, WAF dan bot protection, Turnstile, Tunnel dan Access, serta R2 storage.
+
+Cloudflare guards the road, your app stays home! 🚀
+
+#VibeCoding #Cloudflare #WebSecurity #CDN #AICoding
+
+
+========================================
+File: 02-Your-Domain-Rent-It-Lock-It.mp4 | 02-Your-Domain-Rent-It-Lock-It.png
+
+TAJUK:
+02 - Your Domain: Rent It, Lock It
+
+DESCRIPTION:
+Ramai tak sedar, kita sebenarnya tak miliki domain. Kita sewa domain tu setiap tahun.
+
+Dalam topik ini, kita akan hidupkan 3 suis wajib di registrar iaitu Auto-renew supaya domain tak tamat tempoh, 2FA supaya password yang dicuri pun tak cukup, dan Registrar Lock supaya tiada siapa boleh pindahkan domain kita.
+
+Kita juga akan tengok subdomain percuma seperti app., admin., api. dan files., jadi satu domain boleh pegang banyak app.
+
+Auto-renew on, 2FA on, Lock on! 🚀
+
+#VibeCoding #Cloudflare #Domain #DNS #WebSecurity
+
+
+========================================
+File: 03-Nameservers-and-DNS-Demo.mp4 | 03-Nameservers-and-DNS-Demo.png
+
+TAJUK:
+03 - Nameservers, DNS Lookup & Moving Your Domain to Cloudflare
+
+DESCRIPTION:
+Dah tambah record dalam Cloudflare, tapi tak ada apa berlaku? Sebab internet masih baca buku telefon yang lain.
+
+Dalam topik ini, kita akan faham peranan nameservers, iaitu siapa yang pegang buku telefon domain. Kemudian kita tengok perjalanan sebenar satu DNS lookup dari browser ke resolver, root server, server .com dan Cloudflare, serta kenapa "propagation" sebenarnya cuma cache TTL yang belum tamat.
+
+Akhir sekali, demo 6 langkah pindah domain dari registrar ke Cloudflare, termasuk simpan record MX dan TXT untuk email, matikan DNSSEC dulu, dan set A record ke IP VPS.
+
+Records say where, nameservers say who! 🚀
+
+#VibeCoding #Cloudflare #DNS #Nameservers #WebDevelopment
+
+
+========================================
+File: 04-Orange-Cloud-SSL-and-Cache.mp4 | 04-Orange-Cloud-SSL-and-Cache.png
+
+TAJUK:
+04 - Orange Cloud, SSL Modes & Cache Purge
+
+DESCRIPTION:
+Satu awan kecil pada setiap DNS record tentukan sama ada Cloudflare lindungi site kita, atau tidak langsung.
+
+Dalam topik ini, kita akan belajar beza orange cloud (Proxied) dan grey cloud (DNS only), apa yang penyerang nampak bila mereka cari IP kita, dan kenapa record mail yang kelabu boleh bocorkan IP server.
+
+Kemudian kita kenali 3 mod SSL iaitu Flexible, Full dan Full (strict), dengan animasi kenapa Flexible buat site berpusing "too many redirects". Akhir sekali, cache: kenapa visitor masih nampak CSS lama, cara Purge Cache, beza MISS dan HIT, dan kenapa nama file berhash selesaikan masalah ni untuk jangka panjang.
+
+Orange = protected, Full (strict), never Flexible! 🚀
+
+#VibeCoding #Cloudflare #SSL #CDN #WebPerformance
+
+
+========================================
+File: 05-Security-on-the-Free-Plan.mp4 | 05-Security-on-the-Free-Plan.png
+
+TAJUK:
+05 - Cloudflare Security on the Free Plan: WAF, Turnstile, Tunnel & Access
+
+DESCRIPTION:
+Baru satu hari online, bot dah cuba buka /wp-admin dan /.env.
+
+Dalam topik ini, kita akan kenali 4 pengawal percuma iaitu DDoS protection, Free Managed Ruleset, Bot Fight Mode dan Under Attack Mode, dan tengok perjalanan satu request melalui setiap lapisan security. Kemudian kita tulis WAF rule untuk sekat scanner, dan rate limit untuk page login.
+
+Kita juga akan pasang Turnstile pada form dengan semakan di server, tutup pintu belakang dengan firewall atau Cloudflare Tunnel, lindungi page admin dengan Cloudflare Access, dan kunci akaun Cloudflare sendiri dengan 2FA, DNSSEC, scoped token dan members.
+
+Guard the front door, lock the back door! 🚀
+
+#VibeCoding #Cloudflare #WebSecurity #WAF #CyberSecurity
+
+
+========================================
+File: 06-R2-Cloud-Storage-and-Backups.mp4 | 06-R2-Cloud-Storage-and-Backups.png
+
+TAJUK:
+06 - Cloudflare R2: Cloud Storage With No Exit Toll + Nightly Backups
+
+DESCRIPTION:
+Kita redeploy, dan gambar yang customer upload terus hilang.
+
+Dalam topik ini, kita akan kenali R2, cloud storage Cloudflare dengan 10 GB percuma dan tanpa caj egress, dan bandingkan bil sebulan dengan AWS S3. Kemudian kita asingkan public bucket untuk gambar produk di files.sample.com, dan private bucket untuk invois dengan presigned link yang tamat dalam 5 minit.
+
+Akhir sekali, kita sediakan backup database setiap malam ke R2 terus dari EasyPanel (perlu plan Hobby; plan Free boleh minta AI buat script backup), lengkap dengan lifecycle rule 30 hari, dan kenapa test restore paling penting.
+
+Files go in R2, no restore test means no backup! 🚀
+
+#VibeCoding #Cloudflare #R2 #CloudStorage #Backup
+
+
+========================================
+File: 07-The-Real-Setup.mp4 | 07-The-Real-Setup.png
+
+TAJUK:
+07 - The Real Setup: How I Use Cloudflare in Front of My VPS
+
+DESCRIPTION:
+Satu domain, satu VPS, dan semua tool Cloudflare dalam satu peta sistem.
+
+Dalam topik ini, kita akan lalu 8 tool satu per satu iaitu nameservers, proxy (orange cloud), SSL Full (strict), cache, WAF dan rate limit, Turnstile, Tunnel dan Access, serta R2 storage.
+
+Untuk setiap tool, kita tengok apa yang ia betul-betul buat, macam mana saya guna dalam setup sendiri, dan hasilnya pada VPS.
+
+Cloudflare in front, app at home! 🚀
+
+#VibeCoding #Cloudflare #VPS #EasyPanel #DevOps
+
+
+========================================
+File: 08-Your-Cloudflare-Checklist.mp4 | 08-Your-Cloudflare-Checklist.png
+
+TAJUK:
+08 - Your Cloudflare Checklist: 10 Switches to Set Once
+
+DESCRIPTION:
+Sepuluh suis. Set sekali sahaja.
+
+Dalam video penutup ini, kita akan ulang semua yang dah dipelajari dalam satu checklist 10 suis, dari auto-renew, two-factor dan Registrar Lock, nameservers, sampailah upload dan backup dalam R2.
+
+Mula dengan checklist ni, satu suis pada satu masa, dan app kita kekal di server sendiri sambil Cloudflare buat ia mudah dicapai, selamat dan murah untuk berkembang.
+
+Ten switches, set them once! 🚀
+
+#VibeCoding #Cloudflare #Checklist #WebSecurity #AICoding

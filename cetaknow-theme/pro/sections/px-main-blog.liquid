@@ -1,0 +1,36 @@
+{%- comment -%} Pro blog list: navy title band + post cards. {%- endcomment -%}
+<section class="px-phero">
+  <div class="px-shell px-phero-row">
+    <div>
+      <h1>{{ section.settings.title | default: 'Blog' }}</h1>
+      {%- if section.settings.text != blank -%}<p>{{ section.settings.text }}</p>{%- endif -%}
+    </div>
+  </div>
+</section>
+<section class="px-shell px-blog">
+  {%- if blog.posts.size > 0 -%}
+    <div class="px-posts">
+      {%- for post in blog.posts -%}
+        <a class="px-post" href="{{ post.url }}">
+          <div class="px-post-img">{%- if post.image_url != blank -%}<img src="{{ post.image_url | image_url: 'medium' }}" alt="{{ post.title | escape }}" loading="lazy">{%- endif -%}</div>
+          <div class="px-post-body">
+            <small>{{ post.published_at | date: '%d %b %Y' }}{% if post.category %} &middot; {{ post.category }}{% endif %}</small>
+            <h2>{{ post.title }}</h2>
+            {%- if post.excerpt != blank -%}<p>{{ post.excerpt | truncate: 130 }}</p>{%- endif -%}
+            <span class="px-more">Baca {% render 'px-icon', name: 'arrow' %}</span>
+          </div>
+        </a>
+      {%- endfor -%}
+    </div>
+    {% render 'px-pagination', pagination: blog.pagination %}
+  {%- else -%}
+    <p class="px-empty">{{ 'blog.no_posts' | t }}</p>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{ "name": "Blog Pro", "settings": [
+  { "type": "text", "id": "title", "label": "Tajuk", "default": "Blog Cetak Now" },
+  { "type": "text", "id": "text", "label": "Teks", "default": "Tips cetak, idea design dan panduan untuk bisnes awak." }
+] }
+{% endschema %}

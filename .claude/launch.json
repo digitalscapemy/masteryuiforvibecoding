@@ -38,6 +38,18 @@
       "port": 8767
     },
     {
+      "name": "vcf-slides",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8768",
+        "--directory",
+        "vibe-coding-fighter/slides"
+      ],
+      "port": 8768
+    },
+    {
       "name": "mascot-preview",
       "runtimeExecutable": "python",
       "runtimeArgs": [
@@ -63,6 +75,44 @@
         "--open=false"
       ],
       "port": 3012
+    },
+    {
+      "name": "horn-ball",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8771",
+        "--directory",
+        "assets/horn-ball"
+      ],
+      "port": 8771
+    },
+    {
+      "name": "avatar-3d",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8772",
+        "--directory",
+        "assets/avatar-3d"
+      ],
+      "port": 8772
+    },
+    {
+      "name": "zomeo",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8780",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:\\Projects\\Video\\Zomeo"
+      ],
+      "port": 8780
     }
   ]
 }

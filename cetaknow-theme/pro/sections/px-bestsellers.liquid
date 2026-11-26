@@ -1,0 +1,62 @@
+{%- comment -%}
+  Pro best sellers: heading row + 4 product cards. Cards are blocks (image, name, price, link) so the
+  row is never empty; with no blocks it falls back to the store's best_sellers.
+{%- endcomment -%}
+<section class="px-best">
+  <div class="px-shell">
+    <div class="px-sec-head">
+      <h2>{{ section.settings.title }}</h2>
+      {%- if section.settings.text != blank -%}<p>{{ section.settings.text }}</p>{%- endif -%}
+      <a class="px-all" href="/products">{{ section.settings.all_label | default: 'Semua produk' }} {% render 'px-icon', name: 'arrow' %}</a>
+    </div>
+    <div class="px-cards">
+      {%- if section.blocks.size > 0 -%}
+        {%- for block in section.blocks -%}
+          {%- assign b = block.settings -%}
+          <a class="px-pc" href="{{ b.url | default: '/products' }}">
+            <div class="px-pc-img">
+              {%- if b.asset != blank -%}<img src="{{ b.asset | asset_url }}" alt="{{ b.name | escape }}" loading="lazy" decoding="async">{%- else -%}<span class="px-pc-ph" aria-hidden="true">{{ b.name | slice: 0 }}</span>{%- endif -%}
+            </div>
+            <div class="px-pc-body">
+              <div><span class="px-pc-name">{{ b.name }}</span><span class="px-pc-price">{{ b.price | default: 'Semak harga' }}</span></div>
+              <span class="px-pc-cart" aria-hidden="true">{% render 'px-icon', name: 'cart' %}</span>
+            </div>
+          </a>
+        {%- endfor -%}
+      {%- else -%}
+        {%- for p in best_sellers limit: 4 -%}
+          <a class="px-pc" href="{{ p.url }}">
+            <div class="px-pc-img">
+              {%- if p.image_url != blank -%}<img src="{{ p.image_url | image_url: 'thumb' }}" alt="{{ p.name | escape }}" loading="lazy">{%- else -%}<span class="px-pc-ph" aria-hidden="true">{{ p.name | slice: 0 }}</span>{%- endif -%}
+            </div>
+            <div class="px-pc-body">
+              <div><span class="px-pc-name">{{ p.name }}</span><span class="px-pc-price">{% if p.price_from %}Dari {{ p.price_from | money }}{% else %}Semak harga{% endif %}</span></div>
+              <span class="px-pc-cart" aria-hidden="true">{% render 'px-icon', name: 'cart' %}</span>
+            </div>
+          </a>
+        {%- endfor -%}
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Produk laris Pro",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Tajuk", "default": "Paling laris" },
+    { "type": "textarea", "id": "text", "label": "Teks tepi tajuk" },
+    { "type": "text", "id": "all_label", "label": "Pautan semua produk", "default": "Semua produk" }
+  ],
+  "blocks": [
+    { "type": "card", "name": "Produk", "settings": [
+      { "type": "text", "id": "name", "label": "Nama" },
+      { "type": "text", "id": "price", "label": "Harga (cth. Dari RM20.00; kosong = Semak harga)" },
+      { "type": "url", "id": "url", "label": "Pautan" },
+      { "type": "text", "id": "asset", "label": "Fail gambar (assets/)" }
+    ] }
+  ],
+  "max_blocks": 8,
+  "presets": [{ "name": "Produk laris Pro" }]
+}
+{% endschema %}

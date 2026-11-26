@@ -1,0 +1,21 @@
+{%- comment -%} Pro reassurance row (cart / checkout): up to four items, line icon + text. {%- endcomment -%}
+<section class="px-shell px-trustrow">
+  {%- for block in section.blocks limit: 4 -%}
+    <div class="px-trustrow-item">{% render 'px-icon', name: block.settings.icon %}<span>{{ block.settings.text }}</span></div>
+  {%- endfor -%}
+</section>
+
+{% schema %}
+{
+  "name": "Jaminan Pro",
+  "blocks": [
+    { "type": "item", "name": "Jaminan", "settings": [
+      { "type": "select", "id": "icon", "label": "Ikon", "default": "shield", "options": [
+        { "value": "shield", "label": "Perisai" }, { "value": "truck", "label": "Lori" }, { "value": "bolt", "label": "Kilat" }, { "value": "chat", "label": "Chat" }, { "value": "box", "label": "Kotak" } ] },
+      { "type": "text", "id": "text", "label": "Teks", "default": "Pembayaran selamat" }
+    ] }
+  ],
+  "max_blocks": 4,
+  "presets": [{ "name": "Jaminan Pro" }]
+}
+{% endschema %}

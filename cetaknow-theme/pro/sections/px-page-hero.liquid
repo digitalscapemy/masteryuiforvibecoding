@@ -1,0 +1,32 @@
+{%- comment -%} Pro page banner (cart, checkout, account): navy band, label, title, text, optional order steps. {%- endcomment -%}
+{%- assign s = section.settings -%}
+<section class="px-phero">
+  <div class="px-shell px-phero-row">
+    <div>
+      {%- if s.kicker != blank -%}<span class="px-kicker">{{ s.kicker }}</span>{%- endif -%}
+      <h1>{{ s.title }}</h1>
+      {%- if s.text != blank -%}<p>{{ s.text }}</p>{%- endif -%}
+    </div>
+    {%- if s.step > 0 -%}
+      <ol class="px-steps" aria-label="Langkah order">
+        {%- assign names = 'Troli,Checkout,Bayar,Siap cetak' | split: ',' -%}
+        {%- for name in names -%}
+          <li class="{% if forloop.index < s.step %}is-done{% elsif forloop.index == s.step %}is-on{% endif %}"{% if forloop.index == s.step %} aria-current="step"{% endif %}><span>{{ forloop.index }}</span>{{ name }}</li>
+        {%- endfor -%}
+      </ol>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Banner halaman Pro",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Label kecil" },
+    { "type": "text", "id": "title", "label": "Tajuk", "default": "Troli awak" },
+    { "type": "textarea", "id": "text", "label": "Teks" },
+    { "type": "range", "id": "step", "label": "Langkah order (0 = sorok)", "min": 0, "max": 4, "step": 1, "default": 0 }
+  ],
+  "presets": [{ "name": "Banner halaman Pro" }]
+}
+{% endschema %}
