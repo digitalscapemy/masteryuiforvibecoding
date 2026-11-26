@@ -117,44 +117,27 @@ svg *{transform-box:fill-box}
 }
 </style>
 <style data-src="assets/dock.css">
-/* Bottom bar shared by the topic slides: [>_] AI Prompt: "…" [Copy]  |  [cloud] Remember: …
+/* Bottom bar shared by the topic slides: one line, [cloud] Remember: …
    Markup:
-   <div class="dock" style="top:912px">
-     <div class="d-term"><svg viewBox="0 0 60 40"><path d="M6 6l16 14L6 34"/><path class="cur" d="M30 34h24"/></svg></div>
-     <p class="d-prompt" id="pr"><b>AI Prompt:</b> “…”</p>
-     <button class="d-copy" data-copy="#pr q">Copy</button>
-     <div class="d-sep"></div>
-     <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b><br>…</p></div>
+   <div class="dock" style="top:948px">
+     <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b> …</p></div>
    </div>
-   The cloud symbol comes from assets/cloud.svg via <script src="assets/cloud.js">. Set --dock-at to shift its entrance. */
-.dock{position:absolute;left:52px;width:1816px;height:132px;border-radius:44px;display:flex;align-items:center;
-  border:2.5px solid rgba(255,255,255,.85);background:linear-gradient(90deg,rgba(246,130,31,.08),rgba(255,255,255,.02) 55%,rgba(255,255,255,.05));
+   Content area above it runs from 324px to 916px. Set --dock-at to shift its entrance. */
+.dock{position:absolute;left:52px;width:1816px;height:96px;border-radius:48px;display:flex;align-items:center;justify-content:center;
+  border:2.5px solid rgba(255,255,255,.85);background:linear-gradient(90deg,rgba(255,255,255,.03),rgba(246,130,31,.1) 50%,rgba(255,255,255,.03));
   box-shadow:0 0 24px rgba(255,255,255,.24),inset 0 0 26px rgba(255,255,255,.05);
   animation:dockIn 1s var(--dock-at,2.4s) cubic-bezier(.2,.8,.2,1) both}
-.d-term{flex:none;margin-left:40px;width:92px;height:68px;border-radius:14px;border:4px solid #F6821F;
-  box-shadow:0 0 16px rgba(246,130,31,.55);display:grid;place-items:center}
-.d-term svg{width:56px;height:36px;stroke:#F6821F;fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
-.d-term .cur{animation:dockCaret 1s steps(1) infinite}
-.d-prompt{flex:1;margin:0 0 0 26px;font-size:25px;line-height:33px;font-weight:500;color:#E8E8EC;letter-spacing:-.02em;
-  clip-path:inset(0 100% 0 0);animation:dockReveal 1.4s calc(var(--dock-at,2.4s) + .4s) cubic-bezier(.5,0,.3,1) forwards}
-.d-prompt b{color:#FFB25E;font-weight:800}
-.d-copy{flex:none;margin-left:20px;font:800 20px/1 Inter,system-ui,sans-serif;color:#FFB25E;cursor:pointer;padding:12px 18px;border-radius:999px;
-  background:#0b0b0c;border:2px solid rgba(246,130,31,.7);transition:background .2s,color .2s;animation:dockFade .7s calc(var(--dock-at,2.4s) + 1s) both}
-.d-copy:hover,.d-copy.on{background:#F6821F;color:#160800}
-.d-sep{flex:none;width:2px;height:84px;background:rgba(255,255,255,.7);margin:0 28px}
-.d-rem{flex:none;display:flex;align-items:center;gap:22px;margin-right:44px;
-  animation:dockFade .7s calc(var(--dock-at,2.4s) + .6s) cubic-bezier(.2,.8,.2,1) both}
-.d-rem svg{flex:none;width:84px;height:54px;fill:#F6821F;filter:drop-shadow(0 0 10px rgba(246,130,31,.5));
+.d-rem{flex:none;display:flex;align-items:center;gap:22px;
+  animation:dockFade .7s calc(var(--dock-at,2.4s) + .4s) cubic-bezier(.2,.8,.2,1) both}
+.d-rem svg{flex:none;width:72px;height:46px;fill:#F6821F;filter:drop-shadow(0 0 10px rgba(246,130,31,.5));
   animation:dockGlow 3s calc(var(--dock-at,2.4s) + 1.2s) ease-in-out infinite}
-.d-rem p{margin:0;font-size:29px;line-height:36px;font-weight:500;letter-spacing:-.025em;white-space:nowrap}
-.d-rem p b{font-weight:800}
+.d-rem p{margin:0;font-size:32px;line-height:40px;font-weight:500;letter-spacing:-.025em;white-space:nowrap;color:#E8E8EC}
+.d-rem p b{font-weight:800;color:#FFB25E;margin-right:6px}
 @keyframes dockIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
 @keyframes dockFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes dockReveal{to{clip-path:inset(0 0 0 0)}}
-@keyframes dockCaret{50%{opacity:0}}
 @keyframes dockGlow{50%{filter:drop-shadow(0 0 22px rgba(246,130,31,.9))}}
 @media (prefers-reduced-motion:reduce){
-  .dock,.d-prompt,.d-rem,.d-rem svg,.d-term .cur,.d-copy{animation:none!important;clip-path:none!important}
+  .dock,.d-rem,.d-rem svg{animation:none!important}
 }
 </style>
 <style>
@@ -177,29 +160,29 @@ svg *{transform-box:fill-box}
 .half.plain{background:repeating-linear-gradient(90deg,#ff5c60 0 22px,transparent 22px 36px)}
 .half .pl{position:absolute;left:50%;top:-58px;margin-left:-24px;width:48px;height:48px;color:#fff;transition:color .3s}
 .half.lock .pl{color:var(--or)}.half.plain .pl{color:#ff8a8d}
-.half .cap{position:absolute;left:0;right:0;top:30px;text-align:center;font-size:20px;font-weight:700;color:var(--soft)}
+.half .cap{position:absolute;left:0;right:0;top:30px;text-align:center;font-size:23px;font-weight:700;color:var(--soft)}
 .loop{position:absolute;left:660px;top:-58px;width:480px;height:110px;opacity:0;transition:opacity .3s}
 .loop path{fill:none;stroke:#ff5c60;stroke-width:5;stroke-dasharray:16 12;animation:flow 0.8s linear infinite}
 .loop text{fill:#ff8a8d;font:800 18px Inter,sans-serif}
 @keyframes flow{to{stroke-dashoffset:-28}}
 .m-flex .loop{opacity:1}
 
-.brw{position:absolute;left:74px;top:688px;width:1240px;height:196px;padding:0;overflow:hidden;animation:cardIn .9s 1.5s var(--ease) both}
+.brw{position:absolute;left:74px;top:640px;width:1240px;height:276px;padding:0;overflow:hidden;animation:cardIn .9s 1.5s var(--ease) both}
 .brw .bar2{display:flex;align-items:center;gap:14px;height:62px;padding:0 22px;background:rgba(255,255,255,.05);border-bottom:2px solid rgba(255,255,255,.1)}
 .brw .dots{display:flex;gap:8px}.brw .dots i{width:13px;height:13px;border-radius:50%;background:#3a3a40}
 .brw .url{flex:1;display:flex;align-items:center;gap:10px;height:40px;padding:0 16px;border-radius:12px;background:#0b0b0c;font:700 21px 'JetBrains Mono',monospace;color:var(--body)}
 .brw .url svg{width:22px;height:22px;color:var(--or)}
-.brw .body{display:flex;align-items:center;gap:22px;padding:22px 30px}
-.brw .body .big{font-size:36px;font-weight:900;letter-spacing:-.02em}
-.brw .body p{margin:4px 0 0;font-size:23px;line-height:30px;color:var(--soft);font-weight:500}
+.brw .body{display:flex;align-items:center;gap:22px;height:210px;padding:0 40px}
+.brw .body .big{font-size:52px;font-weight:900;letter-spacing:-.02em}
+.brw .body p{margin:6px 0 0;font-size:27px;line-height:30px;color:var(--soft);font-weight:500}
 .brw.err .big{color:#ff8a8d}.brw.ok .big{color:var(--or-soft)}.brw.meh .big{color:#ffd59a}
 
-.also{position:absolute;left:1350px;top:324px;width:500px;height:560px;padding:30px 30px;display:flex;flex-direction:column;justify-content:center;animation:cardIn .9s 1.4s var(--ease) both}
+.also{position:absolute;left:1350px;top:324px;width:500px;height:592px;padding:30px 30px;display:flex;flex-direction:column;justify-content:flex-start;animation:cardIn .9s 1.4s var(--ease) both}
 .also small{font-size:18px;font-weight:900;letter-spacing:.12em;color:var(--soft)}
-.it{display:flex;align-items:center;gap:16px;margin-top:26px;padding:22px 20px;border-radius:18px;background:rgba(255,255,255,.04);width:100%;border:0;color:#fff;font-family:inherit;text-align:left;cursor:pointer}
+.it{flex:1;display:flex;align-items:center;gap:16px;margin-top:22px;padding:22px 20px;border-radius:18px;background:rgba(255,255,255,.04);width:100%;border:0;color:#fff;font-family:inherit;text-align:left;cursor:pointer}
 .it .tx{flex:1}
-.it b{display:block;font-size:28px;font-weight:800}
-.it span{display:block;margin-top:6px;font-size:21px;line-height:28px;color:var(--soft);font-weight:500}
+.it b{display:block;font-size:31px;font-weight:800}
+.it span{display:block;margin-top:6px;font-size:24px;line-height:28px;color:var(--soft);font-weight:500}
 .it .val{flex:none;font:800 22px 'JetBrains Mono',monospace;color:var(--or-soft)}
 .auto{margin-top:16px;padding:14px 18px;border-radius:16px;border:2px dashed rgba(246,130,31,.6);font-size:20px;line-height:28px;color:#ffe2c4;font-weight:600}
 </style>
@@ -213,7 +196,7 @@ svg *{transform-box:fill-box}
     <p>Set <b>Minimum TLS Version</b> to 1.2 (default is 1.0; 1.3 if all users have modern browsers). Or use a free <b>Cloudflare Origin Certificate</b> on the server. Enable <b>HSTS</b> last: browsers remember it for the whole max-age.</p></div></div>
   <h1 class="title"><span>SSL modes: <em>the setting that breaks sites</em></span></h1>
   <div class="bar"></div>
-  <p class="hook">You turned on the orange cloud. Now the site says <b>"too many redirects"</b>. Pick a mode:</p>
+  <p class="hook">Orange cloud on, then <b>"too many redirects"</b>. Tap a mode:</p>
 
   <div class="seg" id="seg">
     <button data-m="flex" class="bad"><small>AVOID</small>Flexible</button>
@@ -231,29 +214,25 @@ svg *{transform-box:fill-box}
   </div>
 
   <div class="brw glass" id="brw">
-    <div class="bar2"><span class="dots"><i></i><i></i><i></i></span><div class="url"><svg viewBox="0 0 24 24"><use href="#lock"/></svg>https://sitiscakes.com</div></div>
+    <div class="bar2"><span class="dots"><i></i><i></i><i></i></span><div class="url"><svg viewBox="0 0 24 24"><use href="#lock"/></svg>https://sample.com</div></div>
     <div class="body"><div><div class="big" id="bb"></div><p id="bp"></p></div></div>
   </div>
 
   <div class="also glass o">
     <small>ALSO CHECK</small>
-    <button class="it on"><div class="tx"><b>Always Use HTTPS</b><span>http visitors are sent to https</span></div><i class="sw"></i></button>
-    <div class="it"><div class="tx"><b>Server certificate</b><span>EasyPanel makes one for you (free)</span></div></div>
+    <button class="it on"><div class="tx"><b>Always Use HTTPS</b><span>http → https</span></div><i class="sw"></i></button>
+    <div class="it"><div class="tx"><b>Server certificate</b><span>EasyPanel adds it, free</span></div></div>
   </div>
 
-  <div class="dock" style="top:912px">
-    <div class="d-term"><svg viewBox="0 0 60 40"><path d="M6 6l16 14L6 34"/><path class="cur" d="M30 34h24"/></svg></div>
-    <p class="d-prompt"><b>AI Prompt:</b> <q id="pr">My site shows "too many redirects" after turning on Cloudflare. My app is on EasyPanel. How do I switch to Full (strict)?</q></p>
-    <button class="d-copy" data-copy="#pr">Copy</button>
-    <div class="d-sep"></div>
-    <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b><br>Full (strict). Never Flexible.</p></div>
+  <div class="dock" style="top:948px">
+    <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b> Full (strict). Never Flexible.</p></div>
   </div>
 </div>
 <script>
 const M={
-  flex:['lock','plain','https','plain http','Too many redirects','The page bounces between http and https forever, and never loads.','err'],
-  full:['lock','lock','https','https, cert NOT checked','It loads','Locked all the way, but Cloudflare does not check who the server is.','meh'],
-  strict:['lock','lock','https','https + valid cert','Secure','Locked all the way, and Cloudflare checks it is really your server.','ok']
+  flex:['lock','plain','https','plain http','Too many redirects','Loops between http and https. Never loads.','err'],
+  full:['lock','lock','https','https, cert NOT checked','It loads','Locked, but the server is not checked.','meh'],
+  strict:['lock','lock','https','https + valid cert','Secure','Locked, and the server is checked.','ok']
 };
 const $=id=>document.getElementById(id), stage=$('stage');
 function set(m){ const d=M[m];

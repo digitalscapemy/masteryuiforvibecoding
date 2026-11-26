@@ -117,61 +117,44 @@ svg *{transform-box:fill-box}
 }
 </style>
 <style data-src="assets/dock.css">
-/* Bottom bar shared by the topic slides: [>_] AI Prompt: "…" [Copy]  |  [cloud] Remember: …
+/* Bottom bar shared by the topic slides: one line, [cloud] Remember: …
    Markup:
-   <div class="dock" style="top:912px">
-     <div class="d-term"><svg viewBox="0 0 60 40"><path d="M6 6l16 14L6 34"/><path class="cur" d="M30 34h24"/></svg></div>
-     <p class="d-prompt" id="pr"><b>AI Prompt:</b> “…”</p>
-     <button class="d-copy" data-copy="#pr q">Copy</button>
-     <div class="d-sep"></div>
-     <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b><br>…</p></div>
+   <div class="dock" style="top:948px">
+     <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b> …</p></div>
    </div>
-   The cloud symbol comes from assets/cloud.svg via <script src="assets/cloud.js">. Set --dock-at to shift its entrance. */
-.dock{position:absolute;left:52px;width:1816px;height:132px;border-radius:44px;display:flex;align-items:center;
-  border:2.5px solid rgba(255,255,255,.85);background:linear-gradient(90deg,rgba(246,130,31,.08),rgba(255,255,255,.02) 55%,rgba(255,255,255,.05));
+   Content area above it runs from 324px to 916px. Set --dock-at to shift its entrance. */
+.dock{position:absolute;left:52px;width:1816px;height:96px;border-radius:48px;display:flex;align-items:center;justify-content:center;
+  border:2.5px solid rgba(255,255,255,.85);background:linear-gradient(90deg,rgba(255,255,255,.03),rgba(246,130,31,.1) 50%,rgba(255,255,255,.03));
   box-shadow:0 0 24px rgba(255,255,255,.24),inset 0 0 26px rgba(255,255,255,.05);
   animation:dockIn 1s var(--dock-at,2.4s) cubic-bezier(.2,.8,.2,1) both}
-.d-term{flex:none;margin-left:40px;width:92px;height:68px;border-radius:14px;border:4px solid #F6821F;
-  box-shadow:0 0 16px rgba(246,130,31,.55);display:grid;place-items:center}
-.d-term svg{width:56px;height:36px;stroke:#F6821F;fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
-.d-term .cur{animation:dockCaret 1s steps(1) infinite}
-.d-prompt{flex:1;margin:0 0 0 26px;font-size:25px;line-height:33px;font-weight:500;color:#E8E8EC;letter-spacing:-.02em;
-  clip-path:inset(0 100% 0 0);animation:dockReveal 1.4s calc(var(--dock-at,2.4s) + .4s) cubic-bezier(.5,0,.3,1) forwards}
-.d-prompt b{color:#FFB25E;font-weight:800}
-.d-copy{flex:none;margin-left:20px;font:800 20px/1 Inter,system-ui,sans-serif;color:#FFB25E;cursor:pointer;padding:12px 18px;border-radius:999px;
-  background:#0b0b0c;border:2px solid rgba(246,130,31,.7);transition:background .2s,color .2s;animation:dockFade .7s calc(var(--dock-at,2.4s) + 1s) both}
-.d-copy:hover,.d-copy.on{background:#F6821F;color:#160800}
-.d-sep{flex:none;width:2px;height:84px;background:rgba(255,255,255,.7);margin:0 28px}
-.d-rem{flex:none;display:flex;align-items:center;gap:22px;margin-right:44px;
-  animation:dockFade .7s calc(var(--dock-at,2.4s) + .6s) cubic-bezier(.2,.8,.2,1) both}
-.d-rem svg{flex:none;width:84px;height:54px;fill:#F6821F;filter:drop-shadow(0 0 10px rgba(246,130,31,.5));
+.d-rem{flex:none;display:flex;align-items:center;gap:22px;
+  animation:dockFade .7s calc(var(--dock-at,2.4s) + .4s) cubic-bezier(.2,.8,.2,1) both}
+.d-rem svg{flex:none;width:72px;height:46px;fill:#F6821F;filter:drop-shadow(0 0 10px rgba(246,130,31,.5));
   animation:dockGlow 3s calc(var(--dock-at,2.4s) + 1.2s) ease-in-out infinite}
-.d-rem p{margin:0;font-size:29px;line-height:36px;font-weight:500;letter-spacing:-.025em;white-space:nowrap}
-.d-rem p b{font-weight:800}
+.d-rem p{margin:0;font-size:32px;line-height:40px;font-weight:500;letter-spacing:-.025em;white-space:nowrap;color:#E8E8EC}
+.d-rem p b{font-weight:800;color:#FFB25E;margin-right:6px}
 @keyframes dockIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
 @keyframes dockFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes dockReveal{to{clip-path:inset(0 0 0 0)}}
-@keyframes dockCaret{50%{opacity:0}}
 @keyframes dockGlow{50%{filter:drop-shadow(0 0 22px rgba(246,130,31,.9))}}
 @media (prefers-reduced-motion:reduce){
-  .dock,.d-prompt,.d-rem,.d-rem svg,.d-term .cur,.d-copy{animation:none!important;clip-path:none!important}
+  .dock,.d-rem,.d-rem svg{animation:none!important}
 }
 </style>
 <style>
 /* LAYOUT: split screen, open shop window vs locked cabinet, with a presigned "ticket" that counts down */
-.side{position:absolute;top:324px;width:868px;height:560px;padding:28px 32px;animation:cardIn .9s var(--ease) both}
+.side{position:absolute;top:324px;width:868px;height:592px;padding:28px 32px;animation:cardIn .9s var(--ease) both}
 .pub{left:74px;animation-delay:1.1s}.prv{left:982px;animation-delay:1.3s}
 .side .hd{display:flex;align-items:center;gap:16px}
 .side .hd .ibox{width:64px;height:64px;border-radius:16px}.side .hd .ibox svg{width:34px;height:34px}
-.side h3{margin:0;font-size:34px;font-weight:900;letter-spacing:-.02em}
+.side h3{margin:0;font-size:38px;font-weight:900;letter-spacing:-.02em}
 .side .hd .chip{margin-left:auto}
-.side p.d{margin:10px 0 0;font-size:22px;line-height:30px;color:var(--soft);font-weight:500}
+.side p.d{margin:14px 0 0;font-size:26px;line-height:30px;color:var(--soft);font-weight:500}
 .url{margin-top:18px;display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:14px;background:#0b0b0c;border:2px solid rgba(255,255,255,.25);font:700 21px 'JetBrains Mono',monospace;color:var(--body)}
 .url b{color:var(--or-soft)}
 .grid{margin-top:18px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.ph{height:118px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(160deg,#2a1a0e,#0b0b0c);border:2px solid rgba(246,130,31,.45)}
+.ph{height:140px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(160deg,#2a1a0e,#0b0b0c);border:2px solid rgba(246,130,31,.45)}
 .ph svg{width:60px;height:60px;stroke:var(--or-soft);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.cab{margin-top:18px;height:160px;border-radius:18px;display:flex;align-items:center;gap:22px;padding:0 26px;background:#0b0b0c;border:2px solid rgba(255,255,255,.25)}
+.cab{margin-top:22px;height:170px;border-radius:18px;display:flex;align-items:center;gap:22px;padding:0 26px;background:#0b0b0c;border:2px solid rgba(255,255,255,.25)}
 .cab svg.lk{width:70px;height:70px;color:#fff}
 .cab .files{display:flex;gap:12px}
 .cab .files span{padding:10px 14px;border-radius:12px;border:2px solid rgba(255,255,255,.3);font:700 20px 'JetBrains Mono',monospace;color:var(--soft)}
@@ -197,39 +180,35 @@ svg *{transform-box:fill-box}
     <p>Browser uploads: issue a presigned <b>PUT</b> URL and add a <b>CORS</b> rule for your domain. Presigned POST is not supported. Validate type and size on the server before signing.</p></div></div>
   <h1 class="title"><span>Public or <em>private</em> files?</span></h1>
   <div class="bar"></div>
-  <p class="hook">Cake photos should be public. <b>Customer invoices should not.</b></p>
+  <p class="hook">Product photos: public. <b>Customer invoices: private.</b></p>
 
   <div class="side glass pub">
     <div class="hd"><div class="ibox o"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M12 10v10"/></svg></div><h3>Public bucket</h3><span class="chip o">shop window</span></div>
-    <p class="d">Product photos and logos. Anyone with the link can open them.</p>
-    <div class="url"><span>https://<b>files.sitiscakes.com</b>/red-velvet.webp</span></div>
+    <p class="d">Photos and logos. Anyone with the link.</p>
+    <div class="url"><span>https://<b>files.sample.com</b>/red-velvet.webp</span></div>
     <div class="grid">
       <div class="ph"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20v-7h12v7M8 13V9h8v4M12 9V6"/></svg></div>
       <div class="ph"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20v-7h12v7M8 13V9h8v4M12 9V6"/></svg></div>
       <div class="ph"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20v-7h12v7M8 13V9h8v4M12 9V6"/></svg></div>
       <div class="ph"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20v-7h12v7M8 13V9h8v4M12 9V6"/></svg></div>
     </div>
-    <div class="pubfoot">Connect a <b>custom domain</b> so Cloudflare caches the photos too. <b>r2.dev</b> is for testing only.</div>
+    <div class="pubfoot">Use a <b>custom domain</b>, so photos are cached too. <b>r2.dev</b> = testing only.</div>
   </div>
 
   <div class="side glass prv">
     <div class="hd"><div class="ibox"><svg viewBox="0 0 24 24"><use href="#lock"/></svg></div><h3>Private bucket</h3><span class="chip">locked cabinet</span></div>
-    <p class="d">Invoices, IC copies, receipts. Nobody can open them by URL.</p>
-    <div class="cab"><svg class="lk" viewBox="0 0 24 24"><use href="#lock"/></svg><div class="files"><span>INV-1042.pdf</span><span>IC-siti.jpg</span></div></div>
+    <p class="d">Invoices and IC copies. Locked by default.</p>
+    <div class="cab"><svg class="lk" viewBox="0 0 24 24"><use href="#lock"/></svg><div class="files"><span>INV-1042.pdf</span><span>IC-copy.jpg</span></div></div>
     <div class="try"><span>GET /INV-1042.pdf</span><span class="no">→ 403 Forbidden</span></div>
     <div class="ticket" id="tk">
       <button class="btn o" id="mk">Create presigned link</button>
-      <span class="tx" id="tx">a link that works for 5 minutes, then expires</span>
+      <span class="tx" id="tx">valid for 5 minutes</span>
       <span class="tm" id="tm"></span>
     </div>
   </div>
 
-  <div class="dock" style="top:912px">
-    <div class="d-term"><svg viewBox="0 0 60 40"><path d="M6 6l16 14L6 34"/><path class="cur" d="M30 34h24"/></svg></div>
-    <p class="d-prompt"><b>AI Prompt:</b> <q id="pr">R2 setup: public bucket on files.sitiscakes.com for photos; private one for invoices with 5-minute presigned URLs.</q></p>
-    <button class="d-copy" data-copy="#pr">Copy</button>
-    <div class="d-sep"></div>
-    <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b><br>Photos public. Documents presigned.</p></div>
+  <div class="dock" style="top:948px">
+    <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b> Photos public. Documents presigned.</p></div>
   </div>
 </div>
 <script>

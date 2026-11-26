@@ -38,6 +38,18 @@
       "port": 8767
     },
     {
+      "name": "mascot-preview",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8770",
+        "--directory",
+        "assets/autoposter-mascot"
+      ],
+      "port": 8770
+    },
+    {
       "name": "wsl-intro",
       "runtimeExecutable": "npx",
       "runtimeArgs": [

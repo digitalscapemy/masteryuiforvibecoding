@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-slide="02">
+<html lang="en" data-slide="01">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -128,26 +128,21 @@ svg *{transform-box:fill-box}
 .flag svg{width:60px;height:80px;stroke:#fff;fill:none;stroke-width:3;stroke-linecap:round}
 .flag svg .f{fill:var(--or);stroke:none}
 
-.card{position:absolute;top:420px;width:410px;min-height:450px;padding:24px 22px 20px;animation:cardIn .8s var(--ease) both}
+.card{position:absolute;top:420px;width:410px;height:624px;padding:30px 24px 24px;animation:cardIn .8s var(--ease) both}
 .card::before{content:"";position:absolute;left:50%;top:-30px;width:3px;height:30px;margin-left:-1.5px;background:linear-gradient(var(--or),rgba(246,130,31,.2))}
 .c1{left:35px;animation-delay:1.5s}.c2{left:475px;animation-delay:1.7s}.c3{left:915px;animation-delay:1.9s}.c4{left:1355px;animation-delay:2.1s}
 .card small{font-size:17px;font-weight:900;letter-spacing:.12em;color:var(--or-soft)}
-.card h2{margin:4px 0 6px;font-size:36px;line-height:42px;font-weight:900;letter-spacing:-.025em}
+.card h2{margin:6px 0 18px;font-size:40px;line-height:46px;font-weight:900;letter-spacing:-.025em}
 .card p{margin:0 0 14px;font-size:21px;line-height:28px;font-weight:500;color:var(--soft)}
-.l{display:flex;align-items:center;gap:12px;width:100%;margin-top:8px;padding:11px 12px;border-radius:14px;background:rgba(255,255,255,.04);border:2px solid transparent;
-  color:#fff;font:700 22px/1.2 Inter,sans-serif;letter-spacing:-.015em;text-align:left;cursor:pointer;transition:background .2s,border-color .2s,transform .2s var(--ease)}
+.l{display:flex;align-items:center;gap:12px;width:100%;margin-top:14px;padding:15px 14px;border-radius:14px;background:rgba(255,255,255,.04);border:2px solid transparent;
+  color:#fff;font:700 24px/1.2 Inter,sans-serif;letter-spacing:-.015em;text-align:left;cursor:pointer;transition:background .2s,border-color .2s,transform .2s var(--ease)}
 .l:hover{background:var(--or-dim);border-color:var(--or);transform:translateX(5px)}
 .l .no{flex:none;min-width:52px;padding:4px 6px;border-radius:8px;text-align:center;font:900 16px 'JetBrains Mono',monospace;background:#1b1c20;border:1.5px solid rgba(255,255,255,.4)}
-.l.sub{padding-left:24px;font-size:20px;font-weight:600;color:var(--body);background:none}
+.l.sub{padding-left:26px;font-size:22px;font-weight:600;color:var(--body);background:none}
 .l.sub .no{min-width:46px;font-size:14px;background:none;color:var(--soft)}
 .l .go{margin-left:auto;font-size:18px;color:var(--or-soft);opacity:0;transition:opacity .2s}
 .l:hover .go{opacity:1}
 
-.start{position:absolute;left:74px;top:946px;display:flex;align-items:center;gap:18px;animation:fadeUp .8s 2.4s var(--ease) both}
-.start .l{width:auto;margin:0;padding:14px 20px;font-size:23px}
-.start .l.fin{background:var(--or-dim);border-color:var(--or);box-shadow:0 0 18px var(--or-glow)}
-.start .arrow{font-size:28px;color:var(--soft)}
-.start .tap-hint{margin-left:30px}
 </style>
 </head>
 <body>
@@ -155,7 +150,7 @@ svg *{transform-box:fill-box}
   <div class="label"><span>Cloudflare Gatekeeper for Vibe Coders · <b class="part">Start here</b></span></div>
   <h1 class="title"><span>Class <em>agenda</em></span></h1>
   <div class="bar"></div>
-  <p class="hook">Four stops on the road from <b>sitiscakes.com</b> to your server. Tap any lesson to jump to it.</p>
+  <p class="hook">Four stops on the road from <b>your domain</b> to your server. Tap any lesson to jump to it.</p>
 
   <i class="road"></i><i class="runner"></i>
   <span class="stn s1">1</span><span class="stn s2">2</span><span class="stn s3">3</span><span class="stn s4">4</span>
@@ -183,12 +178,6 @@ svg *{transform-box:fill-box}
     <button class="l sub" data-go="07a"><span class="no">07A</span>Public or private files<span class="go">↗</span></button>
     <button class="l sub" data-go="07b"><span class="no">07B</span>Backups every night<span class="go">↗</span></button></div>
 
-  <div class="start">
-    <button class="l" data-go="02a"><span class="no">02A</span>First: Cloudflare stands in front<span class="go">↗</span></button>
-    <span class="arrow">→ … →</span>
-    <button class="l" data-go="08"><span class="no">08</span>The real setup<span class="go">↗</span></button>
-    <button class="l fin" data-go="09"><span class="no">09</span>Your Cloudflare checklist<span class="go">↗</span></button>
-  </div>
 </div>
 <script data-src="assets/cf.js">
 // Shared helpers for the Cloudflare slides:

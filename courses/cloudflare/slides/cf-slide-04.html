@@ -117,77 +117,60 @@ svg *{transform-box:fill-box}
 }
 </style>
 <style data-src="assets/dock.css">
-/* Bottom bar shared by the topic slides: [>_] AI Prompt: "…" [Copy]  |  [cloud] Remember: …
+/* Bottom bar shared by the topic slides: one line, [cloud] Remember: …
    Markup:
-   <div class="dock" style="top:912px">
-     <div class="d-term"><svg viewBox="0 0 60 40"><path d="M6 6l16 14L6 34"/><path class="cur" d="M30 34h24"/></svg></div>
-     <p class="d-prompt" id="pr"><b>AI Prompt:</b> “…”</p>
-     <button class="d-copy" data-copy="#pr q">Copy</button>
-     <div class="d-sep"></div>
-     <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b><br>…</p></div>
+   <div class="dock" style="top:948px">
+     <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b> …</p></div>
    </div>
-   The cloud symbol comes from assets/cloud.svg via <script src="assets/cloud.js">. Set --dock-at to shift its entrance. */
-.dock{position:absolute;left:52px;width:1816px;height:132px;border-radius:44px;display:flex;align-items:center;
-  border:2.5px solid rgba(255,255,255,.85);background:linear-gradient(90deg,rgba(246,130,31,.08),rgba(255,255,255,.02) 55%,rgba(255,255,255,.05));
+   Content area above it runs from 324px to 916px. Set --dock-at to shift its entrance. */
+.dock{position:absolute;left:52px;width:1816px;height:96px;border-radius:48px;display:flex;align-items:center;justify-content:center;
+  border:2.5px solid rgba(255,255,255,.85);background:linear-gradient(90deg,rgba(255,255,255,.03),rgba(246,130,31,.1) 50%,rgba(255,255,255,.03));
   box-shadow:0 0 24px rgba(255,255,255,.24),inset 0 0 26px rgba(255,255,255,.05);
   animation:dockIn 1s var(--dock-at,2.4s) cubic-bezier(.2,.8,.2,1) both}
-.d-term{flex:none;margin-left:40px;width:92px;height:68px;border-radius:14px;border:4px solid #F6821F;
-  box-shadow:0 0 16px rgba(246,130,31,.55);display:grid;place-items:center}
-.d-term svg{width:56px;height:36px;stroke:#F6821F;fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
-.d-term .cur{animation:dockCaret 1s steps(1) infinite}
-.d-prompt{flex:1;margin:0 0 0 26px;font-size:25px;line-height:33px;font-weight:500;color:#E8E8EC;letter-spacing:-.02em;
-  clip-path:inset(0 100% 0 0);animation:dockReveal 1.4s calc(var(--dock-at,2.4s) + .4s) cubic-bezier(.5,0,.3,1) forwards}
-.d-prompt b{color:#FFB25E;font-weight:800}
-.d-copy{flex:none;margin-left:20px;font:800 20px/1 Inter,system-ui,sans-serif;color:#FFB25E;cursor:pointer;padding:12px 18px;border-radius:999px;
-  background:#0b0b0c;border:2px solid rgba(246,130,31,.7);transition:background .2s,color .2s;animation:dockFade .7s calc(var(--dock-at,2.4s) + 1s) both}
-.d-copy:hover,.d-copy.on{background:#F6821F;color:#160800}
-.d-sep{flex:none;width:2px;height:84px;background:rgba(255,255,255,.7);margin:0 28px}
-.d-rem{flex:none;display:flex;align-items:center;gap:22px;margin-right:44px;
-  animation:dockFade .7s calc(var(--dock-at,2.4s) + .6s) cubic-bezier(.2,.8,.2,1) both}
-.d-rem svg{flex:none;width:84px;height:54px;fill:#F6821F;filter:drop-shadow(0 0 10px rgba(246,130,31,.5));
+.d-rem{flex:none;display:flex;align-items:center;gap:22px;
+  animation:dockFade .7s calc(var(--dock-at,2.4s) + .4s) cubic-bezier(.2,.8,.2,1) both}
+.d-rem svg{flex:none;width:72px;height:46px;fill:#F6821F;filter:drop-shadow(0 0 10px rgba(246,130,31,.5));
   animation:dockGlow 3s calc(var(--dock-at,2.4s) + 1.2s) ease-in-out infinite}
-.d-rem p{margin:0;font-size:29px;line-height:36px;font-weight:500;letter-spacing:-.025em;white-space:nowrap}
-.d-rem p b{font-weight:800}
+.d-rem p{margin:0;font-size:32px;line-height:40px;font-weight:500;letter-spacing:-.025em;white-space:nowrap;color:#E8E8EC}
+.d-rem p b{font-weight:800;color:#FFB25E;margin-right:6px}
 @keyframes dockIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
 @keyframes dockFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes dockReveal{to{clip-path:inset(0 0 0 0)}}
-@keyframes dockCaret{50%{opacity:0}}
 @keyframes dockGlow{50%{filter:drop-shadow(0 0 22px rgba(246,130,31,.9))}}
 @media (prefers-reduced-motion:reduce){
-  .dock,.d-prompt,.d-rem,.d-rem svg,.d-term .cur,.d-copy{animation:none!important;clip-path:none!important}
+  .dock,.d-rem,.d-rem svg{animation:none!important}
 }
 </style>
 <style>
 /* LAYOUT: "the internet" on the left, a switch in the middle, two phonebooks stacked on the right */
-.net{position:absolute;left:74px;top:369px;width:330px;height:470px;padding:40px 30px;text-align:center;animation:cardIn .9s 1.1s var(--ease) both}
+.net{position:absolute;left:74px;top:385px;width:330px;height:470px;padding:40px 30px;text-align:center;animation:cardIn .9s 1.1s var(--ease) both}
 .net .globe{width:150px;height:150px;margin:10px auto 0;stroke:#fff;fill:none;stroke-width:1.6;animation:spin 30s linear infinite}
-.net h3{margin:20px 0 6px;font-size:32px;font-weight:900}
-.net p{margin:0;font-size:22px;line-height:30px;color:var(--soft);font-weight:500}
+.net h3{margin:24px 0 8px;font-size:36px;font-weight:900}
+.net p{margin:0;font-size:24px;line-height:30px;color:var(--soft);font-weight:500}
 .net code{display:block;margin-top:18px;padding:10px;border-radius:12px;background:#0b0b0c;border:2px solid rgba(255,255,255,.25);font-size:19px;color:var(--or-soft)}
 
-.ask{position:absolute;left:430px;top:420px;width:420px;height:340px;animation:fadeIn .8s 1.9s both}
+.ask{position:absolute;left:430px;top:436px;width:420px;height:340px;animation:fadeIn .8s 1.9s both}
 .ask svg{position:absolute;inset:0;width:420px;height:340px;overflow:visible}
 .ask .ln{fill:none;stroke-width:6;stroke-linecap:round;transition:opacity .5s,stroke .5s}
 .ask .to-ex{stroke:#fff;opacity:1}.ask .to-cf{stroke:var(--or);opacity:.12}
 .moved .ask .to-ex{opacity:.12}.moved .ask .to-cf{opacity:1;filter:drop-shadow(0 0 10px var(--or))}
 .ask .dash{stroke-dasharray:14 14;animation:flow 1s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-28}}
-.switch{position:absolute;left:470px;top:540px;width:340px;padding:18px 20px;border-radius:24px;display:flex;align-items:center;gap:16px;cursor:pointer;
+.switch{position:absolute;left:470px;top:556px;width:340px;padding:18px 20px;border-radius:24px;display:flex;align-items:center;gap:16px;cursor:pointer;
   background:#0b0b0c;border:2.5px solid rgba(255,255,255,.8);color:#fff;font:800 24px Inter,sans-serif;box-shadow:0 0 22px rgba(255,255,255,.2);animation:pop .7s 1.8s var(--pop) both}
 .switch small{display:block;font-size:17px;font-weight:700;color:var(--soft);letter-spacing:.06em;text-transform:uppercase}
 .moved .switch{border-color:var(--or);box-shadow:0 0 30px var(--or-glow)}
 
-.book{position:absolute;left:880px;width:970px;height:262px;padding:22px 30px;display:flex;gap:30px;transition:opacity .5s,filter .5s,border-color .5s,box-shadow .5s;animation:cardIn .9s var(--ease) both}
-.book.ex{top:324px;animation-delay:1.3s}.book.cf{top:622px;animation-delay:1.5s}
+.book{position:absolute;left:880px;width:970px;height:280px;padding:22px 30px;display:flex;gap:30px;transition:opacity .5s,filter .5s,border-color .5s,box-shadow .5s;animation:cardIn .9s var(--ease) both}
+.book.ex{top:324px;animation-delay:1.3s}.book.cf{top:636px;animation-delay:1.5s}
 .book .spine{flex:none;width:150px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-size:24px;font-weight:900;
   background:linear-gradient(160deg,#2a2a2f,#0a0a0b);border:2px solid rgba(255,255,255,.4)}
 .book.cf .spine svg{width:90px;height:56px;fill:var(--or)}
 .book.ex .spine i{font-style:normal;font-size:54px}
-.recs{flex:1;display:flex;flex-direction:column;gap:8px;font:700 21px 'JetBrains Mono',monospace}
+.recs{flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px;padding-right:150px;font:700 26px 'JetBrains Mono',monospace}
 .recs .tabs{display:flex;gap:10px;margin-bottom:4px;font-family:Inter,sans-serif}
 .recs .tabs span{padding:6px 14px;border-radius:10px;font-size:18px;font-weight:900;letter-spacing:.06em;background:#151517;border:1.5px solid rgba(255,255,255,.25)}
 .recs .tabs .w{border-color:rgba(255,255,255,.6)}.recs .tabs .m{border-color:var(--or);color:var(--or-soft)}
-.recs .r{display:grid;grid-template-columns:96px 120px 1fr;gap:12px;padding:6px 12px;border-radius:10px;background:rgba(255,255,255,.035)}
+.recs .r{display:grid;grid-template-columns:130px 90px 1fr;gap:12px;padding:14px 18px;border-radius:10px;background:rgba(255,255,255,.035)}
 .recs .r b{color:var(--or-soft)}
 .recs .r.m b{color:#ffcf9a}
 .recs .r span:last-child{color:var(--body);font-weight:500}
@@ -198,7 +181,7 @@ svg *{transform-box:fill-box}
 .book.cf{opacity:.55}
 .moved .book.cf{opacity:1;border-color:var(--or);box-shadow:0 0 30px var(--or-glow)}
 .wait{position:absolute;left:74px;top:850px;display:none}
-.ttl{position:absolute;left:440px;top:776px;width:420px;text-align:center;font-size:22px;font-weight:700;color:var(--soft);animation:fadeIn .6s 2.2s both}
+.ttl{position:absolute;left:440px;top:800px;width:420px;text-align:center;font-size:24px;font-weight:700;color:var(--soft);animation:fadeIn .6s 2.2s both}
 .ttl b{color:var(--or-soft)}
 </style>
 </head>
@@ -207,31 +190,30 @@ svg *{transform-box:fill-box}
   <div class="label"><span>Cloudflare Gatekeeper for Vibe Coders · <b class="part">Part 1 · Domain &amp; DNS</b></span></div>
   <div class="pro"><button>PRO</button><div class="note" data-tap><small>PRO NOTE</small>
     <p>"Propagation" is really caching. Resolvers keep old answers until the <b>TTL</b> runs out, and a nameserver change waits on the TLD's TTL.</p>
-    <p>Check what the internet sees: <code>dig sitiscakes.com NS +short</code> or <code>nslookup</code>.</p>
+    <p>Check what the internet sees: <code>dig sample.com NS +short</code> or <code>nslookup</code>.</p>
+    <p>Before switching, copy <b>every</b> record (MX, TXT too), or email stops.</p>
     <p>A CNAME cannot sit on the root in standard DNS. Cloudflare allows it through <b>CNAME flattening</b>.</p></div></div>
   <h1 class="title"><span>Nameservers: <em>who holds the phonebook</em></span></h1>
   <div class="bar"></div>
-  <p class="hook">You added an A record. Nothing happens. The internet <b>still reads your registrar's phonebook.</b></p>
+  <p class="hook">You added a record. Nothing happened. <b>The internet reads the other phonebook.</b></p>
 
   <div class="net glass">
     <svg class="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20M4.5 6.5h15M4.5 17.5h15"/></svg>
     <h3>The internet</h3>
-    <p>"Where is sitiscakes.com?"<br>It reads only one phonebook.</p>
+    <p>Reads only <b style="color:#fff">one</b> phonebook.</p>
   </div>
 
   <div class="ask"><svg viewBox="0 0 420 340">
     <path class="ln to-ex dash" d="M0 160 C150 160 220 40 420 40"/>
     <path class="ln to-cf dash" d="M0 160 C150 160 220 300 420 300"/></svg></div>
   <button class="switch" id="sw"><i class="sw" id="swi"></i><span><small>Nameservers point to</small><span id="swt">Registrar</span></span></button>
-  <div class="ttl">Changes take <b>minutes to 48 hours.</b><br>Don't keep changing things.</div>
+  <div class="ttl">Switch takes <b>minutes to 48 hours.</b></div>
 
   <div class="book glass ex">
     <div class="spine"><svg class="ico" viewBox="0 0 24 24" style="width:56px;height:56px"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5A2.5 2.5 0 0 1 6.5 19H20v3H6.5"/><path d="M9 7h7M9 11h5"/></svg>Registrar</div>
     <div class="recs">
-      <div class="tabs"><span class="w">WEB</span><span class="m">EMAIL</span></div>
       <div class="r"><b>A</b><span>@</span><span>old hosting IP</span></div>
       <div class="r m"><b>MX</b><span>@</span><span>mail server</span></div>
-      <div class="r m"><b>TXT</b><span>@</span><span>email proof</span></div>
     </div>
     <span class="chip tag live">In charge</span><span class="chip tag old">Ignored now</span>
   </div>
@@ -239,20 +221,14 @@ svg *{transform-box:fill-box}
   <div class="book glass cf">
     <div class="spine"><svg viewBox="0 0 64 40"><use href="#cf"/></svg>Cloudflare</div>
     <div class="recs">
-      <div class="tabs"><span class="w">WEB · A, CNAME</span><span class="m">EMAIL · MX, TXT</span></div>
       <div class="r"><b>A</b><span>@</span><span>203.0.113.10</span></div>
-      <div class="r"><b>CNAME</b><span>www</span><span>sitiscakes.com</span></div>
-      <div class="r m"><b>MX/TXT</b><span>@</span><span>keep them!</span></div>
+      <div class="r m"><b>MX</b><span>@</span><span>copied over</span></div>
     </div>
     <span class="chip tag ign">Ignored</span><span class="chip o tag live">In charge</span>
   </div>
 
-  <div class="dock" style="top:912px">
-    <div class="d-term"><svg viewBox="0 0 60 40"><path d="M6 6l16 14L6 34"/><path class="cur" d="M30 34h24"/></svg></div>
-    <p class="d-prompt"><b>AI Prompt:</b> <q id="pr">Here are my DNS records [paste]. Which are for the website, which for email, and what must I keep?</q></p>
-    <button class="d-copy" data-copy="#pr">Copy</button>
-    <div class="d-sep"></div>
-    <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b><br>Records: where. Nameservers: who.</p></div>
+  <div class="dock" style="top:948px">
+    <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b> Records: where. Nameservers: who.</p></div>
   </div>
 </div>
 <script>

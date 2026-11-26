@@ -117,49 +117,32 @@ svg *{transform-box:fill-box}
 }
 </style>
 <style data-src="assets/dock.css">
-/* Bottom bar shared by the topic slides: [>_] AI Prompt: "…" [Copy]  |  [cloud] Remember: …
+/* Bottom bar shared by the topic slides: one line, [cloud] Remember: …
    Markup:
-   <div class="dock" style="top:912px">
-     <div class="d-term"><svg viewBox="0 0 60 40"><path d="M6 6l16 14L6 34"/><path class="cur" d="M30 34h24"/></svg></div>
-     <p class="d-prompt" id="pr"><b>AI Prompt:</b> “…”</p>
-     <button class="d-copy" data-copy="#pr q">Copy</button>
-     <div class="d-sep"></div>
-     <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b><br>…</p></div>
+   <div class="dock" style="top:948px">
+     <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b> …</p></div>
    </div>
-   The cloud symbol comes from assets/cloud.svg via <script src="assets/cloud.js">. Set --dock-at to shift its entrance. */
-.dock{position:absolute;left:52px;width:1816px;height:132px;border-radius:44px;display:flex;align-items:center;
-  border:2.5px solid rgba(255,255,255,.85);background:linear-gradient(90deg,rgba(246,130,31,.08),rgba(255,255,255,.02) 55%,rgba(255,255,255,.05));
+   Content area above it runs from 324px to 916px. Set --dock-at to shift its entrance. */
+.dock{position:absolute;left:52px;width:1816px;height:96px;border-radius:48px;display:flex;align-items:center;justify-content:center;
+  border:2.5px solid rgba(255,255,255,.85);background:linear-gradient(90deg,rgba(255,255,255,.03),rgba(246,130,31,.1) 50%,rgba(255,255,255,.03));
   box-shadow:0 0 24px rgba(255,255,255,.24),inset 0 0 26px rgba(255,255,255,.05);
   animation:dockIn 1s var(--dock-at,2.4s) cubic-bezier(.2,.8,.2,1) both}
-.d-term{flex:none;margin-left:40px;width:92px;height:68px;border-radius:14px;border:4px solid #F6821F;
-  box-shadow:0 0 16px rgba(246,130,31,.55);display:grid;place-items:center}
-.d-term svg{width:56px;height:36px;stroke:#F6821F;fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
-.d-term .cur{animation:dockCaret 1s steps(1) infinite}
-.d-prompt{flex:1;margin:0 0 0 26px;font-size:25px;line-height:33px;font-weight:500;color:#E8E8EC;letter-spacing:-.02em;
-  clip-path:inset(0 100% 0 0);animation:dockReveal 1.4s calc(var(--dock-at,2.4s) + .4s) cubic-bezier(.5,0,.3,1) forwards}
-.d-prompt b{color:#FFB25E;font-weight:800}
-.d-copy{flex:none;margin-left:20px;font:800 20px/1 Inter,system-ui,sans-serif;color:#FFB25E;cursor:pointer;padding:12px 18px;border-radius:999px;
-  background:#0b0b0c;border:2px solid rgba(246,130,31,.7);transition:background .2s,color .2s;animation:dockFade .7s calc(var(--dock-at,2.4s) + 1s) both}
-.d-copy:hover,.d-copy.on{background:#F6821F;color:#160800}
-.d-sep{flex:none;width:2px;height:84px;background:rgba(255,255,255,.7);margin:0 28px}
-.d-rem{flex:none;display:flex;align-items:center;gap:22px;margin-right:44px;
-  animation:dockFade .7s calc(var(--dock-at,2.4s) + .6s) cubic-bezier(.2,.8,.2,1) both}
-.d-rem svg{flex:none;width:84px;height:54px;fill:#F6821F;filter:drop-shadow(0 0 10px rgba(246,130,31,.5));
+.d-rem{flex:none;display:flex;align-items:center;gap:22px;
+  animation:dockFade .7s calc(var(--dock-at,2.4s) + .4s) cubic-bezier(.2,.8,.2,1) both}
+.d-rem svg{flex:none;width:72px;height:46px;fill:#F6821F;filter:drop-shadow(0 0 10px rgba(246,130,31,.5));
   animation:dockGlow 3s calc(var(--dock-at,2.4s) + 1.2s) ease-in-out infinite}
-.d-rem p{margin:0;font-size:29px;line-height:36px;font-weight:500;letter-spacing:-.025em;white-space:nowrap}
-.d-rem p b{font-weight:800}
+.d-rem p{margin:0;font-size:32px;line-height:40px;font-weight:500;letter-spacing:-.025em;white-space:nowrap;color:#E8E8EC}
+.d-rem p b{font-weight:800;color:#FFB25E;margin-right:6px}
 @keyframes dockIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
 @keyframes dockFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes dockReveal{to{clip-path:inset(0 0 0 0)}}
-@keyframes dockCaret{50%{opacity:0}}
 @keyframes dockGlow{50%{filter:drop-shadow(0 0 22px rgba(246,130,31,.9))}}
 @media (prefers-reduced-motion:reduce){
-  .dock,.d-prompt,.d-rem,.d-rem svg,.d-term .cur,.d-copy{animation:none!important;clip-path:none!important}
+  .dock,.d-rem,.d-rem svg{animation:none!important}
 }
 </style>
 <style>
 /* LAYOUT: a live request log streaming past the gate (left) + 4 guard controls in a 2x2 grid (right) */
-.log{position:absolute;left:74px;top:324px;width:900px;height:560px;padding:0;overflow:hidden;animation:cardIn .9s 1.1s var(--ease) both}
+.log{position:absolute;left:74px;top:324px;width:900px;height:592px;padding:0;overflow:hidden;animation:cardIn .9s 1.1s var(--ease) both}
 .lh{display:flex;align-items:center;gap:14px;height:62px;padding:0 26px;border-bottom:2px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);font-size:20px;font-weight:900;letter-spacing:.1em;color:var(--soft)}
 .lh .live{display:inline-flex;align-items:center;gap:8px;color:#ff8a8d}
 .lh .live::before{content:"";width:12px;height:12px;border-radius:50%;background:#ff5c60;animation:blip 1s infinite}
@@ -179,13 +162,13 @@ svg *{transform-box:fill-box}
 .v.leak{background:var(--red);color:#fff}
 
 .grid{position:absolute;left:1004px;top:324px;width:846px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.t{position:relative;height:270px;padding:24px 26px;display:flex;flex-direction:column;text-align:left;color:#fff;font-family:inherit;animation:cardIn .8s var(--ease) both}
+.t{position:relative;height:286px;padding:24px 26px;display:flex;flex-direction:column;text-align:left;color:#fff;font-family:inherit;animation:cardIn .8s var(--ease) both}
 .t:nth-child(1){animation-delay:1.3s}.t:nth-child(2){animation-delay:1.4s}.t:nth-child(3){animation-delay:1.5s}.t:nth-child(4){animation-delay:1.6s}
 .t .top{display:flex;align-items:center;gap:14px}
 .t .ibox{width:64px;height:64px;border-radius:16px}.t .ibox svg{width:34px;height:34px}
-.t h3{margin:16px 0 6px;font-size:29px;line-height:34px;font-weight:900;letter-spacing:-.02em}
-.t p{margin:0;font-size:21px;line-height:28px;color:var(--soft);font-weight:500}
-.t .where{margin-top:auto;font:700 17px 'JetBrains Mono',monospace;color:var(--or-soft)}
+.t h3{margin:20px 0 8px;font-size:32px;line-height:34px;font-weight:900;letter-spacing:-.02em}
+.t p{margin:0;font-size:24px;line-height:28px;color:var(--soft);font-weight:500}
+.t .where{margin-top:auto;font:700 19px 'JetBrains Mono',monospace;color:var(--or-soft)}
 .t .chip{margin-left:auto;font-size:17px;padding:6px 12px}
 button.t{cursor:pointer;border:2.5px solid var(--line)}
 button.t:hover{transform:translateY(-4px)}
@@ -205,30 +188,26 @@ button.t.on{border-color:var(--or);box-shadow:0 0 26px var(--or-glow)}
     <p>On Free, Security Events shows a <b>sample</b> of requests, not every one, for up to 30 days.</p></div></div>
   <h1 class="title"><span>Your <em>free</em> security guard</span></h1>
   <div class="bar"></div>
-  <p class="hook">Your shop went online yesterday. Today, bots already tried <b>/wp-admin</b> and <b>/.env</b>.</p>
+  <p class="hook">One day online, and bots already try <b>/wp-admin</b> and <b>/.env</b>.</p>
 
   <div class="log glass">
-    <div class="lh"><span class="live">LIVE</span>SECURITY EVENTS · sitiscakes.com<span class="cnt" id="cnt">0 stopped</span></div>
+    <div class="lh"><span class="live">LIVE</span>SECURITY EVENTS · sample.com<span class="cnt" id="cnt">0 stopped</span></div>
     <div class="feed" id="feed"></div>
   </div>
 
   <div class="grid">
     <div class="t glass"><div class="top"><div class="ibox o"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/></svg></div><span class="chip o">always on</span></div>
-      <h3>DDoS protection</h3><p>Floods of fake traffic are absorbed. Nothing to set.</p><span class="where">automatic · orange records</span></div>
+      <h3>DDoS protection</h3><p>Fake traffic floods are absorbed.</p><span class="where">automatic · orange records</span></div>
     <div class="t glass"><div class="top"><div class="ibox o"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div><span class="chip o">included</span></div>
-      <h3>Free Managed Ruleset</h3><p>Blocks the most common, widely exploited attacks.</p><span class="where">Security → WAF</span></div>
+      <h3>Free Managed Ruleset</h3><p>Blocks common attacks.</p><span class="where">Security → WAF</span></div>
     <button class="t glass on" id="bfm"><div class="top"><div class="ibox o"><svg viewBox="0 0 48 48" style="stroke:none;color:var(--or)"><use href="#bot"/></svg></div><i class="sw"></i></div>
-      <h3>Bot Fight Mode</h3><p>One switch that challenges known bad bots.</p><span class="where">Security → Settings</span></button>
+      <h3>Bot Fight Mode</h3><p>Challenges bad bots.</p><span class="where">Security → Settings</span></button>
     <button class="t glass uam" id="uam"><div class="top"><div class="ibox"><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></div><i class="sw"></i></div>
-      <h3>Under Attack Mode</h3><p>Emergency only: everyone gets a check page first.</p><span class="where">Overview → Quick Actions</span></button>
+      <h3>Under Attack Mode</h3><p>Emergency: everyone gets a check page.</p><span class="where">Overview → Quick Actions</span></button>
   </div>
 
-  <div class="dock" style="top:912px">
-    <div class="d-term"><svg viewBox="0 0 60 40"><path d="M6 6l16 14L6 34"/><path class="cur" d="M30 34h24"/></svg></div>
-    <p class="d-prompt"><b>AI Prompt:</b> <q id="pr">Here is a screenshot of my Cloudflare Security Events [attach]. What were these requests trying to do? Should I block anything?</q></p>
-    <button class="d-copy" data-copy="#pr">Copy</button>
-    <div class="d-sep"></div>
-    <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b><br>Orange cloud on = guard on duty.</p></div>
+  <div class="dock" style="top:948px">
+    <div class="d-rem"><svg viewBox="0 0 64 40"><use href="#cf"/></svg><p><b>Remember:</b> Orange cloud on = guard on duty.</p></div>
   </div>
 </div>
 <script>
