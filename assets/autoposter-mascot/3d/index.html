@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ms">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoPoster Mascot 3D</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #f4f1ec; font-family: system-ui, "Segoe UI", sans-serif; }
+  canvas { display: block; }
+  .bar { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); display: flex; gap: 6px;
+         background: #fff; padding: 6px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  .bar button { border: 0; background: #f2f2f2; padding: 7px 12px; border-radius: 8px; cursor: pointer; font-size: 13px; }
+  .bar button.on { background: #ff6a00; color: #fff; }
+</style>
+<script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  } }
+</script>
+<div class="bar">
+  <button data-view="front">Depan</button>
+  <button data-view="three4">3/4</button>
+  <button data-view="side">Sisi</button>
+  <button data-view="back">Belakang</button>
+  <button id="spin">Putar</button>
+  <button id="idle" class="on">Animasi</button>
+</div>
+<script type="module">
+  import * as THREE from 'three';
+  import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+  import { createAutoPosterMascot, animateMascot, inkGroupOf } from './mascot.js';
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.setSize(innerWidth, innerHeight);
+  renderer.shadowMap.enabled = true;
+  document.body.appendChild(renderer.domElement);
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0xf4f1ec);
+  const camera = new THREE.PerspectiveCamera(30, innerWidth / innerHeight, 0.1, 50);
+  const target = new THREE.Vector3(0, 0.62, 0);
+  const controls = new OrbitControls(camera, renderer.domElement);
+  controls.target.copy(target);
+  controls.enableDamping = true;
+
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xd8cfc2, 2.4)); // soft fill: shading stays subtle like the flat art
+  const key = new THREE.DirectionalLight(0xffffff, 1.1);
+  key.position.set(2, 4, 3);
+  scene.add(key);
+
+  const mascot = createAutoPosterMascot();
+  scene.add(mascot);
+
+  const VIEWS = { front: [0, 0], three4: [-0.6, 0.12], side: [-Math.PI / 2, 0], back: [Math.PI, 0] };
+  function setView(name) {
+    const [az, el] = VIEWS[name];
+    const r = 4.2;
+    camera.position.set(target.x + r * Math.sin(az) * Math.cos(el), target.y + r * Math.sin(el), target.z + r * Math.cos(az) * Math.cos(el));
+    controls.update();
+    document.querySelectorAll('[data-view]').forEach((b) => b.classList.toggle('on', b.dataset.view === name));
+  }
+  document.querySelectorAll('[data-view]').forEach((b) => b.onclick = () => setView(b.dataset.view));
+  const spinBtn = document.getElementById('spin');
+  spinBtn.onclick = () => { controls.autoRotate = !controls.autoRotate; spinBtn.classList.toggle('on', controls.autoRotate); };
+  const idleBtn = document.getElementById('idle');
+  let idle = true;
+  idleBtn.onclick = () => { idle = !idle; idleBtn.classList.toggle('on', idle); };
+  window.setView = setView; // for screenshots / testing
+  window.orbitTo = (az, el, r = 4.2) => { VIEWS._ = [az, el]; setView('_'); };
+  window.setIdle = (v) => { idle = v; idleBtn.classList.toggle('on', v); };
+  setView(new URLSearchParams(location.search).get('view') || 'three4');
+
+  addEventListener('resize', () => {
+    camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight);
+  });
+  // ---- ink pass ----------------------------------------------------------------------------
+  // Lines follow PART boundaries, not depth or curvature: every part has an ink group
+  // (mascot.js), an ID pass paints each group a flat id, and the ink shader draws one line
+  // wherever the id changes. Only the nearer part draws (so one line, not two), and the outer
+  // silhouette (part vs background) is drawn a little thicker, like the illustration.
+  //
+  // Antialiasing: canvas MSAA only covers the final full-screen quad, so the scene is rendered
+  // at SS x the output size (+ MSAA on the colour target) and every output pixel averages its
+  // SS x SS subsamples -- shading and ink are resolved from 4 samples instead of 1.
+  const pr = renderer.getPixelRatio();
+  const SS = 2;
+  const maxTex = renderer.capabilities.maxTextureSize;
+  const rtSize = () => [Math.min(innerWidth * pr * SS, maxTex), Math.min(innerHeight * pr * SS, maxTex)];
+  const colorRT = new THREE.WebGLRenderTarget(...rtSize(), { samples: 4 });
+  colorRT.texture.colorSpace = THREE.LinearSRGBColorSpace;
+  const idRT = new THREE.WebGLRenderTarget(...rtSize(), {
+    depthTexture: new THREE.DepthTexture(), samples: 0,
+    minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter,
+  });
+
+  // one flat id material per ink group (id 0 = background)
+  const groups = new Map();
+  const idPairs = [];
+  mascot.traverse((o) => {
+    if (!o.isMesh) return;
+    const g = inkGroupOf(o) ?? o.uuid;
+    if (!groups.has(g)) groups.set(g, groups.size + 1);
+    const id = groups.get(g);
+    idPairs.push([o, o.material, new THREE.MeshBasicMaterial({ color: new THREE.Color(id / 255, 0, 0) })]);
+  });
+  const useIds = (on) => idPairs.forEach(([mesh, look, idMat]) => { mesh.material = on ? idMat : look; });
+
+  const ink = new THREE.ShaderMaterial({
+    uniforms: {
+      tColor: { value: colorRT.texture }, tId: { value: idRT.texture }, tDepth: { value: idRT.depthTexture },
+      texel: { value: new THREE.Vector2(1 / idRT.width, 1 / idRT.height) },
+      near: { value: camera.near }, far: { value: camera.far },
+      inner: { value: 1 }, outer: { value: 1 }, // set every frame from the on-screen body size
+      inkColor: { value: new THREE.Color(0x111111) },
+    },
+    vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
+    fragmentShader: `
+      #include <packing>
+      varying vec2 vUv;
+      uniform sampler2D tColor, tId, tDepth; uniform vec2 texel;
+      uniform float near, far, inner, outer; uniform vec3 inkColor;
+      float idAt(vec2 uv){ return floor(texture2D(tId, uv).r * 255.0 + 0.5); }
+      float lin(vec2 uv){ return -perspectiveDepthToViewZ(texture2D(tDepth, uv).x, near, far); }
+      float edgeAt(vec2 uv){
+        float c = idAt(uv);
+        if (c == 0.0) return 0.0;                       // background never carries ink
+        float d = lin(uv);
+        for (int i = 0; i < 24; i++) {
+          float a = float(i) * 0.2617994;
+          vec2 dir = vec2(cos(a), sin(a)) * texel;
+          if (idAt(uv + dir * outer) == 0.0) return 1.0;  // silhouette, drawn inside the shape
+          vec2 q = uv + dir * inner;
+          float n = idAt(q);
+          if (n != 0.0 && n != c && lin(q) > d * 1.01) return 1.0; // other part clearly behind: near side draws
+        }
+        return 0.0;
+      }
+      vec3 shade(vec2 uv){ return mix(texture2D(tColor, uv).rgb, inkColor, edgeAt(uv)); }
+      void main(){
+        vec3 c = shade(vUv + texel * vec2(-0.5, -0.5)) + shade(vUv + texel * vec2(0.5, -0.5))
+               + shade(vUv + texel * vec2(-0.5, 0.5)) + shade(vUv + texel * vec2(0.5, 0.5));
+        gl_FragColor = vec4(c * 0.25, 1.0);
+        #include <colorspace_fragment>
+      }`,
+  });
+  const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), ink);
+  const quadScene = new THREE.Scene(); quadScene.add(quad);
+  const quadCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+  addEventListener('resize', () => {
+    colorRT.setSize(...rtSize()); idRT.setSize(...rtSize());
+    ink.uniforms.texel.value.set(1 / idRT.width, 1 / idRT.height);
+  });
+
+  const bg = scene.background;
+  const black = new THREE.Color(0, 0, 0);
+  const clock = new THREE.Clock();
+  renderer.setAnimationLoop(() => {
+    if (idle) animateMascot(mascot, clock.getElapsedTime());
+    controls.update();
+    // ink width follows the model's on-screen size (illustration: outline ~2.8% of body width,
+    // inner lines ~2%), so lines keep their weight when zooming in or out
+    const pxPerUnit = idRT.height / (2 * camera.position.distanceTo(controls.target) * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)));
+    ink.uniforms.outer.value = 0.028 * pxPerUnit;
+    ink.uniforms.inner.value = 0.02 * pxPerUnit;
+    renderer.setRenderTarget(colorRT);
+    renderer.render(scene, camera);
+    useIds(true); scene.background = black;
+    renderer.setRenderTarget(idRT);
+    renderer.render(scene, camera);
+    useIds(false); scene.background = bg;
+    renderer.setRenderTarget(null);
+    renderer.render(quadScene, quadCam);
+  });
+</script>
+</html>

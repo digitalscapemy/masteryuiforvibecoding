@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mikhail 3D — model penuh</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;font-family:Inter,system-ui,sans-serif;
+    background:radial-gradient(ellipse at 50% 40%,#2a1660 0%,#120a2e 55%,#07040f 100%)}
+  canvas{display:block}
+  #msg{position:fixed;inset:0;display:grid;place-items:center;color:#d8c8ff;font-size:14px}
+  #hud{position:fixed;left:16px;bottom:14px;color:#c9b6ff;font-size:12px;opacity:.7;pointer-events:none}
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="msg">Memuatkan model…</div>
+<div id="hud">Drag untuk pusing 360° · scroll untuk zoom · klik kanan + drag untuk alih</div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.0;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.6;
+
+const camera = new THREE.PerspectiveCamera(30, innerWidth / innerHeight, 0.01, 100);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.autoRotate = true;
+controls.autoRotateSpeed = 0.8;
+renderer.domElement.addEventListener('pointerdown', () => controls.autoRotate = false);
+
+scene.add(new THREE.HemisphereLight('#ffffff', '#2a1660', 0.6));
+const key = new THREE.DirectionalLight('#fff1e8', 1.4); key.position.set(1, 2, 2); scene.add(key);
+const rimP = new THREE.DirectionalLight('#b06bff', 2.0); rimP.position.set(-2, 1, -1.5); scene.add(rimP);
+const rimB = new THREE.DirectionalLight('#4a8bff', 1.6); rimB.position.set(2, 0.8, -1.5); scene.add(rimB);
+
+new GLTFLoader().load('model.glb', gltf => {
+  const model = gltf.scene;
+  // centre + fit
+  const box = new THREE.Box3().setFromObject(model);
+  const size = box.getSize(new THREE.Vector3()), centre = box.getCenter(new THREE.Vector3());
+  model.position.sub(centre);
+  const s = 1 / Math.max(size.x, size.y, size.z);
+  model.scale.setScalar(s);
+  model.traverse(o => {
+    if (!o.isMesh) return;
+    const m = o.material;
+    m.side = THREE.FrontSide;
+    m.metalness = 0; m.metalnessMap = null;
+    m.roughness = 0.78; m.roughnessMap = null;
+    if (m.map) m.map.anisotropy = renderer.capabilities.getMaxAnisotropy();
+    m.needsUpdate = true;
+  });
+  scene.add(model);
+  model.updateMatrixWorld(true);
+  // drop the microphone: triangles in front of the right shoulder
+  // experimental (leaves a hollow shell): model.html?nomic=1
+  const MIC = new URLSearchParams(location.search).get('nomic') === '1';
+  if (MIC) model.traverse(o => {
+    if (!o.isMesh || !o.geometry.index) return;
+    const g = o.geometry, p = g.attributes.position, idx = g.index.array, mw = o.matrixWorld;
+    const v = new THREE.Vector3(), keep = [];
+    for (let t = 0; t < idx.length; t += 3) {
+      v.set(0, 0, 0);
+      for (let k = 0; k < 3; k++) v.add(new THREE.Vector3().fromBufferAttribute(p, idx[t + k]));
+      v.multiplyScalar(1 / 3).applyMatrix4(mw);
+      if (v.x > 0.24 && v.y < -0.02 && v.y > -0.56 && v.z > 0.17) continue;
+      keep.push(idx[t], idx[t + 1], idx[t + 2]);
+    }
+    g.setIndex(keep);
+  });
+  const h = size.y * s;
+  // frame the head (top of the model)
+  controls.target.set(0, h * 0.28, 0);
+  camera.position.set(0, h * 0.3, 1.6);
+  controls.minDistance = 0.3; controls.maxDistance = 4;
+  controls.update();
+  document.getElementById('msg').remove();
+  window.__dbg = { camera, controls, model };
+}, undefined, e => { document.getElementById('msg').textContent = 'Gagal muat model.glb: ' + e.message; });
+
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight);
+});
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+</script>
+</body>
+</html>

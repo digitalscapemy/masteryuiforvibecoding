@@ -1,0 +1,14 @@
+{
+  "admitted": true,
+  "reasons": [],
+  "provenance": {
+    "viewpoint": "reference",
+    "sourcePath": "C:\\Projects\\Landing Page\\masteryui\\assets\\autoposter-mascot\\3d\\ref\\reference.png",
+    "width": 1140,
+    "height": 1005,
+    "foregroundCoverage": 0.5226,
+    "largestComponentFraction": 0.8962,
+    "pHash": 16927267219032039584,
+    "duplicateOfHash": null
+  }
+}

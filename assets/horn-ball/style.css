@@ -1,0 +1,18 @@
+  html, body { margin: 0; height: 100%; background: #ffffff; font-family: system-ui, "Segoe UI", sans-serif; overflow: hidden; }
+  canvas { display: block; }
+  .bar { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); display: flex; gap: 6px;
+         background: #fff; padding: 6px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,.12); }
+  .bar button { white-space: nowrap; border: 0; background: #f2f2f2; padding: 7px 12px; border-radius: 8px; cursor: pointer; font-size: 13px; }
+  .bar button.on { background: #ff7a00; color: #fff; }
+  .bar { z-index: 2; }
+  #ref { position: fixed; pointer-events: none; opacity: .5; display: none; z-index: 1; }
+  /* loop preview: square stage, timeline bar */
+  body.loop { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: #ececec; }
+  #stage canvas { width: min(86vmin, calc(100vh - 110px)); height: auto; aspect-ratio: 1; background: #fff;
+                  box-shadow: 0 6px 30px rgba(0,0,0,.12); border-radius: 6px; }
+  .tl { display: flex; align-items: center; gap: 10px; background: #fff; padding: 8px 12px; border-radius: 12px;
+        box-shadow: 0 2px 12px rgba(0,0,0,.12); font-size: 13px; width: min(86vmin, 900px); box-sizing: border-box; }
+  .tl button { white-space: nowrap; border: 0; background: #f2f2f2; padding: 7px 12px; border-radius: 8px; cursor: pointer; font-size: 13px; }
+  .tl button.on { background: #ff7a00; color: #fff; }
+  .tl input { flex: 1; accent-color: #ff7a00; }
+  .tl #time { font-variant-numeric: tabular-nums; min-width: 105px; text-align: right; color: #444; }
