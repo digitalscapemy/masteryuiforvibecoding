@@ -1,0 +1,47 @@
+{%- comment -%} Pro hero: navy copy panel on the left (title, text, 2 buttons, 3 trust points), photo on the right. {%- endcomment -%}
+{%- assign s = section.settings -%}
+<section class="px-hero">
+  <div class="px-hero-copy">
+    <h1>{{ s.title | newline_to_br }}</h1>
+    {%- if s.text != blank -%}<p class="px-hero-text">{{ s.text }}</p>{%- endif -%}
+    <div class="px-hero-actions">
+      {%- if s.btn1 != blank -%}<a class="px-btn px-btn-blue" href="{{ s.btn1_link | default: '/products' }}">{{ s.btn1 }}</a>{%- endif -%}
+      {%- if s.btn2 != blank -%}<a class="px-btn px-btn-ghost" href="{{ s.btn2_link | default: '/products' }}">{{ s.btn2 }}</a>{%- endif -%}
+    </div>
+    {%- if section.blocks.size > 0 -%}
+      <ul class="px-trust">
+        {%- for block in section.blocks -%}
+          <li>{% render 'px-icon', name: block.settings.icon %}<span>{{ block.settings.text | newline_to_br }}</span></li>
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+  </div>
+  <div class="px-hero-media">
+    {%- if s.asset != blank -%}<img src="{{ s.asset | asset_url }}" alt="{{ s.alt | escape }}" width="1536" height="1024" fetchpriority="high">{%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero Pro",
+  "settings": [
+    { "type": "textarea", "id": "title", "label": "Tajuk", "default": "Cetakan custom\nuntuk bisnes awak." },
+    { "type": "textarea", "id": "text", "label": "Teks" },
+    { "type": "text", "id": "btn1", "label": "Butang 1", "default": "Tengok produk" },
+    { "type": "url", "id": "btn1_link", "label": "Pautan butang 1" },
+    { "type": "text", "id": "btn2", "label": "Butang 2", "default": "Minta sebut harga" },
+    { "type": "url", "id": "btn2_link", "label": "Pautan butang 2" },
+    { "type": "text", "id": "asset", "label": "Fail gambar (assets/)", "default": "px-hero.webp" },
+    { "type": "text", "id": "alt", "label": "Alt gambar" }
+  ],
+  "blocks": [
+    { "type": "point", "name": "Kelebihan", "settings": [
+      { "type": "select", "id": "icon", "label": "Ikon", "default": "truck", "options": [
+        { "value": "truck", "label": "Lori" }, { "value": "bolt", "label": "Kilat" }, { "value": "shield", "label": "Perisai" }, { "value": "chat", "label": "Chat" }, { "value": "box", "label": "Kotak" } ] },
+      { "type": "textarea", "id": "text", "label": "Teks (2 baris)" }
+    ] }
+  ],
+  "max_blocks": 3,
+  "presets": [{ "name": "Hero Pro" }]
+}
+{% endschema %}

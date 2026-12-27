@@ -1,0 +1,37 @@
+{%- comment -%} Pro category mosaic: heading row, one tall tile on the left and four tiles in a 2x2 grid. {%- endcomment -%}
+<section class="px-sec">
+  <div class="px-shell">
+    <div class="px-sec-head">
+      <h2>{{ section.settings.title }}</h2>
+      {%- if section.settings.text != blank -%}<p>{{ section.settings.text }}</p>{%- endif -%}
+    </div>
+    <div class="px-cats">
+      {%- for block in section.blocks -%}
+        <a class="px-cat" href="{{ block.settings.url | default: '/products' }}" style="--cat-bg: {{ block.settings.bg }}">
+          {%- if block.settings.asset != blank -%}<img src="{{ block.settings.asset | asset_url }}" alt="" loading="lazy" decoding="async">{%- endif -%}
+          <h3><span>{{ block.settings.title | newline_to_br }}</span>{% render 'px-icon', name: 'arrow' %}</h3>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Kategori Pro",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Tajuk", "default": "Pilih ikut kategori" },
+    { "type": "textarea", "id": "text", "label": "Teks tepi tajuk" }
+  ],
+  "blocks": [
+    { "type": "tile", "name": "Kategori", "settings": [
+      { "type": "textarea", "id": "title", "label": "Tajuk" },
+      { "type": "url", "id": "url", "label": "Pautan" },
+      { "type": "text", "id": "asset", "label": "Fail gambar (assets/)" },
+      { "type": "color", "id": "bg", "label": "Warna latar", "default": "#E4EBFD" }
+    ] }
+  ],
+  "max_blocks": 5,
+  "presets": [{ "name": "Kategori Pro" }]
+}
+{% endschema %}

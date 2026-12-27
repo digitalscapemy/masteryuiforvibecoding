@@ -1,0 +1,7 @@
+{%- if pagination and pagination.pages > 1 -%}
+  <nav class="px-pagination" aria-label="Halaman">
+    {%- if pagination.prev_url -%}<a href="{{ pagination.prev_url }}" rel="prev">&larr; Sebelum</a>{%- endif -%}
+    <span>{{ pagination.page }} / {{ pagination.pages }}</span>
+    {%- if pagination.next_url -%}<a href="{{ pagination.next_url }}" rel="next">Seterusnya &rarr;</a>{%- endif -%}
+  </nav>
+{%- endif -%}

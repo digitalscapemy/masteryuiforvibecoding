@@ -1,0 +1,26 @@
+{%- comment -%} Pro reviews: title on the left, one column per review (stars, quote, name). {%- endcomment -%}
+<section class="px-reviews">
+  <div class="px-shell px-reviews-row" style="--n: {{ section.blocks.size | at_least: 1 }}">
+    <h2>{{ section.settings.title | newline_to_br }}</h2>
+    {%- for block in section.blocks -%}
+      <div class="px-review">
+        <span class="px-stars" aria-label="5 bintang">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <q>{{ block.settings.quote }}</q>
+        {%- if block.settings.name != blank -%}<cite>{{ block.settings.name }}</cite>{%- endif -%}
+      </div>
+    {%- endfor -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Ulasan Pro",
+  "settings": [ { "type": "textarea", "id": "title", "label": "Tajuk", "default": "Apa kata\npelanggan" } ],
+  "blocks": [ { "type": "review", "name": "Ulasan", "settings": [
+    { "type": "textarea", "id": "quote", "label": "Ulasan" },
+    { "type": "text", "id": "name", "label": "Nama" }
+  ] } ],
+  "max_blocks": 4,
+  "presets": [{ "name": "Ulasan Pro" }]
+}
+{% endschema %}

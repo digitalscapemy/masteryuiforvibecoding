@@ -1,0 +1,82 @@
+{%- comment -%}
+  Pro header: logo | menu links (blocks, optional dropdown) | search | account | cart.
+  Dropdown: one link per line, "Name|/url". Phones and tablets get a burger (<details>).
+{%- endcomment -%}
+{%- assign placeholder = section.settings.search_placeholder | default: 'Cari produk, cth. stiker, kad nama...' -%}
+<header class="px-hdr">
+  <div class="px-shell px-hdr-row">
+    {% render 'px-logo', height: section.settings.logo_height %}
+    <span class="px-vr" aria-hidden="true"></span>
+
+    {%- if section.blocks.size > 0 -%}
+      <ul class="px-nav" aria-label="Menu utama">
+        {%- for block in section.blocks -%}
+          {%- assign lines = block.settings.links | newline_to_br | replace: '<br />', '<br>' | split: '<br>' -%}
+          <li>
+            <a href="{{ block.settings.url | default: '/products' }}">{{ block.settings.title }}{% if block.settings.links != blank %} <span class="px-caret" aria-hidden="true"></span>{% endif %}</a>
+            {%- if block.settings.links != blank -%}
+              <ul class="px-drop">
+                {%- for line in lines -%}
+                  {%- assign parts = line | strip | split: '|' -%}
+                  {%- if parts.size > 1 -%}<li><a href="{{ parts[1] | strip }}">{{ parts[0] | strip }}</a></li>{%- endif -%}
+                {%- endfor -%}
+              </ul>
+            {%- endif -%}
+          </li>
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+
+    {%- if section.settings.show_search -%}
+      <div class="px-search">{% app 'search', placeholder: placeholder %}</div>
+    {%- endif -%}
+
+    <span class="px-vr" aria-hidden="true"></span>
+    <div class="px-hdr-actions">
+      {% app 'wallet_badge' %}
+      {% app 'account_menu' %}
+      {% app 'cart_link' %}
+      <details class="px-burger">
+        <summary aria-label="Menu"><span class="px-burger-lines" aria-hidden="true"></span></summary>
+        <div class="px-burger-panel">
+          {%- for block in section.blocks -%}
+            {%- assign lines = block.settings.links | newline_to_br | replace: '<br />', '<br>' | split: '<br>' -%}
+            <a href="{{ block.settings.url | default: '/products' }}">{{ block.settings.title }}</a>
+            {%- for line in lines -%}
+              {%- assign parts = line | strip | split: '|' -%}
+              {%- if parts.size > 1 -%}<a class="px-sub" href="{{ parts[1] | strip }}">{{ parts[0] | strip }}</a>{%- endif -%}
+            {%- endfor -%}
+          {%- endfor -%}
+          {%- if section.settings.cta_label != blank -%}
+            <a class="px-btn px-btn-blue" href="{{ section.settings.cta_link | default: '/products' }}">{{ section.settings.cta_label }}</a>
+          {%- endif -%}
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header Pro",
+  "settings": [
+    { "type": "range", "id": "logo_height", "label": "Tinggi logo", "min": 28, "max": 72, "step": 4, "unit": "px", "default": 44 },
+    { "type": "checkbox", "id": "show_search", "label": "Papar carian", "default": true },
+    { "type": "text", "id": "search_placeholder", "label": "Teks kotak carian", "default": "Cari produk, cth. stiker, kad nama..." },
+    { "type": "text", "id": "cta_label", "label": "Butang dalam menu telefon", "default": "Minta sebut harga" },
+    { "type": "url", "id": "cta_link", "label": "Pautan butang" }
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "name": "Pautan menu",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Tajuk", "default": "Produk" },
+        { "type": "url", "id": "url", "label": "Pautan" },
+        { "type": "textarea", "id": "links", "label": "Dropdown (satu baris: Nama|/url)" }
+      ]
+    }
+  ],
+  "max_blocks": 6
+}
+{% endschema %}

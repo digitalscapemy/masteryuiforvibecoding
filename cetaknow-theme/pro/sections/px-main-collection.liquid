@@ -1,0 +1,57 @@
+{%- comment -%} Pro catalogue: navy title band, category sidebar + product grid. {%- endcomment -%}
+{%- if collection.slug == blank -%}{%- assign cat_title = section.settings.all_title -%}{%- else -%}{%- assign cat_title = collection.name -%}{%- endif -%}
+<section class="px-phero">
+  <div class="px-shell px-phero-row">
+    <div>
+      <nav class="px-crumbs is-light" aria-label="Breadcrumb"><a href="/">{{ 'general.home' | t }}</a><span>/</span><span aria-current="page">{{ cat_title }}</span></nav>
+      <h1>{{ cat_title }}</h1>
+      {%- if collection.description != blank -%}<div class="px-phero-desc">{{ collection.description }}</div>{%- else -%}<p>{{ section.settings.text }}</p>{%- endif -%}
+    </div>
+    <span class="px-count">{{ collection.products.size }} produk</span>
+  </div>
+</section>
+
+<section class="px-shell px-catpage">
+  <aside class="px-side">
+    <div class="px-side-title">Kategori</div>
+    <ul>
+      <li><a href="/products"{% if collection.slug == blank %} aria-current="page"{% endif %}><span>Semua produk</span></a></li>
+      {%- for category in categories -%}
+        <li><a href="{{ category.url }}"{% if category.slug == collection.slug %} aria-current="page"{% endif %}><span>{{ category.name }}</span><small>{{ category.products_count }}</small></a></li>
+      {%- endfor -%}
+    </ul>
+    <div class="px-side-note">
+      <strong>{{ section.settings.side_note }}</strong>
+      {%- if shop.whatsapp_url != blank -%}<a class="px-btn px-btn-blue" href="{{ shop.whatsapp_url }}" rel="noopener" target="_blank">WhatsApp kami</a>{%- endif -%}
+    </div>
+  </aside>
+
+  <div>
+    {%- if categories.size > 0 -%}
+      <div class="px-chips">
+        <a href="/products"{% if collection.slug == blank %} aria-current="page"{% endif %}>Semua</a>
+        {%- for category in categories -%}<a href="{{ category.url }}"{% if category.slug == collection.slug %} aria-current="page"{% endif %}>{{ category.name }}</a>{%- endfor -%}
+      </div>
+    {%- endif -%}
+    {%- if collection.products.size > 0 -%}
+      <div class="px-cards px-grid cols-{{ section.settings.columns }}">
+        {%- for product in collection.products -%}{% render 'px-product-card', product: product %}{%- endfor -%}
+      </div>
+      {% render 'px-pagination', pagination: collection.pagination %}
+    {%- else -%}
+      <p class="px-empty">{{ 'products.no_products' | t }}</p>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Katalog Pro",
+  "settings": [
+    { "type": "text", "id": "all_title", "label": "Tajuk semua produk", "default": "Semua produk" },
+    { "type": "text", "id": "text", "label": "Teks bawah tajuk", "default": "Pilih produk, set spec dan harga keluar terus." },
+    { "type": "select", "id": "columns", "label": "Satu baris (desktop)", "default": "3", "options": [ { "value": "3", "label": "3" }, { "value": "4", "label": "4" } ] },
+    { "type": "text", "id": "side_note", "label": "Nota sidebar", "default": "Tak jumpa yang dicari? Kami boleh buat custom." }
+  ]
+}
+{% endschema %}
