@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibe Coding Fighter: From Zero to Live</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05040d; --ink:#fff; --mute:#a9a6c4;
+  --y:#ffd21f; --m:#ff2bd6; --c:#22d3ff; --v:#7c3aed;
+  --display:Anton,Impact,"Arial Narrow Bold",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#000;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+
+/* 1920x1080 stage, scaled to fit the window */
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+.slide{position:absolute;inset:0;overflow:hidden;opacity:0;pointer-events:none;background:var(--bg)}
+body.ready .slide{transition:opacity .5s ease}
+.slide.on{opacity:1;pointer-events:auto}
+
+/* shared background: neon light streaks + grid floor */
+.slide::before{content:"";position:absolute;inset:-20%;z-index:0;
+  background:
+    radial-gradient(60% 50% at 12% 18%,rgba(124,58,237,.55),transparent 70%),
+    radial-gradient(50% 45% at 92% 20%,rgba(255,43,214,.35),transparent 70%),
+    radial-gradient(55% 50% at 85% 95%,rgba(255,210,31,.22),transparent 70%),
+    radial-gradient(45% 45% at 5% 95%,rgba(34,211,255,.28),transparent 70%);
+}
+.slide::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-40%;height:70%;z-index:0;
+  background:
+    repeating-linear-gradient(90deg,rgba(34,211,255,.18) 0 2px,transparent 2px 120px),
+    repeating-linear-gradient(0deg,rgba(255,43,214,.16) 0 2px,transparent 2px 70px);
+  transform:perspective(600px) rotateX(62deg);
+  mask-image:linear-gradient(to top,#000 10%,transparent 85%);
+  -webkit-mask-image:linear-gradient(to top,#000 10%,transparent 85%);
+}
+.streak{position:absolute;z-index:0;height:6px;border-radius:6px;filter:blur(1px);transform:rotate(-24deg);opacity:.8}
+.streak.a{width:900px;top:120px;right:-200px;background:linear-gradient(90deg,transparent,var(--y),#fff)}
+.streak.b{width:700px;top:220px;right:-120px;height:3px;background:linear-gradient(90deg,transparent,var(--m))}
+.streak.c{width:800px;bottom:160px;left:-260px;height:4px;background:linear-gradient(90deg,transparent,var(--c),#fff)}
+.wrap{position:absolute;inset:0;z-index:1;padding:90px 120px}
+
+/* type */
+.title{font-family:var(--display);text-transform:uppercase;line-height:.92;letter-spacing:1px}
+.grad-fire{background:linear-gradient(100deg,var(--y) 0%,#ff8a00 35%,var(--m) 65%,var(--c) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 22px rgba(255,43,214,.45))}
+.grad-chrome{background:linear-gradient(180deg,#fff 0%,#dfe6ff 45%,#7f8ab8 52%,#fff 70%,#bfe9ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 6px 0 rgba(124,58,237,.9)) drop-shadow(0 0 26px rgba(34,211,255,.5))}
+.kicker{display:inline-flex;align-items:center;gap:16px;font-weight:900;font-size:30px;letter-spacing:3px;text-transform:uppercase;
+  padding:14px 34px;border:3px solid var(--y);border-radius:999px;background:rgba(0,0,0,.55);box-shadow:0 0 28px rgba(255,210,31,.45)}
+.kicker b{color:var(--y)}
+.kicker .dot{width:16px;height:16px;border-radius:50%;background:#ff3b3b;box-shadow:0 0 14px #ff3b3b;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.25}}
+.h2{font-family:var(--display);text-transform:uppercase;font-size:108px;line-height:1;letter-spacing:1px}
+.h2 .y{color:var(--y)} .h2 .m{color:var(--m)} .h2 .c{color:var(--c)}
+.lead{font-size:38px;line-height:1.4;color:#e7e5f7;max-width:1400px}
+.tag{font-weight:800;font-size:24px;letter-spacing:4px;text-transform:uppercase;color:var(--c)}
+
+/* plates (cards) */
+.plate{position:relative;background:linear-gradient(180deg,rgba(18,14,40,.92),rgba(8,6,20,.92));border:3px solid var(--bc,var(--y));border-radius:28px;
+  box-shadow:0 0 0 1px rgba(255,255,255,.06) inset,0 0 34px color-mix(in srgb,var(--bc,var(--y)) 45%,transparent)}
+.ic{width:84px;height:84px;stroke:var(--bc,var(--y));fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 10px var(--bc,var(--y)))}
+
+/* --- 00 cover --- */
+#s0 .wrap{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:28px}
+#s0 .t1{font-size:240px}
+#s0 .t2{font-size:200px;margin-top:-18px}
+#s0 .t3{font-size:180px;margin-top:-14px;padding-right:30px;font-style:italic;transform:skewX(-8deg)}
+#s0 .banner{font-family:var(--display);font-size:72px;text-transform:uppercase;letter-spacing:2px;padding:14px 60px;
+  clip-path:polygon(4% 0,100% 0,96% 100%,0 100%);background:#000;border-top:4px solid var(--y);border-bottom:4px solid var(--m)}
+#s0 .banner b{color:var(--y);font-weight:400}
+#s0 .chips{position:absolute;right:120px;top:50%;transform:translateY(-50%);display:grid;grid-template-columns:repeat(2,260px);gap:28px}
+#s0 .chips .plate{height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;font-weight:900;font-size:38px}
+#s0 .chips .plate small{display:block;font-size:18px;letter-spacing:4px;color:var(--mute);text-transform:uppercase;margin-bottom:-12px}
+#s0 .by{font-size:26px;color:var(--mute);letter-spacing:2px}
+#s0 .by b{color:#fff}
+
+/* --- 01 what is it --- */
+#s1 .flow{display:flex;align-items:center;gap:26px;margin-top:70px}
+#s1 .flow .plate{flex:1;padding:44px 40px;min-height:330px}
+#s1 .flow .plate h3{font-family:var(--display);font-size:62px;text-transform:uppercase;margin:22px 0 14px;font-weight:400}
+#s1 .flow .plate p{font-size:28px;line-height:1.45;color:#d9d6ee}
+#s1 .arrow{font-family:var(--display);font-size:80px;color:var(--y);text-shadow:0 0 18px var(--y)}
+
+/* --- 02 four rounds --- */
+#s2 .rounds{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:64px}
+#s2 .plate{padding:40px 36px 44px;min-height:560px;display:flex;flex-direction:column}
+#s2 .rn{font-family:var(--display);font-size:30px;letter-spacing:4px;color:var(--bc);text-transform:uppercase}
+#s2 .plate h3{font-family:var(--display);font-weight:400;font-size:84px;text-transform:uppercase;margin:20px 0 22px;line-height:1}
+#s2 ul{list-style:none;display:flex;flex-direction:column;gap:16px}
+#s2 li{font-size:27px;line-height:1.35;color:#dedbf2;padding-left:34px;position:relative}
+#s2 li::before{content:"";position:absolute;left:0;top:13px;width:16px;height:16px;transform:rotate(45deg);background:var(--bc)}
+#s2 .bar{position:absolute;left:0;right:0;bottom:0;height:10px;border-radius:0 0 24px 24px;background:var(--bc);box-shadow:0 0 20px var(--bc)}
+
+/* --- 03 roster --- */
+#s3 .roster{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
+#s3 .plate{padding:34px 36px;min-height:300px;display:flex;flex-direction:column;gap:14px}
+#s3 .rd{align-self:flex-start;font-weight:900;font-size:19px;letter-spacing:3px;text-transform:uppercase;padding:8px 16px;border-radius:999px;background:var(--bc);color:#0a0616}
+#s3 .plate h3{font-size:40px;font-weight:900;line-height:1.15}
+#s3 .plate p{font-size:25px;line-height:1.45;color:#cfcbe6}
+
+/* --- 04 who / what you need --- */
+#s4 .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:60px}
+#s4 .plate{padding:48px 52px}
+#s4 .plate h3{font-family:var(--display);font-weight:400;font-size:64px;text-transform:uppercase;margin-bottom:28px}
+#s4 ul{list-style:none;display:flex;flex-direction:column;gap:24px}
+#s4 li{display:flex;gap:22px;align-items:flex-start;font-size:31px;line-height:1.35;color:#e6e3f6}
+#s4 li .k{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-weight:900;font-size:26px;background:var(--bc);color:#0a0616}
+
+/* --- 05 you leave with --- */
+#s5 .loot{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:64px}
+#s5 .plate{padding:44px 34px;min-height:430px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
+#s5 .plate h3{font-size:40px;font-weight:900;line-height:1.15}
+#s5 .plate p{font-size:26px;line-height:1.45;color:#cfcbe6}
+
+/* --- 06 fight --- */
+#s6 .wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
+#s6 .r1{font-family:var(--display);font-size:120px;letter-spacing:10px;color:#fff;text-transform:uppercase;text-shadow:0 0 30px var(--c)}
+#s6 .fight{font-size:420px;padding:0 60px;font-style:italic;transform:skewX(-10deg)}
+#s6 .sub{font-size:38px;color:#e7e5f7}
+#s6 .sub b{color:var(--y)}
+
+/* entrance motion for the active slide */
+body.ready .slide.on .in{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+body.ready .slide.on .in:nth-child(2){animation-delay:.08s}body.ready .slide.on .in:nth-child(3){animation-delay:.16s}
+body.ready .slide.on .in:nth-child(4){animation-delay:.24s}body.ready .slide.on .in:nth-child(5){animation-delay:.32s}
+body.ready .slide.on .in:nth-child(6){animation-delay:.40s}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+body.ready .slide.on .slam{animation:slam .6s cubic-bezier(.2,1.6,.3,1) .15s both}
+@keyframes slam{from{opacity:0;transform:skewX(-10deg) scale(2.2)}to{opacity:1;transform:skewX(-10deg) scale(1)}}
+
+/* slide number + nav */
+.no{position:absolute;right:56px;bottom:40px;z-index:2;font-weight:800;font-size:22px;letter-spacing:3px;color:rgba(255,255,255,.4)}
+#ui{position:fixed;left:0;right:0;bottom:14px;z-index:10;display:flex;justify-content:center;gap:10px;opacity:0;transition:opacity .3s}
+body:hover #ui{opacity:1}
+#ui button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,.3);cursor:pointer}
+#ui button.on{background:var(--y);width:28px;border-radius:5px}
+</style>
+</head>
+<body>
+<div id="stage">
+
+<!-- 00 COVER -->
+<section class="slide" id="s0">
+  <i class="streak a"></i><i class="streak b"></i><i class="streak c"></i>
+  <div class="wrap">
+    <div class="kicker in"><span class="dot"></span>Live Online <b>Program</b></div>
+    <div class="in">
+      <div class="title grad-fire t1">Vibe</div>
+      <div class="title grad-chrome t2">Coding</div>
+      <div class="title grad-fire t3">Fighter</div>
+    </div>
+    <div class="banner in">From Zero to <b>Live</b></div>
+    <div class="chips">
+      <div class="plate in" style="--bc:var(--y)"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><div><small>Round 1</small>Setup</div></div>
+      <div class="plate in" style="--bc:var(--c)"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><div><small>Round 2</small>Stack</div></div>
+      <div class="plate in" style="--bc:var(--m)"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><div><small>Round 3</small>Project</div></div>
+      <div class="plate in" style="--bc:#ff8a00"><svg class="ic" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2"/><path d="M9 15l-3-3c1.5-4 5-9 13-9 0 8-5 11.5-9 13z"/><circle cx="15" cy="9" r="1.6"/></svg><div><small>Round 4</small>Live</div></div>
+    </div>
+    <div class="by">by <b>Mykel</b> · MasteryUI</div>
+  </div>
+</section>
+
+<!-- 01 WHAT IS IT -->
+<section class="slide" id="s1">
+  <div class="wrap">
+    <div class="tag in">The program</div>
+    <h2 class="h2 in" style="margin-top:18px">You talk. <span class="y">AI codes.</span><br>You <span class="m">ship.</span></h2>
+    <p class="lead in" style="margin-top:30px">Vibe Coding Fighter takes you from an empty laptop to a real app running on the internet, with AI writing the code and you calling the shots.</p>
+    <div class="flow">
+      <div class="plate in" style="--bc:var(--c)"><svg class="ic" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg><h3>Describe</h3><p>Tell the AI what you want in plain words. Screens, features, data.</p></div>
+      <div class="arrow in">›</div>
+      <div class="plate in" style="--bc:var(--m)"><svg class="ic" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><h3>Build</h3><p>AI writes the code. You test it, fix it and steer it.</p></div>
+      <div class="arrow in">›</div>
+      <div class="plate in" style="--bc:var(--y)"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><h3>Go live</h3><p>Put it online on your own domain, safe and fast.</p></div>
+    </div>
+  </div>
+  <div class="no">01</div>
+</section>
+
+<!-- 02 FOUR ROUNDS -->
+<section class="slide" id="s2">
+  <div class="wrap">
+    <div class="tag in">The road map</div>
+    <h2 class="h2 in" style="margin-top:18px">4 rounds. <span class="y">1 live app.</span></h2>
+    <div class="rounds">
+      <div class="plate in" style="--bc:var(--y)"><div class="rn">Round 1</div><h3>Setup</h3><ul><li>Your machine ready to code</li><li>Terminal, WSL + Docker</li><li>GitHub to save every step</li></ul><i class="bar"></i></div>
+      <div class="plate in" style="--bc:var(--c)"><div class="rn">Round 2</div><h3>Stack</h3><ul><li>Pick the tools for your app</li><li>Frontend, backend, database</li><li>Why each piece is there</li></ul><i class="bar"></i></div>
+      <div class="plate in" style="--bc:var(--m)"><div class="rn">Round 3</div><h3>Project</h3><ul><li>Build a real app with AI</li><li>UI that looks professional</li><li>Debug when things break</li></ul><i class="bar"></i></div>
+      <div class="plate in" style="--bc:#ff8a00"><div class="rn">Round 4</div><h3>Live</h3><ul><li>Choose your hosting</li><li>Domain, DNS + SSL</li><li>Protect it with Cloudflare</li></ul><i class="bar"></i></div>
+    </div>
+  </div>
+  <div class="no">02</div>
+</section>
+
+<!-- 03 ROSTER -->
+<section class="slide" id="s3">
+  <div class="wrap">
+    <div class="tag in">What's inside</div>
+    <h2 class="h2 in" style="margin-top:18px">Choose your <span class="m">moves</span></h2>
+    <div class="roster">
+      <div class="plate in" style="--bc:var(--y)"><span class="rd">Round 1 · Setup</span><h3>WSL + Docker</h3><p>Run Linux and containers on Windows, the way real servers do.</p></div>
+      <div class="plate in" style="--bc:var(--y)"><span class="rd">Round 1 · Setup</span><h3>GitHub Power Skills</h3><p>Save, undo and share your code. Never lose work again.</p></div>
+      <div class="plate in" style="--bc:var(--c)"><span class="rd">Round 2 · Stack</span><h3>PHP Frameworks</h3><p>From plain PHP to Laravel, and when to use which.</p></div>
+      <div class="plate in" style="--bc:var(--m)"><span class="rd">Round 3 · Project</span><h3>Mastering UI</h3><p>Make AI build screens that look designed, not generated.</p></div>
+      <div class="plate in" style="--bc:#ff8a00"><span class="rd">Round 4 · Live</span><h3>7 Hosting Tools</h3><p>Netlify to Dokploy. Pick one that fits your app and budget.</p></div>
+      <div class="plate in" style="--bc:#ff8a00"><span class="rd">Round 4 · Live</span><h3>Cloudflare Gatekeeper</h3><p>Domain, SSL, security and storage in front of your app.</p></div>
+    </div>
+  </div>
+  <div class="no">03</div>
+</section>
+
+<!-- 04 WHO / NEED -->
+<section class="slide" id="s4">
+  <div class="wrap">
+    <div class="tag in">Before we start</div>
+    <h2 class="h2 in" style="margin-top:18px">Is this <span class="c">for you?</span></h2>
+    <div class="cols">
+      <div class="plate in" style="--bc:var(--c)"><h3>Made for</h3><ul>
+        <li><span class="k">✓</span>Total beginners. No coding background needed</li>
+        <li><span class="k">✓</span>Founders and freelancers with an app idea</li>
+        <li><span class="k">✓</span>Devs who want to ship faster with AI</li>
+      </ul></div>
+      <div class="plate in" style="--bc:var(--y)"><h3>You need</h3><ul>
+        <li><span class="k">1</span>A laptop (Windows, Mac or Linux)</li>
+        <li><span class="k">2</span>Stable internet + Zoom</li>
+        <li><span class="k">3</span>An AI coding tool account</li>
+        <li><span class="k">4</span>Willingness to break things and fix them</li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="no">04</div>
+</section>
+
+<!-- 05 LOOT -->
+<section class="slide" id="s5">
+  <div class="wrap">
+    <div class="tag in">The reward</div>
+    <h2 class="h2 in" style="margin-top:18px">What you <span class="y">walk away with</span></h2>
+    <div class="loot">
+      <div class="plate in" style="--bc:var(--y)"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><h3>A live app</h3><p>Running online on your own domain.</p></div>
+      <div class="plate in" style="--bc:var(--c)"><svg class="ic" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7M18 10.5c0 4-6 3-10 6"/></svg><h3>Your repo</h3><p>All the code saved on GitHub, step by step.</p></div>
+      <div class="plate in" style="--bc:var(--m)"><svg class="ic" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/><path d="M17 15l2 2 4-4"/></svg><h3>A workflow</h3><p>A repeatable way to build your next app.</p></div>
+      <div class="plate in" style="--bc:#ff8a00"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg><h3>Confidence</h3><p>You know what each piece does and why.</p></div>
+    </div>
+  </div>
+  <div class="no">05</div>
+</section>
+
+<!-- 06 FIGHT -->
+<section class="slide" id="s6">
+  <i class="streak a"></i><i class="streak c"></i>
+  <div class="wrap">
+    <div class="r1 in">Round 1</div>
+    <div class="title grad-fire fight slam">Fight!</div>
+    <p class="sub in">First up: <b>Setup</b>. Let's get your machine ready.</p>
+  </div>
+  <div class="no">06</div>
+</section>
+
+</div>
+<nav id="ui"></nav>
+
+<script>
+const slides=[...document.querySelectorAll('.slide')], stage=document.getElementById('stage'), ui=document.getElementById('ui');
+function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform=`scale(${s}) translate(-50%,-50%)`;}
+addEventListener('resize',fit);fit();
+const dots=slides.map((_,i)=>{const b=document.createElement('button');b.onclick=e=>{e.stopPropagation();go(i)};ui.append(b);return b});
+let cur=-1;
+function go(i){i=Math.max(0,Math.min(slides.length-1,i));if(i===cur)return;
+  slides.forEach((s,k)=>s.classList.toggle('on',k===i));dots.forEach((d,k)=>d.classList.toggle('on',k===i));
+  cur=i;history.replaceState(null,'','#'+(i+1));}
+addEventListener('keydown',e=>{const k=e.key;
+  if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(k))go(cur+1);
+  else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(k))go(cur-1);
+  else if(k==='Home')go(0);else if(k==='End')go(slides.length-1);
+  else if(k==='f'||k==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.()}
+  else if(/^[1-9]$/.test(k))go(+k-1);else return;e.preventDefault();});
+addEventListener('click',()=>go(cur+1));
+go((parseInt(location.hash.slice(1))||1)-1);
+requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.add("ready")));
+</script>
+</body>
+</html>
