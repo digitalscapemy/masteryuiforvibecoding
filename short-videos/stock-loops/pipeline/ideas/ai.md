@@ -1,0 +1,52 @@
+# Idea yang DAH DIGUNA, tema ai (jangan ulang konsep, susun atur, sudut pandang atau palet yang sama)
+
+- A01-NeuralWeb (batch lama)
+- A02-CircuitPulse (batch lama)
+- A03-WireframeBrain (batch lama)
+- A04-DataRain (batch lama)
+- A05-HoloCore (batch lama)
+- A06-RobotArm (batch lama)
+- A07-ServerAisle (batch lama)
+- A08-AuroraMesh (batch lama)
+- A09-IsoSmartCity (batch lama)
+- A10-GpuHeat (batch lama)
+- A11-AssistantBubbles (batch lama)
+- A12-GlassDashboard (batch lama)
+- A13-QuantumChandelier (batch lama)
+- A14-FiberOptics (batch lama)
+- A15-VoiceWave (batch lama)
+- A16-DroneSwarm (batch lama)
+- A17-HexGrid (batch lama)
+- A18-SiliconWafer (batch lama)
+- A19-CodeEditor (batch lama)
+- A20-SynthTerrain (batch lama)
+- A021-PaperNeurons: rangkaian neural gaya papercut atas bukit kertas berlapis, palet krim/pic/koral/teal, copy space kiri atas.
+- A022-ArchBlueprint: lukisan teknikal blueprint timbunan plat lapisan model isometrik + skip connection, garis putih atas biru, copy space kanan.
+- A023-MachineEye: makro lensa kamera penglihatan mesin dengan iris bernafas dan cincin HUD, arang + ambar + ungu kaca, copy space kanan.
+- A024-ClusterScatter: plot taburan k-means flat minimal (4 kelompok, centroid, sempadan bergaris putus) atas kertas gading, copy space atas.
+- A025-TokenStream: token pil bulat mengalir atas reben melengkung melalui cincin attention emas, hijau zamrud + emas, copy space atas.
+- A026-SensorField: landskap luas senja, ladang perspektif dengan tiang sensor edge-AI bercahaya + lengkung data, ungu-oren, copy space langit atas.
+- A027-DecisionTree: pokok keputusan sebagai pokok botani line art emas, denyut akar ke daun, teal gelap, copy space kanan.
+- A028-GlassCubes: still life isometrik kiub kaca lut sinar (tensor) dengan sapuan cahaya, studio lavender pucat 3D-look, copy space kiri.
+- A029-AttentionMatrix: heatmap matriks attention 24x24 condong perspektif, magenta-oren-kuning atas arang, panel kaca kosong kanan sebagai copy space.
+- A030-OrbitNetwork: pandangan orbit Bumi malam + lampu bandar + fajar, satelit berpautan cahaya sian, biru tengah malam, copy space kanan atas.
+- A031-InkLatent: ruang laten gaya cat air + dakwat sumi atas kertas beras, 3 kelompok tompok (indigo, kelabu, vermilion) + laluan interpolasi putus-putus, copy space kanan.
+- A032-LossContours: peta topografi top-down landskap loss, jalur kontur hijau sage-pasir, laluan gradient descent zigzag ke minimum, kompas tanpa huruf, copy space kiri.
+- A033-PixelSegment: landskap mozek jubin piksel (gunung, hutan, tasik), garis imbasan meninggalkan topeng kelas neon + kotak sempadan, pastel tanah, copy space langit kiri atas.
+- A034-NeonBlocks: papan tanda neon rajah blok transformer (kotak bertindan, nod tambah, laluan residual) merah jambu + biru ais atas dinding bata gelap, copy space kiri.
+- A035-VectorSpace: ruang vektor embedding 3D berputar (sfera unit, paksi, anak panah 3 kelompok arang/merah/oker) atas kertas graf krim, copy space kanan.
+- A036-NeuroDish: pandangan atas piring petri dengan neuron kultur atas grid elektrod mikro, isyarat hijau bio, makmal putih kebiruan, copy space kiri.
+- A037-LightPrism: still life gelap, berkas data putih masuk prisma kaca keluar kipas spektrum garis titik, lantai hitam berkilat, copy space atas kiri.
+- A038-LidarMap: pelan lantai top-down flat kelabu hangat, robot bulat autonomi + sapuan lidar oren + awan titik dinding, copy space kanan.
+- A039-Synapse: makro sinaps bioluminesen, bonggol presinaps penuh vesikel, zarah melintas ke reseptor, biru laut dalam + ungu + sian, copy space kanan atas.
+- A040-HalftoneChip: ilustrasi risograph retro cip AI titik halftone merah + biru navy, sinar matahari berputar, kertas krim, copy space kanan.
+- A041-JacquardLoom: ilustrasi flat alat tenun Jacquard kayu, kain bercorak piksel mengalir, pesawat berulang-alik, rantai kad tebuk, krim/karat/teal/mustard, copy space atas.
+- A042-ChessSearch: pandangan atas papan catur marmar atas meja walnut, buah catur dari atas, lengkung carian emas + petak haba berdenyut, copy space kanan.
+- A043-VerticalFarm: ladang menegak dalaman 3 tingkat, LED magenta-ungu, salad hidroponik, titisan + sensor sian, dinding teal gelap, copy space kiri.
+- A044-ClockworkMind: kelompok gear loyang/tembaga bersirat (steampunk 3D-look) atas walnut, jejak tembaga + hab ambar bercahaya, copy space kiri.
+- A045-SortingMachine: mesin pengelas kinetik flat pastel, bola 3 warna melalui cincin pengimbas ke 3 tong, krim + biru slate, copy space kanan atas.
+- A046-WeatherModel: pandangan satelit siklon berputar, isobar koral, garis angin, grid ramalan, lautan teal dalam, daratan bucu kanan bawah, copy space kiri.
+- A047-GlassNetwork: tingkap kaca berwarna gotik dengan rangkaian neural plumbum + nod medalion emas, sinar berwarna ke dinding batu gelap, copy space kiri.
+- A048-ProteinFold: model reben 3D lembut protein (2 heliks alfa) berputar, pastel lilac-mint-pic, atom mengorbit, studio putih, copy space kanan.
+- A049-ZenGarden: taman batu zen pandangan atas, pasir digaru, batu basalt bertatah litar bercahaya, gelombang cahaya dalam cincin, copy space kanan.
+- A050-MyceliumNet: keratan rentas lantai hutan malam, cendawan bioluminesen sian, jaringan miselium berdenyut bawah tanah, copy space atas.

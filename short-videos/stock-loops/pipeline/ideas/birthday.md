@@ -1,0 +1,42 @@
+# Idea yang DAH DIGUNA, tema birthday (jangan ulang konsep, susun atur, sudut pandang atau palet yang sama)
+
+- B01-CandleCake (batch lama)
+- B02-BalloonCluster (batch lama)
+- B03-GoldConfetti (batch lama)
+- B04-GiftStack (batch lama)
+- B05-BuntingLights (batch lama)
+- B06-CupcakeFlatlay (batch lama)
+- B07-PartyHats (batch lama)
+- B08-SparklerNight (batch lama)
+- B09-RoseGoldGarland (batch lama)
+- B10-DiscoBall (batch lama)
+- B11-DonutWall (batch lama)
+- B12-StarPinata (batch lama)
+- B13-NeonIcons (batch lama)
+- B14-IceCreamCones (batch lama)
+- B15-PompomCeiling (batch lama)
+- B16-CandlelitDinner (batch lama)
+- B17-MagicGiftGlow (batch lama)
+- B18-PoppersFlatlay (batch lama)
+- B19-PaperCutCake (batch lama)
+- B20-CandyLand (batch lama)
+- B021-CakeTurntable: kek dua tingkat drip merah jambu + rosette + beri berputar atas dulang kaca, pandangan sisi 3/4, mint pastel, copy space kiri.
+- B022-FoilCurtain: tirai jumbai foil holografik terbelah kiri-kanan macam pentas dengan lampu sorot, ungu gelap + perak lilac, copy space tengah.
+- B023-PartyDrinks: tiga gelas lemonade/oren/mint dengan straw berjalur, ais, buih naik, pandangan sisi paras meja, peach cerah, copy space atas.
+- B024-PinwheelLawn: landskap padang bunga dengan kincir kertas berputar, bukit berlapis & awan, langit biru, copy space langit kiri atas.
+- B025-DoodleLineArt: line art doodle navy + isian riso tersasar (belon, hadiah, kek, topi, bintang) atas kertas krim keliling bingkai bertitik, copy space tengah.
+- B026-TeaParty: still life parti teh vintaj paras meja (teko sage, cawan berwap, rak macaron), merah jambu pudar + sage, copy space kiri.
+- B027-GoldCrown: makro mahkota emas berpermata atas kusyen baldu plum, sinar kilauan menyapu, latar zamrud gelap, copy space kanan.
+- B028-IsoPartyRoom: diorama isometrik bilik parti mini (meja kek, hadiah, belon, bunting) terapung atas lilac, copy space kiri.
+- B029-SprinkleMacro: makro sudut rendah frosting merah jambu berkilat dengan sprinkle pelangi, pan kamera, kedalaman fokus, copy space atas.
+- B030-SatinRibbons: abstrak reben satin rose gold/gading/champagne/blush berpintal atas biru tua, glitter, copy space kiri atas.
+- B031-PaperLanterns: tanglung kertas bulat bercahaya berayun pada dua tali melengkung atas langit senja indigo-peach, siluet pokok, copy space tengah/bawah.
+- B032-CandyJars: tiga balang kaca gula-gula/gumball/lolipop berpusar atas rak kayu pandangan depan, dinding mint berjalur, kilauan kaca menyapu, copy space kiri.
+- B033-GiftWrapDesk: pandangan atas meja balut hadiah teal (gulungan kraft bertitik koral, kotak koral reben emas, gelendong reben berputar, tag kosong), copy space kanan.
+- B034-BalloonDog: arca anjing belon krom biru atas plinth putih dalam galeri kelabu hangat, lampu sorot + kilauan krom, copy space kiri.
+- B035-PartyBlowers: ilustrasi rata Memphis pandangan atas, enam peniup parti berjalur memancar menggulung/terbuka atas krim, copy space tengah.
+- B036-CupcakeTower: menara cupcake tiga tingkat dirian emas, latar coklat gelap moody, bunga api kecil di puncak, copy space kanan.
+- B037-WatercolorBalloons: cat air gugusan belon pastel lut sinar atas kertas bertekstur, tali pensel, copy space kanan.
+- B038-PopcornNight: deretan kotak popcorn berjalur merah-putih di bawah, sinar projektor menyapu latar navy, copy space atas.
+- B039-ToyTrain: pandangan atas kereta api mainan kayu (hadiah, kek, belon) mengelilingi landasan bujur atas lantai kayu, blok mainan di sudut, copy space tengah.
+- B040-GlitterGlobe: glob kaca berisi kek mini berlilin + hadiah, glitter emas/merah jambu berpusar, tapak walnut, latar teal malam, copy space kiri.
