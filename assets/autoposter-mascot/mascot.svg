@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340">
+  <title>AutoPoster Mascot</title>
+  <g stroke="#111111" stroke-linecap="round" stroke-linejoin="round">
+    <!-- shadow -->
+    <ellipse cx="200" cy="318" rx="135" ry="14" fill="#E6E6E6" stroke="none"/>
+    <!-- sparks -->
+    <g stroke="#FF6A00" stroke-width="9" fill="none">
+      <path d="M318 42 L330 16"/>
+      <path d="M338 58 L362 40"/>
+      <path d="M346 82 L374 80"/>
+    </g>
+    <!-- feet -->
+    <rect x="135" y="268" width="56" height="44" rx="22" fill="#FF6A00" stroke-width="9"/>
+    <rect x="212" y="268" width="56" height="44" rx="22" fill="#FF6A00" stroke-width="9"/>
+    <!-- body -->
+    <rect x="88" y="58" width="232" height="232" rx="82" fill="#FF6A00" stroke-width="10"/>
+    <!-- face screen -->
+    <rect x="116" y="92" width="176" height="132" rx="50" fill="#FFFFFF" stroke-width="9"/>
+    <ellipse cx="178" cy="162" rx="13" ry="17" fill="#111111" stroke="none"/>
+    <path d="M260 146 Q236 150 237 162 Q236 174 260 178" fill="none" stroke-width="9"/>
+    <path d="M192 186 H228 Q226 214 210 214 Q194 214 192 186 Z" fill="#FF8A9A" stroke-width="6"/>
+    <!-- left arm: thumbs up -->
+    <rect x="70" y="190" width="26" height="46" rx="13" fill="#FF6A00" stroke-width="8" transform="rotate(-10 83 213)"/>
+    <rect x="52" y="222" width="64" height="58" rx="26" fill="#FF6A00" stroke-width="9"/>
+    <path d="M62 244 H96 M62 260 H94" fill="none" stroke-width="5"/>
+    <!-- post card -->
+    <g transform="translate(0 -18) rotate(-14 300 260)">
+      <rect x="240" y="208" width="124" height="104" rx="16" fill="#FFFFFF" stroke-width="9"/>
+      <rect x="256" y="222" width="92" height="44" rx="8" fill="#FFE2C6" stroke="none"/>
+      <path d="M256 266 L284 238 L304 256 L318 244 L348 266 Z" fill="#FF6A00" stroke="none"/>
+      <circle cx="330" cy="234" r="7" fill="#FF6A00" stroke="none"/>
+      <path d="M258 282 H346 M258 296 H322" fill="none" stroke-width="6"/>
+    </g>
+    <!-- right hand gripping card -->
+    <ellipse cx="338" cy="194" rx="24" ry="20" fill="#FF6A00" stroke-width="9"/>
+  </g>
+</svg>
