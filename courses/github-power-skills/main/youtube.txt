@@ -1,0 +1,229 @@
+GITHUB POWER SKILLS FOR VIBE CODERS
+Tajuk dan description YouTube (video 01 hingga 11)
+
+========================================
+PLAYLIST
+
+TAJUK:
+GitHub Power Skills for Vibe Coders
+
+DESCRIPTION:
+AI boleh bina app dengan pantas, tapi tanpa GitHub, satu kesilapan boleh hilangkan kerja berhari-hari. Kelas ini dibina untuk vibe coder yang nak pastikan code sentiasa selamat, tersusun dan boleh di-deploy, tanpa perlu hafal command atau jadi programmer.
+
+Dalam playlist ini, kita akan kenali 4 bahagian utama iaitu Foundations, Save & Send, Branching dan Automation. Bermula daripada apa itu GitHub, repo dan README, kepada commit, clone, push dan pull, kemudian branch, merge dan worktree untuk AI agent, sehinggalah CI, CD dan webhook untuk auto deploy.
+
+Setiap topik disertakan dengan concept slide untuk faham idea, dan topik commit, clone, push, pull, history dan branch ada demo terminal secara live supaya kita nampak sendiri apa yang berlaku bila command dijalankan. Di hujung kelas, semuanya dirumuskan dalam satu perjalanan dari laptop sehingga app live di internet, diikuti case study projek sebenar untuk setiap bahagian.
+
+From laptop to live, with GitHub as your safety net! 🚀
+
+#VibeCoding #GitHub #Git #AICoding #WebDevelopment
+
+
+========================================
+PLAYLIST (SHORT DESCRIPTION)
+
+Belajar GitHub dari kosong sampai app live, khas untuk vibe coder. Kita akan kenali repo, README, commit, push, pull, branch, worktree, CI, CD dan webhook, dengan demo terminal secara live dan case study projek sebenar. Tak perlu hafal command, cukup tahu apa nak minta daripada AI.
+
+From laptop to live, with GitHub as your safety net! 🚀
+
+#VibeCoding #GitHub #Git #AICoding #WebDevelopment
+
+
+========================================
+File: 01-Welcome-and-Course-Agenda.mp4 | 01-Welcome-and-Course-Agenda.png
+
+TAJUK:
+01 - Welcome and Class Agenda
+
+DESCRIPTION:
+Welcome to GitHub Power Skills for Vibe Coders! Kelas ini dibina untuk sesiapa sahaja yang membina app dengan AI dan nak pastikan code sentiasa selamat, tersusun dan mudah di-deploy. Tak perlu hafal command, dan tak perlu jadi programmer.
+
+Dalam video ini, kita akan kenali 4 bahagian kelas iaitu Foundations, Save & Send, Branching dan Automation. Di hujung kelas, ada rumusan dan case study untuk setiap bahagian.
+
+Setiap topik disertakan dengan concept slide untuk faham idea, dan topik commit, clone, push, pull, history dan branch ada demo terminal secara live supaya kita nampak sendiri apa yang berlaku bila command dijalankan.
+
+From zero to a live app, with GitHub as your safety net! 🚀
+
+#VibeCoding #GitHub #Git #AICoding #WebDevelopment
+
+
+========================================
+File: 02-What-is-GitHub.mp4 | 02-What-is-GitHub.png
+
+TAJUK:
+02 - What Is GitHub and Why You Need It
+
+DESCRIPTION:
+AI boleh tulis 500 baris code dalam seminit, tapi ia juga boleh rosakkan 500 baris dalam seminit. Tanpa backup, satu kesilapan boleh hilangkan kerja berhari-hari.
+
+Dalam topik ini, kita akan faham apa itu GitHub, iaitu platform online yang menyimpan code dan setiap versinya, serta kenali 4 sebab vibe coder perlukannya iaitu Undo, Backup, Deploy dan Teamwork.
+
+Bila code disimpan di GitHub, setiap perubahan direkod dan boleh dikembalikan bila-bila masa, jadi kita boleh eksperimen dengan AI tanpa rasa takut.
+
+Never vibe code without a safety net! 🚀
+
+#VibeCoding #GitHub #Git #VersionControl #AICoding
+
+
+========================================
+File: 03-Repo-Secrets-and-README.mp4 | 03-Repo-Secrets-and-README.png
+
+TAJUK:
+03 - Repo, Keeping Secrets Safe and a README That Looks Pro
+
+DESCRIPTION:
+Setiap projek di GitHub disimpan dalam repo. Tapi sebelum push code yang pertama, ada satu perkara yang wajib dijaga, iaitu rahsia projek.
+
+Dalam topik ini, kita akan kenali apa ada dalam sebuah repo iaitu Files, History dan Settings, serta beza Public dan Private repo dan bila nak guna setiap satu.
+
+Kita juga akan belajar cara guna .gitignore supaya file .env, API key dan password kekal dalam laptop, dan apa yang perlu dibuat kalau key terlanjur di-push.
+
+Akhir sekali, kita bina README, iaitu muka depan repo. Kita kenali 6 bahagian README yang bagus (nama, screenshot, features, how to run, tech stack dan license), dan 7 sentuhan Markdown yang buat README nampak pro: banner, badges, emoji heading, screenshot, table, tip box dan fold.
+
+Never push your .env file, and give your repo a front page! 🚀
+
+#VibeCoding #GitHub #Gitignore #README #Markdown
+
+
+========================================
+File: 04-Commit-Save-Points.mp4 | 04-Commit-Save-Points.png
+
+TAJUK:
+04 - Commit, Save Points for Your Code
+
+DESCRIPTION:
+Bila AI rosakkan app yang tadi berjalan elok, macam mana nak kembali ke versi sebelumnya? Jawapannya ialah Commit.
+
+Dalam topik ini, kita akan faham commit sebagai save point untuk code, sama macam save point dalam game sebelum lawan boss, termasuk bila patut commit dan beza mesej commit yang jelas dengan yang kabur.
+
+Kemudian kita tengok demo terminal secara live, jalankan git add dan git commit, dan lihat save point baru muncul dalam history.
+
+Commit often, roll back anytime! 🚀
+
+#VibeCoding #GitHub #GitCommit #Git #AICoding
+
+
+========================================
+File: 05-Clone-Push-Pull.mp4 | 05-Clone-Push-Pull.png
+
+TAJUK:
+05 - Clone, Push and Pull with a Live Terminal Demo
+
+DESCRIPTION:
+Commit hanya tersimpan dalam laptop. Supaya code selamat di GitHub dan boleh disambung di mana-mana, kita perlukan Clone, Push dan Pull.
+
+Dalam topik ini, kita akan kenali 3 command utama iaitu git clone untuk salin projek dari GitHub, git push untuk hantar commit ke GitHub, dan git pull untuk ambil perubahan terbaru.
+
+Setiap command ditunjukkan secara live dalam terminal bersama hasilnya serentak, dan kita akan bina rutin harian yang mudah: pull sebelum kerja, commit masa kerja, push lepas kerja.
+
+Clone once, pull before work, push after work! 🚀
+
+#VibeCoding #GitHub #GitPush #GitPull #Git
+
+
+========================================
+File: 06-Commit-History-and-Main.mp4 | 06-Commit-History-and-Main.png
+
+TAJUK:
+06 - Commit History, Revert and the Main Branch
+
+DESCRIPTION:
+Payment tiba-tiba tak jalan, dan tiada siapa tahu perubahan mana yang menyebabkannya. Di sinilah Commit History memainkan peranan.
+
+Dalam topik ini, kita akan belajar baca commit history sebagai diari projek, iaitu siapa ubah apa dan bila, serta faham kenapa branch main ialah versi rasmi yang digunakan oleh customer.
+
+Melalui demo terminal secara live, kita guna git log untuk cari commit yang membawa bug, dan git revert untuk pulihkan app tanpa hilang history lama.
+
+Keep main working, always! 🚀
+
+#VibeCoding #GitHub #GitRevert #Git #Debugging
+
+
+========================================
+File: 07-Branch-and-Worktree.mp4 | 07-Branch-and-Worktree.png
+
+TAJUK:
+07 - Branch, Merge and Worktree for AI Agents
+
+DESCRIPTION:
+Nak cuba feature baru dengan AI, tapi takut rosakkan app yang sedang berjalan? Jawapannya ialah Branch.
+
+Dalam topik ini, kita akan faham flow branch iaitu buat branch, bina feature, test, kemudian merge atau delete, termasuk cara namakan branch dengan feature/ dan fix/.
+
+Kita juga akan tengok demo terminal secara live dan kenali Worktree, iaitu satu folder untuk setiap AI agent supaya beberapa agent boleh bekerja serentak tanpa ganggu kerja satu sama lain.
+
+Experiment freely, main stays safe! 🚀
+
+#VibeCoding #GitHub #GitBranch #AIAgent #Git
+
+
+========================================
+File: 08-CI-CD.mp4 | 08-CI-CD.png
+
+TAJUK:
+08 - CI and CD, Robots That Check and Ship Your Code
+
+DESCRIPTION:
+AI betulkan satu benda, tapi rosakkan benda lain, dan tiada siapa perasan sehingga customer complain. Masalah ini boleh dielakkan dengan CI dan CD.
+
+Dalam topik ini, kita akan kenali 2 robot automation iaitu CI, robot pemeriksa yang test code setiap kali push, dan CD, robot penghantar yang letak versi baru online bila semua test lulus.
+
+Kita akan faham bagaimana GitHub Actions memberi tanda hijau untuk code yang elok, dan tanda merah yang menghentikan code rosak daripada sampai kepada customer.
+
+Let the robots check and ship your code! 🚀
+
+#VibeCoding #GitHub #GitHubActions #CICD #DevOps
+
+
+========================================
+File: 09-Webhook.mp4 | 09-Webhook.png
+
+TAJUK:
+09 - Webhook Explained, Auto Deploy Every Time You Push
+
+DESCRIPTION:
+Code dah di-push ke GitHub, tapi macam mana server tahu ada versi baru untuk di-deploy? Jawapannya ialah Webhook.
+
+Dalam topik ini, kita akan faham webhook sebagai loceng pintu yang GitHub tekan setiap kali ada update, iaitu satu link yang GitHub panggil untuk beritahu server supaya letak versi baru online.
+
+Kita juga akan belajar kenapa link webhook adalah rahsia dan tak boleh dikongsi, serta satu prompt mudah untuk minta AI setup webhook supaya app deploy sendiri setiap kali push ke main.
+
+Push to main, and your app updates itself! 🚀
+
+#VibeCoding #GitHub #Webhook #AutoDeploy #CICD
+
+
+========================================
+File: 10-From-Laptop-to-Live.mp4 | 10-From-Laptop-to-Live.png
+
+TAJUK:
+10 - From Laptop to Live, the Full Recap
+
+DESCRIPTION:
+Dari laptop sehingga app live di internet, apa sebenarnya yang berlaku pada code kita? Topik ini menghimpunkan semuanya dalam satu perjalanan.
+
+Dalam topik ini, kita akan rumuskan 8 langkah iaitu Branch, Commit, Push, CI, Merge, Webhook, CD dan Live.
+
+Tak perlu hafal setiap command. Yang penting, faham setiap langkah supaya kita tahu apa yang perlu diminta daripada AI. Video seterusnya: rumusan semua tool dan case study.
+
+From laptop to live, one push at a time! 🚀
+
+#VibeCoding #GitHub #Git #CICD #WebDevelopment
+
+
+========================================
+File: 11-Summary-and-Case-Studies.mp4 | 11-Summary-and-Case-Studies.png
+
+TAJUK:
+11 - Summary and Real Case Studies, Your GitHub Toolkit
+
+DESCRIPTION:
+Dua belas tool, setiap satu ada satu tugas. Video penutup ini merumuskan semua yang kita belajar, dan tunjuk cara ia digunakan dalam projek sebenar.
+
+Kita mula dengan rumusan GitHub toolkit mengikut 3 bahagian iaitu Save & Send, Branching dan Automation. Kemudian kita ikut Danial yang membina futsal-booking, sebuah app tempahan gelanggang futsal dengan AI, dan lihat apa yang setiap tool betul-betul buat untuk projeknya.
+
+Setiap case study disertakan dengan prompt Ask your AI yang boleh terus di-copy dan digunakan dalam projek sendiri. Kelas seterusnya: Cloudflare.
+
+Save often, branch for risk, let robots check and ship! 🚀
+
+#VibeCoding #GitHub #Git #CaseStudy #AICoding
