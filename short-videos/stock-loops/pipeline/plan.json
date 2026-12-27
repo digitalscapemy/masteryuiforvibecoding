@@ -1,0 +1,702 @@
+[
+ {
+  "batch": "B2",
+  "slots": [
+   {
+    "prefix": "E",
+    "slug": "ev",
+    "from": 21,
+    "to": 30
+   },
+   {
+    "prefix": "A",
+    "slug": "ai",
+    "from": 21,
+    "to": 30
+   },
+   {
+    "prefix": "T",
+    "slug": "tech",
+    "from": 1,
+    "to": 10
+   },
+   {
+    "prefix": "G",
+    "slug": "graduation",
+    "from": 1,
+    "to": 10
+   },
+   {
+    "prefix": "V",
+    "slug": "election",
+    "from": 1,
+    "to": 10
+   }
+  ]
+ },
+ {
+  "batch": "B3",
+  "slots": [
+   {
+    "prefix": "N",
+    "slug": "energy",
+    "from": 1,
+    "to": 10
+   },
+   {
+    "prefix": "B",
+    "slug": "birthday",
+    "from": 21,
+    "to": 30
+   },
+   {
+    "prefix": "H",
+    "slug": "appreciation",
+    "from": 1,
+    "to": 10
+   },
+   {
+    "prefix": "S",
+    "slug": "sukan",
+    "from": 21,
+    "to": 30
+   },
+   {
+    "prefix": "E",
+    "slug": "ev",
+    "from": 31,
+    "to": 40
+   }
+  ]
+ },
+ {
+  "batch": "B4",
+  "slots": [
+   {
+    "prefix": "A",
+    "slug": "ai",
+    "from": 31,
+    "to": 40
+   },
+   {
+    "prefix": "T",
+    "slug": "tech",
+    "from": 11,
+    "to": 20
+   },
+   {
+    "prefix": "G",
+    "slug": "graduation",
+    "from": 11,
+    "to": 20
+   },
+   {
+    "prefix": "V",
+    "slug": "election",
+    "from": 11,
+    "to": 20
+   },
+   {
+    "prefix": "N",
+    "slug": "energy",
+    "from": 11,
+    "to": 20
+   }
+  ]
+ },
+ {
+  "batch": "B5",
+  "slots": [
+   {
+    "prefix": "B",
+    "slug": "birthday",
+    "from": 31,
+    "to": 40
+   },
+   {
+    "prefix": "H",
+    "slug": "appreciation",
+    "from": 11,
+    "to": 20
+   },
+   {
+    "prefix": "S",
+    "slug": "sukan",
+    "from": 31,
+    "to": 40
+   },
+   {
+    "prefix": "E",
+    "slug": "ev",
+    "from": 41,
+    "to": 50
+   },
+   {
+    "prefix": "A",
+    "slug": "ai",
+    "from": 41,
+    "to": 50
+   }
+  ]
+ },
+ {
+  "batch": "B6",
+  "slots": [
+   {
+    "prefix": "T",
+    "slug": "tech",
+    "from": 21,
+    "to": 30
+   },
+   {
+    "prefix": "G",
+    "slug": "graduation",
+    "from": 21,
+    "to": 30
+   },
+   {
+    "prefix": "V",
+    "slug": "election",
+    "from": 21,
+    "to": 30
+   },
+   {
+    "prefix": "N",
+    "slug": "energy",
+    "from": 21,
+    "to": 30
+   },
+   {
+    "prefix": "B",
+    "slug": "birthday",
+    "from": 41,
+    "to": 50
+   }
+  ]
+ },
+ {
+  "batch": "B7",
+  "slots": [
+   {
+    "prefix": "H",
+    "slug": "appreciation",
+    "from": 21,
+    "to": 30
+   },
+   {
+    "prefix": "S",
+    "slug": "sukan",
+    "from": 41,
+    "to": 50
+   },
+   {
+    "prefix": "E",
+    "slug": "ev",
+    "from": 51,
+    "to": 60
+   },
+   {
+    "prefix": "A",
+    "slug": "ai",
+    "from": 51,
+    "to": 60
+   },
+   {
+    "prefix": "T",
+    "slug": "tech",
+    "from": 31,
+    "to": 40
+   }
+  ]
+ },
+ {
+  "batch": "B8",
+  "slots": [
+   {
+    "prefix": "G",
+    "slug": "graduation",
+    "from": 31,
+    "to": 40
+   },
+   {
+    "prefix": "V",
+    "slug": "election",
+    "from": 31,
+    "to": 40
+   },
+   {
+    "prefix": "N",
+    "slug": "energy",
+    "from": 31,
+    "to": 40
+   },
+   {
+    "prefix": "B",
+    "slug": "birthday",
+    "from": 51,
+    "to": 60
+   },
+   {
+    "prefix": "H",
+    "slug": "appreciation",
+    "from": 31,
+    "to": 40
+   }
+  ]
+ },
+ {
+  "batch": "B9",
+  "slots": [
+   {
+    "prefix": "S",
+    "slug": "sukan",
+    "from": 51,
+    "to": 60
+   },
+   {
+    "prefix": "E",
+    "slug": "ev",
+    "from": 61,
+    "to": 70
+   },
+   {
+    "prefix": "A",
+    "slug": "ai",
+    "from": 61,
+    "to": 70
+   },
+   {
+    "prefix": "T",
+    "slug": "tech",
+    "from": 41,
+    "to": 50
+   },
+   {
+    "prefix": "G",
+    "slug": "graduation",
+    "from": 41,
+    "to": 50
+   }
+  ]
+ },
+ {
+  "batch": "B10",
+  "slots": [
+   {
+    "prefix": "V",
+    "slug": "election",
+    "from": 41,
+    "to": 50
+   },
+   {
+    "prefix": "N",
+    "slug": "energy",
+    "from": 41,
+    "to": 50
+   },
+   {
+    "prefix": "B",
+    "slug": "birthday",
+    "from": 61,
+    "to": 70
+   },
+   {
+    "prefix": "H",
+    "slug": "appreciation",
+    "from": 41,
+    "to": 50
+   },
+   {
+    "prefix": "S",
+    "slug": "sukan",
+    "from": 61,
+    "to": 70
+   }
+  ]
+ },
+ {
+  "batch": "B11",
+  "slots": [
+   {
+    "prefix": "E",
+    "slug": "ev",
+    "from": 71,
+    "to": 80
+   },
+   {
+    "prefix": "A",
+    "slug": "ai",
+    "from": 71,
+    "to": 80
+   },
+   {
+    "prefix": "T",
+    "slug": "tech",
+    "from": 51,
+    "to": 60
+   },
+   {
+    "prefix": "G",
+    "slug": "graduation",
+    "from": 51,
+    "to": 60
+   },
+   {
+    "prefix": "V",
+    "slug": "election",
+    "from": 51,
+    "to": 60
+   }
+  ]
+ },
+ {
+  "batch": "B12",
+  "slots": [
+   {
+    "prefix": "N",
+    "slug": "energy",
+    "from": 51,
+    "to": 60
+   },
+   {
+    "prefix": "B",
+    "slug": "birthday",
+    "from": 71,
+    "to": 80
+   },
+   {
+    "prefix": "H",
+    "slug": "appreciation",
+    "from": 51,
+    "to": 60
+   },
+   {
+    "prefix": "S",
+    "slug": "sukan",
+    "from": 71,
+    "to": 80
+   },
+   {
+    "prefix": "E",
+    "slug": "ev",
+    "from": 81,
+    "to": 90
+   }
+  ]
+ },
+ {
+  "batch": "B13",
+  "slots": [
+   {
+    "prefix": "A",
+    "slug": "ai",
+    "from": 81,
+    "to": 90
+   },
+   {
+    "prefix": "T",
+    "slug": "tech",
+    "from": 61,
+    "to": 70
+   },
+   {
+    "prefix": "G",
+    "slug": "graduation",
+    "from": 61,
+    "to": 70
+   },
+   {
+    "prefix": "V",
+    "slug": "election",
+    "from": 61,
+    "to": 70
+   },
+   {
+    "prefix": "N",
+    "slug": "energy",
+    "from": 61,
+    "to": 70
+   }
+  ]
+ },
+ {
+  "batch": "B14",
+  "slots": [
+   {
+    "prefix": "B",
+    "slug": "birthday",
+    "from": 81,
+    "to": 90
+   },
+   {
+    "prefix": "H",
+    "slug": "appreciation",
+    "from": 61,
+    "to": 70
+   },
+   {
+    "prefix": "S",
+    "slug": "sukan",
+    "from": 81,
+    "to": 90
+   },
+   {
+    "prefix": "E",
+    "slug": "ev",
+    "from": 91,
+    "to": 100
+   },
+   {
+    "prefix": "A",
+    "slug": "ai",
+    "from": 91,
+    "to": 100
+   }
+  ]
+ },
+ {
+  "batch": "B15",
+  "slots": [
+   {
+    "prefix": "T",
+    "slug": "tech",
+    "from": 71,
+    "to": 80
+   },
+   {
+    "prefix": "G",
+    "slug": "graduation",
+    "from": 71,
+    "to": 80
+   },
+   {
+    "prefix": "V",
+    "slug": "election",
+    "from": 71,
+    "to": 80
+   },
+   {
+    "prefix": "N",
+    "slug": "energy",
+    "from": 71,
+    "to": 80
+   },
+   {
+    "prefix": "B",
+    "slug": "birthday",
+    "from": 91,
+    "to": 100
+   }
+  ]
+ },
+ {
+  "batch": "B16",
+  "slots": [
+   {
+    "prefix": "H",
+    "slug": "appreciation",
+    "from": 71,
+    "to": 80
+   },
+   {
+    "prefix": "S",
+    "slug": "sukan",
+    "from": 91,
+    "to": 100
+   },
+   {
+    "prefix": "E",
+    "slug": "ev",
+    "from": 101,
+    "to": 110
+   },
+   {
+    "prefix": "A",
+    "slug": "ai",
+    "from": 101,
+    "to": 110
+   },
+   {
+    "prefix": "T",
+    "slug": "tech",
+    "from": 81,
+    "to": 90
+   }
+  ]
+ },
+ {
+  "batch": "B17",
+  "slots": [
+   {
+    "prefix": "G",
+    "slug": "graduation",
+    "from": 81,
+    "to": 90
+   },
+   {
+    "prefix": "V",
+    "slug": "election",
+    "from": 81,
+    "to": 90
+   },
+   {
+    "prefix": "N",
+    "slug": "energy",
+    "from": 81,
+    "to": 90
+   },
+   {
+    "prefix": "B",
+    "slug": "birthday",
+    "from": 101,
+    "to": 110
+   },
+   {
+    "prefix": "H",
+    "slug": "appreciation",
+    "from": 81,
+    "to": 90
+   }
+  ]
+ },
+ {
+  "batch": "B18",
+  "slots": [
+   {
+    "prefix": "S",
+    "slug": "sukan",
+    "from": 101,
+    "to": 110
+   },
+   {
+    "prefix": "E",
+    "slug": "ev",
+    "from": 111,
+    "to": 120
+   },
+   {
+    "prefix": "A",
+    "slug": "ai",
+    "from": 111,
+    "to": 120
+   },
+   {
+    "prefix": "T",
+    "slug": "tech",
+    "from": 91,
+    "to": 100
+   },
+   {
+    "prefix": "G",
+    "slug": "graduation",
+    "from": 91,
+    "to": 100
+   }
+  ]
+ },
+ {
+  "batch": "B19",
+  "slots": [
+   {
+    "prefix": "V",
+    "slug": "election",
+    "from": 91,
+    "to": 100
+   },
+   {
+    "prefix": "N",
+    "slug": "energy",
+    "from": 91,
+    "to": 100
+   },
+   {
+    "prefix": "B",
+    "slug": "birthday",
+    "from": 111,
+    "to": 120
+   },
+   {
+    "prefix": "H",
+    "slug": "appreciation",
+    "from": 91,
+    "to": 100
+   },
+   {
+    "prefix": "S",
+    "slug": "sukan",
+    "from": 111,
+    "to": 120
+   }
+  ]
+ },
+ {
+  "batch": "B20",
+  "slots": [
+   {
+    "prefix": "E",
+    "slug": "ev",
+    "from": 121,
+    "to": 130
+   },
+   {
+    "prefix": "A",
+    "slug": "ai",
+    "from": 121,
+    "to": 130
+   },
+   {
+    "prefix": "T",
+    "slug": "tech",
+    "from": 101,
+    "to": 110
+   },
+   {
+    "prefix": "G",
+    "slug": "graduation",
+    "from": 101,
+    "to": 110
+   },
+   {
+    "prefix": "V",
+    "slug": "election",
+    "from": 101,
+    "to": 110
+   }
+  ]
+ },
+ {
+  "batch": "B21",
+  "slots": [
+   {
+    "prefix": "N",
+    "slug": "energy",
+    "from": 101,
+    "to": 110
+   },
+   {
+    "prefix": "B",
+    "slug": "birthday",
+    "from": 121,
+    "to": 130
+   },
+   {
+    "prefix": "H",
+    "slug": "appreciation",
+    "from": 101,
+    "to": 110
+   },
+   {
+    "prefix": "S",
+    "slug": "sukan",
+    "from": 121,
+    "to": 130
+   },
+   {
+    "prefix": "E",
+    "slug": "ev",
+    "from": 131,
+    "to": 140
+   }
+  ]
+ }
+]

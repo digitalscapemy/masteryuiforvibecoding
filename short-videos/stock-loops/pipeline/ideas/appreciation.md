@@ -1,0 +1,22 @@
+# Idea yang DAH DIGUNA, tema appreciation (jangan ulang konsep, susun atur, sudut pandang atau palet yang sama)
+
+- H001-OrigamiCraneMobile: mobil bangau origami & hati kertas pastel tergantung pada batang kayu, pandangan sisi depan dinding blush dengan bayang lembut; copy space kiri.
+- H002-RoseEnvelopeFlatlay: flatlay atas linen, sampul surat bermeterai lilin hati, ros merah, eucalyptus, kelopak, bayang daun tingkap bergerak; palet krim/merah/sage; copy space kanan.
+- H003-AwardRosette: rozet penghargaan berlipat biru diraja & emas dengan medalion bintang + lingkaran daun, tergantung atas baldu navy, kilau berputar; copy space kiri.
+- H004-NeonHeartBrick: tanda neon hati berlapis magenta + bintang teal pada dinding bata gelap, kelip & denyut dalam tiub; copy space kiri.
+- H005-PapercutHeartTunnel: terowong hati papercut 6 lapis merah tua ke blush, bernafas dengan paralaks, pandangan depan simetri; copy space tengah (hati krim).
+- H006-CardTulipStillLife: still life sudut rendah: kad bertutup hati timbul, tulip dalam pasu terracotta, kotak kraft, cahaya tingkap di dinding sage; copy space atas.
+- H007-WatercolorAnemones: ilustrasi cat air anemone lavender/blush/biru di bucu kiri bawah kertas bertekstur, bergoyang; copy space kanan atas.
+- H008-IsoGiftHeart: isometrik pastel (mint/lilac/peach), pelantar kotak hadiah bereben, hati 3D berkilat terapung + hati kecil mengorbit; copy space kanan.
+- H009-TealightHeart: pandangan atas lilin teh bersusun bentuk hati atas slate gelap, api berkelip, kolam cahaya amber, kelopak mawar; copy space kanan.
+- H010-SatinRibbonWave: abstrak reben satin burgundy & emas beralun dan berpintal di bahagian bawah, latar wain gelap, kilau; copy space atas.
+- H011-PeonyMacro: makro pandangan atas peony merah jambu berlapis + daun atas latar zamrud gelap, kelopak bernafas & tompok cahaya bergerak; copy space kanan.
+- H012-FoilBalloonHearts: sudut rendah ke langit biru pastel, tiga belon foil hati rose-gold bertali putih bergoyang, awan lembut; copy space kiri.
+- H013-LineArtBouquet: line art emas minimalis jambak ros/tulip/daisy berikat reben atas kertas krim, tompok cat air blush/sage, kilau mengalir sepanjang garisan; copy space kiri.
+- H014-HeartConstellation: langit malam navy-ungu, buruj bintang bentuk hati bergaris perak bercahaya, bima sakti lembut, bukit & pokok pain siluet; copy space kanan.
+- H015-CrystalHeartAward: anugerah hati kristal berfaset atas pedestal marmar hitam, lampu sorot, jalur pantulan cahaya melintas; studio arang; copy space kanan.
+- H016-SunflowerField: landskap luas ladang bunga matahari waktu senja keemasan, bergoyang ditiup angin, matahari rendah kiri, langit teal-amber; copy space langit atas.
+- H017-KraftTagTwine: makro bungkusan kertas biru berdebu, tali baker's twine merah-putih, label kraft kosong berayun, lavender kering, cahaya sisi; copy space kiri atas.
+- H018-GratitudeJar: still life balang kaca berisi bintang kertas pastel + lampu pari-pari hangat atas meja kayu, tingkap senja dengan siluet bandar; copy space kiri.
+- H019-PetalPond: pandangan atas kolam teal, daun teratai bentuk hati, teratai merah jambu, kelopak ros terapung, riak mengembang; copy space kanan atas.
+- H020-StainedGlassHeart: tingkap gerbang kaca berwarna dengan hati delima atas dinding batu hangat, sinar serong & tompok warna permata di lantai; copy space kanan.
