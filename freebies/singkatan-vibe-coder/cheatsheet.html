@@ -1,0 +1,146 @@
+<!doctype html><html lang="ms"><head><meta charset="utf-8"><title>23 Term Wajib Vibe Coder</title><style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #000; }
+body { font-family: Inter, system-ui, sans-serif; color: #E8E8EC;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 210mm; height: 297mm; padding: 15mm 14mm 12mm; position: relative;
+  overflow: hidden; page-break-after: always; display: flex; flex-direction: column;
+  background: #000; }
+.page:last-child { page-break-after: auto; }
+.glow { position: absolute; width: 140mm; height: 140mm; border-radius: 50%;
+  top: -70mm; right: -50mm; background: radial-gradient(circle, var(--c) 0%, transparent 65%);
+  opacity: .16; pointer-events: none; }
+.foot { margin-top: auto; padding-top: 5mm; display: flex; justify-content: space-between;
+  font-size: 7.5pt; color: #6E6E78; letter-spacing: .04em; }
+.foot b { color: #B9B9C2; font-weight: 600; }
+
+/* cover */
+.cover { --c: #4BF03C; }
+.cover .kicker { font-size: 9pt; font-weight: 600; letter-spacing: .22em; color: #4BF03C;
+  text-transform: uppercase; margin-top: 18mm; }
+.cover h1 { font-size: 46pt; line-height: 1.02; font-weight: 700; color: #fff;
+  letter-spacing: -.02em; margin-top: 6mm; }
+.cover h1 em { font-style: normal; color: #4BF03C; }
+.cover .sub { font-size: 12.5pt; line-height: 1.5; color: #B9B9C2; margin-top: 7mm; max-width: 150mm; }
+.chips { display: flex; flex-wrap: wrap; gap: 2.4mm; margin-top: 11mm; max-width: 170mm; }
+.chip { font-size: 10pt; font-weight: 700; color: #fff; padding: 2mm 3.6mm; border-radius: 2mm;
+  border: .35mm solid #2A2A30; background: #0E0E11; }
+.toc { margin-top: 14mm; display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm 6mm; }
+.toc div { display: flex; align-items: baseline; gap: 3mm; padding: 3.5mm 4mm;
+  border-left: 1mm solid var(--c); background: #0B0B0E; border-radius: 0 2mm 2mm 0; }
+.toc .n { font-size: 9pt; font-weight: 700; color: var(--c); }
+.toc .t { font-size: 11pt; font-weight: 600; color: #fff; flex: 1; }
+.toc .k { font-size: 8.5pt; color: #8A8A94; }
+.how { margin-top: 10mm; padding: 5mm 6mm; border: .35mm dashed #33333A; border-radius: 3mm;
+  font-size: 9.5pt; line-height: 1.55; color: #B9B9C2; }
+.how b { color: #fff; }
+
+/* group page */
+.head { display: flex; align-items: flex-end; justify-content: space-between; gap: 8mm;
+  padding-bottom: 5mm; border-bottom: .35mm solid #222228; }
+.head .no { font-size: 9pt; font-weight: 700; letter-spacing: .22em; color: var(--c); text-transform: uppercase; }
+.head h2 { font-size: 27pt; font-weight: 700; color: #fff; letter-spacing: -.015em; margin-top: 2mm; }
+.head p { font-size: 9.5pt; line-height: 1.5; color: #9A9AA4; max-width: 82mm; text-align: right; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin-top: 7mm; }
+.card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.card { background: #0C0C0F; border: .35mm solid #1F1F25; border-radius: 3mm; padding: 6mm 6mm 6.2mm;
+  display: flex; flex-direction: column; break-inside: avoid; }
+.card .ab { font-size: 25pt; font-weight: 700; color: var(--c); letter-spacing: -.01em; line-height: 1; }
+.card .full { font-size: 9.5pt; font-weight: 600; color: #fff; margin-top: 1.8mm; letter-spacing: .01em; }
+.card .mean { font-size: 11pt; line-height: 1.5; color: #C9C9D1; margin-top: 3.2mm; }
+.card .ex { font-size: 10pt; line-height: 1.5; color: #9A9AA4; margin-top: 3.6mm; padding-left: 3mm;
+  border-left: .7mm solid var(--c); font-style: italic; }
+/* muka hosting ada tangga, jadi kad dipadatkan */
+.host .grid { gap: 3.6mm; margin-top: 5mm; }
+.host .card { padding: 4.2mm 5mm 4.4mm; }
+.host .card .ab { font-size: 20pt; }
+.host .card .mean { font-size: 10pt; margin-top: 2.2mm; }
+.host .card .ex { font-size: 9.2pt; margin-top: 2.4mm; }
+.host .tip { margin-top: 4mm; }
+
+.tip { margin-top: 5mm; padding: 4mm 5mm; border-radius: 3mm; background: #0C0C0F;
+  border: .35mm solid var(--c); font-size: 10.5pt; line-height: 1.5; color: #C9C9D1; }
+.tip b { color: var(--c); }
+
+/* ladder */
+.ladder { margin-top: 6mm; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5mm; align-items: end; }
+.step { border-radius: 2.5mm 2.5mm 0 0; padding: 3mm 3.2mm; background: #0C0C0F;
+  border: .35mm solid #1F1F25; border-bottom: 1mm solid var(--c); }
+.step b { display: block; font-size: 13pt; color: var(--c); }
+.step span { display: block; font-size: 8pt; line-height: 1.4; color: #B9B9C2; margin-top: 1mm; }
+.step i { display: block; font-size: 7.5pt; color: #6E6E78; font-style: normal; margin-top: 1.2mm; }
+.ladder-cap { display: flex; justify-content: space-between; font-size: 7.8pt; color: #6E6E78; margin-top: 1.8mm; }
+
+/* quick list */
+.quick { --c: #4BF03C; }
+.qcols { display: grid; grid-template-columns: 1fr 1fr; gap: 9mm 9mm; margin-top: 8mm; }
+.qg { break-inside: avoid; margin-bottom: 4.5mm; }
+.qg h3 { font-size: 9.5pt; letter-spacing: .16em; text-transform: uppercase; color: var(--c);
+  padding-bottom: 1.4mm; border-bottom: .35mm solid #222228; margin-bottom: 1.6mm; }
+.qg div { display: flex; gap: 2mm; font-size: 10.5pt; line-height: 1.4; padding: 1.5mm 0; }
+.qg div b { color: #fff; min-width: 27mm; font-weight: 700; }
+.qg div span { color: #A9A9B2; }
+.end { margin-top: 9mm; padding: 5mm 6mm; border-radius: 3mm; background: #0C0C0F;
+  border: .35mm solid #4BF03C; font-size: 10pt; line-height: 1.55; color: #C9C9D1; }
+.end b { color: #fff; }
+.links { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin-top: 3.5mm; }
+.links a { display: block; text-decoration: none; padding: 3.4mm 4.2mm; border-radius: 2.5mm;
+  background: #0C0C0F; border: .35mm solid #26262C; }
+.links a b { display: block; font-size: 9.5pt; color: #fff; }
+.links a span { display: block; font-size: 8pt; color: #9A9AA4; margin-top: .8mm; }
+.links a i { display: block; font-size: 8pt; font-style: normal; color: #4BF03C; margin-top: 1.4mm;
+  word-break: break-all; }
+</style></head><body>
+<section class="page cover"><div class="glow"></div>
+  <div class="kicker">Cheat sheet percuma</div>
+  <h1>23 Term Wajib<br><em>Vibe Coder</em></h1>
+  <p class="sub">Term yang paling kerap keluar bila awak bina app dengan AI.
+  Yang betul-betul wajib sahaja. Setiap satu ada maksud penuh, maksud mudah dalam BM dan contoh ayat sebenar.</p>
+  <div class="chips"><span class="chip">MVP</span><span class="chip">PRD</span><span class="chip">UI / UX</span><span class="chip">CTA</span><span class="chip">SEO</span><span class="chip">AI</span><span class="chip">LLM</span><span class="chip">MCP</span><span class="chip">IDE</span><span class="chip">CLI</span><span class="chip">PR</span><span class="chip">HTML / CSS</span><span class="chip">API</span><span class="chip">SDK</span><span class="chip">JSON</span><span class="chip">SQL</span><span class="chip">CRUD</span><span class="chip">VPS</span><span class="chip">PaaS</span><span class="chip">BaaS</span><span class="chip">SaaS</span><span class="chip">ENV</span><span class="chip">RLS</span></div>
+  <div class="toc"><div style="--c:#4BF03C"><span class="n">01</span><span class="t">Plan &amp; Rupa</span><span class="k">5 term</span></div><div style="--c:#B98CFF"><span class="n">02</span><span class="t">AI &amp; Tool</span><span class="k">6 term</span></div><div style="--c:#4FA8FF"><span class="n">03</span><span class="t">Code &amp; Data</span><span class="k">6 term</span></div><div style="--c:#32E6E2"><span class="n">04</span><span class="t">Hosting &amp; Security</span><span class="k">6 term</span></div></div>
+  <div class="how"><b>Cara guna:</b> baca sekali dari depan, kemudian simpan muka surat terakhir
+  (senarai pantas) sebagai rujukan. Bila AI guna term yang awak tak pasti, buka semula PDF ni.</div>
+  <div class="foot"><span><b>23 Term Wajib Vibe Coder</b></span><span>01</span></div>
+</section>
+<section class="page plan" style="--c:#4BF03C"><div class="glow"></div>
+  <div class="head"><div><div class="no">Bahagian 01</div><h2>Plan &amp; Rupa</h2></div>
+  <p>Term yang keluar masa awak rancang app dan susun apa yang user nampak.</p></div>
+  
+  <div class="grid"><div class="card"><div class="ab">MVP</div><div class="full">Minimum Viable Product</div><div class="mean">Versi paling ringkas app yang dah boleh digunakan dan diuji oleh user sebenar.</div><div class="ex">“Buat MVP dulu: login, satu feature utama, bayaran. Yang lain kemudian.”</div></div><div class="card"><div class="ab">PRD</div><div class="full">Product Requirements Document</div><div class="mean">Dokumen yang terangkan app ni buat apa, untuk siapa, dan feature apa. Bagi AI baca sebelum mula code.</div><div class="ex">“Baca PRD.md dulu, kemudian bina feature pertama sahaja.”</div></div><div class="card"><div class="ab">UI / UX</div><div class="full">User Interface / User Experience</div><div class="mean">UI ialah rupa app. UX ialah pengalaman user bila guna app tu.</div><div class="ex">“UI cantik, tapi UX teruk: butang bayar susah nak cari.”</div></div><div class="card"><div class="ab">CTA</div><div class="full">Call To Action</div><div class="mean">Butang atau ayat yang suruh orang buat sesuatu.</div><div class="ex">“Tukar CTA jadi ‘Cuba percuma 7 hari’.”</div></div><div class="card"><div class="ab">SEO</div><div class="full">Search Engine Optimization</div><div class="mean">Usaha supaya website senang dijumpai di Google.</div><div class="ex">“Tambah meta title dan description pada setiap page untuk SEO.”</div></div></div>
+  <div class="tip"><b>Tip prompt:</b> mulakan projek baru dengan PRD ringkas dan minta AI bina MVP sahaja. Skop yang kecil lebih senang untuk AI siapkan dengan betul.</div>
+  <div class="foot"><span><b>23 Term Wajib Vibe Coder</b></span><span>02</span></div>
+</section>
+<section class="page ai" style="--c:#B98CFF"><div class="glow"></div>
+  <div class="head"><div><div class="no">Bahagian 02</div><h2>AI &amp; Tool</h2></div>
+  <p>Otak AI yang awak guna, dan tool tempat awak bekerja dengannya setiap hari.</p></div>
+  
+  <div class="grid"><div class="card"><div class="ab">AI</div><div class="full">Artificial Intelligence</div><div class="mean">Sistem komputer yang boleh buat kerja yang biasanya perlukan otak manusia.</div><div class="ex">“Tambah feature AI untuk ringkaskan review pelanggan.”</div></div><div class="card"><div class="ab">LLM</div><div class="full">Large Language Model</div><div class="mean">Model AI yang faham dan tulis teks serta code. Otak di sebalik ChatGPT, Claude dan Gemini.</div><div class="ex">“Pilih LLM yang murah untuk chatbot FAQ, yang power untuk tulis code.”</div></div><div class="card"><div class="ab">MCP</div><div class="full">Model Context Protocol</div><div class="mean">Cara standard untuk sambung AI ke tool lain macam Gmail, database atau Figma.</div><div class="ex">“Pasang MCP Supabase supaya Claude boleh baca table terus.”</div></div><div class="card"><div class="ab">IDE</div><div class="full">Integrated Development Environment</div><div class="mean">App untuk tulis, baca dan jalankan code.</div><div class="ex">Contoh: VS Code, Cursor.</div></div><div class="card"><div class="ab">CLI</div><div class="full">Command Line Interface</div><div class="mean">Guna tool dengan menaip arahan dalam terminal, bukan klik butang.</div><div class="ex">“Install Vercel CLI, kemudian taip vercel deploy.”</div></div><div class="card"><div class="ab">PR</div><div class="full">Pull Request</div><div class="mean">Permintaan di GitHub untuk gabungkan code dari satu branch ke branch utama, selepas disemak.</div><div class="ex">“Buat branch baru, siapkan feature, kemudian buka PR.”</div></div></div>
+  <div class="tip"><b>Tip kerja:</b> minta AI buat perubahan besar dalam branch baru dan buka PR. Awak boleh semak dulu sebelum ia masuk ke code utama.</div>
+  <div class="foot"><span><b>23 Term Wajib Vibe Coder</b></span><span>03</span></div>
+</section>
+<section class="page dev" style="--c:#4FA8FF"><div class="glow"></div>
+  <div class="head"><div><div class="no">Bahagian 03</div><h2>Code &amp; Data</h2></div>
+  <p>Term yang AI guna bila terangkan code. Faham ni, prompt awak terus jadi lebih tepat.</p></div>
+  
+  <div class="grid"><div class="card"><div class="ab">HTML / CSS</div><div class="full">HyperText Markup Language / Cascading Style Sheets</div><div class="mean">HTML ialah isi dan struktur page. CSS ialah warna, saiz dan susun atur.</div><div class="ex">“Jangan ubah HTML, baiki CSS untuk paparan mobile sahaja.”</div></div><div class="card"><div class="ab">API</div><div class="full">Application Programming Interface</div><div class="mean">Cara satu app minta data atau hantar arahan kepada app lain.</div><div class="ex">“Sambung API Stripe untuk terima bayaran kad.”</div></div><div class="card"><div class="ab">SDK</div><div class="full">Software Development Kit</div><div class="mean">Set tool dan code siap daripada sesebuah servis, supaya senang guna API dia.</div><div class="ex">“Guna SDK Supabase, jangan tulis fetch sendiri.”</div></div><div class="card"><div class="ab">JSON</div><div class="full">JavaScript Object Notation</div><div class="mean">Format teks yang paling biasa digunakan app untuk hantar data.</div><div class="ex">“Pulangkan senarai produk dalam bentuk JSON.”</div></div><div class="card"><div class="ab">SQL</div><div class="full">Structured Query Language</div><div class="mean">Bahasa untuk baca dan ubah data dalam database.</div><div class="ex">“Tulis SQL untuk senaraikan order bulan ni.”</div></div><div class="card"><div class="ab">CRUD</div><div class="full">Create, Read, Update, Delete</div><div class="mean">Empat operasi asas untuk data: tambah, baca, ubah, padam.</div><div class="ex">“Buat CRUD penuh untuk table produk.”</div></div></div>
+  <div class="tip"><b>Tip prompt:</b> “Buat CRUD untuk table orders guna SDK Supabase, pulangkan JSON” jauh lebih tepat daripada “buat sistem order”.</div>
+  <div class="foot"><span><b>23 Term Wajib Vibe Coder</b></span><span>04</span></div>
+</section>
+<section class="page host" style="--c:#32E6E2"><div class="glow"></div>
+  <div class="head"><div><div class="no">Bahagian 04</div><h2>Hosting &amp; Security</h2></div>
+  <p>Di mana app awak di-host, siapa yang urus server, dan macam mana data user dijaga.</p></div>
+  <div class="ladder"><div class="step" style="padding-top:3mm"><b>VPS</b><span>Awak urus server, database dan app</span></div><div class="step" style="padding-top:7mm"><b>PaaS</b><span>Host urus server, awak urus app</span></div><div class="step" style="padding-top:11mm"><b>BaaS</b><span>Host urus database dan login</span></div><div class="step" style="padding-top:15mm"><b>SaaS</b><span>Semua dah siap, awak cuma guna</span></div></div><div class="ladder-cap"><span>← lebih kawalan, lebih kerja</span><span>lebih senang, kurang kawalan →</span></div>
+  <div class="grid"><div class="card"><div class="ab">VPS</div><div class="full">Virtual Private Server</div><div class="mean">Server maya yang awak sewa. Install, setup dan jaga semuanya sendiri.</div><div class="ex">Contoh: DigitalOcean Droplet, Hetzner Cloud.</div></div><div class="card"><div class="ab">PaaS</div><div class="full">Platform as a Service</div><div class="mean">Awak hantar code, platform yang uruskan server, SSL dan deploy.</div><div class="ex">Contoh: Vercel, Netlify, Render.</div></div><div class="card"><div class="ab">BaaS</div><div class="full">Backend as a Service</div><div class="mean">Database, login dan storage siap pakai. Awak fokus pada app.</div><div class="ex">Contoh: Supabase, Firebase.</div></div><div class="card"><div class="ab">SaaS</div><div class="full">Software as a Service</div><div class="mean">App siap guna atas internet, biasanya bayar langganan. Ini yang ramai vibe coder bina dan jual.</div><div class="ex">Contoh: Notion, Canva.</div></div><div class="card"><div class="ab">ENV</div><div class="full">Environment Variables</div><div class="mean">Tempat simpan API key dan password di luar code, biasanya dalam file .env.</div><div class="ex">“Pindahkan API key ke .env dan masukkan .env dalam .gitignore.”</div></div><div class="card"><div class="ab">RLS</div><div class="full">Row Level Security</div><div class="mean">Peraturan dalam database yang tentukan baris data mana setiap user boleh baca atau ubah.</div><div class="ex">“Hidupkan RLS supaya user nampak order dia sendiri sahaja.”</div></div></div>
+  <div class="tip"><b>Semak sebelum launch:</b> API key ada dalam .env, .env tak masuk GitHub, dan RLS hidup untuk setiap table yang app boleh capai terus dari browser.</div>
+  <div class="foot"><span><b>23 Term Wajib Vibe Coder</b></span><span>05</span></div>
+</section>
+<section class="page quick"><div class="glow"></div>
+  <div class="head"><div><div class="no">Rujukan</div><h2>Senarai Pantas</h2></div>
+  <p>Semua 23 term dalam satu muka. Print atau screenshot, letak tepi skrin.</p></div>
+  <div class="qcols"><div class="qg" style="--c:#4BF03C"><h3>Plan &amp; Rupa</h3><div><b>MVP</b><span>Minimum Viable Product</span></div><div><b>PRD</b><span>Product Requirements Document</span></div><div><b>UI / UX</b><span>User Interface / User Experience</span></div><div><b>CTA</b><span>Call To Action</span></div><div><b>SEO</b><span>Search Engine Optimization</span></div></div><div class="qg" style="--c:#B98CFF"><h3>AI &amp; Tool</h3><div><b>AI</b><span>Artificial Intelligence</span></div><div><b>LLM</b><span>Large Language Model</span></div><div><b>MCP</b><span>Model Context Protocol</span></div><div><b>IDE</b><span>Integrated Development Environment</span></div><div><b>CLI</b><span>Command Line Interface</span></div><div><b>PR</b><span>Pull Request</span></div></div><div class="qg" style="--c:#4FA8FF"><h3>Code &amp; Data</h3><div><b>HTML / CSS</b><span>HyperText Markup Language / Cascading Style Sheets</span></div><div><b>API</b><span>Application Programming Interface</span></div><div><b>SDK</b><span>Software Development Kit</span></div><div><b>JSON</b><span>JavaScript Object Notation</span></div><div><b>SQL</b><span>Structured Query Language</span></div><div><b>CRUD</b><span>Create, Read, Update, Delete</span></div></div><div class="qg" style="--c:#32E6E2"><h3>Hosting &amp; Security</h3><div><b>VPS</b><span>Virtual Private Server</span></div><div><b>PaaS</b><span>Platform as a Service</span></div><div><b>BaaS</b><span>Backend as a Service</span></div><div><b>SaaS</b><span>Software as a Service</span></div><div><b>ENV</b><span>Environment Variables</span></div><div><b>RLS</b><span>Row Level Security</span></div></div></div>
+  <div class="end"><b>Dah faham semua term ni? Sekarang bina sesuatu.</b> Mula dengan PRD satu muka surat,
+  minta AI bina MVP, deploy, dan dapatkan pelanggan pertama awak.</div>
+  
+  <div class="foot"><span><b>23 Term Wajib Vibe Coder</b></span><span>06</span></div>
+</section></body></html>
