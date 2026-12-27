@@ -3,6 +3,7 @@ courses/ui-mastery/videos/
 courses/github-power-skills/video/
 courses/cloudflare/video/
 courses/hosting-tools/video/
+courses/hosting-tools/main/
 tutorials/*/video/
 short-videos/*/video*/
 
@@ -10,3 +11,25 @@ short-videos/*/video*/
 _archive/
 OpenMontage/
 __pycache__/
+
+# hasil render siap (besar), simpan luar git
+courses/*/main/*.mp4
+
+# versi v2 (upgrade VO), simpan luar git
+courses/*/video-v2/
+courses/*/main-v2/
+
+# stok gambar: hasil render (besar)
+stock-images/*/render*/
+
+# video stok siap mengikut batch (besar)
+short-videos/stock-batches/*/*.mp4
+
+# log dan gambar ujian sementara
+*.log
+!short-videos/stock-loops/pipeline/progress.log
+vibe-coding-fighter/kites-images/ref/chk*.png
+vibe-coding-fighter/kites-images/ref/cmp.png
+vibe-coding-fighter/kites-images/ref/sheet*.png
+vibe-coding-fighter/kites-images/ref/coach-isnet-general-use.png
+vibe-coding-fighter/kites-images/ref/coach-u2net_human_seg.png
