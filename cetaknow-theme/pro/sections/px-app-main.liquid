@@ -1,0 +1,57 @@
+{%- comment -%}
+  Wraps the platform's own page ({% app 'main' %}: cart, checkout form, sign in, account...).
+  style: card (white framed card), plain (no frame), auth (split: photo panel + form, for login/register).
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+{%- if s.style == 'auth' -%}
+  <section class="px-app">
+    <div class="px-shell">
+      <div class="px-auth">
+        <div class="px-auth-art">
+          {%- if s.art != blank -%}<img src="{{ s.art | asset_url }}" alt="" width="1536" height="1024">{%- endif -%}
+          <div class="px-auth-copy">
+            <h2>{{ s.side_title }}</h2>
+            {%- assign points = s.side_points | newline_to_br | replace: '<br />', '<br>' | split: '<br>' -%}
+            <ul>{%- for p in points -%}{%- assign p2 = p | strip -%}{%- if p2 != blank -%}<li>{{ p2 }}</li>{%- endif -%}{%- endfor -%}</ul>
+          </div>
+        </div>
+        <div class="px-auth-form fx-auth-form">
+          {%- comment -%} The platform's register form has its own heading, so ours is skipped there. {%- endcomment -%}
+          {%- if s.title != blank and request.page_type != 'register' -%}
+            <div class="px-auth-head">
+              <h1>{{ s.title }}</h1>
+              {%- if s.text != blank -%}<p>{{ s.text }}</p>{%- endif -%}
+            </div>
+          {%- endif -%}
+          {% app 'main', container: false %}
+          {%- if s.alt_text != blank -%}<p class="px-auth-alt">{{ s.alt_text }} <a href="{{ s.alt_link | default: '/register' }}">{{ s.alt_label }}</a></p>{%- endif -%}
+        </div>
+      </div>
+    </div>
+  </section>
+{%- else -%}
+  <section class="px-app{% if s.style == 'plain' %} px-app-plain{% endif %}">
+    <div class="px-shell">
+      <div class="px-app-card">{% app 'main', container: false %}</div>
+    </div>
+  </section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Kandungan platform Pro",
+  "settings": [
+    { "type": "select", "id": "style", "label": "Gaya", "default": "card",
+      "options": [ { "value": "card", "label": "Kad putih" }, { "value": "plain", "label": "Tanpa bingkai" }, { "value": "auth", "label": "Login / daftar (panel gambar)" } ] },
+    { "type": "header", "content": "Gaya login / daftar" },
+    { "type": "text", "id": "title", "label": "Tajuk", "default": "Selamat kembali" },
+    { "type": "textarea", "id": "text", "label": "Teks", "default": "Log masuk untuk semak order, wallet dan artwork awak." },
+    { "type": "text", "id": "alt_text", "label": "Teks bawah form" },
+    { "type": "text", "id": "alt_label", "label": "Label pautan bawah form" },
+    { "type": "url", "id": "alt_link", "label": "Pautan bawah form" },
+    { "type": "text", "id": "art", "label": "Fail aset gambar panel", "default": "px-hero.webp" },
+    { "type": "text", "id": "side_title", "label": "Tajuk panel", "default": "Cetakan custom untuk bisnes awak." },
+    { "type": "textarea", "id": "side_points", "label": "Point panel (satu setiap baris)", "default": "Harga live ikut spec\nFile disemak sebelum cetak\nPos seluruh Malaysia" }
+  ]
+}
+{% endschema %}

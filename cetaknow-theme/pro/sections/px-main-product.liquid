@@ -1,0 +1,85 @@
+{%- comment -%}
+  Pro product page: breadcrumb, gallery left, title + price + order form right
+  ({% app 'product_configurator' %} = options, live price, upload artwork, add to cart: keep it),
+  then description and more products.
+{%- endcomment -%}
+<section class="px-shell">
+  <nav class="px-crumbs" aria-label="Breadcrumb">
+    <a href="/">{{ 'general.home' | t }}</a><span>/</span>
+    <a href="/products">Produk</a>
+    {%- if product.category -%}<span>/</span><a href="{{ product.category.url }}">{{ product.category.name }}</a>{%- endif -%}
+    <span>/</span><span aria-current="page">{{ product.name }}</span>
+  </nav>
+
+  <div class="px-pp">
+    <div class="px-pp-media">
+      {%- assign main = product.images.first -%}
+      <div class="px-pp-main">
+        {%- if main -%}
+          <img src="{{ main | image_url: 'large' }}" alt="{{ main.alt | default: product.name | escape }}" fetchpriority="high">
+        {%- else -%}
+          <span class="px-pc-ph" aria-hidden="true">{{ product.name | slice: 0 }}</span>
+        {%- endif -%}
+        {%- if product.production_days -%}<span class="px-pp-days">{% render 'px-icon', name: 'bolt' %} Siap {{ product.production_days }} hari</span>{%- endif -%}
+      </div>
+      {%- if product.images.size > 1 -%}
+        <div class="px-pp-thumbs">
+          {%- for image in product.images limit: 6 -%}
+            <a href="{{ image | image_url: 'large' }}" target="_blank" rel="noopener" aria-label="Gambar {{ forloop.index }}"><img src="{{ image.thumb_url }}" alt="{{ image.alt | default: product.name | escape }}" loading="lazy"></a>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+
+    <div class="px-pp-info">
+      {%- if product.category -%}<a class="px-eyebrow" href="{{ product.category.url }}">{{ product.category.name }}</a>{%- else -%}<span class="px-eyebrow">Cetak Now</span>{%- endif -%}
+      <h1 class="px-pp-title">{{ product.name }}</h1>
+      {%- if product.price_from -%}<div class="px-pp-price"><small>Dari</small> {{ product.price_from | money }}</div>{%- endif -%}
+      {%- if product.short_description != blank -%}<p class="px-pp-short">{{ product.short_description }}</p>{%- endif -%}
+
+      <div class="px-pp-form">
+        <div class="px-pp-form-head">Pilih spec &amp; tambah ke troli</div>
+        {% app 'product_configurator', product: product %}
+      </div>
+
+      <ul class="px-assure">
+        <li>{% render 'px-icon', name: 'shield' %}<span>File disemak sebelum cetak</span></li>
+        <li>{% render 'px-icon', name: 'truck' %}<span>Pos seluruh Malaysia</span></li>
+        <li>{% render 'px-icon', name: 'chat' %}<span>Designer boleh tolong</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{%- if product.description_html != blank -%}
+  <section class="px-details">
+    <div class="px-shell px-details-grid">
+      <h2>{{ section.settings.description_heading }}</h2>
+      <div class="px-rte">{{ product.description_html }}</div>
+    </div>
+  </section>
+{%- endif -%}
+
+{%- if section.settings.show_related and best_sellers.size > 1 -%}
+  <section class="px-best">
+    <div class="px-shell">
+      <div class="px-sec-head"><h2>Tengok juga</h2><a class="px-all" href="/products">Semua produk {% render 'px-icon', name: 'arrow' %}</a></div>
+      <div class="px-cards">
+        {%- assign shown = 0 -%}
+        {%- for p in best_sellers -%}
+          {%- if p.id != product.id and shown < 4 -%}{% render 'px-product-card', product: p %}{%- assign shown = shown | plus: 1 -%}{%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Produk Pro",
+  "settings": [
+    { "type": "text", "id": "description_heading", "label": "Tajuk penerangan", "default": "Butiran produk" },
+    { "type": "checkbox", "id": "show_related", "label": "Papar produk lain", "default": true }
+  ]
+}
+{% endschema %}

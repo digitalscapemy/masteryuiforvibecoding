@@ -1,0 +1,12 @@
+<article class="px-article">
+  <nav class="px-crumbs" aria-label="Breadcrumb"><a href="/">{{ 'general.home' | t }}</a><span>/</span><a href="/blog">Blog</a></nav>
+  <h1>{{ article.title }}</h1>
+  <div class="px-article-meta">{{ article.published_at | date: '%d %b %Y' }}{% if article.author %} &middot; {{ article.author }}{% endif %}{% if article.category %} &middot; {{ article.category }}{% endif %}</div>
+  {%- if article.image_url != blank -%}<div class="px-article-hero"><img src="{{ article.image_url | image_url: 'large' }}" alt="{{ article.title | escape }}"></div>{%- endif -%}
+  <div class="px-rte">{{ article.body_html }}</div>
+  <a class="px-btn px-btn-blue" style="margin-top:34px" href="/blog">&larr; Semua artikel</a>
+</article>
+
+{% schema %}
+{ "name": "Artikel Pro" }
+{% endschema %}

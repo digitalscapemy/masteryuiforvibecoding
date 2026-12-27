@@ -1,0 +1,10 @@
+{%- comment -%} Args: height (px), light (true = on navy). Store logo on light backgrounds, else mark + wordmark. {%- endcomment -%}
+{%- assign logo = shop.storefront_logo_url | default: shop.logo_url -%}
+<a href="/" class="px-logo{% if light %} is-light{% endif %}" aria-label="{{ shop.name }}">
+  {%- if logo != blank and light != true -%}
+    <img src="{{ logo }}" alt="{{ shop.name }}" style="height: {{ height | default: 44 }}px">
+  {%- else -%}
+    <svg class="px-logo-mark" viewBox="0 0 46 30" aria-hidden="true"><path d="M10 0h36l-8 13H2z" fill="{% if light %}#FFFFFF{% else %}#1747E6{% endif %}"/><path d="M8 17h28l-8 13H0z" fill="{% if light %}#8FB0FF{% else %}#0B1F4D{% endif %}"/></svg>
+    <span class="px-logo-name">{{ shop.name | default: 'Cetak Now' }}</span>
+  {%- endif -%}
+</a>

@@ -1,0 +1,26 @@
+{%- comment -%} Pro bulk-order banner: blue band, copy + white button on the left, photo on the right. {%- endcomment -%}
+{%- assign s = section.settings -%}
+<section class="px-bulk">
+  <div class="px-shell px-bulk-row">
+    <div class="px-bulk-copy">
+      <h2>{{ s.title }}</h2>
+      {%- if s.text != blank -%}<p>{{ s.text }}</p>{%- endif -%}
+      {%- if s.button != blank -%}<a class="px-btn px-btn-white" href="{{ s.url | default: '/products' }}">{{ s.button }} {% render 'px-icon', name: 'arrow' %}</a>{%- endif -%}
+    </div>
+    <div class="px-bulk-img">{%- if s.asset != blank -%}<img src="{{ s.asset | asset_url }}" alt="" loading="lazy">{%- endif -%}</div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Order pukal Pro",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Tajuk", "default": "Order banyak?" },
+    { "type": "textarea", "id": "text", "label": "Teks" },
+    { "type": "text", "id": "button", "label": "Butang", "default": "Minta sebut harga" },
+    { "type": "url", "id": "url", "label": "Pautan butang" },
+    { "type": "text", "id": "asset", "label": "Fail gambar (assets/)", "default": "px-bulk.webp" }
+  ],
+  "presets": [{ "name": "Order pukal Pro" }]
+}
+{% endschema %}

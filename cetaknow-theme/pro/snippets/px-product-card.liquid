@@ -1,0 +1,17 @@
+{%- comment -%} Args: product. Pro product card (same look as the homepage best-seller cards). {%- endcomment -%}
+<a class="px-pc" href="{{ product.url }}">
+  <div class="px-pc-img">
+    {%- if product.image_url != blank -%}
+      <img src="{{ product.image_url | image_url: 'thumb' }}" alt="{{ product.name | escape }}" loading="lazy" decoding="async">
+    {%- else -%}
+      <span class="px-pc-ph" aria-hidden="true">{{ product.name | slice: 0 }}</span>
+    {%- endif -%}
+  </div>
+  <div class="px-pc-body">
+    <div>
+      <span class="px-pc-name">{{ product.name }}</span>
+      <span class="px-pc-price">{% if product.price_from %}Dari {{ product.price_from | money }}{% else %}Semak harga{% endif %}</span>
+    </div>
+    <span class="px-pc-cart" aria-hidden="true">{% render 'px-icon', name: 'cart' %}</span>
+  </div>
+</a>
