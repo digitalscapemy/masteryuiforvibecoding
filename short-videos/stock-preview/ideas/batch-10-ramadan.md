@@ -42,13 +42,13 @@
 - [x] M488-BahuluMould: acuan bahulu tembaga | adunan naik jadi keemasan | dapur bara | condong | chiaroscuro | tembaga + kuning | atas
 - [x] M489-JackInBox: kotak spring | sabit melantun, engkol berputar | sarkas | depan | poster sarkas vintaj | merah + krim + biru | sinar kosong
 - [x] M490-YoyoPoster: yoyo | naik turun berputar | latar poster | depan | Swiss minimal | merah + putih gading | kanan
-- [ ] M491-WindUpCamel: unta tin berkunci | berjalan, kunci berpusing | meja makan | sisi | mainan tin litograf | biru + emas + merah | atas
-- [ ] M492-ParachuteGifts: hadiah berpayung terjun | turun berayun | atas pergunungan | depan | low-poly | ungu + fajar | tengah
-- [ ] M493-TreatDrawers: kabinet laci | pintu kecil membuka bergilir | dinding | depan rapat | kolaj petak | zamrud + terakota | kanan
-- [ ] M494-LavaLamp: lampu lava | gumpalan lilin naik turun | ruang 70-an | depan | metaball 70-an | oren + coklat | kiri kanan
-- [ ] M495-SoapBubbles: buih sabun | terapung, iridesen, dari gelung | taman pagi | makro | iridesen | mint + pelangi | kanan
-- [ ] M496-SlinkyStairs: spring pelangi | menuruni tangga tanpa henti | tangga | sisi | op-art 3D | pelangi + ungu | kanan atas
-- [ ] M497-FlipDotWall: dinding cakera selak | gelombang membentuk sabit dan bintang | pemasangan seni | depan | flip-dot | hitam + kuning | tepi
-- [ ] M498-VoxelMosque: masjid voxel | kubus naik gelombang | pulau terapung | isometrik | voxel | pasir + turquoise | sekeliling
-- [ ] M499-SynthwaveDome: kubah retro | grid meluncur | gurun digital | perspektif | synthwave | magenta + sian | atas
-- [ ] M500-JellyWobble: agar-agar kubah | bergoyang kenyal | pinggan kaca | depan | jeli lut sinar | delima + pandan | kiri kanan
+- [x] M491-WindUpCamel: unta tin berkunci | berjalan, kunci berpusing | meja makan | sisi | mainan tin litograf | biru + emas + merah | atas
+- [x] M492-ParachuteGifts: hadiah berpayung terjun | turun berayun | atas pergunungan | depan | low-poly | ungu + fajar | tengah
+- [x] M493-TreatDrawers: kabinet laci | pintu kecil membuka bergilir | dinding | depan rapat | kolaj petak | zamrud + terakota | kanan
+- [x] M494-LavaLamp: lampu lava | gumpalan lilin naik turun | ruang 70-an | depan | metaball 70-an | oren + coklat | kiri kanan
+- [x] M495-SoapBubbles: buih sabun | terapung, iridesen, dari gelung | taman pagi | makro | iridesen | mint + pelangi | kanan
+- [x] M496-SlinkyStairs: spring pelangi | menuruni tangga tanpa henti | tangga | sisi | op-art 3D | pelangi + ungu | kanan atas
+- [x] M497-FlipDotWall: dinding cakera selak | gelombang membentuk sabit dan bintang | pemasangan seni | depan | flip-dot | hitam + kuning | tepi
+- [x] M498-VoxelMosque: masjid voxel | kubus naik gelombang | pulau terapung | isometrik | voxel | pasir + turquoise | sekeliling
+- [x] M499-SynthwaveDome: kubah retro | grid meluncur | gurun digital | perspektif | synthwave | magenta + sian | atas
+- [x] M500-JellyWobble: agar-agar kubah | bergoyang kenyal | pinggan kaca | depan | jeli lut sinar | delima + pandan | kiri kanan

@@ -37,7 +37,7 @@ export const M455CamelCarousel: React.FC = () => {
           <radialGradient id="bl"><stop offset="0" stopColor="#fffbe0" /><stop offset=".35" stopColor="#ffe28a" stopOpacity=".8" /><stop offset="1" stopColor="#ffd46a" stopOpacity="0" /></radialGradient>
         </defs>
         <rect width={W} height={H} fill="url(#bg)" />
-        <g transform={`rotate(${t * 30} ${CX} 560)`} opacity={0.28}>{Array.from({length: 24}, (_, i) => <path key={i} transform={`rotate(${i * 15} ${CX} 560)`} d={`M${CX} 560L${CX - 80} -900H${CX + 80}Z`} fill={i % 2 ? '#fff8e6' : 'none'} />)}</g>
+        <g transform={`rotate(${t * 30} ${CX} 560)`}>{Array.from({length: 24}, (_, i) => <path key={i} transform={`rotate(${i * 15} ${CX} 560)`} d={`M${CX} 560L${CX - 80} -900H${CX + 80}Z`} fill={i % 2 ? "#fff8e6" : "none"} fillOpacity={0.28} />)}</g>
         {CONF.map((c, i) => { const y = ((c.y + t) % 1) * 1140 - 30; return <rect key={i} x={-c.s / 2} y={-c.s / 2} width={c.s} height={c.s * 1.5} fill={c.c} opacity={0.5} transform={`translate(${c.x + 30 * wave(t, 1, c.p)} ${y}) rotate(${360 * (t * 2 + c.p)}) scale(1 ${wave(t, 3, c.p)})`} />; })}
         <path d="M0 900Q300 860 640 900T1300 892T1920 890V1080H0Z" fill="#d88a56" opacity={0.55} /><ellipse cx={CX} cy={960} rx={720} ry={86} fill="#7b3a24" opacity={0.35} />
         <g transform="translate(77 78) scale(.92)">

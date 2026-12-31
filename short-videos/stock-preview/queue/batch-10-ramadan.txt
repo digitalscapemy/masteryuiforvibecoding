@@ -38,3 +38,13 @@ M487-CottonCandy
 M488-BahuluMould
 M489-JackInBox
 M490-YoyoPoster
+M491-WindUpCamel
+M492-ParachuteGifts
+M493-TreatDrawers
+M494-LavaLamp
+M495-SoapBubbles
+M496-SlinkyStairs
+M497-FlipDotWall
+M498-VoxelMosque
+M499-SynthwaveDome
+M500-JellyWobble
