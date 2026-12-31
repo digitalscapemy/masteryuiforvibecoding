@@ -30,7 +30,7 @@
 - M328-JungleWaterfall: air terjun hutan | air jatuh berlapis | hutan hujan | hadapan | papercut | zamrud | tengah atas
 - M329-CaveSkylight: gua cenote | tiang cahaya menyapu kolam | gua batu kapur | dalam gua | gradient sinematik | teal + hitam | kiri
 - M330-JeepDunes: 4x4 | memanjat gelung bukit pasir | gurun mainan | isometrik | isometrik | kuning + merah | sudut
-- M331-HomecomingVan: van balik kampung berbumbung bagasi | melantun atas jalan, pokok melintas | jalan kampung | sisi | poster retro | hijau + kuning | atas
+- M331-HomecomingVan: van balik kampung berbumbung bagasi | memandu menjauh, pokok meluncur ke arah kamera | jalan kampung senja | belakang van, perspektif satu titik | flat perspektif | hijau + jingga | atas
 - M332-PlaneWindow: tingkap kapal terbang | awan bergerak di luar | kabin | dalam kabin | realistik gradient | biru senja | kiri dinding
 - M333-PopupSuitcase: beg kembara | landskap kertas naik dari dalam beg | meja | depan atas | kertas pop-up 3D | merah + mint | atas
 - M334-VoyageMap: peta lama | laluan putus-putus dilukis, kapal kecil bergerak | peta kulit | atas meja | peta antik | sepia | kiri

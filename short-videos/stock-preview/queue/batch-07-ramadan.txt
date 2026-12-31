@@ -23,3 +23,8 @@ M322-CraneMigration
 M323-FennecDen
 M324-OryxDunes
 M325-TurtleMosaic
+M326-WhalePointillism
+M327-MangroveFireflies
+M328-JungleWaterfall
+M329-CaveSkylight
+M330-JeepDunes
