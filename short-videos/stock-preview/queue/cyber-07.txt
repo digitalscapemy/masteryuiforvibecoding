@@ -19,3 +19,11 @@ Y318-GamepadNeon
 Y319-ConferenceTap
 Y320-RemoteBeam
 Y321-TvGlitchRoom
+Y322-JuiceJacking
+Y323-SmartGlassesScan
+Y324-DoorbellPorch
+Y325-PhoneExploded
+Y326-CircuitInfection
+Y327-TabletShards
+Y328-EarbudIntercept
+Y329-PlayerPiano
