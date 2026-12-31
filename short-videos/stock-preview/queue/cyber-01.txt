@@ -10,3 +10,15 @@ Y009-ComboClay
 Y010-NestedBoxes
 Y011-HotelRack
 Y012-PixelChest
+Y013-CardReader
+Y014-HardwareToken
+Y015-VoiceRing
+Y016-PatternUnlock
+Y017-IvyGate
+Y018-PadlockExploded
+Y019-KeyCutter
+Y020-LeatherDiary
+Y021-GlassRosette
+Y022-PassphraseBlocks
+Y023-CircuitLock
+Y024-DepositWall

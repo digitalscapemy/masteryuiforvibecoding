@@ -24,7 +24,7 @@ export const Y010NestedBoxes: React.FC = () => {
         </defs>
         <rect width={W} height={H} fill="url(#bg)" />
         {Array.from({length: 13}, (_, i) => <g key={i} stroke="#6f68ff" strokeWidth={1.6} opacity={0.16}><path d={`M${P(-780 + i * 130, -780, 0)}L${P(-780 + i * 130, 780, 0)}`} /><path d={`M${P(-780, -780 + i * 130, 0)}L${P(780, -780 + i * 130, 0)}`} /></g>)}
-        <path d={poly([-330, 330, 0], [330, 330, 0], [520, 520, 0], [-100, 560, 0])} fill="#05031a" opacity={0.4} />
+        {[0, 1, 2].map((i) => <path key={i} d={poly([-320 - i * 26, -320 - i * 26, -14], [320 + i * 26, -320 - i * 26, -14], [320 + i * 26, 320 + i * 26, -14], [-320 - i * 26, 320 + i * 26, -14])} fill="#05031a" opacity={0.22} />)}
         <ellipse cx={1180} cy={740} rx={640} ry={330} fill="url(#fl)" opacity={op[0] * op[3]} />
         {COL.map((c, i) => { const s = 300 - i * 62; return (
           <g key={i} strokeLinejoin="round">
@@ -36,16 +36,15 @@ export const Y010NestedBoxes: React.FC = () => {
         {cube.map((p, i) => { const q = cube[(i + 1) % 4], n = (p[0] + q[0] + p[1] + q[1]) / 2; return n > 0 && <path key={i} d={`M${P(p[0], p[1], cz)}L${P(q[0], q[1], cz)}L${P(q[0], q[1], cz + 84)}L${P(p[0], p[1], cz + 84)}Z`} fill={`rgb(255,${Math.round(150 + (n / core) * 34 + (p[0] + q[0] > p[1] + q[1] ? -30 : 26))},52)`} stroke="#fff2bf" strokeWidth={2.5} strokeLinejoin="round" />; })}
         <path d={'M' + cube.map((p) => P(p[0], p[1], cz + 84)).join('L') + 'Z'} fill="#ffe68a" stroke="#fffbe0" strokeWidth={3} strokeLinejoin="round" />
         {/* dinding depan dari dalam ke luar */}
-        {[3, 2, 1, 0].map((i) => { const c = COL[i], s = 300 - i * 62, b = i * 8, F = s * 1.45, h = F * (1 - op[i]) + 16, lz = b + F + 16 + op[i] * (70 + (3 - i) * 74), th = 26; return (
+        {[3, 2, 1, 0].map((i) => { const c = COL[i], s = 300 - i * 62, b = i * 8, F = s * 1.45, h = F * (1 - op[i]) + 16, q = s + 6, lz = b + F + 16 + op[i] * (70 + (3 - i) * 62), th = 24; return (
           <g key={i} strokeLinejoin="round">
             <path d={poly([-s, s, b], [s, s, b], [s, s, b + h], [-s, s, b + h])} fill={c[1]} stroke={c[0]} strokeWidth={3} /><path d={poly([s, -s, b], [s, s, b], [s, s, b + h], [s, -s, b + h])} fill={c[2]} stroke={c[1]} strokeWidth={3} />
             {h > s * 0.7 && <g opacity={Math.min(1, (h / s - 0.7) * 3)}><path d={poly([-s * 0.18, s, b + s * 0.35], [s * 0.18, s, b + s * 0.35], [s * 0.18, s, b + s * 0.68], [-s * 0.18, s, b + s * 0.68])} fill="#ffd76b" /><path d={`M${P(-s * 0.11, s, b + s * 0.68)}L${P(-s * 0.11, s, b + s * 0.85)}L${P(s * 0.11, s, b + s * 0.85)}L${P(s * 0.11, s, b + s * 0.68)}`} fill="none" stroke="#ffe9a8" strokeWidth={s * 0.06} /></g>}
+            <g transform={`translate(0 ${wave(t, 2, i * 0.12) * 6 * op[i]})`}>
+              <path d={poly([-q, q, lz], [q, q, lz], [q, q, lz + th], [-q, q, lz + th])} fill={c[1]} stroke={c[0]} strokeWidth={2.5} /><path d={poly([q, -q, lz], [q, q, lz], [q, q, lz + th], [q, -q, lz + th])} fill={c[2]} stroke={c[1]} strokeWidth={2.5} />
+              <path d={poly([-q, -q, lz + th], [q, -q, lz + th], [q, q, lz + th], [-q, q, lz + th])} fill={c[0]} fillOpacity={1 - 0.86 * op[i]} stroke={c[0]} strokeWidth={7} /><path d={poly([-q * 0.7, -q * 0.7, lz + th], [q * 0.7, -q * 0.7, lz + th], [q * 0.7, q * 0.7, lz + th], [-q * 0.7, q * 0.7, lz + th])} fill="none" stroke={op[i] > 0.5 ? c[0] : c[2]} strokeWidth={5} />
+            </g>
           </g>); })}
-        {[3, 2, 1, 0].map((i) => { const c = COL[i], s = 300 - i * 62 + 6, F = (s - 6) * 1.45, lz = i * 8 + F + 16 + op[i] * (60 + (3 - i) * 62) - (1 - op[i]) * 0, th = 26; return (
-          <g key={i} strokeLinejoin="round" transform={`translate(0 ${wave(t, 2, i * 0.12) * 6 * op[i]})`}>
-            <path d={poly([-s, s, lz], [s, s, lz], [s, s, lz + th], [-s, s, lz + th])} fill={c[1]} stroke={c[0]} strokeWidth={2.5} /><path d={poly([s, -s, lz], [s, s, lz], [s, s, lz + th], [s, -s, lz + th])} fill={c[2]} stroke={c[1]} strokeWidth={2.5} />
-            <path d={poly([-s, -s, lz + th], [s, -s, lz + th], [s, s, lz + th], [-s, s, lz + th])} fill={c[0]} stroke="#fff" strokeOpacity={0.35} strokeWidth={2.5} /><path d={poly([-s * 0.7, -s * 0.7, lz + th], [s * 0.7, -s * 0.7, lz + th], [s * 0.7, s * 0.7, lz + th], [-s * 0.7, s * 0.7, lz + th])} fill="none" stroke={c[2]} strokeWidth={5} />
-          </g>); }).reverse().reverse()}
       </svg>
     </AbsoluteFill>
   );
