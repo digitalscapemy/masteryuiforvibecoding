@@ -16,3 +16,13 @@ K115-TentBlueprint
 K116-ArafahHill
 K117-MistTrees
 K118-UmbrellaStream
+K119-MuzdalifahStars
+K120-PebblePouch
+K121-JamarahArc
+K122-JamaratBridge
+K123-MashairTrain
+K124-TrainWindow
+K125-HajjBus
+K126-TentTerminal
+K127-PlaneShadow
+K128-LuggageCarousel
