@@ -25,7 +25,7 @@ const LAY: LY[] = [
 const CONF = N(26, () => ({x: (r() - 0.5) * 1300, z: (r() - 0.5) * 700, h: 200 + r() * 340, p: r(), c: Math.floor(r() * 4)}));
 
 export const M398PopupTown: React.FC = () => {
-  const t = useT(), PW = 1420, PD = 760, sway = wave(t, 1) * 5;
+  const t = useT(), PW = 1420, PD = 760, sway = wave(t, 1) * 2.6;
   const pg: React.CSSProperties = {position: 'absolute', left: '50%', top: '50%'};
   return (
     <AbsoluteFill style={{background: 'linear-gradient(160deg,#dbeaf0 0%,#f6dcd0 62%,#efc3b0 100%)', perspective: 2300, perspectiveOrigin: '50% 6%', overflow: 'hidden'}}>
