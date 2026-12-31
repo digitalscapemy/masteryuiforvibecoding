@@ -43,3 +43,8 @@ M142-WokingStitch
 M143-PetalDome
 M144-LanternRoof
 M145-PaintedCards
+M146-CliffSpring
+M147-GiantUmbrellas
+M148-FalajFort
+M149-PalmCapitals
+M150-ArcticBarge

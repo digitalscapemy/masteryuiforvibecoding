@@ -39,15 +39,15 @@ export const M109ShebekeAssembly: React.FC = () => {
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
         <defs>
           <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fbf3e2" /><stop offset="0.5" stopColor="#ecdcc0" /><stop offset="1" stopColor="#bf9d76" /></linearGradient>
-          <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff" stopOpacity="0.75" /><stop offset="0.35" stopColor="#fff" stopOpacity="0.1" /><stop offset="1" stopColor="#000" stopOpacity="0.25" /></linearGradient>
+          <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff" stopOpacity="0.56" /><stop offset="0.35" stopColor="#fff" stopOpacity="0.1" /><stop offset="1" stopColor="#000" stopOpacity="0.19" /></linearGradient>
           <pattern id="gr" width="70" height="16" patternUnits="userSpaceOnUse"><path d="M0 4Q30 0 70 5M0 11Q40 15 70 10" fill="none" stroke="#3d1f0d" strokeWidth="1.3" opacity="0.5" /></pattern>
           <pattern id="wall" width="140" height="120" patternUnits="userSpaceOnUse"><path d="M10 20l30 3M80 66l34 -4M30 98l22 3M104 16l16 2" stroke="#a37d50" strokeWidth="1.6" opacity="0.25" /></pattern>
         </defs>
         <rect width={W} height={H} fill="url(#bg)" /><rect width={W} height={H} fill="url(#wall)" />
         {/* cahaya warna jatuh di dinding bila siap */}
-        {whole > 0.01 && <g opacity={whole} transform="translate(-540 170) skewX(-10)">{[1.16, 1, 0.84, 0.66].map((k) => <g key={k} opacity={0.13}>{GL.filter((g) => g.x < CX + 160).map((g, i) => <path key={i} d={g.d} transform={`translate(${g.x} ${g.y}) scale(${k})`} fill={g.c} />)}</g>)}</g>}
-        <g fill="#5a3a20" opacity={0.17}>{WD.map((g, i) => <rect key={i} x={-g.len / 2} y={-8} width={g.len} height={16} transform={place(g, 1).sh + ` rotate(${g.a})`} />)}{GL.map((g, i) => <path key={'g' + i} d={g.d} transform={place(g, 1).sh} />)}</g>
-        {GL.map((g, i) => { const p = place(g, 1); return <g key={i} transform={p.tf}><path d={g.d} fill={g.c} fillOpacity={0.88} /><path d={g.d} fill="url(#sheen)" opacity={0.75} /><path d={g.d} fill="none" stroke="#fff" strokeOpacity={0.65} strokeWidth={2} /></g>; })}
+        {whole > 0.01 && <g transform="translate(-540 170) skewX(-10)">{[1.16, 0.94, 0.7].map((k) => GL.filter((g) => g.x < CX + 160).map((g, i) => <path key={`${k}${i}`} d={g.d} transform={`translate(${g.x} ${g.y}) scale(${k})`} fill={g.c} fillOpacity={0.17 * whole} />))}</g>}
+        <g fill="#5a3a20" fillOpacity={0.14}>{WD.map((g, i) => <rect key={i} x={-g.len / 2} y={-8} width={g.len} height={16} transform={place(g, 1).sh + ` rotate(${g.a})`} />)}{GL.map((g, i) => <path key={'g' + i} d={g.d} transform={place(g, 1).sh} />)}</g>
+        {GL.map((g, i) => { const p = place(g, 1); return <g key={i} transform={p.tf}><path d={g.d} fill={g.c} fillOpacity={0.88} /><path d={g.d} fill="url(#sheen)" /><path d={g.d} fill="none" stroke="#fff" strokeOpacity={0.65} strokeWidth={2} /></g>; })}
         {WD.map((g, i) => { const p = place(g, 1.6), L = g.len / 2 + 5; return <g key={i} transform={p.tf + ` rotate(${g.a})`}><path d={`M${-L} 0L${-L + 9} -9H${L - 9}L${L} 0L${L - 9} 9H${-L + 9}Z`} fill={g.c} stroke="#3d1f0d" strokeWidth={1.6} /><path d={`M${-L + 9} -9H${L - 9}L${L} 0L${L - 9} 9H${-L + 9}Z`} fill="url(#gr)" /><path d={`M${-L + 10} -6.5H${L - 10}`} stroke="#f0bf86" strokeWidth={2.6} opacity={0.75} /></g>; })}
         <rect x={-700 + ss((t - 0.44) / 0.2) * 2900} y={-100} width={170} height={1300} fill="#fff" opacity={0.2 * whole} transform="rotate(14 960 540)" />
       </svg>
