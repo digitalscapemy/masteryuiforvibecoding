@@ -8,10 +8,10 @@ D457-ForestFire
 D458-ReliefCamp
 D459-FieldTent
 D460-RopeCarabiner
+D461-SurvivalKnolling
 D462-SeaFlare
 D463-SignalMirror
 D464-WhistlePop
-D461-SurvivalKnolling
 D465-CrankRadio
 D466-BlackoutTorch
 D467-GauzeRibbon
@@ -26,6 +26,7 @@ D475-SandbagWall
 D476-SnowBeacon
 D477-SearchDog
 D478-SolarStill
+D479-LifeVest
 D480-ExitGreen
 D481-SmokeAlarm
 D482-HoseReel
