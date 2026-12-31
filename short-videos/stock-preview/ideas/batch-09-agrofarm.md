@@ -12,7 +12,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F408-ClayRainCloud: awan hujan plastisin | titis jatuh, pucuk membesar | petak kebun mainan | depan serong | claymation | pastel terang | kiri kanan
 - F409-LowPolyStorm: awan ribut dan kilat | kilat menyambar, awan berpusar | dataran gandum | jauh lebar | low-poly | ungu, kuning gandum | bawah
 - F410-TwisterRiso: puting beliung | corong berputar, serpihan mengorbit | prairie kelabu | depan | risograph halftone | merah jambu, biru | kiri
-- F411-StomataBreath: stoma daun | mulut stoma membuka menutup, molekul keluar masuk | permukaan daun | mikroskop atas | sel vektor | hijau limau | sudut kanan
+- F411-SlimeMold: kulat lendir kuning | rangkaian urat berdenyut dan merebak cari makanan | kulit kayu lembap | top-down makro | relief 3D-look | kuning terang, coklat gelap | kiri
 - F412-BacteriaSwim: bakteria tanah berflagela | berenang, flagela berpusar | cecair pori tanah | mikro 3D | false colour SEM | teal, koral | atas
 - F413-PollenSpheres: butir debunga | sfera berduri berputar | ruang kosong | makro 3D | canvas 3D titik | kuning, ungu gelap | kanan
 - F414-TreeRings: keratan batang kayu | gelang tahun mengembang keluar | bongkah kayu | top-down | ukiran kayu | coklat hangat | kiri
@@ -24,7 +24,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F420-BarnOwlHunt: burung hantu jelapang | kepak luncur atas ladang | ladang malam | sisi | kertas bertekstur lapis | nila, krim | kiri atas
 - F421-FoodWebMobile: rantai makanan | mobile kayu berputar berimbang | bilik putih | depan | mobile kinetik | warna primer lembut | kanan
 - F422-TinyPlanet: planet ekosistem | berputar penuh dengan pokok, awan, ladang | angkasa pastel | sfera tepi | flat tiny planet | pic, hijau | sekeliling
-- F423-WeathervaneEngraving: penunjuk angin ayam | berputar ikut angin, awan mengalir | bumbung jelapang | sisi | engraving garis | sepia | kiri
+- F423-HedgehogLeaves: landak kebun | berjalan mengendus menolak daun luruh | lantai dusun musim luruh | sisi rendah | buku cerita guas | jingga, krim, coklat | atas
 - F424-MonsoonWoodblock: awan monsun dan tirai hujan | hujan serong bergerak, ombak sawah | lembah gunung | jauh | cetak blok Jepun | indigo, pic | atas
 - F425-InsectHotel: hotel serangga | lebah soliter keluar masuk lubang | dinding kebun | depan | ilustrasi rata tekstur kayu | kayu, pudina | kanan
 - F426-RootNodules: bintil akar kekacang | gas nitrogen masuk, bintil berdenyut merah jambu | dalam tanah | keratan rentas | infografik saintifik | coklat, merah jambu | kanan
@@ -41,9 +41,9 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F437-FrostCrystals: hablur fros | bercabang tumbuh dan cair | tepi daun | makro | fraktal garis | biru ais | tengah
 - F438-SoilJar: balang ujian tanah | sedimen berpusar dan mendap berlapis | rak tingkap | sisi still life | realistik gradient | coklat, kelabu biru | kanan
 - F439-WindStreamlines: aliran angin | zarah garis membelok sekitar barisan pokok pelindung | ladang | pelan atas | flow field canvas | krim, teal, terakota | kanan
-- F440-WaterCycle: kitaran air | wap naik, awan bergerak, hujan, sungai mengalir | pulau gunung mini | isometrik | diorama isometrik | biru, hijau | tepi
+- F440-TermiteMound: busut anai-anai | udara beredar dalam cerobong, anai-anai berarak di lorong | savana | keratan rentas | ilustrasi ensiklopedia rata | terakota, biru senja | kiri
 - F441-SnowBlanket: anak gandum bawah salji | salji turun, haba tanah naik | ladang musim sejuk | keratan rentas | gouache lembut | putih, biru, coklat | atas
-- F442-CellStreaming: kloroplas | beredar dalam dinding sel | tisu daun air | mikroskop | kaca resin | hijau zamrud | kanan
+- F442-WaterStrider: serangga pengayuh air | meluncur meninggalkan riak bulat | permukaan kolam teduh | terus dari atas | minimal zen | jed, putih | kanan
 - F443-VeinNeon: urat daun | denyut cahaya mengalir dari tangkai ke hujung | ruang gelap | depan | neon | sian, magenta | kiri
 - F444-BeeSwarm: gugusan lebah pada dahan | permukaan gugusan beralun, pengakap terbang | dahan berbunga | sisi | dakwat dan basuhan | hitam, kuning, kertas | kiri
 - F445-MothLantern: kupu-kupu malam | berlegar dalam spiral keliling lampu perangkap | ladang malam | depan | cahaya siluet art deco | hitam, emas | tepi

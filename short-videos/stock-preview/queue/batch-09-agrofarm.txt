@@ -8,7 +8,6 @@ F407-DandelionDrift
 F408-ClayRainCloud
 F409-LowPolyStorm
 F410-TwisterRiso
-F411-StomataBreath
 F412-BacteriaSwim
 F413-PollenSpheres
 F414-TreeRings
@@ -20,7 +19,6 @@ F419-CrackedEarth
 F420-BarnOwlHunt
 F421-FoodWebMobile
 F422-TinyPlanet
-F423-WeathervaneEngraving
 F424-MonsoonWoodblock
 F425-InsectHotel
 F426-RootNodules
@@ -37,9 +35,7 @@ F436-YeastBudding
 F437-FrostCrystals
 F438-SoilJar
 F439-WindStreamlines
-F440-WaterCycle
 F441-SnowBlanket
-F442-CellStreaming
 F443-VeinNeon
 F444-BeeSwarm
 F445-MothLantern
@@ -48,3 +44,7 @@ F447-TreeFrogRain
 F448-BumblebeeLavender
 F449-MossTerrarium
 F450-SnailBlueprint
+F411-SlimeMold
+F423-HedgehogLeaves
+F440-TermiteMound
+F442-WaterStrider
