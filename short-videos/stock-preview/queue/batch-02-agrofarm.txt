@@ -38,3 +38,8 @@ F087-HorseWalker
 F088-EarTags
 F089-BarnCat
 F090-DucklingPaddle
+F091-WoodToys
+F092-GuineaPigs
+F093-SnailLeaf
+F094-EdibleNest
+F095-CoopBlueprint
