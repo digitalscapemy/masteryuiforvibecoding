@@ -8,3 +8,16 @@ K157-GlassDome
 K158-MinaretSection
 K159-CarpetVacuum
 K160-RugFold
+K161-LarabangaLino
+K162-KilwaRuins
+K163-MeadowMinaret
+K164-NestedDomes
+K165-FinialCrane
+K166-DomeScales
+K167-MinaretNeon
+K168-ShadeSails
+K169-BambooVault
+K170-CanyonMosque
+K171-SurauSawah
+K172-JettyMosque
+K173-FeltYurt
