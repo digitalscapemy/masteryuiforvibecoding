@@ -38,3 +38,8 @@ F487-DialScale
 F488-GrainTrain
 F489-CheckoutBelt
 F490-TeaInfusion
+F491-CoffeeDrum
+F492-LavenderStill
+F493-PumpkinWheel
+F494-HarvestWreath
+F495-Cornucopia
