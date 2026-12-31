@@ -1,48 +1,76 @@
-import React, {useLayoutEffect, useRef} from 'react';
+import React from 'react';
 import {AbsoluteFill} from 'remotion';
-import {H, mulberry32, useT, W} from '../lib';
+import {H, mulberry32, useT, W, wave} from '../lib';
 
-/** Pixel art: permainan blok jatuh; blok bil berikon memenuhi telaga hingga melimpah, kemudian baris dipadam. */
-const S = 8, CW = W / S, CH = H / S, U = 12, GX = 28, GY = 6, C = 8, R = 10;
-// Papan: jawapan lengkap 8×10, setiap kepingan {sel, warna}. Jatuh ikut urutan.
-const PCS: {c: [number, number][]; k: number}[] = [
-  {c: [[0, 9], [1, 9], [2, 9], [3, 9]], k: 0}, {c: [[4, 9], [5, 9], [4, 8], [5, 8]], k: 1}, {c: [[6, 9], [7, 9], [7, 8], [7, 7]], k: 2}, {c: [[0, 8], [1, 8], [2, 8], [1, 7]], k: 3},
-  {c: [[3, 8], [3, 7], [2, 7], [4, 7]], k: 4}, {c: [[6, 8], [6, 7], [5, 7], [6, 6]], k: 3}, {c: [[0, 7], [0, 6], [0, 5], [1, 6]], k: 2}, {c: [[2, 6], [3, 6], [4, 6], [5, 6]], k: 0},
-  {c: [[7, 6], [7, 5], [6, 5], [7, 4]], k: 4}, {c: [[1, 5], [2, 5], [1, 4], [2, 4]], k: 1}, {c: [[3, 5], [4, 5], [5, 5], [4, 4]], k: 3}, {c: [[5, 4], [6, 4], [5, 3], [6, 3]], k: 1},
+/** Geometri rata pertengahan abad: bongkah kayu bil pelbagai saiz jatuh atas papan imbang; papan makin condong hingga semuanya menggelongsor jatuh. */
+const PX = 1270, PY = 812, L = 500, r = mulberry32(132);
+const DUST = Array.from({length: 46}, () => ({x: r() * W, y: r() * H, s: 2 + r() * 4, p: r()}));
+type B = {x: number; y: number; w: number; h: number; f: 'r' | 'a' | 't'; k: number; i: number; tilt: number};
+const BL: B[] = [
+  {x: -250, y: 0, w: 236, h: 128, f: 'r', k: 0, i: 0, tilt: -4}, {x: 30, y: 0, w: 262, h: 104, f: 'r', k: 1, i: 1, tilt: -3}, {x: 300, y: 0, w: 176, h: 206, f: 'r', k: 2, i: 2, tilt: 1.5},
+  {x: -272, y: 128, w: 158, h: 138, f: 'a', k: 3, i: 3, tilt: -2}, {x: 22, y: 104, w: 196, h: 168, f: 'r', k: 4, i: 4, tilt: -1}, {x: 290, y: 206, w: 236, h: 92, f: 'r', k: 3, i: 5, tilt: 3},
+  {x: 36, y: 272, w: 140, h: 118, f: 't', k: 0, i: 6, tilt: 4}, {x: 312, y: 298, w: 150, h: 150, f: 'a', k: 1, i: 7, tilt: 8},
 ];
-const PAL = [['#ff5d5d', '#ffb0a0', '#a8263a'], ['#ffc94a', '#fff0a8', '#b57a12'], ['#4fd18a', '#b6f5cd', '#1f7a4c'], ['#5aa9ff', '#c3e0ff', '#2459a8'], ['#c07bff', '#e6cdff', '#6a35a8']];
-const ICON = ['..##..,.####.,######,.####.,.#..#.,.####.', '..##..,.#..#.,#....#,#....#,.#..#.,..##..', '...##.,..##..,.####.,..##..,.##...,#.....', '######,######,......,.##...,......,######', '..##..,..##..,.####.,######,######,.####.'].map((s) => s.split(','));
-const r = mulberry32(12), STAR = Array.from({length: 70}, () => ({x: Math.floor(r() * CW), y: Math.floor(r() * CH), p: r()}));
+const PAL = [['#e4572e', '#f58a62', '#b13c1a'], ['#f2b134', '#ffd57e', '#bd7f12'], ['#3fa7a0', '#7fd0c8', '#22736e'], ['#e9d8b4', '#fff2d6', '#b99c68'], ['#d98a9c', '#f3b9c4', '#a45a6e']];
+const land = (n: number) => 0.07 + n * 0.082, SP = 0.745;
+const cl = (v: number) => Math.min(1, Math.max(0, v)), ez = (v: number) => { const u = cl(v); return u * u * (3 - 2 * u); };
+
+const Icon: React.FC<{i: number; c: string}> = ({i, c}) => {
+  const s = {stroke: c, strokeWidth: 8, fill: 'none', strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const};
+  switch (i) {
+    case 0: return <path d="M0 -36C18 -10 26 2 26 14A26 24 0 0 1 -26 14C-26 2 -18 -10 0 -36Z" fill={c} />;
+    case 1: return <path d="M10 -36L-24 6H-3L-10 36L24 -8H4Z" fill={c} />;
+    case 2: return <g><path d="M-26 -40H26V40L13 30L0 40L-13 30L-26 40Z" fill={c} /><path d="M-13 -20H13M-13 -3H13M-13 13H3" stroke="#22736e" strokeWidth={6} strokeLinecap="round" /></g>;
+    case 3: return <path d="M2 -36C24 -14 28 2 24 16A25 25 0 0 1 -24 16C-26 2 -14 -4 -12 -18C-4 -14 0 -22 2 -36Z" fill={c} />;
+    case 4: return <path d="M-38 0L0 -34L38 0H27V34H9V12H-9V34H-27V0Z" fill={c} />;
+    case 5: return <g transform="translate(0 4)"><path d="M-46 10V-4L-28 -10L-16 -28H16L30 -10L46 -4V10Z" fill={c} /><circle cx={-25} cy={12} r={11} fill={c} stroke="#e9d8b4" strokeWidth={5} /><circle cx={25} cy={12} r={11} fill={c} stroke="#e9d8b4" strokeWidth={5} /></g>;
+    case 6: return <g transform="translate(0 14)"><path d="M-30 -14Q0 -40 30 -14M-17 2Q0 -13 17 2" {...s} /><circle cy={18} r={7} fill={c} /></g>;
+    default: return <g transform="translate(0 6)"><rect x={-20} y={-36} width={40} height={72} rx={8} fill={c} /><rect x={-13} y={-25} width={26} height={43} fill="#bd7f12" /></g>;
+  }
+};
+const shape = (b: B) => b.f === 'r' ? `M${-b.w / 2} 0V${-b.h}H${b.w / 2}V0Z` : b.f === 'a' ? `M${-b.w / 2} 0V${-b.h * 0.5}A${b.w / 2} ${b.h * 0.5} 0 0 1 ${b.w / 2} ${-b.h * 0.5}V0Z` : `M${-b.w / 2} 0L${-b.w * 0.36} ${-b.h}H${b.w * 0.36}L${b.w / 2} 0Z`;
 
 export const W132BillBlocks: React.FC = () => {
-  const t = (useT() + 0.62) % 1, ref = useRef<HTMLCanvasElement>(null);
-  useLayoutEffect(() => {
-    const off = document.createElement('canvas'); off.width = CW; off.height = CH; const g = off.getContext('2d', {willReadFrequently: true})!;
-    const px = (x: number, y: number, w: number, h: number, c: string) => { g.fillStyle = c; g.fillRect(Math.round(x), Math.round(y), w, h); };
-    px(0, 0, CW, CH, '#0e2a26'); for (let y = 0; y < CH; y += 2) px(0, y, CW, 1, '#0c2521');
-    for (let y = 0; y < CH; y += 12) for (let x = (y / 12) % 2 ? 0 : 6; x < CW; x += 12) px(x, y, 1, 1, '#1d4a42');
-    STAR.forEach((s) => { const q = Math.sin(6.2832 * (t * 3 + s.p)); if (q > 0.2) px(s.x, s.y, 1, 1, q > 0.8 ? '#d6ffe8' : '#3d8a78'); });
-    const N = PCS.length, T1 = 0.8, s = Math.min(N, (t / T1) * N), cur = Math.floor(s), u = s - cur, clr = t > T1 ? (t - T1) / (1 - T1) : -1;
-    // bingkai
-    const bw = C * U, bh = R * U; px(GX - 5, GY - 2, bw + 10, bh + 7, '#071512'); px(GX - 4, GY - 2, bw + 8, bh + 6, '#5fd0b0'); px(GX - 3, GY - 2, bw + 6, bh + 5, '#1b5a4c'); px(GX - 1, GY - 2, bw + 2, bh + 3, '#071512');
-    for (let i = 0; i <= C; i++) px(GX + i * U, GY, 1, bh, '#0f2f29'); for (let j = 0; j <= R; j++) px(GX, GY + j * U, bw, 1, '#0f2f29');
-    g.save(); g.beginPath(); g.rect(GX - 1, GY - 2, bw + 2, bh + 2); g.clip();
-    const cell = (x: number, y: number, k: number, fl: boolean) => { const p = PAL[k]; px(x, y, U, U, p[2]); px(x, y, U - 1, U - 1, p[1]); px(x + 1, y + 1, U - 2, U - 2, fl ? '#ffffff' : p[0]); if (!fl) ICON[k].forEach((row, j) => [...row].forEach((ch, i) => ch === '#' && px(x + 3 + i, y + 3 + j, 1, 1, p[2]))); };
-    const danger = s > 9 && clr < 0;
-    if (danger && Math.floor(t * 40) % 2 === 0) px(GX, GY, bw, 2, '#ff5d5d');
-    PCS.forEach((p, n) => {
-      if (n > cur) return; let dy = 0, dx = 0;
-      if (n === cur) { const min = Math.min(...p.c.map((q) => q[1])), h = (min + 5) * U, v = u < 0.45 ? (u / 0.45) * 0.35 : u < 0.62 ? 0.35 + ((u - 0.45) / 0.17) * 0.65 : 1; dy = -Math.round((h * (1 - v)) / 4) * 4; dx = u < 0.16 ? U * 2 : u < 0.3 ? U : 0; if (cur % 2) dx = -dx; const mn = Math.min(...p.c.map((q) => q[0])), mx = Math.max(...p.c.map((q) => q[0])); dx = Math.max(-mn * U, Math.min((C - 1 - mx) * U, dx)); }
-      p.c.forEach(([cx, cy]) => { let y = cy * U + dy, fl = n === cur && u > 0.62 && u < 0.76; if (clr >= 0) { const row = R - 1 - cy, st = row * 0.075; const q = (clr - st) / 0.3; if (q > 0 && q < 0.6) fl = Math.floor(q * 16) % 2 === 0; if (q >= 0.6) return; void y; } if (cy * U + dy > -U) cell(GX + cx * U + dx, GY + y, p.k, fl); });
-    });
-    g.restore();
-    if (clr >= 0) for (let i = 0; i < 40; i++) { const st = Math.floor(i / 5) * 0.075 + 0.18, q = (clr - st) / 0.3; if (q > 0 && q < 1) px(GX + bw / 2 + Math.cos(i * 2.4) * (10 + q * 74), GY + bh - 6 - Math.floor(i / 5) * U + Math.sin(i * 2.4) * q * 30 + q * q * 24, 2, 2, PAL[i % 5][q > 0.6 ? 0 : 1]); }
-    // panel kanan: kepingan seterusnya + bar amaran
-    const X = 142; px(X, 8, 40, 34, '#071512'); px(X + 1, 9, 38, 32, '#5fd0b0'); px(X + 2, 10, 36, 30, '#0c2521');
-    const nx = PCS[(cur + 1) % N], ax = Math.min(...nx.c.map((q) => q[0])), ay = Math.min(...nx.c.map((q) => q[1])); nx.c.forEach(([cx, cy]) => { const p = PAL[nx.k]; px(X + 8 + (cx - ax) * 6, 15 + (cy - ay) * 6, 6, 6, p[2]); px(X + 8 + (cx - ax) * 6, 15 + (cy - ay) * 6, 5, 5, p[0]); px(X + 8 + (cx - ax) * 6, 15 + (cy - ay) * 6, 5, 1, p[1]); });
-    px(X, 50, 12, 76, '#071512'); px(X + 1, 51, 10, 74, '#5fd0b0'); px(X + 2, 52, 8, 72, '#0c2521'); const lv = clr >= 0 ? 12 * Math.max(0, 1 - clr * 1.25) : s; for (let i = 0; i < 12; i++) if (i < lv) px(X + 3, 119 - i * 6, 6, 5, i > 8 ? (Math.floor(t * 40) % 2 && danger ? '#ffffff' : '#ff5d5d') : i > 4 ? '#ffc94a' : '#4fd18a');
-    if (danger && Math.floor(t * 20) % 2 === 0) { px(X + 18, 58, 14, 2, '#ff5d5d'); for (let i = 0; i < 12; i++) px(X + 25 - Math.floor(i * 0.6) - 1, 54 + i, Math.floor(i * 0.6) * 2 + 2, 1, '#ff5d5d'); px(X + 24, 57, 2, 5, '#0e2a26'); px(X + 24, 63, 2, 2, '#0e2a26'); }
-    const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.imageSmoothingEnabled = false; c.drawImage(off, 0, 0, W * 2, H * 2);
-  }, [t]);
-  return <AbsoluteFill><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
+  const t = useT();
+  // sudut papan: tindak balas teredam bagi setiap pendaratan, kemudian tumpah dan kembali rata
+  let th = 0; BL.forEach((b, n) => { const x = t - land(n); if (x > 0) th += (b.tilt - (n ? BL[n - 1].tilt : 0)) * (1 - Math.exp(-x * 34) * Math.cos(x * 90)); });
+  th += 17 * ez((t - 0.7) / 0.12); const back = ez((t - 0.89) / 0.09); th = th * (1 - back) - 3 * Math.sin(Math.PI * cl((t - 0.95) / 0.05)) * Math.sin(Math.PI * cl((t - 0.95) / 0.05));
+  return (
+    <AbsoluteFill style={{background: '#12403a'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#1a5148" /><stop offset="1" stopColor="#0d332e" /></linearGradient>
+          <linearGradient id="pk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#d9a066" /><stop offset="1" stopColor="#a86c38" /></linearGradient>
+          {BL.map((b, i) => <clipPath key={i} id={`b${i}`}><path d={shape(b)} /></clipPath>)}
+        </defs>
+        <rect width={W} height={H} fill="url(#bg)" />
+        <circle cx={PX} cy={560} r={450 + wave(t, 1) * 8} fill="#1f6156" /><circle cx={PX} cy={560} r={322 + wave(t, 1, 0.2) * 8} fill="#287266" />
+        {DUST.map((d, i) => <circle key={i} cx={d.x + wave(t, 1, d.p) * 26} cy={d.y + wave(t, 1, d.p + 0.25) * 18} r={d.s} fill="#f2d9a0" opacity={0.16 + 0.12 * wave(t, 2, d.p)} />)}
+        <rect y={960} width={W} height={120} fill="#0a2824" /><rect y={960} width={W} height={6} fill="#2f7d70" />
+        <ellipse cx={PX} cy={966} rx={250} ry={15} fill="#041512" opacity={0.6} />
+        {/* tapak */}
+        <path d={`M${PX - 128} 962L${PX - 26} ${PY + 26}H${PX + 26}L${PX + 128} 962Z`} fill="#c65a32" /><path d={`M${PX} ${PY + 26}H${PX + 26}L${PX + 128} 962H${PX + 20}Z`} fill="#98401f" />
+        <g transform={`translate(${PX} ${PY}) rotate(${th})`}>
+          <rect x={-L} y={0} width={L * 2} height={34} rx={9} fill="url(#pk)" />{[0, 1, 2].map((k) => <path key={k} d={`M${-L + 24 + k * 60} ${9 + k * 8}Q${-100 + k * 90} ${3 + k * 9} ${L - 40 - k * 80} ${10 + k * 7}`} stroke="#7d4a20" strokeWidth={2.5} fill="none" opacity={0.5} />)}
+          <rect x={-L} y={0} width={L * 2} height={5} rx={2.5} fill="#f4c994" />
+          {BL.map((b, n) => {
+            const lt = land(n), f = (t - (lt - 0.055)) / 0.055; if (f <= 0) return null;
+            const drop = f < 1 ? 1000 * (1 - f * f) : 0, x = t - lt, hit = x > 0 ? Math.exp(-x * 60) * Math.sin(x * 190) : 0;
+            const q = Math.max(0, (t - SP - ((L - b.x) / (2 * L)) * 0.035 - (b.y ? 0 : 0.006)) / 0.17), sx = 1750 * q * q, over = Math.max(0, b.x + sx - L);
+            const fall = over * over * 0.0021, rot = Math.min(200, over * 0.16) * (n % 2 ? 1 : 0.7);
+            if (b.x + sx > 1900) return null;
+            const p = PAL[b.k];
+            return <g key={n} transform={`translate(${b.x + sx} ${-b.y - drop + fall}) rotate(${(f < 1 ? (1 - f) * (n % 2 ? 9 : -9) : hit * 1.6) } 0 0) rotate(${rot} 0 ${-b.h / 2}) scale(${1 + hit * 0.02} ${1 - hit * 0.035})`}>
+              <path d={shape(b)} fill={p[0]} />
+              <g clipPath={`url(#b${n})`}><rect x={-b.w / 2} y={-b.h} width={b.w} height={11} fill={p[1]} opacity={b.f === 'a' ? 0 : 1} /><rect x={b.w / 2 - 20} y={-b.h} width={20} height={b.h} fill={p[2]} opacity={0.55} />{[0.24, 0.5, 0.78].map((v, k) => <path key={k} d={`M${-b.w / 2} ${-b.h * v}Q${-b.w * 0.1} ${-b.h * v - 14 + k * 9} ${b.w / 2} ${-b.h * v + 5}`} stroke={p[2]} strokeWidth={2.5} fill="none" opacity={0.35} />)}<rect x={-b.w / 2} y={-9} width={b.w} height={9} fill={p[2]} opacity={0.6} /></g>
+              <g transform={`translate(${-6} ${-b.h * (b.f === 'a' ? 0.46 : 0.49)}) scale(${b.h < 110 ? 0.82 : 1})`}><Icon i={b.i} c={b.k === 3 ? '#7a4a22' : '#fff4dc'} /></g>
+            </g>;
+          })}
+          {/* percik pendaratan */}
+          {BL.map((b, n) => { const x = (t - land(n)) / 0.035; if (x <= 0 || x >= 1) return null; return <g key={n} stroke="#ffe7b8" strokeWidth={6 * (1 - x)} strokeLinecap="round">{[-1, 1].map((d) => [0, 1].map((k) => <path key={`${d}${k}`} d={`M${b.x + d * (b.w / 2 + 12 + x * 40)} ${-b.y - 8 - k * 18}l${d * 26} ${-6 - k * 16}`} />))}</g>; })}
+        </g>
+        <circle cx={PX} cy={PY + 20} r={21} fill="#f2b134" /><circle cx={PX} cy={PY + 20} r={8} fill="#8a5a10" />
+      </svg>
+    </AbsoluteFill>
+  );
 };

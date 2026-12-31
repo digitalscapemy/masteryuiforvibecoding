@@ -32,7 +32,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W129-CuffedCards: gari keluli mengikat timbunan kad kredit | gari bergoyang, kilau menyapu | permukaan cermin hitam | dekat | makro logam gradient | hitam + biru elektrik | kanan atas
 - W130-KnotCash: simpulan tali mengetat pada segulung wang | tali ditarik ketat dan dilonggar | latar kosong | hadapan | line art satu garisan | krim + dakwat biru, aksen merah | kiri
 - W131-CandleBothEnds: lilin terbakar di kedua-dua hujung atas timbunan bil | api berkelip, titisan lilin | bilik gelap | sisi | chiaroscuro cat minyak | umber + emas | kiri atas
-- W132-BillBlocks: permainan blok jatuh, blok bil memenuhi telaga | blok jatuh, baris berkelip, naik | skrin arked | hadapan | pixel art | hijau gelap + 5 warna | kanan
+- W132-BillBlocks: bongkah kayu bil pelbagai saiz atas papan imbang | bongkah jatuh satu demi satu, papan makin condong, semua menggelongsor jatuh | meja gelap | hadapan | geometri rata pertengahan abad | hijau gelap + oren, kuning, teal | kiri
 - W133-PhoneBillAlerts: telefon generik dengan gelembung notis bil bertimbun | kad notis meluncur masuk, lencana berdenyut | latar kabur warna | sisi senget | kaca UI | ungu + merah | kiri
 - W134-AddingMachine: mesin kira lama dengan kekunci kosong dan pita kertas menjalar | kekunci ditekan, engkol berputar, pita bergerak | meja kayu | hadapan | poster retro | hijau zaitun + aprikot | kanan atas
 - W135-PressCoin: penekan hidraulik memampatkan syiling | omboh turun naik, garis ukuran | lukisan teknikal | hadapan | blueprint | biru + putih | kanan
