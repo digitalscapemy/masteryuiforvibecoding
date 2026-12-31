@@ -10,7 +10,7 @@ const SLOT: [number, number][] = [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1]
 const PX = 214, GY = 178, CWD = 26, CHT = 19;
 
 export const F482CratePixel: React.FC = () => {
-  const t = useT(), ref = useRef<HTMLCanvasElement>(null);
+  const t = (useT() + 0.7) % 1, ref = useRef<HTMLCanvasElement>(null);
   useLayoutEffect(() => {
     const c = ref.current!.getContext('2d')!; const r = (x: number, y: number, w: number, h: number, f: string) => { c.fillStyle = f; c.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h)); };
     ['#1a1240', '#241850', '#321f63', '#452a78', '#5e3789', '#7d4793', '#a05a95'].forEach((f, i) => { r(0, i * 20, PW, 21, f); for (let x = 0; x < PW; x += 2) r(x + (i % 2), i * 20 - 1, 1, 1, f); }); r(0, 140, PW, 80, '#c97394');

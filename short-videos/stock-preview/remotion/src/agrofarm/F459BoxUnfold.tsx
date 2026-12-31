@@ -17,7 +17,7 @@ const VEG: V[] = [
 
 type P3 = [number, number, number];
 export const F459BoxUnfold: React.FC = () => {
-  const t = useT(), op = ss(t, 0.06, 0.24) - ss(t, 0.76, 0.94), a1 = (op * 128 * Math.PI) / 180, a2 = ((ss(t, 0.02, 0.18) - ss(t, 0.82, 0.98)) * 122 * Math.PI) / 180;
+  const t = (useT() + 0.5) % 1, op = ss(t, 0.06, 0.24) - ss(t, 0.76, 0.94), a1 = (op * 128 * Math.PI) / 180, a2 = ((ss(t, 0.02, 0.18) - ss(t, 0.82, 0.98)) * 122 * Math.PI) / 180;
   const ry = ((-32 + 9 * wave(t, 1)) * Math.PI) / 180, rx = ((-24 + 2 * wave(t, 1, 0.25)) * Math.PI) / 180, by = 10 * Math.exp(-(((t - 0.26) / 0.05) ** 2));
   const pr = ([x, y, z]: P3): [number, number, number] => { const x1 = x * Math.cos(ry) + z * Math.sin(ry), z1 = -x * Math.sin(ry) + z * Math.cos(ry), y1 = y * Math.cos(rx) - z1 * Math.sin(rx), z2 = y * Math.sin(rx) + z1 * Math.cos(rx), k = 1900 / (1900 - z2); return [768 + (690 + x1 - 768) * k, 410 + (690 + by + y1 - 410) * k, k]; };
   const pg = (a: P3[]) => 'M' + a.map((p) => pr(p).slice(0, 2).map((q) => q.toFixed(2)).join(' ')).join('L') + 'Z';
