@@ -41,12 +41,12 @@ export const F326AlgaeRaceway: React.FC = () => {
       <path d={`M${CX - LX} ${CY - 13}H${CX + LX}A26 13 0 0 1 ${CX + LX} ${CY + 13}V${CY + 44}H${CX - LX}V${CY + 13}A26 13 0 0 1 ${CX - LX} ${CY - 13}Z`} fill="#c5d3ca" /><path d={`M${CX - LX} ${CY - 13}H${CX + LX}A26 13 0 0 1 ${CX + LX} ${CY + 13}H${CX - LX}A26 13 0 0 1 ${CX - LX} ${CY - 13}Z`} fill="#fff" />
       {/* roda kayuh: bilah berputar pada aci merentas lorong */}
       <ellipse cx={px - 30} cy={(yA + yB) / 2 + 22} rx={120} ry={72} fill="#063d28" opacity={0.35} />
-      {(() => { const B = 8, bl = Array.from({length: B}, (_, i) => { const a = TAU * (i / B + turn); return {a, x: Math.sin(a) * 96, y: -Math.cos(a) * 96, z: Math.sin(a)}; }).filter((b) => b.y < 60).sort((p, q) => q.y - p.y);
+      {(() => { const B = 8, bl = Array.from({length: B}, (_, i) => { const a = TAU * (i / B + turn); return {a, x: Math.sin(a) * 78, y: -Math.cos(a) * 78, z: Math.sin(a)}; }).filter((b) => b.y < 60).sort((p, q) => q.y - p.y);
         const a0 = [px, yA - 34], b0 = [px, yB - 34];
         return <g>
           {bl.map((b, i) => <path key={i} d={`M${a0[0] + b.x * 0.35} ${a0[1] + b.y * 0.35}L${a0[0] + b.x} ${a0[1] + b.y}L${b0[0] + b.x} ${b0[1] + b.y}L${b0[0] + b.x * 0.35} ${b0[1] + b.y * 0.35}Z`} fill="url(#pd)" stroke="#a65f10" strokeWidth={4} strokeLinejoin="round" opacity={0.97} />)}
           <path d={`M${a0}L${b0}`} stroke="#8fa39a" strokeWidth={26} strokeLinecap="round" /><path d={`M${a0[0] - 5} ${a0[1]}L${b0[0] - 5} ${b0[1]}`} stroke="#eef5f0" strokeWidth={9} strokeLinecap="round" />
-          <circle cx={b0[0]} cy={b0[1]} r={26} fill="#f4f8f5" stroke="#8fa39a" strokeWidth={6} />{Array.from({length: B}, (_, i) => { const a = TAU * (i / B + turn); return <path key={i} d={`M${b0[0]} ${b0[1]}L${b0[0] + Math.sin(a) * 92} ${b0[1] - Math.cos(a) * 92}`} stroke="#a65f10" strokeWidth={6} opacity={Math.cos(a) > -0.55 ? 1 : 0} />; })}
+          <path d={`M${b0[0] - 73} ${b0[1] + 26}A78 78 0 1 1 ${b0[0] + 73} ${b0[1] + 26}`} fill="none" stroke="#a65f10" strokeWidth={9} strokeLinecap="round" /><circle cx={b0[0]} cy={b0[1]} r={26} fill="#f4f8f5" stroke="#8fa39a" strokeWidth={6} />{Array.from({length: B}, (_, i) => { const a = TAU * (i / B + turn); return <path key={i} d={`M${b0[0]} ${b0[1]}L${b0[0] + Math.sin(a) * 76} ${b0[1] - Math.cos(a) * 76}`} stroke="#a65f10" strokeWidth={6} opacity={Math.cos(a) > -0.4 ? 1 : 0} />; })}
           {Array.from({length: 12}, (_, i) => { const u = (t * 9 + i / 12) % 1, y = yA + ((i * 37) % 100) / 100 * (yB - yA); return <circle key={i} cx={px - 60 - u * 90} cy={y - 4 * 70 * u * (1 - u)} r={9 * Math.sin(Math.PI * u)} fill={i % 2 ? '#d8ffc4' : '#7fe08a'} />; })}
           <path d={`M${px - 40} ${yB + 34}V${yB - 14}Q${px} ${yB - 50} ${px + 40} ${yB - 14}V${yB + 34}Z`} fill="#fff" stroke="#b7c6bc" strokeWidth={5} /><circle cx={px} cy={yB - 12} r={12} fill="#e08a1e" />
         </g>; })()}

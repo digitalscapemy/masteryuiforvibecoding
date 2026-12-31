@@ -54,7 +54,7 @@ export const F328LotusDroplet: React.FC = () => {
       {near > 0.02 && <path d={`M${M[0]} ${M[1]}L${S1[0]} ${S1[1]}`} stroke="#9fe0cf" strokeWidth={56 * near} strokeLinecap="round" opacity={0.7 * near} />}
       <Drop x={S1[0]} y={S1[1]} s={40} sq={0.07 * wave(t, 6, 0.3)} /><Drop x={M[0]} y={M[1]} s={82 + 7 * near} sq={0.04 * wave(t, 5) + 0.05 * near} a={20} />
       {/* pepatung */}
-      {(() => { const x = 1280 + wave(t, 1) * 90, y = 250 + wave(t, 2, 0.1) * 36, f = Math.abs(wave(t, 30)); return <g transform={`translate(${x} ${y}) rotate(${-14 + wave(t, 1, 0.25) * 8})`}>{[-1, 1].map((s) => [18, -10].map((d, k) => <ellipse key={`${s}${k}`} cx={-6 + d} cy={s * 48} rx={15} ry={52 * (0.55 + 0.45 * f)} fill="#f2fffa" opacity={0.6} stroke="#2a6a72" strokeWidth={2} transform={`rotate(${s * d * 0.8})`} />))}<path d="M34 0C20 -9 4 -8 -4 -4L-118 -3V3L-4 4C4 8 20 9 34 0Z" fill="#d8456f" /><circle cx={38} cy={0} r={11} fill="#7a1f45" /></g>; })()}
+      {(() => { const x = 1280 + wave(t, 1) * 90, y = 250 + wave(t, 2, 0.1) * 36, f = Math.abs(wave(t, 30)); return <g transform={`translate(${x} ${y}) rotate(${-14 + wave(t, 1, 0.25) * 8})`}>{[-1, 1].map((s) => [18, -10].map((d, k) => <ellipse key={`${s}${k}`} cx={-6 + d} cy={s * (8 + 48 * (0.55 + 0.45 * f))} rx={15} ry={50 * (0.55 + 0.45 * f)} fill="#f2fffa" opacity={0.6} stroke="#2a6a72" strokeWidth={2} transform={`rotate(${s * d * 0.8})`} />))}<path d="M34 0C20 -9 4 -8 -4 -4L-118 -3V3L-4 4C4 8 20 9 34 0Z" fill="#d8456f" /><circle cx={38} cy={0} r={11} fill="#7a1f45" /></g>; })()}
     </svg>
   );
 };

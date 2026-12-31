@@ -20,7 +20,7 @@ export const F330FrogPad: React.FC = () => {
   const FX = 1240, FY = 700;
   const c = (t * 3) % 1, puff = c < 0.62 ? Math.pow(Math.sin((c / 0.62) * Math.PI), 0.7) : 0; // 3 kali berbunyi
   const br = wave(t, 3, -0.1) * 5, bl = ((t * 2 + 0.3) % 1) < 0.045 ? 0.12 : 1;
-  const sac: P[] = Array.from({length: 11}, (_, i) => { const a = (i / 11) * TAU; return [Math.cos(a) * (62 + 84 * puff), -26 + 50 * puff + Math.sin(a) * (34 + 78 * puff)] as P; });
+  const sac: P[] = Array.from({length: 11}, (_, i) => { const a = (i / 11) * TAU; return [Math.cos(a) * (62 + 108 * puff), -26 + 62 * puff + Math.sin(a) * (34 + 92 * puff)] as P; });
   return (
     <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{background: '#1d4d4a'}}>
       {/* latar hutan berfaset */}
@@ -42,7 +42,7 @@ export const F330FrogPad: React.FC = () => {
         <Facet p={[[-196, 60], [-150 - br, -30], [0, -60], [150 + br, -30], [196, 60], [170, 160], [70, 196], [-70, 196], [-170, 160]]} c="#e4e69a" seed={8} m={[0, 60]} lo={0.72} />
         {[1, -1].map((s) => { const f = (p: P[]) => (s > 0 ? p : mir(p)); return <g key={s}><Facet p={f([[112, 40], [176, 26], [196, 110], [150, 190], [104, 184]])} c="#5fae42" seed={11} /><Facet p={f([[92, 176], [160, 178], [206, 216], [140, 226], [70, 214]])} c="#76c24e" seed={12} />{[96, 140, 188].map((x, i) => <circle key={i} cx={s * x} cy={218 - Math.abs(i - 1) * 4} r={11} fill="#b4e67a" />)}</g>; })}
         {/* pundi suara */}
-        <Facet p={sac} c="#f4e9a0" seed={2} m={[-24, -40 + 40 * puff]} lo={0.74} hi={1.12} />{puff > 0.2 && <path d={`M${-60 * puff} ${-14 + 4 * puff}L${-34 * puff} ${-44 * puff + 6}`} stroke="#fff" strokeWidth={12 * puff} strokeLinecap="round" opacity={0.75} />}
+        <Facet p={sac} c="#ffb26b" seed={2} m={[-24, -40 + 40 * puff]} lo={0.7} hi={1.16} />{puff > 0.2 && <path d={`M${-60 * puff} ${-14 + 4 * puff}L${-34 * puff} ${-44 * puff + 6}`} stroke="#fff" strokeWidth={12 * puff} strokeLinecap="round" opacity={0.75} />}
         {/* kepala */}
         <Facet p={[[-214, -76], [-160, -164], [-60, -196], [60, -196], [160, -164], [214, -76], [140, -30], [0, -10 + 4 * puff], [-140, -30]]} c="#6cbb45" seed={9} m={[-10, -120]} />
         <path d={`M-196 -70L-96 -48L0 ${-34 + 6 * puff}L96 -48L196 -70`} stroke="#2a5c24" strokeWidth={9} fill="none" strokeLinejoin="round" strokeLinecap="round" /><path d="M-26 -118l8 6M26 -118l-8 6" stroke="#2a5c24" strokeWidth={9} strokeLinecap="round" />

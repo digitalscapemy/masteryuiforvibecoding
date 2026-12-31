@@ -27,7 +27,7 @@ export const F327BubbleReactor: React.FC = () => {
       <path d="M0 960H1920V1080H0Z" fill="url(#fl)" /><path d="M0 960H1920" stroke="#7a5cff" strokeWidth={3} opacity={0.6} />
       {TX.map((x, i) => <g key={i}><ellipse cx={x} cy={540} rx={210} ry={620} fill="url(#gl)" opacity={0.55 + 0.35 * wave(t, 2, -i * 0.14)} /><rect x={x - 50} y={968} width={100} height={112} fill="#7dff4a" opacity={0.13 + 0.06 * wave(t, 2, -i * 0.14)} /></g>)}
       {/* paip sambung */}
-      <path d="M560 950H846V890" stroke="#0b2b2c" strokeWidth={0} /><path d={`M640 60V110H900V170${loop}M1620 890V950H1960`} stroke="#0d1c30" strokeWidth={48} fill="none" strokeLinejoin="round" /><path d={`M640 60V110H900V170${loop}M1620 890V950H1960`} stroke="#27e0d0" strokeWidth={40} fill="none" strokeLinejoin="round" opacity={0.25} /><path d={`M640 60V110H900V170${loop}M1620 890V950H1960`} stroke="#5ff5e6" strokeWidth={4} fill="none" strokeLinejoin="round" />
+      <path d={`M640 60V110H900V170${loop}M1620 890V950H1960`} stroke="#0d1c30" strokeWidth={48} fill="none" strokeLinejoin="round" /><path d={`M640 60V110H900V170${loop}M1620 890V950H1960`} stroke="#27e0d0" strokeWidth={40} fill="none" strokeLinejoin="round" opacity={0.25} /><path d={`M640 60V110H900V170${loop}M1620 890V950H1960`} stroke="#5ff5e6" strokeWidth={4} fill="none" strokeLinejoin="round" />
       <path d={`M640 60V110H900V170${loop}M1620 890V950H1960`} stroke="#baff6a" strokeWidth={13} fill="none" strokeLinejoin="round" strokeLinecap="round" strokeDasharray="26 44" strokeDashoffset={-((t * 12) % 1) * 70} opacity={0.9} />
       {TX.map((x, i) => (
         <g key={i}>
