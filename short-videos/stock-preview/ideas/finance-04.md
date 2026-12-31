@@ -34,7 +34,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W181-PencilBars: pensel warna tersusun sebagai carta kos sekolah | pensel meluncur naik turun | meja buku nota | atas | flatlay atas | kuning + pelangi | kiri atas
 - W182-PopcornRise: bekas popcorn melimpah | bertih meletup | pawagam | hadapan | pop art halftone | merah + kuning + sian | kiri
 - W183-VendingCoil: mesin layan diri menjatuhkan snek | lingkaran berputar, snek jatuh | stesen malam | hadapan | pixel art | navy + neon lembut | kanan
-- W184-GumballPrices: mesin gula-gula bola berisi buah kecil dan syiling | bola berputar, satu keluar ke dulang | latar pastel | hadapan | bola kaca gradient | iridesen pastel | kiri
+- W184-TubeStretch: tiub ubat gigi digulung habis dengan kunci loyang | tiub memendek, berus lalu dapat pes makin sedikit | latar pastel berbuih | hadapan | gradient licin | oren karang + teal pucat | kiri atas
 - W185-CitrusPress: alat perah oren memerah titisan terakhir | tuil turun, jus menitis | dapur | keratan rentas | keratan rentas | jingga + zamrud + loyang | kiri
 - W186-ToyBlockSteps: blok kayu mainan bersusun tangga dengan ikon epal, titisan, kilat, rumah | blok jatuh menyusun | lantai bilik kanak-kanak | tiga suku | mainan kayu | kayu + warna primer pudar | kiri atas
 - W187-PotOverflow: periuk mendidih melimpahkan syiling | buih, syiling melompat, tudung | dapur | hadapan | claymation | hijau pudina + tembaga | atas
