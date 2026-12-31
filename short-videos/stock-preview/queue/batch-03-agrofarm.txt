@@ -8,3 +8,8 @@ F107-CoconutWave
 F108-JackfruitExploded
 F109-LangsatInk
 F110-WatermelonFan
+F111-CitrusGears
+F112-LemonadePour
+F113-CherryUkiyo
+F114-PeachValley
+F115-StrawberryGutter

@@ -54,7 +54,7 @@ export const F108JackfruitExploded: React.FC = () => {
           <pattern id="gd" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#6f8f5a" strokeWidth="1.2" opacity="0.2" /></pattern>
         </defs>
         <rect width={W} height={H} fill="url(#bg)" /><rect width={W} height={H} fill="url(#gd)" />
-        <circle cx={CX} cy={560} r={470} fill="none" stroke="#6f8f5a" strokeWidth={2} strokeDasharray="4 14" opacity={0.55} transform={`rotate(${t * 36} ${CX} 560)`} />
+        <circle cx={CX} cy={560} r={470} fill="none" stroke="#6f8f5a" strokeWidth={2} pathLength={160} strokeDasharray="0.25 0.75" opacity={0.55} transform={`rotate(${t * 36} ${CX} 560)`} />
         <circle cx={CX} cy={560} r={440} fill="none" stroke="#6f8f5a" strokeWidth={1.4} opacity={0.35} />
         <g transform={`translate(${CX * 0.16} 82) scale(.84)`}>
         <ellipse cx={CX} cy={1010 + (1 - o) * -60} rx={330 - o * 40} ry={52} fill="url(#sh)" opacity={1 - o * 0.35} />

@@ -42,8 +42,8 @@ export const F106StarfruitPattern: React.FC = () => {
     if (mid) continue;
     const k = (i + j * 2) % 4, dir = (i + j) % 2 ? 1 : -1;
     // dua gerakan 72° setiap loop, bermula ikut jarak dari tengah
-    let r = 0; for (const s of [-0.98, -0.48, 0.02, 0.52]) r += ease((t + 0.17 - s - (1 - dist) * 0.2) / 0.22) * 72;
-    const mv = [-0.98, -0.48, 0.02, 0.52].reduce((m, s) => { const u = (t + 0.17 - s - (1 - dist) * 0.2) / 0.22; return m + (u > 0 && u < 1 ? Math.sin(Math.PI * u) ** 2 : 0); }, 0);
+    let r = 0; for (const s of [-0.98, -0.48, 0.02, 0.52, 1.02]) r += ease((t + 0.17 - s - (1 - dist) * 0.2) / 0.22) * 72;
+    const mv = [-0.98, -0.48, 0.02, 0.52, 1.02].reduce((m, s) => { const u = (t + 0.17 - s - (1 - dist) * 0.2) / 0.22; return m + (u > 0 && u < 1 ? Math.sin(Math.PI * u) ** 2 : 0); }, 0);
     cells.push(
       <g key={`${i}-${j}`} transform={`translate(${x} ${y})`}>
         <rect x={-C / 2} y={-C / 2} width={C + 1} height={C + 1} fill={PAL[k][0]} />
