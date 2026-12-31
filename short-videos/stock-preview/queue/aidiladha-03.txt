@@ -26,3 +26,14 @@ K125-HajjBus
 K126-TentTerminal
 K127-PlaneShadow
 K128-LuggageCarousel
+K129-PassportStamp
+K130-IhramLine
+K131-PackingCase
+K132-MistFan
+K133-TopoValley
+K134-RawasheenHouse
+K135-RugRings
+K136-NurStairs
+K137-ThawrNest
+K138-HaramMarkers
+K139-ZubaydahCistern
