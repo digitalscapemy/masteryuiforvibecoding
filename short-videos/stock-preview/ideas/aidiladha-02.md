@@ -1,0 +1,52 @@
+# aidiladha-02: lembu, kerbau, unta dan pengangkutannya (K051–K100)
+
+- K051-BrahmanGold: lembu Brahman berbonggol di lalang emas | ekor mengibas, lalang beralun, burung melintas | padang petang | sisi | lukisan SVG 2D | emas, zaitun | kiri
+- K052-CamelStride: kaki unta melangkah di pasir | langkah berterusan, debu, tapak tertinggal | gurun | makro rendah | flat bertekstur | pasir, kobalt | atas
+- K053-LoadingRamp: lembu menaiki tanjakan lori | berbaris masuk, lampu isyarat berkelip | ladang | isometrik | isometrik | hijau pudina, merah | kiri atas
+- K054-BullockCart: kereta lembu Melaka beratap | roda berputar, lembu berjalan, pokok bergerak | jalan kampung | sisi | papercut berlapis | hijau, kuning, terakota | atas
+- K055-CamelShadows: unta dari udara dengan bayang panjang | bayang berjalan di pasir | gurun | atas ke bawah | top-down | jingga, coklat gelap | kiri
+- K056-LivestockBazaar: pasar haiwan berkhemah | haiwan bergerak dalam petak, kanopi berkibar | padang pasar | isometrik tinggi | isometrik | pelbagai kanopi, pasir | kanan atas
+- K057-HalterBraid: tali tambat dijalin tiga | jalinan berterusan, gentian berputar | makro | makro sisi | relief tali 3D kiraan sendiri | nila, krim, merah | atas
+- K058-BellStrap: deretan loceng lembu pada tali kulit | loceng berayun bergilir, gelang bunyi | latar deco | depan | art deco | hijau botol, tembaga | bawah
+- K059-BuffaloMoon: tanduk kerbau membingkai bulan | bulan bersinar, burung hinggap, kabus | paya | depan | siluet | biru malam, perak | atas kiri
+- K060-HighlandThread: lembu Highland berbulu panjang | juntaian bulu bergerak seperti benang | latar kain | depan | benang bordir canvas | karat, kelabu biru | kanan
+- K061-DhowCamels: dhow kayu membawa unta | layar kembung, ombak bergulung | laut Arab | sisi | cetakan blok kayu Jepun | biru, merah bata | kanan
+- K062-CattleTrain: gerabak lembu melintas jambatan besi | roda berputar, asap, parallax gunung | lembah | sisi | poster perjalanan vintaj | teal, jingga | langit
+- K063-PixelDesertWell: unta minum di perigi gurun | baldi naik turun, bintang, api | oasis malam | sisi | pixel art | nila, pasir | langit
+- K064-OneLineBull: lembu jantan satu garisan | garis bergerak tanpa putus membentuk lembu | kertas | sisi | seni garis tunggal | krim, hitam, merah | kanan
+- K065-GlassCamel: unta di gurun pada kaca warna | cahaya matahari berputar melalui kaca | tingkap bulat | sisi | stained glass | ruby, amber, biru | kiri dinding
+- K066-PolyBuffalo: kerbau low-poly atas jubin sawah | berputar 360, air beriak | studio | tiga suku | low-poly 3D kiraan sendiri | hijau, kelabu | kiri
+- K067-ClayCalf: anak lembu dan rama-rama | rama-rama hinggap di hidung, telinga bergerak | padang mainan | depan | claymation-look | hijau limau, coklat | kiri
+- K068-BuffaloSwim: kerbau berenang separuh tenggelam | kaki mengayuh, buih, garis air | sungai | belah air-udara | split view | hijau jed, coklat | kanan bawah
+- K069-DustHerd: kawanan zebu pulang berdebu | debu bergulung, sinar matahari menembusi | jalan tanah | depan jauh | lukisan cahaya chiaroscuro | jingga tua, hitam | atas
+- K070-BaliCattle: lembu Bali berstokin putih di sawah teres | air berkilau, mengibas ekor | teres | sisi | cat air | hijau, bata | atas kanan
+- K071-CamelConstellation: buruj unta di langit gurun | garis bintang bersambung, tahi bintang | gurun malam | sudut rendah | peta bintang | biru tua, perak | kiri
+- K072-TrailerBlueprint: treler ternakan pada pelan | pintu tanjakan buka tutup, gantungan bergerak | kertas pelan | ortografik | blueprint | biru, putih | bawah
+- K073-TruckCutaway: keratan lori ternakan selesa | udara masuk, air minum, lori bergerak | lebuh raya | keratan rentas | keratan rentas infografik | biru muda, kuning | atas
+- K074-CamelSaddle: pelana unta dan tenunan atas dirian | jumbai berayun, corak bersinar | khemah | depan | folk ornate still life | merah, hitam, gading | kanan
+- K075-AnkoleDeco: lembu Ankole bertanduk gergasi | matahari naik antara tanduk, sinar | savana | depan simetri | poster art deco | emas, hijau tua | atas
+- K076-SandRakeCamel: unta dilukis alur pasir | garis pasir mengalir mengikut bentuk | taman pasir | atas ke bawah | relief pasir canvas | pasir, bayang biru | kanan
+- K077-OasisMirror: unta minum dengan pantulan cermin | riak memecah pantulan, sawit beralun | oasis | sisi simetri | gouache minimal | pic, turquoise | atas
+- K078-BuffaloMonsoon: kerbau bawah daun pisang waktu tengkujuh | hujan condong, daun melentur | sawah | sisi | linocut dua warna | hijau tua, putih | kiri
+- K079-HidePatches: tompok kulit lembu abstrak | tompok bergabung dan berpisah | abstrak | rata | metaball abstrak | putih, coklat, hitam | tengah
+- K080-RattanCow: kepala lembu daripada anyaman rotan | jalur anyaman bergerak masuk keluar | dinding | depan | anyaman rotan | madu, putih | kiri
+- K081-Zoetrope: dram zoetrope dengan unta berjalan | dram berputar, unta hidup pada celah | meja antik | depan condong | mainan optik vintaj | sepia, merah | kanan
+- K082-FeedAlley: lorong kandang moden lembu | kepala keluar makan, kipas berputar, tali suap berjalan | kandang | satu titik perspektif | flat perspektif | biru muda, kelabu | siling tengah
+- K083-AuctionRing: gelanggang pameran bulat | lembu berjalan mengelilingi, lampu sorot | arena | atas ke bawah | top-down gouache | habuk kayu, hijau | tengah
+- K084-CoconutTether: lembu tertambat di pohon kelapa | tali lentur, lembu meragut, ombak | tepi pantai | sisi | flat tropika | turquoise, kuning | langit
+- K085-FlowerCrownCow: lembu bermahkota bunga | bunga berpusing, reben beralun | latar folk | depan | seni folk Eropah timur | hitam, merah, hijau | kiri
+- K086-CoolCamel: unta berkaca mata gelap | mengunyah, leher beralun, pantulan bergerak | latar pop | depan | pop art | kuning, merah jambu, biru | kanan
+- K087-FencePeek: lembu, unta, kerbau, kambing mengintai pagar | muncul bergilir | pagar kayu | depan | kawaii flat | biru langit, putih | atas
+- K088-CowLicksCalf: ibu lembu menjilat anak | kepala turun naik, anak menutup mata | jerami | sisi dekat | risograph halftone | hijau, oren | kiri atas
+- K089-PlantationConvoy: konvoi lori di jalan ladang sawit | jalan menggelongsor, bayang pokok | ladang | atas ke bawah | aerial grafik | hijau, tanah merah | kanan
+- K090-MirageCaravan: unta dalam fatamorgana | jalur mendatar beralun, matahari besar | kuali garam | sisi jauh | jalur potongan mendatar | merah jambu, putih | atas
+- K091-NeonBull: kepala lembu jantan neon | cahaya tiub mengejar, pantulan lantai basah | lorong malam | depan | neon | merah, biru | kanan
+- K092-QuillingCamel: unta gulungan kertas | gulungan membuka dan menutup | kertas | sisi | paper quilling | pastel, putih | kiri
+- K093-CopperCamel: relief tembaga unta diketuk | cahaya menyapu relief | plak | depan | relief logam canvas | tembaga, hijau patina | kanan
+- K094-CowTessellation: lembu bersilang berpadu | corak bergerak dua arah, warna bertukar | abstrak | rata | teselasi | teal, krim, bata | seluruh
+- K095-FogZebu: zebu dalam kabus berlapis | kabus hanyut, bangau terbang | padang subuh | sisi jauh | minimal monokrom berlapis | kelabu biru | atas
+- K096-BedouinNight: unta melutut di sisi khemah hitam | api berkelip, asap, mengunyah | gurun malam | sisi | lukisan SVG 2D | nila, bara | kiri atas
+- K097-RouteMap: laluan lori ternakan dari ladang ke bandar | lori bergerak atas laluan putus-putus, pin melantun | peta | atas ke bawah | peta ilustrasi kertas | krim, hijau, biru | kanan bawah
+- K098-FlipDotCow: lembu berjalan pada papan flip-dot | cakera berbalik kuning hitam | papan stesen | depan | flip-dot | hitam, kuning | kiri
+- K099-BullVane: penunjuk angin lembu tembaga | berayun ikut angin, awan laju | bumbung | sudut rendah | ilustrasi retro 3D ringan | biru, tembaga | kiri
+- K100-EidParade: lembu, unta, kambing berhias berarak | berjalan, bunting berkibar, konfeti | depan bandar kubah | sisi | gouache naif | ungu fajar, emas | atas

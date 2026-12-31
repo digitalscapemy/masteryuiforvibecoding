@@ -1,0 +1,52 @@
+# aidiladha-01: kambing dan biri-biri (K001–K050)
+
+- K001-AwassiDawn: biri-biri jantan Awassi bertanduk gulung | bulu dan rumput mengalir ditiup angin, matahari berdenyut | bukit stepa | sisi, sudut rendah | lukisan SVG 2D | ambar, teal | kiri atas
+- K002-BlackfacePaper: barisan biri-biri muka hitam meniti bukit | berjalan berterusan, lapisan bukit bergeser | tanah tinggi | sisi | papercut berlapis | hijau pudar, krim | atas
+- K003-HornSpiral: tanduk gulung sebagai lingkaran logaritma | zoom tanpa henti sepanjang ruas tanduk | ruang gelap | makro depan | ukiran garis emas | hijau tua, emas | kanan
+- K004-KidBottle: anak kambing menyusu botol pada rak dinding | paras susu turun naik, buih, ekor mengibas | bilik anak kambing | sisi dekat | flat pastel | pic, pudina | kiri
+- K005-HayRackRow: lima baka kambing makan di rak jerami | kepala turun naik bergilir, rahang mengunyah | kandang kayu | depan | flat geometri | terakota, kuning jerami | atas
+- K006-ShearTracks: mesin ricih meluncur atas hamparan bulu | jalur licin terbuka, bulu bergulung | permukaan bulu | atas ke bawah | relief lembut 3D (claymation-look) | krim, merah bata | kanan
+- K007-PixelGoatPen: kandang kambing waktu petang | kambing berjalan, melompat, asap, awan | ladang kecil | sisi | pixel art | oren, ungu | langit
+- K008-GlassRam: kepala biri-biri jantan pada tingkap kaca warna | cahaya menyapu setiap keping | dinding batu | depan | stained glass | safir, amber | kiri dinding
+- K009-PolyLambTable: anak biri-biri atas alas pameran | berputar penuh 360 | studio | tiga suku | low-poly 3D kiraan sendiri | lilac, putih | kiri
+- K010-CrossStitchGoat: kambing dan bunga dalam gelung sulaman | jarum mengelilingi, jahitan bertukar warna mengikut baris | kain linen | atas | bordir cross stitch | linen, merah, indigo | kanan
+- K011-GarutLinocut: biri-biri Garut dari depan dengan sinaran | sinar berputar, bulu berdetik | latar cetakan | depan simetri | linocut / ukiran kayu | hitam, vermilion, krim | kedua sisi
+- K012-JamnapariRiso: kambing Jamnapari telinga panjang | telinga berayun, mengunyah daun | latar cetakan | profil dekat | risograph halftone | biru, merah jambu | kiri
+- K013-ArganGoats: kambing berdiri di atas dahan pokok argan | dahan berayun, daun gugur, ekor bergerak | dataran Maghribi senja | sisi jauh | siluet | jingga, magenta | kiri
+- K014-WaterRing: biri-biri minum mengelilingi palung bulat | riak air, kepala tunduk bergilir | halaman ladang | atas ke bawah | top-down | pasir, turquoise | kanan
+- K015-BeardBreeze: janggut dan dagu kambing putih | janggut beralun, batang rumput dikunyah | cahaya belakang | makro | makro helaian canvas | coklat hangat, putih | kiri
+- K016-MosaicFlock: tiga biri-biri di padang gaya mozek Bizantium | kilauan jubin bergerak merentas | dinding | sisi | mozek | emas, hijau zamrud | atas
+- K017-EweNuzzle: ibu biri-biri mencium anaknya | hidung bersentuh, anak mengibas ekor | padang bunga | sisi | cat air | hijau muda, merah jambu | kanan atas
+- K018-NeonGoat: kambing garis tiub neon | cahaya merentas tiub, kelipan | dinding bata malam | depan | neon | cyan, magenta | kiri
+- K019-FeederBlueprint: rak suapan jerami berbahagian | bahagian terpisah dan bercantum | kertas pelan | isometrik | blueprint / exploded view | biru, putih | kanan
+- K020-StiltBarnCutaway: kandang panggung bertingkat | angin mengalir, kambing makan, jerami turun | kampung tropika | keratan rentas | keratan rentas infografik | hijau, kayu | kiri
+- K021-PointCloudRam: biri-biri jantan daripada titik cahaya | awan titik berputar dan berombak | ruang gelap | orbit | point cloud canvas | biru elektrik, emas | kiri
+- K022-BauhausHerd: kambing daripada bulatan dan segi | blok berputar suku pusingan membentuk kambing | grid | depan | geometri Bauhaus | merah, biru, kuning | lajur kanan
+- K023-FeltGarland: biri-biri felt berkalung bunga | kalung berayun, kelopak gugur | meja studio | depan tiga suku | felt | merah jambu, krim | kiri
+- K024-SumiGoatMoon: kambing makan daun buluh di bawah bulan | buluh condong, dakwat meresap, kabus | lereng | sisi | ink wash | hitam, kelabu, merah cop kosong | kiri
+- K025-StringRam: kepala biri-biri seni benang atas paku | benang ditarik paku ke paku, cahaya mengalir | papan kayu | depan | string art | walnut, putih, turquoise | kanan
+- K026-OpArtFlock: grid muka biri-biri hitam putih | muka membesar dan mengecil sebagai gelombang | abstrak | depan | op art | hitam, putih, limau | tengah tenang
+- K027-OrigamiGoat: kambing origami | faset menangkap cahaya, badan menjongket, kertas berterbangan | meja kertas | sisi | origami | oren, kelabu muda | kanan
+- K028-BatikKambing: kambing antara sulur batik sogan | sulur tumbuh melingkar, titik lilin menyala | kain batik | depan | batik | soga, indigo | bingkai tengah
+- K029-ChalkGrowth: anak biri-biri membesar jadi jantan | garis kapur dilukis berperingkat | papan hitam | sisi | lukisan kapur | hijau papan, putih | atas
+- K030-WeighPlatform: biri-biri atas penimbang ternakan | jarum tanpa angka berayun, platform menyerap berat | stesen ladang | isometrik | isometrik | biru muda, kuning | kiri atas
+- K031-HealthCheck: kambing sihat dengan kad pemeriksaan | denyut jantung, tanda semak muncul, stetoskop | klinik ternak | sisi | UI flat berlapis | teal, putih | kanan bawah
+- K032-CoatBrush: berus menyisir bulu kambing coklat | bulu bertukar kilat mengikut berus | permukaan bulu | makro sisi | helaian rambut canvas | karamel, krim | kiri
+- K033-FoamBath: biri-biri mandi buih dalam tab | pancuran, gelembung naik, buih bergerak | bilik mandi ladang | depan | claymation-look | aqua, kuning | kanan
+- K034-LoftHay: jerami jatuh dari loteng ke palung | jerami melayang, debu cahaya, takal berputar | bangsal batu | satu titik perspektif | lukisan cahaya chiaroscuro | hitam coklat, emas | kiri
+- K035-RainShelter: kambing berteduh bawah bumbung zink | hujan, titis bumbung, lopak beriak | kampung waktu hujan | sisi | lukisan SVG 2D | biru kelabu, jingga lampu | kanan
+- K036-KarakulScratch: biri-biri Karakul di padang salji | salji turun, nafas berwap | tanah luas | profil | scratchboard | hitam, putih, biru ais | kanan atas
+- K037-StoneBridge: kawanan melintas jambatan batu lengkung | berjalan, pantulan air beralun | sungai lembah | sisi | poster gouache | mustard, hijau laut | atas
+- K038-StoneFold: kawanan tidur dalam bulatan batu | dada bernafas, unggun bara, bintang berputar | gurun malam | tinggi condong | isometrik malam | nila, pasir | kanan atas
+- K039-GoatBoat: kambing menaiki bot kayu ke pasar | bot terumbang, ombak bergulung | sungai besar | sisi | cetakan blok kayu Jepun | prussian blue, krim | atas
+- K040-GrassRoof: kambing meragut di atas bumbung rumput | asap berpusar, rumput beralun, bunga | rumah turf | sisi | gouache naif | hijau, merah kayu | kiri
+- K041-KidSeesaw: dua anak kambing atas jongkang-jongket | papan naik turun, telinga melambung | halaman | depan | claymation-look | ungu lembut, kuning | atas
+- K042-HennaRam: biri-biri dihias henna, manik dan reben | manik berayun, corak henna menyala | mela Asia Selatan | depan dekat | hiasan folk ornate | marun, emas, hijau | kiri
+- K043-WayangGoat: kambing wayang kulit di kelir | kaki berengsel, api pelita berkelip | panggung kelir | depan | wayang kulit | jingga pelita, hitam | kanan
+- K044-FriezeVase: pasu tembikar dengan barisan kambing | pasu berputar, kambing mengelilingi | alas batu | depan | seni tembikar black-figure | terakota, hitam | kiri
+- K045-LoomFlock: permaidani kambing pada alat tenun | baris ditenun naik, torak berulang-alik | bengkel | depan | tenunan | merah madder, krim, nila | jalur atas
+- K046-HornKaleido: kaleidoskop tanduk dan bulu | putaran simetri dua arah | abstrak | depan | kaleidoskop | gading, coklat, teal | tengah
+- K047-ThermalWatch: kambing dilihat kamera haba | suhu berdenyut, kambing berjalan, imbasan | padang malam | sisi jauh | peta haba canvas | ungu, kuning | atas
+- K048-SheepClouds: awan berbentuk biri-biri melintas kubah | awan hanyut, burung melintas | langit pagi | sudut rendah | pastel surreal | biru telur, pic | tengah
+- K049-BlossomFleece: biri-biri berbulu bunga | bunga mekar dan menguncup, rama-rama | latar botani | sisi | ilustrasi botani | hijau gelap, merah jambu | kanan
+- K050-CrankAutomaton: biri-biri kadbod atas mesin engkol | gear dan sesondol menggerakkan biri-biri | meja bengkel | depan | kadbod mekanikal | kraf, merah | atas
