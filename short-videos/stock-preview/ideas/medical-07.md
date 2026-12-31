@@ -30,7 +30,7 @@
 - D328-RibosomeTape: ribosom membaca pita mRNA | pita bergerak, rantai protein keluar | sitoplasma | sisi | grafik geometri Bauhaus | merah, biru, kuning | atas
 - D329-LipidOrb: nanopartikel lipid membawa mRNA | dinding lipid membuka dan menutup | cecair | keratan bola | stipple titik | nila, emas | kanan
 - D330-CrochetGerm: virus kait benang | bergolek di tempat, bebola benang berputar | meja kayu | atas 3/4 | kait tekstil | mustard, hijau | kiri
-- D331-PixelDefender: kapal perisai menembak kuman | kuman berbaris turun naik, peluru penawar | arked | depan | pixel art | hitam, neon lembut | atas
+- D331-PixelDefender: sel imun dengan perisai | virus hanyut dari kanan, kena perisai dan berkecai | dalam salur darah | sisi | pixel art | merah darah, pudina, biru | kanan
 - D332-DominoStop: domino penularan terhenti | domino rebah, blok perisai menahan, bangun semula | meja studio | sisi | 3D minimal | merah, putih, hijau | atas
 - D333-UmbrellaRain: payung menahan hujan virus | virus melantun, payung berpusing perlahan | jalan basah | depan | poster rata | kuning, biru kelabu | kiri
 - D334-FeverGlass: termometer kaca | paras naik turun, gelombang haba | kain cadar | makro diagonal | macro kaca | merah hangat | atas kiri
