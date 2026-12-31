@@ -8,3 +8,9 @@ M157-WoodLathe
 M158-CarvedPanel
 M159-PearlInlayBox
 M160-GoldDamascene
+M161-SilverFiligree
+M162-IronScroll
+M163-PunchedTin
+M164-MosaicGlobe
+M165-BookSewing
+M166-LeatherGilding
