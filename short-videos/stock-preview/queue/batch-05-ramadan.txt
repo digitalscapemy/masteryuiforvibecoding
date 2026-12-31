@@ -29,3 +29,10 @@ M228-OgeeBlockprint
 M230-PhyllotaxisBloom
 M231-KochFrost
 M232-SteinerPearls
+M229-IslimiSpiral
+M233-TwistTower
+M234-SlidingScreens
+M235-WatercolorHexes
+M236-LowPolyRipple
+M237-PlotterRoll
+M238-LaserStar
