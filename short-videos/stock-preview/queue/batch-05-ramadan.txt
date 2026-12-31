@@ -24,3 +24,8 @@ M223-MarbleInlayOpen
 M224-GirihSphere
 M225-EndlessFloor
 M226-TorusLine
+M227-AuxeticSquares
+M228-OgeeBlockprint
+M230-PhyllotaxisBloom
+M231-KochFrost
+M232-SteinerPearls
