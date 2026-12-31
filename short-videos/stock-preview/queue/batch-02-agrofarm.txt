@@ -8,3 +8,8 @@ F057-TurkeyFan
 F058-QuailNest
 F059-OstrichRunner
 F060-DeerAntler
+F061-KelulutTube
+F062-HoneyPots
+F063-ChickBrooder
+F064-StableDoors
+F065-LowPolyHorse
