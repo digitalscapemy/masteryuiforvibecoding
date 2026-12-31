@@ -45,7 +45,7 @@ export const F299HandPlane: React.FC = () => {
         <rect x={-20} y={TOP} width={W + 40} height={54} fill="url(#t299)" />
         <g clipPath="url(#c299)">
           {/* jalur segar yang diketam */}
-          <rect x={X0 - 60} y={TOP + 3} width={Math.max(0, (rt > 0 ? X1 : x) - 40 - X0 + 60)} height={48} fill="url(#n299)" opacity={fresh} />
+          <rect x={X0 - 60} y={TOP + 3} width={Math.max(0, (rt > 0 ? X1 : x) - 40 - X0 + 60)} height={48} fill="url(#n299)" opacity={fresh * Math.min(1, t * 16)} />
           {GR.map((g, i) => <path key={i} d={`M${g.x - 200} ${TOP + 4 + g.y * 48}q${g.l / 2} ${g.a} ${g.l} 0`} stroke={i % 2 ? '#4f2a12' : '#8f5a30'} strokeWidth={2.4} fill="none" opacity={g.o} />)}
         </g>
         <path d={`M0 ${TOP + 1}H${W}`} stroke="#ffd9a0" strokeWidth={3} opacity={0.6} /><rect x={-20} y={TOP + 54} width={W + 40} height={98} fill="url(#e299)" />
@@ -56,7 +56,7 @@ export const F299HandPlane: React.FC = () => {
         {/* bayang ketam */}
         <ellipse cx={x + 20} cy={TOP + 26} rx={330} ry={20} fill="url(#s299)" opacity={1 - up / 130} />
         {/* tatal yang tergulung keluar dari mulut */}
-        {grow > 0.02 && fly < 1 && (() => { const g = fly > 0 ? 1 : grow, r = 18 + 56 * g, cx = x + 46 + 26 * g + fly * 260, cy = TOP - 128 - 104 * g + (fly > 0 ? -fly * 260 + fly * fly * 760 : 0); return <g opacity={Math.min(1, grow * 9, (1 - fly) * 7)}>{fly <= 0 && <path d={`M${x + 12} ${TOP - 96}C${x + 22} ${TOP - 130} ${cx - r - 14} ${cy + r * 0.9} ${cx - r + 4} ${cy + 6}`} stroke="#eec288" strokeWidth={24} fill="none" strokeLinecap="round" />}<g transform={`translate(${cx} ${cy}) rotate(${-g * 420 - fly * 500})`}><Curl turns={1.2 + 2.2 * g} r={r} w={36} /></g></g>; })()}
+        {grow > 0.02 && fly < 1 && (() => { const g = fly > 0 ? 1 : grow, r = 18 + 56 * g, cx = x + 46 + 26 * g + fly * 260, cy = TOP - 128 - 104 * g + (fly > 0 ? -fly * 260 + fly * fly * 760 : 0); return <g opacity={Math.min(1, grow * 9, (1 - fly) * 7)}>{fly < 0.1 && <path opacity={1 - fly * 10} d={`M${x + 12} ${TOP - 96}C${x + 22} ${TOP - 130} ${cx - r - 14} ${cy + r * 0.9} ${cx - r + 4} ${cy + 6}`} stroke="#eec288" strokeWidth={24} fill="none" strokeLinecap="round" />}<g transform={`translate(${cx} ${cy}) rotate(${-g * 420 - fly * 500})`}><Curl turns={1.2 + 2.2 * g} r={r} w={36} /></g></g>; })()}
         {/* ketam */}
         <g transform={`translate(${x} ${TOP - up}) rotate(${tilt})`}>
           {/* pemegang belakang */}
