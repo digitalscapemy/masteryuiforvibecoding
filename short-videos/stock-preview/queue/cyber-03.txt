@@ -43,3 +43,8 @@ Y142-GoldPanMail
 Y143-FogRoadSign
 Y144-HarpoonTarget
 Y145-WoodblockWhale
+Y146-CuckooUrgency
+Y147-PoisonApple
+Y148-CursorMoths
+Y149-TackleBox
+Y150-HookTessellation
