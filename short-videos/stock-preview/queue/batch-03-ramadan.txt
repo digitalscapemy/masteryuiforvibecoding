@@ -3,3 +3,13 @@ M102-OttomanChandelier
 M103-CordobaArches
 M104-CharbaghPlan
 M105-PietraDura
+M106-SanaaTowers
+M107-MamlukDome
+M108-MalwiyaRamp
+M109-ShebekeAssembly
+M110-BirdcageWindow
+M111-ZanzibarDoor
+M112-HammamStars
+M113-ReedMudhif
+M114-SnowGlobeKazan
+M115-WoodenTatarMosque
