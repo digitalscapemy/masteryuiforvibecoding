@@ -1,0 +1,51 @@
+# cyber-06: pertahanan
+- Y251-SteelShield: perisai keluli menepis anak panah merah | panah melantun, percikan | ruang gelap | tiga suku | logam realistik gradient | keluli, merah, biru | kiri
+- Y252-FirewallGate: tembok bata berapi, paket hijau lalu dan merah melantun | api, paket | platform | isometrik | isometrik | jingga, navy | kanan atas
+- Y253-CastleMoat: istana kertas, jambatan tarik naik turun atas parit data | jambatan, bendera kosong, air | lembah | hadapan | papercut | ungu, pic | atas kiri
+- Y254-ClayGuardBot: robot penjaga tanah liat meronda dengan lampu suluh | berjalan, kepala menoleh | koridor pelayan | sisi | claymation | oren, biru | kiri
+- Y255-RadarScope: skop radar mengesan titik ancaman | sapuan putar | konsol | hadapan | fosfor CRT | hijau, hitam | kanan
+- Y256-XrayTunnel: terowong pengimbas memeriksa fail atas sawat | sawat, garis imbasan | dewan | sisi | vektor rata | teal, karang | atas
+- Y257-ChipVaccine: picagari antivirus menyuntik cip | pelocok, cecair masuk litar | kosong | condong | line art | navy, pudina | kiri
+- Y258-GlassFilter: corong makmal menapis zarah merah daripada biru | zarah jatuh, tersangkut | makmal | hadapan | kaca realistik | putih, biru, merah | kanan
+- Y259-Honeypot: balang madu umpan menjerat pepijat digital | madu menitis, pepijat merangkak | meja taman | hadapan | cat air | madu, hijau | kiri
+- Y260-RobotDog: anjing penjaga robot mengimbas | telinga, ekor, imbasan | dataran salju malam | sisi | low-poly | biru ais, oren | kanan
+- Y261-DomeCity: kubah heksagon melindungi bandar dari meteor merah | hentaman, riak heks | malam | jauh | canvas tenaga | indigo, sian, merah | atas
+- Y262-Portcullis: jeriji besi turun di pintu gerbang batu | jeriji, obor | gerbang | hadapan | ukiran kayu | hitam, krim, jingga | kanan
+- Y263-ArcadeDefense: kapal perisai piksel menembak pepijat | peluru, barisan bergerak | angkasa | hadapan | pixel art | hitam, hijau, magenta | atas
+- Y264-HedgehogGuard: landak bergulung melindungi hablur data | bernafas, duri naik | hutan | sisi | krayon | coklat, biru, hijau | kiri
+- Y265-CircuitTurtle: kura-kura bertempurung litar | mendayung, cahaya cengkerang | laut | atas condong | stained glass | zamrud, ambar | kanan
+- Y266-ShieldPhalanx: barisan perisai bulat bertaut menahan hujan jarum | perisai bertaut, jarum patah | medan | hadapan | poster retro | gangsa, merah, krim | atas
+- Y267-WebTrap: sarang labah-labah menangkap paket berduri | sarang bergetar, embun | dahan | makro | ink wash | kelabu, merah | kiri
+- Y268-LighthouseScan: rumah api mengimbas laut data, kapal gelap terdedah | pancaran putar, ombak | tebing | sisi | poster art deco | navy, emas | kanan
+- Y269-SandboxTest: kotak pasir berdinding kaca, pepijat meletup selamat | pasir melonjak, kubah | taman | isometrik | isometrik | pasir, merah, hijau | kiri atas
+- Y270-DefenseLayers: teras data dengan lapisan perisai terpisah | lapisan membuka berputar | ruang cerah | aksonometri | exploded view | putih, biru, jingga | kanan
+- Y271-IrisGate: pintu iris mekanikal buka tutup | bilah iris putar | terowong | hadapan | logam realistik gradient | kelabu, sian | kiri
+- Y272-FlytrapBug: tumbuhan perangkap lalat menangkap pepijat digital | perangkap menutup | rumah hijau | sisi | botani cat air | hijau, merah jambu | kanan
+- Y273-OwlWatch: burung hantu mekanikal di dahan, mata berputar mengimbas | kepala toleh, mata | malam | hadapan | ukiran kayu | biru tua, kuning | kiri
+- Y274-HexSegments: rangkaian heksagon menutup sempadan supaya jangkitan tak merebak | sel merah terkepung | lantai | top-down | geometri abstrak | putih, merah, teal | kanan
+- Y275-PatchQuilt: tampalan perisai dijahit atas lubang kain | jarum menjahit, benang | fabrik | top-down | bordir | krim, merah, biru | kiri
+- Y276-MagnetoShield: medan magnet teras pelayan memesong ribut zarah | zarah membelok | angkasa | sisi | canvas zarah | jingga, biru | atas
+- Y277-TerrainScan: imbasan laser atas rupa bumi mendedahkan anomali | garis imbas bergerak | lembah digital | condong | wireframe canvas | hitam, toska, merah | atas
+- Y278-TollgatePackets: palang tol memeriksa kenderaan paket | palang, kenderaan berhenti lalu | jalan | isometrik | isometrik | pastel, kuning | kiri
+- Y279-DragonGuardian: naga melingkari menara data, api pada pepijat | badan beralun, api | awan | sisi | papercut | merah, emas, jade | kanan
+- Y280-ShieldBlueprint: pelan perisai dilukis dengan dimensi | garis tumbuh, jangka putar | kertas | ortografik | blueprint | biru, putih | kiri
+- Y281-NeonShield: neon perisai dengan riak nadi | tiub menyala | dinding konkrit basah | hadapan | neon | hijau, ungu | kanan
+- Y282-MosaicShield: mozek perisai, gelombang jubin emas | jubin berkilau berombak | dinding | hadapan | mozek | lapis lazuli, emas | kiri
+- Y283-OrigamiShield: kertas melipat jadi perisai | segi tiga melipat | meja | atas | origami | toska, putih, kuning | kanan
+- Y284-DroneSwarm: titik dron membentuk perisai di langit malam | formasi berubah | bandar tepi tasik | jauh | canvas zarah | navy, putih, hijau | bawah
+- Y285-GuardBees: lebah pengawal di pintu sarang menghalau tebuan merah | sayap, terbang | sarang kayu | sisi dekat | vektor rata | kuning, coklat, langit | kiri
+- Y286-Searchlights: kubu dengan lampu sorot menemui pepijat gergasi di awan | sorotan berayun | malam | rendah | poster art deco | hitam, krim, merah | atas
+- Y287-VacuumBot: robot vakum menyedut pepijat dari lantai litar | laluan gelung, pepijat lesap | lantai litar | top-down | top-down lembut | kelabu cerah, hijau | kanan
+- Y288-DecoyServers: pelayan umpan kadbod dipanah, pelayan sebenar selamat di belakang | panah terpacak, kadbod goyang | pentas | hadapan | kolaj | kadbod, merah, biru | kiri
+- Y289-LightningRod: rod kilat melindungi pusat data semasa ribut | kilat, hujan, denyut ke bumi | bukit | jauh | ink wash | kelabu, ungu | kiri
+- Y290-BubbleServer: pelayan dalam gelembung sabun, jarum membengkok | gelembung beralun, warna pelangi | studio | hadapan | kaca realistik | pastel iridesen | kanan
+- Y291-CactusFence: pagar kaktus dalam pasu mengelilingi folder | kaktus bergoyang, bunga mekar | ambang | hadapan | gouache rata | terakota, pudina | atas
+- Y292-ThermalRacks: pandangan terma rak pelayan mengesan titik panas | haba merebak, bingkai kunci sasaran | lorong | perspektif | terma | ungu, jingga, kuning | kanan
+- Y293-Bulkheads: kapal berpetak kedap air, pintu menutup kurung kebocoran | air naik, pintu turun | laut | keratan sisi | keratan rentas | navy, krim, merah | atas
+- Y294-QuarantineBell: pepijat dikurung bawah serkup kaca antik | pepijat berlegar, kabus | meja kajian | hadapan | ukiran etsa | sepia, hijau | kiri
+- Y295-ClockworkShield: perisai jam dengan gear saling mengunci | gear putar nisbah betul | dinding loyang | hadapan | steampunk logam | loyang, hitam | kanan
+- Y296-ForceHex: panel medan tenaga heksagon terbalik bila dihentam | gelombang panel | dekat | condong | geometri abstrak | putih mutiara, ungu, jingga | atas
+- Y297-RadarDishes: barisan piring radar di rabung bersalji | piring putar, awan | gunung | jauh | low-poly | biru, pic | atas
+- Y298-OysterPearl: tiram menutup cengkerang melindungi mutiara data | buka tutup, buih | dasar laut | hadapan | risograph | karang, teal | kiri
+- Y299-ChalkTactics: pelan taktik pertahanan dilukis kapur | anak panah tumbuh, garis perisai | papan hitam | hadapan | kapur | hitam, putih, merah | kanan
+- Y300-SpringGlove: sarung tinju spring menumbuk pepijat keluar kotak | spring memanjang, bintang kesan | kosong | sisi | pop art | kuning, biru, merah | kiri atas
