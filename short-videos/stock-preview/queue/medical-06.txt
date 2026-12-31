@@ -35,3 +35,16 @@ D284-CapsuleSubmarine
 D285-SoftgelGold
 D286-AloeDrip
 D287-CapsuleFiller
+D288-PillAbacus
+D289-BalmTin
+D290-BathCabinet
+D291-PillSnail
+D292-GreenCrossLed
+D293-AmpouleSeal
+D294-TabletFlip
+D295-HygieiaBowl
+D296-VBlender
+D297-CapsuleRocket
+D298-CoatingPan
+D299-AspirinCrystals
+D300-KnitPills
