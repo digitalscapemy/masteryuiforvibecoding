@@ -1,0 +1,32 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, pulse, TAU, useT, W, wave} from '../lib';
+
+const stops = (s: string) => s.split(',').map((q, i) => { const [o, c, a] = q.trim().split(' '); return <stop key={i} offset={o} stopColor={c} stopOpacity={a ?? 1} />; });
+/** Gradient linear: s = "offset warna [opacity], ..."; v = menegak. */
+const G: React.FC<{id: string; s: string; v?: boolean; d?: string}> = ({id, s, v, d}) => { const [x1, y1, x2, y2] = d ? d.split(' ') : v ? [0, 0, 0, 1] : [0, 0, 1, 0]; return <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2}>{stops(s)}</linearGradient>; };
+const R: React.FC<{id: string; s: string; cx?: number; cy?: number; r?: number}> = ({id, s, cx = 0.5, cy = 0.5, r = 0.5}) => <radialGradient id={id} cx={cx} cy={cy} r={r}>{s.split(',').map((q, i) => { const [o, c, a] = q.trim().split(' '); return <stop key={i} offset={o} stopColor={c} stopOpacity={a ?? 1} />; })}</radialGradient>;
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <AbsoluteFill style={{background: bg}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>{children}</svg></AbsoluteFill>;
+const N = (n: number) => Array.from({length: n}, (_, i) => i);
+const mod = (a: number, b = 1) => ((a % b) + b) % b;
+const seg = (t: number, a: number, b: number) => { const k = Math.min(1, Math.max(0, (t - a) / (b - a))); return k * k * (3 - 2 * k); };
+const mix = (a: string, b: string, k: number) => { const p = (h: string, i: number) => parseInt(h.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(p(a, i) + (p(b, i) - p(a, i)) * Math.min(1, Math.max(0, k))).toString(16).padStart(2, '0')).join(''); };
+
+/** Panel alat skeuomorphic: tombol putar dan peluncur bergerak, gelang LED mengikut nilai. */
+export const D100DeviceKnobs: React.FC = () => {
+  const t = useT(), KB = [[760, 380, 150, 0, '#4dffb0'], [1180, 380, 150, 0.35, '#4fc8ff'], [1600, 380, 150, 0.7, '#ffb84d']] as [number, number, number, number, string][];
+  return (
+    <Sv bg="#23292f">
+      <defs><G id="pn" d="0 0 1 1" s="0 #4a545d, .5 #2b333a, 1 #181d22" /><G id="kb" d="0 0 1 1" s="0 #76838e, .5 #38424b, 1 #171c21" /><R id="kt" cx={0.35} cy={0.28} r={0.85} s="0 #6b7883, .6 #39434c, 1 #20262c" /><G id="sl" v s="0 #0c0f12, 1 #1c2227" /><G id="fd" v s="0 #a9b5bf, .48 #59656f, .5 #1d2329, .52 #6b7883, 1 #2b333a" /><R id="lt" cx={0.12} cy={0.05} r={0.9} s="0 #fff .22, 1 #fff 0" /><R id="v" r={0.8} s=".5 #06080a 0, 1 #06080a .65" /></defs>
+      <rect width={W} height={H} fill="url(#pn)" /><path d={N(108).map((i) => `M0 ${i * 10}H1920`).join('')} stroke="#fff" strokeWidth={1.500} opacity={0.025} />
+      {[[60, 60], [1860, 60], [60, 1020], [1860, 1020]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${i * 37})`}><circle r={25} fill="url(#kb)" /><path d="M-15 0H15" stroke="#0c0f12" strokeWidth={6} /></g>)}
+      {KB.map(([x, y, r, ph, c], i) => { const v = 0.5 + 0.36 * wave(t, 1, ph) + 0.08 * wave(t, 3, ph * 2), a = -135 + 270 * v, n = 31; return <g key={i} transform={`translate(${x} ${y})`}><circle r={r + 62} fill="#1b2025" /><circle r={r + 62} fill="none" stroke="#5b6771" strokeWidth={3} opacity={0.6} />
+        {N(n).map((k) => { const q = -135 + (k / (n - 1)) * 270, on = seg(v, k / (n - 1) - 0.03, k / (n - 1) + 0.01); return <g key={k} transform={`rotate(${q})`}>{on > 0.3 && <rect x={-12} y={-r - 58} width={24} height={40} rx={12} fill={c} opacity={0.16 * on} />}<rect x={-5} y={-r - 50} width={10} height={24} rx={5} fill={mix('#39434c', c, on)} /></g>; })}
+        <circle r={r + 4} fill="#06080a" opacity={0.6} transform="translate(14 24)" /><circle r={r} fill="url(#kb)" /><g transform={`rotate(${a})`}>{N(40).map((k) => <rect key={k} transform={`rotate(${k * 9})`} x={-3.500} y={-r} width={7} height={22} rx={3} fill="#12171b" opacity={0.7} />)}</g><circle r={r - 28} fill="url(#kt)" stroke="#0c0f12" strokeWidth={4} /><g transform={`rotate(${a})`}><rect x={-7} y={-r + 36} width={14} height={46} rx={7} fill={c} /><rect x={-17} y={-r + 28} width={34} height={62} rx={17} fill={c} opacity={0.2} /></g><path d={`M${-(r - 50)} -20A${r - 48} ${r - 48} 0 0 1 20 ${-(r - 50)}`} stroke="#fff" strokeWidth={6} opacity={0.16} fill="none" strokeLinecap="round" /></g>; })}
+      {N(7).map((i) => { const x = 620 + i * 176, v = 0.5 + 0.32 * wave(t, 1, i / 7) + 0.1 * wave(t, 2, i / 3), y = 950 - 260 * v, c = ['#4dffb0', '#4fc8ff', '#ffb84d'][i % 3]; return <g key={i}><rect x={x - 11} y={670} width={22} height={300} rx={11} fill="url(#sl)" stroke="#55616b" strokeWidth={2} /><rect x={x - 5} y={y} width={10} height={962 - y} rx={5} fill={c} opacity={0.85} />{N(9).map((k) => <path key={k} d={`M${x - 46} ${690 + k * 32}h${k % 4 ? 14 : 24}`} stroke="#7a8792" strokeWidth={k % 4 ? 3 : 5} />)}<rect x={x - 44} y={y - 20} width={96} height={60} rx={12} fill="#06080a" opacity={0.5} transform="translate(5 12)" /><rect x={x - 48} y={y - 28} width={96} height={58} rx={12} fill="url(#fd)" /><rect x={x - 34} y={y - 2} width={68} height={6} rx={3} fill={c} /></g>; })}
+      <g transform="translate(110 610)"><rect width={390} height={350} rx={26} fill="#0c1114" stroke="#59656f" strokeWidth={5} /><g transform="translate(24 24)"><path d={N(9).map((i) => `M${i * 43} 0V302`).join('') + N(8).map((i) => `M0 ${i * 43}H344`).join('')} stroke="#1d3a36" strokeWidth={2} />{[0, 1].map((q) => <path key={q} d={N(87).map((i) => { const x = i * 4, p = mod(x / 172 - t * 6), v = q ? 26 * Math.sin(TAU * (x / 172 - t * 4)) : 96 * Math.exp(-(((p - 0.5) / 0.035) ** 2)) - 30 * Math.exp(-(((p - 0.58) / 0.03) ** 2)) + 16 * Math.exp(-(((p - 0.78) / 0.06) ** 2)); return `${i ? 'L' : 'M'}${x} ${(q ? 246 : 146) - v}`; }).join('')} stroke={q ? '#4fc8ff' : '#4dffb0'} strokeWidth={6} fill="none" strokeLinejoin="round" />)}</g></g>
+      {N(6).map((i) => { const on = pulse(mod(t * 2), i / 6, 0.12), c = ['#4dffb0', '#ffb84d', '#ff6a5a'][i % 3]; return <g key={i} transform={`translate(${168 + (i % 3) * 138} ${250 + Math.floor(i / 3) * 150})`}><rect x={-50} y={-50} width={100} height={100} rx={20} fill="#0c0f12" /><rect x={-44} y={-46 + 5 * on} width={88} height={86} rx={17} fill="url(#kt)" /><circle cy={-4 + 5 * on} r={12} fill={mix('#4a555f', c, on)} /><circle cy={-4 + 5 * on} r={34} fill={c} opacity={0.28 * on} /></g>; })}
+      <rect width={W} height={H} fill="url(#lt)" /><rect width={W} height={H} fill="url(#v)" />
+    </Sv>
+  );
+};

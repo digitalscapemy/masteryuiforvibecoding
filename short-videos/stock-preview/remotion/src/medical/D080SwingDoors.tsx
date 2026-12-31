@@ -20,7 +20,7 @@ const P = (pts: [number, number][]) => 'M' + pts.map((p) => `${p[0].toFixed(1)} 
 
 /** Pintu ayun kembar bilik kecemasan: terbuka ke dua arah dan cahaya hijau-putih mencurah ke lantai. */
 export const D080SwingDoors: React.FC = () => {
-  const t = useT(), p = mod(t * 2), env = win(p, 0.04, 0.2, 0.42, 0.72), o = env * (1 + 0.1 * Math.sin(p * 40) * seg(p, 0.6, 0.72) * (1 - seg(p, 0.72, 0.95))), a = o * 1.18, cx = 960, tp = 210, bt = 900, w = 330;
+  const t = useT(), p = mod(t * 2 + 0.33), env = win(p, 0.04, 0.2, 0.42, 0.72), o = env * (1 + 0.1 * Math.sin(p * 40) * seg(p, 0.6, 0.72) * (1 - seg(p, 0.72, 0.95))), a = o * 1.18, cx = 960, tp = 210, bt = 900, w = 330;
   const Dr: React.FC<{s: number}> = ({s}) => { const c = Math.cos(a), d = Math.sin(a), k = 1 - 0.26 * d, m = 470, hx = cx + s * w, q = (u: number, v: number): [number, number] => { const kk = 1 + (k - 1) * u, y = tp + (bt - tp) * v; return [hx - s * w * c * u, m + (y - m) * kk]; }; const rr = (u0: number, v0: number, u1: number, v1: number) => P([q(u0, v0), q(u1, v0), q(u1, v1), q(u0, v1)]);
     return <g><path d={rr(0, 0, 0.985, 1)} fill={mix('#2b8f78', '#0f4a3e', d * 0.7)} stroke="#0c3a30" strokeWidth={4} /><path d={rr(0.05, 0.02, 0.94, 0.5)} fill="#fff" opacity={0.05} /><path d={P(N(24).map((i) => { const z = (i / 24) * TAU; return q(0.62 + 0.2 * Math.cos(z), 0.25 + 0.115 * Math.sin(z)); }))} fill="#dfe9e6" /><path d={P(N(24).map((i) => { const z = (i / 24) * TAU; return q(0.62 + 0.165 * Math.cos(z), 0.25 + 0.095 * Math.sin(z)); }))} fill={mix('#c9fff0', '#eafff9', 0.5)} /><path d={rr(0.05, 0.56, 0.94, 0.62)} fill="#c9d6d3" /><path d={rr(0.04, 0.8, 0.95, 0.98)} fill="#a9bab6" /><path d={rr(0.04, 0.8, 0.95, 0.83)} fill="#fff" opacity={0.6} /><path d={rr(0.9, 0.42, 0.94, 0.54)} fill="#c9d6d3" /></g>; };
   return (
@@ -35,7 +35,6 @@ export const D080SwingDoors: React.FC = () => {
       <Dr s={-1} /><Dr s={1} />
       <g><rect x={cx - 190} y={58} width={380} height={88} rx={20} fill="#0f3a32" stroke="#3fc9a6" strokeWidth={5} /><path d={plus(cx - 110, 102, 27)} fill="#7dffd8" /><path d={`M${cx - 50} 104h40l14 -34l22 60l18 -40l10 14h70`} pathLength={1} stroke="#7dffd8" strokeWidth={8} fill="none" strokeLinejoin="round" strokeLinecap="round" strokeDasharray=".6 .4" strokeDashoffset={-t * 6} /></g>
       {L(40, 7, (r, i) => { const q = mod(r() + t * (1 + Math.floor(r() * 2))), x = cx + (r() - 0.5) * 900; return <circle key={i} cx={x + 20 * wave(t, 1, r())} cy={940 - q * 700} r={1.5 + r() * 3} fill="#eafff8" opacity={o * 0.7 * Math.sin(Math.PI * q)} />; })}
-      <rect width={W} height={H} fill="url(#v)" />
     </Sv>
   );
 };
