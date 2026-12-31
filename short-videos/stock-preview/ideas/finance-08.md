@@ -6,7 +6,7 @@ Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W354-CrackedEarth: tanah kering merekah dengan syiling separuh tertanam | rekahan melebar, habuk, bahang | dasar tasik | rendah dekat | realistik bertekstur | tanah + kuning | atas
 - W355-LeaningTowers: menara pejabat condong tenggelam dalam tanah lembik | menara condong dan mendap bergilir, tanah beriak | blok bandar | isometrik | isometrik | pic + merah + kelabu | atas
 - W356-SunkenShip: kapal dagang karam dengan peti syiling | ikan, sinar, rumpai, gelembung | dasar laut | sisi | lukisan bawah air gradient | teal gelap + emas | kanan atas
-- W357-BrokenBridge: jambatan tali putus di gaung | papan jatuh, tali berayun, kabus | gaung | sisi | dakwat sumi | biru dingin + putih | atas
+- W357-LastLeaf: satu daun emas terakhir pada dahan gondol | daun bergetar kuat ditiup angin, daun lain terbang, kabus lalu | lereng berkabus | dekat | dakwat basuh | biru dingin + emas | kiri
 - W358-CliffCar: kereta terhuyung di tepi tebing | jongkang-jongket, batu jatuh | tebing | sisi | low-poly | jingga + ungu | kanan
 - W359-SwampSink: beg bimbit tenggelam dalam paya | tenggelam timbul, gelembung, kelip-kelip | paya | depan | gouache gelap | hijau lumut + kuning | atas
 - W360-FrozenArrow: anak panah pertumbuhan terperangkap dalam bongkah ais | cahaya membias, salji, titisan cair | studio sejuk | dekat | render kaca ais | biru ais + merah | kiri
