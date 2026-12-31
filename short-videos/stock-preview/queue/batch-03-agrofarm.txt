@@ -1,0 +1,10 @@
+F101-MangoCluster
+F102-MangosteenLid
+F103-RambutanHairs
+F104-DragonfruitRiso
+F105-PapayaSeeds
+F106-StarfruitPattern
+F107-CoconutWave
+F108-JackfruitExploded
+F109-LangsatInk
+F110-WatermelonFan
