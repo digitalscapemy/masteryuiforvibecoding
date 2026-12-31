@@ -15,7 +15,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W162-OilPourGold: minyak masak dituang sebagai emas cair | aliran likat, riak | latar gelap hangat | dekat | makro cecair | emas + zaitun gelap | kiri
 - W163-TomatoTags: tomato dengan tanda harga bertampal bertingkat | tanda melekat satu per satu | pasar | hadapan | kolaj kertas | merah + hijau + kertas lama | kanan
 - W164-BurnerCoins: api dapur gas biru dengan syiling memanas | lidah api berombak, syiling membara | dapur gelap | dekat | chiaroscuro cat minyak | biru + jingga | atas
-- W165-KettleArrow: cerek mendidih, wapnya menjadi anak panah naik | wap mengalir, tudung bergetar | dapur | sisi | line art satu garisan | putih + biru tua + merah | kanan
+- W165-PlugCordGraph: palam elektrik dengan kord yang menjadi garis graf menaik ke rumah | denyut arus sepanjang kord | latar kosong | sisi | line art satu garisan | putih + biru tua + merah | kiri atas
 - W166-WaterMeterPipes: meter air dan paip dalam dinding | air mengalir, kipas meter berputar | rumah | keratan rentas | keratan rentas | aqua + bata | kanan atas
 - W167-BagRocket: beg kertas barang dapur melancar seperti roket | naik, asap berkepul | langit | bawah | risograph | jingga + biru tua | kiri
 - W168-ShelfEmptying: rak pasar raya menjadi kosong | barang hilang dan muncul semula ikut gelombang | lorong pasar raya | isometrik | isometrik | putih + warna gula | kiri atas
@@ -24,8 +24,8 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W171-BurgerExploded: burger terpisah lapis dengan lapisan syiling | lapisan naik turun bercantum | ruang warna | hadapan | exploded view | kuning + merah + hijau | kanan
 - W172-WheatBars: tangkai gandum tersusun sebagai carta bar menaik | tangkai bergoyang, kaca berkilau | ladang | hadapan | kaca patri | emas + biru kobalt | kiri atas
 - W173-BoxShrinkBlueprint: kotak bijirin mengecil dalam garis asal | kotak mengecil, garis ukur bergerak | lukisan teknikal | aksonometri | blueprint | biru sian + putih | kiri
-- W174-TrolleyBalloons: troli diterbangkan belon | terapung, belon bergerak | atas bumbung bandar | sisi | papercut | pic + biru | kiri
-- W175-TagRack: tanda harga kosong tergantung, berpusing | berayun dan berpusing | latar kipas deco | hadapan | art deco | hitam + merah + emas | bawah
+- W174-RiceBowlPeak: mangkuk nasi setinggi gunung berawan dengan bendera harga kosong di puncak | awan bergerak, wap naik | lembah kertas | hadapan | papercut | pic + biru | kiri
+- W175-ButterBullion: ketul mentega seperti jongkong emas di bawah serkup kaca | serkup naik turun, sinar berputar, pisau memotong | pentas deco | hadapan simetri | art deco | hitam + merah + emas | bawah
 - W176-PylonPulse: pencawang elektrik, denyut arus menjadi syiling | denyut bergerak sepanjang kabel | padang senja | jauh | siluet | ungu + jingga | atas
 - W177-HouseHeatLoss: rumah dalam imej haba, haba bocor melalui bumbung | kepulan haba naik | malam sejuk | hadapan | peta haba canvas | biru ungu ke kuning | kanan
 - W178-FuelGaugeEmpty: tolok bahan bakar jatuh ke kosong | jarum turun, lampu amaran | papan pemuka kereta | dekat | kaca UI | hitam + merah + ais | kanan
@@ -34,15 +34,15 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W181-PencilBars: pensel warna tersusun sebagai carta kos sekolah | pensel meluncur naik turun | meja buku nota | atas | flatlay atas | kuning + pelangi | kiri atas
 - W182-PopcornRise: bekas popcorn melimpah | bertih meletup | pawagam | hadapan | pop art halftone | merah + kuning + sian | kiri
 - W183-VendingCoil: mesin layan diri menjatuhkan snek | lingkaran berputar, snek jatuh | stesen malam | hadapan | pixel art | navy + neon lembut | kanan
-- W184-GroceryBubbles: gelembung sabun berisi buah, roti, telur naik lalu pecah | naik, bergetar, pecah | langit pastel | hadapan | gelembung kaca | iridesen pastel | tengah
-- W185-LiftGoods: lif membawa barang dapur naik tingkat demi tingkat | kabin naik, pintu, takal | bangunan | keratan rentas | keratan rentas | zamrud + loyang | kiri
+- W184-GumballPrices: mesin gula-gula bola berisi buah kecil dan syiling | bola berputar, satu keluar ke dulang | latar pastel | hadapan | bola kaca gradient | iridesen pastel | kiri
+- W185-CitrusPress: alat perah oren memerah titisan terakhir | tuil turun, jus menitis | dapur | keratan rentas | keratan rentas | jingga + zamrud + loyang | kiri
 - W186-ToyBlockSteps: blok kayu mainan bersusun tangga dengan ikon epal, titisan, kilat, rumah | blok jatuh menyusun | lantai bilik kanak-kanak | tiga suku | mainan kayu | kayu + warna primer pudar | kiri atas
 - W187-PotOverflow: periuk mendidih melimpahkan syiling | buih, syiling melompat, tudung | dapur | hadapan | claymation | hijau pudina + tembaga | atas
 - W188-DoughRise: doh naik dalam mangkuk melebihi garis | mengembang, gelembung doh | meja tepung | sisi | cat air | krim + biru kobalt | kanan
 - W189-FishScale: ikan di atas dacing jarum gantung | dacing berayun, jarum bergerak | pasar basah | hadapan | dakwat basuh (sumi-e) | hitam + merah cinabar | kiri
 - W190-BlackoutFlats: tingkap pangsapuri padam satu demi satu jimat elektrik | tingkap padam hidup | bandar malam | hadapan | pixel art | ungu malam + kuning | atas
 - W191-BeltPouch: tali pinggang diketatkan pada uncang duit | tali ditarik, uncang mengecil | latar kain | hadapan | bordir | tan + hijau hutan | kanan
-- W192-BudgetPie: pai sebenar dipotong, hirisan hilang satu demi satu | hirisan bergerak keluar dan kembali | meja gingham | atas | flatlay atas | merah ceri + krim | kiri
+- W192-LunchboxGaps: bekas bento yang petaknya kosong satu demi satu | makanan muncul dan hilang bergilir | meja gingham | atas | flatlay atas | merah ceri + krim | kiri
 - W193-EmptyPlate: pinggan besar dengan sebiji kacang pis sahaja | kacang bergolek mengelilingi pinggan | meja gelap mewah | tiga suku | minimal bayang lembut | terakota + putih | atas
 - W194-FridgeBare: peti ais hampir kosong terbuka, lampu berkelip | pintu buka tutup, lampu | dapur malam | hadapan | vektor rata | biru sejuk + kuning | kiri
 - W195-VeggieArrow: sayur mozek membentuk anak panah menaik | jubin berombak | dinding | hadapan | mozek | hijau + jingga + putih | kiri atas
