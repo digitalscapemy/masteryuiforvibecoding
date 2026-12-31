@@ -28,3 +28,8 @@ F227-ThresherCutaway
 F228-FlourSieve
 F229-GrainTrain
 F230-GrainBarge
+F231-RiceExploded
+F232-StarchPolar
+F233-LupinDabs
+F234-TempehBloom
+F235-SeedDrill
