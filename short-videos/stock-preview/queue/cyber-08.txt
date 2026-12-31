@@ -8,3 +8,13 @@ Y357-SolarFieldDropout
 Y358-RefineryNeon
 Y359-PipelineValve
 Y360-LngSpheres
+Y361-BackupGenerator
+Y362-DispatchMap
+Y363-ControlTower
+Y364-HoldingPattern
+Y365-BaggageBelt
+Y366-SplitFlapScramble
+Y367-RailPointsSwitch
+Y368-SpokeAirways
+Y369-LevelCrossing
+Y370-StampingPress
