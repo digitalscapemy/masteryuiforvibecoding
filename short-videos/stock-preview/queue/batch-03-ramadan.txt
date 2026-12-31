@@ -38,3 +38,8 @@ M137-CoralIsland
 M138-KeralaMonsoon
 M139-CandyDomes
 M140-BottleBand
+M141-MoonGate
+M142-WokingStitch
+M143-PetalDome
+M144-LanternRoof
+M145-PaintedCards

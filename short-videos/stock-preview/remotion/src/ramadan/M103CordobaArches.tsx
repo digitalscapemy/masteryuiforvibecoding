@@ -65,14 +65,14 @@ export const M103CordobaArches: React.FC = () => {
         {rows.map((z, i) => {
           const s = pj(z), near = Math.min(1, Math.max(0, (z - 0.16) / 0.3)), fog = Math.max(0, Math.min(1, (z - 1.2) / (ROWS - 1.6)));
           return (
-            <g key={i} opacity={near * Math.min(1, (ROWS + 0.12 - z) / 0.9) < 0.999 ? near * Math.min(1, (ROWS + 0.12 - z) / 0.9) : undefined}>
+            <g key={i} opacity={ROWS + 0.12 - z < 0.9 ? (ROWS + 0.12 - z) / 0.9 : undefined}>
               <g transform={`translate(${VX} ${VY}) scale(${pj(z + 0.13)})`}><Row dark={0.62} s={pj(z + 0.13)} back /></g>
               <g transform={`translate(${VX} ${VY}) scale(${s})`}>
                 {SETS[Math.min(N, Math.max(1, Math.ceil(960 / (s * SP))))].xs.map((x) => <ellipse key={x} cx={x + 40} cy={232} rx={92} ry={11} fill="#1a0a0a" opacity={0.42} />)}
                 <Row dark={Math.max(0, 0.3 - fog)} s={s} />
                 {[-2, -1, 0, 1, 2].map((q) => <g key={q} transform={`translate(${q * SP} -170)`}><path d="M0 -150V0" stroke="#3a2210" strokeWidth={3} /><circle r={78} fill="url(#lp)" opacity={0.75} /><path d="M-16 -8H16L11 18H-11Z" fill="#ffe7ac" stroke="#7a4d1c" strokeWidth={3} /></g>)}
               </g>
-              <rect width={W} height={H} fill="#f1b979" opacity={0.07 + fog * 0.1} />
+              <rect width={W} height={H} fill="#f1b979" opacity={(0.07 + fog * 0.1) * near} />
             </g>
           );
         })}
