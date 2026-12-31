@@ -38,3 +38,8 @@ F237-Lumbung
 F238-MudGranary
 F239-DelftWindmill
 F240-OxThreshFloor
+F241-GrainAuger
+F242-BeanMandala
+F243-WheatNeon
+F244-CornHusk
+F245-PixelElevator
