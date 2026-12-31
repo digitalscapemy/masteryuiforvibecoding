@@ -37,3 +37,14 @@ K136-NurStairs
 K137-ThawrNest
 K138-HaramMarkers
 K139-ZubaydahCistern
+K140-PilgrimSteamer
+K141-DoveGrain
+K142-MarbleScrubber
+K143-GoldScissors
+K144-HajjRouteMap
+K145-SmartWristband
+K146-DroneKaaba
+K147-SevenOrbits
+K148-NubianMural
+K149-HotelWindow
+K150-GreenBeacon
