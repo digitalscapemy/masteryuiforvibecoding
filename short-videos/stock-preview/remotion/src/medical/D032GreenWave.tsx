@@ -20,7 +20,7 @@ const P = (pts: [number, number][]) => 'M' + pts.map((p) => `${p[0].toFixed(1)} 
 export const D032GreenWave: React.FC = () => {
   const t = useT(), vx = 1180, vy = 470;
   const pr = (x: number, y: number, z: number): [number, number, number] => { const k = 1 / z; return [vx + x * k, vy + y * k, k]; };
-  const ph = mod(t * 2);
+  const ph = mod(t * 2 + 0.42);
   return (
     <Sv bg="#141a3c">
       <defs><G id="sky" v s="0 #141a4a, .5 #59427e, .8 #e07f74, 1 #ffbd7a" /><G id="rd" v s="0 #5a4f78, .3 #262b4c, 1 #0b1026" /><R id="g" s="0 #e6fff0, .16 #7dffb4 .9, .45 #2fe08a .3, 1 #2fe08a 0" /><R id="r" s="0 #ffe3dc, .16 #ff8a78 .9, .45 #ff4a40 .3, 1 #ff4a40 0" /><R id="o" s="0 #ffe2ac .75, .7 #ffbe70 .45, .92 #ffbe70 .55, 1 #ffbe70 0" /><R id="p" s="0 #ff9ab0 .7, .7 #ff7a98 .4, .92 #ff7a98 .5, 1 #ff7a98 0" /><R id="bl" s="0 #8fd0ff .8, 1 #58b4ff 0" /></defs>

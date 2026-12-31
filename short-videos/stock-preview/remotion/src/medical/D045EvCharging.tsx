@@ -19,7 +19,7 @@ const P = (pts: [number, number][]) => 'M' + pts.map((p) => `${p[0].toFixed(1)} 
 
 /** Ambulans elektrik mengecas: tenaga mengalir melalui kabel, bar bateri penuh kemudian mula semula. */
 export const D045EvCharging: React.FC = () => {
-  const t = useT(), CB = 'M560 470C470 480 440 700 520 760C600 820 700 800 740 690', p = mod(t * 2), fade = 1 - seg(p, 0.9, 1);
+  const t = useT(), CB = 'M560 470C470 480 440 700 520 760C600 820 700 800 740 690', p = mod(t * 2 + 0.6), fade = 1 - seg(p, 0.9, 1);
   const hexa = (x: number, y: number, r: number) => P(N(6).map((i) => [x + r * Math.cos((i / 6) * TAU), y + r * Math.sin((i / 6) * TAU)]));
   return (
     <Sv bg="#eef6ee">

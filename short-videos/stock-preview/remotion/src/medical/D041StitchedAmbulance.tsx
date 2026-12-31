@@ -25,14 +25,14 @@ const PTS: [string, string, string, [number, number][], number, number][] = [
   ['#2b9a72', '#1b6a4d', 'f', [[690, 430], [730, 430], [730, 482], [782, 482], [782, 522], [730, 522], [730, 574], [690, 574], [690, 522], [638, 522], [638, 482], [690, 482]], 0.78, 6.5],
   ['#f4b63c', '#b67f1e', 'g', [[1150, 566], [1192, 592], [1192, 622], [1150, 622]], 0.2, 6]];
 const FL = PTS.map(([c, d, k, p, a, g], i) => ({c, d, k, s: dS(fillS(i + 3, p, a, g))})), WH = dS(fillS(20, circ(0, 0, 74), 0.4, 6.5)), WI = dS(fillS(21, circ(0, 0, 34), 1.6, 6)), BLU = dS(fillS(22, [[780, 350], [880, 350], [890, 390], [770, 390]], 0.1, 6)), CL = dS(fillS(30, [[-120, 20], [-100, -14], [-60, -20], [-30, -60], [30, -60], [60, -26], [104, -20], [124, 20]], 0.05, 7));
-const ROAD = N(48).map((i) => [120 + i * 32, 838 + 12 * Math.sin(i / 5)] as [number, number]);
+const ROAD = N(48).map((i) => [190 + i * 25, 838 + 12 * Math.sin(i / 5)] as [number, number]);
 export const D041StitchedAmbulance: React.FC = () => {
-  const t = useT(), Th: React.FC<{d: string; c: string; k: string; w?: number}> = ({d, c, k, w = 7.4}) => <g fill="none" strokeLinecap="round"><path d={d} stroke={k} strokeWidth={w} transform="translate(1.2 2.2)" /><path d={d} stroke={c} strokeWidth={w * 0.78} /><path d={d} stroke="#fff" strokeOpacity={0.22} strokeWidth={w * 0.2} transform="translate(-.6 -1.4)" /></g>;
+  const t = useT(), Th: React.FC<{d: string; c: string; k: string; w?: number}> = ({d, c, k, w = 7.4}) => <g fill="none" strokeLinecap="round"><path d={d} stroke={k} strokeWidth={w} transform="translate(1.2 2.2)" /><path d={d} stroke={c} strokeWidth={w * 0.78} /></g>;
   const p = win(t, 0.02, 0.48, 0.52, 0.98) * 47, i0 = Math.floor(p), f = p - i0, A = ROAD[Math.min(47, i0)], B = ROAD[Math.min(47, i0 + 1)], nx = A[0] + (B[0] - A[0]) * f, ny = A[1] + (B[1] - A[1]) * f, lift = 26 * Math.abs(Math.sin(Math.PI * p));
   return (
     <Sv bg="#e9dfc8">
-      <defs><pattern id="ln" width={12} height={12} patternUnits="userSpaceOnUse"><rect width={12} height={12} fill="#e8ddc4" /><path d="M0 3H12M0 9H12" stroke="#cdbf9f" strokeWidth={2.2} opacity={0.6} /><path d="M3 0V12M9 0V12" stroke="#f6efdd" strokeWidth={2.4} opacity={0.7} /></pattern><R id="lt" cx={0.35} cy={0.25} r={0.95} s="0 #fffaf0 .4, .5 #fffaf0 0, 1 #6b5632 .4" /><G id="ho" d="0 0 1 1" s="0 #e0b27a, .5 #b98148, 1 #8a5a2c" /></defs>
-      <rect width={W} height={H} fill="url(#ln)" /><rect width={W} height={H} fill="url(#lt)" />
+      <defs><R id="lt" cx={0.35} cy={0.25} r={0.95} s="0 #fffaf0 .4, .5 #fffaf0 0, 1 #6b5632 .4" /><G id="ho" d="0 0 1 1" s="0 #e0b27a, .5 #b98148, 1 #8a5a2c" /></defs>
+      <rect width={W} height={H} fill="#e8ddc4" /><path d={N(90).map((i) => `M0 ${i * 12 + 3}H1920`).join('')} stroke="#cdbf9f" strokeWidth={2.2} opacity={0.5} /><path d={N(160).map((i) => `M${i * 12 + 3} 0V1080`).join('')} stroke="#f6efdd" strokeWidth={2.4} opacity={0.6} /><rect width={W} height={H} fill="url(#lt)" />
       <circle cx={800} cy={560} r={720} fill="none" stroke="#5a3c1c" strokeOpacity={0.3} strokeWidth={52} transform="translate(12 18)" /><circle cx={800} cy={560} r={720} fill="none" stroke="url(#ho)" strokeWidth={48} /><circle cx={800} cy={560} r={702} fill="none" stroke="#f3cf9c" strokeWidth={5} opacity={0.7} />
       {[[330, 250, 0.9, 0], [1130, 200, 1.1, 0.4]].map(([x, y, s, q], i) => <g key={i} transform={`translate(${x + 26 * wave(t, 1, q)} ${y}) scale(${s})`}><Th d={CL} c="#8fc3dc" k="#5b8ba6" /></g>)}
       <Th d={ROAD.filter((_, i) => i % 2 === 0 && i + 1 <= p).map((q) => { const j = ROAD.indexOf(q); return `M${q.join(' ')}L${ROAD[j + 1].join(' ')}`; }).join('')} c="#5b5f6b" k="#33353e" w={12} />{ROAD.map((q, i) => <circle key={i} cx={q[0]} cy={q[1]} r={2.6} fill="#8f8060" opacity={0.7} />)}
