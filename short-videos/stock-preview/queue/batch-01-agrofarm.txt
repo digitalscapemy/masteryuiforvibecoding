@@ -4,3 +4,8 @@ F003-MilkDropCrown
 F004-CowbellMacro
 F005-CheeseCave
 F006-HenNest
+F007-EggConveyor
+F008-DuckCanal
+F009-GoatClimb
+F010-SheepSpiral
+F011-WoolSpinning
