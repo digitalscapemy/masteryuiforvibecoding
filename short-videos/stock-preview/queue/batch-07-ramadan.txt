@@ -43,3 +43,8 @@ M342-MonsoonLeaf
 M343-RiverLights
 M344-VolcanoSea
 M345-Switchback
+M346-BeachTide
+M347-GiraffeAcacia
+M348-MughalElephant
+M349-ArabianHorse
+M350-StarTrailArch
