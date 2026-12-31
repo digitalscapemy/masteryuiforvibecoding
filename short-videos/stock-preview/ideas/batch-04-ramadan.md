@@ -46,7 +46,7 @@
 - M194-PaperQuilling: jalur kertas gulung | bergulung dan terbuka jadi bunga bulan sabit | papan putih | top-down berbayang | paper quilling | pastel segar | kanan
 - M195-CarpetUnroll: permaidani gulung | terhampar dan tergulung semula | kedai permaidani | serong lantai | kolaj tekstil | merah tua, biru, emas | atas
 - M196-BrassCasting: loyang cair | dituang dari mangkuk pijar ke acuan pasir | faundri gelap | sisi | low-key glow | hitam, kuning pijar | kanan
-- M197-Kundekari: sambungan kayu tanpa paku | kepingan berlidah bergerak keluar masuk bintang | meja tukang | top-down | puzzle kayu | maple, walnut | kiri
+- M197-LatticeJoinery: kekisi kayu larik tanpa paku (ganti Kundekari, terlalu dekat dengan M187) | bebola dan batang bertanggam terpisah bergelombang lalu mengunci | meja tukang | hadapan rata | render kayu 3D-look | walnut, maple, sage | kiri
 - M198-PlaneShavings: ketam kayu | meluncur, tatal kayu bergulung panjang | bangku kerja | sisi | garis vintage + isian flat | birch, hijau zaitun | atas
 - M199-SewingMachine: mesin jahit kuno | roda berpusing, jarum naik turun, kain baju raya bergerak | meja tingkap | sisi | ilustrasi flat retro | hitam, emas, hijau pudina | kiri
 - M200-TailorScissors: gunting dan kain satin | mata gunting membuka menutup, kain terbelah | meja tukang jahit | top-down serong | satin gradient | merah jambu tua, perak | kanan
