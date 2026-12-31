@@ -9,7 +9,7 @@
 - Y208-SaltShaker: bekas garam terbalik menabur butir data jadi timbunan | bekas bergoncang, butir jatuh | meja | tiga suku | low-poly | teal, putih, jingga | kiri atas
 - Y209-TornFolder: folder manila koyak, serpihan piksel terkeluar | koyakan membuka, konfeti | meja kerja | top-down | kolaj | manila, hitam, merah | kiri
 - Y210-TapeLibrary: lengan robot perpustakaan pita sandaran mengambil kartrij | lengan bergerak grid, kartrij keluar masuk | rak | hadapan | keratan rentas | kelabu biru, oren | kiri
-- Y211-AtomizerMist: botol penyembur wangian menyembur kabus data | pam ditekan, kabus merebak | meja solek gelap | sisi | kaca realistik | ambar, merah jambu | kanan
+- Y211-SiphonJars: tiub sifon menyedut data dari balang penuh ke balang gelap | cecair mengalir, paras berubah, buih | bangku makmal gelap | hadapan | kaca realistik | ambar, merah jambu | atas
 - Y212-ScrollFall: skrol kertas panjang terburai turun gunung seperti air terjun | kertas mengalir, kabus | gunung | jauh | ink wash | hitam, krim, merah bata | kanan
 - Y213-BackDoorCart: pintu belakang bangunan terbuka, troli kotak fail menyelinap keluar | pintu ayun, troli bergolek | lorong malam | sisi | vektor rata | biru malam, kuning | kiri
 - Y214-DataSilos: silo data bocor mengalir butir bercahaya, tali sawat | butir tertimbun, sawat jalan | dataran | sisi rendah | poster retro | oren, krim, hijau zaitun | atas
@@ -17,14 +17,14 @@
 - Y216-CopyPress: mesin penekan salinan antik mengeluarkan salinan berganda | skru putar, plat turun, helaian bertambah | bengkel | hadapan | ukiran etsa | sepia | kanan
 - Y217-SodaErupt: tin soda digoncang memancut piksel data | letusan, titik halftone | kosong | rendah | pop art | kuning, merah, sian | kiri
 - Y218-BalloonBoxes: kotak fail diikat belon terlepas ke langit | belon naik, tali beralun | padang | jauh | krayon | biru langit, pastel | kiri
-- Y219-TerrariumBackup: terarium kaca memelihara awan dan pelayan mini | hujan halus, daun bergerak | ambang tingkap | hadapan | kaca realistik | hijau, krim | kanan
+- Y219-ThreeCopies: tiga kiub kaca menyimpan salinan sama (sandaran 3-2-1) | cahaya salinan berpindah, teras berputar | meja batu | hadapan | kaca realistik | hijau, krim | atas
 - Y220-FolderDissolve: folder terurai jadi zarah dan terbentuk semula | zarah hanyut dan kembali | ruang gelap | hadapan | canvas zarah | sian, oren | kiri
 - Y221-BackupBunker: bunker sandaran bawah bukit, lif menurunkan kiub data | lif, lampu, kiub tersusun | bukit | isometrik keratan | isometrik | hijau, jingga, kelabu | kanan
-- Y222-FireflyLantern: tanglung terbuka, kelip-kelip data terlepas | kelip-kelip keluar berlegar | hutan malam | rendah | lukisan bercahaya | hijau gelap, kuning | kanan
-- Y223-PocketHole: poket denim berlubang, cip data tercicir | cip jatuh, benang beralun | kain denim | dekat | tekstil | denim, tembaga | kiri
+- Y222-PerforatedLamp: lampu meja bertudung berlubang membocorkan cahaya data ke dinding | tudung berputar, bintik cahaya bergerak | bilik gelap | hadapan | lukisan bercahaya | hijau gelap, kuning | kanan
+- Y223-BrokenNecklace: rantai manik data putus, manik berselerak atas baldu | manik tergelincir satu demi satu, kilauan | kain baldu | top-down | tekstil | baldu ungu, mutiara, sian | kiri
 - Y224-TankerSlick: kapal tangki bocor tompok data di laut | tompok merebak, buih kapal | laut | udara tegak | top-down | biru laut, pelangi gelap | kanan
 - Y225-CassetteUnspool: kaset pita terburai jadi gelombang | gegelung putar, pita beralun | kosong | hadapan | poster retro | ungu, jingga 80an | bawah
-- Y226-MeltingCone: awan storan sebagai aiskrim kon yang cair | leleh dan titis, lopak | kosong cerah | hadapan | vektor berkilat | merah jambu, vanila, toska | kanan
+- Y226-BufferOverflow: gelas penuh kiub data melimpah ke meja | kiub jatuh, limpah, lantun | meja cerah | hadapan | vektor berkilat | merah jambu, vanila, toska | kanan
 - Y227-NasExploded: peti sandaran rumah terlerai: sarung, cakera, papan, kipas | lapisan terpisah dan cantum | ruang cerah | aksonometri | exploded view | putih, biru, oren | kanan
 - Y228-TwinIslands: dua pulau terapung menyalin hablur data melalui jambatan cahaya | hablur berpindah | langit | jauh | low-poly | pic, ungu, hijau | bawah
 - Y229-MosaicCloud: mozek awan, jubin gugur dan diganti | jubin jatuh berombak | dinding | hadapan | mozek | biru, putih, emas | kanan
@@ -37,14 +37,14 @@
 - Y236-DriveCrusher: penekan hidraulik memecahkan cakera keras atas sawat | omboh turun, serpihan | kilang | sisi | industri separa realistik | kuning amaran, kelabu | kanan
 - Y237-Rolodex: kad rekod berputar pada gelendong, kad tercabut terbang | putaran kad | meja | sisi | mid-century rata | teal, oren, krim | kanan
 - Y238-DataLake: tasik data kontur topografi disalur keluar oleh parit | paras surut, aliran | peta | top-down | kontur topografi | hijau pudina, biru | kiri
-- Y239-SprinklerRecords: pemercik taman berputar menyembur cebisan rekod | lengan putar, jejak lingkaran | rumput | top-down | gouache rata | hijau, kuning | kanan bawah
+- Y239-StreamPapers: helaian rekod hanyut di anak sungai | helaian mengalir mengelilingi batu | sungai | top-down | gouache rata | hijau, biru | kanan
 - Y240-CrystalMemory: keping kaca memori ditulis laser | laser mengimbas, voxel menyala | makmal gelap | makro condong | kaca realistik | hitam, ungu, hijau laser | kiri
 - Y241-MothFiles: rama-rama memakan lubang pada dokumen | sayap mengepak, lubang membesar | meja lampu | hadapan | ukiran etsa | krim, coklat, biru | kanan
 - Y242-WaterCooler: penyejuk air pejabat berisi bit bocor | buih naik, lopak | sudut pejabat | hadapan | claymation | biru, pic | kiri
 - Y243-TruckSpill: lori menjatuhkan kotak fail di jalan | roda putar, kotak melantun, latar bergerak | lebuh raya senja | sisi | vektor rata | jingga, ungu | atas
 - Y244-PaperLeafTree: pokok berdaun dokumen gugur | daun luruh, dahan beralun | bukit | hadapan | cat air | merah luruh, krim | kiri
 - Y245-ChalkErase: rajah rangkaian kapur dipadam pemadam lalu dilukis semula | pemadam lalu, garis tumbuh | papan hijau | hadapan | kapur | hijau papan, putih, kuning | kanan
-- Y246-IglooArchive: iglu storan sejuk menyimpan fail bercahaya | aurora, cahaya pintu, salji | kutub malam | hadapan | soft 3D | biru ais, ungu | kiri
+- Y246-TimeCapsule: kapsul masa sandaran terbuka, kiub bercahaya tersusun masuk | penutup buka tutup, kiub turun | studio lembut | hadapan | soft 3D | ungu muda, pic | kiri
 - Y247-PneumaticTubes: tiub pneumatik menghantar kapsul fail, satu tiub pecah | kapsul bergerak | dinding | hadapan | line art | krim, biru, merah | bawah
 - Y248-HalftoneCloud: awan titik halftone menitis | saiz titik beralun | kosong | hadapan | halftone | hitam, kuning | kanan
 - Y249-TankPatch: tangki data retak ditampal pita, kebocoran berhenti | pita terbentang, semburan surut | bilik | hadapan | gouache rata | toska, merah, krim | kiri
