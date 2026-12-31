@@ -35,3 +35,8 @@ Y184-StormPole
 Y185-UpsNight
 Y186-StratoBalloon
 Y187-LaserRooftops
+Y188-BeadBuffer
+Y189-RackSkyline
+Y190-TrafficChord
+Y191-StrowgerSwitch
+Y192-MegaphoneAmp
