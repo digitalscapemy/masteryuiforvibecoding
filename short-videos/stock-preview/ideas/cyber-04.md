@@ -25,7 +25,7 @@
 - Y173-ImmersionTank: pelayan direndam cecair penyejuk | buih naik, arus panas | tangki kaca | hadapan | realistik kaca SVG | hijau muda, biru | kanan
 - Y174-FanWall: dinding kipas penyejuk, satu rosak | kipas berputar, satu tersekat merah | bumbung | hadapan grid | geometri corak | kelabu biru, merah | tengah lembut
 - Y175-SunkenServers: bilik pelayan tenggelam seperti Atlantis | cahaya air, ikan melintas antara rak | bawah air | tiga suku | cat air | teal, hijau | kanan atas
-- Y176-BeaverBlock: memerang membina empangan daripada kabel | gigi mengunyah, sungai paket tersekat | sungai | sisi | ilustrasi storybook | coklat, biru | kiri
+- Y176-HedgehogPorts: landak dengan duri kabel rangkaian | duri mengembang dan mengecut, lampu palam merambat, daun gugur | lantai hutan luruh malam | sisi | ilustrasi storybook | nila, karat, emas | kiri
 - Y177-UnpluggedPop: palam dan soket tercabut dengan letusan | palam ditarik jauh dan kembali, bintang meletup | latar titik | hadapan | pop art halftone | kuning, magenta, hitam | bawah
 - Y178-TapInTheLine: paip data antara dua komputer dengan pili pencuri | paket mengalir, sebahagian menitis dari pili | pelan | hadapan | blueprint | biru, putih, merah | atas
 - Y179-ToyRing: kereta api mainan bawa paket mengelilingi pelayan | kereta api berpusing, lampu isyarat | permaidani | isometrik | isometrik | merah, biru, kuning | sudut
