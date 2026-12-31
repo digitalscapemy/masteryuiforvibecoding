@@ -33,3 +33,8 @@ M132-MzabCubes
 M133-GhorfaClay
 M134-OualataWall
 M135-HausaRelief
+M136-BoKaapCloud
+M137-CoralIsland
+M138-KeralaMonsoon
+M139-CandyDomes
+M140-BottleBand
