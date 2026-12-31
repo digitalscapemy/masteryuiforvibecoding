@@ -1,0 +1,54 @@
+# Batch 06 Ramadan: langit dan masa (M251–M300)
+
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- M251-ElephantClock: jam gajah al-Jazari | bola jatuh, naga menjongket, burung berpusing | halaman manuskrip | sisi | miniatur manuskrip | perkamen, biru, emas | kanan
+- M252-WaterClock: jam air baldi jongket | air mengisi, baldi terbalik, bandul naik | bengkel kaca | keratan rentas | kaca lutsinar | teal gelap, tembaga | kiri
+- M253-CandleClock: jam lilin loyang | bola loyang jatuh ke dulang, api menari | meja gelap | paras mata | chiaroscuro | hitam, ambar | kiri
+- M254-MarbleSundial: jam matahari marmar | bayang gnomon menyapu siang ke malam | taman | terus dari atas | relief marmar | krim, hijau | kanan
+- M255-ArmillarySphere: sfera armilari | cincin 3D berpusing | ruang biru | sudut rendah | dawai 3D emas | nila, emas | kiri
+- M256-CelestialGlobe: glob langit loyang | glob berputar atas dudukan | bilik kajian | depan | ilustrasi berlorek | hijau botol, loyang | kiri
+- M257-SextantEngraving: sekstan pelaut | lengan indeks menyapu arka | atas ombak | sisi | ukiran garis (engraving) | gading, dakwat | kanan atas
+- M258-GimbalCompass: kompas kapal gimbal | kotak bergoyang, jarum mencari arah | dek kayu | makro dari atas | makro realistik | jati, loyang | kiri
+- M259-KamalNavigation: papan kamal + dhow | dhow beralun, sudut bintang membuka | laut lepas | sisi jauh | poster mid-century | teal, oren | atas tengah
+- M260-StarTrailsFort: jejak bintang | putaran keliling kutub | kubu gurun | pandang ke atas | pendedahan panjang | ungu, perak | kiri bawah langit
+- M261-MilkyWaySalt: Bima Sakti | jalur bintang mengalir, pantulan | padang garam + khemah | lebar | zarah canvas | biru, magenta | kiri
+- M262-ObservatoryDome: balai cerap | kubah berputar, celah membuka | puncak bukit | isometrik | low-poly | biru malam, pic | kanan
+- M263-MeridianArc: sekstan gergasi Samarkand | tompok cahaya bergerak pada arka batu | parit bawah tanah | keratan rentas | keratan rentas | okre, turquoise | kanan atas
+- M264-EyepieceHilal: hilal dalam kanta | hilal hanyut, reticle berpusing | dalam teleskop | POV | POV optik | hitam, jingga senja | tepi kiri
+- M265-BrassTelescope: teleskop loyang rukyah | bahagian terurai dan bercantum, sinar menembusi kanta | latar kosong | sisi condong | paparan terurai (exploded) | hijau mint, loyang, biru | kiri atas
+- M266-OrreryTable: orrery loyang | lengan planet beredar bertingkat | meja baldu | 3/4 atas | render 3D loyang | burgundi, loyang | atas kiri
+- M267-PaperGears: gear kalendar | gear berkait berpusing | dinding kertas | depan | papercut | koral, krim, teal | tengah kiri
+- M268-LongcaseClock: jam berdiri masjid | bandul berayun, pemberat | sudut bilik berpermaidani | depan | interior rata | zaitun, terakota | kanan
+- M269-SixDials: papan enam jam waktu solat | jarum setiap jam berlainan laju | grid | ortografik | Bauhaus | warna primer lembut | lajur kiri
+- M270-ClockTowerSquare: menara jam Uthmaniyah | jarum, merpati mengelilingi | dataran bandar | pandang rendah | risograph | merah jambu, biru | kiri
+- M271-IncenseClock: jam setanggi labirin | bara menyusur laluan serbuk, asap | dulang loyang | terus dari atas | makro bara | arang, oren | kanan
+- M272-Nilometer: perigi Nilometer | air naik turun pada tiang ukur | Kaherah | menjunam ke bawah | perspektif satu titik | batu pasir, hijau air | tepi atas
+- M273-PaperVolvelle: volvelle kalendar bulan | cakera kertas berputar bertentangan | meja manuskrip | dari atas serong | kolaj kertas | krim, lapis, vermilion | kiri
+- M274-PageFlipCalendar: kalendar meja | halaman terbalik bergilir | meja studio | 3/4 | CSS 3D | pic, ungu | kiri
+- M275-ThirtyDoors: kabinet 30 pintu | pintu kecil membuka bergilir, lampu | rak kayu | depan | kayu mainan | pain, hijau mint | kiri
+- M276-FlipDotMoon: papan flip-dot | titik terbalik jadi sabit, bintang, tanglung | stesen | depan makro | flip-dot | hitam, kuning | sekeliling
+- M277-SmartwatchStand: jam pintar | gelang kemajuan puasa penuh, ikon matahari ke bulan | meja sisi | produk 3/4 | render produk UI | grafit, aqua | kanan
+- M278-CometWoodcut: komet | ekor mengalir | atas bumbung Samarkand | lebar | cukil kayu | hitam, merah, krim | kanan
+- M279-SiderealMosaic: kompas bintang 32 mata | cincin tesera berpusing dan berkilau | lantai | dari atas | mozek | lapis, turquoise, emas | kanan
+- M280-EmbroideredConstellation: buruj dijahit | jarum menarik benang antara bintang | gelang sulam | dari atas | sulaman | linen navy, benang emas | kiri
+- M281-PlanisphereCyanotype: planisfera | carta berputar bawah topeng ufuk | kertas | rata | cyanotype | biru Prussia, putih | kanan
+- M282-LunarHalo: halo bulan | gelang ais berdenyut, awan lalu | paya bakau | lebar | cat air | kelabu mutiara, lavender | bawah
+- M283-EclipseArc: gerhana bulan | jujukan bulan melalui bayang bumi | langit | arka lebar | foto berjujukan | hitam, tembaga | bawah
+- M284-FlowerClock: jam bunga dua belas kuntum | kuntum mekar bergilir bila lebah tiba | plat botani | ortografik | ilustrasi botani | krim, warna taman | tengah (ganti TinyPlanetDay, sama dengan F422)
+- M285-CameraObscura: kamera obscura Ibn al-Haytham | imej terbalik awan dan palma bergerak | bilik gelap | keratan sisi | diagram bercahaya | umber, langit | bawah
+- M286-WaterSphereSpectrum: sfera air al-Farisi | sinar membias jadi pelangi | makmal gelap | sisi | optik realistik | hitam, spektrum | kanan atas
+- M287-TidePredictor: mesin peramal pasang surut | engkol, takal dan dawai menggerakkan pen, kertas bergerak | meja makmal | depan | rajah mekanikal berwarna | biru kabus, loyang, mahogani | kiri atas (ganti LighthouseHarbour, sama dengan M309)
+- M288-PortolanChart: peta portolan | kapal menyusur laluan garis putus | peta | dari atas | peta antik | kulit, merah karat | kanan bawah
+- M289-QuadrantPlumb: kuadran kayu | ladung berayun merentas arka | dinding | depan | marquetry kayu | walnut, gading | kiri
+- M290-RingDialBlueprint: jam cincin universal | cincin gimbal berputar, garis ukur | kertas pelan | ortografik | blueprint | biru, putih | kanan
+- M291-AlarmClockSuhoor: jam loceng sahur | loceng digegar, melompat | meja sisi katil | depan rendah | claymation | mustard, biru | kiri
+- M292-DawnThreads: benang putih dan hitam fajar | dua benang berpilin | tekstil | makro | gentian makro | hitam ke pic | atas
+- M293-PlanetMarbles: guli planet | guli mengelilingi alur | dulang kayu | dari atas | guli kaca | baldu ungu, kaca | kanan
+- M294-FoucaultPendulum: bandul Foucault | bandul berayun sambil satahnya berputar | dewan lantai bintang | 3/4 tinggi | perspektif geometri | marmar, hijau | atas
+- M295-HexMirror: cermin teleskop heksagon | segmen membuka dan menjongket | angkasa | depan | sci-fi metalik | emas, hitam | kiri
+- M296-CastleClockPixel: jam istana al-Jazari | pintu membuka satu-satu, bola jatuh | fasad istana | depan | pixel art | 16 warna | langit
+- M297-PocketWatch: jam saku | berayun pada rantai, roda imbang berdenyut | gelap berbokeh | makro | logam makro | perak, wain | kiri
+- M298-AbacusDays: abakus 30 manik | manik menggelongsor satu demi satu | meja | isometrik | mainan isometrik | kayu cerah, warna gula | kiri atas
+- M299-TusiCouple: pasangan Tusi | bulatan bergolek dalam bulatan, titik lurus | papan hitam | rata | kapur | hijau papan, kapur | kiri
+- M300-BeaconChain: rantaian api isyarat hilal | api menyala bukit ke bukit | banjaran | lebar | sapuan dakwat | kelabu biru, api | atas

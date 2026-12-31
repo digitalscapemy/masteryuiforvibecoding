@@ -1,0 +1,51 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+
+/** Unta tin litograf berkunci berjalan di atas meja makan: kunci berpusing, kaki melangkah, hidangan melintas. */
+const CX = 980, GY = 850, P = 1800;
+const st = (R: number, q: number, n: number) => 'M' + Array.from({length: n * 2}, (_, i) => { const a = (i / (n * 2)) * TAU - Math.PI / 2, k = i % 2 ? R * q : R; return `${(Math.cos(a) * k).toFixed(1)} ${(Math.sin(a) * k).toFixed(1)}`; }).join('L') + 'Z';
+const BODY = 'M-250 -210C-262 -300 -214 -344 -160 -350C-128 -440 -86 -486 -40 -486C6 -486 44 -436 70 -360C120 -350 168 -352 196 -376C222 -402 214 -470 214 -528C216 -588 252 -622 304 -616C352 -616 398 -590 402 -560C402 -532 366 -522 312 -524C300 -470 316 -380 268 -296C230 -228 150 -196 60 -196H-160C-204 -196 -240 -190 -250 -210Z';
+
+export const M491WindUpCamel: React.FC = () => {
+  const t = useT(), S = 10, sc = t * P, bob = 5 * Math.abs(wave(t, S)) , rock = 1.7 * wave(t, S, 0.12), key = 360 * 4 * t;
+  const leg = (x: number, ph: number, back: boolean) => { const a = 19 * wave(t, S, ph), li = Math.max(0, Math.cos(TAU * (S * t + ph))) * 15; return <g transform={`translate(${x} ${-216 - (back ? 4 : 0)}) rotate(${a})`}><path d={`M-34 -10H34L26 ${108}L${22} ${196 - li}H-20L-26 ${108}Z`} fill={back ? '#1c4a78' : 'url(#bl)'} stroke="#0d2947" strokeWidth={4} strokeLinejoin="round" />{!back && <><path d="M-22 14H22M-20 40H20" stroke="#f3c04a" strokeWidth={6} /><path d={st(13, 0.45, 5)} transform="translate(0 76)" fill="#fff1cf" /></>}<path d={`M-30 ${190 - li}H36Q44 ${206 - li} 40 ${216 - li}H-30Z`} fill={back ? '#8f2a26' : '#d8453a'} stroke="#5d1512" strokeWidth={4} strokeLinejoin="round" /></g>; };
+  const wrap = (x: number) => ((((x - sc) % P) + P + 300) % P) - 300;
+  const cup = (x: number, k: string) => <g key={k} transform={`translate(${x} 806)`}><ellipse cx={8} cy={8} rx={92} ry={12} fill="#6d3b1c" opacity={0.25} /><ellipse cy={2} rx={82} ry={12} fill="#fff6e4" /><ellipse cy={0} rx={60} ry={7} fill="#e4c99e" /><path d="M-38 -98C-20 -66 -30 -40 -38 -20Q-30 2 0 2Q30 2 38 -20C30 -40 20 -66 38 -98Z" fill="#fff" opacity={0.4} /><path d="M-30 -80C-20 -60 -26 -40 -34 -20Q-26 -2 0 -2Q26 -2 34 -20C26 -40 20 -60 30 -80Z" fill="#c4511c" /><ellipse cy={-80} rx={30} ry={6} fill="#ef8a3e" /><path d="M-38 -98C-20 -66 -30 -40 -38 -20Q-30 2 0 2Q30 2 38 -20C30 -40 20 -66 38 -98" fill="none" stroke="#fff" strokeWidth={3.5} opacity={0.9} /><path d="M-38 -98H38" stroke="#f3c04a" strokeWidth={5} />{[0, 0.5].map((p) => { const u = (t * 4 + p) % 1; return <path key={p} d={`M${-8 + p * 30} ${-110 - u * 40}q-14 -22 0 -44t0 -44`} stroke="#fff" strokeWidth={7} fill="none" strokeLinecap="round" opacity={0.55 * Math.sin(Math.PI * u)} />; })}</g>;
+  const dates = (x: number, k: string) => <g key={k} transform={`translate(${x} 806)`}><ellipse cx={8} cy={8} rx={150} ry={14} fill="#6d3b1c" opacity={0.25} />{[[-70, -46], [-22, -52], [28, -50], [72, -44], [-46, -76], [2, -84], [48, -76], [-20, -106], [24, -106]].map(([a, b], i) => <g key={i} transform={`translate(${a} ${b}) rotate(${(i * 47) % 60 - 30})`}><ellipse rx={36} ry={18} fill={i % 2 ? '#6d2f16' : '#8a3f1e'} /><path d="M-22 -5Q0 -13 22 -5" stroke="#d98a54" strokeWidth={4} fill="none" strokeLinecap="round" /></g>)}<path d="M-140 -44H140C130 -8 92 4 60 6H-60C-92 4 -130 -8 -140 -44Z" fill="#2f8b84" /><path d="M-140 -44H140L136 -30H-136Z" fill="#f3c04a" />{[-88, -44, 0, 44, 88].map((q) => <path key={q} d={st(11, 0.5, 8)} transform={`translate(${q} -14)`} fill="#fff1cf" />)}</g>;
+  const lamp = (x: number, k: string) => <g key={k} transform={`translate(${x} 806)`}><ellipse cx={8} cy={8} rx={86} ry={12} fill="#6d3b1c" opacity={0.25} /><circle cy={-120} r={170} fill="url(#gl)" opacity={0.75 + 0.1 * wave(t, 6)} /><path d="M-60 4H60L50 -18H-50ZM-46 -18V-186H46V-18Z" fill="#8a5a1c" /><path d="M-38 -26V-178H-6V-26ZM6 -26V-178H38V-26Z" fill="#ffd98a" /><path d="M-60 -186H60L22 -238H-22Z" fill="#c98a2a" /><circle cy={-256} r={16} fill="none" stroke="#c98a2a" strokeWidth={7} /><path d="M-46 -104H46" stroke="#8a5a1c" strokeWidth={7} /></g>;
+  return (
+    <AbsoluteFill style={{background: '#f3dfbd'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#f9ecd0" /><stop offset="1" stopColor="#eac999" /></linearGradient>
+          <linearGradient id="bl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#1f5c98" /><stop offset=".3" stopColor="#6fb4e6" /><stop offset=".55" stopColor="#2f79b8" /><stop offset="1" stopColor="#173f6b" /></linearGradient>
+          <linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8fcdf3" /><stop offset=".28" stopColor="#3f8fce" /><stop offset=".7" stopColor="#235f9c" /><stop offset="1" stopColor="#123a66" /></linearGradient>
+          <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff2b8" /><stop offset=".45" stopColor="#e9b040" /><stop offset="1" stopColor="#8a5a14" /></linearGradient>
+          <linearGradient id="rd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ff7a66" /><stop offset="1" stopColor="#a82a26" /></linearGradient>
+          <radialGradient id="gl"><stop offset="0" stopColor="#ffdf8a" stopOpacity=".7" /><stop offset="1" stopColor="#ffdf8a" stopOpacity="0" /></radialGradient><clipPath id="bc"><path d={BODY} /></clipPath>
+        </defs>
+        <rect width={W} height={H} fill="url(#bg)" />
+        {/* kertas dinding, bergerak separuh laju */}
+        <g transform={`translate(${-((sc / 3) % 200)} 0)`} opacity={0.35}>{Array.from({length: 11 * 4}, (_, i) => { const x = (i % 11) * 200 + (Math.floor(i / 11) % 2) * 100, y = 90 + Math.floor(i / 11) * 170; return <g key={i} transform={`translate(${x} ${y})`} fill="none" stroke="#c9925a" strokeWidth={4}><path d="M0 -58C26 -34 52 -26 52 6C52 36 26 46 0 62C-26 46 -52 36 -52 6C-52 -26 -26 -34 0 -58Z" /><path d={st(20, 0.45, 8)} fill="#c9925a" stroke="none" /></g>; })}</g>
+        {/* meja */}
+        <rect y={770} width={W} height={310} fill="#fbf3e2" /><g transform={`translate(${-(sc % 120)} 0)`}>{Array.from({length: 20}, (_, i) => <g key={i}>{[0, 1, 2, 3, 4].map((j) => { const y0 = 770 + [0, 42, 98, 168, 250][j], h = [42, 56, 70, 82, 80][j]; return <rect key={j} x={i * 120 + (j % 2) * 60 - 60} y={y0} width={60} height={h} fill="#e2705c" opacity={0.75} />; })}</g>)}</g><rect y={770} width={W} height={8} fill="#c9925a" opacity={0.6} />
+        {[cup(wrap(380), 'a'), dates(wrap(820), 'b'), lamp(wrap(1240), 'c'), cup(wrap(1560), 'd')]}
+        <ellipse cx={CX + 20} cy={GY + 100} rx={330} ry={26} fill="#5b2616" opacity={0.35} />
+        <g transform={`translate(${CX} ${GY + 100 - bob}) rotate(${rock})`}>
+          {leg(-150, 0.5, true)}{leg(150, 0, true)}
+          <path d={`M-246 -262C-296 -250 -300 ${-200 + 8 * wave(t, S)} ${-292 + 10 * wave(t, S)} -150`} stroke="#173f6b" strokeWidth={18} fill="none" strokeLinecap="round" /><path d={st(26, 0.5, 6)} transform={`translate(${-292 + 10 * wave(t, S)} -138)`} fill="#d8453a" />
+          <path d={BODY} fill="url(#bd)" stroke="#0d2947" strokeWidth={6} strokeLinejoin="round" />
+          <g clipPath="url(#bc)"><path d="M-170 -340C-140 -440 -92 -500 -40 -500C14 -500 52 -430 78 -350L96 -250C20 -214 -110 -214 -190 -254Z" fill="url(#rd)" /><path d="M-186 -276C-110 -238 20 -238 92 -272" stroke="#f3c04a" strokeWidth={13} fill="none" /><path d="M-160 -366C-100 -340 20 -340 74 -366" stroke="#f3c04a" strokeWidth={9} fill="none" />{[-130, -84, -38, 8, 54].map((x, i) => <path key={i} d={st(21, 0.5, 8)} transform={`translate(${x} ${-304 - (2 - Math.abs(i - 2)) * -4})`} fill="#fff1cf" />)}<path d={st(34, 0.52, 8)} transform="translate(-42 -414)" fill="#f3c04a" />
+            <path d="M-262 -226C-120 -200 80 -204 250 -300" stroke="#f3c04a" strokeWidth={8} fill="none" opacity={0.9} /><path d="M-230 -320C-180 -352 60 -356 190 -350" stroke="#fff" strokeWidth={13} fill="none" opacity={0.32} strokeLinecap="round" /><path d="M232 -330C250 -400 234 -480 242 -540" stroke="#fff" strokeWidth={13} fill="none" opacity={0.42} strokeLinecap="round" />{[-420, -380, -340, -300].map((y, i) => <circle key={y} cx={270 - i * 4} cy={y} r={7} fill="#fff1cf" />)}</g>
+          <path d="M224 -486L318 -470M302 -520L330 -616M326 -524L398 -548" stroke="#d8453a" strokeWidth={14} fill="none" /><circle cx={334} cy={-576} r={14} fill="#fff" stroke="#0d2947" strokeWidth={4} /><circle cx={338} cy={-575} r={6} fill="#0d2947" /><path d="M256 -610L244 -652L284 -622Z" fill="#2f79b8" stroke="#0d2947" strokeWidth={4} strokeLinejoin="round" /><circle cx={386} cy={-566} r={4} fill="#0d2947" />
+          <path d={`M214 -478Q250 ${-430 + 8 * wave(t, S, 0.3)} 308 -468`} stroke="#8a5a14" strokeWidth={5} fill="none" /><g transform={`translate(${258 + 4 * wave(t, S, 0.3)} ${-446 + 6 * wave(t, S, 0.3)})`}><path d="M-15 12Q-15 -14 0 -16Q15 -14 15 12Z" fill="url(#gd)" stroke="#8a5a14" strokeWidth={3} /><circle cy={15} r={5} fill="#8a5a14" /></g>
+          {[[-226, -240], [-166, -214], [206, -248], [168, -330], [70, -206]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y})`}><circle r={8} fill="#c9d6de" stroke="#0d2947" strokeWidth={3} /><path d="M-4 0H4" stroke="#5f7488" strokeWidth={2.5} /></g>)}
+          {/* kunci berpusing */}
+          <g transform="translate(-60 -256)"><circle r={30} fill="url(#gd)" stroke="#6b4310" strokeWidth={5} /><g transform={`scale(${Math.cos((key * Math.PI) / 180) >= 0 ? Math.max(0.14, Math.cos((key * Math.PI) / 180)) : Math.min(-0.14, Math.cos((key * Math.PI) / 180))} 1) rotate(-18)`}><path d="M-9 0H9V-52H-9Z" fill="url(#gd)" stroke="#6b4310" strokeWidth={4} /><path d="M-8 -50C-74 -36 -86 -128 -26 -122C-8 -120 0 -100 0 -92C0 -100 8 -120 26 -122C86 -128 74 -36 8 -50Z" fill="url(#gd)" stroke="#6b4310" strokeWidth={5} strokeLinejoin="round" /><circle cx={-36} cy={-86} r={14} fill="#235f9c" stroke="#6b4310" strokeWidth={4} /><circle cx={36} cy={-86} r={14} fill="#235f9c" stroke="#6b4310" strokeWidth={4} /></g><circle r={11} fill="#fff2b8" stroke="#6b4310" strokeWidth={3} /></g>
+          {leg(-190, 0, false)}{leg(110, 0.5, false)}
+        </g>
+      </svg>
+    </AbsoluteFill>
+  );
+};

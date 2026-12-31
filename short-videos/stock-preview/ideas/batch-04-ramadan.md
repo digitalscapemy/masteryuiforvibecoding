@@ -1,0 +1,52 @@
+# Batch 04 Ramadan: kraf dan proses membuatnya (M151–M200)
+
+- M151-BatikCanting: canting tembaga | sulur lilin terlukis tanpa henti sambil kain bergerak | kain nila terbentang | makro serong | ilustrasi 2D bertekstur | nila, gading, tembaga | atas kiri
+- M152-BatikCapStamp: blok cap tembaga | turun, tekan, angkat, corak bertambah satu petak | meja cetak | isometrik | isometrik | sogan coklat, krim | atas kiri
+- M153-IndigoVat: kain putih dalam tempayan | dicelup dan diangkat, biru memanjat, titis jatuh | bilik celup tanah liat | keratan rentas | keratan rentas | biru nila, tanah | kiri
+- M154-PotterWheel: tanah liat atas roda | profil berubah mangkuk ke pasu sambil berputar | bengkel tembikar | sisi rapat | claymation-look | terakota, krim | kanan
+- M155-IznikPlate: pinggan Iznik | tulip dan carnation terlukis dari tengah ke tepi | atas marmar | top-down | flat seramik | kobalt, merah, putih | kiri
+- M156-ZelligeChip: tukul runcing dan jubin zellige | tukul menetak, serpihan terbang | blok batu tukang | makro sisi | low-poly | zamrud, pasir | kiri
+- M157-WoodLathe: larik kayu | batang berputar, pahat bergerak, tatal melingkar | bangku larik | sisi mendatar | poster retro | walnut, mustard, teal | atas
+- M158-CarvedPanel: panel ukiran daun berlapis | cahaya senget menyapu, pahat mengukir alur | dinding kayu jati | hadapan makro | ukiran kayu timbul | jati gelap, emas | kanan
+- M159-PearlInlayBox: kotak tatahan cengkerang | kepingan inlay terpisah dan bercantum | ruang studio | isometrik terapung | exploded view | walnut, mutiara | kiri
+- M160-GoldDamascene: cakera keluli hitam | dawai emas masuk ke alur ukiran | latar arang | hadapan makro | garis emas logam | hitam, emas | kanan
+- M161-SilverFiligree: kerongsang filigri perak | dawai perak bergulung membentuk kelopak | baldu ungu gelap | makro top-down | line art | perak, ungu | kiri
+- M162-IronScroll: besi tempa membara | hujung besi melentur jadi gulungan, bara berdenyut | depan relau | sisi | chiaroscuro gradient | hitam, oren bara | kiri
+- M163-PunchedTin: kepingan timah | tukul paku menebuk titik, cahaya menembusi satu demi satu | meja malam | hadapan | cahaya tembus lubang | biru malam, ambar | kanan
+- M164-MosaicGlobe: glob kaca mozek | kepingan kaca berputar pada sfera, kilau bergerak | bengkel lampu | hadapan sfera 3D | mozek 3D | turquoise, delima, ambar | kiri
+- M165-BookSewing: kuras buku | kuras terbuka seperti akordion, jarum dan benang menjahit tulang buku | meja penjilid | isometrik | exploded view | krim, marun | kiri
+- M166-LeatherGilding: kulit buku berlipat | roda emas menggolek bingkai, medalion menyala | meja kulit | serong 3D | CSS 3D transform | hijau tua, emas | kanan
+- M167-EbruMarbling: cat ebru atas air | sikat menarik gelang warna jadi corak bulu | dulang ebru | top-down penuh | canvas 2D cecair | turquoise, karang, krim | tengah tenang
+- M168-PaperMould: acuan kertas buatan tangan | diangkat dari tab, air menitis, serat bergoyang | bengkel kertas | hadapan | cat air | biru pucat, krim | atas
+- M169-LapisMuller: batu pengisar kaca dan lapis lazuli | muller berpusing melukis pusaran pigmen biru | papak marmar | top-down | risograph | ultramarin, putih, emas | kanan
+- M170-GoldLeafFall: kepingan daun emas | melayang jatuh dan melekat pada kubah kecil | studio penyepuh | hadapan | render minimal gradient | emas, hijau gelap | kiri
+- M171-IkatWarp: benang loseng ikat | benang mengalir ke bawah, torak melintas | rangka tenun menegak | hadapan | jalur piksel kabur | fuchsia, kuning, biru | tengah
+- M172-SuzaniNeedle: jarum dan sulaman suzani | jarum naik turun, benang mengisi kelopak delima | kain linen | makro atas | bordir | merah delima, linen | kiri
+- M173-TatreezCross: sulaman silang | petak silang terisi baris demi baris | kain hitam pada gelang sulam | hadapan | cross-stitch / pixel | merah, hitam, putih | kanan
+- M174-BeadedSlipper: selipar manik | manik mengalir pada benang dan memenuhi muka kasut | bantal satin | sisi 3/4 | gaya manik titik | pastel, merah jambu | kiri
+- M175-SarongPlaid: tenunan kain sarung pelekat | benang pakan melintas atas bawah loseng | makro benang | serong isometrik | rekaan benang makro | hijau, kelabu, ungu | atas
+- M176-PandanMat: bilah mengkuang | bilah menyusup masuk satu demi satu | lantai serambi | top-down diagonal | papercut | hijau pandan, merah, kuning | bawah kiri
+- M177-CoilBasket: bakul lingkaran | lingkaran rotan mengembang tanpa henti (zoom sendiri) | lantai gelap | top-down tengah | anyaman spiral | jerami, indigo | bucu
+- M178-FoodCover: tudung saji kon | berputar perlahan, corak kincir | meja kayu | serong atas | geometri flat | merah, hijau, kuning | kiri
+- M179-SilkTassels: jumbai sutera | berpusing dan berayun, benang mengembang | rel loyang | hadapan | ilustrasi vektor mewah | zamrud, emas, delima | bawah
+- M180-SilkReeling: kepompong sutera | terapung berpusing, benang ditarik ke gelendong besar | besen tembaga | sisi | ukiran lama (engraving) | sepia, krim | kiri
+- M181-TanneryVats: tangki penyamakan Fez | cecair berwarna beriak, kulit tercelup | bumbung kota lama | isometrik penuh | isometrik | oker, merah, putih, nila | atas kiri
+- M182-DyedSkeins: gelung benang bulu | bergantung dan berayun, titis pewarna ke baldi | lorong dinding merah jambu | hadapan | gouache flat | kunyit, madder, indigo | bawah
+- M183-LeatherPouf: pouf kulit Maghribi | baji kulit membuka dan bercantum, jahitan berjalan | lantai jubin | top-down radial | exploded view radial | tan, krim | kiri
+- M184-LeatherBraid: tali kulit dianyam | tiga jalur bersilang tanpa henti | latar perca | menegak | render tali 3D | koko, tan, merah bata | kanan
+- M185-GlazePour: mangkuk seramik | glaze turquoise dituang, mengalir dan menitis di tepi | rak tuangan | sisi rapat | render glossy 3D-look | turquoise, putih | kiri
+- M186-GlassBeadTorch: manik kaca atas obor | rod kaca cair, manik berpusing pada jarum besi | meja obor | sisi makro | neon-glow | biru api, oren | atas
+- M187-LightTableGlass: kepingan kaca warna | bergerak masuk dan bercantum jadi bunga pada meja cahaya | meja lampu | top-down | stained glass | delima, kobalt, hijau | kiri
+- M188-LanternBlueprint: pelan lampu fanous | bahagian terpisah dan tercantum, garis ukuran bergerak | kertas pelan | hadapan teknikal | blueprint | biru pelan, putih | kiri
+- M189-OudWorkshop: oud (gambus) | tali bergetar, habuk kayu melayang | bangku pembuat alat muzik | sisi serong | cat minyak hangat | madu, coklat | kiri
+- M190-AjrakhBlocks: set blok kayu ukir | blok berputar 90 darjah bergilir | kain merah nila | top-down knolling | linocut | merah bata, indigo, krim | tengah bawah
+- M191-CandleDipping: rak lilin lebah | turun ke tab lilin cair dan naik semakin tebal | bengkel lilin | sisi simetri | pastel minimal | madu, pic | atas
+- M192-WauAssembly: wau bulan | lapisan kertas potong bercantum pada rangka buluh | langit senja studio | hadapan 3D | papercut | merah, emas, hitam | kiri
+- M193-AccordionLantern: tanglung kertas lipat | mengembang dan mengecut seperti akordion | beranda malam | hadapan | origami lipatan | jingga, merah jambu, tosca | bawah
+- M194-PaperQuilling: jalur kertas gulung | bergulung dan terbuka jadi bunga bulan sabit | papan putih | top-down berbayang | paper quilling | pastel segar | kanan
+- M195-CarpetUnroll: permaidani gulung | terhampar dan tergulung semula | kedai permaidani | serong lantai | kolaj tekstil | merah tua, biru, emas | atas
+- M196-BrassCasting: loyang cair | dituang dari mangkuk pijar ke acuan pasir | faundri gelap | sisi | low-key glow | hitam, kuning pijar | kanan
+- M197-LatticeJoinery: kekisi kayu larik tanpa paku (ganti Kundekari, terlalu dekat dengan M187) | bebola dan batang bertanggam terpisah bergelombang lalu mengunci | meja tukang | hadapan rata | render kayu 3D-look | walnut, maple, sage | kiri
+- M198-BobbinLace: renda gelendong (ganti PlaneShavings, bertembung dengan F299) | 16 gelendong kayu bersilang berpasangan, jalur renda bergerak naik | bantal renda baldu nila | top-down | line art renda atas baldu | nila, putih gading, kayu | kiri
+- M199-SewingMachine: mesin jahit kuno | roda berpusing, jarum naik turun, kain baju raya bergerak | meja tingkap | sisi | ilustrasi flat retro | hitam, emas, hijau pudina | kiri
+- M200-TailorScissors: gunting dan kain satin | mata gunting membuka menutup, kain terbelah | meja tukang jahit | top-down serong | satin gradient | merah jambu tua, perak | kanan

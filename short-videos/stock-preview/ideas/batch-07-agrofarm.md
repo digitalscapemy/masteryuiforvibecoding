@@ -1,0 +1,53 @@
+# Batch 07 Agrofarm: akuakultur dan air (F301–F350)
+Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- F301-KoiTank: ikan koi | berenang membentuk bulatan | tangki bulat ternakan | tepat dari atas | cat dakwat + warna rata | hijau batu, oren, putih | kiri
+- F302-PrawnMacro: udang harimau lutsinar | kaki renang mengayuh beralun | kolam gelap | makro sisi | makro kaca bercahaya | biru petang, jingga | kanan atas
+- F303-OysterBaskets: bakul tiram tergantung pada tali apung | terbuai ikut ombak | teluk | belahan air atas/bawah | papercut berlapis | biru kelabu, krim | langit atas
+- F304-PearlShell: cangkerang mutiara | membuka dan menutup, mutiara berkilau | pentas kipas | depan simetri | art deco | hitam, emas, nila | kiri kanan
+- F305-SeaweedLines: ladang rumpai laut | tali berombak, bot melintas petak | laut cetek | udara serong | grafik minimal garis | turquoise, merah maroon | atas
+- F306-KelpBelow: hutan kelpa | daun melambai, sinar menari | dasar laut | mendongak | lukisan digital berlapis | hijau zaitun, emas | tengah atas
+- F307-SaltMosaic: petak garam | warna petak bertukar mengikut giliran penyejatan | pantai | pelan udara | mozek jubin | merah jambu, krim, teal | petak kosong kanan
+- F308-SaltHopper: bukit garam | tali sawat menuang garam jadi kon | jeti garam | isometrik | isometrik mainan | putih, kuning, biru | kiri
+- F309-DamSpillway: empangan | air melimpah pada muka konkrit | lembah | depan rendah | poster brutalis | kelabu, biru kobalt, merah | langit kanan
+- F310-ArchimedesScrew: skru Archimedes | berputar mengangkat air | tebing parit | keratan sisi | blueprint | biru pelan, putih | kiri atas
+- F311-NoriaWheel: roda air kayu berbaldi | berputar, menceduk dan mencurah ke saluran | sungai lama | sisi | ukiran kayu | hitam, krim, bata | kanan
+- F312-HandPump: pam tangan besi | tuil naik turun, air memancut ke baldi | halaman | sisi dekat | retro halftone 1950an | mustard, hijau, merah | kiri
+- F313-RainGutter: bumbung dan tong tadahan | hujan mengalir ikut talang ke tong | rumah ladang | depan dekat | felt/kain jahit | nila, kapas, kunyit | kanan atas
+- F314-DripEmitter: penitis pengairan | titisan jatuh, zon lembap mengembang | keratan tanah | makro keratan | 3D gradient bersih | coklat, hijau muda | atas kanan
+- F315-SluiceGate: pintu air | plat dinaikkan, air mengisi terusan | simpang terusan | isometrik tinggi | low-poly | terakota, biru | kiri bawah
+- F316-SiphonFurrow: tiub sifon | air melengkung ke alur batas | ladang sayur | perspektif satu titik | gouache rata | ungu senja, hijau | langit
+- F317-SeaCage: sangkar bulat dan kawanan ikan | kawanan berpusar | laut dalam | dari bawah terus ke atas | siluet cahaya | biru laut | luar bulatan
+- F318-PelletSplash: pelet makanan ikan | pelet jatuh, riak dan mulut ikan timbul | permukaan kolam | atas serong | kartun vektor tebal | teal, kuning | kiri atas
+- F319-MusselRope: kupang pada tali | cangkerang membuka bergilir | rakit | makro menegak | claymation | nila, oren, krim | kiri kanan
+- F320-CrabCondo: ketam bakau dalam rak kotak | setiap ketam angkat sepit bergilir | rumah ketam | depan grid | pixel art | gelap, hijau, oren | lajur kiri
+- F321-UrchinRadial: landak laut | duri beralun dalam gelombang bulatan | hitam | atas radial | line art generatif | ungu, magenta | tepi
+- F322-ScallopSwim: kekapis | mengatup kulit dan melompat berenang | dasar pasir | sisi | risograph 2 warna | koral, biru | atas
+- F323-LiftNet: jaring angkat kelong | jaring turun naik dari air | muara berkabus | jauh sisi | cat air monokrom | kelabu biru, jingga | kiri atas
+- F324-RoeEmbryo: telur ikan lutsinar | embrio berkedut, mata bergerak | hatceri | makro mikroskop | biologi bokeh | jingga delima | bawah kiri
+- F325-HatcheryJars: balang penetasan | telur bergolak ikut arus naik | makmal hatceri | depan ortografik | line art + warna aksen | putih, biru, oren | atas
+- F326-AlgaeRaceway: kolam spirulina bujur | kayuh memutar aliran hijau keliling | kemudahan alga | serong 3/4 | render plastik lembut | hijau, putih | penjuru
+- F327-BubbleReactor: tiub fotobioreaktor | buih naik, kultur bersinar | malam | depan dekat | neon | hijau asid, violet | kiri
+- F328-OctopusPot: gurita dalam periuk tanah liat | timbul dan tenggelam, lengan beralun | dasar laut | sisi dekat | ilustrasi seramik garis tebal | biru, terakota | kiri
+- F329-RiceFish: ikan dalam sawah | berenang antara batang padi | bawah air sawah | keratan sisi air | sulaman benang | nila, hijau, emas | tengah
+- F330-FrogPad: katak | pundi suara mengembang, riak | kolam ternakan katak | depan dekat | low-poly facet | hijau, limau | kiri
+- F331-CatfishFront: ikan keli | misai beralun, mulut buka tutup | kolam lumpur | tepat dari depan | poster cutout berani | arang, kuning | atas
+- F332-BambooTrap: bubu buluh | arus mengalir melalui anyaman | dasar sungai | sisi | anyaman/tenunan | jerami, hijau sungai | atas
+- F333-DryingFish: ikan masin pada ampaian | berayun ditiup angin | pantai kampung | depan mendatar | flat pertengahan abad | pasir, terakota, teal | langit bawah
+- F334-ScaleShimmer: sisik ikan | gelombang kilau pelangi menyapu | - | makro abstrak | corak tessellation | perak, pelangi | penuh lembut
+- F335-WaterTower: menara tangki air | paras naik turun, pelampung berayun, pam berputar | ladang | sisi dibelah | geometri Bauhaus | merah, kuning, biru | kiri
+- F336-StepWell: telaga bertangga | paras air naik turun mendedah anak tangga | telaga batu | atas simetri | geometri orthographic | batu madu, teal | bawah tengah air
+- F337-FogNet: jaring kabus | kabus lalu, titisan bergerak turun ke palung | bukit kering | serong minimal | minimal pastel | kelabu mutiara, hijau | kanan
+- F338-ReservoirContour: tasik takungan | kontur terisi dan surut | peta | atas | peta topografi garis | krim, biru, zaitun | daratan kiri
+- F339-FloatingGarden: kebun terapung | rakit sayur hanyut di saluran, bot kecil | tasik | udara serong | gouache naif | hijau, ungu, kuning | air kanan
+- F340-SeaGrapes: anggur laut | gugusan berdenyut, buih melekat dan naik | tangki | makro | 3D glossy | hijau jed | kiri
+- F341-ClamTide: kerang di lumpur | air pasang menyapu, sifon memancut | dataran lumpur | rendah hadapan | crayon tekstur | lumpur, lila, putih | langit
+- F342-FishLadder: ikan melompat tangga ikan | lompatan arka ke kolam berikutnya | empangan kecil | keratan bertingkat | poster geometri | merah, biru gelap, krim | kiri atas
+- F343-SquidBoat: bot sotong berlampu | lampu berkelip, pantulan bergerak | laut malam | jauh | pointillism | hitam biru, putih hijau | langit
+- F344-CastNet: jaring tebar | mengembang di udara dan mengecut | kolam | tepat dari atas | geometri tali | hijau lumut, putih | penjuru
+- F345-ValveManifold: injap dan paip pengairan | roda injap berputar, jarum tolok, aliran | bilik pam | depan | stained glass | merah, biru, plumbum | panel kosong
+- F346-BlueLobster: lobster biru | berjalan, sepit buka tutup, ekor beralun, pasir bergerak di bawahnya | dasar laut berpasir | atas | gouache seni rakyat | jingga pasir, biru kobalt | kiri
+- F347-Shaduf: pengumpil timba | timba dicelup, diangkat dan dicurah | tebing Nil | sisi | lukisan dinding kuno | oker, biru mesir | atas tengah
+- F348-SandFilter: turus penapis air | air keruh turun melalui lapisan jadi jernih | - | keratan silinder | kejuruteraan isometrik kaca | putih, pasir, biru | kiri kanan
+- F349-SturgeonEngraving: ikan sturgeon | badan beralun berenang | air dalam | sisi penuh | engraving garis silang | dakwat biru, kertas | atas bawah
+- F350-DiffuserColumn: cakera pengudara tangki | tirai buih membesar naik dan berpusing | tangki gelap | dasar mendongak sedikit | canvas zarah | biru elektrik | kanan

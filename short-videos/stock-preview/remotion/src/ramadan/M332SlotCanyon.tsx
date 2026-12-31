@@ -1,0 +1,31 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Ngarai celah: dinding batu pasir beralun berlapis menghala ke cahaya, tiang matahari menyapu, pasir mencurah dari tebing. */
+const N = 8;
+const edge = (side: number, k: number, y: number) => { const u = y / H, d = k / (N - 1); return 960 + side * (90 + (1 - d) * 700 * (0.72 + 0.28 * Math.sin(u * 3.1 + k * 0.7 + side)) + 70 * (0.4 + d) * Math.sin(u * 7.4 + k * 1.35 + side * 1.2) + 26 * Math.sin(u * 16 + k * 2.3 - side)) + (0.5 - d) * 60 * Math.sin(u * 4 + 1); };
+const wall = (side: number, k: number, off = 0) => { let p = ''; for (let y = -20; y <= H + 20; y += 15) p += `${p ? 'L' : 'M'}${(edge(side, k, y) + side * off).toFixed(1)} ${y}`; return p; };
+const BASE = [[44, 16, 44], [74, 24, 58], [116, 36, 62], [164, 54, 58], [206, 82, 54], [234, 118, 62], [250, 160, 88], [255, 204, 132]];
+const PRE = Array.from({length: N}, (_, k) => [-1, 1].map((s) => ({fill: wall(s, k) + `L${s < 0 ? -40 : W + 40} ${H + 20}V-20Z`, lines: Array.from({length: 13}, (_, j) => wall(s, k, 12 + j * (17 + (N - k) * 2.2) + j * j * 0.9)), rim: wall(s, k, 3)})));
+export const M332SlotCanyon: React.FC = () => {
+  const t = useT(), r = mulberry32(4), sw = wave(t, 1) * 120;
+  return (
+    <AbsoluteFill style={{background: '#ffdf9a'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+        <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8fd3e6" /><stop offset="0.35" stopColor="#fff3cf" /><stop offset="1" stopColor="#ffb766" /></linearGradient><linearGradient id="bm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fffbe2" stopOpacity="0.95" /><stop offset="0.7" stopColor="#ffe6a4" stopOpacity="0.42" /><stop offset="1" stopColor="#ffd98a" stopOpacity="0.1" /></linearGradient><radialGradient id="pl"><stop offset="0" stopColor="#fffbe0" stopOpacity="0.95" /><stop offset="1" stopColor="#ffd98a" stopOpacity="0" /></radialGradient>
+          {Array.from({length: N}, (_, k) => [-1, 1].map((s) => <linearGradient key={`${k}${s}`} id={`w${k}${s}`} gradientUnits="userSpaceOnUse" x1={960 + s * (120 + (N - k) * 20)} y1="0" x2={960 + s * (520 + (N - k) * 70)} y2="260">{[1.12, 0.92, 0.66].map((q, i) => <stop key={i} offset={[0, 0.36, 1][i]} stopColor={`rgb(${BASE[Math.min(7, k + (s > 0 ? 0 : 0))].map((v) => Math.round(Math.min(255, v * q + (s < 0 && i === 0 ? 18 : 0)))).join(',')})`} />)}</linearGradient>))}
+          <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ffd08a" /><stop offset="1" stopColor="#7a2f44" /></linearGradient>{[0, 1].map((n) => [0, 1].map((m) => <linearGradient key={`${n}${m}`} id={`s${n}${m}`} gradientUnits="userSpaceOnUse" x1="0" y1={n ? 330 : 210} x2="0" y2={n ? 560 : 460}><stop offset="0" stopColor={m ? '#ffe9b8' : '#f2b46a'} stopOpacity="0" /><stop offset="1" stopColor={m ? '#ffe9b8' : '#f2b46a'} /></linearGradient>))}</defs>
+        <rect width={W} height={H} fill="url(#s)" /><path transform="translate(975 130) scale(0.52)" d="M34 -80A88 88 0 1 0 80 36A71 71 0 1 1 34 -80Z" fill="#fffdf0" />
+        {PRE.slice().reverse().map((p, i) => { const k = N - 1 - i; return <g key={k}>
+          {p.map((q, j) => <g key={j}><path d={q.fill} transform={`translate(${(j ? -1 : 1) * 14} 0)`} fill="#3a1030" opacity={0.2} /><path d={q.fill} fill={`url(#w${k}${j ? 1 : -1})`} />{q.lines.map((l, n) => <path key={n} d={l} fill="none" stroke={n % 3 === 0 ? '#ffe2b0' : '#3a1030'} strokeWidth={n % 3 === 0 ? 2.6 : 3 + (n % 4) * 2} opacity={(n % 3 === 0 ? 0.34 : 0.13) * (0.8 + 0.35 * wave(t, 1, n * 0.07 + k * 0.12))} />)}<path d={q.rim} fill="none" stroke="#fff0c4" strokeWidth={5 + k * 0.6} opacity={0.34 + 0.16 * wave(t, 1, 0.25 * j + k * 0.11)} /></g>)}
+          {k === 5 && <path d="M560 1100Q760 900 960 884T1400 1100Z" fill="url(#fl)" />}
+          {k === 4 && <g><path d={`M860 -20H1040L${1180 + sw} 960H${800 + sw}Z`} fill="url(#bm)" opacity={0.62 + 0.08 * wave(t, 2)} /><path d={`M920 -20H990L${1050 + sw} 960H${900 + sw}Z`} fill="url(#bm)" opacity={0.6} /><ellipse cx={990 + sw} cy={962} rx={300} ry={62} fill="url(#pl)" />{Array.from({length: 80}, (_, n) => { const u = (r() + t * (1 + (n % 2))) % 1, y = u * 940, x = 945 + (y / 960) * (45 + sw) + (r() - 0.5) * (120 + y * 0.3) + wave(t, 1, r()) * 18; return <circle key={n} cx={x} cy={y} r={1.6 + r() * 4} fill="#fffbe6" opacity={0.85 * Math.sin(u * Math.PI)} />; })}</g>}
+          {k === 3 && [0, 1].map((n) => { const x0 = n ? 1192 : 716, y0 = n ? 330 : 210; return <g key={n}>{Array.from({length: 9}, (_, m) => <path key={m} d={`M${x0 + m * 4 - 16} ${y0}Q${x0 + (n ? -1 : 1) * 22 + m * 5 - 20 + wave(t, 2, m * 0.11) * 3} ${(y0 + 980) / 2} ${x0 + (n ? -1 : 1) * 26 + m * 8 - 32} 986`} stroke={`url(#s${n}${m % 2})`} strokeWidth={5} fill="none" strokeDasharray={`${50 + m * 9} ${50 - m * 5 + (m * 0)} `} strokeDashoffset={-(100 + m * 4) * (7 + (m % 3)) * t} opacity={0.75} />)}<path d={`M${x0 - 130} 1020Q${x0 + (n ? -26 : 26)} 900 ${x0 + 150} 1020Z`} fill="#ffd595" /><path d={`M${x0 + (n ? -26 : 26)} 958Q${x0 + 70} 980 ${x0 + 150} 1020H${x0 + 20}Z`} fill="#c97a50" opacity={0.6} />{[0, 1, 2, 3].map((m) => { const u = (3 * t + m / 4) % 1; return <ellipse key={m} cx={x0 + (m % 2 ? 1 : -1) * u * 90} cy={972 - u * 40} rx={16 + u * 60} ry={9 + u * 24} fill="#ffeec4" opacity={0.42 * (1 - u) * Math.min(1, u * 8)} />; })}</g>; })}
+        </g>; })}
+        <path d="M-20 1010Q300 950 640 1012T1300 1020T1940 980V1100H-20Z" fill="#3a1030" />{Array.from({length: 7}, (_, i) => <path key={i} d={`M-20 ${1030 + i * 9}Q300 ${972 + i * 10} 640 ${1030 + i * 8}T1300 ${1036 + i * 8}T1940 ${1000 + i * 10}`} stroke="#c9604a" strokeWidth={2.4} fill="none" opacity={0.4} />)}
+        {[0, 1, 2].map((i) => { const u = (t + i * 0.04) % 1, x = 760 + u * 420, y = 210 - 90 * Math.sin(u * Math.PI) + i * 26, f = wave(t, 10, i * 0.3) * 9; return <path key={i} d={`M${x - 24} ${y - f}Q${x - 9} ${y - 9 - f * 0.4} ${x} ${y}Q${x + 9} ${y - 9 - f * 0.4} ${x + 24} ${y - f}Q${x + 8} ${y} ${x} ${y + 6}Q${x - 8} ${y} ${x - 24} ${y - f}Z`} fill="#6b2444" opacity={Math.min(1, Math.sin(u * Math.PI) * 4)} />; })}
+      </svg>
+    </AbsoluteFill>
+  );
+};

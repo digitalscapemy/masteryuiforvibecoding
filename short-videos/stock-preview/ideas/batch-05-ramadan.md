@@ -1,0 +1,54 @@
+# Batch 05 Ramadan: geometri, corak, pembinaan matematik, mozek, abstrak (M201–M250)
+
+Format: `- id: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
+
+- M201-CompassConstruct: jangka loyang | berputar melukis bulatan bunga enam | meja kertas kulit | top-down | still life realistik | krim, sepia, loyang | kanan
+- M202-StrapworkBreath: jalur anyaman girih | sudut bintang membuka dan menguncup | medan rata | depan | vektor rata | biru nila, putih, terakota | kiri pudar
+- M203-ZelligeAssemble: kepingan zellige | turun satu demi satu ikut pilin membentuk bintang | lantai mortar | top-down makro | jubin berglasir 3D | hijau, madu, putih | kiri
+- M204-PenroseGlow: jubin Penrose lima-simetri | gelombang cahaya merambat dari pusat | ruang gelap | depan | kuasihablur bercahaya | ungu, emas | bawah kanan
+- M205-StarTunnel: bingkai bintang lapan | kamera terbang menembusi | koridor abstrak | perspektif satu titik | terowong 3D | merah jambu, koral, krim | tengah
+- M206-TruchetWeave: petak lengkung Truchet | petak berpusing 90 darjah, laluan bersambung semula | kertas cetak | depan | risograph dua warna | oren neon, biru laut | kanan atas
+- M207-StellatedCrystal: polihedron berbintang | berputar ikut simetri | podium studio | tiga suku | kristal low-poly | teal, ais | kiri
+- M208-IsoPillarsStar: tiang petak | naik turun membentuk gelombang bintang | dataran isometrik | isometrik | isometrik | pasir, biru langit | atas kiri
+- M209-KaleidoGems: serpihan batu permata | berpusing dalam cermin | dalam kaleidoskop | menerusi tiub | kaleidoskop | delima, zamrud, nilam | tepi gelap
+- M210-WhiteReliefSun: relief piramid putih | cahaya senget mengelilingi, bayang memanjang | dinding plaster | depan | relief kertas putih | putih, kelabu hangat | kiri licin
+- M211-SandPendulum: bandul loyang | berayun menoreh lengkung ros dalam pasir | dulang pasir | tiga suku tinggi | still life pasir | pasir, hitam | kiri
+- M212-SpirographWheel: roda gear akrilik lutsinar | bergolek dalam gelang melukis bintang | meja studio | top-down | plastik lutsinar neon | kuning, magenta, biru | kanan
+- M213-FanMosaic: tessera emas kipas sisik | kilauan mengalir seperti sisik ikan | dinding mandian | serong dekat | mozek makro | turquoise, emas | kiri gelap
+- M214-VoronoiGlass: sel Voronoi | sel bernafas dan sempadan bergerak | panel kaca | depan | kaca patri abstrak | amber, biru petrol | tengah sel besar
+- M215-OpArtSphere: papan dam bintang | bonjolan bergerak merentas satah | satah hitam putih | depan | op art | hitam, putih, merah | kanan
+- M216-HexFlipWall: jubin heksagon dua muka | terbalik ikut gelombang | dinding galeri | serong sisi | CSS 3D | hijau pain, krim, tembaga | kanan
+- M217-MultifoilRipple: gerbang pelbagai cuping bersarang | mengembang keluar seperti riak | poster | depan | poster retro 70-an | mustard, bata, krim, coklat | tengah gerbang
+- M218-HalftoneMorph: titik separa ton | titik membesar mengecil, bintang bertukar gelombang | kertas surat khabar | depan | halftone | merah, krim | kiri
+- M219-HazarbafBricks: bata Seljuk | bata menonjol dan masuk ikut corak wajik | dinding | sisi cahaya serong | bata relief 3D | bata, oker | atas bayang
+- M220-LiquidGold: titisan logam cair | bercantum dan terpisah jadi roset | kolam hitam | top-down | metaball berkilat | emas, hitam | kanan
+- M221-ParticleRose: zarah cahaya | mengalir ikut lengkung ros matematik | ruang kosong | serong 3D | zarah additive | biru, putih | kiri atas
+- M222-EndlessKnot: reben satin | cahaya berlari sepanjang simpulan tanpa hujung | kain gelap | depan | anyaman atas-bawah 3D | zamrud, emas | kiri
+- M223-MarbleInlayOpen: kepingan marmar | bergeser terbuka mendedahkan emas lalu tutup | lantai istana | top-down | inlay marmar pietra dura | putih, hijau serpentin, emas | penjuru kanan
+- M224-GirihSphere: bola berukir girih | berputar pada paksi | studio | depan | bola 3D cahaya sisi | tembaga, kelabu gelap | kiri
+- M225-EndlessFloor: lantai jubin bintang | kamera meluncur ke ufuk | dataran tanpa hujung | perspektif rendah | satah perspektif berkabus | lavender, peach | langit atas
+- M226-TorusLine: torus dawai | berputar dan berpusing sendiri | kertas kosong | tiga suku | line art nipis | putih gading, dakwat biru | kanan
+- M227-AuxeticSquares: petak kulit berengsel | berpusing membuka lompang wajik | permainan meja | top-down | struktur auxetic | tan, merah hati, pudina | tepi
+- M228-OgeeBlockprint: motif palmet dalam jaring ogee | lajur bertentangan arah menatal | kain linen | depan | cetak blok kayu | indigo, linen | jalur tengah
+- M229-IslimiSpiral: sulur islimi | tumbuh ikut pilin logaritma lalu mengulung | muka surat iluminasi | depan | iluminasi emas | lapis, emas | kanan
+- M230-PhyllotaxisBloom: kelopak sudut emas | berputar dan mekar dari pusat | ruang lembut | depan | filotaksis | safron, plum | kiri
+- M231-KochFrost: bintang Koch | cabang fraktal tumbuh setingkat demi setingkat | tingkap beku | depan | fraktal ais | biru ais, putih | kanan
+- M232-SteinerPearls: rantai mutiara Steiner | mutiara bergolek dan berubah saiz antara dua bulatan membentuk sabit | baldu | top-down | mutiara 3D | merah anggur, mutiara | kanan
+- M233-TwistTower: plat kayu segi empat sama | menara berpintal dan lurus semula | studio | isometrik tinggi | diorama kayu | kayu, mint | kiri
+- M234-SlidingScreens: dua skrin loyang tebuk | bergeser menghasilkan moire cahaya | celah dinding | depan | moire cahaya belakang | hitam, amber | bawah
+- M235-WatercolorHexes: heksagon cat air | mengembang bertindih seperti titis warna | kertas cat air | depan | cat air | pink, hijau laut, kuning | tengah
+- M236-LowPolyRipple: permukaan segi tiga | riak bintang merambat | tasik abstrak | serong dari atas | low-poly | nilam ke oren | atas
+- M237-PlotterRoll: mesin plotter pen | pen melukis frieze sambil gulungan kertas bergerak | makmal reka bentuk | isometrik lembut | ilustrasi rata mesin | putih, biru elektrik, kelabu | kiri
+- M238-LaserStar: pancaran laser | memantul antara cermin membentuk bintang | bilik berkabus | serong | neon laser | hitam, hijau, magenta | bawah
+- M239-SoapFrame: filem sabun dalam bingkai oktahedron | warna selaput mengalir, bingkai berputar | latar pastel | dekat | iridesen | pastel pelangi, tembaga | kanan
+- M240-NeedleField: ribuan jarum | berpaling serentak menunjuk aliran bintang | papan minimal | top-down | medan vektor | kelabu, vermilion | kanan
+- M241-MarbleTrack: guli kaca | bergolek dalam alur bintang berukir | papan walnut | top-down serong | ukiran kayu | walnut, guli biru | kanan
+- M242-DrosteMosaic: mozek pilin log-kutub | zum tanpa henti ke dalam | pusaran | depan | peta log-kutub mozek | turquoise, putih, terakota | tengah
+- M243-Kaleidocycle: gelang tetrahedron kertas | terpusing dalam ke luar berterusan | meja kertas | tiga suku | model kertas 3D | kuning, teal, krim | kiri
+- M244-LatticeFlight: kekisi oktahedron | kamera melayang satu sel | angkasa berkabus | dalam kekisi | rangka ruang 3D | biru kabus, putih | tengah
+- M245-HelixColumns: tiang berpintal bertatah | berputar seperti skru | latar studio | depan | tatahan heliks | terakota, gading, hijau | kiri
+- M246-BauhausCircles: cakera lutsinar | mengorbit dan bertindih membentuk kelopak | poster | depan | poster Bauhaus | merah, biru, kuning, krim | bawah
+- M247-ContourLayers: kertas berlapis kontur bintang | aras tenggelam bertingkat ke pusat | meja | top-down | potong laser berlapis | hijau tua ke mint | kiri
+- M248-InkMandala: dakwat dalam air | mekar bersimetri lapan | tangki air putih | depan | dakwat bendalir | putih, biru hitam, merah jambu | penjuru
+- M249-GimbalFrames: bingkai segi lapan bersarang | berputar pada paksi berlainan | podium | tiga suku | logam 3D | emas ros, hijau zaitun | kiri
+- M250-AcrylicLayers: kepingan akrilik warna tebuk corak | lapisan berpisah dan bercantum, bayang warna | meja cerah | isometrik | akrilik lutsinar | cyan, pink, oren | kanan
