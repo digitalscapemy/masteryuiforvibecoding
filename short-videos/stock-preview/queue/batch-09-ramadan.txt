@@ -39,3 +39,12 @@ M445-PrayerAppPhone
 M446-SafCarpetRunway
 M447-CandleDrip
 M449-WakafBricks
+M412-MinbarSteps
+M413-SchoolBackpack
+M417-WheelchairBlueprint
+M423-SaltLamp
+M429-FiberOpticLamp
+M431-RockingChair
+M442-RotaryPhone
+M448-HeartPuzzle
+M450-AdhanSpeaker
