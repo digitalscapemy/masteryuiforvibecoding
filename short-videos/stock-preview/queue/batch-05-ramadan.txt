@@ -8,3 +8,9 @@ M207-StellatedCrystal
 M208-IsoPillarsStar
 M209-KaleidoGems
 M210-WhiteReliefSun
+M211-SandPendulum
+M212-SpirographWheel
+M213-FanMosaic
+M215-OpArtSphere
+M214-VoronoiGlass
+M216-HexFlipWall
