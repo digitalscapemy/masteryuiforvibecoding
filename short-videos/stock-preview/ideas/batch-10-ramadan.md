@@ -37,11 +37,11 @@
 - [x] M483-PaperPlanes: kapal terbang kertas | gelung melalui awan kertas | langit kertas | sisi | papercut berlapis | putih + biru langit | bawah
 - [x] M484-ClawMachine: mesin cakar | cakar turun mengangkat bintang | arked | depan | kawaii vektor | ungu + merah jambu | kiri kanan
 - [x] M485-ClothesRail: baju raya pada penyangkut | berayun bergilir | butik | depan | fesyen flat | pasir + hijau + biru | atas
-- [ ] M486-SteamIron: seterika | meluncur, kedut hilang, wap | papan seterika | atas | corak tekstil grafik | teal + karang | atas
-- [ ] M487-CottonCandy: mesin gula kapas | benang gula berputar jadi awan | gerai | depan atas | pastel lembut | merah jambu + biru | atas
-- [ ] M488-BahuluMould: acuan bahulu tembaga | adunan naik jadi keemasan | dapur bara | condong | chiaroscuro | tembaga + kuning | atas
-- [ ] M489-JackInBox: kotak spring | sabit melantun, engkol berputar | sarkas | depan | poster sarkas vintaj | merah + krim + biru | sinar kosong
-- [ ] M490-YoyoPoster: yoyo | naik turun berputar | latar poster | depan | Swiss minimal | merah + putih gading | kanan
+- [x] M486-SteamIron: seterika | meluncur, kedut hilang, wap | papan seterika | atas | corak tekstil grafik | teal + karang | atas
+- [x] M487-CottonCandy: mesin gula kapas | benang gula berputar jadi awan | gerai | depan atas | pastel lembut | merah jambu + biru | atas
+- [x] M488-BahuluMould: acuan bahulu tembaga | adunan naik jadi keemasan | dapur bara | condong | chiaroscuro | tembaga + kuning | atas
+- [x] M489-JackInBox: kotak spring | sabit melantun, engkol berputar | sarkas | depan | poster sarkas vintaj | merah + krim + biru | sinar kosong
+- [x] M490-YoyoPoster: yoyo | naik turun berputar | latar poster | depan | Swiss minimal | merah + putih gading | kanan
 - [ ] M491-WindUpCamel: unta tin berkunci | berjalan, kunci berpusing | meja makan | sisi | mainan tin litograf | biru + emas + merah | atas
 - [ ] M492-ParachuteGifts: hadiah berpayung terjun | turun berayun | atas pergunungan | depan | low-poly | ungu + fajar | tengah
 - [ ] M493-TreatDrawers: kabinet laci | pintu kecil membuka bergilir | dinding | depan rapat | kolaj petak | zamrud + terakota | kanan

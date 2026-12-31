@@ -33,3 +33,8 @@ M482-CandyKaleidoscope
 M483-PaperPlanes
 M484-ClawMachine
 M485-ClothesRail
+M486-SteamIron
+M487-CottonCandy
+M488-BahuluMould
+M489-JackInBox
+M490-YoyoPoster
