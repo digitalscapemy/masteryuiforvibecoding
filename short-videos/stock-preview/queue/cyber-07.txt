@@ -10,3 +10,12 @@ Y309-DeskFanSurge
 Y310-SmartSpeakerEavesdrop
 Y311-CameraFlock
 Y312-HairDryerBotnet
+Y313-SmartBulbWave
+Y314-ThermostatHijack
+Y315-SmartPlugSpark
+Y316-TeddySpy
+Y317-DroneHijack
+Y318-GamepadNeon
+Y319-ConferenceTap
+Y320-RemoteBeam
+Y321-TvGlitchRoom
