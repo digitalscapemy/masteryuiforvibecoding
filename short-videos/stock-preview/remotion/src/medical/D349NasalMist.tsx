@@ -19,15 +19,15 @@ export const D349NasalMist: React.FC = () => {
         <linearGradient id="b"><stop offset="0" stopColor="#1f7f8c" /><stop offset="0.22" stopColor="#9ff0ec" /><stop offset="0.5" stopColor="#3fb9c0" /><stop offset="0.85" stopColor="#17707d" /><stop offset="1" stopColor="#0f4f5b" /></linearGradient><linearGradient id="w"><stop offset="0" stopColor="#c9d6da" /><stop offset="0.28" stopColor="#fff" /><stop offset="0.7" stopColor="#e9f0f2" /><stop offset="1" stopColor="#93a8b0" /></linearGradient>
         <radialGradient id="sh"><stop offset="0" stopColor="#8a3a3a" stopOpacity="0.45" /><stop offset="1" stopColor="#8a3a3a" stopOpacity="0" /></radialGradient>
       </defs>
-      <rect width={W} height={H} fill="url(#a)" /><circle cx={1000} cy={360} r={700} fill="url(#lg)" /><ellipse cx={560} cy={1010} rx={420} ry={70} fill="url(#sh)" />
+      <rect width={W} height={H} fill="url(#a)" /><circle cx={1000} cy={360} r={700} fill="url(#lg)" /><ellipse cx={440} cy={1015} rx={380} ry={70} fill="url(#sh)" />
       {[0, 1, 2].map((i) => <circle key={i} cx={880} cy={300} r={250 + i * 190 + 16 * wave(t, 1, i * 0.2)} fill="none" stroke="#fff" strokeWidth={46} opacity={0.09} />)}
       {/* kabus: asal muncung */}
-      <g transform="translate(742 268) rotate(-24)">
+      <g transform="translate(866 398) rotate(-34)">
         {puffs.map((u, k) => <g key={k}>{PF.map((p, i) => { const q = (u * 1.6 - p.d) / (1 - p.d); if (q <= 0 || q >= 1) return null; const e = 1 - (1 - q) ** 2.6, d = e * 1050 * p.v; return <circle key={i} cx={d} cy={p.a * d * 0.42 + 40 * q * q} r={p.s * (0.25 + e)} fill="url(#m)" opacity={(1 - q) * 0.85} />; })}
           {P.map((p, i) => { const q = (u * 1.5 - p.d) / (1 - p.d); if (q <= 0 || q >= 1) return null; const e = 1 - (1 - q) ** 2.8, d = e * 1120 * p.v; return <circle key={i} cx={d} cy={p.a * d * 0.46 + 90 * q * q + 8 * wave(t, 2, p.p)} r={p.s * (1 - q * 0.5)} fill={i % 5 ? '#fff' : '#d8fffa'} opacity={Math.min(1, q * 20) * (1 - q)} />; })}</g>)}
       </g>
       {/* botol */}
-      <g transform={`translate(560 640) rotate(24)`}>
+      <g transform={`translate(560 640) rotate(52)`}>
         <path d="M-118 60Q-118 -10 -60 -20H60Q118 -10 118 60V300Q118 352 66 352H-66Q-118 352 -118 300Z" fill="url(#b)" /><path d={`M-96 ${150 + 8 * wave(t, 2)}Q0 ${150 - 14 * wave(t, 2)} 96 ${150 + 8 * wave(t, 2)}V296Q96 332 60 332H-60Q-96 332 -96 296Z`} fill="#d9fff9" opacity={0.32} />
         <rect x={-70} y={116} width={140} height={150} rx={26} fill="#fff" opacity={0.94} /><path d="M0 142v60M-30 172h60" stroke="#ff7f6b" strokeWidth={18} strokeLinecap="round" /><path d="M-40 232h80" stroke="#bfe6e6" strokeWidth={11} strokeLinecap="round" /><path d="M-88 40V290" stroke="#fff" strokeWidth={13} strokeLinecap="round" opacity={0.6} />
         <g transform={`translate(0 ${press * 34})`}><rect x={-38} y={-80} width={76} height={76} fill="url(#w)" /><path d="M-124 -84Q-124 -116 -92 -118H-46Q-40 -230 -24 -352Q-20 -384 0 -384Q20 -384 24 -352Q40 -230 46 -118H92Q124 -116 124 -84Q124 -66 104 -66H-104Q-124 -66 -124 -84Z" fill="url(#w)" /><path d="M-96 -96H-50M50 -96H96" stroke="#93a8b0" strokeWidth={6} strokeLinecap="round" /><path d="M-26 -160Q-20 -270 -12 -346" stroke="#fff" strokeWidth={9} strokeLinecap="round" fill="none" /><circle cy={-378} r={7} fill="#2f5560" /></g>
