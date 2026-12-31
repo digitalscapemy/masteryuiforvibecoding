@@ -6,24 +6,24 @@
 - Y104-CardBait: kad bank generik sebagai cacing umpan dikelilingi ikan kertas | ikan berpusing mengelilingi kad | kolam kertas | atas | papercut | pirus, merah, krim | sudut kanan
 - Y105-TrawlerNet: bot pukat menarik jala penuh sampul | ombak ukiran bergerak, jala mengembang | laut terbuka | keratan rentas | ukiran garis vintaj | sepia, krim | atas kiri
 - Y106-MailSorter: sawat sampul dengan gerbang pengimbas, sampul palsu ditolak keluar | sawat bergerak, penolak menendang | bilik pos | isometrik | isometrik | mint, merah, putih | atas kiri
-- Y107-WolfShadow: sampul comel dengan bayang serigala di dinding | lampu berayun, bayang membuka rahang | pentas gelap | hadapan | cahaya dan bayang | amber, hitam | kiri atas
+- Y107-CrocShadow: sampul comel dengan bayang buaya di dinding | lampu berayun, rahang bayang membuka | pentas gelap | hadapan | cahaya dan bayang | amber, hitam | kiri atas
 - Y108-MaskSlip: topeng karnival tergelincir dari ikon e-mel | topeng turun naik mendedahkan tanda amaran | alas studio | tiga suku | claymation | pic, merah, teal | kanan
 - Y109-CodeTiles: jubin kod petak abstrak terbalik jadi mata kail | jubin flip bergelombang | dinding jubin | hadapan | mozek jubin | hitam, krim, merah | kanan
 - Y110-SmishBubble: telefon dengan gelembung mesej, satu gelembung menetaskan cakar kail | gelembung naik satu demi satu | latar rata | hadapan | flat UI | lembayung, kuning | kiri
 - Y111-StageFrontSite: laman web palsu sebagai set pentas kadbod disangga kayu | papan bergoyang, lampu pentas menyapu | belakang pentas | sisi | kolaj kadbod | coklat, biru | atas kanan
 - Y112-PuddleMirror: tetingkap pelayar dan pantulan merah berbeza dalam lopak | riak mengherotkan pantulan | jalan malam hujan | aras tanah | pantulan canvas | biru malam, merah | kiri
 - Y113-FakeLink: rantai logam dengan satu pautan palsu dicat mengelupas | rantai bergerak, cat retak dan berkilau | latar industri | makro | makro logam | kelabu, emas, merah | bawah
-- Y114-SnakeCord: gagang telefon lama, wayarnya jadi ular | wayar menyelinap, lidah terjulur | meja | sisi | risograph | merah jambu, biru | kanan atas
+- Y114-PayphoneRing: pondok telefon awam berdering waktu malam | gelang bunyi merah, lampu berkelip, hujan halus | jalan malam | hadapan | risograph | merah jambu, biru | kanan
 - Y115-GiftJaws: kotak hadiah dengan rahang perangkap besi | penutup terbuka, rahang mengatup | lantai studio | hadapan | claymation | merah, emas, krim | kiri
-- Y116-PrizeWheel: roda hadiah penipuan loteri | roda berputar, mentol berlari | karnival malam | hadapan rendah | poster retro | merah, krim, teal | kanan
-- Y117-PopupStorm: tetingkap pop-up membiak bertindih | tetingkap muncul berperingkat dan hilang | desktop lama | hadapan | pixel art | teal, kelabu, magenta | tepi bawah
+- Y116-ClawMachine: mesin cakar menangkap sampul berhadiah palsu | cakar turun naik, mentol berlari | arked karnival | hadapan | poster retro | merah, krim, teal | kanan
+- Y117-LoginTrapdoor: borang log masuk dengan pintu perangkap, kursor melompat | lantai terbuka, kursor melompat gaya permainan | desktop piksel | sisi | pixel art | teal, magenta | atas
 - Y118-CandyTrail: jejak gula-gula menuju sangkar, kursor mengikut | kursor maju, gula hilang dan timbul | lantai papan permainan | atas | flat top-down | hijau, merah jambu | kiri atas
-- Y119-MouseTrapClick: perangkap tikus dengan butang klik sebagai keju | palang spring menyentap dan ditarik balik | meja kayu | tiga suku | ukiran kayu | coklat, kuning | atas
-- Y120-WebOfMail: labah-labah menganyam web, sampul tersangkut | labah-labah merangkak keliling, embun berkilau | taman malam | hadapan | line art | indigo, perak | kanan
-- Y121-FlytrapLetter: tumbuhan perangkap serangga dan rama-rama surat | daun mengatup, rama-rama lari | rumah hijau | sisi | cat air | hijau, merah, putih | kiri
+- Y119-PropBoxTrap: kotak disangga ranting dengan umpan sampul dan tali | kotak bergoyang, daun lalu, tali tegang | padang | tiga suku | ukiran kayu | coklat, kuning | atas
+- Y120-OneLineLure: satu garis berterusan menjadi ikan, kail dan sampul | garis dilukis dan mengalir tanpa putus | kertas | hadapan | line art | indigo, perak | kanan
+- Y121-PitcherPlant: periuk kera dengan surat tergelincir masuk | surat jatuh, penutup dan daun bergoyang | hutan basah | sisi | cat air | hijau, merah, putih | kiri
 - Y122-ShellGame: tiga cawan tukar tempat menyorok sampul | cawan bersilih, diangkat | meja baldu | hadapan | 3D shading SVG | merah, emas, hijau | atas
-- Y123-MarionetteMail: sampul marionet dikawal palang kayu | anggota tali menari | teater mini | hadapan | teater papercut | maroon, krim | kiri
-- Y124-SharkInbox: jerung bawah sampul berlayar seperti bot kertas | jerung berenang, layar terumbang-ambing | laut | keratan aras air | low-poly | teal, putih, jingga | atas kiri
+- Y123-MagicHat: topi ahli silap mata memuntahkan sampul | sampul melompat dari topi, langsir beralun | pentas kertas | hadapan | teater papercut | maroon, krim | kiri
+- Y124-HeronBait: burung pucung menjatuhkan umpan berkilau ke air | leher menyambar, riak merebak | paya | aras air | low-poly | teal, putih, jingga | atas kiri
 - Y125-DotSlots: slot titik kod sekali guna disedut straw | titik mengisi kemudian naik dalam straw | panel UI | hadapan | neumorphic | kelabu lembut, merah | atas
 - Y126-SkimmerExploded: pembaca kad dengan lapisan skimmer | lapisan terpisah dan bercantum | ruang teknikal | isometrik exploded | exploded view | biru gelap, jingga | kiri
 - Y127-EvilTwinCafe: dua papan hotspot kembar di kafe, satu bertanduk | wap kopi, isyarat berdenyut | tingkap kafe | hadapan | flat editorial | zaitun, terakota | tengah atas
@@ -31,22 +31,22 @@
 - Y129-PeelingApp: grid jubin app, satu pelekat mengelupas mendedahkan lubang | sudut pelekat tergulung | permukaan matte | atas serong | bayang lembut 3D | pastel, hitam | kanan
 - Y130-LensOnLink: kaca pembesar melintasi bar pautan mendedahkan mata kail | kanta meluncur ulang-alik | halaman editorial | atas | flat editorial | kuning, dakwat | kanan bawah
 - Y131-BaggageXray: sampul dalam mesin X-ray, isi mata kail | sawat bergerak, imbasan | pos kawalan | sisi | X-ray | jingga, hijau, biru | atas
-- Y132-MailboxOverflow: peti surat tepi jalan memuntahkan surat | surat melompat keluar dan jatuh | kejiranan | hadapan | papercut | biru langit, merah | kanan
+- Y132-OrchidMantis: cengkadak orkid menyamar atas kelopak berbentuk surat | kelopak bernafas, lengan bergerak | taman kertas | hadapan | papercut | merah jambu, hijau | kanan
 - Y133-SpamTin: tin makanan dibuka, sampul melompat | penutup tergulung, sampul melantun | latar titik | hadapan | pop art halftone | kuning, merah, biru | kiri
-- Y134-WaxForgery: meterai lilin palsu dicap dan retak | acuan turun, lilin mengembang, retak | meja tulis antik | makro atas | makro realistik | burgundy, parchment | kanan
-- Y135-OrigamiFlock: kawanan kapal terbang kertas dengan satu penyusup merah | formasi meluncur, penyusup menyelit | langit | sisi | origami | putih, biru, merah | bawah
+- Y134-UvLampReveal: lampu UV menyapu sampul mendedahkan tanda tersembunyi | cahaya ungu bergerak, tanda menyala | meja pemeriksa | makro atas | makro realistik | ungu, parchment | kanan
+- Y135-OrigamiFox: musang origami membawa surat di mulut | ekor dan telinga berlipat, langkah kecil | hutan kertas | sisi | origami | jingga, putih, biru | kiri
 - Y136-ClockworkPigeon: merpati pos mekanikal membawa surat | sayap mengepak, gear berputar | atas bumbung kota | sisi | steampunk | loyang, hijau lumut | kanan
 - Y137-DoorstepParcel: bungkusan palsu di muka pintu dengan label kail | bungkusan bergetar, lampu serambi, daun lalu | serambi rumah senja | hadapan | ilustrasi storybook | biru senja, kuning | kiri
 - Y138-HeartBait: lolipop hati dengan batang mata kail | kilauan berputar, sirap menitis | latar merah jambu | hadapan | 3D glossy | merah jambu, merah | kanan
 - Y139-LeakyDonation: balang derma dengan lubang bawah tanah | token jatuh terus ke terowong | meja dan bawah lantai | keratan rentas | keratan rentas flat | krim, hijau, tanah | kanan
-- Y140-MimicChest: peti harta bergigi menyamar | penutup mengunyah, lidah bergerak | gua | isometrik voxel | voxel | ungu, emas | kiri atas
+- Y140-IceHolePhone: lubang memancing ais atas skrin telefon | pelampung timbul tenggelam, salji turun | telefon beku | isometrik voxel | voxel | biru ais, merah | kiri atas
 - Y141-ReportButton: butang besar ditekan, sampul merah jadi serpihan | butang turun, gelombang kejut | meja produk | tiga suku | 3D shading SVG | putih, merah, biru | kiri
 - Y142-GoldPanMail: dulang mendulang memisahkan surat tulen | dulang berputar, pasir dan surat berpusar | sungai | atas | cat air | tembaga, air biru | kanan
 - Y143-FogRoadSign: papan amaran bergambar sampul di lebuh raya kabus | kabus lalu, garis jalan meluncur | lebuh raya subuh | perspektif | atmosfera gradient | kelabu, kuning | kiri
 - Y144-HarpoonTarget: tombak menembus sasaran bulat atas sampul | tombak datang, sasaran bergetar | latar geometri | sisi | bauhaus | merah, biru, kuning | kiri
 - Y145-WoodblockWhale: paus besar diburu mata kail kecil | paus melengkung, ombak bergulung | laut ribut | sisi | cetakan blok kayu | indigo, krim, merah | atas kanan
-- Y146-ChameleonInbox: sesumpah menyamar atas senarai e-mel | jalur warna menjalar di badan, mata berputar | dahan antara bar inbox | sisi | vektor corak | hijau, jingga | kanan atas
-- Y147-OctopusCalls: sotong kurita memegang banyak telefon | lengan melingkar, skrin berdering | bilik panggilan bawah laut | hadapan | tatu retro | teal, merah bata, krim | sudut atas
+- Y146-CuckooUrgency: jam burung kukuk menggesa dengan surat keluar | pintu terbuka, burung mekanikal keluar, bandul | dinding bercorak | hadapan | vektor corak | hijau, jingga | kanan
+- Y147-PoisonApple: epal berkilat menyembunyikan mata kail | titisan racun, kilauan berputar | hiasan bunga | hadapan | tatu retro | teal, merah bata, krim | sudut atas
 - Y148-CursorMoths: kursor berpusar ke api lampu seperti kelkatu | orbit mengecil dan pudar | malam gelap | hadapan | zarah canvas | hitam, amber | kiri
 - Y149-TackleBox: kotak umpan berisi ikon app sebagai gewang | gewang berkilau, dulang terbuka | meja kerja | atas knolling | knolling | hijau tentera, neon lembut | bawah
 - Y150-HookTessellation: tessellation ikan dan mata kail | corak bertukar rupa dan meluncur | permukaan corak | hadapan | tessellation | navy, koral, krim | tengah lembut
