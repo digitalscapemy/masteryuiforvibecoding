@@ -9,7 +9,7 @@ const STARS = Array.from({length: 120}, () => ({x: Math.floor(r() * PW), y: Math
 const BAY = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
 const SKY = ['#0b0d2e', '#14164a', '#232064', '#3b2b7c', '#5f3a8c', '#8f4a8f', '#c96283', '#f08a72'];
 const TQ = ['#073244', '#0b5566', '#118090', '#22abb0', '#5fd6cc', '#c4fbe6'], GD = ['#5a2d17', '#96531f', '#d98f2f', '#ffd061', '#fff2ad'], BR = ['#2e1631', '#53263c', '#83404a', '#b4664f', '#e0945f'];
-const RX = 66, HT = 88, BASE = 104, RIBS = 32;
+const RX = 66, HT = 88, BASE = 108, RIBS = 32;
 const prof = (v: number) => (v < 0.3 ? 1 + 0.1 * Math.sin((v / 0.3) * Math.PI) : Math.cos(((v - 0.3) / 0.7) * Math.PI / 2) ** 0.72 * (1 - 0) + 0.0);
 const draw = (c: CanvasRenderingContext2D, t: number) => {
   const px = (x: number, y: number, col: string, w = 1, h = 1) => { c.fillStyle = col; c.fillRect(x, y, w, h); };
@@ -48,8 +48,8 @@ const draw = (c: CanvasRenderingContext2D, t: number) => {
       px(CX + x, y, pal[Math.max(0, Math.min(pal.length - 1, Math.floor(l * pal.length + d)))]);
     }
   }
-  const ty = BASE - HT; px(CX - 2, ty - 3, GD[2], 5, 4); px(CX - 1, ty - 7, GD[3], 3, 3); px(CX, ty - 10, GD[3], 1, 4); px(CX - 1, ty - 7, GD[4]);
-  px(CX - 3, ty - 14, GD[3], 1, 3); px(CX + 3, ty - 14, GD[3], 1, 3); px(CX - 2, ty - 11, GD[3], 5, 1);
+  const ty = BASE - HT; px(CX - 2, ty - 3, GD[2], 5, 4); px(CX - 1, ty - 7, GD[3], 3, 3); px(CX, ty - 9, GD[3], 1, 3); px(CX - 1, ty - 6, GD[4]);
+  [[-1, 3], [-3, 2], [-4, 2], [-4, 2], [-4, 2], [-3, 2], [-2, 5]].forEach(([a, w], i) => px(CX + a, ty - 16 + i, i < 4 ? GD[4] : GD[3], w, 1)); px(CX + 2, ty - 11, GD[3], 2, 1);
   // tembok depan + obor
   for (let x = 120; x < PW; x++) for (let y = 142; y < PH; y++) { const bx = (x + (Math.floor((y - 142) / 5) % 2) * 5) % 10, by = (y - 142) % 5; px(x, y, bx === 0 || by === 0 ? BR[0] : BR[2 - (dith(x, y) > 0.62 ? 1 : 0)]); }
   for (let x = 118; x < PW; x += 10) { px(x, 137, BR[2], 6, 6); px(x, 137, BR[3], 6, 1); }

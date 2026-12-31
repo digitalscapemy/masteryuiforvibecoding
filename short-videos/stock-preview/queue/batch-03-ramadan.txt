@@ -18,3 +18,8 @@ M117-GonjongLine
 M118-WoodVineCarving
 M119-ToroganOkir
 M120-SixtyDomes
+M121-MultanTomb
+M122-LahoreKites
+M123-PixelMelonDome
+M124-BrickWave
+M125-PillarShadows
