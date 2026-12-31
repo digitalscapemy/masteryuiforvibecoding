@@ -23,8 +23,8 @@
 - F069-Dovecote: menara merpati | merpati mengorbit menara | tanah tinggi | sisi | papercut putih timbul | putih, biru muda | kiri
 - F070-GooseVane: penunjuk angin angsa | berpusing 3D pada tiang | bumbung bangsal | bawah ke atas | logam 3D-look | kuprum hijau, senja ungu | langit kiri
 - F071-PheasantGlass: ayam pegar | cahaya melalui kaca, ekor hidup | tingkap | sisi | stained glass | zamrud, delima, ambar | panel kaca pucat
-- F072-CamelChew: unta ternak | mengunyah, bulu mata, telinga | ladang gurun | potret dekat | poster rata bold | mustard, teal, pic | kiri
-- F073-YakBlizzard: yak bulu panjang | bulu ditiup angin salji | pergunungan | sisi | dakwat basah | hitam, kelabu, merah tasel | kiri atas
+- F072-HorseshoeSpin: ladam kuda | berputar 3D penuh, paku ladam mengorbit, semanggi beralun | ruang studio hijau | depan | emas 3D dikira | zamrud, emas, keluli | kiri (ganti CamelChew: hampir sama M302)
+- F073-PorcupineQuills: landak ternak | ombak melalui duri, mengunyah ubi kayu | padang malam berbulan | sisi | scratchboard | hitam, gading, jingga | kiri (ganti YakBlizzard: hampir sama M317)
 - F074-BarnOwlBox: burung hantu jelapang dalam kotak sarang | kepala berpusing, kelip mata | sawit malam | depan | gouache malam | biru malam, emas | kiri
 - F075-SwiftletHouse: rumah walit | kawanan walit berpusar masuk | pekan senja | jauh rendah | grafik kecerunan | koral, ungu, siluet | langit kiri
 - F076-KidBounce: anak kambing | melompat dari gelendong ke gelendong | halaman | depan | claymation | pastel | atas

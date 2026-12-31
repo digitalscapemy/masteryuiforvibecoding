@@ -19,8 +19,8 @@ F068-PeacockBatik
 F069-Dovecote
 F070-GooseVane
 F071-PheasantGlass
-F072-CamelChew
-F073-YakBlizzard
+F072-HorseshoeSpin
+F073-PorcupineQuills
 F074-BarnOwlBox
 F075-SwiftletHouse
 F076-KidBounce
