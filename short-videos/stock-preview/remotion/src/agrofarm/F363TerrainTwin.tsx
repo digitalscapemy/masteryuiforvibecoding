@@ -2,7 +2,7 @@ import React, {useLayoutEffect, useRef} from 'react';
 import {H, TAU, useT, W, wave} from '../lib';
 
 /** Kembar digital ladang: grid rupa bumi bergerak ke arah kamera, barisan tanaman titik, gelombang imbas dan menara data. */
-const P = 24, ZN = 46, XN = 74, CELL = 62; // P = tempoh rupa bumi (petak z)
+const P = 24, ZN = 46, XN = 80, CELL = 62; // P = tempoh rupa bumi (petak z)
 const hgt = (x: number, z: number) => { const a = (TAU * z) / P; return 95 * Math.sin(x / 7.5 + Math.sin(a) * 0.8) * (0.5 + 0.5 * Math.min(1, Math.abs(x) / 16)) + 60 * Math.cos(a * 2 + x / 6) * Math.min(1, Math.abs(x) / 9) + Math.max(0, Math.abs(x) - 14) ** 1.55 * 6.5; };
 
 export const F363TerrainTwin: React.FC = () => {
@@ -23,13 +23,13 @@ export const F363TerrainTwin: React.FC = () => {
       for (let k = XN; k >= 0; k--) { const x = k - XN / 2, q = pr(x, hgt(x, w0), z0); c.lineTo(q[0], q[1]); }
       c.closePath(); c.fillStyle = `rgb(${3 + hit * 14},${20 + hit * 90 + (1 - z0 / ZN) * 6},${30 + hit * 90})`; c.fill();
       c.lineWidth = Math.max(0.7, 2.4 - z0 / 18);
-      c.strokeStyle = `rgba(${70 + hit * 180},${220 + hit * 35},${215},${(0.32 + hit * 0.68) * fade})`; c.beginPath();
+      c.strokeStyle = `rgba(${70 + hit * 180},${220 + hit * 35},${215},${(0.55 + hit * 0.45) * fade})`; c.beginPath();
       for (let k = 0; k <= XN; k++) { const x = k - XN / 2, q = pr(x, hgt(x, w0), z0); k ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]); } c.stroke();
-      c.strokeStyle = `rgba(40,170,190,${0.26 * fade})`; c.beginPath();
+      c.strokeStyle = `rgba(40,170,190,${0.45 * fade})`; c.beginPath();
       for (let k = 0; k <= XN; k += 2) { const x = k - XN / 2, a = pr(x, hgt(x, w0), z0), b = pr(x, hgt(x, w0 + 1), z1); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); } c.stroke();
       // tanaman: batang bercahaya dalam lembah
       for (let k = -12; k <= 12; k++) {
-        const lane = ((k % 6) + 6) % 6; if (lane === 0) continue; const x = k * 1.0, hh = 34 + 24 * Math.sin(TAU * ((w0 % P) / P) * 3 + k * 0.6), g = hgt(x, w0), a = pr(x, g, z0), b = pr(x, g + hh * (1 + hit * 0.5), z0), v = 0.5 + 0.5 * Math.sin(TAU * ((w0 % P) / P) * 2 + k * 0.5), s = F / a[2];
+        const lane = ((k % 6) + 6) % 6; if (lane === 0) continue; const x = k * 1.0, hh = 52 + 16 * Math.sin(TAU * ((w0 % P) / P) * 3 + k * 0.6), g = hgt(x, w0), a = pr(x, g, z0), b = pr(x, g + hh * (1 + hit * 0.5), z0), v = 0.5 + 0.5 * Math.sin(TAU * ((w0 % P) / P) * 2 + k * 0.5), s = F / a[2];
         c.strokeStyle = `rgba(${90 + v * 160},${255 - (1 - v) * 40},${110},${(0.55 + hit * 0.45) * fade})`; c.lineWidth = Math.max(1, 5 * s); c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]);
         c.moveTo(a[0] - 15 * s, b[1] + 8 * s); c.quadraticCurveTo(a[0], b[1] + 24 * s, a[0], b[1] + 26 * s); c.quadraticCurveTo(a[0], b[1] + 24 * s, a[0] + 15 * s, b[1] + 8 * s); c.stroke();
         c.fillStyle = `rgba(${200 + v * 55},255,${170},${(0.75 + hit * 0.25) * fade})`; c.beginPath(); c.arc(b[0], b[1], Math.max(1.2, 6.5 * s * (1 + hit * 0.6)), 0, TAU); c.fill();

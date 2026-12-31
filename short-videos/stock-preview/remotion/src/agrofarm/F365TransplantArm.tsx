@@ -13,7 +13,7 @@ const Plug: React.FC<{x: number; y: number; t: number; i: number; s?: number; so
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     {soil && <><path d="M-17 -2L-11 34C-8 40 8 40 11 34L17 -2Z" fill="#5d3a26" /><path d="M-17 -2L-11 34C-9 37 -5 38 -2 38L-3 0Z" fill="#8a5a3c" /></>}
     <ellipse rx={17} ry={8} fill="#7a4e34" />
-    <g transform={`rotate(${wave(t, 2, i * 0.21) * 2.5})`}><path d="M-2.5 0C-3 -22 -2 -34 0 -50L4 -50C3 -34 3 -20 3 0Z" fill="#8cc63f" />
+    <g transform={`rotate(${wave(t, 2, i / 3) * 2.5})`}><path d="M-2.5 0C-3 -22 -2 -34 0 -50L4 -50C3 -34 3 -20 3 0Z" fill="#8cc63f" />
       {[[-66, 1], [64, 1], [-24, 0.86], [26, 0.82], [0, 0.6]].map(([a, k], j) => <g key={j} transform={`translate(1 ${j < 2 ? -30 : -46}) rotate(${a}) scale(${k})`}><path d="M0 0C-20 -14 -20 -40 0 -56C20 -40 20 -14 0 0Z" fill={j % 2 ? '#43a047' : '#66bb4a'} /><path d="M0 0C20 -14 20 -40 0 -56Z" fill="#a5d86a" opacity={0.7} /></g>)}</g>
   </g>
 );
@@ -44,18 +44,18 @@ export const F365TransplantArm: React.FC = () => {
       {idx.map((i) => {
         const x = X0 + 30 + i * G + shA - 30, k = Math.min(1, Math.max(0, (x - X0 + 40) / 50)) * Math.min(1, Math.max(0, (X0 + G * (N - 0.55) - x) / 40)); if (k <= 0) return null;
         const [a, b] = P(x, YA, 66), full = i < 4 || (i === 4 && !(u > 0.11));
-        return <g key={i} opacity={k}><Box x={x - 48} y={YA - 44} z={66} w={96} d={88} h={30} c={['#37474f', '#546e7a', '#263238']} /><ellipse cx={a} cy={b - 30} rx={27} ry={14} fill="#1b262c" />{full && <Plug x={a} y={b - 32} t={t} i={i + n * 0 + 2} s={1.05} />}</g>;
+        return <g key={i} opacity={k}><Box x={x - 48} y={YA - 44} z={66} w={96} d={88} h={30} c={['#37474f', '#546e7a', '#263238']} /><ellipse cx={a} cy={b - 30} rx={27} ry={14} fill="#1b262c" />{full && <Plug x={a} y={b - 32} t={t} i={i - n} s={1.05} />}</g>;
       })}
       {legs(YB, 150)}{belt(YB, 150)}{ridge(YB, 150, shB)}
       {/* bila lengan di atas dulang (belakang pasu) lukis dahulu */}
       {idx.map((i) => {
         const x = X0 + i * G + shB, k = Math.min(1, Math.max(0, (x - X0 + 40) / 50)) * Math.min(1, Math.max(0, (X0 + G * (N - 0.55) - x) / 40)); if (k <= 0) return null;
         const [a, b] = P(x, YB, 66), full = i > 4 || (i === 4 && u >= 0.55);
-        return <g key={i} opacity={k}><ellipse cx={a + 6} cy={b + 4} rx={50} ry={24} fill="#10181c" opacity={0.4} /><Pot x={a} y={b - 8} />{full && <Plug x={a} y={b - 60} t={t} i={i} s={1.05 + Math.max(0, i - 4) * 0.13} />}</g>;
+        return <g key={i} opacity={k}><ellipse cx={a + 6} cy={b + 4} rx={50} ry={24} fill="#10181c" opacity={0.4} /><Pot x={a} y={b - 8} />{full && <Plug x={a} y={b - 60} t={t} i={i - n + 1} s={1.05 + Math.max(0, (x - XP) / G) * 0.13} />}</g>;
       })}
       {/* pengepala */}
       <g>
-        {hold && <Plug x={gx} y={gy + 20} t={t} i={1} s={1.05} soil />}
+        {hold && <Plug x={gx} y={gy + 20} t={t} i={4 - n} s={1.05} soil />}
         {[-1, 1].map((d) => <path key={d} d={`M${gx + d * 24} ${gy - 62}L${gx + d * (hold ? 21 : 34)} ${gy - 10}L${gx + d * (hold ? 13 : 27)} ${gy + 26}`} stroke="#263238" strokeWidth={9} fill="none" strokeLinejoin="round" strokeLinecap="round" />)}
         <Box x={XP - 34} y={hy - 34} z={hz + 58} w={68} d={68} h={34} c={['#ffb27d', '#ff8a4c', '#d9601f']} />
         <Box x={XP - 13} y={hy - 13} z={hz + 92} w={26} d={26} h={Math.max(4, 372 - hz - 92)} c={['#fff', '#dfe8ea', '#a9bcc2']} />

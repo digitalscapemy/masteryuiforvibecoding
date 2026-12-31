@@ -29,7 +29,7 @@ export const F361WeatherMast: React.FC = () => {
       <rect width={W} height={H} fill={CR} />
       <rect width={W} height={760} fill="#e8d9b4" />
       {SKY.map((d, i) => <path key={i} d={d} fill={i % 6 === 2 ? BL : INK} opacity={0.82 - i * 0.014} transform={`translate(${wave(t, 1, i * 0.07) * 14} 0)`} />)}
-      <path d="M0 0H960V560H0Z" fill="#e8d9b4" opacity={0.55} />
+      <defs><linearGradient id="cs" x1="0" y1="0" x2="1" y2="0"><stop offset="0.2" stopColor="#e8d9b4" stopOpacity="0.62" /><stop offset="1" stopColor="#e8d9b4" stopOpacity="0" /></linearGradient></defs><rect width={1250} height={760} fill="url(#cs)" />
       <circle cx={1330} cy={420} r={330} fill={RED} /><circle cx={1330} cy={420} r={330} fill="none" stroke={INK} strokeWidth={6} />
       {Array.from({length: 23}, (_, i) => { const y = 110 + i * 28, h = Math.sqrt(Math.max(0, 330 ** 2 - (y - 420) ** 2)); return i > 6 && <path key={i} d={cut(1330 - h, y, h * 2, 0, 1 + (i - 6) * 0.62)} fill={CR} />; })}
       <Cloud x={420} y={190} s={1} t={t} ph={0.1} /><Cloud x={1720} y={250} s={0.8} t={t} ph={0.5} /><Cloud x={900} y={580} s={0.62} t={t} ph={0.75} />

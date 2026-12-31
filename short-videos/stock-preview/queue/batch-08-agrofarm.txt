@@ -8,3 +8,13 @@ F357-SoftGripper
 F358-StomataLens
 F359-CallusDish
 F360-GeneScissors
+F361-WeatherMast
+F362-NdviQuilt
+F363-TerrainTwin
+F364-OpticalSorter
+F365-TransplantArm
+F366-NightTractor
+F367-ValveManifold
+F368-DosingPump
+F369-PrismLeaf
+F370-PhenotypeScan

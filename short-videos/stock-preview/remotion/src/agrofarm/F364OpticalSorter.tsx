@@ -8,8 +8,8 @@ const K = 2; // pusingan setiap loop
 /** laluan: gelongsor condong, kemudian jatuh bebas; u 0..1 */
 const HITU = 0.54;
 const pos = (u: number, o: number, bad: boolean) => {
-  if (u < 0.34) { const v = u / 0.34, e = v * v * 0.55 + v * 0.45; return [900 + e * 330 - o * 0.55, 170 + e * 270 + o * 0.7]; }
-  const v = (u - 0.34) / 0.66; let x = 1230 + v * 170 - o * 0.55 * (1 - v * 0.4), y = 440 + v * 235 + v * v * 330 + o * 0.7;
+  if (u < 0.34) { const v = u / 0.34, e = v * v * 0.55 + v * 0.45; return [900 + e * 330 - o * 0.55, 196 + e * 272 + o * 0.7]; }
+  const v = (u - 0.34) / 0.66; let x = 1230 + v * 170 - o * 0.55 * (1 - v * 0.4), y = 468 + v * 215 + v * v * 322 + o * 0.7;
   if (bad && u > HITU) { const q = (u - HITU) / (1 - HITU); x += -40 * q - 420 * (1 - (1 - q) ** 2) * 1.0 + 0; y += 20 * q; }
   else if (u > HITU) { const q = (u - HITU) / (1 - HITU); x += 120 * q; }
   return [x, y];

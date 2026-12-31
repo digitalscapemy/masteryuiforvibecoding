@@ -27,7 +27,7 @@ const CL = [cloud(1), cloud(2), cloud(3)];
 export const F362NdviQuilt: React.FC = () => {
   const t = useT();
   // jarum menjahit sepanjang tepi ufuk: satu lintasan setiap loop
-  const nx = -160 + ((t * 1) % 1) * (W + 380), hop = Math.abs(Math.sin(TAU * t * 14)) * 34, ny = yb(Math.min(W + 60, Math.max(-60, nx)), 0) - 26;
+  const nx = -40 + ((t * 1) % 1) * (W + 1160), hop = Math.abs(Math.sin(TAU * t * 14)) * 34, ny = yb(Math.min(W + 60, Math.max(-60, nx)), 0) - 26;
   return (
     <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
       <defs>
