@@ -30,7 +30,7 @@
 - D028-WoodenToy: ambulans kayu | bergolek atas landasan bulatan | meja kanak-kanak | atas serong | ukiran kayu | birch, hijau | tengah
 - D029-OrganCooler: kotak penyejuk organ | wap sejuk, jantung menyala dalam kotak | meja serahan | rapat | render lembut | biru ais, merah | kanan
 - D030-TubeCapsule: kapsul tiub pneumatik | kapsul melesat dalam tiub kaca | dinding hospital | hadapan | kaca lutsinar | putih, turquoise | tengah bawah
-- D031-RadarFlight: radar penyelamat udara | jarum menyapu, titik helikopter | bilik kawalan | hadapan | HUD | hijau fosfor | kanan
+- D031-SearchBeam: lampu suluh helikopter mencari | kon cahaya menyapu, khemah merah ditemui | hutan pain malam | jauh | siluet cahaya | biru gelap, kuning | kiri atas
 - D032-GreenWave: lampu isyarat jadi hijau | giliran hijau mara, jejak lampu | persimpangan senja | perspektif jalan | bokeh | biru senja, hijau | kiri
 - D033-InkBridge: ambulans atas jambatan gantung | kabus mengalir, kenderaan melintas | teluk berkabus | jauh | dakwat sumi-e | kelabu, merah | atas
 - D034-HospitalShip: kapal hospital | terapung, rumah api menyapu | laut malam | sisi jauh | siluet cahaya | teal gelap, emas | atas
@@ -38,10 +38,10 @@
 - D036-FleetPattern: armada ambulans | baris bergerak bertentangan | ruang warna rata | isometrik | corak ulang | coral, putih | keseluruhan
 - D037-ResponderGear: jaket dan topi keledar tergantung | berayun, pemantul berkilau | bilik persalinan | hadapan | tekstil realistik (bergantung) | navy, kuning | kanan
 - D038-StopwatchRace: jam randik | ambulans kecil mengelilingi muka jam | ruang studio | hadapan | metafora | merah, krim | kiri
-- D039-TinyPlanet: planet kecil | dunia berputar bawah ambulans | angkasa pastel | sisi | tiny planet | hijau, biru | penjuru
+- D039-Windsock: kon angin helipad | kain berjalur menggelembung dan beralun | padang pendaratan fajar | rapat dari bawah | tekstil gradient | oren putih, langit pucat | kiri
 - D040-GlassHelicopter: helikopter kaca berwarna | rotor berputar, cahaya bergerak | tingkap | hadapan | stained glass | permata | penjuru
 - D041-StitchedAmbulance: ambulans sulaman | benang dijahit, roda bergerak | kain linen | atas | bordir | linen, merah, biru | kanan
-- D042-ParachuteCrates: peti ubat berpayung terjun | turun berayun, awan naik | langit | dari bawah | gouache | langit biru, oren | tengah kiri
+- D042-FloatPlane: pesawat apung ambulans | meluncur atas tasik, kipas berputar, riak | tasik gunung | sisi | gouache | teal, kuning | atas
 - D043-Hovercraft: hoverkraf penyelamat | kipas berputar, kabus air | dataran lumpur air surut | 3/4 belakang | flat bertekstur | kuning, kelabu | atas
 - D044-HairpinRoad: jalan gunung berliku | cahaya ambulans mendaki selekoh | gunung fajar | udara | garisan kontur | biru, jingga | kanan atas
 - D045-EvCharging: ambulans elektrik mengecas | tenaga mengalir dalam kabel, bar bateri | stesen cas | sisi | UI futuristik | putih, hijau limau | atas kanan
