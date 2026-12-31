@@ -50,4 +50,4 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - M097-BayramCandy: gula-gula bungkus raya | berpusing bergilir dalam corak | corak penuh | rata | pop corak | terang | tengah
 - M098-CrescentIcing: biskut bulan sabit | beg paip melukis icing | dulang pembakar | top-down | pastel pastri | mint, putih | kiri
 - M099-DateShake: susu kurma | pusaran dalam pengisar | kaunter | sisi | potongan grafik kaca | coklat susu | kanan
-- M100-WatermelonFan: hirisan tembikai | kipas hirisan membuka dan menutup | latar Bauhaus | rata | Bauhaus | merah, hijau | kiri
+- M100-DolmaRoll: dolma daun anggur | daun bergulung membalut inti nasi, kemudian melompat ke papan hidang yang bergerak | meja potongan kertas | top-down | kolaj guntingan kertas gaya Matisse | zaitun, biru, ros | kiri (ganti WatermelonFan, sama dengan F110)
