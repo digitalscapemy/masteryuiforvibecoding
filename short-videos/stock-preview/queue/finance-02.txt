@@ -16,3 +16,15 @@ W065-FrozenCoin
 W066-NoteFunnel
 W067-PusherArcade
 W068-AntlionPit
+W069-BlackHoleMoney
+W070-InkBleedNote
+W071-ChocoCoin
+W072-ZipperNote
+W073-CoinTunnel
+W074-DryTap
+W075-MouseCoin
+W076-MoneyPress
+W077-CoinWobble
+W078-SackTrail
+W079-SlotLoss
+W080-CoinShards
