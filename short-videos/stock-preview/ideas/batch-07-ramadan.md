@@ -26,16 +26,16 @@
 - M324-OryxDunes: oryx Arab | menoleh, bayang memanjang | gurun putih | sisi | art deco | putih + tembaga | kanan
 - M325-TurtleMosaic: penyu | mengayuh sirip | laut | dari atas | mozek | turquoise + zamrud | kanan
 - M326-WhalePointillism: paus bongkok | berenang, ekor beralun | laut bintang | sisi | pointillism canvas | ungu biru | atas
-- M327-MangroveFireflies: pokok berembang kelip-kelip | menyala serentak bergelombang | sungai kampung | paras air | siluet | hijau hitam + kuning | atas kiri
+- M327-ChameleonShift: sesumpah | gelombang warna merambat sepanjang sisik, mata berpusing, lidah menyambar | dahan hutan | sisi | sisik titik generatif | ungu tua + pelangi | kiri atas
 - M328-JungleWaterfall: air terjun hutan | air jatuh berlapis | hutan hujan | hadapan | papercut | zamrud | tengah atas
 - M329-CaveSkylight: gua cenote | tiang cahaya menyapu kolam | gua batu kapur | dalam gua | gradient sinematik | teal + hitam | kiri
 - M330-JeepDunes: 4x4 | memanjat gelung bukit pasir | gurun mainan | isometrik | isometrik | kuning + merah | sudut
 - M331-HomecomingVan: van balik kampung berbumbung bagasi | memandu menjauh, pokok meluncur ke arah kamera | jalan kampung senja | belakang van, perspektif satu titik | flat perspektif | hijau + jingga | atas
-- M332-PlaneWindow: tingkap kapal terbang | awan bergerak di luar | kabin | dalam kabin | realistik gradient | biru senja | kiri dinding
+- M332-SlotCanyon: ngarai sempit berlekuk | tiang cahaya menyapu, pasir mencurah | celah batu pasir | dalam ngarai melihat ke atas | lapisan gradient beralun | jingga + ungu | tengah
 - M333-PopupSuitcase: beg kembara | landskap kertas naik dari dalam beg | meja | depan atas | kertas pop-up 3D | merah + mint | atas
-- M334-VoyageMap: peta lama | laluan putus-putus dilukis, kapal kecil bergerak | peta kulit | atas meja | peta antik | sepia | kiri
-- M335-PeacockStitch: merak | ekor berkipas, jahitan berkilat bergilir | kain baldu | depan | bordir | biru + emas | atas
-- M336-ButterflyGlass: rama-rama | sayap membuka menutup | panel kaca | depan | stained glass | pelbagai warna | sisi
+- M334-DolphinLeap: lumba-lumba | melompat melengkung melintasi sabit, percikan | laut lepas | sisi | potongan grafik cetak skrin | koral + biru | atas
+- M335-DragonBloodTree: pokok darah naga Socotra | dahan bercabang bernafas, kabus lalu | dataran tinggi pulau | rendah | goresan scratchboard | hitam biru + emas | kiri
+- M336-SeahorseEnamel: kuda laut | terapung berpaut pada rumpai, sirip bergetar | taman laut | sisi | enamel cloisonne dawai emas | zamrud + oren | kiri
 - M337-BulbulRose: bulbul dan mawar | menyanyi, kelopak bergoyang | taman Parsi | sisi | miniatur Parsi | emas + hijau | kanan
 - M338-DragonflyLotus: pepatung | berlegar atas teratai | kolam | sisi | line art art nouveau | krim + hijau | atas kanan
 - M339-JellyfishLanterns: ubur-ubur | mengembang menguncup, sesungut beralun | laut dalam | sisi | neon | ungu + cyan | kiri
@@ -49,4 +49,4 @@
 - M347-GiraffeAcacia: zirafah | leher mencapai pokok akasia | savana Afrika Timur | sisi | siluet | merah senja | kiri
 - M348-MughalElephant: gajah berhias | belalai dan loceng berayun, telinga mengipas | halaman istana | sisi | miniatur Mughal | hijau + merah jambu | atas kanan
 - M349-ArabianHorse: kuda Arab | surai mengalir | ruang kosong | sisi kepala | satu garisan | gading + tembaga | kanan
-- M350-StarTrailArch: gerbang batu gurun | jejak bintang berputar | AlUla malam | rendah | canvas pendedahan panjang | biru + emas | atas kiri
+- M350-TravertinePools: teres travertin Pamukkale | air melimpah dari kolam ke kolam, wap | lereng putih | serong dari atas | kontur piksel canvas | putih + turquoise | kiri atas
