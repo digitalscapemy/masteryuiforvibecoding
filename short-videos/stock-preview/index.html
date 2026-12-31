@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ms">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video stok</title>
+<style>
+:root{color-scheme:dark;--bg:#12161a;--p:#1b2126;--l:#2c353b;--t:#eef1ef;--m:#a3aeb1;--a:#9fd356}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font:15px/1.45 system-ui,sans-serif}
+button,input,a{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+[hidden]{display:none!important}
+header{padding:18px 20px 0;display:flex;gap:12px 20px;flex-wrap:wrap;align-items:center}
+h1{font-size:22px;margin:0;margin-right:auto}
+#cari{width:min(260px,100%);padding:9px 12px;border-radius:8px;border:1px solid var(--l);background:var(--p)}
+#tab{display:flex;gap:4px;overflow-x:auto;padding:14px 20px 0;border-bottom:1px solid var(--l);position:sticky;top:0;background:var(--bg);z-index:2}
+#tab button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;cursor:pointer;white-space:nowrap;color:var(--m)}
+#tab [aria-selected=true]{color:var(--t);border-color:var(--a);font-weight:600}
+#info{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding:18px 20px}
+#info p{margin:0;color:var(--m);font-variant-numeric:tabular-nums}
+#info strong{color:var(--t)}
+.bar{width:180px;height:6px;border-radius:3px;background:var(--l);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--a)}
+.btn{display:inline-block;background:var(--p);border:1px solid var(--l);border-radius:8px;padding:9px 14px;text-decoration:none;cursor:pointer}
+.btn.u{background:var(--a);border-color:var(--a);color:#12161a;font-weight:600;margin-left:auto}
+main{padding:0 20px 40px;display:grid;gap:22px 16px;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr))}
+.k{background:none;border:0;padding:0;text-align:left;cursor:pointer;min-width:0}
+.k div{position:relative;aspect-ratio:16/9;background:var(--p);border-radius:8px;overflow:hidden}
+.k img,.k video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.k b{display:block;margin-top:8px;font-weight:600;overflow-wrap:anywhere}
+.k span{color:var(--m);font-size:13px}
+#kosong{padding:40px 20px;color:var(--m)}
+dialog{width:min(1180px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);border:1px solid var(--l);border-radius:12px;background:var(--bg);color:inherit;padding:0;overflow:auto}
+dialog::backdrop{background:#000b}
+dialog video{display:block;width:100%;aspect-ratio:16/9;max-height:64dvh;background:#000}
+.d{padding:16px 20px 20px;display:grid;gap:12px}
+.d h2{font-size:17px;margin:0;overflow-wrap:anywhere}
+.d p{margin:0;color:var(--m);max-width:80ch}
+.r{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:560px){.btn.u{margin-left:0;width:100%;text-align:center}}
+</style>
+<header><h1>Video stok</h1><input id="cari" type="search" placeholder="Cari dalam batch ini" aria-label="Cari dalam batch ini"></header>
+<div id="tab" role="tablist" aria-label="Batch"></div>
+<section id="info" hidden><p id="kira"></p><div class="bar" aria-hidden="true"><i></i></div><a class="btn u" id="zip"></a></section>
+<main id="grid"></main>
+<p id="kosong">Memuatkan…</p>
+<dialog id="dlg" aria-labelledby="nm">
+  <video id="vid" controls loop muted autoplay playsinline></video>
+  <div class="d"><h2 id="nm"></h2><p id="tj"></p>
+    <div class="r"><button class="btn" id="q4">Main 4K asal</button><a class="btn" id="dl">Muat turun MP4</a><button class="btn" data-c="title">Salin tajuk</button><button class="btn" data-c="kwa">Salin keyword Adobe</button><button class="btn" data-c="kws">Salin keyword Shutterstock</button><button class="btn" id="tutup">Tutup</button></div></div>
+</dialog>
+<script>
+const $ = (i) => document.getElementById(i), saiz = (b) => b >= 1e9 ? (b / 1e9).toFixed(2) + ' GB' : (b / 1e6).toFixed(1) + ' MB';
+const pv = (v, e) => '/v/preview/' + v.name.replace(/\.mp4$/, e) + '?t=' + v.at;
+let D = [], per = 100, B = 1, cur, big = false;
+const el = (t, p = {}, ...c) => { const e = Object.assign(document.createElement(t), p); e.append(...c); return e; };
+function lukis() {
+  const ids = [...new Set(D.map((v) => v.batch))];
+  $('tab').replaceChildren(...ids.map((b) => {
+    const e = el('button', { textContent: `Batch ${b} (${D.filter((v) => v.batch === b).length})`, onclick: () => { B = b; history.replaceState(0, '', '#' + b); lukis(); } });
+    e.setAttribute('role', 'tab'); e.setAttribute('aria-selected', b === B); return e;
+  }));
+  const all = D.filter((v) => v.batch === B), s = $('cari').value.trim().toLowerCase();
+  const v = all.filter((x) => (x.name + ' ' + x.title + ' ' + x.kwa).toLowerCase().includes(s));
+  $('info').hidden = !all.length;
+  $('kira').replaceChildren(el('strong', { textContent: `${all.length} / ${per} video` }), ` · ${saiz(all.reduce((n, x) => n + x.size, 0))}${all.length >= per ? ' · batch lengkap' : ''}`);
+  document.querySelector('.bar i').style.width = Math.min(100, all.length / per * 100) + '%';
+  $('zip').href = '/zip/' + B; $('zip').textContent = `Muat turun ZIP batch ${B} (${all.length} video + CSV)`;
+  $('grid').replaceChildren(...v.map((x) => {
+    const w = el('div', {}, el('img', { src: pv(x, '.jpg'), alt: '', loading: 'lazy' }));
+    const main = () => { if (!w.querySelector('video')) w.append(el('video', { src: pv(x, '.mp4'), muted: true, loop: true, autoplay: true, playsInline: true })); };
+    const henti = () => w.querySelector('video')?.remove();
+    return el('button', { className: 'k', onclick: () => buka(x), onmouseenter: main, onmouseleave: henti, onfocus: main, onblur: henti }, w, el('b', { textContent: x.name.replace(/-4K60\.mp4$/, '') }), el('span', { textContent: `4K 60fps · ${saiz(x.size)}` }));
+  }));
+  $('kosong').hidden = v.length > 0; $('kosong').textContent = D.length ? 'Tiada video sepadan dengan carian.' : 'Belum ada video.';
+}
+function sumber() { $('vid').src = big ? '/v/' + cur.key : pv(cur, '.mp4'); $('q4').textContent = big ? 'Main preview ringan' : 'Main 4K asal'; $('vid').play().catch(() => {}); }
+function buka(x) { cur = x; big = false; $('nm').textContent = x.name; $('tj').textContent = x.title || ''; $('dl').href = '/v/' + x.key + '?dl'; sumber(); $('dlg').showModal(); }
+$('q4').onclick = () => { big = !big; sumber(); };
+$('tutup').onclick = () => $('dlg').close();
+$('dlg').onclose = () => { $('vid').pause(); $('vid').removeAttribute('src'); $('vid').load(); };
+$('dlg').onclick = (e) => { if (e.target === $('dlg')) $('dlg').close(); };
+document.querySelectorAll('[data-c]').forEach((b) => { const t = b.textContent; b.onclick = async () => { try { await navigator.clipboard.writeText(cur[b.dataset.c] || ''); b.textContent = 'Disalin'; } catch { b.textContent = 'Gagal disalin'; } setTimeout(() => { b.textContent = t; }, 1500); }; });
+$('cari').oninput = lukis;
+fetch('/api').then((r) => { if (!r.ok) throw r.status; return r.json(); }).then((j) => {
+  D = j.videos; per = j.per; const h = +location.hash.slice(1); B = D.some((v) => v.batch === h) ? h : D[0]?.batch || 1; lukis();
+}).catch(() => { $('kosong').textContent = 'Senarai video gagal dimuatkan. Muat semula page ini.'; });
+</script>
+</html>
