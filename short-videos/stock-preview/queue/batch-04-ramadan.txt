@@ -26,3 +26,9 @@ M175-SarongPlaid
 M176-PandanMat
 M177-CoilBasket
 M178-FoodCover
+M179-SilkTassels
+M180-SilkReeling
+M181-TanneryVats
+M182-DyedSkeins
+M183-LeatherPouf
+M184-LeatherBraid
