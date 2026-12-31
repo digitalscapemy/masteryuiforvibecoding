@@ -22,7 +22,7 @@
 - D320-ColdBox: kotak sejuk vaksin | penutup membuka, wap sejuk melimpah, vial naik | pentas ais | isometrik | mainan voxel | biru ais, jingga | kiri
 - D321-VaccineFridge: peti sejuk vaksin | bar suhu bergerak, rak lampu bergilir | dinding farmasi | depan simetri | flat grafik | teal, putih | kiri
 - D322-DomeTown: kubah kaca melindungi pekan | virus melantun pada kubah | diorama atas meja | sudut tinggi | diorama | hijau lembut, merah | atas
-- D323-UvRobot: robot lampu UV membasmi bilik | menara lampu berputar menyapu cahaya, kuman padam | bilik kosong | perspektif | cahaya volumetrik | ungu | kiri
+- D323-DoorHandle: tombol pintu berkuman | kain mikrofiber menyapu, kuman bercahaya padam | pintu kayu | close-up | cahaya volumetrik | ungu, loyang | kiri
 - D324-MistArch: gerbang kabus nyahkuman | muncung menyembur kabus bergelombang | pintu masuk bangunan | satu titik | minimal seni bina | kelabu, aqua | tepi
 - D325-HepaCut: penulen udara | zarah disedut melalui lipatan penapis | ruang tamu | keratan rentas | line art berwarna | pasir, biru | kanan
 - D326-TcellGlass: sel T mencengkam sel dijangkiti | sentuhan berdenyut, sinar | tingkap | depan | stained glass | biru kobalt, merah delima | tepi
@@ -43,10 +43,10 @@
 - D341-CuttingBoards: papan potong berkod warna | kuman hilang di bawah air basuhan | dapur | top-down | grafik pola | merah, hijau, biru, kuning | kanan
 - D342-ClayFilter: penapis air berlapis | air keruh menitis jadi jernih | dapur luar | keratan | potongan kayu cetak | tanah liat, biru | kiri
 - D343-BoilGerms: cerek mendidih bunuh kuman | buih naik, kuman pecah, wap | dapur | pelan | blueprint | biru, putih | kanan
-- D344-Autoclave: autoklaf pensteril | pintu bulat berputar, wap, jarum tekanan | bilik steril | depan | ukiran lama | sepia, hijau | kiri
+- D344-TissueBox: kotak tisu | helai tisu ditarik naik beralun, titisan bersin terperangkap | meja tepi katil | depan | ukiran lama | sepia, hijau | kiri
 - D345-ImmuneCastle: istana imun dikepung kuman | meriam antibodi, kuman menyerbu | bukit | panorama | sulaman permaidani | krim, merah, hijau | atas
 - D346-PenicilliumHead: kulat penisilin | berus spora melepas rantai spora | kertas herbarium | makro tegak | botani vintaj | hijau kebiruan, krim | kanan
 - D347-ZoneDiscs: ujian antibiotik cakera | zon jernih membesar mengecil | agar | top-down | tekstur agar | amber, putih | kanan
 - D348-VirusKaleido: kaleidoskop virus | corak mekar berputar | abstrak | simetri | kaleidoskop | magenta, sian, emas | tengah lembut
 - D349-NasalMist: vaksin semburan hidung | botol ditekan, kabus halus menyembur | latar studio | sisi | airbrush | aqua, koral | kanan
-- D350-PatchNeedles: tampalan jarum mikro | tampalan turun, jarum larut dalam kulit | lapisan kulit | keratan makro | 3D gradient bersih | ungu muda, kulit madu | atas
+- D350-SugarCube: vaksin titis oral atas kiub gula | titisan jatuh, kiub meresap warna | piring kaca | makro | 3D gradient bersih | merah jambu, putih | kiri
