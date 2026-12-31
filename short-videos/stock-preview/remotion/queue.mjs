@@ -24,6 +24,7 @@ for (;;) {
   }
   const mine = [...have].filter((x) => new RegExp(`-${t}\\d{3}-`).test(x) && Math.ceil(+x.match(/-[A-Z](\d{3})-/)[1] / 50) === n).length;
   const ids = fs.existsSync(q) ? fs.readFileSync(q, 'utf8').split(/\s+/).filter(Boolean) : [];
+  if (process.env.ORDER === 'rev') ids.reverse(); // VM pembantu: mula dari hujung senarai
   const id = ids.find((i) => !have.has(`${nameOf(i)}-4K60.mp4`) && (fail[i] ?? 0) < 3);
   if (!id) { if (mine >= +target) { log('SIAP', mine); break; } await sleep(20); continue; }
   const s = Date.now(), mp4 = path.join(root, 'export-4k', `${nameOf(id)}-4K60.mp4`);
