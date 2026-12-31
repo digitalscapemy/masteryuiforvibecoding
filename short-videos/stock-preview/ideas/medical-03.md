@@ -2,7 +2,7 @@
 subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - D101-HeartChambers: jantung belah empat ruang | injap buka tutup, sel mengalir ikut arah | latar krim bersih | keratan depan | ilustrasi rata keratan rentas | merah, biru, krim | kiri
 - D102-VesselTunnel: terowong salur darah | sel merah berguling menghala kamera | dalam arteri | satu titik lenyap | canvas 3D | merah tua, jingga | tengah terang
-- D103-EcgRidges: rabung denyut ECG | denyut merambat dari garis ke garis | ruang gelap | condong depan | garis rabung (ridgeline) | nila, koral | atas
+- D103-PressureWave: tiub arteri elastik | bonjolan tekanan merambat sepanjang salur setiap degup | studio lembut | sisi condong | tiub 3D berkilat kiraan sendiri | koral, krim, teal | atas
 - D104-PaperHeart: jantung anatomi kertas berlapis | lapisan berdegup berperingkat | meja kertas | atas | papercut | koral, pic, teal | kiri
 - D105-BloodBagFill: beg darah pada penimbang goyang | beg mengisi dan surut, dulang mengocak | pusat derma | depan | still life studio | merah, putih, hijau pudar | kanan
 - D106-AneroidGauge: tolok tekanan darah aneroid | jarum naik, turun berdenyut, pam dimampat | meja klinik | dekat 3/4 | logam realistik | navy, krom | kiri
@@ -10,8 +10,8 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - D108-CapillaryBed: jambatan kapilari arteri ke vena | sel bertukar warna semasa merentas | tisu | sisi | garis bercabang (line art) | merah ke biru, putih | atas bawah
 - D109-VoxelHeart: jantung kiub | kiub naik turun ikut denyut | alas isometrik | isometrik | voxel | merah, pastel ungu | kiri
 - D110-FacetHeart: jantung segi permata | cahaya beralih antara muka segi, degup | ruang gradien | depan | low-poly | magenta, jingga | kanan
-- D111-OximeterClip: oksimeter klip | skrin bar dan gelombang, cahaya merah berdenyut | meja licin | 3/4 | render produk | putih, sian | kanan
-- D112-StethoscopeLoop: stetoskop melingkar bentuk hati | denyut cahaya melalui tiub | meja kayu pudar | atas | flat lay | teal, kayu | tengah hati
+- D111-VeinValves: injap sehala dalam vena | sel naik, injap menutup menahan arus balik, otot menghimpit | betis dalam | keratan menegak | keratan pastel berbutir | biru, lilac, pic | kiri
+- D112-LipidBoats: bot lipoprotein atas sungai darah | bot kecil mengutip butir lemak, hanyut | sungai salur | 3/4 atas | buku cerita kanak-kanak | merah, kuning, teal | atas
 - D113-PlateletPatch: platelet menampal celah dinding salur | platelet datang, melekat, jejaring fibrin terbentuk | dinding salur | makro sisi | claymation | merah, kuning | atas
 - D114-RollingLeukocyte: sel putih bergolek atas dinding salur | berguling, tali selektin melekat dan lepas | endotelium | makro rendah | mikroskop elektron berwarna | ungu, kelabu | atas
 - D115-ValveBloom: injap aorta tiga daun | membuka dan menutup | bulatan | atas tepat | mandala radial | delima, emas | keliling
@@ -31,7 +31,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - D129-HeartPantry: makanan sihat disusun bentuk hati | setiap bahan berputar bergilir | meja | atas | knolling | hijau, merah, krim | tepi
 - D130-SaltPressure: garam menaikkan turus tekanan | garam jatuh, salur mengetat, turus naik | latar poster | depan | infografik geometri | kuning, merah, navy | kanan
 - D131-MercuryBox: manometer raksa antik | raksa naik turun berdenyut | meja pejabat lama | depan | still life vintaj | mahogani, perak | kiri
-- D132-TransplantCooler: kotak sejuk jantung derma | kabus, cahaya berdegup, penutup terapung | hangar gelap | 3/4 | sinematik gradien | biru sejuk, merah | kiri
+- D132-FrozenHeart: hati dalam bongkah ais | cahaya hangat berdegup, titisan cair, kabus | lantai gelap | depan rendah | sinematik gradien | biru sejuk, merah | kiri
 - D133-ClockworkHeart: jantung mekanikal | gear, omboh, injap wap | bengkel | depan | steampunk | loyang, tembaga | kanan
 - D134-CentrifugeSpin: pemisah darah berputar | rotor berpusing, lapisan plasma terpisah | mesin | atas tepat | grafik radial teknikal | kelabu, merah, kuning | sudut
 - D135-MarrowFactory: tulang sebagai kilang sel darah | sel keluar atas tali sawat | dalam tulang | keratan sisi | kartun keratan | gading, merah, teal | atas
@@ -40,7 +40,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - D138-StringCardioid: kardioid seni tali | benang berputar mengikut pendaraban | papan kayu | depan | seni tali | navy, emas, koral | tepi
 - D139-VectorLoop: gelung vektor jantung | titik cahaya melukis gelung | skrin osiloskop bulat | depan | fosfor osiloskop | hijau, hitam | kiri
 - D140-CrimsonDelta: delta sungai merah seperti salur | air berkilau mengalir ke laut | dari udara | satelit | landskap udara | merah, pasir, teal | laut kanan
-- D141-HeartLungMachine: mesin jantung paru | pam roller berputar, darah biru jadi merah | bilik bedah | depan | ilustrasi teknikal garis tebal | putih, merah, biru | atas
+- D141-CardiacCycleDial: dail kitaran jantung | gelang fasa berputar, hati kecil menguncup di pusat | latar terang | depan | dail infografik radial | teal, koral, krim | kanan
 - D142-HeartBalloon: belon udara panas bentuk hati | terapung, api berdenyut, awan | lembah pagi | jauh | buku cerita | pic, merah, biru | kiri
 - D143-HeartMetronome: metronom berbandul hati | bandul berayun tetap | atas piano | depan | poster retro | mustard, merah, coklat | kanan
 - D144-SickleRiso: sel sabit antara sel bulat | hanyut dan berputar | plasma | atas | risograph | merah jambu, biru, kertas | tengah
