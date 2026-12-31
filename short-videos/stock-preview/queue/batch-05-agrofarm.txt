@@ -33,3 +33,8 @@ F232-StarchPolar
 F233-LupinDabs
 F234-TempehBloom
 F235-SeedDrill
+F236-PaddyGlass
+F237-Lumbung
+F238-MudGranary
+F239-DelftWindmill
+F240-OxThreshFloor
