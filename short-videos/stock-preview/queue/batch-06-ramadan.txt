@@ -3,3 +3,13 @@ M252-WaterClock
 M253-CandleClock
 M254-MarbleSundial
 M255-ArmillarySphere
+M256-CelestialGlobe
+M257-SextantEngraving
+M258-GimbalCompass
+M259-KamalNavigation
+M260-StarTrailsFort
+M261-MilkyWaySalt
+M262-ObservatoryDome
+M263-MeridianArc
+M264-EyepieceHilal
+M265-DotGlobeTerminator
