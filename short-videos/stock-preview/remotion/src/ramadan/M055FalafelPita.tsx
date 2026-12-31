@@ -3,7 +3,7 @@ import {AbsoluteFill} from 'remotion';
 import {H, mulberry32, pulse, TAU, useT, W, wave} from '../lib';
 
 /** Poster retro: bebola falafel melompat masuk ke poket pita. */
-const N = 4;
+const N = 3, O = 0.42;
 const CR = (() => { const r = mulberry32(15); return Array.from({length: 34}, () => { const a = r() * TAU, d = Math.sqrt(r()) * 62; return {x: Math.cos(a) * d, y: Math.sin(a) * d, r: 3 + r() * 9, k: Math.floor(r() * 3)}; }); })();
 const GR = (() => { const r = mulberry32(25); return Array.from({length: 240}, () => ({x: r() * W, y: r() * H, r: 1 + r() * 2.4, o: 0.05 + r() * 0.12})); })();
 const G = 960;
@@ -19,8 +19,8 @@ const Ball: React.FC = () => (<g><circle r={76} fill="#7a4315" /><circle r={70} 
 
 export const M055FalafelPita: React.FC = () => {
   const t = useT();
-  const land = Array.from({length: N}, (_, i) => pulse(t, i / N, 0.035)).reduce((a, b) => a + b, 0);
-  const balls = Array.from({length: N * 3}, (_, i) => ({u: ((t * N + i) % (N * 3))})).filter((b) => b.u < 3);
+  const land = Array.from({length: N}, (_, i) => pulse(t, (i - O) / N, 0.035)).reduce((a, b) => a + b, 0);
+  const balls = Array.from({length: N * 3}, (_, i) => ({u: ((t * N + i + O) % (N * 3))})).filter((b) => b.u < 3);
   return (
     <AbsoluteFill style={{background: '#f2c14b'}}>
       <svg viewBox={`0 0 ${W} ${H}`}>
@@ -49,7 +49,7 @@ export const M055FalafelPita: React.FC = () => {
           {/* saus tahini */}
           <path d={`M-330 -300C-200 -262 -60 -262 60 -272C60 ${-200 + wave(t, 1) * 22} 20 ${-196 + wave(t, 1) * 22} 16 -250C-10 -250 -40 -250 -60 -250C-64 ${-120 + wave(t, 1, 0.3) * 30} -112 ${-120 + wave(t, 1, 0.3) * 30} -116 -252C-150 -254 -180 -256 -200 -262C-204 ${-190 + wave(t, 1, 0.6) * 20} -244 ${-190 + wave(t, 1, 0.6) * 20} -246 -270C-280 -276 -310 -284 -330 -300Z`} fill="#fff6e2" />
         </g>
-        {Array.from({length: N}, (_, i) => Array.from({length: 7}, (_, k) => { const f = (((t - i / N) % 1) + 1) % 1, p = f * 5; if (p > 1) return null; const a = -Math.PI * (0.12 + k * 0.127); return <path key={`${i}${k}`} transform={`translate(${1370 + Math.cos(a) * (190 + p * 170)} ${560 + Math.sin(a) * (120 + p * 190)}) rotate(${k * 50 + p * 120}) scale(${Math.max(0.001, Math.sin(p * Math.PI)).toFixed(3)})`} d="M0 -16C12 -10 12 10 0 16C-12 10 -12 -10 0 -16Z" fill={k % 2 ? '#5d962c' : '#fff6e2'} />; }))}
+        {Array.from({length: N}, (_, i) => Array.from({length: 7}, (_, k) => { const f = (((t - (i - O) / N) % 1) + 1) % 1, p = f * 5; if (p > 1) return null; const a = -Math.PI * (0.12 + k * 0.127); return <path key={`${i}${k}`} transform={`translate(${1370 + Math.cos(a) * (190 + p * 170)} ${560 + Math.sin(a) * (120 + p * 190)}) rotate(${k * 50 + p * 120}) scale(${Math.max(0.001, Math.sin(p * Math.PI)).toFixed(3)})`} d="M0 -16C12 -10 12 10 0 16C-12 10 -12 -10 0 -16Z" fill={k % 2 ? '#5d962c' : '#fff6e2'} />; }))}
         {GR.map((g, i) => <circle key={i} cx={g.x} cy={g.y} r={g.r} fill="#6b3208" opacity={g.o} />)}
       </svg>
     </AbsoluteFill>

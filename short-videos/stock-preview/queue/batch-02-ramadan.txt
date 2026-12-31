@@ -2,3 +2,9 @@ M051-SambusaFry
 M052-PideOven
 M053-SimitOrbit
 M054-HummusSwirl
+M055-FalafelPita
+M056-MaamoulMold
+M057-QatayefFold
+M058-SandCoffee
+M059-TulipTea
+M060-TagineLid
