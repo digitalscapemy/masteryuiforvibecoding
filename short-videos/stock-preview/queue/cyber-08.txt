@@ -1,6 +1,5 @@
 Y351-InsulatorFlash
 Y352-SubstationArc
-Y353-CanalLock
 Y354-ClarifierTanks
 Y355-CoolingTowers
 Y356-TurbineShadow
@@ -12,7 +11,6 @@ Y361-BackupGenerator
 Y362-DispatchMap
 Y363-ControlTower
 Y364-HoldingPattern
-Y365-BaggageBelt
 Y366-SplitFlapScramble
 Y367-RailPointsSwitch
 Y368-SpokeAirways
@@ -23,7 +21,6 @@ Y372-JunctionChaos
 Y373-RotaryParking
 Y374-FareGates
 Y375-StreetlampRow
-Y376-HydrantBurst
 Y377-ValveMaze
 Y378-ChemicalDosing
 Y379-BucketWheel
@@ -48,3 +45,6 @@ Y397-MosaicTrain
 Y398-DrawbridgeStitch
 Y399-TramRainWires
 Y400-InfrastructureRings
+Y353-GeothermalField
+Y365-TunnelBorer
+Y376-DesalinationMembrane

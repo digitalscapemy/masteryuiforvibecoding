@@ -2,7 +2,7 @@
 
 - Y351-InsulatorFlash: rentetan penebat seramik voltan tinggi | arka elektrik merambat antara cakera, kabel bergetar | langit ribut | makro bawah | makro realistik | biru ribut, coklat seramik, putih | kiri
 - Y352-SubstationArc: pencawang elektrik | arka elektrik pada pengubah, suis terbuka tertutup | tapak pencawang | isometrik | isometrik | navy, kuning, sian | atas
-- Y353-CanalLock: pintu air terusan kapal | paras air naik turun, kapal kargo terapung, pintu dibuka tanpa arahan | terusan | keratan sisi | keratan rentas | biru, kelabu, merah | atas
+- Y353-GeothermalField: loji geoterma dengan keratan kerak bumi | magma bergelora, air turun dan wap naik dalam telaga, satu telaga merah melampau tekanan | dataran gunung berapi | keratan sisi | keratan rentas | jingga, coklat, biru | atas
 - Y354-ClarifierTanks: tangki penjernih loji air | lengan pengaut berputar, satu tangki bertukar warna | loji air | aerial | top-down bertekstur | turquoise, hijau, merah | kanan
 - Y355-CoolingTowers: menara penyejuk loji kuasa | wap mengepul, rangka digital menyapu menara | tasik | luas | low-poly | biru sejuk, merah jambu | kiri
 - Y356-TurbineShadow: ladang angin | bilah berputar, awan kertas lalu, satu turbin berhenti merah | bukit laut | luas | papercut | biru muda, putih, coral | atas
@@ -14,7 +14,7 @@
 - Y362-DispatchMap: peta bandar penghantaran ambulans | kenderaan berjalan di jalan, laluan bertukar merah | peta | top-down | peta kartografi | krim, biru, merah | kiri
 - Y363-ControlTower: menara kawalan lapangan terbang | antena radar berputar, garis penerbangan melengkung | senja | bawah | fosfor garis canvas | hijau fosfor, hitam | kanan
 - Y364-HoldingPattern: kapal terbang beratur berpusing di atas awan | pesawat mengelilingi gelung bertingkat, suar berdenyut di bawah | atas awan | tinggi | perspektif canvas | biru subuh, putih, merah | kiri
-- Y365-BaggageBelt: tali sawat bagasi lapangan terbang | bagasi beredar, satu bagasi bercahaya pepijat | terminal | top-down | claymation-look | kuning, kelabu, biru | tengah
+- Y365-TunnelBorer: mesin korek terowong | kepala pemotong berputar, batu berguguran, cincin amaran merah | terowong bawah tanah | depan simetri | realistik gradient | kuning, kelabu, merah | tepi kanan
 - Y366-SplitFlapScramble: papan kepak berpetak warna tanpa huruf | kepak berpusing dalam gelombang menjadi merah kemudian biru | dinding terminal | makro | mekanikal retro | hitam, kuning, merah | kiri
 - Y367-RailPointsSwitch: wesel landasan kereta api | lidah rel beralih, dua kereta api mainan lalu | trek model | top-down | mainan kayu | kayu, merah, hijau | kiri bawah
 - Y368-SpokeAirways: rangkaian laluan udara hab dan jejari | titik bergerak dari hab, laluan padam dan pulih | latar putih | depan | grafik transit | pelbagai warna, putih | kanan
@@ -25,7 +25,7 @@
 - Y373-RotaryParking: menara letak kereta berputar | palet kereta beredar menegak seperti roda, satu palet merah | bandar | depan | geometri flat | lavender, kuning, merah | kiri kanan
 - Y374-FareGates: get tiket automatik stesen | kepak kaca membuka dan menutup dalam gelombang | stesen | depan | Swiss minimal | putih, merah, biru | atas
 - Y375-StreetlampRow: deretan lampu jalan persiaran | lampu padam berturutan dan menyala semula, pantulan air | tepi sungai | luas | siluet berlapis | indigo, emas | atas
-- Y376-HydrantBurst: pili bomba memancut | air menyembur melengkung, penutup bergetar | kaki lima bandar | depan | makro air | biru air, merah, kelabu | kanan
+- Y376-DesalinationMembrane: membran penyahgaraman | zarah garam ditahan, titis air bersih menembusi, liang merah bocor | makro dalam tiub | sisi | makro air | biru air, putih, merah | kanan
 - Y377-ValveMaze: labirin paip dan injap | injap berputar bergilir, cecair bertukar laluan | bilik pam | depan | steampunk ukiran | tembaga, hijau tua | tengah kiri
 - Y378-ChemicalDosing: tangki dos kimia loji | pengacau berputar, paras cecair naik melebihi garis selamat | loji | keratan depan | keratan rentas | putih, ungu, hijau | kiri
 - Y379-BucketWheel: jengkaut roda baldi lombong gergasi | roda berputar mencedok, sawat bergerak | lombong terbuka | sisi | ukiran lino | hitam, jingga, krim | kiri atas
