@@ -19,7 +19,7 @@ export const W033WreckingBall: React.FC = () => {
       <svg width={W} height={H}>
         <defs>{DOTS('w33b', blue, 13, 3.6, 25)}{DOTS('w33l', blue, 15, 2.2, 25)}{DOTS('w33r', red, 13, 3.4, 65)}{DOTS('w33w', '#f3ead8', 13, 3, 25)}</defs>
         <circle cx={1500} cy={330} r={235} fill={red} opacity={0.9} /><circle cx={1508} cy={334} r={235} fill="url(#w33w)" opacity={0.5} />
-        {[0, 1, 2].map((i) => { const x = ((i * 760 - t * 760) % 2280 + 2280) % 2280 - 300; return <path key={i} transform={`translate(${x} ${150 + i * 70})`} d="M0 40a34 34 0 0 1 20 -64a56 56 0 0 1 104 -14a44 44 0 0 1 76 78Z" fill="url(#w33l)" />; })}
+        {[0, 1, 2].map((i) => { const x = ((i * 760 - t * 2280) % 2280 + 2280) % 2280 - 300; return <path key={i} transform={`translate(${x} ${150 + i * 70})`} d="M0 40a34 34 0 0 1 20 -64a56 56 0 0 1 104 -14a44 44 0 0 1 76 78Z" fill="url(#w33l)" />; })}
         <path d={`M0 ${GY}V760H90V700H170V790H260V650H340V740H430V${GY}Z`} fill="url(#w33b)" opacity={0.75} /><path d={`M0 ${GY}V764H94V704H174V794H264V654H344V744H434V${GY}`} fill="none" stroke={blue} strokeWidth={4} opacity={0.6} />
         <rect y={GY} width={W} height={150} fill={blue} /><rect y={GY + 4} width={W} height={150} fill="url(#w33w)" opacity={0.25} />
         <g stroke={blue} strokeWidth={13} fill="none" strokeLinejoin="round"><path d="M270 930L640 40M350 930L720 40" />{Array.from({length: 9}, (_, i) => { const u = i / 9, v = (i + 1) / 9; return <path key={i} strokeWidth={7} d={`M${270 + 370 * u} ${930 - 890 * u}L${350 + 370 * v} ${930 - 890 * v}M${350 + 370 * u} ${930 - 890 * u}L${270 + 370 * v} ${930 - 890 * v}`} />; })}<path d="M120 700L680 44" strokeWidth={5} /></g>

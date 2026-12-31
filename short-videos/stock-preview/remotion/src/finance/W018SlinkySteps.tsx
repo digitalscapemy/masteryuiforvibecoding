@@ -23,7 +23,7 @@ export const W018SlinkySteps: React.FC = () => {
           <radialGradient id="w18s"><stop offset="0" stopColor="#6b3a55" stopOpacity=".5" /><stop offset="1" stopColor="#6b3a55" stopOpacity="0" /></radialGradient>
           <linearGradient id="w18r" x1="0" x2="1"><stop offset="0" stopColor="#c42a30" /><stop offset=".5" stopColor="#ff6a58" /><stop offset="1" stopColor="#c42a30" /></linearGradient>
         </defs>
-        {Array.from({length: 7}, (_, i) => { const x = ((i * 380 - t * 760) % 2660 + 2660) % 2660 - 300, y = 130 + ((i * 167) % 330); return <g key={i} opacity={0.6}><circle cx={x} cy={y} r={34 + (i % 3) * 22} fill="none" stroke="#fff" strokeWidth={12} /><circle cx={x + 190} cy={y + 150} r={10} fill="#fff" /></g>; })}
+        {Array.from({length: 7}, (_, i) => { const x = ((i * 380 - t * 2660) % 2660 + 2660) % 2660 - 300, y = 130 + ((i * 167) % 330); return <g key={i} opacity={0.6}><circle cx={x} cy={y} r={34 + (i % 3) * 22} fill="none" stroke="#fff" strokeWidth={12} /><circle cx={x + 190} cy={y + 150} r={10} fill="#fff" /></g>; })}
         {Array.from({length: 11}, (_, q) => { const i = st - 3 + q, c = ((i % K) + K) % K, x = X(i), y = Y(i); return (
           <g key={i}>
             <path d={`M${x + 122} ${y}l46 -34V1200h-46Z`} fill={COL[c]} /><path d={`M${x + 122} ${y}l46 -34V1200h-46Z`} fill="#7a4a66" opacity={0.3} />
