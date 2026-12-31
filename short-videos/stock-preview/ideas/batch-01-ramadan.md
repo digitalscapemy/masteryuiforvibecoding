@@ -1,0 +1,53 @@
+# Batch 01 Ramadan (M001–M050)
+Format: `- <id>: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
+
+- M001-DateSplit: kurma terbelah dua | belahan membuka-menutup, benang karamel meregang | studio gelap | makro sisi | render makro gradient | mahogani, ambar | kiri
+- M002-LentilSoupSteam: sup dal dalam mangkuk tembaga | wap berpusar jadi lingkaran | meja linen | atas (top-down) | flat lay | jingga kunyit, tembaga | kanan
+- M003-CannonIftar: meriam lama | tembakan, asap bergulung dan hilang | benteng kota waktu senja | sisi | poster retro berbutir | bata, teal | langit kiri
+- M004-MesaharatiDrum: gendang sahur tergantung | gendang berayun, tingkap menyala bergilir | lorong batu lama | aras mata | ukiran kayu (woodcut) | nila, kuning | kiri
+- M005-PrayerRugLoom: sejadah separuh siap | sikat turun, baris benang bertambah lalu digulung | bengkel tenun | depan | tekstil pixel simpul | merah delima, krim | sisi kanan
+- M006-AttarBottle: botol kristal attar | cecair berpusar, biasan bergerak | atas cermin | depan | kaca facet / prisma | ungu, sampanye | kanan
+- M007-OudSmoke: mabkhara | asap jadi jalur arabesque | latar hijau gelap | sisi rendah | line art mengalir (ribbon) | zamrud, emas | kanan
+- M008-WuduRipples: titisan air | riak bulat merebak | kolam batu putih | 3/4 atas | minimal 3D-look | aqua pucat, tembaga | kiri
+- M009-SandHourglass: jam pasir | pasir turun, kota pasir naik lalu runtuh berkitar | ruang kosong | depan | siluet pasir berbutir | madu, malam biru | kiri kanan
+- M010-AstrolabeGears: astrolab loyang | cincin dan rete berputar lawan arah | atas baldu | terus depan makro | gravur loyang (engraving) | loyang, biru dakwat | kiri
+- M011-MoonPhaseTiles: jubin fasa bulan | jubin membalik ikut gelombang fasa | dinding | depan | CSS 3D transform | gading, biru kelabu | tengah lapang
+- M012-CamelCaravan: kafilah unta | berjalan di rabung, parallax | gurun | jauh sisi | siluet berlapis | merah jambu senja | langit
+- M013-CharityBox: tabung kaca derma | syiling jatuh terus, timbunan bernapas | meja ceria | depan | flat vektor tebal | hijau pudina, emas | kiri
+- M014-ZakatGrain: neraca beras | lengan timbang naik turun, beras menitis | latar kertas | depan simetri | risograph dua warna | biru, oren pic | atas
+- M015-HennaTable: kon inai | garis inai terlukis dan pudar | kertas atas meja | top-down | line art sapuan inai | tanah liat, blush | kiri
+- M016-InkCalligraphyTools: pena buluh dan bekas dakwat | dakwat berpusar dalam air | meja penulis | 3/4 atas | marbling / sumi | hitam, kertas kuning | kanan
+- M017-IlluminatedMargin: bingkai manuskrip berhias | sulur mekar keliling | helaian terbuka | depan | miniatur / iluminasi | lapis lazuli, emas | tengah
+- M018-TileKiln: jubin dalam relau | bara menyala, haba beralun | bengkel seramik | keratan rentas | keratan rentas berbara | arang, oren | kiri
+- M019-GlassblowLamp: kaca cair di hujung paip | mengembang dan mengecut, berpusing | studio kaca | sisi | glow volumetrik gradient | oren lebur, biru gelap | atas
+- M020-CopperHammer: dulang tembaga | titik tukul berkilat ikut spiral | bangku kerja | terus atas | logam timbul (repousse) | tembaga, hijau patina | kanan
+- M021-BazaarSpices: gunungan rempah | roda bakul berputar radial | gerai pasar | terus atas radial | flat lay grafik radial | pelbagai rempah | tengah
+- M022-BazaarCanopy: kain pasar | kain beralun, jalur cahaya menyapu | lorong pasar | dari bawah ke langit | kain lut cahaya berlapis | terakota, turquoise | celah langit
+- M023-KuihTray: dulang kuih | kuih melantun bergilir | meja | isometrik | isometrik | hijau pandan, pink | sisi
+- M024-BuburLambuk: kawah bubur | senduk mengacau, wap | halaman kampung | sisi | cat air | hijau pucat, kelabu | langit
+- M025-LemangFire: buluh lemang | api menjilat, buluh dipusing | tepi unggun malam | sisi rendah | papercut api | hitam, oren, hijau | atas
+- M026-RoseSyrupIce: gelas sirap | ais jatuh terapung, sirap berpusar | meja pastel | belahan gelas | glossy vektor 3D-look | pink ros | kanan
+- M027-TeaPourArc: teko dan gelas teh pudina | teh mengalir tinggi | meja Maghribi | sisi | mid-century grafik | hijau zaitun, mustard | kiri
+- M028-BaklavaLayers: baklava | lapisan terpisah dan bercantum, madu menitis | latar krim | 3/4 | exploded view | emas, pistachio | kanan
+- M029-KunafaTurn: dulang kunafa | dulang berputar, sepotong ditarik keju menegang | meja gelap | 3/4 | claymation-look | oren, putih keju | kiri
+- M030-PomegranateGems: biji delima | biji berkelip dan berputar seperti permata | latar gelap | makro | low-poly permata | ruby | kanan
+- M031-FigTreeCourt: pokok tin | dahan bergoyang, bayang daun di dinding | laman putih | depan | dinding cahaya-bayang | putih, hijau, ungu | kiri
+- M032-OliveBranchShadow: bayang ranting zaitun | bayang menyapu ikut angin, zaitun bergolek | atas kertas | top-down | minimal bayang lembut | sage, beige | tengah
+- M033-JasmineGate: pintu besi tempa dililit melur | daun pintu membuka, kelopak gugur | taman petang | depan | botani art nouveau | biru senja, putih | tengah pintu
+- M034-FelucaNile: feluca | layar berayun, air berjalur | sungai Nil | sisi | geometri Bauhaus | oren, biru nil | langit
+- M035-CappadociaStone: rumah batu cerobong | lampu menyala bergilir, belon udara naik | lembah batu | udara jauh | low-poly lukisan gouache | lavender, pic | langit
+- M036-MudBrickMosque: masjid lumpur Sahel | burung keliling, bayang matahari beralih | dataran pasir | depan | linocut blok cetak | tanah, kobalt | langit
+- M037-PagodaMosque: masjid pagoda | kabus mengalir, burung bangau | gunung | lukisan gulung | sumi-e dakwat | kertas, hitam, cinabar | kanan
+- M038-ModernMosque: masjid konkrit | jalur cahaya celah menyapu lantai | ruang solat kosong | dalam, perspektif | render seni bina minimal | konkrit, cahaya panas | dinding
+- M039-StiltMosqueTide: surau bertiang | air pasang surut, sampan naik turun | pantai bakau | sisi | keratan rentas air separuh | hijau laut, krim | langit
+- M040-IglooStars: khemah kaca | aurora beralun, salji turun | padang salji | jauh | aurora kabus gradient | hijau, biru ais | langit
+- M041-UnderDome: tangga pilin menara | spiral berputar tanpa henti | dalam menara | terus atas dari bawah | op-art hipnotik | batu krim, teal | tengah
+- M042-ShoesRow: susunan selipar | sepasang selipar melompat masuk barisan bergilir | tangga masjid | depan | flat komik lucu | cerah campur | atas
+- M043-PrayerBeadsWave: tasbih | manik beralun seperti gelombang bunyi | ruang gelap | sisi | kinetik partikel 3D | jed, hitam | atas bawah
+- M044-StringStarWeb: seni tali atas paku | tali terlukis satu demi satu | papan kayu | depan | string art | walnut, benang pastel | kiri
+- M045-OrigamiStars: bintang kertas | melipat dan membuka | latar karton | depan | origami facet | pic, teal, krim | celah
+- M046-KnitMoon: bulan sabit kait | jahitan mengalir, bebola benang berputar | selimut kait | dekat | tekstur kait (stitch grid) | navy, mustard | kanan
+- M047-ClayVillage: kampung plastisin | lampu menyala bergilir, asap cerobong | bukit mini | 3/4 | diorama plastisin | pastel hangat | langit
+- M048-PixelBazaar: bazar | wap, lampu berkelip, kucing berjalan | jalan malam | sisi | pixel art canvas | neon 16 warna | langit
+- M049-BlueprintDome: pelan kubah | garis terlukis dan terpadam | kertas pelan | elevasi | blueprint | biru, putih | kiri
+- M050-GiftEnvelope: sampul raya dan reben | sampul membuka, reben beralun keluar | latar cerah | depan | grafik pop tebal | hijau, magenta, kuning | kiri
