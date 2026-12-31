@@ -14,8 +14,8 @@ const BL = many(8, 15, (r, i) => ({x: 330 + i * 86, w: 70 + r() * 40, h: 90 + r(
 
 export const W230SafeTightrope: React.FC = () => {
   const t = useT();
-  const u = 0.5 - 0.5 * Math.cos(TAU * t), x = 560 + u * 780, sag = 34 + 92 * (4 * ((x - 330) / 1260) * (1 - (x - 330) / 1260)), y = 560 + sag, v = Math.sin(TAU * t), tl = v * 8 + wave(t, 5) * 2.6, mw = wave(t, 1) * 12;
-  const rope = (dy: number) => `M330 ${560 + dy}Q${(330 + x) / 2} ${560 + sag * 0.55 + dy} ${x} ${y + dy}Q${(1590 + x) / 2} ${560 + sag * 0.55 + dy} 1590 ${560 + dy}`;
+  const u = 0.5 - 0.5 * Math.cos(TAU * t), x = 560 + u * 780, sag = 34 + 92 * (4 * ((x - 330) / 1260) * (1 - (x - 330) / 1260)), y = 560 + sag, v = Math.sin(TAU * t), tl = v * 3 + wave(t, 5) * 1.2, mw = wave(t, 1) * 12;
+  const rope = (dy: number) => `M330 ${560 + dy}Q${(330 + x) / 2} ${560 + sag * 0.55 + dy} ${x - 84} ${y + dy}L${x + 84} ${y + dy}Q${(1590 + x) / 2} ${560 + sag * 0.55 + dy} 1590 ${560 + dy}`;
   return (
     <AbsoluteFill style={{background: '#f08a3c'}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>

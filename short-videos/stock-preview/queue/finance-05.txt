@@ -23,3 +23,13 @@ W222-DialMacro
 W223-VaultTunnel
 W224-PixelBankStorm
 W225-GavelTremor
+W226-ScaffoldRepair
+W227-SandBank
+W228-IceBank
+W229-GoldSeam
+W230-SafeTightrope
+W231-HydraulicJack
+W232-BankGlassWindow
+W233-TimeLock
+W234-LaserVault
+W235-ClockTowerBack

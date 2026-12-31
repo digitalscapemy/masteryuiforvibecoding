@@ -27,7 +27,7 @@ export const W229GoldSeam: React.FC = () => {
     <AbsoluteFill style={{background: '#14130f'}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
         <defs>
-          {L('co', 0, '#8a8272', '#fffdf5 .28', '#e9e2d0 .55', '#7d7463 .88', '#4c463a')}{L('au', 2, '#fff0a8', '#e0a02a .4', '#fff6cf .55', '#b8781a')}{G('bg', '#4a4436', '#201d17 .55', '#0c0b08')}{L('cp', 1, '#fffdf5', '#c9c0ab')}{G('gw', '#ffc94d 0 .5', '#ffc94d 1 0')}
+          {L('co', 0, '#8a8272', '#fffdf5 .28', '#e9e2d0 .55', '#7d7463 .88', '#4c463a')}{L('au', 2, '#fff0a8', '#e0a02a .4', '#fff6cf .55', '#b8781a')}{G('bg', '#4a4436', '#201d17 .55', '#14130f')}{L('cp', 1, '#fffdf5', '#c9c0ab')}{G('gw', '#ffc94d 0 .5', '#ffc94d 1 0')}
           {parts.map(([u, d, k]) => <clipPath key={k} id={`p${k}`}><path d={`M${u ? lin(u) : '900 -200L1800 -200'}L${d ? lin([...d].reverse()) : '1800 1300L900 1300'}Z`} /></clipPath>)}
         </defs>
         <rect width={W} height={H} fill="#14130f" /><circle cx={1360} cy={520} r={1100} fill="url(#bg)" />
