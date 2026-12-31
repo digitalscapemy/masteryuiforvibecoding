@@ -53,13 +53,13 @@ export const Y303BabyMonitorNursery: React.FC = () => {
             return <g key={i}><path d={`M${x} ${y}L${x + sw} ${y + 90}`} stroke="#a07a62" strokeWidth={3} /><g transform={`translate(${x + sw} ${y + 120}) scale(${s}) rotate(${sw * 3})`}>{i % 2 ? <><path d={blob(170 + i, 0, 0, 34, 32)} fill={c} opacity={0.55} /><path d={blob(175 + i, 2, 2, 31, 29)} fill={c} opacity={0.6} /></> : <><path d={STAR} fill={c} opacity={0.6} /><path d={STAR} transform="scale(0.88)" fill={c} opacity={0.7} /></>}</g></g>;
           })}
         </g>
+        {/* gelombang */}
+        {Array.from({length: 5}, (_, i) => { const k = (t * 2 + i / 5) % 1, q = 170 + k * 420, o = Math.sin(Math.PI * k); return <circle key={i} cx={mx} cy={my - 60} r={q} fill="none" stroke="#69b9d6" strokeWidth={16 - k * 9} opacity={o * 0.4 * (1 - bad * 0.7)} />; })}
+        {Array.from({length: 5}, (_, i) => { const k = (t * 3 + i / 5) % 1, q = 170 + k * 420, o = Math.sin(Math.PI * k); const n = 72; return <path key={i} d={Array.from({length: n + 1}, (_, j) => { const a = (j / n) * TAU, z = q + ((j % 2) * 2 - 1) * (9 + 10 * k); return `${j ? 'L' : 'M'}${mx + Math.cos(a) * z} ${my - 60 + Math.sin(a) * z}`; }).join('')} fill="none" stroke="#e2433f" strokeWidth={9 - k * 4} strokeLinejoin="round" opacity={o * 0.62 * bad} />; })}
         {/* laci */}
         <path d={blob(200, 560, 1010, 470, 34, 0.05)} fill="#7c5a48" opacity={0.28} />
         <Wash d={R3(210, 150, 730, 820, 270)} c="#8fcdbb" e="#4c9682" o={0.42} /><Wash d={R3(214, 120, 700, 880, 44)} c="#6fb8a3" e="#3f8571" o={0.5} />
         {[0, 1].map((k) => <g key={k}><path d={rr(220 + k, 190 + k * 384, 778, 356, 180)} fill="#d6f2e8" opacity={0.45} stroke="#4c9682" strokeWidth={3} /><path d={blob(226 + k, 368 + k * 384, 866, 20, 18)} fill="#e0955c" opacity={0.9} /></g>)}
-        {/* gelombang */}
-        {Array.from({length: 5}, (_, i) => { const k = (t * 2 + i / 5) % 1, q = 170 + k * 420, o = Math.sin(Math.PI * k); return <circle key={i} cx={mx} cy={my - 60} r={q} fill="none" stroke="#69b9d6" strokeWidth={16 - k * 9} opacity={o * 0.4 * (1 - bad * 0.7)} />; })}
-        {Array.from({length: 5}, (_, i) => { const k = (t * 3 + i / 5) % 1, q = 170 + k * 420, o = Math.sin(Math.PI * k); const n = 72; return <path key={i} d={Array.from({length: n + 1}, (_, j) => { const a = (j / n) * TAU, z = q + ((j % 2) * 2 - 1) * (9 + 10 * k); return `${j ? 'L' : 'M'}${mx + Math.cos(a) * z} ${my - 60 + Math.sin(a) * z}`; }).join('')} fill="none" stroke="#e2433f" strokeWidth={9 - k * 4} strokeLinejoin="round" opacity={o * 0.62 * bad} />; })}
         {/* monitor bayi */}
         <path d={blob(240, mx, 704, 190, 18, 0.05)} fill="#2f5d50" opacity={0.35} />
         <Wash d={[0, 1, 2].map((k) => `M${mx + 74} 400L${mx + 84 + k} 262C${mx + 86} 240 ${mx + 118} 240 ${mx + 118} 262L${mx + 122} 410Z`)} c="#f0e2d2" e="#b99c86" o={0.7} />

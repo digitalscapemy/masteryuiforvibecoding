@@ -31,15 +31,15 @@
 - Y379-BucketWheel: jengkaut roda baldi lombong gergasi | roda berputar mencedok, sawat bergerak | lombong terbuka | sisi | ukiran lino | hitam, jingga, krim | kiri atas
 - Y380-SeabedPipelinePatrol: saluran gas dasar laut dengan dron penjaga | dron bawah air menyusur, buih kebocoran dikesan | dasar laut | sisi | kedalaman gradient | biru dalam, hijau, amber | atas
 - Y381-ShipSpoofChart: kapal dagang pada carta laut | kedudukan palsu berganda mengelilingi kapal sebenar | carta laut | top-down | carta nautika antik | krim, biru pudar, merah | kanan
-- Y382-NavigationBuoy: boya navigasi laut | boya terumbang-ambing, lampu berdenyut, isyarat palsu merah | laut malam | luas | risograph | navy, kuning, coral | kiri
-- Y383-EscalatorSurge: eskalator berkeratan rentas | anak tangga bergerak mengelilingi gear, motor merah | stesen | keratan sisi | keratan rentas flat | biru langit, putih, oren | kiri atas
+- Y382-OffshorePlatform: pelantar minyak di laut | ombak beralun, suar membakar, kren berpusing, isyarat palsu merah | laut senja | luas | risograph | navy, kuning, coral | kiri
+- Y383-ChairliftHalt: kerusi gantung resort bersalji | kerusi bergerak pada kabel, salji turun, motor stesen merah | gunung | luas | flat Nordic | biru langit, putih, oren | kiri atas
 - Y384-LouverFacade: fasad kinetik bangunan pintar | bilah tingkap berputar dalam gelombang, satu bahagian merah | bangunan | depan | op-art | hitam putih, merah | sekata
 - Y385-FrequencyMeter: meter analog kekerapan grid | jarum berayun ke zon merah dan kembali | panel bakelit | makro | retro makro realistik | hitam, gading, merah | kiri
-- Y386-BreakerRow: barisan tuil pemutus litar | tuil jatuh satu demi satu dalam gelombang | panel | isometrik dekat | soft 3D | putih, hijau, merah | atas
-- Y387-MusicBoxCity: kotak muzik dengan bandar berputar | silinder dan bandar mini berputar, engkol merah digerakkan sendiri | meja | tiga suku | mainan kayu | merah baldu, emas, biru | kiri
+- Y386-FuseRow: barisan fius kaca | filamen putus berkilat satu demi satu kemudian pulih | panel | makro | soft 3D | putih, tembaga, merah | atas
+- Y387-AutomatonTown: automaton kayu berengkol dengan bandar mini | sesondol berputar mengangkat bangunan bergilir, engkol merah berpusing sendiri | meja | depan | mainan kayu | merah bata, emas, biru | kiri
 - Y388-PlasmaSphere: bebola plasma melindungi bandar mini | kilat menari dari teras ke kaca | meja gelap | depan | elektrik canvas | ungu, magenta, biru | kanan
 - Y389-ReactorCore: teras reaktor bercahaya biru | rod kawalan turun naik, buih dan cahaya berdenyut | kolam reaktor | atas serong | glow canvas | biru elektrik, hitam, merah | kiri
-- Y390-RotaryPress: mesin cetak putar akhbar | gelung kertas mengalir melalui penggelek, jalur merah menyelit | kilang cetak | sisi | art deco | hijau botol, emas, krim | atas
+- Y390-SteelRolling: kilang gelek keluli | kepingan membara meluncur atas penggelek, percikan | kilang | sisi | art deco | hijau botol, emas, jingga | atas
 - Y391-PixelPlatform: platform kereta bawah tanah | kereta tiba dan pergi, pintu skrin buka tutup, lampu berkelip | stesen | depan | pixel art | ungu kelabu, oren, turquoise | atas
 - Y392-ParcelSorter: hab pengisihan bungkusan | bungkusan beralih ke pelongsor salah | hab logistik | tiga suku tinggi | kolaj kadbod | kadbod, biru, merah | atas
 - Y393-MineVentilation: lombong bawah tanah berkeratan | kipas udara berputar, troli bergerak, lampu amaran | bukit | keratan sisi | kapur papan hitam | hitam arang, putih, kuning | atas

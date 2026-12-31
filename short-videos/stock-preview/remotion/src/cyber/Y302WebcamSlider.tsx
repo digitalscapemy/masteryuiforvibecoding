@@ -25,7 +25,6 @@ export const Y302WebcamSlider: React.FC = () => {
           <radialGradient id="ledg"><stop offset="0" stopColor={led} stopOpacity="0.85" /><stop offset="0.25" stopColor={led} stopOpacity="0.32" /><stop offset="1" stopColor={led} stopOpacity="0" /></radialGradient>
           <linearGradient id="scrn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#1f7a8c" /><stop offset="0.5" stopColor="#39b6a6" /><stop offset="1" stopColor="#1d4a73" /></linearGradient>
           <linearGradient id="spill" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stopColor="#4fe0cf" stopOpacity="0.35" /><stop offset="1" stopColor="#4fe0cf" stopOpacity="0" /></linearGradient>
-          <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ff4a5a" stopOpacity="0.42" /><stop offset="1" stopColor="#ff4a5a" stopOpacity="0" /></linearGradient>
           <radialGradient id="shd"><stop offset="0.5" stopColor="#000" stopOpacity="0.75" /><stop offset="1" stopColor="#000" stopOpacity="0" /></radialGradient>
           <linearGradient id="gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#fff" stopOpacity="0" /><stop offset="0.5" stopColor="#fff" stopOpacity="0.09" /><stop offset="1" stopColor="#fff" stopOpacity="0" /></linearGradient>
           <clipPath id="lens"><circle cx={LX} cy={LY} r={168} /></clipPath><clipPath id="slc"><rect x={390} y={240} width={960} height={460} rx={150} /></clipPath>
@@ -59,7 +58,6 @@ export const Y302WebcamSlider: React.FC = () => {
         <circle cx={262} cy={LY} r={230} fill="url(#ledg)" opacity={0.75 + 0.2 * wave(t, 5)} /><circle cx={262} cy={LY} r={21} fill="#0a0b0c" /><circle cx={262} cy={LY} r={14} fill={led} /><circle cx={257} cy={LY - 5} r={4} fill="#fff" opacity={0.85} />
         {/* mikrofon */}
         {[1480, 1530, 1580].map((x) => <g key={x}><circle cx={x} cy={LY} r={10} fill="#060708" /><path d={`M${x - 9} ${LY + 5}A10 10 0 0 0 ${x + 9} ${LY + 5}`} stroke="#79828c" strokeWidth={2} fill="none" /></g>)}
-        <path d={`M${LX - 150} ${LY + 60}L${LX - 420} 878H${LX + 420}L${LX + 150} ${LY + 60}Z`} fill="url(#cone)" opacity={(1 - safe) * (0.55 + 0.2 * wave(t, 4))} clipPath="none" />
       </svg>
     </AbsoluteFill>
   );
