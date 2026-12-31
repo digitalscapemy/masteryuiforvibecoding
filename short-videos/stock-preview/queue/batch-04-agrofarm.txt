@@ -18,3 +18,8 @@ F167-EggplantClay
 F168-PepperKaleido
 F169-CucumberTendril
 F170-GourdTunnel
+F171-BeetInk
+F172-GarlicExplode
+F173-TomatoMosaic
+F174-BokChoyGrid
+F175-LemongrassInk
