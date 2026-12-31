@@ -7,9 +7,9 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - K203-SortingChutes: tali sawat menyusun bungkusan ke tiga gelongsor warna | bungkusan jalan, lencong ikut warna | hab agihan | isometrik | isometrik | teal, kuning, koral | atas kiri
 - K204-CommunityFridge: peti sejuk komuniti di kaki lima | pintu membuka, rak terisi satu demi satu | dinding bata waktu senja | depan | ilustrasi rata bertekstur | biru muda, bata, kuning | kiri
 - K205-Steelyard: dacing batang dengan bungkusan dan batu ladung menggelongsor | batang condong, imbang semula | bengkel lama | sisi | ukiran garis (engraving) | sepia, hitam | kanan atas
-- K206-CoolerMist: kotak penyejuk berisi bungkusan dan ais | penutup dibuka, kabus sejuk melimpah | dek kayu tepi tasik | tiga suku | 3D lembut gradient | sian, putih, jingga | kanan
+- K206-ServingHatch: tingkap hidang di dinding dewan, talam makanan keluar | bidai naik turun, talam meluncur, cahaya hangat | dewan komuniti | depan | ilustrasi mid-century | hijau pudar, mustard, bata | kiri
 - K207-DroneDrop: dron menghantar kotak ke rumah bumbung rata | turun, lepas kotak, naik ke rumah sebelah | kampung gurun | udara serong | low-poly | pasir, terakota, sian | atas
-- K208-RouteMap: peta kejiranan, laluan agihan dari masjid ke rumah | garis putus mengalir, pin rumah menyala bergilir | bandar kecil | top-down | peta kartografi rata | krim, hijau pudina, merah | kanan
+- K208-OrbitTable: periuk kongsi sebagai matahari, rumah kecil mengorbit menerima cahaya | orbit integer, titis cahaya bergerak keluar | angkasa rata | depan | vektor kosmik | indigo, oren, pudina | kanan
 - K209-PixelFlats: flat bertingkat, bungkusan muncul di setiap tingkap | troli tangga naik, tingkap menyala | pangsapuri malam | depan | pixel art | ungu, kuning, biru | kiri
 - K210-StreetKitchen: khemah dapur jalanan dengan kawah besar | sudip mengacau, api dan wap | lorong pasar malam | depan rendah | plastisin (claymation look) | merah, krim, biru malam | kiri
 - K211-BowlRing: gelang mangkuk berputar bawah senduk menuang sup | setiap mangkuk penuh bila tiba | meja kayu biru | top-down | gouache bertekstur | biru, kuning kunyit | kanan
@@ -33,7 +33,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - K229-PhoneShares: telefon memilih bahagian korban, ikon haiwan dan bar | kad menatal, bar penuh, denyut tekan | atas permukaan gradient | serong depan | UI kaca | lavender, hijau, putih | kiri
 - K230-SevenPiecePuzzle: puzzle kayu lembu tujuh kepingan | kepingan terangkat bergilir dan masuk | meja kayu | top-down | mainan kayu | tujuh warna, maple | kiri
 - K231-CanLine: tin daging korban berlabel biri-biri di barisan pengetinan | penutup turun, tin bergerak | kilang makanan | sisi | poster retro | merah, krim, teal | atas
-- K232-ReliefTents: khemah pelarian menyala apabila kotak bantuan tiba | trak kecil lalu, lampu khemah naik | dataran batu senja | udara serong | diorama tanah liat rata | kelabu ungu, amber | atas
+- K232-BasketWheel: roda besar membawa bungkusan dari kampung lembah ke kampung bukit | roda berputar ikut simetri, bakul kekal tegak | lereng bukit | sisi | diorama tanah liat | kelabu ungu, amber, hijau | atas
 - K233-FridgeMagnets: magnet biri-biri dan bulan pada pintu peti | magnet menyusun semula jadi bulatan | dapur | makro depan | plastik berkilat | pudina, merah, kuning | kanan
 - K234-VoxelStack: bungkusan voxel membina piramid | bata demi bata naik dan turun | platform terapung | isometrik | voxel | ungu muda, kraf, merah | kiri
 - K235-SheepBank: tabung biri-biri seramik menelan syiling polos | syiling jatuh, tabung menganjal | studio | sisi | 3D seramik berkilat | merah jambu, emas | kiri
@@ -42,12 +42,12 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - K238-SolarColdBox: peti sejuk vaksin-gaya solar untuk daging di kampung terpencil | tenaga mengalir, kompresor berputar | pelan teknikal | elevasi | blueprint | biru, putih | kanan
 - K239-PaperBagParade: beg kertas mengembang, berjalan dan penuh | setiap beg mengembang bergilir | pentas kertas | depan | stop motion kertas | kraf, merah jambu, biru | atas
 - K240-OrigamiFleet: perahu kertas membawa bungkusan kecil di anak sungai | hanyut, berputar halus, riak | sungai taman | udara | origami | putih, hijau air | kiri
-- K241-GivingTree: pokok berbuah bungkusan jatuh ke bakul | buah membesar, gugur, bakul melompat | padang bunga | depan | seni rakyat | merah, hijau, hitam | kiri kanan atas
+- K241-EndlessTable: meja panjang merentas bukit dan rumah, alas berjalan membawa hidangan | alas dan hidangan mengalir melepasi pintu rumah | desa berbukit | depan | seni rakyat | merah, hijau, hitam | atas
 - K242-RippleVillage: titisan membentuk gelombang yang menyalakan rumah | gelang riak, rumah terapung naik | tasik malam | serong | konsentrik minimal | hijau tua, emas | atas
 - K243-CascadeBowls: mangkuk kaca bertingkat melimpah butir cahaya | butir melimpah ke mangkuk bawah | ruang gelap | depan | zarah canvas | emas, hitam | kiri
 - K244-SnowSled: kereta luncur berisi bungkusan di pekan bersalji Balkan | salji turun, tanglung berayun, lereng bergerak | pekan kubah salji | sisi | buku cerita musim sejuk | biru, putih, merah | atas
 - K245-CubbyWall: dinding petak kayu bertandan bungkusan, tangga beroda | tangga meluncur, petak terisi | stor komuniti | depan | ilustrasi kayu mid-century | walnut, mustard, teal | tepi kiri
-- K246-GlassOffering: mangkuk, gandum dan biri-biri dalam kaca warna | cahaya merentas panel | tingkap | depan | stained glass | rubi, zamrud, amber | tengah bawah
+- K246-GlassOffering: mangkuk, gandum dan roti dalam kaca warna | cahaya merentas panel | tingkap | depan | stained glass | rubi, zamrud, amber | tengah bawah
 - K247-NeonBag: papan neon beg hadiah dan rumah | tiub menyala berturut, denyut hati | dinding bata malam | depan | neon | pink, sian | kiri
 - K248-BlockPrintShare: corak cap blok bakul, biri-biri, daun | corak menggelongsor pepenjuru, blok bertukar | kain | rata | cetak blok | indigo, kunyit, krim | seluruh (tenang)
 - K249-XrayBelt: imbasan sinar-X bungkusan di tali sawat | garis imbas menyapu, isi terdedah | mesin pengimbas | sisi | x-ray | biru, jingga, hijau | atas
