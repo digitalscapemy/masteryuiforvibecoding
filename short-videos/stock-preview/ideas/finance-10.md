@@ -1,0 +1,51 @@
+# finance-10: abstrak dan dunia (W451–W500)
+- W451-FracturedGlobe: glob titik dengan retakan menyala | berputar, retakan merebak dan sembuh | angkasa gelap | depan | canvas titik 3D | biru, magma | kiri
+- W452-HexTradeCut: laluan dagang atas peta heksagon | bungkusan bergerak, arka putus | dunia heksagon | isometrik | isometrik infografik | biru, karang | bawah kiri
+- W453-CoinHourglass: jam pasir berisi syiling | syiling jatuh melalui leher, kon turun naik | panggung sinar | depan | art deco | hitam, emas, zamrud | kiri kanan
+- W454-MissingPiece: puzzle dengan satu keping hilang | keping terangkat, berputar, masuk | meja | top-down | kertas timbul | putih, merah | kiri
+- W455-LabyrinthBall: bola dalam labirin | bola menggelek ikut laluan pusing balik | dulang | tiga suku | isometrik kayu | mapel, merah | kanan
+- W456-CoinJamGear: rangkaian gear tersekat syiling | gear berputar, tersentak, berpatah balik | mesin | depan | flat keluli | biru keluli, emas | kiri
+- W457-HalftoneCoin: syiling digital dari titik halftone | berputar, larut ke titik dan pulih | latar pejal | depan | halftone canvas | kobalt, kuning | kiri
+- W458-ChainBreakCubes: rantaian kiub blok | satu blok merah berpecah, rantai putus dan sambung | ruang kelabu | tiga suku | low-poly | grafit, cyan, merah | atas
+- W459-DeflatingWorld: glob bola pantai kempis | kempis berkedut dan dipam semula | pasir studio | depan | claymation-look | biru, hijau, pic | kiri
+- W460-EndlessStairs: tangga mustahil | syiling turun tangga tanpa henti | menara mustahil | isometrik | ukiran ilusi Escher | sepia, dakwat | kiri
+- W461-MobiusTicker: jalur Mobius berpalang carta | palang mengalir sepanjang jalur | ruang ungu | tiga suku | 3D canvas jalur | ungu, limau | kiri
+- W462-NewtonGlobes: buaian Newton bola dunia | hentaman berpindah hujung ke hujung | meja pejabat | depan | glossy studio | krom, biru | atas
+- W463-ContagionNetwork: rangkaian nod dijangkiti | merah merebak dari satu nod, pulih | ruang gelap | depan | canvas graf | navy, merah, teal | kanan
+- W464-HexFloorDrop: lantai heksagon runtuh | jubin jatuh dalam gelombang dan naik semula | ruang kosong | atas serong | 3D canvas prisma | turquoise, hitam | kiri atas
+- W465-MoireRings: gelang bulat bersilang | dua set gelang beralih, corak gangguan | abstrak | depan | op art | krim, hitam, merah | tengah bersih
+- W466-GoldLeafCracks: kepingan emas merekah | retakan menjalar dan menutup | permukaan lakuer | makro top-down | lakuer kerajang emas | hitam, emas | kanan
+- W467-GuillocheBloom: roset guilloche wang kertas | garis halus bermorf | kertas sekuriti | depan | garis guilloche | hijau, ungu lembut | kanan
+- W468-CoinFlipField: medan syiling berbalik | gelombang syiling flip emas ke merah | dinding | top-down | corak ubin 3D | emas, marun | pudar kiri
+- W469-ShatterPane: cakera kaca berkecai | serpihan mengembang dan bercantum | cahaya tingkap | depan | stained glass | aqua, amber, plum | kiri
+- W470-ChaosButterfly: penarik Lorenz | jejak zarah mengalir dua sayap | hitam | tiga suku | canvas zarah | tembaga, biru | bawah
+- W471-ArrowTide: medan anak panah | berpusing dari naik ke turun dalam gelombang | dinding grafik | depan | Swiss grafik | merah, putih, hitam | kiri bersih
+- W472-RadialCrash: palang bulat | palang memancar naik runtuh ikut pusingan | skrin | depan | neon | magenta, biru | tengah
+- W473-PaperVortex: terowong kertas berpilin | lapisan berputar ke pusat, nota ditelan | lubang kertas | atas | papercut berlapis | merah gelap ke pic | sudut
+- W474-NestedSpheres: sfera bersarang dibelah | kulit terbuka satu demi satu, teras emas | ruang muzium | tiga suku | exploded view | gading, terakota, emas | kanan
+- W475-BlackoutPlanet: bumi malam lampu padam | gugusan lampu padam dan menyala | orbit | ufuk rendah | angkasa realis | hitam, amber, biru atmosfera | atas
+- W476-ClockWall: jam dinding tanpa angka laju berbeza | jarum berpusing kelam-kabut lalu selaras | dinding pejabat | depan | retro mid-century | mustard, oren, teal | kiri
+- W477-RopeGlobe: glob diikat tali | tali menegang dan longgar, glob tertekan | meja | depan | linocut | hitam, krim, merah | kanan
+- W478-SandGraph: taman pasir zen | bola melukis garis menurun, garu memadam | dulang pasir | top-down | pasir timbul | pasir, batu | atas
+- W479-InkMarket: dakwat merah dalam air | kepulan berputar, naik turun | akuarium putih | depan | canvas asap tinta | putih, merah, indigo | kiri
+- W480-CoinTreeFractal: pokok fraktal berdaun syiling | dahan bergoyang, syiling gugur dan tumbuh | bukit minimal | sisi | generatif fraktal | arang, emas, kabus | kiri
+- W481-PixelTradeIsland: pulau dagang | kapal kontena berhenti dan jalan, kren | laut | isometrik rendah | pixel art | 16 warna biru oren | langit
+- W482-QuiltUnravel: selimut tampal | satu petak terburai dan dijahit semula | kain | top-down | tekstil quilt | mustard, plum, sage | kiri
+- W483-CoinEclipse: syiling digerhanakan | cakera gelap lalu, korona berkilau | langit mozek | depan | mozek | biru tua, emas | kiri
+- W484-MagnifierBurn: kanta membakar kertas graf | cahaya menumpu, asap, lubang berpinggir api | meja kertas | top-down serong | realis kertas | krim, amber | kiri
+- W485-RouletteRisk: roda rolet tanpa nombor | roda dan bola berputar berlawanan | meja hijau | top-down | glossy kasino | hijau, merah, mahogani | kiri
+- W486-FlapBoard: papan flap berwarna | kepak bertukar hijau ke merah berantai | terminal | depan | mekanikal retro | hitam, merah, hijau | atas
+- W487-TangramShift: kepingan tangram | bermorf anak panah, rumah, kapal, ikan | kertas | depan | tangram flat | enam warna, krim | kanan
+- W488-BullBearFold: lembu dan beruang origami | saling menolak, kepala menanduk | meja kertas | sisi | origami | merah, hijau, kertas putih | atas
+- W489-CairnGlobe: susunan batu dengan glob di puncak | batu berayun mencari imbang | tasik tenang | sisi | cat air zen | kelabu, biru lembut | kanan
+- W490-TornContinents: benua kertas koyak | benua terpisah dan rapat semula | kertas kraf | top-down | kolaj kertas koyak | kraf, biru, merah | bawah
+- W491-BarcodeFall: jalur palang abstrak | jalur jatuh meregang jadi hujan | dinding putih | depan | minimal generatif | hitam putih, merah | kanan
+- W492-VoxelErosion: kiub voxel terhakis | kiub kecil terbang ke angin dan kembali | ruang pic | isometrik | voxel canvas | pic, biru laut | kiri
+- W493-GravityGrid: grid ruang melendut | sfera berat turun, orbit kecil ditarik | kosmos | tiga suku | wireframe | hitam, hijau mint | atas
+- W494-BubbleEconomy: gelembung kaca berisi syiling | membesar, pecah, lahir semula | langit pastel | depan | iridesen glossy | pastel, emas | kiri
+- W495-ContourSink: kontur kerugian | gelang kontur tenggelam dan bergerak | peta data | atas | topografi canvas | hitam, merah, jingga | kanan
+- W496-SlinkyStairs: spring turun tangga | spring melengkung turun setangga setiap kitar | tangga tanpa hujung | sisi | poster retro 70-an | pelangi hangat, krim | atas kanan
+- W497-FigureEightBelt: tali sawat lapan | kotak beredar, jurang kosong lalu | ruang putih | isometrik | flat isometrik | biru, kuning | sudut kiri
+- W498-CoinRingPlanet: planet bergelang syiling | gelang beredar, asteroid memecah barisan | angkasa | tiga suku | poster angkasa retro | terakota, biru gelap | kiri
+- W499-LiquidGoldMerge: titisan emas cair bergabung | metaball bercantum dan berpecah | ruang hitam | depan | metaball | hitam, emas | tepi
+- W500-NoteSphere: wang kertas kosong membentuk sfera | helaian beredar, terbuka, padat semula | studio hijau | depan | 3D canvas helaian | hijau sage, krim | kiri
