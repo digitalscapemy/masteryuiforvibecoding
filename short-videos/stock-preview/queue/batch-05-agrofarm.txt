@@ -3,3 +3,8 @@ F202-Transplanter
 F203-SeedlingTray
 F204-WaterMill
 F205-StoneQuern
+F206-WheatDeco
+F207-SorghumLino
+F208-SoyXray
+F209-PeanutPegs
+F210-SiloBlueprint
