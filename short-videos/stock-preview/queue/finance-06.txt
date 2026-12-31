@@ -13,7 +13,6 @@ W263-OvergrownLawn
 W265-LockedFrontDoor
 W262-SplitHouse
 W264-VacantRoom
-W266-HouseInVise
 W267-TowedHome
 W268-SnowGlobeHome
 W269-ErasedBlueprint
@@ -48,3 +47,4 @@ W297-FadingCulDeSac
 W298-HermitCrabHomes
 W299-ErasedDoodle
 W300-TimberRebuild
+W266-MoneyPitHouse

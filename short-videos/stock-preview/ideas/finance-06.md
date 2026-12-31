@@ -16,7 +16,7 @@ Format: `- <id>: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W263-OvergrownLawn: rumah terbiar ditelan rumput tinggi, mesin rumput berkarat | rumput membesar, rama-rama | halaman | hadapan dekat | flat vektor | hijau, langit, kuning | atas
 - W264-VacantRoom: ruang tamu kosong selepas pindah | cahaya tingkap merentas lantai, habuk | dalam rumah | perspektif satu titik | perspektif 3D | pic, kelabu hangat | tengah dinding
 - W265-LockedFrontDoor: pintu depan dengan rantai mangga dan notis kosong | notis berkibar, bayang pokok | beranda | hadapan | SVG 2D sinematik | hijau tua, bata | kanan
-- W266-HouseInVise: rumah dihimpit ragum bengkel | skru berputar, rumah menjadi kurus | meja kerja | sisi | komik halftone | kuning, merah, biru | atas
+- W266-MoneyPitHouse: rumah rakus menelan syiling melalui pintu | pintu mengunyah, syiling melompat masuk, bumbung melantun | jalan komik | hadapan | komik halftone | kuning, merah, biru | kiri
 - W267-TowedHome: rumah ditunda atas treler rendah | roda, jalan bergerak, langsir | lebuh raya padang | sisi menatal | poster retro | jingga, teal, krim | atas
 - W268-SnowGlobeHome: rumah dalam bebola salji | salji berpusar | rak kayu | dekat | kaca lutsinar | biru malam, emas | kiri
 - W269-ErasedBlueprint: pelan rumah separuh dipadam | garis dilukis dan hilang | kertas biru | pelan atas | blueprint | biru, putih | kanan

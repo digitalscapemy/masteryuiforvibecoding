@@ -45,7 +45,7 @@ Format: `- <id>: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W242-DistrictBlackout: daerah kewangan, lampu tingkap padam menara demi menara | gelombang gelap, pantulan air | tepi sungai malam | luas | bandar malam bercahaya | biru gelap, ambar | atas
 - W243-BlockTowerBank: menara blok kayu dengan bank di puncak | blok ditarik keluar masuk, menara goyang | meja | sisi | mainan kayu | kayu beech, biru | kiri
 - W244-UnravelBank: sulaman bank terurai benangnya | benang ditarik, jahitan hilang dan kembali | kain linen | dekat | bordir | linen, merah, biru tua | kanan
-- W245-KeystoneArch: gerbang batu institusi, batu kunci tergelincir | batu kunci turun naik, jubin berkilat | halaman | hadapan | mozek | biru, oker, putih | tengah
+- W245-OwlGuardMosaic: burung hantu mozek penjaga institusi mencengkam syiling | mata berkelip, jubin sayap gugur dan kembali | dinding lobi | hadapan | mozek | biru, emas, putih | kiri
 - W246-PopUpBank: buku pop-up, bank bangun dan rebah | halaman membuka, lipatan naik | meja | tiga suku | buku pop-up | krim, biru langit, merah | atas
 - W247-StiltsBank: bank atas tiang kayu rapuh | bergoyang, tiang mereput, gelombang | paya | sisi | woodcut | hitam, krim, merah karat | kanan
 - W248-MintPress: mesin penempa syiling | acuan menghentam, syiling baru keluar | kilang wang | sisi | mesin steampunk | loyang, perang, biru | kiri

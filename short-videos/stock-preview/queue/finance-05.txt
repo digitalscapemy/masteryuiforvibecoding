@@ -42,9 +42,9 @@ W241-IronGates
 W242-DistrictBlackout
 W243-BlockTowerBank
 W244-UnravelBank
-W245-KeystoneArch
 W246-PopUpBank
 W247-StiltsBank
 W248-MintPress
 W249-OpArtVault
 W250-HologramBank
+W245-OwlGuardMosaic
