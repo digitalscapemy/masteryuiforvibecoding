@@ -11,7 +11,7 @@ const stops = (s: string[]) => s.map((q, i) => { const [c, o, a] = q.split(' ');
 const L = (id: string, v: number, ...s: string[]) => <linearGradient id={id} x1="0" y1="0" x2={v === 1 ? 0 : 1} y2={v === 0 ? 0 : 1}>{stops(s)}</linearGradient>;
 const G = (id: string, ...s: string[]) => <radialGradient id={id}>{stops(s)}</radialGradient>;
 const pth = (p: (readonly number[])[], z = true) => 'M' + p.map((q) => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join('L') + (z ? 'Z' : '');
-const iso = (x: number, y: number, z: number) => [960 + (x - y) * 0.866, 640 + (x + y) * 0.5 - z] as const;
+const iso = (x: number, y: number, z: number) => [960 + (x - y) * 0.866, 670 + (x + y) * 0.5 - z] as const;
 /** kotak isometrik: x,y tapak, z aras, w,d,h saiz; c = [atas, kiri, kanan] */
 const Box: React.FC<{x: number; y: number; z?: number; w: number; d: number; h: number; c: string[]}> = ({x, y, z = 0, w, d, h, c}) => <g>
   <path d={pth([iso(x, y + d, z), iso(x + w, y + d, z), iso(x + w, y + d, z + h), iso(x, y + d, z + h)])} fill={c[1]} />
@@ -24,8 +24,8 @@ const pl = (p: number[][]) => pth(p.map((q) => iso(q[0], q[1], q[2])));
 
 export const W295ExplodedHome: React.FC = () => {
   const t = useT();
-  const e = ss(0.06, 0.36, t) - ss(0.64, 0.92, t), z = (k: number) => k * e * 104 + wave(t, 1, k * 0.12) * 5 * e, base = -118;
-  const Z = {f: base - e * 128 + 0, s: base + 26 - e * 62, g: base + 40, u: base + 150 + z(1), a: base + 256 + z(2), r: base + 270 + z(3), t: base + 270 + z(4)};
+  const e = ss(0.06, 0.36, t) - ss(0.64, 0.92, t), z = (k: number) => k * e * 52 + wave(t, 1, k * 0.12) * 5 * e, base = -118;
+  const Z = {f: base - e * 50, s: base + 14 - e * 22, g: base + 28 + e * 8, u: base + 138 + z(1), a: base + 242 + z(2), r: base + 254 + z(3), t: base + 254 + z(4)};
   const Walls = ({z0, h, up}: {z0: number; h: number; up: boolean}) => <g>
     <path d={pl([[-A, -B, z0], [A, -B, z0], [A, -B, z0 + h], [-A, -B, z0 + h]])} fill="#e3ddd3" /><path d={pl([[-A, -B, z0], [-A, B, z0], [-A, B, z0 + h], [-A, -B, z0 + h]])} fill="#efe9df" /><path d={pl([[-A, -B, z0], [A, -B, z0], [A, B, z0], [-A, B, z0]])} fill={up ? '#e9c79c' : '#d9b184'} />{seq(8).map((i) => <path key={i} d={pth([iso(-A + 26 + i * 52, -B, z0), iso(-A + 26 + i * 52, B, z0)], false)} stroke="#b98a5c" strokeWidth={2.4} opacity={0.6} />)}
     {up ? <g><Box x={-170} y={-120} z={z0} w={120} d={90} h={26} c={['#8fc4e8', '#5f9ac4', '#4a83ab']} /><Box x={-170} y={-120} z={z0 + 26} w={34} d={90} h={12} c={['#fff', '#e6ebf0', '#cfd8e0']} /><Box x={70} y={-130} z={z0} w={110} d={34} h={62} c={['#d99a5c', '#b87a40', '#9a6432']} /></g> : <g><Box x={-180} y={-126} z={z0} w={150} d={46} h={34} c={['#ff9a6a', '#e07a4a', '#c4633a']} /><Box x={-180} y={-126} z={z0 + 34} w={150} d={18} h={26} c={['#ffb08a', '#e88a5c', '#cc6e44']} /><Box x={40} y={-130} z={z0} w={140} d={40} h={46} c={['#fff', '#d9e3ea', '#bccad4']} /><Box x={-120} y={-30} z={z0} w={70} d={46} h={20} c={['#c98f58', '#a8713e', '#8f5c30']} /></g>}
@@ -40,7 +40,7 @@ export const W295ExplodedHome: React.FC = () => {
           {L('bg', 2, '#f7fafb', '#d6e4ec')}{G('sd', '#3a5a70 0 .35', '#3a5a70 1 0')}
         </defs>
         <rect width={W} height={H} fill="url(#bg)" />{seq(8).map((i) => <circle key={i} cx={960} cy={540} r={180 + i * 130} fill="none" stroke="#fff" strokeWidth={24} opacity={0.5 - i * 0.05} />)}
-        <ellipse cx={960} cy={840 + e * 104} rx={430} ry={150} fill="url(#sd)" />
+        <ellipse cx={960} cy={870 + e * 40} rx={430} ry={150} fill="url(#sd)" />
         <Box x={-A - 24} y={-B - 24} z={Z.f - 34} w={A * 2 + 48} d={B * 2 + 48} h={34} c={['#b9c4cc', '#93a1ab', '#7d8c97']} />{seq(5).map((i) => <path key={i} d={pth([iso(-A + i * 105, -B - 20, Z.f), iso(-A + i * 105, B + 20, Z.f)], false)} stroke="#7d8c97" strokeWidth={3} strokeDasharray="10 8" />)}
         <Box x={-A - 10} y={-B - 10} z={Z.s} w={A * 2 + 20} d={B * 2 + 20} h={14} c={['#e9d6b8', '#c9ae88', '#b0946c']} />
         <Walls z0={Z.g} h={110} up={false} /><Walls z0={Z.u} h={104} up />

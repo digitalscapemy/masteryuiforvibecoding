@@ -37,3 +37,14 @@ W286-HouseConveyor
 W287-QuiltVillage
 W288-LinocutTerrace
 W289-CoinSlopeHome
+W290-LoneChimney
+W291-FloatingPlotIsland
+W293-DrainedPool
+W294-StillPlayground
+W292-DownsizeZoom
+W295-ExplodedHome
+W296-OneLineHome
+W297-FadingCulDeSac
+W298-HermitCrabHomes
+W299-ErasedDoodle
+W300-TimberRebuild
