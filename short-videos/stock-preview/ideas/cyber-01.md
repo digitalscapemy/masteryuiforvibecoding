@@ -25,7 +25,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - Y023-CircuitLock: mangga cip atas papan litar | denyut mengalir di jejak ke mangga | PCB | atas | PCB top-down | hijau, tembaga | kanan
 - Y024-DepositWall: dinding kotak simpanan | pintu kecil terbuka beralun | bilik kebal | depan | corak berulang metalik | loyang, hijau tua | tengah
 - Y025-KeySundial: kunci gergasi jam matahari | bayang berputar sekeliling | gurun | atas senget | minimal 3D | terakota, biru langit | kiri
-- Y026-SaltShaker: bekas garam menabur garam atas titik kata laluan | bekas digoncang, hablur jatuh, titik jadi berbeza | dapur | sisi | flat berani | kuning, biru, putih | kiri
+- Y026-MusicBoxPass: silinder kotak muzik sebagai frasa laluan | silinder berpin berputar, gigi sikat dipetik, nada cahaya | meja baldu | dekat atas | gouache loyang | zamrud, loyang, krim | kanan
 - Y027-DoorCorridor: koridor pintu berkunci tanpa hujung | kamera melalui pintu demi pintu | lorong | satu titik lenyap | perspektif terowong | ungu gelap, jingga | tengah
 - Y028-OtpToken: token kod sekali guna | cincin masa susut, jubin bentuk bertukar | meja putih | atas | neumorphism | putih, biru lembut | kanan
 - Y029-KeyConstellation: buruj berbentuk kunci | bintang bersambung, berkelip, meteor | langit gunung | bawah | langit berbintang | nila, perak | bawah
