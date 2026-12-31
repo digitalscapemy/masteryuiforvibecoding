@@ -13,3 +13,8 @@ M362-HomewardHighway
 M363-TruckArt
 M364-SamovarTeahouse
 M365-HangingPots
+M366-WellPulley
+M367-NoriaWheel
+M368-WindcatcherAlley
+M369-BlueStairs
+M370-LaundrySky
