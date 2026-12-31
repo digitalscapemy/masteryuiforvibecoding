@@ -1,43 +1,49 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
-import {H, mulberry32, W} from '../lib';
+import {H, mulberry32, TAU, W} from '../lib';
 
-const N = 120, r = mulberry32(182);
-const SPR = [
-  [['....11....', '1..1111..1', '.11.11.11.', '..111111..', '111.11.111', '..111111..', '.11.11.11.', '1...11...1'], ['....11....', '...1111...', '111.11.111', '..111111..', '.11.11.11.', '1.111111.1', '..1.11.1..', '.1..11..1.']],
-  [['.1..11..1.', '..111111..', '.11111111.', '111.11.111', '111.11.111', '.11111111.', '..111111..', '.1..11..1.'], ['1...11...1', '.11111111.', '..111111..', '.11.11.11.', '111.11.111', '..111111..', '.11111111.', '1...11...1']],
-  [['..........', '.111......', '11.11.....', '11111..111', '..111.1111', '...1111.11', '....11..11', '..........'], ['..........', '..111.....', '.11.11....', '.111111..1', '....111.11', '....111111', '.....111.1', '..........']]];
-const COL = ['#ff4fa8', '#7dff6a', '#4fe0ff'], ST = Array.from({length: 80}, () => [Math.floor(r() * 192), Math.floor(r() * 108), 1 + Math.floor(r() * 2), r()]);
-const INV = Array.from({length: 4 * 9}, (_, i) => ({c: i % 9, w: Math.floor(i / 9)}));
-const KILL: [number, number][] = [[24, 31], [48, 21], [66, 34], [84, 12], [102, 25]];
-const Spr: React.FC<{m: string[]; x: number; y: number; f: string}> = ({m, x, y, f}) => <path d={m.map((row, j) => [...row].map((c, i) => (c === '1' ? `M${x + i} ${y + j}h1v1h-1Z` : '')).join('')).join('')} fill={f} />;
-const SHIP = ['......11......', '.....1..1.....', '..1111111111..', '.111111111111.', '.111111111111.', '.111111111111.', '..1111111111..', '....111111....'];
-/** Penceroboh malware pixel art: barisan melangkah kiri kanan, kapal perisai menembak dan meletupkan pepijat, deretan pelayan dilindungi. */
+const GW = 192, GH = 108, N = 120, CX = 96, CY = 60, SY = 1.75, r = mulberry32(182);
+const BAY = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
+const VIR = Array.from({length: 26}, (_, i) => ({a: (i / 26) * TAU + r() * 0.16, d: 8 + r() * 34, s: r() < 0.4 ? 3 : 2, p: r(), c: i % 3}));
+// menara pelayan pulau: x, dasar y, lebar, tinggi, warna atap
+const TW = ([[70, 58, 9, 17, 0], [112, 58, 9, 20, 1], [81, 56, 8, 24, 2], [102, 55, 8, 14, 0], [62, 66, 10, 12, 1], [120, 67, 9, 13, 2], [75, 71, 10, 15, 2], [107, 72, 10, 16, 0], [88, 76, 7, 9, 1], [98, 77, 7, 8, 2]] as number[][]).sort((a, b) => a[1] - b[1]);
+const ROOF = ['#ffb347', '#ff7f6b', '#5fe0c8'], FOG = ['#3a1f52', '#5c2b70', '#8a3c86', '#b9589a'];
+const n01 = (x: number, y: number, t: number) => (Math.sin(x * 0.11 + TAU * t) + Math.sin(y * 0.19 - TAU * t * 2 + 1.3) + Math.sin((x + y * 1.4) * 0.083 + TAU * t + 4) + Math.sin((x * 0.7 - y * 1.6) * 0.17 - TAU * t + 2.2)) / 4;
+const ease = (v: number) => { const k = Math.min(1, Math.max(0, v)); return k * k * (3 - 2 * k); };
+
+/** Kota pulau pelayan pixel art: rumah api memancarkan gelombang cahaya yang menolak kabus virus ungu ke tepi, kabus merayap balik. */
 export const Y082PixelInvaders: React.FC = () => {
-  const q = Math.floor((useCurrentFrame() + 4) / 5) % N, st = Math.floor(q / 5) % 24, ph = st < 12 ? st : 24 - st, ox = 20 + ph * 3, an = Math.floor(q / 5) % 2;
-  const pos = (i: number, k: number) => { const s2 = Math.floor(k / 5) % 24, p2 = s2 < 12 ? s2 : 24 - s2; return [20 + p2 * 3 + INV[i].c * 14 + (INV[i].w % 2) * 7, 12 + INV[i].w * 12]; };
-  // kapal bergerak ke sasaran seterusnya
-  let sx = 0; for (let k = 0; k < KILL.length; k++) { const a = KILL[k], b = KILL[(k + 1) % KILL.length], t0 = a[0], t1 = b[0] + (k === KILL.length - 1 ? N : 0), qq = q < KILL[0][0] ? q + N : q; if (qq >= t0 && qq < t1) { const xa = pos(a[1], a[0])[0] + 5, xb = pos(b[1], b[0])[0] + 5, u = Math.min(1, Math.max(0, (qq - t0 + 6) / (t1 - t0 - 6))); sx = Math.round(xa + (xb - xa) * Math.min(1, u)); } }
-  return (
-    <AbsoluteFill style={{background: '#07060f'}}>
-      <svg viewBox="0 0 192 108" width={W} height={H} shapeRendering="crispEdges">
-        <rect width={192} height={108} fill="#0a0818" /><rect y={70} width={192} height={38} fill="#110d2a" /><rect y={88} width={192} height={20} fill="#1a1440" />
-        {ST.map(([x, y, k, p], i) => <rect key={i} x={x} y={(y + Math.floor((q * k * 108) / N)) % 108} width={1} height={1} fill={p > 0.6 ? '#8f86ff' : p > 0.3 ? '#fff' : '#4a4590'} />)}
-        {/* bumi litar */}
-        <rect y={101} width={192} height={7} fill="#1f8f5a" /><rect y={101} width={192} height={1} fill="#7dff6a" />{Array.from({length: 24}, (_, i) => <g key={i}><rect x={i * 8 + 2} y={103} width={4} height={1} fill="#0f5a38" /><rect x={i * 8 + ((q + i * 3) % 8)} y={105} width={2} height={1} fill="#c9ff9a" /></g>)}
-        {INV.map((v, i) => { const k = KILL.find((x) => x[1] === i), d = k ? q - k[0] : -1, dead = k && d >= 0 && q < 112, x = ox + v.c * 14 + (v.w % 2) * 7, y = 12 + v.w * 12, back = k && q >= 112 && q < 118 && q % 2 === 0;
-          if (dead && d < 6) return <g key={i}>{[[0, 0], [8, 1], [2, 6], [7, 7], [4, 3], [-1, 4], [10, 4], [5, -2]].map(([a, b], n) => <rect key={n} x={x + a + Math.round((a - 4) * d * 0.25)} y={y + b + Math.round((b - 3) * d * 0.25)} width={d < 3 ? 2 : 1} height={d < 3 ? 2 : 1} fill={n % 2 ? '#fff27a' : '#ff7a3c'} />)}</g>;
-          if (dead || back) return null; const s = v.w === 0 ? 2 : v.w === 1 ? 0 : v.w === 2 ? 1 : 0; return <Spr key={i} m={SPR[s][an]} x={x} y={y} f={COL[v.w === 3 ? 0 : s === 2 ? 2 : s]} />; })}
-        {/* tembakan */}
-        {KILL.map(([k, i], n) => { const [x, y] = pos(i, k), d = k - q, T = 10; return d > 0 && d <= T && <g key={n}><rect x={x + 5} y={y + 8 + Math.round((d / T) * (88 - y - 8))} width={1} height={4} fill="#fff" /><rect x={x + 4} y={y + 9 + Math.round((d / T) * (88 - y - 8))} width={3} height={2} fill="#4fe0ff" opacity={0.6} /></g>; })}
-        {/* peluru musuh */}
-        {[[14, 3], [54, 7], [90, 1]].map(([k, c], n) => { const d = q - k, x = pos(27 + c, k)[0] + 5; return d >= 0 && d < 18 && <g key={n}><rect x={x + (d % 2)} y={56 + d * 2} width={1} height={2} fill="#ff4fa8" /><rect x={x + ((d + 1) % 2)} y={58 + d * 2} width={1} height={2} fill="#ffb0da" /></g>; })}
-        {/* kubu */}
-        {[18, 62, 106, 150].map((x, i) => <g key={x}><rect x={x} y={78} width={16} height={9} fill="#3a4a9a" /><rect x={x} y={78} width={16} height={1} fill="#8fa0ff" />{[0, 1].map((k) => <g key={k}><rect x={x + 1} y={80 + k * 4} width={14} height={2} fill="#161c48" /><rect x={x + 2} y={80 + k * 4} width={1} height={1} fill={(q + i * 7 + k * 11) % 20 < 12 ? '#7dff6a' : '#2f7a3a'} /><rect x={x + 5} y={80 + k * 4} width={7} height={1} fill="#5f70c8" /></g>)}</g>)}
-        <Spr m={SHIP} x={sx - 7} y={92} f="#4fe0ff" /><rect x={sx - 1} y={92} width={2} height={5} fill="#fff" /><rect x={sx - 5} y={98} width={2} height={1} fill="#1f7fb0" /><rect x={sx + 3} y={98} width={2} height={1} fill="#1f7fb0" />
-        {/* bar nyawa dan perisai */}
-        {[0, 1, 2].map((i) => <Spr key={i} m={['.11.11.', '1111111', '1111111', '.11111.', '..111..', '...1...']} x={5 + i * 9} y={3} f="#ff4f6a" />)}<rect x={140} y={4} width={47} height={4} fill="#2a2458" /><rect x={141} y={5} width={22 + (q >= 24 ? 4 : 0) + (q >= 48 ? 4 : 0) + (q >= 66 ? 4 : 0) + (q >= 84 ? 4 : 0) + (q >= 102 ? 6 : 0)} height={2} fill="#7dff6a" />
-      </svg>
-    </AbsoluteFill>
-  );
+  const q = Math.floor((useCurrentFrame() + 4) / 5) % N, t = q / N, u = (q % 30) / 30;
+  const push = ease((u - 0.24) / 0.24) * (1 - ease((u - 0.5) / 0.5)), front = u * 150;
+  const g: string[] = new Array(GW * GH);
+  const px = (x: number, y: number, c: string) => { x = Math.round(x); y = Math.round(y); if (x >= 0 && y >= 0 && x < GW && y < GH) g[y * GW + x] = c; };
+  const box = (x: number, y: number, w: number, h: number, c: string) => { for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) px(x + i, y + j, c); };
+  for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
+    const dx = x - CX, dy = (y - CY) * SY, d = Math.hypot(dx, dy), b = BAY[(y % 4) * 4 + (x % 4)] / 16;
+    // laut bercahaya dekat pulau
+    const l = 1.15 - d / 82 + (b - 0.5) * 0.3; let c = l > 0.62 ? '#2f8fb0' : l > 0.36 ? '#1f6690' : l > 0.12 ? '#174a72' : '#123556';
+    if ((x + Math.floor(q / 5) * (y % 2 ? 1 : -1) + y * 7 + 240) % 24 < 3 && y % 5 === 0) c = l > 0.36 ? '#7fd6e0' : '#2b6a94';
+    // gelombang cahaya
+    const w = front - d; if (d > 40 && w > 0 && w < 9 && u < 0.72) c = w < 2 ? '#fffbe0' : w < 5 ? (b < 0.75 ? '#ffe08a' : c) : b < 0.35 ? '#ffc46a' : c;
+    // kabus
+    const f = (d - (59 + 30 * push)) / 26 + n01(x, y, t) * 0.75; const k = f + (b - 0.5) * 0.24;
+    if (k > 0.05) c = FOG[k > 1.15 ? 0 : k > 0.75 ? 1 : k > 0.3 ? 2 : 3];
+    g[y * GW + x] = c;
+  }
+  // virus bulat berduri dalam kabus
+  VIR.forEach((v) => { const R = 66 + v.d + 24 * push, a = v.a + 0.07 * Math.sin(TAU * (t * 2 + v.p)), x = CX + Math.cos(a) * R * 1.05, y = CY + (Math.sin(a) * R) / SY + Math.sin(TAU * (t * 3 + v.p)), c = ['#ff5f8f', '#c8f05a', '#ff9a5a'][v.c], s = v.s;
+    for (let j = -s; j <= s; j++) for (let i = -s; i <= s; i++) if (i * i + j * j <= s * s + 0.6) px(x + i, y + j, i + j > s * 0.7 ? '#7a1f58' : c);
+    const o = s + 1; ([[o, 0], [-o, 0], [0, o], [0, -o], [s, s], [-s, s], [s, -s], [-s, -s]]).forEach(([i, j]) => px(x + i, y + j, c)); px(x - 1, y - 1, '#fff'); });
+  // pulau
+  for (let y = 40; y < 96; y++) for (let x = 40; x < 152; x++) { const e = Math.hypot((x - CX) / 44, (y - 65) / 20) + 0.05 * Math.sin(x * 0.5) + 0.04 * Math.sin(x * 0.23 + y), e2 = Math.hypot((x - CX) / 44, (y - 70) / 20) + 0.05 * Math.sin(x * 0.5); if (e < 1) px(x, y, e > 0.9 ? '#ffe2a0' : (x * 3 + y * 5) % 11 === 0 ? '#8fdc7a' : '#4fae6a'); else if (e2 < 1 && y > 65) px(x, y, y % 3 ? '#a8653f' : '#7d4634'); }
+  // laluan data dari rumah api
+  for (let i = -30; i <= 30; i++) { px(CX + i, 68, '#2f7a5a'); if ((Math.abs(i) - q + 240) % 10 < 2) px(CX + i, 68, '#fff3b0'); }
+  const beacon = () => { box(92, 58, 9, 5, '#8a5a4a'); for (let j = 0; j < 34; j++) { const w = j < 12 ? 2 : 3; box(96 - w, 26 + j, w * 2 + 1, 1, Math.floor(j / 6) % 2 ? '#ff7f6b' : '#fff4e0'); px(96 + w, 26 + j, Math.floor(j / 6) % 2 ? '#c4504f' : '#d6bfae'); } box(92, 25, 9, 1, '#3a3550'); const on = u < 0.3; box(93, 19, 7, 6, on ? '#fffbe0' : '#ffd45a'); box(95, 20, 3, 4, '#fff'); box(93, 18, 7, 1, '#3a3550'); box(94, 17, 5, 1, '#ff7f6b'); box(95, 16, 3, 1, '#ff7f6b'); px(96, 15, '#ff7f6b'); if (on) for (let k = 0; k < 8; k++) { const a = (k / 8) * TAU, R = 7 + u * 26; for (let m = 0; m < 3; m++) px(96 + Math.cos(a) * (R + m), 21 + Math.sin(a) * (R + m), '#fff0a0'); } };
+  let lit = false;
+  TW.forEach(([x, y, w, h, c], i) => { if (!lit && y > 62) { beacon(); lit = true; }
+    box(x, y - h, w, h, '#44507e'); box(x + w - 2, y - h, 2, h, '#2c345c'); box(x, y - h - 2, w, 2, ROOF[c]); box(x, y - h - 2, w, 1, '#fff0d0'); box(x - 1, y, w + 2, 1, '#2f7a4a');
+    for (let k = 2; k < h - 1; k += 3) { box(x + 1, y - h + k, w - 4, 2, '#1c2444'); px(x + 1, y - h + k, (q + i * 7 + k * 5) % 24 < 15 ? '#8dff9a' : '#2f7a5a'); box(x + 3, y - h + k, Math.max(1, Math.floor((w - 6) * (0.6 + 0.4 * Math.sin(TAU * (t * 4 + i * 0.3 + k * 0.11))))), 1, '#5fd6ff'); } });
+  const m: Record<string, string> = {};
+  for (let y = 0; y < GH; y++) for (let x = 0; x < GW;) { const c = g[y * GW + x]; let e = x + 1; while (e < GW && g[y * GW + e] === c) e++; m[c] = (m[c] ?? '') + `M${x} ${y}h${e - x}v1H${x}Z`; x = e; }
+  return <AbsoluteFill style={{background: '#123556'}}><svg viewBox={`0 0 ${GW} ${GH}`} width={W} height={H} shapeRendering="crispEdges">{Object.keys(m).map((c) => <path key={c} d={m[c]} fill={c} />)}</svg></AbsoluteFill>;
 };
