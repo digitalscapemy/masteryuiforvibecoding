@@ -27,7 +27,7 @@ export const F185CassavaIso: React.FC = () => {
         <path d={`M${iso(-0.12, NY + 0.12, -D)}L${iso(NX + 0.12, NY + 0.12, -D)}L${iso(NX + 0.12, NY + 0.12, -D - 64)}L${iso(-0.12, NY + 0.12, -D - 64)}Z`} fill="#a44f30" /><path d={`M${iso(NX + 0.12, -0.12, -D)}L${iso(NX + 0.12, NY + 0.12, -D)}L${iso(NX + 0.12, NY + 0.12, -D - 64)}L${iso(NX + 0.12, -0.12, -D - 64)}Z`} fill="#7f3822" />
         <path d={`M${iso(-0.12, -0.12, -D)}L${iso(NX + 0.12, -0.12, -D)}L${iso(NX + 0.12, NY + 0.12, -D)}L${iso(-0.12, NY + 0.12, -D)}Z`} fill="#5a2818" />
         {cells.map(({x, y, i}) => {
-          const e = lift(x, y), z = e * 178, g = 0.035, P = (a: number, b: number, h: number) => iso(x + g + a * (1 - 2 * g), y + g + b * (1 - 2 * g), h), top = [P(0, 0, z), P(1, 0, z), P(1, 1, z), P(0, 1, z)], bot = [P(0, 0, z - D), P(1, 0, z - D), P(1, 1, z - D), P(0, 1, z - D)], c = P(0.5, 0.5, z);
+          const e = lift(x, y), z = e * 225, g = 0.035, P = (a: number, b: number, h: number) => iso(x + g + a * (1 - 2 * g), y + g + b * (1 - 2 * g), h), top = [P(0, 0, z), P(1, 0, z), P(1, 1, z), P(0, 1, z)], bot = [P(0, 0, z - D), P(1, 0, z - D), P(1, 1, z - D), P(0, 1, z - D)], c = P(0.5, 0.5, z);
           return (
             <g key={i}>
               {e > 0.01 && <path d={`M${P(0.08, 0.08, -D + 1)}L${P(0.92, 0.08, -D + 1)}L${P(0.92, 0.92, -D + 1)}L${P(0.08, 0.92, -D + 1)}Z`} fill="#2b100a" opacity={0.75} />}
@@ -38,7 +38,7 @@ export const F185CassavaIso: React.FC = () => {
               <path d={`M${top.map(String).join('L')}Z`} fill="#8a4a2c" /><path d={`M${P(0.06, 0.06, z)}L${P(0.94, 0.06, z)}L${P(0.94, 0.94, z)}L${P(0.06, 0.94, z)}Z`} fill="#9d5936" />
               <ellipse cx={c[0]} cy={c[1] + 4} rx={66} ry={32} fill="#7a3d23" /><ellipse cx={c[0] - 6} cy={c[1] - 4} rx={52} ry={24} fill="#b56c43" />
               {[[0.16, 0.2], [0.82, 0.24], [0.2, 0.84], [0.84, 0.8]].map(([a, b], k) => { const p = P(a, b, z); return <path key={k} d={`M${p[0] - 9} ${p[1]}q4 -16 0 -20M${p[0]} ${p[1]}q0 -18 6 -24M${p[0] + 7} ${p[1]}q4 -10 10 -14`} stroke="#7fbf5a" strokeWidth={3.6} fill="none" strokeLinecap="round" />; })}
-              <g transform={`translate(${c[0]} ${c[1] - 6})`}><ellipse cx={26} cy={12} rx={54} ry={18} fill="#4a1f14" opacity={0.3} /><Plant t={t} p={i * 0.13} /></g>
+              <g transform={`translate(${c[0]} ${c[1] - 6}) scale(0.7)`}><ellipse cx={26} cy={12} rx={54} ry={18} fill="#4a1f14" opacity={0.3} /><Plant t={t} p={i * 0.13} /></g>
               {e > 0.05 && [0, 1, 2, 3, 4].map((k) => { const p = P(0.1 + k * 0.2, 1, z - D), u = (t * 8 + k * 0.23 + i * 0.1) % 1; return <circle key={k} cx={p[0]} cy={p[1] + u * u * z} r={(4 + (k % 3) * 2) * Math.min(1, e * 2) * (1 - u * 0.6)} fill="#8f4128" opacity={Math.sin(Math.PI * u)} />; })}
             </g>
           );

@@ -20,7 +20,7 @@ export const F184SpiceDunes: React.FC = () => {
     const bg = g.createLinearGradient(0, 0, W, 420); bg.addColorStop(0, '#fff6e3'); bg.addColorStop(0.6, '#fbe6c2'); bg.addColorStop(1, '#f2cf97'); g.fillStyle = bg; g.fillRect(0, 0, W, H);
     L.forEach((q, i) => {
       const path = (o = 0) => { g.beginPath(); g.moveTo(-10, H + 10); for (let x = -10; x <= W + 10; x += 10) g.lineTo(x, top(i, x, t) + o); g.lineTo(W + 10, H + 10); g.closePath(); };
-      for (let s = 0; s < 6; s++) { path(-4 - s * 6); g.fillStyle = 'rgba(58,18,6,.05)'; g.fill(); }
+      for (let s = 0; s < (i ? 6 : 0); s++) { path(-4 - s * 6); g.fillStyle = 'rgba(58,18,6,.05)'; g.fill(); }
       path(); const f = g.createLinearGradient(0, q.y - 100, 0, q.y + 230); f.addColorStop(0, q.c[0]); f.addColorStop(1, q.c[1]); g.fillStyle = f; g.fill();
       g.save(); g.clip();
       // sisi lereng gelap mengikut cerun
@@ -33,7 +33,7 @@ export const F184SpiceDunes: React.FC = () => {
       path(1); g.strokeStyle = `rgba(${a.map((v) => Math.min(255, v + 70)).join(',')},.9)`; g.lineWidth = 3; g.beginPath(); for (let x = -10; x <= W + 10; x += 10) { const y = top(i, x, t) + 1; x < 0 ? g.moveTo(x, y) : g.lineTo(x, y); } g.stroke();
       for (const p of FLY) if (p.i === i) { const u = (p.p + t * p.n) % 1, x = (((p.x + q.d * u * 420) % PX) + PX) % PX - 200, y = top(i, x, t) - Math.sin(Math.PI * u) * p.h * 0.6; g.globalAlpha = Math.sin(Math.PI * u) * 0.85; g.fillStyle = q.c[0]; g.beginPath(); g.arc(x, y, p.s, 0, TAU); g.fill(); g.globalAlpha = 1; }
     });
-    const s = g.createRadialGradient(360, 60, 40, 360, 60, 1500); s.addColorStop(0, 'rgba(255,246,214,.38)'); s.addColorStop(0.6, 'rgba(255,240,200,0)'); s.addColorStop(1, 'rgba(40,6,4,.32)'); g.fillStyle = s; g.fillRect(0, 0, W, H);
+    const s = g.createRadialGradient(360, 60, 40, 360, 60, 2000); s.addColorStop(0, 'rgba(255,246,214,.38)'); s.addColorStop(0.6, 'rgba(255,240,200,0)'); s.addColorStop(1, 'rgba(40,6,4,.16)'); g.fillStyle = s; g.fillRect(0, 0, W, H);
   });
   return <AbsoluteFill><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
 };
