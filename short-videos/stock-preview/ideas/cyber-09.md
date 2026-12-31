@@ -10,23 +10,23 @@
 - Y409-HoloTable: meja taktik hologram bandar | bangunan naik, gelombang imbasan | bilik gelap | isometrik | isometrik | cyan, hitam, ambar | atas
 - Y410-FireBell: loceng penggera kebakaran lama berdering | pemukul laju, garis bunyi memancar | latar grafik | depan | pop art halftone | kuning, merah, biru | kanan
 - Y411-ScopeRecovery: osiloskop rangkaian: gegar lalu pulih | jejak bergerak, kacau lalu tenang | makmal | dekat | osiloskop retro | hijau fosfor | bawah
-- Y412-KintsugiBowl: mangkuk retak dibaiki dengan alur emas litar | emas mengalir mengisi retak, daun gugur | meja | paras mata | cat air | indigo, emas, kertas | kiri
+- Y412-InvisibleInk: dakwat halimunan pada surat | berus basah menyapu, corak litar muncul lalu pudar | meja | atas | cat air | kertas, indigo, sage | kiri
 - Y413-BunkerCutaway: bunker insiden bawah tanah | lif naik turun, lampu bilik, kipas | bawah bukit | keratan sisi | keratan rentas | tanah, teal, ambar | langit atas
 - Y414-FireDrones: dron menyiram pelayan terbakar | air turun, api mengecil dan membesar | bumbung bandar | sudut rendah | poster retro | jingga, biru petrol, krim | atas kiri
 - Y415-CommanderChair: kerusi komander menghadap tingkap galaksi data | rangkaian bintang berputar | dek komando | dari belakang | siluet | nila, magenta | atas
 - Y416-PatchSwitchboard: papan suis telefon lama | palam berpindah soket, lampu menyala | bilik telefon | depan | ilustrasi vintaj | kayu, loyang, krim | kanan
-- Y417-ResponseStopwatch: jam randik tanpa angka | jarum menyapu, lengkung masa mengisi | latar bentuk | depan | bauhaus | merah, biru, kuning, krim | kanan
+- Y417-ShiftHandover: tiga cakera syif menghantar bola | cakera berpusing, bola berpindah | latar bentuk | depan | bauhaus | merah, biru, kuning, krim | kanan
 - Y418-LanternSearch: tanglung mencari di hutan pokok litar | tanglung berayun bergerak, bayang pokok berpusing | hutan | sisi | ukiran kayu | hitam, krim, vermilion | kiri atas
 - Y419-BlackBoxRecorder: perakam penerbangan jingga dibuka lapis | lapisan mengembang dan menutup, gelombang data | ruang studio | aksonometrik | exploded view | jingga, putih, kelabu | atas kanan
 - Y420-WindupRestart: robot mainan dihidupkan semula dengan kunci pusing | kunci berputar, mata menyala, kaki melangkah | meja | sisi | low-poly | ungu, teal, kuning | kiri
 - Y421-SalvageRov: ROV mengangkat peti data karam | lampu menyapu, peti naik, buih | dasar laut | sisi | gouache | hijau laut, karat | atas kiri
 - Y422-SnapshotCarousel: karusel titik pulih | bingkai snapshot berpusing, satu dipilih menyala hijau | ruang | depan | glassmorphism | biru ais, putih, hijau | atas
-- Y423-ExtinguisherLaptop: pemadam api menyembur buih pada laptop merah menyala | buih keluar dan surut | meja | tiga suku | claymation | koral, krim, biru | kiri atas
+- Y423-ResponseToolbox: kotak alat tindak balas terbuka | penutup naik, alat melompat keluar masuk | meja | depan | claymation | koral, krim, biru | kiri
 - Y424-StackLight: menara lampu isyarat hijau-ambar-merah | lampu naik peringkat, pantulan | lantai kilang kabur | makro | makro | kelabu, hijau, ambar, merah | kiri
 - Y425-PowderKeyboard: berus serbuk atas papan kekunci kosong | berus menyapu, kekunci panas menyala | meja forensik | makro condong | makro | hitam, emas | atas
 - Y426-LogCascade: air terjun baris log dengan satu anomali | baris mengalir, satu merah ditangkap bingkai | skrin penuh | depan | canvas 2D | hijau tua, putih, merah | kanan
 - Y427-ResponseVan: van tindak balas insiden dengan piring antena | roda berputar, bandar bergerak, lampu amaran | lebuh raya malam | sisi | siluet | nila, ambar | atas
-- Y428-WhistleAlert: wisel ditiup | bebola berputar, garis bunyi, getaran | latar titik | sisi | pop art halftone | merah, cyan, putih | kanan
+- Y428-WarningTriangle: segi tiga amaran berpetir | denyut, serpih letupan berputar | latar titik | depan | pop art halftone | merah, cyan, putih | kanan
 - Y429-LogStrata: gerudi teras menembus lapisan log sejarah | gerudi berputar turun naik, sampel terpapar | tanah berlapis | keratan depan | keratan rentas | tembaga, krim, hijau botol | kiri
 - Y430-NightDesk: meja syif malam: kopi, laptop, papan kekunci | wap berpusar, skrin berubah | meja | top-down | top-down | kayu gelap, biru skrin | kanan bawah
 - Y431-ReportTypewriter: mesin taip menulis laporan insiden sebagai palang | pembawa bergerak, kertas naik | meja | depan | ukiran gravur | sepia, dakwat | kiri dan kanan

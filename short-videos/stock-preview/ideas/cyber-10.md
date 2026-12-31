@@ -47,5 +47,5 @@
 - Y496-HilbertCurve: lengkung Hilbert memenuhi ruang | denyut cahaya mengikut satu garis panjang | permukaan | depan | corak geometri | nila, turquoise, emas | kiri
 - Y497-GlyphRain: hujan petak dan titik tanpa huruf | jalur jatuh, sfera terdedah | ruang gelap | depan | canvas 2D | hijau, hitam | kiri
 - Y498-WormholeGrid: terowong grid berpusar | kamera maju, grid berpintal | ruang | dalam | wireframe 3D canvas | ungu, cyan | tengah
-- Y499-ConsensusMetronomes: deretan metronom menyegerak | bandul rawak menjadi serentak | rak kayu | depan | ilustrasi vintaj | walnut, krim, hijau tua | atas
+- Y499-NeedleConsensus: papan jarum loyang mencapai kata sepakat | jarum rawak menyelaraskan arah berperingkat | dinding | depan | ilustrasi vintaj | loyang, hijau tua | kiri
 - Y500-TrefoilKnot: simpulan trefoil licin membawa paket | simpulan berputar, paket mengalir | ruang cerah | depan | render gradient 3D | putih, koral, biru | kiri
