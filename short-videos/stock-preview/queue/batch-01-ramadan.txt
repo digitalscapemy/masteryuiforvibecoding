@@ -3,3 +3,13 @@ M002-LentilSoupSteam
 M003-CannonIftar
 M004-MesaharatiDrum
 M005-PrayerRugLoom
+M006-AttarBottle
+M007-OudSmoke
+M008-WuduRipples
+M009-SandHourglass
+M010-AstrolabeGears
+M011-MoonPhaseTiles
+M012-CamelCaravan
+M013-CharityBox
+M014-ZakatGrain
+M015-HennaTable
