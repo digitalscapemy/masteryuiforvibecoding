@@ -9,3 +9,8 @@ F008-DuckCanal
 F009-GoatClimb
 F010-SheepSpiral
 F011-WoolSpinning
+F012-BeehiveHex
+F013-HoneyDipper
+F014-FishPondAerator
+F015-Aquaponics
+F016-PaddyTerrace
