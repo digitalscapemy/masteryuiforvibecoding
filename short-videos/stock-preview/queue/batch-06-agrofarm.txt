@@ -28,3 +28,8 @@ F277-OilCan
 F278-ToolboxOpen
 F279-WeldSeam
 F280-SpannerMandala
+F281-BoltsFall
+F282-ToolPattern
+F283-StiltGranary
+F284-GlasshouseVents
+F285-RootCellar
