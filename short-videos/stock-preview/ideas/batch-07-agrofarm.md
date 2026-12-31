@@ -46,7 +46,7 @@ Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F343-SquidBoat: bot sotong berlampu | lampu berkelip, pantulan bergerak | laut malam | jauh | pointillism | hitam biru, putih hijau | langit
 - F344-CastNet: jaring tebar | mengembang di udara dan mengecut | kolam | tepat dari atas | geometri tali | hijau lumut, putih | penjuru
 - F345-ValveManifold: injap dan paip pengairan | roda injap berputar, jarum tolok, aliran | bilik pam | depan | stained glass | merah, biru, plumbum | panel kosong
-- F346-RainCycle: kitar air ladang | mobile tergantung berputar: awan, hujan, bukit, sungai | latar studio | depan | mobile kertas 3D | krim, biru, hijau | kiri
+- F346-BlueLobster: lobster biru | berjalan, sepit buka tutup, ekor beralun, pasir bergerak di bawahnya | dasar laut berpasir | atas | gouache seni rakyat | jingga pasir, biru kobalt | kiri
 - F347-Shaduf: pengumpil timba | timba dicelup, diangkat dan dicurah | tebing Nil | sisi | lukisan dinding kuno | oker, biru mesir | atas tengah
 - F348-SandFilter: turus penapis air | air keruh turun melalui lapisan jadi jernih | - | keratan silinder | kejuruteraan isometrik kaca | putih, pasir, biru | kiri kanan
 - F349-SturgeonEngraving: ikan sturgeon | badan beralun berenang | air dalam | sisi penuh | engraving garis silang | dakwat biru, kertas | atas bawah
