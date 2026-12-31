@@ -18,3 +18,13 @@ W267-TowedHome
 W268-SnowGlobeHome
 W269-ErasedBlueprint
 W270-NeonHomeDrop
+W271-PixelTownLights
+W272-CandleHouse
+W273-AtticLeaks
+W274-HomeSeesaw
+W275-PeelingWallpaper
+W276-StairToHome
+W277-EmptyBirdhouse
+W278-BrickByBrick
+W279-ShrinkingHome
+W280-VacantLots

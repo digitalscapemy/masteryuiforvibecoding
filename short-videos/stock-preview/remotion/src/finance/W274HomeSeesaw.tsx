@@ -11,13 +11,13 @@ const TX = many(4, 300, (r) => ({x: r() * W, y: r() * H, s: 1 + r() * 2.4}));
 
 export const W274HomeSeesaw: React.FC = () => {
   const t = useT();
-  const e = wave(t, 1), a = Math.sign(e) * Math.pow(Math.abs(e), 0.6) * 13, wob = wave(t, 6) * 0.5 * Math.abs(e), A = a + wob, cl = Math.cos(A * Math.PI / 180), n = 6;
+  const e = wave(t, 1, 0.17), a = Math.tanh(1.8 * e) / Math.tanh(1.8) * 13, wob = wave(t, 6) * 0.5 * Math.abs(e), A = a + wob, cl = Math.cos(A * Math.PI / 180), n = 6;
   const Bush = ({x, y, s, c}: {x: number; y: number; s: number; c: string}) => <g transform={`translate(${x} ${y}) scale(${s})`}><path d="M-5 0V-150H5V0Z" fill="#6b4530" /><path d="M0 -330L-84 -110H84Z" fill={c} /><path d="M0 -330L0 -110H84Z" fill="#000" opacity={0.12} />{[-150, -200, -250].map((q, i) => <path key={q} d={`M${-50 + i * 14} ${q}L0 ${q - 24}L${50 - i * 14} ${q}`} stroke="#fff3d9" strokeWidth={4} fill="none" opacity={0.6} />)}</g>;
   return (
     <AbsoluteFill style={{background: '#f6cfae'}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
         <rect width={W} height={H} fill="#f6cfae" /><path d="M0 0H1920V330Q1500 430 1000 340T0 400Z" fill="#f9dfc2" />
-        {[[330, 210, 74, '#e8a02e'], [1590, 170, 54, '#e2694a']].map(([x, y, r, c], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${t * 90 * (i ? -1 : 1)})`}>{seq(12).map((k) => <path key={k} transform={`rotate(${k * 30})`} d={`M0 0V${-(+r) * (k % 2 ? 1.35 : 1.9)}`} stroke={String(c)} strokeWidth={6} strokeLinecap="round" />)}{seq(12).map((k) => <circle key={k} cy={-(+r) * (k % 2 ? 1.35 : 1.9)} r={k % 2 ? 7 : 11} fill={String(c)} transform={`rotate(${k * 30})`} />)}<circle r={+r * 0.6} fill={String(c)} /></g>)}
+        {[[330, 210, 74, '#e8a02e'], [1590, 170, 54, '#e2694a']].map(([x, y, r, c], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${t * 120 * (i ? -1 : 1)})`}>{seq(12).map((k) => <path key={k} transform={`rotate(${k * 30})`} d={`M0 0V${-(+r) * (k % 2 ? 1.35 : 1.9)}`} stroke={String(c)} strokeWidth={6} strokeLinecap="round" />)}{seq(12).map((k) => <circle key={k} cy={-(+r) * (k % 2 ? 1.35 : 1.9)} r={k % 2 ? 7 : 11} fill={String(c)} transform={`rotate(${k * 30})`} />)}<circle r={+r * 0.6} fill={String(c)} /></g>)}
         {seq(3).map((i) => <path key={i} transform={`translate(${-300 + fr(i * 0.36 + t) * 2500} ${190 + i * 76})`} d="M0 0Q60 -56 130 0Q190 -40 250 0Q190 44 130 14Q60 50 0 0Z" fill="#fff6e8" opacity={0.85} />)}
         <path d="M0 760Q420 640 900 740T1920 700V1080H0Z" fill="#9fb88a" /><path d="M0 830Q500 770 1000 820T1920 800V1080H0Z" fill="#6f9a7a" /><Bush x={150} y={860} s={1} c="#2f7a6a" /><Bush x={265} y={880} s={0.7} c="#e8a02e" /><Bush x={1740} y={860} s={1.05} c="#e2694a" /><Bush x={1845} y={880} s={0.75} c="#2f7a6a" />
         <path d="M0 900H1920V1080H0Z" fill="#3f7a68" /><path d="M0 900H1920V912H0Z" fill="#8fc0a0" />{seq(34).map((i) => <path key={i} d={`M${i * 58 + 10} ${960 + (i * 37) % 90}l8 -22l8 22`} stroke="#8fc0a0" strokeWidth={5} fill="none" strokeLinecap="round" />)}
