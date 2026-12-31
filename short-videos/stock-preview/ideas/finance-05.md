@@ -7,14 +7,14 @@ Format: `- <id>: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W204-AtmRain: mesin tunai yang hanya menelan semula wang kertas kosong | wang keluar masuk, skrin amaran, hujan | dinding jalan malam | hadapan | SVG 2D sinematik | nila, merah, sian | kanan
 - W205-ColumnDrums: tiang marmar Yunani bercerai dram | dram tergelincir dan bersusun semula | runtuhan putih | sisi | low-poly | putih, terakota, langit | kanan
 - W206-DepositDrawers: dinding peti simpanan kosong | laci keluar masuk beralun | bilik kebal | hadapan grid | grid geometri | loyang, zaitun | tengah bawah
-- W207-BailoutChopper: helikopter mengangkat bank dari lubang dengan tali | bilah berputar, bank naik turun | lembah kertas | sisi | papercut | pastel biru, merah bata | kiri
+- W207-DrawbridgeBank: bank bak istana, jambatan angkat ditutup (kawalan modal) | jambatan naik turun, air parit, awan | bukit kertas | hadapan | papercut | pastel biru, merah bata | kiri
 - W208-SinkingBank: bank tenggelam di laut dakwat | terumbang-ambing, gelombang, buih | laut lepas | paras air | cat air | indigo, kelabu, oker | kanan atas
 - W209-PiggyQueue: barisan tabung babi tanah liat beratur ke pintu bank tutup | melangkah satu tempat, ekor bergoyang | jalan pastel | sisi | claymation | merah jambu, pudina | atas
 - W210-VaultCutaway: keratan bank, timbunan syiling di bilik bawah tanah bocor ke paip | syiling mengalir ke bawah | bawah tanah | keratan rentas | keratan rentas | perang, emas, biru | kiri
 - W211-RateLever: panel bank pusat dengan tuil kadar besar | tuil naik turun, jarum tolok, lampu | bilik kawalan | hadapan | skeuomorphic retro | hijau tentera, krim, merah | kanan
 - W212-ArmoredLeak: van perisai membawa tunai tercicir syiling | roda, jalan bergerak, syiling melantun | lebuh raya kota | sisi menatal | flat vektor | kuning mustard, ungu | atas
 - W213-RevolvingDoor: pintu berputar bank dari atas, wang kertas keluar | pintu berputar, wang berpusing keluar | lobi marmar | top-down | top-down | hijau gelap, marmar | kiri
-- W214-RejectStamp: cop getah pangkah atas borang pinjaman kosong | cop turun, borang bergerak | meja penghantar | sisi depan | mid-century | mustard, merah, teal | kanan atas
+- W214-BankersLamp: lampu hijau meja pegawai bank di pejabat kosong | rantai ditarik, lampu padam nyala, wap kopi | meja mahogani | sisi depan | mid-century | mustard, hijau, teal | kanan atas
 - W215-BankBlueprint: pelan teknikal bank dengan garis tegasan | garis dilukis, anak panah beban | kertas biru | hadapan elevasi | blueprint | biru, putih, merah | kanan
 - W216-NeonBankOff: ikon bank neon yang malap satu bahagian demi satu | kerlip, padam, nyala | dinding bata | hadapan | neon | ungu, merah jambu, sian | kanan
 - W217-CoinColumns: pedimen disangga tindanan syiling yang menyusut | tindanan naik turun, bumbung senget | ruang kosong | hadapan | risograph | merah fluoro, biru | atas
@@ -30,13 +30,13 @@ Format: `- <id>: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W227-SandBank: bank istana pasir dihakis ombak | ombak datang, dinding luruh dan terbentuk | pantai | rendah | tekstur berbutir | pasir, turquoise | atas
 - W228-IceBank: bank ais mencair | titisan, lopak membesar, kilau | lantai gelap | tiga suku | low-poly | biru ais, ungu | kanan
 - W229-GoldSeam: tiang pecah dicantum jalur emas (kintsugi) | emas mengalir dalam retak | hitam studio | makro | kintsugi seramik | putih tulang, emas | kiri
-- W230-SafeParachute: peti besi turun dengan payung terjun penyelamat | berayun, awan naik | langit | sisi | gouache poster | jingga, biru, krim | kanan
+- W230-SafeTightrope: peti besi beroda mengimbang di atas tali antara dua bumbung | bergolek ulang-alik, tali melendut | langit bandar | sisi | gouache poster | jingga, biru, krim | atas
 - W231-HydraulicJack: bank condong ditongkat jek | jek mengepam, bank tegak lalu condong | tanah retak | sisi | komik halftone | kuning, merah, hitam | kanan atas
 - W232-BankGlassWindow: tingkap kaca warna bergambar bank dengan panel gugur | cahaya bergerak, panel padam | dinding batu | hadapan | stained glass | rubi, nilam, ambar | sisi
-- W233-PneumaticTubes: sistem tiub pneumatik bank lama | kapsul meluncur, satu tersekat | dinding bilik surat | hadapan | skeuomorphic retro | tembaga, hijau pudar | tengah kiri
+- W233-TimeLock: mekanisme jam kunci masa peti besi | gear, escapement dan roda imbang berputar | belakang pintu kebal | hadapan | skeuomorphic retro | loyang, hijau pudar | kiri
 - W234-LaserVault: tapak pameran kosong dalam grid laser | laser menyapu | bilik kebal gelap | tiga suku atas | perspektif 3D | hitam, merah, kelabu | atas
 - W235-ClockTowerBack: menara jam bank art deco, jarum berundur | jarum undur, sinar berputar | kota malam | rendah | art deco | emas, hitam, zamrud | kiri
-- W236-LedgerShredder: lejar kosong dihancur mesin | helaian masuk, jalur jatuh | pejabat malap | hadapan | kolaj kertas | kraf, biru dakwat | kiri
+- W236-LedgerFlip: lejar gergasi, halaman terbalik dengan bar merah | halaman membelok | meja kayu | tiga suku atas | kolaj kertas | kraf, biru dakwat, merah | kiri
 - W237-NoteCounter: mesin kira wang kertas | helaian berkelip laju, tolok bar | kaunter | tiga suku depan | flat vektor | teal, kelabu, limau | kanan
 - W238-CoinSorter: mesin pengisih syiling lingkar | syiling bergolek ikut landasan ke tabung | bengkel kayu | sisi | mainan kayu | kayu, merah, tembaga | kiri
 - W239-CobwebSafe: peti besi kosong terbuka, labah-labah | labah-labah turun naik, habuk, cahaya | bilik usang | tiga suku | arang dan pensel | kelabu, krim | kanan
@@ -45,9 +45,9 @@ Format: `- <id>: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W242-DistrictBlackout: daerah kewangan, lampu tingkap padam menara demi menara | gelombang gelap, pantulan air | tepi sungai malam | luas | bandar malam bercahaya | biru gelap, ambar | atas
 - W243-BlockTowerBank: menara blok kayu dengan bank di puncak | blok ditarik keluar masuk, menara goyang | meja | sisi | mainan kayu | kayu beech, biru | kiri
 - W244-UnravelBank: sulaman bank terurai benangnya | benang ditarik, jahitan hilang dan kembali | kain linen | dekat | bordir | linen, merah, biru tua | kanan
-- W245-MosaicFloor: medalion mozek lobi bank kehilangan jubin | jubin gugur keluar dan kembali | lantai lobi | top-down | mozek | biru, oker, putih | tepi
+- W245-KeystoneArch: gerbang batu institusi, batu kunci tergelincir | batu kunci turun naik, jubin berkilat | halaman | hadapan | mozek | biru, oker, putih | tengah
 - W246-PopUpBank: buku pop-up, bank bangun dan rebah | halaman membuka, lipatan naik | meja | tiga suku | buku pop-up | krim, biru langit, merah | atas
 - W247-StiltsBank: bank atas tiang kayu rapuh | bergoyang, tiang mereput, gelombang | paya | sisi | woodcut | hitam, krim, merah karat | kanan
 - W248-MintPress: mesin penempa syiling | acuan menghentam, syiling baru keluar | kilang wang | sisi | mesin steampunk | loyang, perang, biru | kiri
-- W249-MoneyPrinter: penggelek mencetak jalur wang kertas kosong tanpa henti | penggelek berputar, jalur beralun | kilang cetak | sisi | op-art garis | hijau, putih | atas
+- W249-OpArtVault: ilusi cincin pintu kebal | cincin berputar bertentangan, moire | abstrak | hadapan | op-art garis | hijau tua, krim | tepi
 - W250-HologramBank: hologram wireframe bank dengan tiang gagal merah | berputar 360, imbasan | meja hologram | orbit | wireframe 3D canvas | sian, merah, hitam | kiri
