@@ -47,9 +47,9 @@ export const M126IsfahanBridge: React.FC = () => {
         <path d={`M0 560L190 430L300 480L470 350L640 470L760 420L930 500L1120 400L1290 480L1440 380L1650 500L1770 440L1920 520V${WL}H0Z`} fill="#6a4590" opacity={0.75} />
         <path d={`M0 ${WL}V520Q80 470 150 510T320 500T470 520T640 500T820 520T1000 500T1180 520T1380 496T1560 520T1740 494T1920 520V${WL}Z`} fill="#3c2c62" />
         {[[210, 480, 60], [1640, 474, 66]].map(([x, y, s]) => <g key={x} fill="#4a3474"><path d={`M${x - s} ${y + 20}C${x - s * 1.3} ${y - s * 0.6} ${x - 10} ${y - s} ${x} ${y - s * 1.6}C${x + 10} ${y - s} ${x + s * 1.3} ${y - s * 0.6} ${x + s} ${y + 20}Z`} fill="#3f7f97" /><path d={`M${x + s + 20} ${y + 30}V${y - s * 1.5}h12V${y + 30}ZM${x - s - 32} ${y + 30}V${y - s * 1.5}h12V${y + 30}Z`} fill="#5b4186" /></g>)}
-        {bridge(false)}<rect x={-20} y={WL - 250} width={W + 40} height={112} fill="url(#bk)" />
+        {bridge(false)}
         {/* pantulan */}
-        <rect y={WL} width={W} height={H - WL} fill="#d9728a" /><g transform={`translate(0 ${2 * WL + 14}) scale(1 -1)`} opacity={0.92}>{bridge(true)}</g><rect y={WL} width={W} height={H - WL} fill="url(#wt)" />
+        <rect y={WL} width={W} height={H - WL} fill="#d9728a" /><g transform={`translate(0 ${2 * WL + 1}) scale(1 -1)`} opacity={0.92}>{bridge(true)}</g><rect y={WL} width={W} height={H - WL} fill="url(#wt)" />
         {STR.map((s, i) => <path key={i} d={`M${s.x - s.w / 2 + wave(t, s.k, s.p) * 24} ${s.y}q${s.w / 4} ${-3 - (s.y - WL) / 60} ${s.w / 2} 0t${s.w / 2} 0`} stroke={i % 3 === 0 ? '#ffd58c' : i % 3 === 1 ? '#2a2560' : '#f0909a'} strokeWidth={2.5 + (s.y - WL) / 60} fill="none" strokeLinecap="round" opacity={0.3 + 0.22 * wave(t, s.k, s.p + 0.3)} />)}
         <path d={`M-20 ${WL + 2}H${W + 20}`} stroke="#ffe0b0" strokeWidth={4} opacity={0.5} strokeDasharray="60 44" strokeDashoffset={-t * 104 * 5} />
         {REEDS.map((q, i) => { const s = (wave(t, 1, -q.x / 1700) * 16 + wave(t, 2, q.p) * 5) * (q.h / 200) + q.l; return <g key={i}><path d={`M${q.x - 5} ${q.y}Q${q.x + s * 0.2} ${q.y - q.h * 0.6} ${q.x + s} ${q.y - q.h}Q${q.x + s * 0.3 + 6} ${q.y - q.h * 0.5} ${q.x + 6} ${q.y}Z`} fill={i % 2 ? '#141238' : '#1f1a4a'} />{q.t && <ellipse cx={q.x + s} cy={q.y - q.h} rx={6} ry={22} fill="#141238" transform={`rotate(${s * 0.4} ${q.x + s} ${q.y - q.h})`} />}</g>; })}
