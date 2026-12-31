@@ -17,7 +17,7 @@ const DM = [D('M900 940H1740M900 920V960M1740 920V960', 0.22, 2), D('M1800 880V1
 const F = many(4, 80, (r) => ({x: r() * W, y: r() * H, o: r() * 0.1, s: 40 + r() * 160}));
 
 export const W215BankBlueprint: React.FC = () => {
-  const t = useT();
+  const t = (useT() + 0.5) % 1;
   const k = (a: number) => ss(a, a + 0.1, t) - ss(0.88 + a * 0.12, 0.96 + a * 0.12, t), st = ss(0.4, 0.55, t) - ss(0.78, 0.88, t);
   const P = (l: {d: string; a: number; w: number}, i: number, c: string, dash?: boolean) => <path key={i} d={l.d} pathLength={1} strokeDasharray="1 1.001" strokeDashoffset={1 - k(l.a)} stroke={c} strokeWidth={l.w} fill="none" strokeLinejoin="round" opacity={k(l.a) > 0.002 ? 1 : 0} />;
   return (
