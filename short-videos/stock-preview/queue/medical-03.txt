@@ -32,3 +32,8 @@ D131-MercuryBox
 D132-FrozenHeart
 D133-ClockworkHeart
 D134-CentrifugeSpin
+D135-MarrowFactory
+D136-VeinLeaf
+D137-ContourHeart
+D138-StringCardioid
+D139-VectorLoop
