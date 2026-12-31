@@ -41,3 +41,10 @@ M374-DishSink
 M376-LongTableIftar
 M378-MallEscalator
 M382-CarWash
+M383-SuspensionBridge
+M384-TollPlaza
+M390-GoldSouk
+M394-Laundromat
+M395-MetroStation
+M398-ShadowTheatre
+M400-DancingFountain
