@@ -6,7 +6,7 @@ python -I upload.py --list                                     (JSON semua video
 
 Token: env STOCK_UPLOAD_TOKEN atau file .upload-token (di-gitignore) dalam folder ni.
 Nama mp4: <Tema>-<id>-4K60.mp4. meta.json: [{id, title, keywords[], adobe, shutterstock}]; min 20 keyword khusus, selebihnya diisi dari POOL.
-Batch ikut nombor id: F/M 001-050 = batch 1, 051-100 = batch 2 ...
+Batch ikut id: F/M 50 setiap batch (1-10); D Medical 11-15, K Aidiladha 16-20, W Finance 21-25, Y Cyber 26-30 (100 setiap batch).
 """
 import argparse, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request, zlib
 from concurrent.futures import ThreadPoolExecutor
@@ -20,6 +20,10 @@ ADOBE_KW, SS_KW = 48, 49  # had platform tolak 1
 POOL = {
     "F": ["agriculture", "farm", "farming", "agro", "agribusiness", "rural", "harvest", "nature", "organic", "food production", "sustainable", "crop", "countryside", "natural", "fresh", "growth", "farmland", "eco", "environment", "industry"],
     "M": ["ramadan", "ramadan kareem", "islamic", "eid mubarak", "eid al fitr", "muslim", "holy month", "iftar", "arabic", "middle east", "religion", "spiritual", "faith", "festive", "celebration", "culture", "tradition", "blessed", "greeting", "ornament"],
+    "D": ["medical", "healthcare", "health", "medicine", "hospital", "emergency", "clinic", "treatment", "care", "medical background", "patient care", "diagnosis", "first aid", "science", "wellness", "rescue", "pharmacy", "medical technology", "life saving", "health care"],
+    "K": ["eid al adha", "eid mubarak", "qurban", "sacrifice feast", "islamic", "hajj", "muslim", "bakra eid", "islamic holiday", "festive", "religion", "celebration", "faith", "arabic", "blessing", "sharing", "greeting", "tradition", "culture", "charity"],
+    "W": ["financial crisis", "economy", "finance", "recession", "economic downturn", "business", "money", "inflation", "debt", "bankruptcy", "market crash", "loss", "risk", "investment", "banking", "economic crisis", "decline", "budget", "stock market", "crisis"],
+    "Y": ["cyber security", "cyber attack", "hacking", "data breach", "malware", "network security", "technology", "data protection", "privacy", "digital", "information security", "threat", "computer", "firewall", "encryption", "internet", "protection", "cyber crime", "it security", "alert"],
 }
 GENERIC = ["seamless loop", "copy space", "background", "4k", "60fps", "loop", "animation", "motion graphics", "no people", "illustration", "animated background", "motion background", "looping", "backdrop", "design", "concept",
            "creative", "video background", "uhd", "ultra hd", "stock footage", "modern", "decorative", "presentation", "social media", "banner", "calm", "smooth", "ambient", "artistic", "colorful", "scene", "graphic", "template", "wallpaper"]

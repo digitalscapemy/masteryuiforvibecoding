@@ -1,4 +1,4 @@
-// node queue.mjs batch-02-agrofarm [bilangan=50]
+// node queue.mjs <unit> [bilangan=50]   unit: medical-01 ... cyber-10 (50 id setiap unit) atau batch-02-agrofarm (lama)
 // Render + upload setiap id dalam ../queue/<batch>.txt yang belum ada dalam R2. Boleh dimatikan dan dimulakan semula bila-bila masa.
 import {spawnSync} from 'node:child_process';
 import fs from 'node:fs';
@@ -10,7 +10,7 @@ const q = path.join(root, '../queue', batch + '.txt'), meta = path.join(root, '.
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 const sleep = (s) => new Promise((r) => setTimeout(r, s * 1000));
 const fail = fs.existsSync(ff) ? JSON.parse(fs.readFileSync(ff)) : {};
-const [t, n] = [batch.endsWith('ramadan') ? 'M' : 'F', +batch.slice(6, 8)];
+const [t, n] = /^batch-/.test(batch) ? [batch.endsWith('ramadan') ? 'M' : 'F', +batch.slice(6, 8)] : [{medical: 'D', aidiladha: 'K', finance: 'W', cyber: 'Y'}[batch.slice(0, -3)], +batch.slice(-2)];
 const df = path.join(root, 'done.json'), ada = path.join(root, '../queue/ADA.txt');
 const own = fs.existsSync(df) ? JSON.parse(fs.readFileSync(df)) : [];
 const have = new Set([...own, ...(fs.existsSync(ada) ? fs.readFileSync(ada, 'utf8').split(/\s+/).filter(Boolean) : [])].map((i) => `${nameOf(i)}-4K60.mp4`));
@@ -22,12 +22,12 @@ for (;;) {
     if (l.status) { log('senarai gagal, guna rekod sendiri', l.stderr.slice(-120)); nextList = Date.now() + 15 * 60e3; }
     else JSON.parse(l.stdout).forEach((v) => have.add(v.name));
   }
-  const mine = [...have].filter((x) => new RegExp(`-${t}\\d{3}-`).test(x) && Math.ceil(+x.match(/-[FM](\d{3})-/)[1] / 50) === n).length;
+  const mine = [...have].filter((x) => new RegExp(`-${t}\\d{3}-`).test(x) && Math.ceil(+x.match(/-[A-Z](\d{3})-/)[1] / 50) === n).length;
   const ids = fs.existsSync(q) ? fs.readFileSync(q, 'utf8').split(/\s+/).filter(Boolean) : [];
-  const id = ids.find((i) => !have.has(`${nameOf(i)}-4K60.mp4`) && (fail[i] ?? 0) < 2);
+  const id = ids.find((i) => !have.has(`${nameOf(i)}-4K60.mp4`) && (fail[i] ?? 0) < 3);
   if (!id) { if (mine >= +target) { log('SIAP', mine); break; } await sleep(20); continue; }
   const s = Date.now(), mp4 = path.join(root, 'export-4k', `${nameOf(id)}-4K60.mp4`);
-  const r = spawnSync('node', ['render.mjs', id], {cwd: root, encoding: 'utf8', timeout: 20 * 60e3});
+  const r = spawnSync('node', ['render.mjs', id], {cwd: root, encoding: 'utf8', timeout: 25 * 60e3, env: {...process.env, ...(fail[id] ? {CONC: '1'} : {})}}) // cubaan semula: CONC=1;
   const u = r.status === 0 ? spawnSync('python3', ['-I', up, mp4, '--meta', meta], {encoding: 'utf8'}) : r;
   if (u.status !== 0) { fail[id] = (fail[id] ?? 0) + 1; fs.writeFileSync(ff, JSON.stringify(fail)); log('GAGAL', id, (u.stderr || u.stdout || String(u.error)).slice(-600)); continue; }
   fs.rmSync(mp4, {force: true});

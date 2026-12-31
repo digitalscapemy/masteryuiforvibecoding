@@ -3,7 +3,7 @@ import {renderStill, selectComposition} from '@remotion/renderer';
 import {execFileSync, spawnSync} from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import {browser, root, serve} from './common.mjs';
+import {browser, compOf, root, serve, THEME} from './common.mjs';
 
 const ids = process.argv.slice(2), out = path.join(root, 'out');
 fs.mkdirSync(out, {recursive: true});
@@ -26,6 +26,12 @@ for (const id of ids) {
     const step = diff(px[0], px[1]), seam = diff(px[599], px[0]), move = diff(px[0], px[300]);
     if (seam > step * 1.6 + 0.05) msg.push(`SEAM PUTUS (${seam.toFixed(3)} lawan ${step.toFixed(3)})`);
     if (step < 0.01 && move < 0.15) msg.push('HAMPIR TIADA GERAKAN');
+    const big = Date.now();
+    await renderStill({serveUrl, composition, frame: 150, scale: 2, output: path.join(out, `${id}-4k.png`), logLevel: 'error', ...browser});
+    const m4 = Date.now() - big; fs.rmSync(path.join(out, `${id}-4k.png`), {force: true});
+    if (m4 > 3500) msg.push(`BERAT: ${m4}ms satu frame 4K, akan gagal/lambat bila dirender`);
+    const code = fs.readFileSync(path.join(root, 'src', THEME[id[0]][0], compOf(id) + '.tsx'), 'utf8');
+    for (const [re, w] of [[/mixBlendMode|mix-blend-mode/, 'mix-blend-mode'], [/perspective\(|perspective:|translateZ|preserve-3d|rotateX\(|rotateY\(/, 'CSS 3D']]) if (re.test(code)) msg.push(`ELAK ${w} (lambat/frame rosak pada 4K)`);
     if (ms > 4500) msg.push(`LAMBAT ${ms}ms satu frame, kurangkan filter/objek`);
     const a = th[id] = thumb(path.join(out, `${id}-0.png`));
     for (const v of [...lib.map((v) => [v.name, Buffer.from(v.th, 'hex')]), ...ids.filter((x) => x !== id && th[x]).map((x) => [x, th[x]])])

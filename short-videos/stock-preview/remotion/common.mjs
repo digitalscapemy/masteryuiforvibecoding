@@ -2,7 +2,7 @@ import {bundle} from '@remotion/bundler';
 import fs from 'node:fs';
 import path from 'node:path';
 
-export const THEME = {F: ['agrofarm', 'Agrofarm'], M: ['ramadan', 'Ramadan']};
+export const THEME = {F: ['agrofarm', 'Agrofarm'], M: ['ramadan', 'Ramadan'], D: ['medical', 'Medical'], K: ['aidiladha', 'Aidiladha'], W: ['finance', 'Finance'], Y: ['cyber', 'Cyber']};
 export const root = path.dirname(new URL(import.meta.url).pathname);
 export const nameOf = (id) => `${THEME[id[0]][1]}-${id}`;
 export const compOf = (id) => id.replace('-', '');

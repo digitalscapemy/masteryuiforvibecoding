@@ -52,15 +52,15 @@ dialog video{display:block;width:100%;aspect-ratio:16/9;max-height:64dvh;backgro
 <script>
 const $ = (i) => document.getElementById(i), saiz = (b) => b >= 1e9 ? (b / 1e9).toFixed(2) + ' GB' : (b / 1e6).toFixed(1) + ' MB';
 const pv = (v, e) => '/v/preview/' + v.name.replace(/\.mp4$/, e) + '?t=' + v.at;
-let D = [], per = 100, B = 1, cur, big = false;
+let D = [], T = [], per = 100, B = 1, cur, big = false;
+const NAMA = (b) => b <= 10 ? 'Agro + Ramadan' : b <= 15 ? 'Perubatan' : b <= 20 ? 'Aidiladha' : b <= 25 ? 'Krisis kewangan' : 'Krisis siber';
 const el = (t, p = {}, ...c) => { const e = Object.assign(document.createElement(t), p); e.append(...c); return e; };
 function lukis() {
-  const ids = [...new Set(D.map((v) => v.batch))];
-  $('tab').replaceChildren(...ids.map((b) => {
-    const e = el('button', { textContent: `Batch ${b} (${D.filter((v) => v.batch === b).length})`, onclick: () => { B = b; history.replaceState(0, '', '#' + b); lukis(); } });
+  $('tab').replaceChildren(...T.map(({ b, n }) => {
+    const e = el('button', { textContent: `Batch ${b} · ${NAMA(b)} (${n})`, onclick: () => pilih(b) });
     e.setAttribute('role', 'tab'); e.setAttribute('aria-selected', b === B); return e;
   }));
-  const all = D.filter((v) => v.batch === B), s = $('cari').value.trim().toLowerCase();
+  const all = D, s = $('cari').value.trim().toLowerCase();
   const v = all.filter((x) => (x.name + ' ' + x.title + ' ' + x.kwa).toLowerCase().includes(s));
   $('info').hidden = !all.length;
   $('kira').replaceChildren(el('strong', { textContent: `${all.length} / ${per} video` }), ` · ${saiz(all.reduce((n, x) => n + x.size, 0))}${all.length >= per ? ' · batch lengkap' : ''}`);
@@ -82,8 +82,15 @@ $('dlg').onclose = () => { $('vid').pause(); $('vid').removeAttribute('src'); $(
 $('dlg').onclick = (e) => { if (e.target === $('dlg')) $('dlg').close(); };
 document.querySelectorAll('[data-c]').forEach((b) => { const t = b.textContent; b.onclick = async () => { try { await navigator.clipboard.writeText(cur[b.dataset.c] || ''); b.textContent = 'Disalin'; } catch { b.textContent = 'Gagal disalin'; } setTimeout(() => { b.textContent = t; }, 1500); }; });
 $('cari').oninput = lukis;
-fetch('/api').then((r) => { if (!r.ok) throw r.status; return r.json(); }).then((j) => {
-  D = j.videos; per = j.per; const h = +location.hash.slice(1); B = D.some((v) => v.batch === h) ? h : D[0]?.batch || 1; lukis();
-}).catch(() => { $('kosong').textContent = 'Senarai video gagal dimuatkan. Muat semula page ini.'; });
+const ambil = async (u) => { const r = await fetch(u); if (!r.ok) throw r.status; return r.json(); };
+const gagal = () => { $('kosong').hidden = false; $('kosong').textContent = 'Senarai video gagal dimuatkan. Muat semula page ini.'; };
+async function pilih(b) {
+  B = b; history.replaceState(0, '', '#' + b); D = []; $('cari').value = ''; lukis(); $('kosong').textContent = 'Memuatkan…';
+  document.querySelector('#tab [aria-selected=true]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  try { const j = await ambil('/api?b=' + b); if (B === b) { D = j.videos; lukis(); } } catch { gagal(); }
+}
+ambil('/api').then((j) => {
+  T = j.batches; per = j.per; const h = +location.hash.slice(1); if (T.length) pilih(T.some((t) => t.b === h) ? h : T[0].b); else lukis();
+}).catch(gagal);
 </script>
 </html>

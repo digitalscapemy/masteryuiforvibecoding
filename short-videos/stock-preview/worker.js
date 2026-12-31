@@ -17,15 +17,17 @@ async function same(a, b) {
 const base = (k) => k.split('/').pop();
 const okKey = (k) => /^(batch-\d{3}|preview)\/[\w.-]+\.(mp4|jpg)$/.test(k) || k === '_app/index.html';
 
-async function videos(env) {
+const MAXB = 40; // batch tertinggi yang disenaraikan
+async function listBatch(env, n) {
   const out = []; let cursor;
   do {
-    const r = await env.B.list({ prefix: 'batch-', cursor, limit: 100, include: ['customMetadata'] });
-    for (const o of r.objects) if (o.key.endsWith('.mp4')) out.push({ key: o.key, batch: +o.key.slice(6, 9), size: o.size, at: +o.uploaded, m: o.customMetadata || {} });
+    const r = await env.B.list({ prefix: 'batch-' + String(n).padStart(3, '0') + '/', cursor, limit: 100, include: ['customMetadata'] });
+    for (const o of r.objects) if (o.key.endsWith('.mp4')) out.push({ key: o.key, batch: n, size: o.size, at: +o.uploaded, m: o.customMetadata || {} });
     cursor = r.truncated ? r.cursor : undefined;
   } while (cursor);
-  return out.sort((a, b) => a.batch - b.batch || base(a.key).localeCompare(base(b.key)));
+  return out.sort((a, b) => base(a.key).localeCompare(base(b.key)));
 }
+const videos = async (env) => (await Promise.all(Array.from({ length: MAXB }, (_, i) => listBatch(env, i + 1)))).flat();
 
 // Julat "bytes=a-b"; null = tiada, false = tak sah.
 function range(req, size) {
@@ -91,7 +93,7 @@ function zipPlan(vids, last) {
   return { segs, size: off };
 }
 async function zip(req, env, ctx, batch) {
-  const v = (await videos(env)).filter((x) => x.batch === batch);
+  const v = await listBatch(env, batch);
   if (!v.length) return res('Tiada', 404);
   const last = Math.max(...v.map((x) => x.at)), { segs, size } = zipPlan(v, last);
   const etag = '"' + [batch, v.length, last, size].join('-') + '"', ir = req.headers.get('If-Range');
@@ -126,9 +128,10 @@ async function up(req, env, u) {
   if (op === 'create') {
     const { name, meta } = await req.json();
     if (!/^[\w.-]+\.mp4$/.test(name)) return res('Nama tak sah', 400);
-    const id = /^(?:Agrofarm-F|Ramadan-M)(\d{3})-/.exec(name);
-    if (!id || +id[1] < 1) return res('Id tak sah', 400);
-    const b = Math.ceil(+id[1] / (PER / 2)); // 50 Agrofarm + 50 Ramadan setiap batch
+    const id = /^(Agrofarm-F|Ramadan-M|Medical-D|Aidiladha-K|Finance-W|Cyber-Y)(\d{3})-/.exec(name);
+    if (!id || +id[2] < 1 || +id[2] > 500) return res('Id tak sah', 400);
+    // Batch 1-10: 50 Agrofarm + 50 Ramadan. Batch 11-30: satu tema, 100 setiap batch.
+    const from = { D: 10, K: 15, W: 20, Y: 25 }[id[1].slice(-1)], b = from ? from + Math.ceil(+id[2] / PER) : Math.ceil(+id[2] / (PER / 2));
     const k = 'batch-' + String(b).padStart(3, '0') + '/' + name;
     const m = await env.B.createMultipartUpload(k, { httpMetadata: { contentType: 'video/mp4' }, customMetadata: meta });
     return json({ key: k, id: m.uploadId });
@@ -160,7 +163,11 @@ export default {
     if (!c || !(await same(c[1], T))) return p === '/' ? page(LOGIN) : res('Perlu log masuk', 401);
     if (p === '/') { const o = await env.B.get('_app/index.html'); return o ? page(o.body) : res('Page belum dimuat naik', 503); }
     if (p === '/src') return res(SRC, 200, { 'Content-Type': 'text/plain; charset=utf-8' });
-    if (p === '/api') return json({ per: PER, videos: (await videos(env)).map(({ key, batch, size, at, m }) => ({ key, name: base(key), batch, size, at, title: m.title, kwa: m.kwa, kws: m.kws })) });
+    if (p === '/api' && !u.searchParams.has('b')) {
+      const g = {}; for (const v of await videos(env)) g[v.batch] = (g[v.batch] || 0) + 1;
+      return json({ per: PER, batches: Object.entries(g).map(([b, n]) => ({ b: +b, n })) });
+    }
+    if (p === '/api') return json({ per: PER, videos: (await listBatch(env, Math.min(MAXB, Math.max(1, +u.searchParams.get('b') | 0)))).map(({ key, batch, size, at, m }) => ({ key, name: base(key), batch, size, at, title: m.title, kwa: m.kwa, kws: m.kws })) });
     const z = /^\/zip\/(\d{1,3})$/.exec(p);
     if (z) return zip(req, env, ctx, +z[1]);
     if (p.startsWith('/v/') && okKey(p.slice(3)) && p !== '/v/_app/index.html') return file(req, env, p.slice(3), u.searchParams.has('dl'));
