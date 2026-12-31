@@ -7,7 +7,7 @@ const e = (v: number) => { const c = Math.max(0, Math.min(1, v)); return c * c *
 const r = mulberry32(38);
 const FISH = Array.from({length: 13}, () => ({a: r() * TAU, d: 90 + r() * 330, s: 0.7 + r() * 0.6, ph: r()}));
 export const F344CastNet: React.FC = () => {
-  const t = useT();
+  const t = (useT() + 0.25) % 1; // frame 0 = jaring sedang mengembang
   // 0-.3 terbang+kembang, .3-.42 jatuh, .42-.6 di air, .6-.95 ditarik kuncup dan balik ke sudut
   const open = e(t / 0.3) * (1 - e((t - 0.58) / 0.34)), fly = e(t / 0.3) * (1 - e((t - 0.64) / 0.33)), alt = 1 - e((t - 0.24) / 0.16) * (1 - e((t - 0.6) / 0.3)), wet = 1 - alt;
   const cx = 2060 + (C.x - 2060) * fly, cy = -150 + (C.y + 150) * fly, spin = 0.9 * open + 0.3 * wave(t, 1) * 0.2, R = 40 + 430 * open;
