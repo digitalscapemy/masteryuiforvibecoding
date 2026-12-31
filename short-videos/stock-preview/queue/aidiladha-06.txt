@@ -18,3 +18,13 @@ K267-SkewerMandala
 K268-PressureWhistle
 K269-OffsetSmoker
 K270-ClockJack
+K271-OvenWindow
+K272-DumplingInk
+K273-RedMarrowRiso
+K274-SatayCartPixel
+K275-CoconutMarble
+K276-ChimneyStarter
+K277-GrateFlip
+K278-CopperHotpot
+K279-KarahiToss
+K280-FeltShakshuka
