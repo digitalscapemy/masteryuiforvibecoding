@@ -3,3 +3,8 @@ F252-IronGears
 F253-PowerHammer
 F254-GrindstoneSickle
 F255-ToolWall
+F256-HoeFurrow
+F257-WheelbarrowTip
+F258-BarnRaising
+F259-SiloBucket
+F260-NightHeadlights
