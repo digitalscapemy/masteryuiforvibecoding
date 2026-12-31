@@ -1,0 +1,52 @@
+# medical-01: ambulans dan pengangkutan kecemasan (D001–D050)
+
+- D001-NightAmbulance: ambulans dari sisi | roda berputar, bandar bergerak, lampu biru berkelip | jalan basah waktu malam | sisi | SVG 2D parallax | biru gelap, oren | atas
+- D002-SirenBeacon: lampu siren berputar | pemantul berpusing, pancaran menyapu | bumbung gelap | makro | gradient realistik | biru elektrik | kiri
+- D003-HelipadTop: helikopter perubatan mendarat | rotor berpusing, lampu tepi berlari | bumbung hospital | atas tegak | top-down | hijau, putih, kelabu | kiri
+- D004-RescueBoat: bot penyelamat pantas | melambung atas ombak, percikan | laut bergelora | sisi rendah | ilustrasi flat | oren, teal | atas kiri
+- D005-MedkitDrone: dron bawa kotak ubat | kipas berpusing, lembah bergerak | hutan dan sungai | 3/4 | low-poly | hijau, putih | kiri
+- D006-StretcherCorridor: usungan meluncur | lampu siling dan jubin lalu | koridor hospital | perspektif satu titik | perspektif SVG | mint, putih | atas/tepi
+- D007-AmbulanceDepot: depoh ambulans | pintu gulung naik, ambulans keluar masuk | garaj stesen | isometrik | isometrik | biru muda, kuning | bawah kiri
+- D008-TrafficParting: kereta beri laluan | dua barisan membuka, ambulans lalu | lebuh raya | atas tegak | kolaj kertas | kelabu, merah jambu | tepi kiri
+- D009-CliffHoist: helikopter angkat bakul penyelamat | tali naik turun, awan lalu | tebing gunung | jauh | papercut berlapis | ungu, oren | kanan atas
+- D010-PulseRoute: laluan peta berbentuk degupan | cahaya bergerak dari rumah ke hospital | peta bandar abstrak | atas | peta garisan | navy, hijau neon lembut | kanan
+- D011-AmbulanceExploded: badan ambulans terurai | bahagian berpisah dan bercantum | studio | isometrik | exploded view | putih, oren, kelabu | kanan
+- D012-AmbulanceBlueprint: pelan ambulans | garis dilukis dan dipadam, roda berputar | kertas pelan | sisi + pelan | blueprint | biru, putih | bawah
+- D013-NeonRescue: papan neon helikopter | rotor neon berselang, kelipan | dinding bata | hadapan | neon | magenta, cyan | kanan
+- D014-PixelAmbulance: permainan ambulans | tatal sisi, lompat bonggol | bandar 8-bit | sisi | pixel art | terang 16 warna | atas
+- D015-MotoMedic: motosikal ambulans | roda, tayar, kedai lalu | lorong kota lama | sisi | flat geometri | terakota, hijau | atas
+- D016-SnowRescue: kereta salji tarik kereta luncur | salji tersembur, aurora beralun | kutub malam | sisi | gradient atmosfera | hijau aurora, indigo | atas
+- D017-DuneAmbulance: ambulans pacuan empat roda | naik turun gumuk, debu | gurun | jauh sisi | risograph | oren, teal, krim | atas
+- D018-TunnelRun: pandangan memandu dalam terowong | gelang lampu mara, biru memantul | terowong | sudut pemandu | canvas perspektif | amber, biru | tengah
+- D019-WiperDashboard: papan pemuka ambulans | pengelap, hujan, peta GPS | dalam kabin | dari tempat duduk | kokpit SVG | gelap, hijau, amber | cermin atas
+- D020-RearDoors: pintu belakang ambulans | terbuka dan tertutup, cahaya keluar | ruang malam | hadapan simetri | ilustrasi cahaya | putih, biru | tepi kiri kanan
+- D021-AirAmbulanceJet: jet perubatan | awan berlalu, lampu sayap | atas awan senja | sisi 3/4 | gradient lembut | peach, ungu | atas kiri
+- D022-CanalAmbulance: bot ambulans terusan | air beralun, pantulan | bandar terusan | sisi | cat air | biru lembut, oker | atas
+- D023-HospitalTrain: kereta api hospital | gerabak merentas jejambat, asap | lembah | jauh | linocut | hitam, hijau, krim | atas
+- D024-PuddleWheel: tayar ambulans | roda berputar, percikan lopak | jalan hujan | makro rendah | makro SVG | cyan, hitam | kanan
+- D025-ChevronFlow: jalur pemantul kecemasan | anak panah mengalir, kilauan menyapu | permukaan kenderaan | rapat | corak abstrak | kuning, biru, oren | tengah
+- D026-HornWaves: hon siren | cincin bunyi mengembang | ruang kosong | hadapan | geometri Bauhaus | merah, kuning, krim | kanan
+- D027-ClayAmbulance: ambulans tanah liat | melantun atas bukit, awan gebu | dunia mainan | sisi | claymation | pastel | atas
+- D028-WoodenToy: ambulans kayu | bergolek atas landasan bulatan | meja kanak-kanak | atas serong | ukiran kayu | birch, hijau | tengah
+- D029-OrganCooler: kotak penyejuk organ | wap sejuk, jantung menyala dalam kotak | meja serahan | rapat | render lembut | biru ais, merah | kanan
+- D030-TubeCapsule: kapsul tiub pneumatik | kapsul melesat dalam tiub kaca | dinding hospital | hadapan | kaca lutsinar | putih, turquoise | tengah bawah
+- D031-RadarFlight: radar penyelamat udara | jarum menyapu, titik helikopter | bilik kawalan | hadapan | HUD | hijau fosfor | kanan
+- D032-GreenWave: lampu isyarat jadi hijau | giliran hijau mara, jejak lampu | persimpangan senja | perspektif jalan | bokeh | biru senja, hijau | kiri
+- D033-InkBridge: ambulans atas jambatan gantung | kabus mengalir, kenderaan melintas | teluk berkabus | jauh | dakwat sumi-e | kelabu, merah | atas
+- D034-HospitalShip: kapal hospital | terapung, rumah api menyapu | laut malam | sisi jauh | siluet cahaya | teal gelap, emas | atas
+- D035-LiftStretcher: lif usungan | kabin naik turun antara tingkat | bangunan hospital | keratan rentas | keratan rentas | krim, hijau, oren | kanan
+- D036-FleetPattern: armada ambulans | baris bergerak bertentangan | ruang warna rata | isometrik | corak ulang | coral, putih | keseluruhan
+- D037-ResponderGear: jaket dan topi keledar tergantung | berayun, pemantul berkilau | bilik persalinan | hadapan | tekstil realistik (bergantung) | navy, kuning | kanan
+- D038-StopwatchRace: jam randik | ambulans kecil mengelilingi muka jam | ruang studio | hadapan | metafora | merah, krim | kiri
+- D039-TinyPlanet: planet kecil | dunia berputar bawah ambulans | angkasa pastel | sisi | tiny planet | hijau, biru | penjuru
+- D040-GlassHelicopter: helikopter kaca berwarna | rotor berputar, cahaya bergerak | tingkap | hadapan | stained glass | permata | penjuru
+- D041-StitchedAmbulance: ambulans sulaman | benang dijahit, roda bergerak | kain linen | atas | bordir | linen, merah, biru | kanan
+- D042-ParachuteCrates: peti ubat berpayung terjun | turun berayun, awan naik | langit | dari bawah | gouache | langit biru, oren | tengah kiri
+- D043-Hovercraft: hoverkraf penyelamat | kipas berputar, kabus air | dataran lumpur air surut | 3/4 belakang | flat bertekstur | kuning, kelabu | atas
+- D044-HairpinRoad: jalan gunung berliku | cahaya ambulans mendaki selekoh | gunung fajar | udara | garisan kontur | biru, jingga | kanan atas
+- D045-EvCharging: ambulans elektrik mengecas | tenaga mengalir dalam kabel, bar bateri | stesen cas | sisi | UI futuristik | putih, hijau limau | atas kanan
+- D046-NightRunway: landasan pesawat ambulans | lampu landasan mara | lapangan terbang malam | kokpit | titik cahaya canvas | hitam, putih, hijau | langit
+- D047-CoverageHex: liputan stesen kecemasan | prisma heksagon naik turun beralun | bandar data | isometrik | hex 3D | indigo, mint | atas
+- D048-RescueGondola: kabin gondola penyelamat | kabin bergerak atas kabel | gunung salji | sisi jauh | cetakan kayu Jepun (bergantung) | biru indigo, merah | kiri bawah
+- D049-CartAmbulance: basikal beroda tiga ambulans | roda dan pedal berputar | kampung sawah | sisi | crayon | hijau, kuning | atas
+- D050-WingMirror: cermin sisi kereta | ambulans mendekat dalam pantulan | lebuh raya senja | rapat | pantulan | ungu, biru, amber | kiri
