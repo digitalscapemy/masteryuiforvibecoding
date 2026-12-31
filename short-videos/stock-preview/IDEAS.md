@@ -6,7 +6,7 @@
 1. **Satu idea = subjek + aksi + tempat yang baru.** Tukar siang/malam, warna, cuaca, arah atau jumlah objek pada scene sedia ada BUKAN idea baru.
 2. Berbanding setiap video lain dalam tema sama, mesti beza sekurang-kurangnya 3 daripada 5: subjek utama, aksi/gerakan, tempat, sudut pandang, teknik visual.
 3. Scene ditulis baru. Boleh kongsi fungsi matematik (`lib.tsx`), TIDAK boleh kongsi susun atur, latar atau objek utama. Komponen `cow.tsx` hanya untuk F001; lembu lain dilukis semula dalam pose/gaya lain.
-4. Sebelum tulis: cari subjek dalam file ni dan senarai R/L dalam `ramadan-greetings/metadata.py`. Dah ada = ganti idea.
+4. Setiap batch ada wilayah idea sendiri (`BRIEF.md`). Sebelum tulis: cari subjek dalam file ni, `ideas/` dan senarai R/L dalam `ramadan-greetings/metadata.py`. Dah ada = ganti idea. `check.mjs` banding dengan semua video dalam R2.
 5. Selepas still: contact sheet satu batch dilihat sekali gus; dua video yang nampak sekeluarga → satu ditulis semula.
 6. Tiada teks, logo, orang, muka. Loop 10 s bersambung, 4K60, ada copy space, maksimum 3 blur.
 

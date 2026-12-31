@@ -1,10 +1,12 @@
 """Upload video stok siap ke R2 melalui worker preview.
 
-python -I upload.py video.mp4 --meta ../agrofarm/meta.json     (boleh lebih dari satu mp4)
+python -I upload.py video.mp4 --meta meta/batch-01-agrofarm.json     (boleh lebih dari satu mp4)
 python -I upload.py --page                                     (kemas kini index.html sahaja)
+python -I upload.py --list                                     (JSON semua video dalam R2)
 
 Token: env STOCK_UPLOAD_TOKEN atau file .upload-token (di-gitignore) dalam folder ni.
-Nama mp4: <Tema>-<id>-4K60.mp4. meta.json: [{id, title, keywords[], adobe, shutterstock}]. Batch (100 video) dipilih oleh worker.
+Nama mp4: <Tema>-<id>-4K60.mp4. meta.json: [{id, title, keywords[], adobe, shutterstock}]; min 20 keyword khusus, selebihnya diisi dari POOL.
+Batch ikut nombor id: F/M 001-050 = batch 1, 051-100 = batch 2 ...
 """
 import argparse, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request, zlib
 from concurrent.futures import ThreadPoolExecutor
@@ -13,6 +15,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 URL = os.environ.get("STOCK_PREVIEW_URL", "https://stock-video-preview.digitalscapeventure.workers.dev")
 PART = 32 * 1024 * 1024
 ADOBE_KW, SS_KW = 48, 49  # had platform tolak 1
+
+
+POOL = {
+    "F": ["agriculture", "farm", "farming", "agro", "agribusiness", "rural", "harvest", "nature", "organic", "food production", "sustainable", "crop", "countryside", "natural", "fresh", "growth", "farmland", "eco", "environment", "industry"],
+    "M": ["ramadan", "ramadan kareem", "islamic", "eid mubarak", "eid al fitr", "muslim", "holy month", "iftar", "arabic", "middle east", "religion", "spiritual", "faith", "festive", "celebration", "culture", "tradition", "blessed", "greeting", "ornament"],
+}
+GENERIC = ["seamless loop", "copy space", "background", "4k", "60fps", "loop", "animation", "motion graphics", "no people", "illustration", "animated background", "motion background", "looping", "backdrop", "design", "concept",
+           "creative", "video background", "uhd", "ultra hd", "stock footage", "modern", "decorative", "presentation", "social media", "banner", "calm", "smooth", "ambient", "artistic", "colorful", "scene", "graphic", "template", "wallpaper"]
 
 
 def token():
@@ -41,11 +51,14 @@ def upload(mp4, metas):
     name = os.path.basename(mp4)
     vid = re.fullmatch(r"[A-Za-z]+-(.+)-4K60\.mp4", name)[1]
     m = metas[vid]
-    kw = list(dict.fromkeys(k.strip().lower() for k in m["keywords"]))
+    own = list(dict.fromkeys(k.strip().lower() for k in m["keywords"]))
+    assert len(own) >= 20, f"{vid}: {len(own)} keyword khusus sahaja, perlu 20"
+    kw = list(dict.fromkeys(own + GENERIC[:5] + POOL[vid[0]] + GENERIC))
     assert len(kw) >= SS_KW, f"{vid}: {len(kw)} keyword sahaja, perlu {SS_KW}"
     assert len(m["title"]) <= 200, f"{vid}: tajuk melebihi 200 aksara"
     p = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v", "-count_packets", "-show_entries", "stream=width,height,r_frame_rate,nb_read_packets", "-of", "json", mp4]))["streams"][0]
     assert (p["width"], p["height"], p["r_frame_rate"], p["nb_read_packets"]) == (3840, 2160, "60/1", "600"), f"{name}: format salah {p}"
+    th = subprocess.check_output(["ffmpeg", "-v", "error", "-i", mp4, "-frames:v", "1", "-vf", "scale=12:8:flags=area,format=rgb24", "-f", "rawvideo", "-"]).hex()
     crc = 0
     with open(mp4, "rb") as f:
         while b := f.read(1 << 20):
@@ -57,7 +70,7 @@ def upload(mp4, metas):
                         "-vf", "scale=960:-2", "-frames:v", "1", "-update", "1", "-q:v", "4", jpg], check=True)
         for f, ext, ct in ((pv, ".mp4", "video/mp4"), (jpg, ".jpg", "image/jpeg")):
             call("PUT", "small", open(f, "rb").read(), ct, key=f"preview/{stem}{ext}")
-    meta = dict(title=m["title"], kwa=", ".join(kw[:ADOBE_KW]), kws=", ".join(kw[:SS_KW]), cata=str(m["adobe"]), cats=m["shutterstock"], crc=f"{crc:08x}")
+    meta = dict(title=m["title"], kwa=", ".join(kw[:ADOBE_KW]), kws=", ".join(kw[:SS_KW]), cata=str(m["adobe"]), cats=m["shutterstock"], crc=f"{crc:08x}", th=th)
     c = call("POST", "create", json.dumps({"name": name, "meta": meta}).encode(), "application/json")
 
     def part(n):
@@ -72,8 +85,10 @@ def upload(mp4, metas):
 
 
 a = argparse.ArgumentParser()
-a.add_argument("mp4", nargs="*"); a.add_argument("--meta"); a.add_argument("--page", action="store_true")
+a.add_argument("mp4", nargs="*"); a.add_argument("--meta"); a.add_argument("--page", action="store_true"); a.add_argument("--list", action="store_true")
 a = a.parse_args()
+if a.list:
+    print(json.dumps(call("POST", "list", b"")))
 if a.page:
     call("PUT", "small", open(os.path.join(HERE, "index.html"), "rb").read(), "text/html; charset=utf-8", key="_app/index.html"); print("page OK")
 if a.mp4:

@@ -126,12 +126,14 @@ async function up(req, env, u) {
   if (op === 'create') {
     const { name, meta } = await req.json();
     if (!/^[\w.-]+\.mp4$/.test(name)) return res('Nama tak sah', 400);
-    const v = await videos(env), old = v.find((x) => base(x.key) === name), last = v.length ? v[v.length - 1].batch : 1;
-    const b = old ? old.batch : v.filter((x) => x.batch === last).length < PER ? last : last + 1;
+    const id = /^(?:Agrofarm-F|Ramadan-M)(\d{3})-/.exec(name);
+    if (!id || +id[1] < 1) return res('Id tak sah', 400);
+    const b = Math.ceil(+id[1] / (PER / 2)); // 50 Agrofarm + 50 Ramadan setiap batch
     const k = 'batch-' + String(b).padStart(3, '0') + '/' + name;
     const m = await env.B.createMultipartUpload(k, { httpMetadata: { contentType: 'video/mp4' }, customMetadata: meta });
     return json({ key: k, id: m.uploadId });
   }
+  if (op === 'list') return json((await videos(env)).map((v) => ({ name: base(v.key), batch: v.batch, size: v.size, at: v.at, th: v.m.th })));
   if (!okKey(key)) return res('Kunci tak sah', 400);
   if (op === 'small') { await env.B.put(key, req.body, { httpMetadata: { contentType: req.headers.get('Content-Type') } }); return json({ ok: 1 }); }
   const m = env.B.resumeMultipartUpload(key, P.get('id'));

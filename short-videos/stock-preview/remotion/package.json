@@ -1,0 +1,1 @@
+{"name":"stock-loops-1000","private":true,"type":"module","scripts":{"still":"node render.mjs still","render":"node render.mjs video"},"dependencies":{"@remotion/bundler":"^4.0.553","@remotion/renderer":"^4.0.553","@types/react":"^19.3.4","react":"^19.3.1","react-dom":"^19.3.1","remotion":"^4.0.553","typescript":"^5.9.3"}}
