@@ -31,10 +31,8 @@ M280-EmbroideredConstellation
 M281-PlanisphereCyanotype
 M282-LunarHalo
 M283-EclipseArc
-M284-TinyPlanetDay
 M285-CameraObscura
 M286-WaterSphereSpectrum
-M287-LighthouseHarbour
 M288-PortolanChart
 M289-QuadrantPlumb
 M290-RingDialBlueprint
@@ -48,3 +46,5 @@ M297-PocketWatch
 M298-AbacusDays
 M299-TusiCouple
 M300-BeaconChain
+M284-FlowerClock
+M287-TidePredictor

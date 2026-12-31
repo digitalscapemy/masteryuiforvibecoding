@@ -35,10 +35,10 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - M281-PlanisphereCyanotype: planisfera | carta berputar bawah topeng ufuk | kertas | rata | cyanotype | biru Prussia, putih | kanan
 - M282-LunarHalo: halo bulan | gelang ais berdenyut, awan lalu | paya bakau | lebar | cat air | kelabu mutiara, lavender | bawah
 - M283-EclipseArc: gerhana bulan | jujukan bulan melalui bayang bumi | langit | arka lebar | foto berjujukan | hitam, tembaga | bawah
-- M284-TinyPlanetDay: planet kecil | kampung berputar melalui siang dan malam | planet | stereografik | tiny planet | spektrum fajar | sudut
+- M284-FlowerClock: jam bunga dua belas kuntum | kuntum mekar bergilir bila lebah tiba | plat botani | ortografik | ilustrasi botani | krim, warna taman | tengah (ganti TinyPlanetDay, sama dengan F422)
 - M285-CameraObscura: kamera obscura Ibn al-Haytham | imej terbalik awan dan palma bergerak | bilik gelap | keratan sisi | diagram bercahaya | umber, langit | bawah
 - M286-WaterSphereSpectrum: sfera air al-Farisi | sinar membias jadi pelangi | makmal gelap | sisi | optik realistik | hitam, spektrum | kanan atas
-- M287-LighthouseHarbour: rumah api | dua sinar menyapu berputar | pelabuhan dhow | sisi | lapis siluet | biru petrol, kuning | kiri
+- M287-TidePredictor: mesin peramal pasang surut | engkol, takal dan dawai menggerakkan pen, kertas bergerak | meja makmal | depan | rajah mekanikal berwarna | biru kabus, loyang, mahogani | kiri atas (ganti LighthouseHarbour, sama dengan M309)
 - M288-PortolanChart: peta portolan | kapal menyusur laluan garis putus | peta | dari atas | peta antik | kulit, merah karat | kanan bawah
 - M289-QuadrantPlumb: kuadran kayu | ladung berayun merentas arka | dinding | depan | marquetry kayu | walnut, gading | kiri
 - M290-RingDialBlueprint: jam cincin universal | cincin gimbal berputar, garis ukur | kertas pelan | ortografik | blueprint | biru, putih | kanan
