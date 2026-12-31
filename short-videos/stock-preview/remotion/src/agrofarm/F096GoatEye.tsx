@@ -49,8 +49,8 @@ export const F096GoatEye: React.FC = () => {
           <path d={'M' + upE.join('L') + `L${EX + 470} ${EY + 60}L${EX - 470} ${EY + 60}Z`} fill="url(#sh)" opacity={0.7} transform="translate(0 6)" />
         </g>
         {/* kelopak atas menutup */}
-        <path d={'M' + edge((x) => UP(x, 1) - 34).join('L') + 'L' + upE.slice().reverse().join('L') + 'Z'} fill="#4a2a1a" />
-        {k < 0.98 && Array.from({length: 46}, (_, i) => { const x = -430 + i * 19, y0 = UP(x, 1) - 20, y1 = UP(x, k); return <path key={i} d={`M${EX + x} ${EY + y0}Q${EX + x + 7} ${EY + (y0 + y1) / 2} ${EX + x - 5} ${EY + y1 - 8}`} stroke={i % 3 ? '#75401f' : '#a8683a'} strokeWidth={8} opacity={0.75} fill="none" strokeLinecap="round" />; })}
+        <path d={'M' + edge((x) => UP(x, 1) - 34).join('L') + 'L' + upE.slice().reverse().join('L') + 'Z'} fill="#7d4a29" />
+        {k < 0.98 && Array.from({length: 46}, (_, i) => { const x = -430 + i * 19, y0 = UP(x, 1) - 20, y1 = UP(x, k); return <path key={i} d={`M${EX + x} ${EY + y0}Q${EX + x + 7} ${EY + (y0 + y1) / 2} ${EX + x - 5} ${EY + y1 - 8}`} stroke={i % 3 ? '#75401f' : '#a8683a'} strokeWidth={5 + (i * 7) % 6} opacity={0.4} fill="none" strokeLinecap="round" />; })}
         {/* bulu */}
         {FUR.map((f, i) => { const s = wave(t, 2, -f.x / 1500 - f.y / 1900 + f.j * 0.1) * 0.13, a = f.a + s, x2 = f.x + Math.cos(a) * f.l, y2 = f.y + Math.sin(a) * f.l, mx = f.x + Math.cos(a - 0.22) * f.l * 0.55, my = f.y + Math.sin(a - 0.22) * f.l * 0.55, nx = -Math.sin(a) * f.w * 0.5, ny = Math.cos(a) * f.w * 0.5; return <path key={i} d={`M${(f.x + nx).toFixed(1)} ${(f.y + ny).toFixed(1)}Q${(mx + nx).toFixed(1)} ${(my + ny).toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}Q${(mx - nx).toFixed(1)} ${(my - ny).toFixed(1)} ${(f.x - nx).toFixed(1)} ${(f.y - ny).toFixed(1)}Z`} fill={f.c} />; })}
         {/* garis kelopak + kelenjar air mata */}
