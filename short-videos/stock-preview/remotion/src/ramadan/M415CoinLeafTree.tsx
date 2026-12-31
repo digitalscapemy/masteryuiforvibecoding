@@ -17,7 +17,7 @@ const {BRN, TIPS} = (() => {
     if (dep < 4) for (let k = 0; k < 3; k++) tips.push({x: x2 + (R() - 0.5) * 110, y: y2 + (R() - 0.5) * 100, r: 22 + R() * 15, d: Math.hypot(x2 - CX, y2 - BY), a: R() * 360, k: Math.floor(R() * 4)});
   };
   go(CX, BY - 250, -Math.PI / 2, 130, 4);
-  return {BRN: b, TIPS: tips.filter((q, i) => q.y < BY - 60 && tips.slice(0, i).every((p) => Math.hypot(p.x - q.x, p.y - q.y) > (p.r + q.r) * 0.74))};
+  return {BRN: b, TIPS: tips.reduce<Tip[]>((o, q) => (q.y < BY - 300 && o.every((p) => Math.hypot(p.x - q.x, p.y - q.y) > (p.r + q.r) * 0.8) ? [...o, q] : o), [])};
 })();
 const DM = Math.max(...TIPS.map((q) => q.d));
 const coil = (n: number, r: number, sq = 1) => Array.from({length: n * 18 + 1}, (_, i) => { const u = i / (n * 18), a = u * n * TAU, q = 3 + (r - 3) * u; return `${i ? 'L' : 'M'}${(Math.cos(a) * q).toFixed(1)} ${(Math.sin(a) * q * sq).toFixed(1)}`; }).join('');
