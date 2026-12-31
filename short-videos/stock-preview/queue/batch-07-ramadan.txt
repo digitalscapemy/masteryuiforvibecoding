@@ -8,3 +8,13 @@ M307-FalconCanyon
 M308-DhowGreatWave
 M309-LighthouseIsle
 M310-ReefStarShoal
+M311-PearlOyster
+M312-HejazTrain
+M313-BalloonQuilt
+M314-FlamingoLake
+M315-WadiWatercolor
+M316-ShikaraLotus
+M317-YakPass
+M318-DesertBloom
+M319-PigeonPost
+M320-IznikTulips
