@@ -28,3 +28,12 @@ W277-EmptyBirdhouse
 W278-BrickByBrick
 W279-ShrinkingHome
 W280-VacantLots
+W282-FloorplanLights
+W283-FoundationCrack
+W284-ExcavatorBite
+W285-RoofLiftOff
+W281-PropertyBoard
+W286-HouseConveyor
+W287-QuiltVillage
+W288-LinocutTerrace
+W289-CoinSlopeHome
