@@ -28,3 +28,8 @@ M327-MangroveFireflies
 M328-JungleWaterfall
 M329-CaveSkylight
 M330-JeepDunes
+M331-HomecomingVan
+M332-PlaneWindow
+M333-PopupSuitcase
+M334-VoyageMap
+M335-PeacockStitch
