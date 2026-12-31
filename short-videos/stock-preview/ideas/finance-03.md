@@ -1,0 +1,53 @@
+# finance-03: hutang dan beban (W101–W150)
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- W101-BallChainCoin: bebola besi penjara dirantai pada syiling emas | syiling cuba bergolek, rantai menegang dan menarik balik | lantai konkrit | paras lantai | makro logam gradient | arang + emas | kanan atas
+- W102-MousetrapCard: perangkap tikus berumpankan kad kredit | palang spring mengatup dan dibuka semula | meja pastel | tiga suku atas | claymation | kuning mustard + merah jambu | kiri atas
+- W103-ReceiptRiver: resit sangat panjang keluar dari mesin cetak resit, berombak menuruni tangga | kertas mengalir tanpa henti | tangga abstrak | isometrik | isometrik | hijau pudina + putih | kiri bawah
+- W104-MailboxAvalanche: peti surat memuntahkan runtuhan sampul bil | sampul melambung dan menimbun | bukit pinggir bandar | hadapan | papercut | oren terakota + biru | kanan atas
+- W105-GradCapDebt: topi graduasi di atas longgokan buku bil, tali jumbai diganti rantai kecil | jumbai berayun, jahitan berkilat | kain linen | hadapan | bordir | marun + krim | kanan
+- W106-CardShredder: kad kredit masuk mesin perincih menjadi jalur | kad turun, jalur keluar bergetar | pejabat | hadapan | vektor rata | teal + karamel | kiri
+- W107-PawnWindow: tingkap kedai pajak gadai dengan jam, gitar, cincin dan tiga bola emas | lampu menyapu, barang berpusing | jalan malam | hadapan simetri | art deco | hitam + emas + zamrud | tengah atas
+- W108-FrayedRope: tali tebal terurai lembar demi lembar menahan peti besi berat | lembar putus dan terjurai, peti berayun | ruang kosong berkabus | sisi | dakwat basuh (sumi-e) | kelabu + merah bata | kiri
+- W109-StoneBackpack: beg galas mendaki dipenuhi batu bertanda ikon bil | batu jatuh masuk, beg mengembung | puncak gunung | tiga suku | low-poly | ungu senja + jingga | kiri atas
+- W110-BoulderHill: batu bulat bergigi syiling bergolek naik bukit lalu berundur | bergolek naik turun, debu | bukit curam senja | sisi jauh | siluet | merah jambu + indigo | kiri atas
+- W111-WalletCobweb: dompet kulit kosong bersarang labah-labah | dompet mengatup buka, labah-labah turun | kain felt | hadapan | bordir | coklat + biru telur | atas
+- W112-SpiralStairDown: tangga lingkar ke perut bumi, syiling melantun turun setiap anak tangga | pusaran turun berterusan | telaga batu | pandangan atas ke bawah | canvas unjuran 3D | biru gelap + emas | sudut kanan
+- W113-SnowballNotes: bola salji bergolek membesar melekatkan wang kertas | bergolek menuruni cerun, jejak | cerun salji | sisi | risograph | biru + merah jambu fluoresen | kiri atas
+- W114-PlaneBillsSwarm: kapal terbang kertas dilipat dari bil merah menyerbu satu dompet | kawanan mengitar dan menukik | langit pucat | bawah ke atas | origami | merah + krim | tengah
+- W115-CalendarDue: kalendar dinding helaian terkoyak, bulatan merah pada petak | helaian terbang satu demi satu | dinding gabus | hadapan | kolaj kertas | jingga + biru denim | kiri
+- W116-BillSpike: pencucuk bil meja penuh kertas | bil baru jatuh tercucuk, timbunan memampat | meja | dekat, sisi | claymation | lavender + limau | kanan
+- W117-StampRed: cop getah menghentak tanda pangkah merah atas borang | menghentak, dakwat memercik | meja borang | atas senget | risograph | merah + biru tua atas krim | kanan
+- W118-OctopusCards: sotong kurita memegang kad dan syiling dengan lapan lengan | lengan menggeliat, gelembung | laut dalam | hadapan | mozek | turquoise + ungu + emas | kiri atas
+- W119-PadlockPurse: beg duit syiling berkancing dirantai mangga | rantai mengetat, mangga bergoyang | latar biru diraja | dekat | baldu tebal gradient lembut | biru diraja + merah | kiri
+- W120-FlytrapCard: tumbuhan perangkap lalat menutup atas kad kredit | rahang menutup perlahan, membuka | taman botani | sisi | cat air | hijau zaitun + merah jambu | kanan
+- W121-CardFactory: kilang mengecap kad kredit tanpa henti atas konveyor | penekan mengecap, kad bergerak | lantai kilang | isometrik | isometrik | nila + kuning | kanan bawah
+- W122-PitLadder: lubang dalam dengan tangga patah dan cahaya di atas | tanah runtuh sedikit, cahaya berputar, akar | bawah tanah | keratan rentas | keratan rentas | coklat tanah + cahaya emas | kanan
+- W123-AnchorNoteBoat: perahu kertas dari wang diseret sauh gergasi | sauh berayun, rantai, ombak | garis air | keratan air | papercut | biru laut berlapis + hijau | kanan atas
+- W124-VultureTree: burung hering mengelilingi pokok syiling kering | burung mengitar, daun syiling gugur | gurun | jauh | ukiran kayu | hitam + merah saga atas krim | tengah atas
+- W125-TowTruckCar: lori tunda menarik kereta disita | bergerak, roda berputar, lampu amaran | jalan bandar | tiga suku sisi | low-poly | biru subuh + kuning | atas
+- W126-HamsterWheel: syiling berlari dalam roda hamster tak ke mana | roda berputar, syiling bergolek | sangkar bersih | sisi | vektor rata | koral + krim | kanan
+- W127-VacuumNotes: pembersih hampagas menyedut wang kertas dari lantai | wang disedut masuk, beg mengembung | ruang tamu 50-an | sisi | poster retro | teal pudar + jingga | kiri atas
+- W128-NestedLoanBoxes: kotak dalam kotak dalam kotak, syiling kecil di tengah | terbuka terpisah dan bercantum semula | ruang putih | aksonometri | exploded view | putih + merah vermilion | kiri
+- W129-CuffedCards: gari keluli mengikat timbunan kad kredit | gari bergoyang, kilau menyapu | permukaan cermin hitam | dekat | makro logam gradient | hitam + biru elektrik | kanan atas
+- W130-KnotCash: simpulan tali mengetat pada segulung wang | tali ditarik ketat dan dilonggar | latar kosong | hadapan | line art satu garisan | krim + dakwat biru, aksen merah | kiri
+- W131-CandleBothEnds: lilin terbakar di kedua-dua hujung atas timbunan bil | api berkelip, titisan lilin | bilik gelap | sisi | chiaroscuro cat minyak | umber + emas | kiri atas
+- W132-BillBlocks: permainan blok jatuh, blok bil memenuhi telaga | blok jatuh, baris berkelip, naik | skrin arked | hadapan | pixel art | hijau gelap + 5 warna | kanan
+- W133-PhoneBillAlerts: telefon generik dengan gelembung notis bil bertimbun | kad notis meluncur masuk, lencana berdenyut | latar kabur warna | sisi senget | kaca UI | ungu + merah | kiri
+- W134-AddingMachine: mesin kira lama dengan kekunci kosong dan pita kertas menjalar | kekunci ditekan, engkol berputar, pita bergerak | meja kayu | hadapan | poster retro | hijau zaitun + aprikot | kanan atas
+- W135-PressCoin: penekan hidraulik memampatkan syiling | omboh turun naik, garis ukuran | lukisan teknikal | hadapan | blueprint | biru + putih | kanan
+- W136-MagnetWallet: magnet ladam gergasi menarik syiling keluar dari dompet | syiling melayang ke magnet, garis medan | ruang rata | sisi | papercut | merah + putih + biru langit | bawah
+- W137-MillstoneCoins: batu kisar mengisar syiling menjadi habuk | batu berputar, habuk gugur | bangsal | tiga suku | ukiran kayu | hitam + oker | kiri atas
+- W138-ScissorCard: gunting memotong kad kredit | gunting membuka tutup, kad terbelah | latar cerah | atas | line art garisan tebal dua warna | putih + hijau zamrud | kiri
+- W139-ScoreGauge: tolok skor kredit jatuh ke merah | jarum jatuh naik, segmen menyala | papan pemuka | hadapan | kaca UI | nila gelap + spektrum | bawah
+- W140-CompoundCurve: lengkung hutang berganda dilukis kapur bersama timbunan syiling | garis dilukis dan dipadam | papan hitam | hadapan | papan kapur | hijau papan + kapur | kiri atas
+- W141-LoanSharkFin: sirip jerung mengelilingi rakit wang kertas | sirip mengitar, rakit terumbang-ambing | laut senja | paras air | siluet | jingga + biru gelap | atas
+- W142-BalloonShackled: belon udara panas terikat bebola besi | belon cuba naik, rantai menegang | bukit | hadapan | kaca patri | pelangi permata | kanan
+- W143-PaperTowerLamp: menara fail dan bil senget di bawah lampu meja | menara bergoyang, helaian gugur | meja malam | hadapan | vektor rata | biru malam + kuning lampu | kanan
+- W144-CoinJail: syiling di sebalik jeriji penjara | cahaya menyapu melalui jeriji, syiling berpusing | sel | hadapan | chiaroscuro cat minyak | biru sejuk + emas | kiri
+- W145-WindshieldFines: cermin depan kereta dengan saman terselit, wiper menyapu | wiper bergerak, saman bertambah | jalan hujan | hadapan | pop art halftone | kuning + sian + magenta | atas
+- W146-InstallmentRing: kereta, sofa, telefon, peti ais berpusing atas cincin mengelilingi kad | karusel berpusing | pentas | isometrik | isometrik | peach + ungu | kiri atas
+- W147-CardMobius: kad mengalir dalam gelung Möbius tanpa hujung (gali lubang tutup lubang) | aliran berterusan | ruang gelap | hadapan | canvas unjuran 3D | gradien magenta-sian | tengah
+- W148-YarnTangle: benang merah kusut antara paku membentuk wang tertangkap | benang merambat, paku berkilat | papan kayu | hadapan | string art | kayu walnut + merah | kiri
+- W149-ChainCardPattern: corak rantai dan kad berulang | corak menganjak satu kala, kad berkelip | rata | atas | art deco corak | hijau botol + tembaga | tengah samar
+- W150-ChainBreakLight: rantai putus melepaskan zarah cahaya | pautan terbuka, zarah meletus, bercantum semula | ruang gelap | dekat | canvas zarah | hitam + emas panas | atas dan bawah
