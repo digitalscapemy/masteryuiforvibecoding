@@ -38,3 +38,8 @@ F387-AlgaeReactor
 F388-ThermalField
 F389-CropBars
 F390-WeatherRadar
+F391-TractorCharge
+F392-GelBeads
+F393-NutrientCapsule
+F394-SwarmRovers
+F395-CableCamera
