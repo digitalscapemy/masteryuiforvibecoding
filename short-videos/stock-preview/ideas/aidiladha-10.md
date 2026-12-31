@@ -13,7 +13,7 @@ Format: `- id: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
 - K459-MardinTerrace: teres batu emas menghadap dataran | awan dan burung layang-layang, kain meja beralun | Mardin, Turkiye | dari teres | cat air | madu, biru kabur | dataran kanan
 - K460-BosniaHaystacks: rumah bumbung curam dan busut jerami | kabus lembah hanyut, asap cerobong | gunung Bosnia | luas | lukisan minyak rata | hijau, coklat, kelabu | kiri atas
 - K461-AlgiersPort: rumah putih bertingkat atas pelabuhan | kren berpusing, kapal masuk | Algiers | luas sisi | vektor rata geometri | putih, biru laut, kuning | langit
-- K462-NileFelucca: felucca layar putih antara pulau granit | layar mengembang, perahu meluncur melintas | Aswan, Mesir | sisi | poster perjalanan retro | jingga, biru Nil | langit
+- K462-SalalahKhareef: lembah hijau berkabus dengan pokok kelapa dan air terjun kecil | kabus hanyut, air jatuh, rumput beralun | Dhofar, Oman | luas | poster perjalanan retro | hijau zamrud, putih, oker | langit
 - K463-SiwaShali: kubu lumpur garam Siwa dan kebun kurma | air tasik beriak, pelepah berayun | oasis Siwa, Mesir | luas | seni naif | pic, hijau, biru | langit
 - K464-DjenneMorning: masjid tanah liat dengan kayu toron | bayang toron berpusing ikut matahari | Djenne, Mali | depan | relief bayang | oker, coklat | langit
 - K465-SaintLouisPirogues: perahu pirogue bercorak berderet | perahu bergoyang ikut ombak dalam giliran | Senegal | condong depan | corak geometri Afrika | merah, kuning, hijau, biru | atas
@@ -39,7 +39,7 @@ Format: `- id: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
 - K485-PaotereTimber: haluan pinisi dan guni beras di jeti | kapal naik turun, takal mengangkat guni | Makassar, Indonesia | bawah ke atas | cukil kayu | hitam, putih, merah | kiri
 - K486-LokBaintanBoats: pasar terapung bot buah | bot hanyut perlahan dan berpusing | sungai Martapura | top-down | top-down vektor | air coklat, warna buah | lorong air
 - K487-SasakLumbung: jelapang lumbung bumbung topi | padi beralun, kabus Rinjani bergerak | Lombok | depan | anyaman jerami tekstur | jerami, hijau | kiri
-- K488-LemangRow: barisan buluh lemang di atas bara | api menari, buluh diputar bergilir, asap | halaman kampung Malaysia | tiga suku rendah | ilustrasi cahaya api | jingga, hijau | atas
+- K488-SudanJebena: gerai kopi jebena bawah pokok dengan bangku rendah | arang menyala, wap, bayang daun bergerak | tepi jalan, Sudan | tiga suku rendah | ilustrasi cahaya berbintik | terracotta, hijau, biru | kiri
 - K489-LondonTerrace: rumah teres bata dan bas dua tingkat merah | bas melintas, bunting berkibar | timur London | elevasi sisi | line and wash | bata, merah, kelabu | langit
 - K490-BerlinViaduct: kereta kuning atas viaduk besi | kereta melintas, bayang di jalan | Kreuzberg, Berlin | sisi bawah | poster Bauhaus | kuning, hitam, merah | bawah
 - K491-BrooklynStoops: rumah brownstone dan menara air bumbung | matahari naik di celah, daun gugur, stim jalan | Brooklyn | depan | gradien sinematik siluet | coklat, emas | langit
