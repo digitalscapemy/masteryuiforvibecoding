@@ -4,7 +4,7 @@ import {H, mulberry32, useT, W} from '../lib';
 
 /** Dinding matriks LED dari dekat dan serong: carta lilin jatuh menatal, reben anak panah merah di bawah. */
 const GX = 150, GY = 64, r = mulberry32(140), NC = 25, CWD = 6, PER = NC * CWD; // 150 lajur
-const CD = (() => { const base = Array.from({length: NC}, () => ({d: r() < 0.3 ? 1 : -1, s: 1.5 + r() * 3.5})); let y = 0; const o = base.map((b) => { const a = y; y += b.d * b.s; return [a, y]; }); const k = (-44 - y) / NC; return o.map(([a, b], i) => ({o: a + k * i, c: b + k * (i + 1), h: 1 + Math.floor(r() * 4), l: 1 + Math.floor(r() * 4)})); })();
+const CD = (() => { const base = Array.from({length: NC}, (_, i) => ({d: i % 4 === 1 || i % 11 === 6 ? 1 : -1, s: i % 4 === 1 || i % 11 === 6 ? 1 + r() * 2 : 1.6 + r() * 3})); let y = 0; const o = base.map((b) => { const a = y; y += b.d * b.s; return [a, y]; }); const k = (-44 - y) / NC; return o.map(([a, b], i) => ({o: a + k * i, c: b + k * (i + 1), h: 1 + Math.floor(r() * 4), l: 1 + Math.floor(r() * 4)})); })();
 const FAULT = Array.from({length: 40}, () => Math.floor(r() * GX * GY)), JIT = Array.from({length: GX * GY}, () => 0.85 + r() * 0.15);
 export const W040LedWall: React.FC = () => {
   const t = useT(), ref = useRef<HTMLCanvasElement>(null);
