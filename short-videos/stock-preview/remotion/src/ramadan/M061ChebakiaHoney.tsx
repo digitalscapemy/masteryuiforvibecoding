@@ -4,7 +4,11 @@ import {H, mulberry32, TAU, useT, W, wave} from '../lib';
 
 /** Makro chebakia Maghribi: madu dituang, menyaluti kelopak dan menitis dari jaring dawai. */
 const CX = 640, CY = 520;
-const SES = (() => { const r = mulberry32(13); return Array.from({length: 80}, () => { const p = Math.floor(r() * 8), d = 90 + r() * 260, o = (r() > 0.5 ? 1 : -1) * (0.13 + 0.12 * Math.sin((d - 60) / 330 * Math.PI)); const a = (p / 8) * TAU + o; return {x: Math.cos(a) * d, y: Math.sin(a) * d * 0.72, r: r() * 180}; }); })();
+const SES = (() => { const r = mulberry32(13); return Array.from({length: 84}, (_, n) => {
+  if (n < 20) { const a = r() * TAU, d = Math.sqrt(r()); return {x: Math.cos(a) * d * 80, y: -26 + Math.sin(a) * d * 46, r: r() * 180}; }
+  const ly = n % 3 ? 1 : 0, L = 385 - ly * 95, w = 52 - ly * 8, a = ((Math.floor(r() * 8) + ly * 0.5) / 8) * TAU + 0.1, f = 0.15 + r() * 0.7, g = 1 - f, s = r() > 0.5 ? 1 : -1;
+  const d = g * g * g * 20 + 3 * g * g * f * L * 0.45 + 3 * g * f * f * L * 0.95 + f * f * f * L, m = s * (g * g * g * w * 0.5 + 3 * g * g * f * w * 1.9 + 3 * g * f * f * w * 1.5) + (r() - 0.5) * 22;
+  return {x: Math.cos(a) * d - Math.sin(a) * m, y: (Math.sin(a) * d + Math.cos(a) * m) * 0.72 - ly * 34 + 16, r: r() * 180}; }); })();
 const DR = [[-330, 0.02, 1.1], [-214, 0.55, 0.8], [-96, 0.3, 1.25], [36, 0.78, 0.9], [150, 0.14, 1.15], [262, 0.62, 0.95], [352, 0.4, 0.75]];
 const petal = (a: number, L: number, w: number) => { const c = Math.cos(a), s = Math.sin(a), q = (d: number, n: number) => `${(c * d - s * n).toFixed(1)} ${((s * d + c * n) * 0.72).toFixed(1)}`; return `M${q(20, -w * 0.5)}C${q(L * 0.45, -w * 1.9)} ${q(L * 0.95, -w * 1.5)} ${q(L, 0)}C${q(L * 0.95, w * 1.5)} ${q(L * 0.45, w * 1.9)} ${q(20, w * 0.5)}`; };
 
@@ -44,9 +48,9 @@ export const M061ChebakiaHoney: React.FC = () => {
           {SES.map((s, i) => <ellipse key={i} rx={9} ry={5} transform={`translate(${s.x} ${s.y - 24}) rotate(${s.r})`} fill="#fff4d0" stroke="#b9782a" strokeWidth={1.4} />)}
         </g>
         {/* titisan */}
-        {DR.map((d, i) => { const p = (t + d[1]) % 1, x = CX + d[0], y0 = CY + 256 - Math.abs(d[0]) * 0.16, s = d[2]; const g = Math.min(1, p / 0.7), fall = Math.max(0, (p - 0.7) / 0.22), len = 26 + g * g * 92 * s; const back = p > 0.7 ? Math.max(0, 1 - (p - 0.7) / 0.18) : 0;
+        {DR.map((d, i) => { const p = (t + d[1]) % 1, x = CX + d[0], y0 = 850, s = d[2]; const g = Math.min(1, p / 0.7), fall = Math.max(0, (p - 0.7) / 0.22), len = 26 + g * g * 46 * s; const back = p > 0.7 ? Math.max(0, 1 - (p - 0.7) / 0.18) : 0;
           return <g key={i}>
-            <path d={p <= 0.7 ? `M${x - 26} ${y0}C${x - 16} ${y0 + 16} ${x - 7 - 8 * (1 - g)} ${y0 + len * 0.5} ${x - 15 * s} ${y0 + len}A${15 * s} ${17 * s} 0 0 0 ${x + 15 * s} ${y0 + len}C${x + 7 + 8 * (1 - g)} ${y0 + len * 0.5} ${x + 16} ${y0 + 16} ${x + 26} ${y0}Z` : `M${x - 26} ${y0}Q${x - 5} ${y0 + 12} ${x} ${y0 + 26 + back * 72 * s}Q${x + 5} ${y0 + 12} ${x + 26} ${y0}Z`} fill="url(#ho)" />
+            <path d={p <= 0.7 ? `M${x - 26} ${y0}C${x - 16} ${y0 + 16} ${x - 7 - 8 * (1 - g)} ${y0 + len * 0.5} ${x - 15 * s} ${y0 + len}A${15 * s} ${17 * s} 0 0 0 ${x + 15 * s} ${y0 + len}C${x + 7 + 8 * (1 - g)} ${y0 + len * 0.5} ${x + 16} ${y0 + 16} ${x + 26} ${y0}Z` : `M${x - 26} ${y0}Q${x - 5} ${y0 + 12} ${x} ${y0 + 26 + back * 34 * s}Q${x + 5} ${y0 + 12} ${x + 26} ${y0}Z`} fill="url(#ho)" />
             {fall > 0 && fall < 1 && <g transform={`translate(${x} ${y0 + len + fall * fall * (985 - y0 - len)})`}><path d={`M0 ${-40 * s}C${10 * s} ${-14 * s} ${18 * s} 0 ${16 * s} ${8 * s}A${16 * s} ${17 * s} 0 0 1 ${-16 * s} ${8 * s}C${-18 * s} 0 ${-10 * s} ${-14 * s} 0 ${-40 * s}Z`} fill="url(#dr)" /><ellipse cx={-5} cy={2} rx={4} ry={7} fill="#fff8d8" /></g>}
             {p <= 0.7 && <ellipse cx={x - 5 * s} cy={y0 + len} rx={4} ry={8} fill="#fff8d8" />}
           </g>; })}

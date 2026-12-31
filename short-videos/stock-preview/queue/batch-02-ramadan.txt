@@ -8,3 +8,15 @@ M057-QatayefFold
 M058-SandCoffee
 M059-TulipTea
 M060-TagineLid
+M061-ChebakiaHoney
+M062-CouscousRain
+M063-BiryaniLayers
+M064-JalebiSpiral
+M065-GulabJamun
+M066-SheerKhurma
+M067-KebabNeon
+M068-ShawarmaSpit
+M069-MandiPit
+M070-KabsaMosaic
+M071-LuqaimatDrizzle
+M072-ApricotLeather
