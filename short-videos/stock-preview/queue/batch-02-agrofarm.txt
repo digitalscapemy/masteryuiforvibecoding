@@ -3,3 +3,8 @@ F052-HorseGallop
 F053-DonkeyCart
 F054-RabbitBurrow
 F055-LlamaStitch
+F056-GoslingMarch
+F057-TurkeyFan
+F058-QuailNest
+F059-OstrichRunner
+F060-DeerAntler
