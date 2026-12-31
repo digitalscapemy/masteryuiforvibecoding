@@ -26,6 +26,8 @@ const TRK: Trk[] = [
 const STEPS = TRK.map((T) => Array.from({length: T.n}, (_, i) => { const u = (i + 0.5) / T.n, v = 1 - u, b = [v ** 3, 3 * v * v * u, 3 * v * u * u, u ** 3], d = [-3 * v * v, 3 * v * v - 6 * v * u, 6 * v * u - 3 * u * u, 3 * u * u]; const x = T.pts.reduce((s, p, k) => s + p[0] * b[k], 0), y = T.pts.reduce((s, p, k) => s + p[1] * b[k], 0), dx = T.pts.reduce((s, p, k) => s + p[0] * d[k], 0), dy = T.pts.reduce((s, p, k) => s + p[1] * d[k], 0), l = Math.hypot(dx, dy), sd = i % 2 ? 1 : -1; return {x: x - (dy / l) * T.gap * 0.5 * sd, y: y + (dx / l) * T.gap * 0.5 * sd, a: (Math.atan2(dy, dx) * 180) / Math.PI + (r() - 0.5) * 9 + sd * 4, u, j: 0.9 + r() * 0.1}; }));
 const FIB = Array.from({length: 520}, () => ({x: r() * W, y: r() * H, l: 6 + r() * 44, a: r() * TAU, c: r() > 0.55 ? '#7a5a36' : '#f0d9b4', o: 0.12 + r() * 0.3}));
 const SPK = Array.from({length: 900}, () => ({x: r() * W, y: r() * H, s: 0.8 + r() * 2.8}));
+/** Lompang dakwat: bintik tak sekata berwarna kertas, dipotong ikut bentuk tapak (tiada penapis SVG, ringan pada 4K). */
+const INK = Array.from({length: 7}, () => Array.from({length: 74}, () => { const x = -50 + r() * 124, y = -56 + r() * 112, q = 0.8 + r() ** 2.6 * 3.8, a = r() * TAU, n = 7; return 'M' + Array.from({length: n}, (_, j) => { const k = q * (0.55 + r() * 0.8), e = a + (j / n) * TAU; return `${(x + Math.cos(e) * k * 1.3).toFixed(1)} ${(y + Math.sin(e) * k).toFixed(1)}`; }).join('L') + 'Z'; }).join(''));
 
 export const F084HoofPrints: React.FC = () => {
   const t = useT();
@@ -34,17 +36,17 @@ export const F084HoofPrints: React.FC = () => {
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
         <defs>
           <radialGradient id="kr" cx="0.45" cy="0.42" r="0.85"><stop offset="0" stopColor="#e2bf8c" /><stop offset="0.6" stopColor="#cfa670" /><stop offset="1" stopColor="#a77d4c" /></radialGradient>
-          <filter id="ink" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves={2} seed={6} /><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4.2 3.35" result="n" /><feComposite in="SourceGraphic" in2="n" operator="in" /></filter>
+          {Object.keys(PR).map((k) => <clipPath key={k} id={`c${k}`}><path d={PR[k]} clipRule="evenodd" /></clipPath>)}
         </defs>
         <rect width={W} height={H} fill="url(#kr)" />
         {FIB.map((f, i) => <path key={i} d={`M${f.x} ${f.y}q${Math.cos(f.a) * f.l * 0.5 + 4} ${Math.sin(f.a) * f.l * 0.5 - 4} ${Math.cos(f.a) * f.l} ${Math.sin(f.a) * f.l}`} stroke={f.c} strokeWidth={1.6} fill="none" opacity={f.o} />)}
-        <g filter="url(#ink)">
+        <g>
           {TRK.map((T, k) => STEPS[k].map((s, i) => {
             // muncul berturut-turut dalam 0.42 loop, tinggal, kemudian pudar ikut turutan
             const p = (((t - T.ph - s.u * 0.42) % 1) + 1) % 1, inn = Math.min(1, p / 0.012), out = p > 0.52 ? Math.max(0, 1 - (p - 0.52) / 0.09) : 1, o = inn * out;
             if (o <= 0) return null;
             const st = 1 + 0.34 * Math.exp(-p / 0.012) * (1 - inn * 0.2);
-            return <g key={`${k}${i}`} transform={`translate(${s.x} ${s.y}) rotate(${s.a}) scale(${T.s * st})`}><path d={PR[T.k]} fill={T.c} fillRule="evenodd" opacity={o * s.j} /></g>;
+            return <g key={`${k}${i}`} transform={`translate(${s.x} ${s.y}) rotate(${s.a}) scale(${T.s * st})`}><g opacity={o * s.j}><path d={PR[T.k]} fill={T.c} fillRule="evenodd" /><path clipPath={`url(#c${T.k})`} d={INK[(i + k * 3) % INK.length]} fill="#d9b680" /></g></g>;
           }))}
         </g>
         {/* gelang tekan dan percikan dakwat ketika cap menyentuh */}
