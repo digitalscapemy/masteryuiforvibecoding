@@ -43,3 +43,8 @@ F092-GuineaPigs
 F093-SnailLeaf
 F094-EdibleNest
 F095-CoopBlueprint
+F096-GoatEye
+F097-LivestockTruck
+F098-RoosterNeon
+F099-DropletFeather
+F100-RamMosaic
