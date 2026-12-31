@@ -23,3 +23,8 @@ F472-StewPotClay
 F473-SlicingBoard
 F474-SaladOrbit
 F475-BlenderVortex
+F476-SoftServe
+F477-ButterChurn
+F478-QuiltFields
+F479-DeltaRobot
+F480-OpticalSorter
