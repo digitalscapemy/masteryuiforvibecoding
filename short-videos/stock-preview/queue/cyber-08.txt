@@ -28,3 +28,13 @@ Y377-ValveMaze
 Y378-ChemicalDosing
 Y379-BucketWheel
 Y380-SeabedPipelinePatrol
+Y381-ShipSpoofChart
+Y382-OffshorePlatform
+Y383-ChairliftHalt
+Y384-LouverFacade
+Y385-FrequencyMeter
+Y386-FuseRow
+Y387-AutomatonTown
+Y388-PlasmaSphere
+Y389-ReactorCore
+Y390-SteelRolling

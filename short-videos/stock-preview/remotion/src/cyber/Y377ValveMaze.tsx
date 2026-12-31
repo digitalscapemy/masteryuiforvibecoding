@@ -9,7 +9,7 @@ const PIPES: {d: string; w: number; fl: number; dir: number}[] = [
   {d: 'M-30 170H420V420H760V170H1180V360H1500V170H1960', w: 66, fl: 0, dir: 1}, {d: 'M-30 860H300V600H600V860H1010V600H1340V860H1960', w: 66, fl: 1, dir: 1},
   {d: 'M180 -30V330H-30', w: 46, fl: 0, dir: -1}, {d: 'M1660 -30V300H1800V620H1960', w: 46, fl: 1, dir: 1}, {d: 'M880 1110V520H1240V1110', w: 46, fl: 0, dir: 1}, {d: 'M150 1110V720H440V1110', w: 40, fl: 1, dir: -1}, {d: 'M1570 1110V520H1680V1110', w: 40, fl: 0, dir: 1},
 ];
-const VAL: {x: number; y: number; r: number; p: number; c: string}[] = [{x: 590, y: 420, r: 92, p: 0.08, c: '#b8322a'}, {x: 1340, y: 360, r: 84, p: 0.28, c: '#2f7a5c'}, {x: 805, y: 860, r: 92, p: 0.41, c: '#2f7a5c'}, {x: 1650, y: 860, r: 84, p: 0.68, c: '#b8322a'}, {x: 300, y: 720, r: 62, p: 0.18, c: '#c9932e'}, {x: 970, y: 170, r: 66, p: 0.58, c: '#c9932e'}];
+const VAL: {x: number; y: number; r: number; p: number; c: string}[] = [{x: 590, y: 420, r: 92, p: 0.08, c: '#b8322a'}, {x: 1340, y: 360, r: 84, p: 0.28, c: '#2f7a5c'}, {x: 805, y: 860, r: 92, p: 0.36, c: '#2f7a5c'}, {x: 1650, y: 860, r: 84, p: 0.68, c: '#b8322a'}, {x: 300, y: 720, r: 62, p: 0.18, c: '#c9932e'}, {x: 970, y: 170, r: 66, p: 0.58, c: '#c9932e'}];
 const GAU: [number, number, number, number][] = [[1060, 720, 74, 0.1], [100, 480, 78, 0.5], [1500, 640, 60, 0.7]];
 const RIV = (() => { const o: [number, number][] = []; for (let i = 0; i < 9; i++) for (let j = 0; j < 6; j++) o.push([i * 240 + 14, j * 216 + 14]); return o; })();
 const SCR = (() => { const r = mulberry32(10); return Array.from({length: 90}, () => `M${(r() * W).toFixed(0)} ${(r() * H).toFixed(0)}l${((r() - 0.5) * 90).toFixed(0)} ${((r() - 0.5) * 22).toFixed(0)}`).join(''); })();
