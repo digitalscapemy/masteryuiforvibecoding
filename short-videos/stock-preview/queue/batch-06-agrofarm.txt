@@ -8,3 +8,8 @@ F257-WheelbarrowTip
 F258-BarnRaising
 F259-SiloBucket
 F260-NightHeadlights
+F261-TyreMud
+F262-SteamEngine
+F263-DieselCutaway
+F264-LoftPulley
+F265-BarnDoors
