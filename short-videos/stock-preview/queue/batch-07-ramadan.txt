@@ -42,3 +42,9 @@ M346-BeachTide
 M347-GiraffeAcacia
 M348-MughalElephant
 M349-ArabianHorse
+M327-ChameleonShift
+M332-SlotCanyon
+M334-DolphinLeap
+M335-DragonBloodTree
+M336-SeahorseEnamel
+M350-TravertinePools
