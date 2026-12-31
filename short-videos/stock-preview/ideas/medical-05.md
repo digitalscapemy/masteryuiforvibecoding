@@ -1,0 +1,54 @@
+# medical-05: paru-paru, pencernaan, buah pinggang, hati, tulang, otot, kulit, gigi (D201–D250)
+
+- D201-LungBreath: sepasang paru-paru | mengembang mengempis, zarah oksigen masuk ikut salur | latar teal gelap | depan | ilustrasi 3D lembut gradient | merah jambu, teal | kiri
+- D202-AlveoliMacro: gugusan alveolus | gelembung kembang kempis, sel merah beredar dalam kapilari | dalam paru-paru | makro | makro biologi | koral, biru | kanan
+- D203-LungTree: pokok berbentuk paru-paru | daun berdenyut dan gugur tumbuh semula | bukit kertas | depan | papercut berlapis | hijau, krim | atas dan tepi
+- D204-InhalerPuff: penyedut asma | kanister ditekan, kabus menyembur | latar suria retro | sisi | poster retro | jingga, biru, krim | kiri
+- D205-SpirometerBalls: spirometer tiga bebola | bebola naik turun bergilir | meja klinik | depan | kaca realistik | biru muda, tiga warna bola | kanan
+- D206-CiliaSweep: silia salur pernafasan | menyapu lapisan mukus dan debu ke atas | permukaan salur udara | keratan makro | makro biologi | ungu, pic | atas
+- D207-TracheaTunnel: dalam trakea | kamera maju melepasi gelang rawan | dalam salur | terowong | canvas terowong prosedural | merah jambu, maroon | tengah
+- D208-BellJarLungs: model balang loceng dengan dua belon | diafragma getah ditarik, belon mengembang | halaman buku lama | depan | ukiran vintaj | sepia, merah pudar | kanan
+- D209-PeakFlowMeter: meter aliran puncak | penunjuk meluncur ke zon hijau | latar titik | condong | risograph | merah, biru, kuning | kiri
+- D210-StomachClay: perut | dinding mengaduk, gelembung asid naik | studio pastel | depan | claymation | pic, hijau lemon | kanan
+- D211-GutMaze: usus kecil sebagai labirin | titik nutrien bergerak sepanjang laluan | latar gelap | rata | line art | koral, krim, navy | tepi
+- D212-VilliForest: hutan vilus usus | vilus beralun, nutrien diserap | dalam usus | aras mata | low-poly | magenta, emas | atas
+- D213-ColonGarden: taman mikrobiom dalam usus besar | bakteria baik menari dan tumbuh | dalam kolon | keratan | kawaii rata | pastel pelbagai | tengah
+- D214-Peristalsis: esofagus | gelombang otot menolak makanan ke perut | keratan leher tanpa orang | keratan rentas | keratan rentas sains | pic, merah bata | kanan
+- D215-RefluxVolcano: perut sebagai gunung berapi | asid meletus melalui injap | langit senja | depan | poster retro | merah, kuning, ungu | tepi
+- D216-GallbladderGlass: pundi hempedu | hempedu hijau mengalir ke duodenum | tingkap kaca | depan | stained glass | hijau zamrud, ambar | tepi
+- D217-LiverFactory: hati sebagai kilang penapis | bola toksin masuk, bola bersih keluar | pulau kilang | isometrik | isometrik | merah bata, putih, hijau | atas kiri
+- D218-LiverLobules: lobul hati heksagon | aliran darah ke vena tengah | tisu mikroskop | atas | mozek heksagon | maroon, pic, ungu | kiri
+- D219-PancreasStitch: pankreas dan titik insulin | jahitan berlari, titik dilepaskan | kain linen | rata | bordir | kuning mustard, biru | atas
+- D220-LiverRegrow: hati tumbuh semula | faset hilang dan tumbuh kembali | latar hangat | depan | low-poly | merah, jingga | kiri
+- D221-EnzymeSnip: enzim memotong rantai makanan | mulut enzim menggigit rantai manik | latar rata | rata | geometri Bauhaus | merah, biru, kuning, krim | atas
+- D222-KidneyBlueprint: keratan buah pinggang | aliran masuk keluar, garis ukuran dilukis | kertas pelan | depan | blueprint | biru, putih | kanan
+- D223-NephronNeon: nefron: glomerulus dan gelung Henle | denyut penapisan sepanjang tiub | malam | rata | neon | cyan, magenta, kuning | tepi
+- D224-StoneBreak: batu karang buah pinggang | gelombang kejutan memecah, serpihan bercantum semula | ruang ungu | makro | kristal 3D canvas | ambar, ungu | kiri
+- D225-BladderGauge: pundi kencing sebagai tangki | air terisi dan kosong, titisan masuk | latar minimal | depan | minimal cecair | kuning lembut, biru | kiri
+- D226-DialyzerFibers: penapis dialisis gentian berongga | darah dan dialisat mengalir berlawanan arah | makmal | sisi keratan | keratan rentas sains | merah, biru, putih | atas
+- D227-KidneyDelta: delta sungai berbentuk buah pinggang | air mengalir ke cabang | dari satelit | atas | peta satelit | hijau, nila, pasir | tepi
+- D228-BoneChalk: tulang patah sembuh | retak dijahit kalus, garis kapur dilukis | papan hitam | depan | kapur | hitam, putih, kapur warna | atas
+- D229-SpineWave: tulang belakang | melentur seperti ular dan berpusing | studio gelap | tiga suku | unjuran 3D SVG | gading, biru | kiri
+- D230-SpongyBone: tulang span trabekula | liang menipis dan menebal semula | dalam tulang | makro | canvas medan prosedural | krim, merah tua | kanan
+- D231-KneeHinge: sendi lutut | engsel bengkok lurus dengan rawan dan bendalir | latar teknikal | sisi | mekanikal rata | biru kelabu, jingga | kiri
+- D232-RibcageWood: sangkar rusuk dengan cahaya | rusuk membuka menutup seperti bernafas | cetakan kayu | depan | linocut | hitam, merah, krim | tepi
+- D233-HipImplant: implan sendi pinggul | bahagian terpisah dan bercantum | studio | condong | exploded view | titanium, turquoise | kanan
+- D234-BoneKnolling: koleksi tulang tersusun | setiap tulang berputar bergilir | meja mustard | atas | knolling | mustard, gading | tengah berselang
+- D235-CalciumCrane: tulang dibina dengan bata kalsium | kren angkat bata | tapak bina | isometrik | isometrik | putih, kuning, biru langit | atas
+- D236-OsteonRings: osteon tulang bawah cahaya terkutub | palang gelap berputar atas gelang | slaid mikroskop | atas | mikroskopi terkutub canvas | pelangi interferens | kanan
+- D237-DiscCushion: cakera antara vertebra | ditekan dan melantun seperti kusyen | studio pastel | sisi | 3D lembut gradient | lavender, pic | kanan
+- D238-SarcomereSlide: filamen aktin dan miosin | kepala miosin mendayung, filamen meluncur | dalam otot | sisi | skematik titik | merah, teal, krim | atas
+- D239-BicepEngraving: otot biseps pada tulang lengan | mengecut dan siku melentur | halaman anatomi | sisi | ukiran vintaj | sepia, merah | kanan
+- D240-TendonRope: tendon sebagai tali | urat terurai dan berpintal semula | latar gelap | makro melintang | tali makro | gading, biru gelap | atas dan bawah
+- D241-FascicleCandy: keratan rentas berkas otot | gentian berdenyut ikut gelombang | latar pastel | atas | keratan gaya gula-gula | merah jambu, merah, putih | kanan
+- D242-SkinBlock: blok lapisan kulit | peluh naik, rambut bergoyang, titis menitis | pulau isometrik | isometrik | isometrik | pic, coklat, biru | kiri
+- D243-SunShield: tabir suria | sinar UV melantun dari kubah pelindung atas kulit | pantai grafik | sisi | poster retro | jingga, turquoise, krim | atas
+- D244-SkinToneTiles: warna kulit manusia sebagai kepingan | gelombang melanin menyapu | dinding kepingan | rata | medan warna minimal | coklat ke krim | tengah
+- D245-CollagenSprings: jaringan kolagen kulit | permukaan ditekan dan melantun | ruang gelap | perspektif | wireframe 3D | emas, ungu | atas
+- D246-CreamSwirl: krim pelembap | pusaran krim berputar dengan titis emas | balang | atas makro | makro kosmetik | putih, mawar | kiri
+- D247-BraceAlign: gigi dengan pendakap | gigi bergerak jadi lurus, wayar tegang | latar segar | depan | vektor bersih | pudina, putih, perak | atas
+- D248-ToothFortress: gigi sebagai kubu | plak menyerang, perisai fluorida menolak | padang pixel | sisi | pixel art | biru malam, putih, hijau | atas
+- D249-ToothLayers: keratan gigi berlapis | saraf dan salur berdenyut dalam pulpa | kertas | depan | papercut berlapis | merah jambu, krim, ungu | kiri
+- D250-ToothBrushing: barisan gigi comel | berus menggosok, buih naik | bilik mandi | depan | kawaii claymation | turquoise, putih, merah jambu | atas
+
+Teknik (24): 3D lembut 2, makro 3, papercut 2, poster retro 3, kaca, canvas terowong, ukiran 2, risograph, claymation 2, isometrik 3, line art, low-poly 2, kawaii, keratan rentas 3, stained glass, mozek, bordir, Bauhaus, blueprint, neon, kristal 3D, minimal, satelit, kapur, unjuran 3D, medan prosedural, mekanikal, linocut, exploded, knolling, mikroskopi terkutub, skematik, tali, wireframe, vektor, pixel.
