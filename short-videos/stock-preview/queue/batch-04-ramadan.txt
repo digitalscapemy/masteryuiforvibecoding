@@ -14,3 +14,9 @@ M163-PunchedTin
 M164-MosaicGlobe
 M165-BookSewing
 M166-LeatherGilding
+M167-EbruMarbling
+M168-PaperMould
+M169-LapisMuller
+M170-GoldLeafFall
+M171-IkatWarp
+M172-SuzaniNeedle
