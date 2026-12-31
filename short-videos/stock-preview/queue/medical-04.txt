@@ -17,3 +17,9 @@ D166-JigsawBrain
 D167-MyelinPlan
 D168-SpineSignal
 D169-GlassesFocus
+D170-SymbolChart
+D171-LensOnDew
+D172-ColourDots
+D173-ConeForest
+D174-HearingAid
+D175-TuningFork
