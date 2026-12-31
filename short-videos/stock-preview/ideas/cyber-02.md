@@ -12,7 +12,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - Y060-PiranhaFiles: piranha makan fail | ikan menerkam, serpihan | sungai | sisi | vektor rata | hijau, oren | atas
 - Y061-AlligatorClip: klip buaya menggigit pin litar | rahang buka tutup, percikan, denyut | papan litar | makro sisi | makro studio | merah, tembaga, kelabu | kiri
 - Y062-ChameleonLogger: sesumpah atas papan kekunci | lidah menyentuh kekunci, warna bertukar | meja tropika | sisi | gouache | hijau, pink, kuning | atas
-- Y063-PopupSwarm: tetingkap pop-up membiak | tetingkap muncul bertindan dan hilang | skrin lama | depan | UI retro | teal, kelabu, magenta | kiri
+- Y063-PopupSwarm: tetingkap kaca moden membiak | muncul melantun bertindan dan hilang, penunjuk cincin lari | latar gradien senja | depan | UI kaca bulat rekaan sendiri | ungu, koral, putih | kiri
 - Y064-ZombiePC: komputer zombi bangkit | keluar dari tanah, skrin merah, kabus | kubur malam | depan | ilustrasi Halloween | hijau, ungu | atas
 - Y065-CableSnake: ular kabel | badan melingkar, kepala palam mematuk soket | dinding | depan | vektor tebal | kuning, hitam, biru | kanan
 - Y066-RootkitRoots: akar rootkit mencengkam cip | akar memanjang, denyut naik ke tumbuhan | keratan tanah | keratan | keratan rentas | tanah, merah, hijau | atas
@@ -31,7 +31,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - Y079-LockedSheets: helaian dokumen jadi jubin terkunci | gelombang terbalik | lantai grid | isometrik | isometrik | putih, merah, nila | atas
 - Y080-ScorpionPlug: kala jengking berekor palam | sepit buka tutup, ekor menyengat | pasir malam | atas senget | neon | ungu, cyan | kiri
 - Y081-BugFactory: kilang memasang robot pepijat | penekan turun naik, tali sawat | kilang gelap | sisi | industri rata | jingga, biru dakwat | atas
-- Y082-PixelInvaders: penceroboh malware | barisan bergerak, kapal menembak | angkasa | depan | pixel art | hitam, hijau, magenta | bawah
+- Y082-PixelInvaders: kota pulau pelayan dikepung kabus virus | rumah api memancar gelombang cahaya, kabus tertolak dan merayap balik | laut malam | atas serong | pixel art | biru laut, ungu, kuning | tepi
 - Y083-WhackMalware: kotak ketuk pepijat | pepijat keluar masuk lubang, tukul mengetuk | karnival | isometrik | isometrik | kuning, merah, biru | atas
 - Y084-DragonHoard: naga menjaga timbunan fail | nafas, asap, fail berkilau | gua | sisi | low-poly | merah, emas, ungu | kanan
 - Y085-ZipPuffer: ikan buntal sebagai bom zip | mengembang berduri dan mengecut, fail padat keluar | terumbu | sisi | ukiran etching berwarna | biru, kuning | kanan
