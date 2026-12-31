@@ -24,3 +24,8 @@ F023-DroneSpray
 F024-GreenhouseTunnel
 F025-VerticalFarm
 F026-HydroPipe
+F027-PivotIrrigation
+F028-SprinklerRainbow
+F029-Windpump
+F030-ScarecrowCorn
+F031-CornKernels
