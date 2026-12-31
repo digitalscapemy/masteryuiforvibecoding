@@ -29,3 +29,8 @@ F028-SprinklerRainbow
 F029-Windpump
 F030-ScarecrowCorn
 F031-CornKernels
+F032-SunflowerTurn
+F033-PumpkinCart
+F034-ChilliString
+F035-PepperVine
+F036-DurianBranch
