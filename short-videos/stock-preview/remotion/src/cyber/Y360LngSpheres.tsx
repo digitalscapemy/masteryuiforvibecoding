@@ -1,0 +1,44 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W, wave} from '../lib';
+
+/** Isometrik: kapal LNG bertangki sfera di jeti, lengan pemuat bergerak, tangki dan injap diceroboh menyala merah bergilir. */
+const S = 52, OX = 1010, OY = 170;
+const xy = (x: number, y: number, z = 0): [number, number] => [OX + (x - y) * S * 0.866, OY + (x + y) * S * 0.5 - z * S];
+const p = (x: number, y: number, z = 0) => xy(x, y, z).map((v) => v.toFixed(1)).join(' ');
+const F = (...q: [number, number, number][]) => 'M' + q.map((v) => p(...v)).join('L') + 'Z';
+type C3 = [string, string, string];
+const Box: React.FC<{x: number; y: number; z?: number; w: number; d: number; h: number; c: C3}> = ({x, y, z = 0, w, d, h, c}) => <g><path d={F([x, y + d, z], [x + w, y + d, z], [x + w, y + d, z + h], [x, y + d, z + h])} fill={c[1]} /><path d={F([x + w, y, z], [x + w, y + d, z], [x + w, y + d, z + h], [x + w, y, z + h])} fill={c[2]} /><path d={F([x, y, z + h], [x + w, y, z + h], [x + w, y + d, z + h], [x, y + d, z + h])} fill={c[0]} /></g>;
+const WH: C3 = ['#ffffff', '#d3dfea', '#aebfd0'], OG: C3 = ['#ff9a4a', '#e06a22', '#b34d12'], CN: C3 = ['#d9dde0', '#a9b2b9', '#8a959d'], NV: C3 = ['#38516e', '#22384f', '#172a3d'];
+const Sph: React.FC<{x: number; y: number; z: number; r: number; hot: number; id: string}> = ({x, y, z, r, hot, id}) => { const [a, b] = xy(x, y, z), R = r * S * 1.06; return <g><clipPath id={id}><path d={`M${a - R - 5} ${b - R - 5}H${a + R + 5}V${b + R * 0.42}H${a - R - 5}Z`} /></clipPath><g clipPath={`url(#${id})`}><circle cx={a} cy={b} r={R} fill="url(#sp)" /><circle cx={a} cy={b} r={R} fill="url(#sr)" opacity={hot} /><path d={`M${a - R} ${b}A${R} ${R * 0.42} 0 0 0 ${a + R} ${b}`} fill="none" stroke={hot > 0.4 ? '#fff' : '#8fa6bb'} strokeWidth={5} /><path d={`M${a} ${b - R}Q${a - R * 0.7} ${b - R * 0.2} ${a - R * 0.3} ${b + R}M${a} ${b - R}Q${a + R * 0.7} ${b - R * 0.2} ${a + R * 0.3} ${b + R}`} fill="none" stroke={hot > 0.4 ? '#ffc0b6' : '#a9bccd'} strokeWidth={3} /><ellipse cx={a - R * 0.36} cy={b - R * 0.45} rx={R * 0.2} ry={R * 0.12} fill="#fff" opacity={0.9} transform={`rotate(-34 ${a - R * 0.36} ${b - R * 0.45})`} /></g><circle cx={a} cy={b - R} r={7} fill="#38516e" /></g>; };
+
+export const Y360LngSpheres: React.FC = () => {
+  const t = useT(), bob = 0.07 * wave(t, 2), hot = (i: number) => { const d = Math.abs((((t * 1 - 0.2 - i * 0.2) % 1) + 1.5) % 1 - 0.5); return Math.max(0, 1 - d * 6); };
+  const hull = (z: number, k: number): [number, number, number][] => [[2 + k, 7.2 + k * 0.4, z], [16.4, 7.2 + k * 0.4, z], [19.6 - k * 1.6, 9.1, z], [16.4, 11 - k * 0.4, z], [2 + k, 11 - k * 0.4, z]];
+  const side = (a: number, b: number, c: string) => { const u = hull(1.6 + bob, 0), v = hull(-0.4, 0.5); return <path d={F(u[a], u[b], v[b], v[a])} fill={c} />; };
+  return (
+    <AbsoluteFill style={{background: '#2f86b5'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+        <defs><linearGradient id="se" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#5fb6d6" /><stop offset="1" stopColor="#1c5f94" /></linearGradient><radialGradient id="sp" cx="0.36" cy="0.3" r="0.8"><stop offset="0" stopColor="#ffffff" /><stop offset="0.6" stopColor="#dbe6ef" /><stop offset="1" stopColor="#8aa2b8" /></radialGradient><radialGradient id="sr" cx="0.36" cy="0.3" r="0.8"><stop offset="0" stopColor="#ffb3a0" /><stop offset="0.6" stopColor="#f0493a" /><stop offset="1" stopColor="#9c1a18" /></radialGradient></defs>
+        <rect width={W} height={H} fill="url(#se)" />
+        {Array.from({length: 90}, (_, i) => { const x = -14 + ((i * 7.37) % 44), y = -4 + ((i * 5.13) % 34), k = wave(t, 2, i * 0.137), [a, b] = xy(x + 0.25 * k, y - 0.25 * k); return <path key={i} d={`M${a - 34} ${b}Q${a - 17} ${b - 10 - 5 * k} ${a} ${b}T${a + 34} ${b}`} fill="none" stroke="#d6f1fb" strokeWidth={4.5} strokeLinecap="round" opacity={0.28 + 0.24 * k} />; })}
+        {/* jeti + tangki darat */}
+        {Array.from({length: 9}, (_, i) => <Box key={i} x={-7.6 + i * 3} y={4.2} z={-1} w={0.4} d={0.4} h={1.6} c={CN} />)}
+        <Box x={-9} y={-6} z={0} w={28} d={10.6} h={0.7} c={['#cdd6da', '#98a4ac', '#7b8890']} /><path d={F([-9, 1.6, 0.71], [19, 1.6, 0.71], [19, 3.2, 0.71], [-9, 3.2, 0.71])} fill="#5f7280" />{Array.from({length: 12}, (_, i) => <path key={i} d={F([-8.4 + i * 2.3, 2.35, 0.72], [-7.2 + i * 2.3, 2.35, 0.72], [-7.2 + i * 2.3, 2.45, 0.72], [-8.4 + i * 2.3, 2.45, 0.72])} fill="#fff" />)}
+        {[-3, 2.4, 7.8].map((x, i) => <g key={x}>{(() => { const [a, b] = xy(x, -1.6, 0.7), R = 2 * S; return <g><path d={`M${a - R} ${b - 120}V${b}A${R} ${R * 0.52} 0 0 0 ${a + R} ${b}V${b - 120}Z`} fill="#c3cfda" /><path d={`M${a + R * 0.3} ${b + R * 0.46}A${R} ${R * 0.52} 0 0 0 ${a + R} ${b}V${b - 120}H${a + R * 0.3}Z`} fill="#93a5b5" /><path d={`M${a - R} ${b - 60}A${R} ${R * 0.52} 0 0 0 ${a + R} ${b - 60}`} fill="none" stroke={i === 1 ? '#ff7d2e' : '#ff9a4a'} strokeWidth={13} /><path d={`M${a - R} ${b - 120}A${R} ${R * 0.52} 0 0 1 ${a + R} ${b - 120}A${R} ${R * 0.52} 0 0 1 ${a - R} ${b - 120}Z`} fill="#eef4f8" /><path d={`M${a - R} ${b - 120}Q${a} ${b - 220} ${a + R} ${b - 120}A${R} ${R * 0.52} 0 0 1 ${a - R} ${b - 120}Z`} fill="#fff" /><path d={`M${a + R * 0.2} ${b - 166}Q${a + R * 0.7} ${b - 156} ${a + R} ${b - 120}A${R} ${R * 0.52} 0 0 1 ${a + R * 0.3} ${b - 70}Z`} fill="#c3cfda" /></g>; })()}</g>)}
+        {/* paip di jeti */}
+        {[3.55, 3.9].map((y, i) => <g key={y} fill="none"><path d={`M${p(-9, y, 1)}L${p(19, y, 1)}`} stroke={i ? '#e06a22' : '#8a959d'} strokeWidth={13} /><path d={`M${p(-9, y, 1.05)}L${p(19, y, 1.05)}`} stroke={i ? '#ffd0a0' : '#eef4f8'} strokeWidth={5} strokeDasharray="30 40" strokeDashoffset={-t * 70 * 9} strokeLinecap="round" /></g>)}
+        {/* kapal */}
+        <path d={F(...hull(-0.4, 0.2))} fill="#134a75" opacity={0.6} transform="translate(-6 26)" />{side(4, 0, '#8a2f18')}{side(3, 4, '#d5562c')}{side(2, 3, '#9c3a1c')}
+        <path d={(() => { const u = hull(1.1 + bob, 0.12), v = hull(0.8 + bob, 0.2); return F(u[3], u[4], v[4], v[3]) + F(u[2], u[3], v[3], v[2]); })()} fill="#fff" />
+        <path d={F(...hull(1.6 + bob, 0))} fill="#c9683f" /><path d={F(...hull(1.62 + bob, 0.35))} fill="#e08a5f" />
+        <Box x={2.5} y={7.9} z={1.6 + bob} w={1.9} d={2.4} h={2.6} c={WH} /><Box x={2.3} y={7.5} z={4.2 + bob} w={1.6} d={3.2} h={0.7} c={WH} /><path d={F([3.91, 7.7, 4.35 + bob], [3.91, 10.5, 4.35 + bob], [3.91, 10.5, 4.75 + bob], [3.91, 7.7, 4.75 + bob])} fill="#2b4a68" />{[0, 1, 2].map((i) => [0, 1, 2].map((j) => <path key={`${i}${j}`} d={F([2.75 + i * 0.52, 10.31, 2 + j * 0.7 + bob], [3.1 + i * 0.52, 10.31, 2 + j * 0.7 + bob], [3.1 + i * 0.52, 10.31, 2.35 + j * 0.7 + bob], [2.75 + i * 0.52, 10.31, 2.35 + j * 0.7 + bob])} fill="#4f7da0" />))}<Box x={2.7} y={8.7} z={4.9 + bob} w={0.7} d={0.8} h={0.9} c={OG} />
+        {[0, 1, 2, 3].map((i) => <g key={i}>{(() => { const [a, b] = xy(6.3 + i * 2.75, 9.1, 1.62 + bob), R = 1.32 * S; return <g><path d={`M${a - R} ${b - 24}V${b}A${R} ${R * 0.5} 0 0 0 ${a + R} ${b}V${b - 24}Z`} fill="#a9bccd" /><ellipse cx={a} cy={b - 24} rx={R} ry={R * 0.5} fill="#dbe6ef" /></g>; })()}<Sph id={`q${i}`} x={6.3 + i * 2.75} y={9.1} z={3.1 + bob} r={1.24} hot={hot(i)} />{hot(i) > 0.05 && (() => { const [a, b] = xy(6.3 + i * 2.75, 9.1, 5.3 + bob); return <g transform={`translate(${a} ${b}) scale(${Math.min(1, hot(i) * 1.6)})`}><path d="M0 -40L38 26H-38Z" fill="#f0493a" stroke="#fff" strokeWidth={6} strokeLinejoin="round" /><path d="M0 -14V6M0 15v1" stroke="#fff" strokeWidth={8} strokeLinecap="round" /></g>; })()}</g>)}
+        <path d={`M${p(5, 9.1, 4.75 + bob)}L${p(15.4, 9.1, 4.75 + bob)}`} stroke="#ff9a4a" strokeWidth={8} opacity={0.95} />
+        {/* lengan pemuat */}
+        {[8.4, 10, 11.6].map((x, i) => { const a = 0.4 * wave(t, 1, i * 0.12) * 0.5, A = xy(x, 4.3, 0.7), B = xy(x, 4.3, 5.4), C = xy(x + a, 6, 6.6 + a), D = xy(x, 7.6, 1.9 + bob); return <g key={i} fill="none" strokeLinecap="round" strokeLinejoin="round"><path d={`M${A.join(' ')}L${B.join(' ')}`} stroke="#22384f" strokeWidth={19} /><path d={`M${A.join(' ')}L${B.join(' ')}`} stroke="#5d7a96" strokeWidth={9} /><path d={`M${B.join(' ')}L${C.join(' ')}L${D.join(' ')}`} stroke="#b34d12" strokeWidth={15} /><path d={`M${B.join(' ')}L${C.join(' ')}L${D.join(' ')}`} stroke="#ffb27a" strokeWidth={6} strokeDasharray="20 22" strokeDashoffset={-t * 42 * 10} />{[B, C, D].map((q, k) => <circle key={k} cx={q[0]} cy={q[1]} r={11} fill="#ffd84d" stroke="#22384f" strokeWidth={5} />)}</g>; })}
+        <Box x={13.6} y={3.4} z={0.7} w={1.8} d={1} h={1.3} c={NV} /><g>{[0, 1, 2].map((i) => { const [a, b] = xy(13.9 + i * 0.6, 4.41, 1.5); return <circle key={i} cx={a} cy={b} r={9} fill={wave(t, 6, i / 3) > 0 ? '#f0493a' : '#7a2a26'} />; })}</g>
+      </svg>
+    </AbsoluteFill>
+  );
+};
