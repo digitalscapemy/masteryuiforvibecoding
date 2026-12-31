@@ -5,7 +5,7 @@ import {H, TAU, useT, W, wave} from '../lib';
 /** Bauhaus: tiga enzim bulat menggigit rantai manik karbohidrat yang bergerak; potongan jatuh ke bawah. */
 const RED = '#e2402f', BLU = '#1f4e9e', YEL = '#f6b91a', INK = '#1b1b1f', PAP = '#f3ead7';
 const GAP = 120;
-const EN = [{x: 560, c: RED}, {x: 1040, c: BLU}, {x: 1520, c: YEL}];
+const EN = [{x: 560, c: RED}, {x: 1040, c: BLU}, {x: 1520, c: '#2c8c6a'}];
 const bead = (k: number, s: number) => (((k % 3) + 3) % 3 === 0 ? <circle r={38 * s} fill={YEL} /> : ((k % 3) + 3) % 3 === 1 ? <rect x={-34 * s} y={-34 * s} width={68 * s} height={68 * s} fill={BLU} /> : <polygon points={Array.from({length: 6}, (_, i) => `${Math.cos((i / 6) * TAU) * 41 * s},${Math.sin((i / 6) * TAU) * 41 * s}`).join(' ')} fill={RED} />);
 
 export const D221EnzymeSnip: React.FC = () => {
@@ -36,10 +36,10 @@ export const D221EnzymeSnip: React.FC = () => {
               <circle r={184} fill={i === 2 ? '#e6d8ba' : PAP} opacity={0} />
               <g>
                 <path d={`M0 0L${p(m)}A${R} ${R} 0 0 1 ${p(180)}Z`} fill={e.c} /><path d={`M0 0L${p(-m)}A${R} ${R} 0 0 0 ${p(180)}Z`} fill={e.c} />
-                <path d={`M0 0L${p(180)}A${R} ${R} 0 0 0 ${p(-m)}Z`} fill={INK} opacity={0.16} />
+                {[95, 128, 161, 196, 231, 264].map((q) => <circle key={q} cx={Math.cos((q * TAU) / 360) * 150} cy={Math.sin((q * TAU) / 360) * 150} r={56} fill={e.c} />)}
+                <path d={`M0 0L${p(-m - 24)}A${R} ${R} 0 0 0 ${p(-120)}Z`} fill={INK} opacity={0.18} />
                 {[1, -1].map((s) => [0.45, 0.68, 0.9].map((q, k) => {const a = (s * m * TAU) / 360, x = Math.cos(a) * R * q, y = Math.sin(a) * R * q; return <polygon key={`${s}${k}`} points="-15,0 15,0 0,-24" transform={`translate(${x} ${y}) rotate(${s * m + (s > 0 ? 0 : 180)})`} fill={PAP} />;}))}
               </g>
-              <circle cx={74} cy={62} r={34} fill={PAP} /><circle cx={74} cy={62} r={16 + bite * 3} fill={INK} />
               <circle cx={-86} cy={74} r={15} fill={PAP} opacity={0.5} /><circle cx={-50} cy={120} r={9} fill={PAP} opacity={0.5} />
             </g>
           );
