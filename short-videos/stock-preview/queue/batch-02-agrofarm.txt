@@ -13,3 +13,8 @@ F062-HoneyPots
 F063-ChickBrooder
 F064-StableDoors
 F065-LowPolyHorse
+F066-AlpacaKnit
+F067-GuineaFeathers
+F068-PeacockBatik
+F069-Dovecote
+F070-GooseVane
