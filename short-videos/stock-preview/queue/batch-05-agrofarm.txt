@@ -43,7 +43,7 @@ F243-WheatNeon
 F244-CornHusk
 F245-PixelElevator
 F246-WingedKaleido
-F247-StrawRope
+F247-WildRiceCanoe
 F248-FieldQuilt
 F250-RyeFrost
 F210-SesameBurst

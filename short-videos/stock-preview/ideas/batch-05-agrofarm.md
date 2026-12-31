@@ -47,7 +47,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F244-CornHusk: tongkol jagung | kelobot terkupas dan menutup | latar grafik | depan | pop grafik tegas | kuning, hijau, merah | kiri kanan
 - F245-PixelElevator: lori menuang bijirin | katil lori naik, lif mengisi silo | stesen bijirin | sisi | pixel art | 16 warna senja | langit
 - F246-WingedKaleido: kacang botol | keratan bintang berputar jadi corak | kaleidoskop | simetri | kaleidoskop | hijau, putih, ungu | pusat
-- F247-StrawRope: tali jerami | pintalan berputar sepanjang tali | ruang gelap | makro mendatar | makro gentian | emas, nila | atas dan bawah
+- F247-WildRiceCanoe: padi liar dituai dengan kanu kulit birch | kanu meluncur, bijirin gugur, paralaks | tasik subuh | sisi separa atas | gouache rata | nila, lilac, emas | langit atas
 - F248-FieldQuilt: ladang bijirin sebagai kuilt | jahitan berlari, traktor kecil jahitan | katil kain | atas serong | bordir dan aplik | pastel tanah | petak langit
 - F249-AmaranthTassel: jambak bijirin amaranth | jambak panjang berayun seperti langsir, manik berkilau | bingkai gantung | depan dari bawah sedikit | manik jahitan canvas | merah delima, hijau pudina, emas | kanan
 - F250-RyeFrost: tangkai rai berembun beku | kristal ais tumbuh dan cair, salji turun | ladang musim sejuk | makro | kristal lut sinar | biru ais, perak, jingga lemah | kanan
