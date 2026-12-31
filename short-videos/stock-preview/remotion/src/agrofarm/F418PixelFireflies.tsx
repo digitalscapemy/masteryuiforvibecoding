@@ -39,7 +39,7 @@ export const F418PixelFireflies: React.FC = () => {
     px.tree.forEach(([x, y, c]) => dot(x, y, c));
     // denyut serentak
     const glow: [number, number, number][] = [];
-    spots.forEach(([x, y]) => { const d = Math.hypot(x - 228, y - 58) / 420, u = (((t * 5 - d) % 1) + 1) % 1, b = u < 0.1 ? u / 0.1 : Math.max(0, 1 - (u - 0.1) / 0.5); if (b > 0.12) glow.push([x, y, b]); });
+    spots.forEach(([x, y]) => { const d = Math.hypot(x - 228, y - 58) / 420, u = (((t * 5 - d + 0.42) % 1) + 1) % 1, b = u < 0.1 ? u / 0.1 : Math.max(0, 1 - (u - 0.1) / 0.5); if (b > 0.12) glow.push([x, y, b]); });
     loose.forEach((l) => { const b = Math.max(0, Math.sin(TAU * (4 * t + l.p))); glow.push([Math.round(l.x + l.a * Math.sin(TAU * (l.k * t + l.p))), Math.round(l.y + l.b * Math.sin(TAU * (2 * t + l.p * 3))), 0.25 + 0.75 * b]); });
     const flies = (list: [number, number, number][]) => list.forEach(([x, y, b]) => { if (b > 0.75) { dot(x - 1, y - 1, 'rgba(150,214,70,.35)', 3, 3); dot(x - 2, y, 'rgba(150,214,70,.28)', 5, 1); dot(x, y - 2, 'rgba(150,214,70,.28)', 1, 5); } else if (b > 0.4) { dot(x - 1, y, 'rgba(150,214,70,.35)', 3, 1); dot(x, y - 1, 'rgba(150,214,70,.35)', 1, 3); } dot(x, y, b > 0.75 ? '#fbffb0' : b > 0.4 ? '#cdee5c' : '#6fa03c'); });
     flies(glow);
