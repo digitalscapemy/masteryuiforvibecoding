@@ -6,7 +6,7 @@ const R0 = (() => { const r = mulberry32(17); return times(6, (k) => { const o: 
 export const K457MasulehTerraces: React.FC = () => {
   const t = useT();
   const BY = [430, 560, 694, 834, 980, 1136];
-  const fog = (y: number, k: number, o: number) => { const dy = 26 * wave(t, 1, k * 0.23), dx = (k % 2 ? 1 : -1) * 240 * ((t * 1) % 1); const d = `M-300 ${f1(y + dy)}` + times(12, (i) => `q60 ${-46 - (i % 3) * 16} 120 -6q50 -30 120 6`).join('') + `V${f1(y + dy + 70)}` + times(12, (i) => `q-60 ${26 + (i % 2) * 12} -120 4q-60 18 -120 -4`).join('') + 'Z'; return <g opacity={o} transform={`translate(${f1(dx)} 0)`}><path d={d} transform="translate(0 10)" fill="#1d3a34" opacity={0.22} /><path d={d} fill="#fbf7ea" /></g>; };
+  const fog = (y: number, k: number, o: number) => { const dy = 26 * wave(t, 1, k * 0.23), dx = (k % 2 ? 1 : -1) * 240 * ((t * 1) % 1); const d = `M-300 ${f1(y + dy)}` + times(12, () => 'q60 -66 120 -6q50 -34 120 6').join('') + `V${f1(y + dy + 70)}` + times(12, () => 'q-60 30 -120 4q-60 18 -120 -4').join('') + 'Z'; return <g opacity={o} transform={`translate(${f1(dx)} 0)`}><path d={d} transform="translate(0 10)" fill="#1d3a34" opacity={0.22} /><path d={d} fill="#fbf7ea" /></g>; };
   return (
     <Svg bg="#dfe9d8">
       <defs><Lg id="sk" s={[[0, '#c9dfd6'], [1, '#f4efd6']]} /><Rg id="wn" s={[[0, '#fff4c0'], [1, '#ffc94f']]} /></defs>
@@ -25,7 +25,7 @@ export const K457MasulehTerraces: React.FC = () => {
               </g>
             );
           })}
-          {k < 5 && k % 2 === 1 && fog(BY[k] - 6, k, 0.86)}
+          {k < 5 && k % 2 === 1 && fog(BY[k] - 44, k, 0.9)}
         </g>
       ))}
       <Vig c="#1b2c1e" o={0.34} />
