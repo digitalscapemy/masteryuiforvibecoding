@@ -18,7 +18,6 @@ F371-SeedVault
 F372-MeshNodes
 F373-MarsDome
 F374-MicrofluidicChip
-F375-GantryMicrogreens
 F376-TurbineRidge
 F377-BiocharReactor
 F378-RoofVents
@@ -48,3 +47,4 @@ F364-BulbSprout
 F366-CryoTank
 F367-SensorBalloon
 F387-LidarOrchard
+F375-GantryMicrogreens

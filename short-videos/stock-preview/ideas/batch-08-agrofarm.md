@@ -25,7 +25,7 @@ Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F372-MeshNodes: rangkaian nod penderia ladang | paket data melompat antara nod | peta kontur | atas | garis topografi | krim, zaitun, oren | kiri bawah
 - F373-MarsDome: kubah pertanian di Marikh | penyiram pusing, bulan melintas, debu | Marikh | luar lebar | airbrush sci-fi | karat, hijau | langit
 - F374-MicrofluidicChip: cip makmal uji sap | titis berwarna bergerak dalam saluran | meja kaca | atas condong | makro kaca | jernih, biru, magenta | kanan
-- F375-GantryMicrogreens: rasuk lampu atas microgreens | gantri bergerak, daun menegak bawah cahaya | dulang | perspektif | CSS 3D | gelap, merah jambu, hijau | atas
+- F375-GantryMicrogreens: rasuk lampu atas microgreens | gantri bergerak, daun menegak bawah cahaya | dulang | perspektif | perspektif retro SVG | gelap, merah jambu, hijau | atas
 - F376-TurbineRidge: turbin angin atas ladang kanola | bilah berputar | rabung | sisi lebar | risograph | kuning, biru, merah jambu | langit
 - F377-BiocharReactor: reaktor biochar | sekam turun, api pusing, arang keluar | bengkel | keratan rentas | infografik rata | koko, jingga, krim | kanan
 - F378-RoofVents: bumbung rumah kaca automatik | bolong udara buka gelombang, lampu | kompleks rumah kaca senja | isometrik tinggi | isometrik malam | nila, amber | penjuru
