@@ -4,3 +4,10 @@ D153-SynapseCleft
 D154-IrisMacro
 D155-LightToRetina
 D156-CochleaWave
+D157-EarBones
+D158-BrainMaze
+D159-YarnUntangle
+D160-JarStorm
+D161-CloudBed
+D162-SleepStages
+D163-CircadianDial
