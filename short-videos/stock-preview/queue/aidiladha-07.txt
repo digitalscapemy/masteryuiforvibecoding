@@ -37,7 +37,7 @@ K336-SlidingPuzzleCow
 K337-CrayonColouring
 K338-StickerPeel
 K339-BubbleWand
-K340-PinArtRam
+K340-SequinSheep
 K341-CowWindsock
 K342-ParadeLamb
 K343-FoggyWindow

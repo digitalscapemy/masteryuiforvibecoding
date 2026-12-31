@@ -40,7 +40,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - K387-FeatherAscends: bulu naik dalam lajur cahaya | melayang naik turun, debu | kosong | depan | minimal putih | putih, emas pucat | kiri
 - K388-DoveOlive: merpati membawa ranting zaitun | sayap mengibas, daun gugur | matahari | sisi | art deco | biru, emas, krim | kanan
 - K389-DesertLabyrinth: cahaya mencari jalan ke pusat labirin | titik bergerak, jejak menyala | gurun | top-down | relief labirin | pasir, turquoise | kanan
-- K390-NestedBoxes: kotak dalam kotak membuka ke cahaya | penutup terbuka berturutan | ruang kosong | hadapan atas | kayu minimal | walnut, kuning | kiri
+- K390-PolishedMirror: cermin gangsa kusam digilap kain hingga bercahaya | kain berpusar, kusam hilang dan tumbuh semula | dinding berjalur | depan | still life vektor | gangsa, merah wain | kanan
 - K391-NeonMountainPath: garis jalan ke puncak | cahaya memanjat | malam | depan | neon | biru, merah jambu | atas
 - K392-BlueprintTree: lukisan teknik pokok dan dahan | garisan ukur terlukis, dahan membuka | kertas pelan | rata | blueprint | biru, putih | kanan
 - K393-PixelSeedDay: biji jadi pokok dalam satu hari | hari dan malam bertukar, pokok tumbuh | bukit | sisi | pixel art | 16 warna | kanan

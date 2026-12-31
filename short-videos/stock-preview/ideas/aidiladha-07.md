@@ -40,7 +40,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - K337-CrayonColouring: buku mewarna biri-biri di bukit | krayon mewarna kawasan demi kawasan | meja | top-down | krayon | warna krayon | kanan
 - K338-StickerPeel: pelekat haiwan dan ketupat | bucu terkupas, pelekat terbang dan melekat | belakang beg | rata | pelekat die-cut | terang | tengah
 - K339-BubbleWand: pengayun buih bentuk biri-biri | buih terbentuk dan terapung | taman kabur | sisi | iridesen | hijau, pelangi | kanan
-- K340-PinArtRam: papan pin timbul kepala biri-biri jantan | relief timbul dan tenggelam | studio | serong | pin 3D canvas | perak, biru | tepi
+- K340-SequinSheep: kain labuci dua muka menampakkan biri-biri | sapuan membalikkan labuci berombak | permukaan kain | makro depan | labuci canvas | teal, merah karang, putih | kanan
 - K341-CowWindsock: sarung angin bentuk haiwan di tiang | badan beralun ditiup | langit | rendah | grafik Jepun moden | biru langit, merah | kanan
 - K342-ParadeLamb: belon gergasi biri-biri dalam perarakan | terapung melintas bumbung, tali ditarik | bandar | sisi | poster retro | krem, merah, biru | atas
 - K343-FoggyWindow: biri-biri dilukis atas kaca berkabus | garisan muncul, titisan air turun | tingkap hujan | depan | kondensasi | kelabu biru, bokeh | kiri
