@@ -38,13 +38,13 @@ export const F206WheatDeco: React.FC = () => {
           <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1={-300} y1={-300} x2={300} y2={300} spreadMethod="reflect" gradientTransform={`translate(${t * 2400} 0)`}><stop offset="0" stopColor="#8a5a1c" /><stop offset="0.35" stopColor="#d9a441" /><stop offset="0.5" stopColor="#fff0b4" /><stop offset="0.65" stopColor="#d59b38" /><stop offset="1" stopColor="#7a4d16" /></linearGradient>
           <linearGradient id="gold2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#c98d2e" /><stop offset="1" stopColor="#6e430f" /></linearGradient>
           <radialGradient id="core" gradientUnits="userSpaceOnUse" cx={CX} cy={560} r={900}><stop offset="0" stopColor="#12594b" /><stop offset="0.45" stopColor="#0c302a" /><stop offset="1" stopColor="#0a0c0b" /></radialGradient>
-          <radialGradient id="fade" gradientUnits="userSpaceOnUse" cx={CX} cy={560} r={820}><stop offset="0" stopColor="#fff" /><stop offset="0.55" stopColor="#fff" stopOpacity="0.75" /><stop offset="1" stopColor="#fff" stopOpacity="0" /></radialGradient>
-          <mask id="mk"><rect width={W} height={H} fill="url(#fade)" /></mask>
+          <radialGradient id="fade" gradientUnits="userSpaceOnUse" cx={CX} cy={560} r={820}><stop offset="0" stopColor="#e2ad4b" /><stop offset="0.55" stopColor="#e2ad4b" stopOpacity="0.75" /><stop offset="1" stopColor="#e2ad4b" stopOpacity="0" /></radialGradient>
+          <radialGradient id="fade2" gradientUnits="userSpaceOnUse" cx={CX} cy={560} r={820}><stop offset="0" stopColor="#a06a22" /><stop offset="0.55" stopColor="#a06a22" stopOpacity="0.75" /><stop offset="1" stopColor="#a06a22" stopOpacity="0" /></radialGradient>
           <radialGradient id="halo"><stop offset="0" stopColor="#ffe39a" stopOpacity="0.5" /><stop offset="1" stopColor="#ffe39a" stopOpacity="0" /></radialGradient>
         </defs>
         <rect width={W} height={H} fill="url(#core)" />
-        <g mask="url(#mk)">
-          {Array.from({length: N}, (_, i) => { const a = i * step + rot; return <path key={i} d={fan(CX, 560, 300, 1200, a, a + step * (i % 2 ? 0.16 : 0.5))} fill={i % 2 ? '#e2ad4b' : '#a06a22'} opacity={i % 2 ? 0.75 : 0.34} />; })}
+        <g>
+          {Array.from({length: N}, (_, i) => { const a = i * step + rot; return <path key={i} d={fan(CX, 560, 300, 1200, a, a + step * (i % 2 ? 0.16 : 0.5))} fill={i % 2 ? 'url(#fade)' : 'url(#fade2)'} opacity={i % 2 ? 0.75 : 0.34} />; })}
         </g>
         <circle cx={CX} cy={560} r={420} fill="url(#halo)" />
         {[318, 300, 290].map((r, i) => <circle key={r} cx={CX} cy={560} r={r} fill={i === 2 ? '#0a1f1b' : 'none'} stroke="url(#gold)" strokeWidth={[10, 3, 3][i]} />)}
