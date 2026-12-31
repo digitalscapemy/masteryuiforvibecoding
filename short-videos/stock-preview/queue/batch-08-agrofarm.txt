@@ -43,3 +43,8 @@ F392-GelBeads
 F393-NutrientCapsule
 F394-SwarmRovers
 F395-CableCamera
+F396-PlasmaSeeds
+F397-Chloroplast
+F398-GraftClip
+F399-AeroRoots
+F400-SeedSpiral
