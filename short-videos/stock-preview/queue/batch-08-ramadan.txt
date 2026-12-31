@@ -38,3 +38,8 @@ M387-SebilFountain
 M388-DoorKnockers
 M389-MajlisTent
 M390-HerbDrawers
+M391-TiffinStack
+M392-VintageRadio
+M393-NeonSymbols
+M394-SandCoffee
+M395-HammamBeams
