@@ -32,8 +32,8 @@ export const F478PieLattice: React.FC = () => {
           {Array.from({length: 40}, (_, i) => <g key={i} transform={`rotate(${i * 9}) translate(0 ${-428})`}><ellipse cy={6} rx={38} ry={36} fill="#c98a44" /></g>)}
           <circle r={R + 6} fill="url(#fi)" />{CH.map((c, i) => <g key={i} transform={`translate(${c.x} ${c.y + 1.6 * wave(t, 3, i * 0.17)}) scale(${c.s})`}><circle cx={5} cy={7} r={31} fill="#4a0414" opacity={0.6} /><circle r={31} fill="url(#ch)" /><path d="M-17 -8A20 20 0 0 1 -4 -19" stroke="#ffd3d6" strokeWidth={6} strokeLinecap="round" fill="none" /></g>)}
           {/* jalur: menegak di bawah, mendatar, kemudian menegak dipapar semula pada silang berselang */}
-          <g transform="translate(7 12)" opacity={0.32} style={{filter: 'brightness(0)'}}>{v.map((o) => <Vs key={o.i} o={o} />)}</g>{v.map((o) => <Vs key={o.i} o={o} />)}
-          <g transform="translate(5 9)" opacity={0.28} style={{filter: 'brightness(0)'}}>{h.map((o) => <Hs key={o.i} o={o} />)}</g>{h.map((o) => <Hs key={o.i} o={o} />)}
+          <g transform="translate(7 12)" opacity={0.32}>{v.map((o) => <rect key={o.i} x={P(o.i) - BW / 2} y={o.off - len(o.i) / 2} width={BW} height={len(o.i)} rx={9} />)}</g>{v.map((o) => <Vs key={o.i} o={o} />)}
+          <g transform="translate(5 9)" opacity={0.28}>{h.map((o) => <rect key={o.i} x={o.off - len(o.i) / 2} y={P(o.i) - BW / 2} width={len(o.i)} height={BW} rx={9} />)}</g>{h.map((o) => <Hs key={o.i} o={o} />)}
           <g clipPath="url(#ov)">{v.map((o) => <g key={o.i}><rect x={P(o.i) + BW / 2 - 6} y={o.off - len(o.i) / 2} width={12} height={len(o.i)} fill="#5a2a0c" opacity={0.25} /><Vs o={o} /></g>)}</g>
           {/* tepi berkerut */}
           {Array.from({length: 40}, (_, i) => <g key={i} transform={`rotate(${i * 9}) translate(0 ${-422})`}><ellipse cy={0} rx={35} ry={37} fill="#e8b76c" /><ellipse cx={-4} cy={-5} rx={27} ry={28} fill="#f7d596" /><ellipse cx={-7} cy={-11} rx={14} ry={12} fill="#fff0cc" opacity={0.8} /></g>)}
