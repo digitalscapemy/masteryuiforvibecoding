@@ -51,4 +51,8 @@
 - F499-LeafTessellation: tesselasi daun | gelombang warna dan putaran urat | abstrak | rata | mozek seramik | hijau, turquoise, emas | seluruh
 - F500-CoinSprout: timbunan syiling tumbuh anak pokok | pokok membesar dan mengecut, syiling berkilau | meja | 3/4 | low-poly | hijau, emas, ungu muda | kiri
 
-Gantian dan kelemahan dicatat di bawah semasa kerja berjalan.
+## Nota
+- F465 asal (coklat berlipat) diganti: timbunan coklat berpilin nampak tidak sesuai, jadi tirai coklat atas biskut.
+- F485 asal (basikal kargo) diganti: tanpa penunggang nampak janggal, jadi robot penghantar.
+- F459 dilukis dengan unjuran 3D dalam SVG, bukan CSS 3D (CSS 3D tamat masa bila render 4K).
+- F478 dan F499 ialah corak penuh; copy space hanya sesuai dengan overlay di atas corak.
