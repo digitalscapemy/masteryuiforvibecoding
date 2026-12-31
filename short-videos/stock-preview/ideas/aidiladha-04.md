@@ -1,0 +1,52 @@
+# aidiladha-04 (K151–K200): masjid dan kubah pagi raya
+
+- K151-SpeakerCone: kon pembesar suara takbir | kon mengepam, debu emas melantun | menara PA padang | makro depan | 3D studio gelap | hitam, tembaga | kanan
+- K152-FieldMats: tikar dan sejadah bersaf di padang rumput | saf dibentang sebaris demi sebaris | padang solat raya | tegak dari atas | flat bertekstur | hijau, warna-warni | kiri rumput
+- K153-OceanMosque: masjid di tebing laut dengan menara empat segi | ombak menghempas tembok | pantai Atlantik | sisi rendah | ukiran etsa garis | biru tinta, krim | langit
+- K154-SwallowArcade: sarang layang-layang di bawah gerbang | burung keluar masuk memberi makan | serambi masjid batu | mendongak dekat | gouache klasik | batu madu, biru | kanan
+- K155-BlackDomes: masjid putih kubah hitam dan kolam ikan | ikan mengeliling, air pancut, awan bayang | Aceh | isometrik | isometrik | putih, hitam, hijau | kiri
+- K156-ShellMosque: masjid moden cengkerang bersudut | bayang matahari menyapu lipatan konkrit | kaki bukit | tiga suku | minimal brutalis | putih, biru, pasir | kiri
+- K157-GlassDome: kubah kaca geodesik | awan memantul mengalir atas panel | tepi air bandar | dekat | pantulan 3D canvas | biru, perak | kiri
+- K158-MinaretSection: menara dipotong dedah tangga dan lif | cahaya naik ke balkoni | lukisan arkitek | keratan | blueprint | biru sian, putih | kanan
+- K159-CarpetVacuum: mesin vakum robot atas karpet saf | jalur bulu karpet bertukar arah | dewan solat | tegak dari atas | tekstur anyaman | hijau, emas | kiri
+- K160-RugFold: sejadah melipat dirinya | lipat dua, lipat tiga, buka semula | lantai simen licin | top-down | papercraft lembut | ungu, merah, krim | kiri kanan
+- K161-LarabangaLino: masjid putih berkayu dan pokok baobab | burung melintas, bayang pokok bergoyang | Ghana | depan | linocut | hitam, putih, merah tanah | langit
+- K162-KilwaRuins: gerbang runtuhan batu karang | sinar pagi bergerak melalui gerbang, daun jatuh | pantai Swahili | dalam runtuhan | cat minyak berlapis | karang, hijau, biru | kiri
+- K163-MeadowMinaret: masjid kayu kecil di padang rumput kering | timbunan jerami, rumput dan awan bergerak | bukit Bosnia | jauh | lukisan krayon | hijau, kuning, coklat | langit
+- K164-NestedDomes: kubah bersarang seperti matryoshka | kubah terangkat satu demi satu | studio | depan simetri | 3D pastel | pastel pic, pudina | kiri kanan
+- K165-FinialCrane: kren memasang mercu kubah | mercu diturun, kren berputar balik | tapak binaan | isometrik mainan | isometrik low-poly | kuning, putih, biru | kanan
+- K166-DomeScales: sisik jubin kubah | sisik bertukar warna dalam gelombang | permukaan kubah | makro | corak jubin kilat | toska ke ungu | atas
+- K167-MinaretNeon: lampu hias membelit menara | cahaya memanjat lilitan | malam raya | depan | neon | hijau, magenta, hitam | kiri
+- K168-ShadeSails: kain layar teduhan halaman | layar beralun, bayang bergerak di jubin | halaman masjid Teluk | tegak dari atas | flat geometri | putih, pasir, biru | kiri
+- K169-BambooVault: masjid buluh melengkung | cahaya merayap antara rusuk buluh | hutan tropika | dalaman perspektif | anyaman 3D garis | madu, hijau | tengah
+- K170-CanyonMosque: pintu masjid terpahat di dinding batu berlapis | jalur cahaya turun, pasir mengalir | ngarai | depan bawah | lapisan batu abstrak | merah, jingga, ungu | kiri
+- K171-SurauSawah: surau kayu di tengah sawah | angin beralun atas padi, tirai bergerak | kampung Melayu | jauh rendah | anime latar | hijau, biru langit | langit
+- K172-JettyMosque: jeti masjid dari atas dan sampan | sampan datang bertambat satu demi satu | sungai Borneo | tegak dari atas | kolaj kertas air | teh, hijau, merah | kiri air
+- K173-FeltYurt: khemah bulat felt dengan bulan sabit | asap, bendera kain dan awan felt bergerak | padang rumput stepa | sisi | aplikasi felt | krim, merah, biru | atas
+- K174-KineticFacade: fasad segi tiga berlipat | panel membuka dan menutup ikut matahari | masjid moden | depan rata | seni kinetik | putih, tembaga, teal | tengah lembut
+- K175-GlassTowers: masjid kecil antara menara kaca | matahari dan awan memantul naik di kaca | pusat bandar | paras jalan | vektor bandar | biru, emas | tengah atas
+- K176-TakbirTruck: lori takbir keliling dengan beduk dan pembesar suara | roda, lampu, beduk bergegar, jalan parallax | kampung malam | sisi | kartun ceria | ungu, kuning, hijau | langit
+- K177-Kompang: kompang bertindih | kulit bergetar, cincin bunyi berwarna merebak | pentas kayu | atas serong | grafik gelombang | kayu, krim, merah | kanan
+- K178-TakbirMic: mikrofon mihrab | reben suara beralun mengalir | ruang mihrab | dekat | art deco | hijau zamrud, emas, hitam | kiri
+- K179-SolarRoof: bumbung masjid dengan panel suria | panel mengiring matahari, tenaga mengalir ke lampu | bandar hijau | isometrik | isometrik | putih, biru, hijau | kiri
+- K180-CourtyardFlock: halaman masjid dari atas dan kawanan burung | kawanan berpusar, bayang di jubin | bandar lama | tegak dari atas | simulasi kawanan canvas | putih, terakota, biru | sudut
+- K181-SakuraMosque: masjid kecil dan pokok sakura | kelopak gugur, dahan bergoyang | Jepun | sisi | ukiyo-e | merah jambu, nila, krim | kiri
+- K182-FogDomes: hanya kubah dan menara timbul dari kabus | kabus mengalir berlapis | lembah berkabus | jauh tinggi | gradasi monokrom | kelabu, kuning fajar | atas
+- K183-PoppyMosque: masjid putih di padang bunga popi | bunga beralun angin | Anatolia | rendah antara bunga | sapuan impresionis | merah, hijau, biru | langit
+- K184-ChinarMosque: masjid kayu bermenara tirus dan pokok chinar | daun merah gugur berpusar, tasik beriak | Kashmir | seberang taman | lukisan miniatur | merah, emas, teal | kiri
+- K185-VolcanoMosque: masjid kampung di kaki gunung berapi | asap naik, awan beredar, kabus sawah | Jawa | jauh | poster grain | oren, ungu, hijau | atas
+- K186-ShoeboxDiorama: diorama masjid dalam kotak kasut | lapisan meluncur, matahari kertas naik turun | meja kraf | depan | diorama kadbod | kraf, biru, merah | kiri kanan
+- K187-TangramMosque: tujuh kepingan tangram | bergerak dari petak menjadi masjid | meja putih | tegak dari atas | tangram | warna primer lembut | kanan
+- K188-PinArt: papan jarum timbul | jarum naik membentuk kubah dan menara | mainan meja | serong | pinscreen canvas | perak, hitam, biru | kiri
+- K189-SandTable: bola besi melukis kubah di pasir | bola bergerak, alur terbentuk dan disapu | meja pasir bulat | tegak dari atas | pasir zen | pasir, tembaga | kiri
+- K190-SandCastle: masjid istana pasir | ombak datang dekat dan undur, bendera kecil berkibar | pantai | paras pasir | 3D ilustrasi musim panas | pasir, toska | langit
+- K191-ChalkMosque: lukisan kapur masjid | garis kapur melukis dan dipadam | papan hitam | depan | lakaran kapur | hijau papan, putih, pastel | kanan
+- K192-MarbleRun: larian guli berbentuk menara | guli bergolek turun lereng zigzag | mainan kayu | depan keratan | mainan kayu | kayu, warna primer | kiri
+- K193-EidParking: tempat letak kereta masjid | kereta masuk petak satu demi satu | luar masjid | tegak dari atas | grafik mainan | kelabu, warna cerah | kiri rumput
+- K194-BikeMosque: basikal di hadapan masjid bata tepi terusan | roda kincir berpusing, air beriak | Belanda | sisi | buku bergambar flat | bata, hijau, kuning | langit
+- K195-CableCar: kabin kereta kabel atas bandar berkubah | kabin meluncur, bukit parallax | bandar berbukit | sisi | poster vintaj | teal, oren, krim | kiri
+- K196-MosqueCats: kucing di tembok masjid | ekor melambai, telinga bergerak, rama-rama lalu | lorong putih biru | depan | krayon lucu | biru, putih, oren | kanan atas
+- K197-FinialMacro: mercu kubah emas berbentuk bulan sabit | logam berputar, pantulan awan bergerak | puncak kubah | makro rendah | logam 3D larik | emas, biru pagi | kiri
+- K198-RooftopLoft: rumah burung merpati atas bumbung bandar lama | kawanan bulat mengeliling, kain jemuran beralun | Kaherah | bumbung | kubisme | okra, merah jambu, biru | langit
+- K199-LivingDome: tumbuhan menjalar menyelimuti kubah | daun tumbuh dan bunga terbuka naik kubah | taman bandar | depan | botanikal gambar | hijau, putih, ungu | kiri
+- K200-DomeWaves: lapisan kubah sebagai gelombang | lapisan meluncur dan bernafas | abstrak | rata | gradient abstrak | pic, lila, emas | atas

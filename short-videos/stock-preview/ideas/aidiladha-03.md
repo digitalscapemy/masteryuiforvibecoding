@@ -1,0 +1,52 @@
+# aidiladha-03 (K101–K150): Makkah dan haji
+
+- K101-MatafDoves: Kaabah di dataran marmar kosong | merpati terbang mengelilingi, cahaya fajar bergerak | Makkah | depan tiga suku | ilustrasi gradient | biru fajar, emas, putih | kiri langit
+- K102-TawafLights: cincin cahaya mengorbit kubus hitam | ribuan titik berputar berlapis | mataf dari udara | tegak dari atas | zarah canvas | hitam, emas, putih | kanan
+- K103-GoldenDoor: pintu emas berukir geometri | jalur cahaya menyapu timbulan, kelopak terangkat | dinding batu | makro depan | relief logam emas | emas, gangsa | kiri batu gelap
+- K104-KiswahStitch: jalur emas geometri atas kain hitam | jarum menjahit benang emas naik turun | bengkel kiswah | makro | bordir benang | hitam, emas | atas kain
+- K105-MaqamCrystal: kurungan kaca emas berkubah kecil | berputar pada tapak marmar, faset berkilau | pelantar marmar | paras mata | 3D faset | emas, kaca biru, krim | kiri
+- K106-MizabRain: pancur emas di bucu bumbung | hujan mencurah dari pancur ke lantai marmar | bumbung Kaabah | sisi dekat bawah | cat air | kelabu biru, emas | kanan
+- K107-PorticoFans: siling serambi kubah lama dengan kipas | bilah kipas berputar, kubah bergaris | serambi Masjidil Haram lama | mendongak | gouache geometri | bata, krim, teal | tengah kubah
+- K108-MakkahTerraces: rumah batu berlapis di lereng lembah | tingkap menyala berlari, awan melintas | bukit Makkah | jauh depan | papercut berlapis | terakota, pic, biru | langit
+- K109-SaiCorridor: lorong Safa ke Marwah | tiang bergerak ke depan, jalur lampu hijau lalu | lorong marmar | perspektif satu titik | 3D wire + isian canvas | putih, hijau zamrud | tengah
+- K110-ZamzamSection: mata air di bawah tanah | air memancut dari rekahan batu, takungan beralun | bawah telaga | keratan rentas | infografik potongan | pasir, biru, coklat | kanan atas
+- K111-ZamzamDispensers: deretan tong air dan gelas kertas | gelas turun, terisi, berlalu | dinding masjid | depan rata | vektor flat | krim, hijau, biru | atas
+- K112-ZamzamConveyor: botol air pada tali sawat | botol dicap penutup oleh lengan mesin | kilang air | isometrik | isometrik | biru muda, putih, kuning | atas kiri
+- K113-MinaTents: bandar khemah putih | gelombang cahaya senja melalui ribuan bumbung khemah | lembah Mina | dron serong | low-poly 3D canvas | putih, ungu, jingga | langit
+- K114-TentInterior: dalam khemah dengan bantal, permaidani dan pintu kain | kain pintu berkibar, kipas berpusing, debu cahaya | Mina | dalaman | buku cerita gouache | krim, merah, hijau | kiri kain
+- K115-TentBlueprint: khemah tahan api dilukis dan dipasang | garis terlukis, bahagian turun ke tempatnya | meja jurutera | aksonometri | blueprint | biru, putih | kiri
+- K116-ArafahHill: bukit berbatu dengan tugu putih | awan dan cahaya petang bergerak, bayang memanjang | padang Arafah | jauh rendah | low-poly | jingga, ungu, pasir | langit kiri
+- K117-MistTrees: tiang penyembur kabus dan pokok semambu | kabus menghembus, daun bergoyang | jalan Arafah | paras jalan | cat air basah | hijau, biru, pasir | atas
+- K118-UmbrellaStream: arus payung warna-warni | payung mengalir dan berpusing perlahan | jalan ke Arafah | tegak dari atas | pastel flat | pastel, pasir | kiri
+- K119-MuzdalifahStars: tikar tidur di padang batu bawah langit | jejak bintang berputar | Muzdalifah | paras tanah, lebar | dedahan panjang canvas | nila, perak | langit
+- K120-PebblePouch: uncang kain kecil dan tujuh batu | batu melompat masuk satu demi satu | tanah berpasir | dekat | claymation | zaitun, pasir, kelabu | kanan
+- K121-JamarahArc: batu melantun pada dinding lengkung | lengkung balistik berirama | jamrah | sisi abstrak | Bauhaus | krim, merah bata, hitam | kanan atas
+- K122-JamaratBridge: jambatan bertingkat jamrah | arus cahaya bergerak di setiap tingkat, tangga gerak | Mina | isometrik terpisah | isometrik keratan | putih, teal, kuning | kiri
+- K123-MashairTrain: kereta api bertingkat | tren melintas atas tiang, khemah parallax | antara Mina dan Arafah | sisi | poster pelancongan retro | hijau, ungu, pasir | langit
+- K124-TrainWindow: tempat duduk tepi tingkap kereta laju | gurun dan gunung lalu dalam tingkap, tirai berayun | kereta api gurun | dalaman | vektor lembut bertekstur | biru gelap, pasir | kanan dinding
+- K125-HajjBus: bas dengan bagasi di bumbung | roda berputar, jalan parallax, asap | lebuh raya gurun | sisi | pixel art | jingga, biru | langit
+- K126-TentTerminal: bumbung fabrik kon terminal | kain bernafas, cahaya beralih antara kon | terminal lapangan terbang | mendongak | permukaan parametrik garis | putih, biru, kelabu | tengah
+- K127-PlaneShadow: kapal terbang dan bayangnya | melintas atas corak bukit pasir yang bergerak | gurun Hijaz | tegak dari atas | minimal gradient | emas pasir, putih | kiri
+- K128-LuggageCarousel: beg berikat reben pada karusel | beg bergerak keliling gelung, tirai getah terkuak | lapangan terbang | isometrik | isometrik | teal, merah, kuning | atas
+- K129-PassportStamp: buku pasport, tiket dan cop | cop turun menekan tanda kubus, dakwat mengering | meja kayu | top-down | kolaj kertas | hijau tua, krim, merah | kiri
+- K130-IhramLine: dua helai kain putih pada ampaian | kain mengembang ditiup angin | balkoni berbukit | depan | lukisan pensel warna | putih, biru, kuning | atas
+- K131-PackingCase: beg terbuka dan barang haji | barang meluncur masuk ke susunan rapi | lantai kayu | top-down knolling | papercraft | koral, krim, toska | kiri kanan
+- K132-MistFan: kipas tangan penyembur air dan botol | bilah berputar, kabus halus keluar | latar studio | dekat sisi | produk 3D licin | biru ais, kuning | kanan
+- K133-TopoValley: garis kontur lembah berpusat pada kubus kecil | kontur merebak keluar seperti gelombang | peta Makkah | tegak dari atas | peta topografi | hijau gelap, krim, emas | kiri
+- K134-ArafahRadio: radio transistor lama | tombol berpusing, jarum bergerak, gelombang bunyi keluar | meja khemah | depan | pop art halftone | kuning, merah, teal | kanan
+- K135-RugRings: sejadah tersusun membulat ke pusat | cincin sejadah menyala dan berputar satu simetri | abstrak saf keliling | tegak dari atas | mozek tesera | merah, hijau, emas | tengah gelap
+- K136-NurStairs: gunung batu dengan tangga berliku | titik lampu mendaki zigzag ke gua | Jabal Nur | jauh malam | cukil kayu | hitam, biru, oren | kiri langit
+- K137-ThawrNest: sarang merpati di mulut gua | merpati mengangguk, sawang berkilau embun | gua Thawr | dari dalam gua | siluet berlatar cahaya | jingga, coklat gelap | tengah cahaya
+- K138-HaramMarkers: tiang batu sempadan tanah haram | pasir ditiup melintasi, burung jauh | gurun Hijaz | sisi | dakwat sumi | hitam, kelabu, merah pudar | kanan
+- K139-ZubaydahCistern: takungan batu bertangga bulat | paras air naik turun, awan memantul | laluan karavan lama | dron serong | pastel kapur | pasir, firus | kiri
+- K140-PilgrimSteamer: kapal wap penumpang lama | belayar atas ombak, asap berpintal | Laut Merah | sisi | risograph | biru tua, merah jambu, krim | langit
+- K141-DoveGrain: merpati mematuk bijirin | kepala mematuk, ekor membuka | lantai marmar berpetak | paras tanah | seni rakyat Skandinavia | biru, putih, mustard | atas
+- K142-MarbleScrubber: mesin pencuci lantai | bergerak bulat meninggalkan jalur basah berkilat | dataran marmar | isometrik | isometrik | putih, hijau, kelabu | sudut kanan
+- K143-GoldScissors: gunting emas tahallul | bilah membuka tutup, helaian halus gugur | latar batu lembut | makro | 3D minimal mewah | emas, krim, hijau sage | kanan
+- K144-HajjRouteMap: peta laluan lima tempat haji | titik cahaya berjalan sepanjang laluan, ikon melambung | kertas lama | serong atas | peta kartun bergambar | kertas, hijau, merah | atas kanan
+- K145-SmartWristband: gelang pintar jemaah | gelang berputar, cincin imbasan dan data bergerak | ruang digital | dekat | hologram 3D garis | sian, ungu gelap | kiri
+- K146-DroneKaaba: ratusan dron cahaya membentuk kubus | titik berpusing dan berubah dari awan ke kubus | langit gunung malam | paras jauh | awan titik 3D | biru malam, putih, emas | bawah kiri
+- K147-SevenOrbits: tujuh bola kaca pada tujuh gelang | setiap bola melengkapkan pusingan | arca studio | depan | arca kinetik | putih, tembaga, biru | sudut
+- K148-NubianMural: rumah berdinding mural perjalanan haji | kapal, unta dan kapal terbang mural bergerak | kampung tepi Nil | depan | mural rakyat | biru, kuning, putih | langit
+- K149-HotelWindow: bilik hotel menghadap menara | langsir beralun, teko berwap, lampu menara berkelip | Makkah malam | dalaman | noir vektor berlapis | ambar, biru gelap | kiri dinding
+- K150-MinaTunnel: terowong batu dengan jalur lampu | lampu dan kipas jet meluncur ke arah kamera | terowong Mina | perspektif satu titik | neon | jingga, turkuois, hitam | tengah
