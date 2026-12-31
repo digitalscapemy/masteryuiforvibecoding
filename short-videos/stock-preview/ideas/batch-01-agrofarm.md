@@ -1,0 +1,53 @@
+# Idea batch-01-agrofarm (F001–F050)
+Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- F001-CattlePasture: lembu tenusu | mengunyah | padang matahari terbit | sisi | ilustrasi rata | hijau-oren | langit kiri (SIAP)
+- F002-MilkingCarousel: parlor susu berputar | pentas pusing satu petak | dalam bangunan ladang | isometrik | isometrik | mint-putih | kiri
+- F003-MilkDropCrown: titisan susu | jatuh, mahkota naik, riak | permukaan susu | makro | 3D-look gradient | putih-biru | atas kiri
+- F004-CowbellMacro: loceng tembaga | berayun pada tali | kandang gelap | still life dekat | realistik chiaroscuro | tembaga-hitam | kanan
+- F005-CheeseCave: rak keju bulat | lampu gantung berayun, bayang | gua batu | perspektif satu titik | perspektif | kuning-batu | tengah lorong
+- F006-HenNest: ayam mengeram | telur retak, anak ayam keluar | sarang jerami | close-up hangat | claymation-look | jerami-merah | kanan atas
+- F007-EggConveyor: telur | tali sawat, mesin gred | kilang | depan rata | flat grafik | pastel kuning-teal | bawah
+- F008-DuckCanal: itik berbaris | berenang, riak | parit | sisi | papercut | hijau-kuning kertas | langit atas
+- F009-GoatClimb: kambing | melompat naik batu | bukit curam | sisi | cat air | biru-kelabu | kiri
+- F010-SheepSpiral: kawan biri-biri | pusaran masuk kandang | padang | udara tegak | minimal | hijau pudar | bucu
+- F011-WoolSpinning: roda pintal | roda berputar, benang tergulung | studio tingkap | 3/4 depan | risograph | biru-pic | kanan atas
+- F012-BeehiveHex: lebah kerja | berjalan antara sel, madu bertambah | sarang | makro | gradient berkilau | ambar | kanan
+- F013-HoneyDipper: madu | meleleh, bergelung | studio | makro | 3D-look gradient | emas-krim | kiri
+- F014-FishPondAerator: kincir air kolam | berputar, percikan | kolam tilapia | pandang rendah | vektor sinematik | teal-senja | langit
+- F015-Aquaponics: ikan + salad | ikan berpusing, air naik turun | sistem dalaman | keratan rentas | keratan rentas | aqua-putih | atas
+- F016-PaddyTerrace: teres padi | jalur air bergerak ikut kontur | gunung | peta topografi | kontur garis | hijau-krim | kanan
+- F017-RiceGrainPour: beras | mencurah jadi bukit | guni jut | still life | zarah canvas | putih-coklat | kiri
+- F018-Combine: jentuai mainan | menuai jalur gandum | ladang | isometrik | isometrik mainan | kuning-merah | atas kiri
+- F019-TractorPlough: traktor + bajak | membalik tanah | ladang | sisi | poster retro | merah bata-krim | langit
+- F020-SeedGermination: biji benih | pecah, akar dan pucuk memanjang | tanah | keratan dekat | tekstur gradient | coklat-hijau | kanan
+- F021-RootNetwork: akar + kulat | nutrien mengalir | bawah tanah | keratan gelap | neon | cyan-magenta | bawah kiri
+- F022-EarthwormSoil: cacing | merayap dalam terowong | kompos | keratan rentas | kartun tebal | coklat-pink | atas
+- F023-DroneSpray: dron | menyembur kipas kabus, grid imbas | ladang malam data | belakang atas | HUD data | navy-lime | atas
+- F024-GreenhouseTunnel: rumah hijau tomato | kamera maju | lorong kaca | satu titik | perspektif 3D | hijau-merah | tengah
+- F025-VerticalFarm: rak LED | dulang naik turun, cahaya sapu | kilang tanaman | depan sedikit atas | sains fiksyen neon | ungu-magenta | kiri
+- F026-HydroPipe: paip NFT | air mengalir, akar beralun | hidroponik | sisi | garis bersih | putih-hijau | atas
+- F027-PivotIrrigation: bulatan pengairan | lengan berputar | gurun | satelit | mozek satelit | pasir-hijau | kanan
+- F028-SprinklerRainbow: percikan air | arka semburan, pelangi | rumput | makro backlight | bokeh | hijau emas-pelangi | kanan atas
+- F029-Windpump: kincir besi + tangki | bilah berputar, pam | savana | jauh | line art | krim-hitam-oren | kiri
+- F030-ScarecrowCorn: orang-orangan jerami | baju berkibar, gagak | ladang jagung | depan | stop-motion felt | jingga-biru | kiri
+- F031-CornKernels: biji jagung | meletup jadi popcorn | latar pepejal | depan | abstrak warna pepejal | kuning-merah | tepi
+- F032-SunflowerTurn: bunga matahari | menoleh serentak | ladang | depan | gouache blok | kuning-indigo | langit
+- F033-PumpkinCart: labu atas gerobak | daun luruh | laman | 3/4 | ukiran linocut | oren-hitam | kiri atas
+- F034-ChilliString: untaian cili | berayun | dinding batu | depan | tekstur batu realistik | merah-kapur | tengah
+- F035-PepperVine: tiang lada hitam | pepatung/tangkai memanjat, buah jatuh | kebun lada | plat botani | botani lama | sepia-hijau | kanan
+- F036-DurianBranch: durian | berayun, kelip-kelip | kebun malam | dekat bawah | rim light | hijau tua-emas | kanan
+- F037-BananaBlossom: jantung pisang | kelopak membuka | pokok pisang | depan | grafik tropika tegas | maroon-hijau-pink | kiri kanan
+- F038-PineappleRows: ladang nanas | corak menatal | ladang | atas tegak | corak geometri | hijau-oren | jalur
+- F039-CoffeeDrying: biji kopi | digaru jadi alur | para jemur | top-down | canvas zarah | coklat-kayu | alur kosong
+- F040-TeaHills: bukit teh | alun kain, kabus | tanah tinggi | jauh | minimal | hijau-kabus | langit
+- F041-PalmFruit: tandan sawit | keratan, minyak berpusar | makmal gelap | makro | cecair marbling | oren-merah | kiri
+- F042-RubberTap: getah | mengalir alur, menitis | batang pokok | makro | ilustrasi tekstur kulit kayu | kelabu-hijau-putih | kanan
+- F043-MushroomLogs: cendawan tiram | membesar | rumah cendawan | depan rendah | low-poly | kelabu biru-krim | atas
+- F044-GrapeTrellis: anggur | wain berputar dalam tong | ladang anggur | depan | lukisan minyak | ungu-ochre | kanan
+- F045-AppleCrate: epal | terapung berpusing, buih | tab basuh | top-down | sel-shaded | merah-biru | tengah air
+- F046-MarketStall: gerai sayur | awning berkibar | pasar | depan | pixel art | warna-warni | awning/langit
+- F047-VeggieKnolling: sayur knolling | bergoyang/putar bergilir | meja | top-down | flat bayang keras | pic-hijau | petak tengah
+- F048-HayBales: gulungan jerami | bayang awan melintas | bukit | jauh | pastel krayon | kuning-biru | langit
+- F049-SmartCollar: kolar sensor | gelombang isyarat, UI | ruang digital | 3/4 dekat | glassmorphism UI | gelap-hijau | kanan
+- F050-BiogasLoop: kitar baja-tenaga-rumput | pusing kitar | diorama bulat | isometrik/planet | diorama planet kecil | hijau-biru | bucu
