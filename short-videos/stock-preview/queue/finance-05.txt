@@ -3,3 +3,8 @@ W202-VaultWheel
 W203-BankDominoes
 W204-AtmRain
 W205-ColumnDrums
+W206-DepositDrawers
+W207-DrawbridgeBank
+W208-SinkingBank
+W209-PiggyQueue
+W210-VaultCutaway
