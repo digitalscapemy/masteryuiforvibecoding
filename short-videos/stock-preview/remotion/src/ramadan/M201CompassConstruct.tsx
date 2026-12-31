@@ -38,7 +38,7 @@ export const norm = (a: P3): P3 => { const l = Math.hypot(...a) || 1; return [a[
 export const Cv: React.FC<{draw: (g: Ctx, t: number) => void; style?: React.CSSProperties; res?: number}> = ({draw, style, res = 2}) => {
   const t = useT(), ref = useRef<HTMLCanvasElement>(null);
   useLayoutEffect(() => {
-    const g = ref.current!.getContext('2d')!;
+    const g = ref.current!.getContext('2d', {willReadFrequently: true})!;
     g.setTransform(res, 0, 0, res, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.shadowColor = 'transparent';
     g.clearRect(0, 0, W, H); draw(g, t);
   });
@@ -48,7 +48,7 @@ export const Cv: React.FC<{draw: (g: Ctx, t: number) => void; style?: React.CSSP
 export const Px: React.FC<{f: (x: number, y: number, t: number, out: Float32Array) => void; res?: number; style?: React.CSSProperties}> = ({f, res = 1, style}) => {
   const t = useT(), ref = useRef<HTMLCanvasElement>(null);
   useLayoutEffect(() => {
-    const g = ref.current!.getContext('2d')!, w = Math.round(W * res), h = Math.round(H * res), im = g.createImageData(w, h), o = new Float32Array(3), d = im.data;
+    const g = ref.current!.getContext('2d', {willReadFrequently: true})!, w = Math.round(W * res), h = Math.round(H * res), im = g.createImageData(w, h), o = new Float32Array(3), d = im.data;
     for (let j = 0, k = 0; j < h; j++) for (let i = 0; i < w; i++, k += 4) { f((i + 0.5) / res, (j + 0.5) / res, t, o); d[k] = o[0]; d[k + 1] = o[1]; d[k + 2] = o[2]; d[k + 3] = 255; }
     g.putImageData(im, 0, 0);
   });
