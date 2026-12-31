@@ -19,3 +19,10 @@ D468-PlasterPattern
 D469-SlingFold
 D470-IcePack
 D471-FoilBlanket
+D472-TsunamiSiren
+D473-StormShelter
+D474-VolcanoRoute
+D475-SandbagWall
+D476-SnowBeacon
+D477-SearchDog
+D478-SolarStill
