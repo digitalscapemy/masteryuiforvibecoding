@@ -11,3 +11,11 @@ D460-RopeCarabiner
 D462-SeaFlare
 D463-SignalMirror
 D464-WhistlePop
+D461-SurvivalKnolling
+D465-CrankRadio
+D466-BlackoutTorch
+D467-GauzeRibbon
+D468-PlasterPattern
+D469-SlingFold
+D470-IcePack
+D471-FoilBlanket

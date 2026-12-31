@@ -17,7 +17,7 @@ export const D452FloodVillage: React.FC = () => {
   return (
     <AbsoluteFill style={{background: C}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
       <defs><clipPath id="f"><rect x={40} y={40} width={W - 80} height={H - 80} /></clipPath></defs>
-      <g clipPath="url(#f)"><rect width={W} height={H} fill={M} /><rect width={W} height={280} fill={K} /><path d={CLD} fill={C} transform={`translate(${wave(t, 1) * 16} 0)`} /><path d="M0 268C160 300 300 250 480 280S820 300 1000 270S1400 304 1600 272S1840 290 1920 268V0H0Z" fill={K} />
+      <g clipPath="url(#f)"><rect width={W} height={H} fill={M} /><rect width={W} height={280} fill={K} /><path d="M0 268C160 300 300 250 480 280S820 300 1000 270S1400 304 1600 272S1840 290 1920 268V0H0Z" fill={K} /><path d={CLD} fill={C} opacity={0.55} transform={`translate(${wave(t, 1) * 16} 0)`} />
         <path d="M0 560L200 440L360 530L560 400L820 560L1040 450L1240 540L1480 420L1700 540L1920 470V760H0Z" fill={K} stroke={C} strokeWidth={5} opacity={0.9} /><path d={Array.from({length: 90}, (_, i) => { const r = mulberry32(i + 60); return gou(r() * W, 540 + r() * 130, 0.5 * (r() > 0.5 ? 1 : -1), 50 + r() * 40, 3); }).join('')} fill={C} opacity={0.6} />
         <Tree x={250} y={600} s={1.05} t={t} p={0} /><Tree x={1690} y={580} s={1.15} t={t} p={0.4} /><Tree x={1000} y={600} s={0.7} t={t} p={0.7} />
         <House x={560} y={560} s={0.95} c={O} /><House x={1330} y={530} s={1.15} c={K} f /><House x={1830} y={640} s={0.8} c={O} f />
