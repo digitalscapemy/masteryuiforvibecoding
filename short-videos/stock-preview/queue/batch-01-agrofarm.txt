@@ -34,3 +34,8 @@ F033-PumpkinCart
 F034-ChilliString
 F035-PepperVine
 F036-DurianBranch
+F037-BananaBlossom
+F038-PineappleRows
+F039-CoffeeDrying
+F040-TeaHills
+F041-PalmFruit
