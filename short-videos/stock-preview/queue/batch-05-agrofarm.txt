@@ -7,7 +7,6 @@ F206-WheatDeco
 F207-SorghumLino
 F208-SoyXray
 F209-PeanutPegs
-F210-SiloBlueprint
 F211-WinnowBasket
 F212-TreadlePounder
 F213-LentilRibbon
@@ -46,5 +45,6 @@ F245-PixelElevator
 F246-WingedKaleido
 F247-StrawRope
 F248-FieldQuilt
-F249-GrainChladni
 F250-RyeFrost
+F210-SesameBurst
+F249-AmaranthTassel

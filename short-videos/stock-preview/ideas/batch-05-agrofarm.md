@@ -10,7 +10,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F207-SorghumLino: tangkai sorgum merah | tangkai bergoyang bersilang, burung melintas | savana | depan rendah | cetakan lino | merah bata, hitam, kuning | atas
 - F208-SoyXray: lenggai soya telus | biji di dalam menyala berurutan, garis imbas bergerak | kotak cahaya makmal | depan | X-ray | biru hitam, putih kebiruan | kanan
 - F209-PeanutPegs: pokok kacang tanah | tangkai buah turun menembusi tanah, kacang membesar | bedengan | keratan rentas | keratan ilustrasi | coklat, hijau, kuning | langit atas
-- F210-SiloBlueprint: menara silo dan lif timba | timba naik dalam menara, bijirin turun paip | pelan loji | elevasi | blueprint | biru, putih | kiri
+- F210-SesameBurst: kapsul bijan | kapsul membelah, biji melompat keluar dan jatuh | kertas dinding studio | depan | quilling kertas gulung | toska, krim, hijau, merah jambu | kiri
 - F211-WinnowBasket: nyiru menampi | padi melambung dan jatuh, sekam ditiup pergi | laman kampung | sisi | papercut berlapis | jingga, krim, coklat | atas kanan
 - F212-TreadlePounder: lesung kaki | tuas kayu mengangkat alu dan menumbuk | wakaf beratap | sisi | siluet wayang | kuning lampu, hitam | kanan atas
 - F213-LentilRibbon: ribuan dal berwarna | arus reben beralun dan berpilin | ruang abstrak | depan | zarah canvas | jingga, hijau, merah, hitam | atas dan bawah
@@ -49,5 +49,5 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F246-WingedKaleido: kacang botol | keratan bintang berputar jadi corak | kaleidoskop | simetri | kaleidoskop | hijau, putih, ungu | pusat
 - F247-StrawRope: tali jerami | pintalan berputar sepanjang tali | ruang gelap | makro mendatar | makro gentian | emas, nila | atas dan bawah
 - F248-FieldQuilt: ladang bijirin sebagai kuilt | jahitan berlari, traktor kecil jahitan | katil kain | atas serong | bordir dan aplik | pastel tanah | petak langit
-- F249-GrainChladni: butir beras pada plat getaran | corak gelombang bertukar bentuk | makmal bunyi | serong atas | simulasi canvas | hitam, putih, tembaga | kiri
+- F249-AmaranthTassel: jambak bijirin amaranth | jambak panjang berayun seperti langsir, manik berkilau | bingkai gantung | depan dari bawah sedikit | manik jahitan canvas | merah delima, hijau pudina, emas | kanan
 - F250-RyeFrost: tangkai rai berembun beku | kristal ais tumbuh dan cair, salji turun | ladang musim sejuk | makro | kristal lut sinar | biru ais, perak, jingga lemah | kanan
