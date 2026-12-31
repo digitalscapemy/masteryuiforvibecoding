@@ -23,3 +23,8 @@ M372-TailorMachine
 M373-CapShop
 M374-PestleMortar
 M375-WoodStove
+M376-FloatingMarket
+M377-TukTuk
+M378-TinyPlanet
+M379-PuddleReflection
+M380-DrinkDispensers
