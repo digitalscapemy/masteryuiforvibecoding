@@ -11,3 +11,15 @@ D260-CapsuleGumball
 D261-FizzTablet
 D262-EyeDropBottle
 D263-ReishiShelf
+D264-ApothecaryJars
+D265-PillGlobe
+D266-TimeRelease
+D267-RotaryPress
+D268-BottleCap
+D269-LabelPrinter
+D270-CountingTray
+D271-GinsengRoot
+D272-DecoctionPot
+D273-PatchRelease
+D274-LozengeTwist
+D275-PillPlanets
