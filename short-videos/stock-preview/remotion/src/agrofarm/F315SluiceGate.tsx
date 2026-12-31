@@ -40,21 +40,21 @@ export const F315SluiceGate: React.FC = () => {
       {/* semburan bawah pintu */}
       {Array.from({length: 34}, (_, i) => { const u = (t * 8 + (i * 0.618) % 1) % 1, x = 46 + u * (90 + 160 * open), y = -58 + ((i * 37) % 116), z = zB + 6 + Math.sin(Math.PI * u) * 34 * open, q = iso(x, y, z), s = (7 + (i % 4) * 5) * open * Math.sin(Math.PI * Math.min(1, u * 1.1)); return <path key={i} transform={`translate(${q[0]} ${q[1]}) rotate(${i * 40})`} d={`M${-s} ${s * 0.7}L0 ${-s}L${s} ${s * 0.7}Z`} fill={i % 3 ? '#fff' : '#c9eef5'} />; })}
       {[0, 1, 2, 3].map((i) => { const u = (t * 5 + i / 4) % 1, x = 120 + u * 260; return <path key={i} d={P([x, -56, zB + 5], [x + 26, 0, zB + 5], [x, 56, zB + 5], [x + 12, 0, zB + 5])} fill="#fff" opacity={open * Math.sin(Math.PI * u) * 0.75} />; })}
+      {/* batu tepi */}
+      {Array.from({length: 22}, (_, i) => { const x = -850 + i * 90; if (Math.abs(x - 45) < 90) return null; const q = iso(x, -78, 0), k = 0.7 + ((i * 7) % 5) * 0.12; return <g key={i} transform={`translate(${q[0]} ${q[1]}) scale(${k})`}><path d="M-22 6L-8 -16L12 -12L0 2Z" fill="#f0e6d2" /><path d="M12 -12L24 6L4 12L0 2Z" fill="#a99c86" /><path d="M-22 6L0 2L4 12Z" fill="#cbbfa8" /></g>; })}
+      {/* pintu air */}
+      <path d={P([20, -120, -100], [20, -120, 60], [70, -120, 60], [70, -120, -100])} fill="#c9bfae" />
+      <path d={P([20, -120, 190], [70, -120, 190], [70, -72, 190], [20, -72, 190])} fill="#f7f0e0" /><path d={P([20, -72, 190], [70, -72, 190], [70, -72, -40], [20, -72, -40])} fill="#d8ccb6" /><path d={P([70, -120, 190], [70, -72, 190], [70, -72, -100], [70, -120, -100])} fill="#a99c86" />
+      <path d={P([38, -72, gz + 130], [38, 72, gz + 130], [38, 72, Math.max(zB, gz)], [38, -72, Math.max(zB, gz)])} fill="#d9523a" /><path d={P([52, -72, gz + 130], [52, 72, gz + 130], [52, 72, Math.max(zB, gz)], [52, -72, Math.max(zB, gz)])} fill="#ec6b4c" />{[-36, 0, 36].map((y) => <path key={y} d={P([53, y - 5, gz + 124], [53, y + 5, gz + 124], [53, y + 5, Math.max(zB, gz + 4)], [53, y - 5, Math.max(zB, gz + 4)])} fill="#b53f2b" />)}
       {/* tebing depan */}
       {L2.concat(L3).map((q, i) => <path key={i} d={q.d} fill={q.c} stroke={q.c} strokeWidth={1} />)}
       {/* tanaman */}
       {Array.from({length: 7}, (_, j) => Array.from({length: 11}, (_, i) => <Crop key={`${i}-${j}`} x={-740 + i * 96} y={170 + j * 98} t={t} g={fill} />))}
       {[[640, 260, 1.2], [860, 200, 1], [760, 520, 1.3], [560, 640, 1], [950, 420, 1.1]].map(([x, y, s], i) => <Tree key={i} x={x} y={y} s={s} t={t} ph={i * 0.23} />)}
-      {/* pintu air */}
-      <path d={P([20, -120, -100], [20, -120, 60], [70, -120, 60], [70, -120, -100])} fill="#c9bfae" />
-      <path d={P([20, -120, 190], [70, -120, 190], [70, -72, 190], [20, -72, 190])} fill="#f7f0e0" /><path d={P([20, -72, 190], [70, -72, 190], [70, -72, -40], [20, -72, -40])} fill="#d8ccb6" /><path d={P([70, -120, 190], [70, -72, 190], [70, -72, -100], [70, -120, -100])} fill="#a99c86" />
-      <path d={P([38, -72, gz + 130], [38, 72, gz + 130], [38, 72, Math.max(zB, gz)], [38, -72, Math.max(zB, gz)])} fill="#d9523a" /><path d={P([52, -72, gz + 130], [52, 72, gz + 130], [52, 72, Math.max(zB, gz)], [52, -72, Math.max(zB, gz)])} fill="#ec6b4c" />{[-36, 0, 36].map((y) => <path key={y} d={P([53, y - 5, gz + 124], [53, y + 5, gz + 124], [53, y + 5, Math.max(zB, gz + 4)], [53, y - 5, Math.max(zB, gz + 4)])} fill="#b53f2b" />)}
       <path d={P([20, 72, 190], [70, 72, 190], [70, 120, 190], [20, 120, 190])} fill="#f7f0e0" /><path d={P([20, 120, 190], [70, 120, 190], [70, 120, 0], [20, 120, 0])} fill="#d8ccb6" /><path d={P([70, 72, 190], [70, 120, 190], [70, 120, 0], [70, 72, -20])} fill="#a99c86" />
       <path d={P([14, -130, 222], [76, -130, 222], [76, 130, 222], [14, 130, 222])} fill="#fff8e8" /><path d={P([76, -130, 222], [76, 130, 222], [76, 130, 190], [76, -130, 190])} fill="#b9ac95" /><path d={P([14, 130, 222], [76, 130, 222], [76, 130, 190], [14, 130, 190])} fill="#ddd1bb" />
       {/* skru + roda tangan */}
       {(() => { const a = iso(45, 0, 222), b = iso(45, 0, 330 + open * 60), c0 = iso(45, 0, 262); const spin = (0.5 - 0.5 * Math.cos(TAU * t)) * 3 * TAU; return <g><path d={`M${a}L${b}`} stroke="#5b6670" strokeWidth={15} /><path d={`M${a}L${b}`} stroke="#aab4ba" strokeWidth={6} strokeDasharray="6 7" /><g transform={`translate(${c0[0]} ${c0[1]}) scale(1 0.55)`}><circle r={74} fill="none" stroke="#a5371f" strokeWidth={17} cy={12} /><g transform={`rotate(${(spin * 180) / Math.PI})`}>{[0, 60, 120].map((d) => <path key={d} transform={`rotate(${d})`} d="M-72 0H72" stroke="#ec6b4c" strokeWidth={14} />)}</g><circle r={74} fill="none" stroke="#f07f5f" strokeWidth={15} /><circle r={20} fill="#5b6670" /></g></g>; })()}
-      {/* batu tepi */}
-      {Array.from({length: 22}, (_, i) => { const x = -850 + i * 90; if (Math.abs(x - 45) < 90) return null; const q = iso(x, -78, 0), k = 0.7 + ((i * 7) % 5) * 0.12; return <g key={i} transform={`translate(${q[0]} ${q[1]}) scale(${k})`}><path d="M-22 6L-8 -16L12 -12L0 2Z" fill="#f0e6d2" /><path d="M12 -12L24 6L4 12L0 2Z" fill="#a99c86" /><path d="M-22 6L0 2L4 12Z" fill="#cbbfa8" /></g>; })}
       </g>
     </svg>
   );

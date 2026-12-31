@@ -8,7 +8,7 @@ const PEB = Array.from({length: 190}, () => { const y = GY + 24 + Math.pow(r(), 
 const ROOT = (() => { const out: {d: string; w: number}[] = []; const go = (x: number, y: number, a: number, l: number, w: number, dep: number) => { let d = `M${x.toFixed(1)} ${y.toFixed(1)}`; const n = 5; for (let i = 0; i < n; i++) { a += (r() - 0.5) * 0.5; const nx = x + Math.cos(a) * l / n, ny = y + Math.sin(a) * l / n; d += `Q${(x + Math.cos(a) * l / n / 2 + (r() - 0.5) * 9).toFixed(1)} ${(y + Math.sin(a) * l / n / 2).toFixed(1)} ${nx.toFixed(1)} ${ny.toFixed(1)}`; x = nx; y = ny; if (dep > 0 && i > 0) go(x, y, a + (r() > 0.5 ? 0.8 : -0.8), l * 0.55, w * 0.55, dep - 1); } out.push({d, w}); }; [-0.95, -0.5, 0, 0.45, 0.9].forEach((o, i) => go(EX - 14 + i * 7, GY + 6, Math.PI / 2 - o, i === 2 ? 330 : 240, i === 2 ? 13 : 9, 2)); return out; })();
 export const F314DripEmitter: React.FC = () => {
   const t = useT();
-  const K = 4, u = (t * K) % 1; // 4 titisan setiap loop
+  const K = 4, u = (t * K + 0.5) % 1; // 4 titisan setiap loop
   const hang = Math.min(1, u / 0.62), fall = Math.max(0, (u - 0.62) / 0.16), y0 = 360, y = y0 + 22 + Math.min(1, fall) ** 2 * (GY - y0 - 26);
   const hit = u > 0.78 ? (u - 0.78) / 0.22 : -1, since = ((u - 0.78 + 1) % 1);
   const dx = EX - 190;
@@ -34,8 +34,7 @@ export const F314DripEmitter: React.FC = () => {
       {PEB.map((p, i) => <g key={i} transform={`translate(${p.x} ${p.y}) rotate(${p.a})`}><ellipse rx={p.s} ry={p.s * p.e} fill={['#b98a60', '#6e462c', '#c9a27a', '#4c2e1b'][p.c]} opacity={0.75} /><ellipse cx={-p.s * 0.2} cy={-p.s * 0.2} rx={p.s * 0.5} ry={p.s * 0.24} fill="#fff" opacity={0.12} /></g>)}
       {/* zon lembap */}
       {[400, 320, 235, 150].map((k, i) => <path key={k} d={wet(k * puls, i)} fill="url(#wt)" opacity={0.6} />)}
-      {[0, 1, 2].map((i) => { const v = (since * 1 + i) / 3; const q = ((t * K + 0.22 + i) % 3) / 3; void v; return null; })}
-      {Array.from({length: 4}, (_, i) => { const q = (((t * K - 0.78) + i) % 4 + 4) % 4 / 4; return <path key={i} d={wet(60 + q * 340, i * 0 + 1)} fill="none" stroke="#8fdcf2" strokeWidth={7 * (1 - q) + 1} opacity={(1 - q) * 0.6 * Math.min(1, q * 10)} />; })}
+      {Array.from({length: 4}, (_, i) => { const q = (((t * K - 0.28) + i) % 4 + 4) % 4 / 4; return <path key={i} d={wet(60 + q * 340, i * 0 + 1)} fill="none" stroke="#8fdcf2" strokeWidth={7 * (1 - q) + 1} opacity={(1 - q) * 0.6 * Math.min(1, q * 10)} />; })}
       {Array.from({length: 26}, (_, i) => { const a = 0.25 + ((i * 0.618) % 1) * 2.65, q = (t * 2 + i * 0.271) % 1, R = 40 + q * (250 + (i % 4) * 30); return <circle key={i} cx={dx + 90 + Math.cos(a) * R} cy={GY + 14 + Math.sin(a) * R} r={(3 + (i % 3) * 2) * Math.sin(Math.PI * q)} fill="#bdeefb" opacity={0.85} />; })}
       {ROOT.map((q, i) => <path key={i} d={q.d} stroke="url(#rt)" strokeWidth={q.w} fill="none" strokeLinecap="round" />)}
       {ROOT.filter((_, i) => i % 7 === 0).map((q, i) => <path key={i} d={q.d} stroke="#7fe0f7" strokeWidth={q.w * 0.5} fill="none" strokeLinecap="round" pathLength={100} strokeDasharray="8 92" strokeDashoffset={((t * 2 + i * 0.21) % 1) * 100 - 100} opacity={0.95} />)}

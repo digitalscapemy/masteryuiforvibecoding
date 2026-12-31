@@ -20,7 +20,7 @@ export const F312HandPump: React.FC = () => {
         <clipPath id="bk"><path d="M716 830H980L944 1000H752Z" /></clipPath>
       </defs>
       <rect width={W} height={H} fill="#f3c34c" />
-      <g transform="translate(1100 560)">{Array.from({length: 24}, (_, i) => <path key={i} transform={`rotate(${i * 15 + t * 15})`} d="M0 0L-90 -1500H90Z" fill="#f8d576" opacity={i % 2 ? 0.75 : 0} />)}</g>
+      <g transform="translate(1100 560)">{Array.from({length: 24}, (_, i) => <path key={i} transform={`rotate(${i * 15 + t * 30})`} d="M0 0L-90 -1500H90Z" fill="#f8d576" opacity={i % 2 ? 0.75 : 0} />)}</g>
       <circle cx={1100} cy={520} r={430} fill="#fae6ae" />
       <rect width={W} height={H} fill="url(#dt)" mask="url(#m1)" />
       {/* tanah + pagar */}
@@ -38,7 +38,7 @@ export const F312HandPump: React.FC = () => {
       {/* muncung */}
       <path d="M1146 408C1090 408 1050 420 1012 438L992 430V506L1014 500C1060 482 1100 478 1146 480Z" fill={R1} /><path d="M1146 456C1096 456 1056 464 1012 482L992 506L1014 500C1060 482 1100 478 1146 480Z" fill={R2} /><path d="M1130 420C1086 422 1052 432 1020 446" stroke={R3} strokeWidth={10} fill="none" strokeLinecap="round" /><rect x={984} y={422} width={22} height={92} rx={9} fill={R2} />
       {/* rod + tuil */}
-      <path d={`M${PX + 16} 336V${PY + 40 + rod}`} stroke={CR} strokeWidth={18} /><path d={`M${PX + 16} 336V${PY + 40 + rod}`} stroke="#b9a878" strokeWidth={5} transform="translate(5 0)" />
+      <path d={`M${PX + 16} 336V${PY - 10 + rod}`} stroke={CR} strokeWidth={18} /><path d={`M${PX + 16} 336V${PY - 10 + rod}`} stroke="#b9a878" strokeWidth={5} transform="translate(5 0)" />
       <path d="M1282 340L1310 220L1346 220L1310 350Z" fill={R2} />
       <g transform={`rotate(${lev} 1326 236)`}><path d="M1190 222C1240 214 1300 216 1340 220C1460 230 1560 262 1690 340L1676 372C1560 300 1450 268 1330 258C1290 256 1240 256 1194 262Z" fill={R1} /><path d="M1200 230C1300 222 1380 228 1450 244C1540 266 1610 300 1680 344" stroke={R3} strokeWidth={9} fill="none" strokeLinecap="round" /><path d="M1640 322L1690 340L1746 376C1764 390 1748 416 1728 406L1676 372L1628 344Z" fill={DK} /></g>
       <circle cx={1326} cy={236} r={24} fill={CR} /><circle cx={1326} cy={236} r={10} fill={R2} /><circle cx={PX + 16} cy={PY - 10 + rod} r={15} fill={CR} />
