@@ -24,7 +24,7 @@ export const W321ResumePile: React.FC = () => {
       {Tex.map((q, i) => <path key={i} d={`M${q.x} ${q.y}q${q.l / 2} 4 ${q.l} 0`} transform={`rotate(${q.a} ${q.x} ${q.y})`} stroke="#fff" strokeWidth={1.6} opacity={0.16} fill="none" />)}
       {BASE.map((b, i) => <g key={i} transform={`translate(${b.x} ${b.y}) rotate(${b.a}) scale(1.1 .42)`}><Sheet {...b} /></g>)}
       {S.map((p, i) => {
-        const q = (t - p.s) / 0.17; if (q <= 0) return null; const e = Math.min(1, q), g = ss((t - 0.8 - (1 - i / N) * 0.05 - p.dl) / 0.14), land = ss((e - 0.72) / 0.28);
+        const z = (t + 0.6) % 1, q = (z - p.s) / 0.17; if (q <= 0) return null; const e = Math.min(1, q), g = ss((z - 0.8 - (1 - i / N) * 0.05 - p.dl) / 0.14), land = ss((e - 0.72) / 0.28);
         const x = p.tx + (1 - e) * 130 * Math.sin(e * 7 + p.sw * 6) + g * (1700 + p.dl * 9000), y = -240 + (p.ty + 240) * e - g * (420 + p.sw * 500) - Math.sin(g * Math.PI) * 90;
         return <g key={i} transform={`translate(${x} ${y}) rotate(${p.a + (1 - e) * p.sp + g * p.sp * 2.4}) scale(1.1 ${(1 - land * (1 - g)) * 0.68 + 0.42})`}><Sheet c={p.c} k={p.k} v={p.v} /></g>;
       })}
