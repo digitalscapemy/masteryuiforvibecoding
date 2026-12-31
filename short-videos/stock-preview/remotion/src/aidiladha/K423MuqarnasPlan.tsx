@@ -14,7 +14,7 @@ const tier = (k: number) => {
 const T = times(6, tier);
 const Dr: React.FC<{d: string; u: number; c?: string; w?: number}> = ({d, u, c = '#e8f3ff', w = 3}) => (u <= 0.001 ? null : <g fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round">{d.split('M').filter(Boolean).map((s, i) => <path key={i} d={'M' + s} pathLength={1} strokeDasharray="1 1" strokeDashoffset={(1 - u).toFixed(4)} />)}</g>);
 export const K423MuqarnasPlan: React.FC = () => {
-  const t = useT();
+  const t = (useT() + 0.42) % 1;
   return (
     <Svg bg="#12407c">
       <defs><Rg id="bg" cx={0.65} cy={0.5} r={0.8} s={[[0, '#1d5ba6'], [0.6, '#134684'], [1, '#0b2c58']]} /><Rg id="gl" s={[[0, '#bfe0ff', 0.5], [1, '#bfe0ff', 0]]} />
@@ -35,7 +35,7 @@ export const K423MuqarnasPlan: React.FC = () => {
       <circle cx={CX} cy={CY} r={150} fill="url(#gl)" opacity={0.5 + 0.35 * wave(t, 1, -0.2)} /><circle cx={CX} cy={CY} r={78} fill="none" stroke="#e8f3ff" strokeWidth={4} />
       <g transform={`rotate(${f1((t * 360) / 8)} ${CX} ${CY})`}><path d={poly(times(16, (i) => pol(i % 2 ? 36 : 66, (i / 16) * TAU, CX, CY)))} fill="none" stroke="#e8f3ff" strokeWidth={3.4} /></g>
       {/* keratan sisi kecil kiri bawah: profil tingkat */}
-      <g transform="translate(120 950)" fill="none" stroke="#e8f3ff" strokeWidth={3} strokeLinejoin="round"><path d="M0 0H470" /><path d={'M0 0V-24' + times(6, (k) => `Q${18 + k * 34} ${-26 - k * 26} ${34 + k * 34} ${-50 - k * 26}`).join('') + 'L235 -210L266 -180' + times(6, (k) => `Q${232 + 34 + k * 34 - 16 + 18} ${-178 + k * 26 + 2} ${266 + (k + 1) * 34} ${-180 + (k + 1) * 26}`).join('') + 'V0'} /><g stroke="#9ed0ff" strokeWidth={1.8}>{times(6, (k) => <path key={k} d={`M${34 + k * 34} ${-50 - k * 26}H${436 - k * 34}`} opacity={0.3 + 0.6 * Math.max(0, wave(t, 1, -k / 6))} />)}</g></g>
+      <g transform="translate(120 950)" fill="none" stroke="#e8f3ff" strokeWidth={3} strokeLinejoin="round"><path d="M0 0H470" />{[1, -1].map((z) => <path key={z} transform={z < 0 ? 'translate(470 0) scale(-1 1)' : undefined} d={'M0 0V-24' + times(6, (k) => `Q${18 + k * 34} ${-26 - k * 26} ${34 + k * 34} ${-50 - k * 26}`).join('') + 'L235 -216'} />)}<g stroke="#9ed0ff" strokeWidth={1.8}>{times(6, (k) => <path key={k} d={`M${34 + k * 34} ${-50 - k * 26}H${436 - k * 34}`} opacity={0.3 + 0.6 * Math.max(0, wave(t, 1, -k / 6))} />)}</g></g>
       <Vig c="#04162f" o={0.45} />
     </Svg>
   );
