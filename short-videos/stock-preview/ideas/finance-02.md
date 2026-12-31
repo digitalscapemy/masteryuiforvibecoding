@@ -14,7 +14,7 @@
 - W062-MothWallet: dompet kosong dengan rama-rama kelabu | dompet mengangguk buka, rama-rama terbang | meja | hadapan | kartun garis | coklat, krim | atas kanan
 - W063-CoinStairs: syiling melantun turun tangga | lantunan berturut | tangga marmar | isometrik | isometrik | putih, emas, bayang ungu | kiri bawah
 - W064-FurnaceBelt: syiling atas sawat masuk relau | jatuh, api menyala, asap | kilang peleburan | keratan rentas | keratan rentas | merah bara, kelabu | atas kiri
-- W065-FrozenCoin: syiling dalam bongkah ais | ais cair, titisan, retak bersinar | dataran beku | dekat | ais kristal | biru ais, emas | kiri
+- W065-RoadRoller: jentera penggelek jalan melenyek timbunan syiling | turapan bergerak, timbunan jadi lempeng nipis | jalan bandar | sisi | ligne claire | jingga, kelabu biru, hijau pudar | kiri atas
 - W066-NoteFunnel: wang kertas dalam corong berputar | orbit 3D | dataran gelap ribut | jauh rendah | canvas 3D | hijau, kelabu | kiri kanan
 - W067-PusherArcade: mesin tolak syiling arked | rak bergerak, syiling jatuh tepi | arked | atas hadapan | arked berkilau | ungu, merah jambu, emas | atas
 - W068-AntlionPit: corong pasir menelan syiling | pasir gelongsor, syiling tenggelam | gurun | serong atas | ilustrasi berbintik | pasir, jingga, ungu | atas

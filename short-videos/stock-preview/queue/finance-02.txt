@@ -12,7 +12,7 @@ W061-CoinFlowerWilt
 W062-MothWallet
 W063-CoinStairs
 W064-FurnaceBelt
-W065-FrozenCoin
+W065-RoadRoller
 W066-NoteFunnel
 W067-PusherArcade
 W068-AntlionPit
