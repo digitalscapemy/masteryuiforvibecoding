@@ -33,3 +33,8 @@ F282-ToolPattern
 F283-StiltGranary
 F284-GlasshouseVents
 F285-RootCellar
+F286-Snowblower
+F287-Telehandler
+F288-CropDuster
+F289-PotatoDigger
+F290-PowerTiller
