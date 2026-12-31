@@ -1,0 +1,52 @@
+# finance-08: metafora alam (W351–W400)
+Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- W351-StormGalleon: kapal layar atas ombak berbentuk graf jatuh | ombak bergulung, kapal menjunam dan naik | laut ribut | sisi | ukiyo-e | indigo + krim | atas kiri
+- W352-IcebergBelow: aisberg dengan timbunan syiling dalam bahagian bawah | terapung, gelembung naik, sinar air | laut kutub | keratan paras air | keratan rentas | biru + putih + emas | kanan
+- W353-TsunamiSkyline: tsunami menjulang atas bandar kewangan | ombak berlapis menggulung | pantai bandar | depan | papercut berlapis | teal + merah senja | atas
+- W354-CrackedEarth: tanah kering merekah dengan syiling separuh tertanam | rekahan melebar, habuk, bahang | dasar tasik | rendah dekat | realistik bertekstur | tanah + kuning | atas
+- W355-LeaningTowers: menara pejabat condong tenggelam dalam tanah lembik | menara condong dan mendap bergilir, tanah beriak | blok bandar | isometrik | isometrik | pic + merah + kelabu | atas
+- W356-SunkenShip: kapal dagang karam dengan peti syiling | ikan, sinar, rumpai, gelembung | dasar laut | sisi | lukisan bawah air gradient | teal gelap + emas | kanan atas
+- W357-LastLeaf: satu daun emas terakhir pada dahan gondol | daun bergetar kuat ditiup angin, daun lain terbang, kabus lalu | lereng berkabus | dekat | dakwat basuh | biru dingin + emas | kiri
+- W358-CliffCar: kereta terhuyung di tepi tebing | jongkang-jongket, batu jatuh | tebing | sisi | low-poly | jingga + ungu | kanan
+- W359-SwampSink: beg bimbit tenggelam dalam paya | tenggelam timbul, gelembung, kelip-kelip | paya | depan | gouache gelap | hijau lumut + kuning | atas
+- W360-FrozenArrow: anak panah pertumbuhan terperangkap dalam bongkah ais | cahaya membias, salji, titisan cair | studio sejuk | dekat | render kaca ais | biru ais + merah | kiri
+- W361-OfficeTwister: puting beliung mengangkat meja, kerusi dan kertas | objek berputar naik mengikut corong | dataran | jauh | zarah canvas | hijau kelabu + arang | kiri
+- W362-LightningCrash: kilat berbentuk garis pasaran jatuh | kilat menyambar tiga kali, awan menyala | bandar siluet | jauh | noir siluet | hitam + ungu elektrik | kanan
+- W363-CoinVolcano: gunung berapi memuntahkan syiling | syiling melambung, asap, lahar mengalir | pulau | depan | vektor berani | merah + navy + emas | kiri
+- W364-Avalanche: runtuhan salji menuju pekan kecil | awan salji meluru turun | gunung | jauh | cat pisau palet | biru + putih | kiri atas
+- W365-SandstormCity: ribut pasir menelan bandar | dinding debu bergulung, menara hilang timbul | gurun | jauh | berus kering berlapis | oker + coklat | atas
+- W366-GlacierCalving: glasier runtuh ke laut | bongkah jatuh, percikan, gelombang | teluk ais | depan | low-poly | sian + ungu | atas
+- W367-Maelstrom: bot layar kecil dalam pusaran laut | bot berpusing, garis arus berputar | laut | top-down | garis berus top-down | navy + putih + merah | kanan
+- W368-DarkForestEyes: hutan gelap dengan mata menyala dan jalan kecil | mata berkelip dan bergerak, kabus antara lapisan | hutan | depan | papercut berlapis | biru hitam + kuning | tengah
+- W369-TreeRings: gelang tunggul pokok, tahun kurus dan gemuk | gelang tumbuh keluar satu demi satu | hutan | top-down makro | cat air | jingga + hijau pudar | kiri
+- W370-SnowedTram: trem tersangkut dalam timbunan salji | salji lebat, lampu berkelip, wap | jalan kewangan | tiga suku | cat minyak malam | biru malam + ambar | kanan
+- W371-IcicleBars: tirus ais seperti carta bar menurun | menitis, memanjang, cair | tepi bumbung | depan | minimal gradient | biru pucat + merah | bawah
+- W372-RavenBranch: gagak berkumpul atas dahan gondol | gagak hinggap, mengibas, terbang | senja merah | dekat | siluet berlapis | hitam + merah jingga | kiri
+- W373-EclipseDowntown: gerhana matahari atas pusat bandar | cakera bulan melintas, korona berdenyut | bandar | simetri depan | art deco | hitam + emas | bawah tengah
+- W374-HailVan: van penghantaran dilanda hujan batu | ketul ais melantun, van bergegar | jalan | depan sisi | claymation | merah jambu + kelabu biru | kiri
+- W375-LandslideMap: tanah runtuh atas peta kontur | garis kontur meluncur, jalan terputus | bukit | top-down | peta kontur | krim + coklat + merah | kanan
+- W376-RockfallTunnel: batu runtuh menutup terowong jalan | batu jatuh melantun, debu, lampu amaran | gunung | depan | komik garis tebal | kuning + kelabu | kiri
+- W377-FogBuoy: boya loceng dalam kabus tebal | teroleng, lampu berkelip, kabus lalu | laut | depan | minimal kabus | kelabu hijau + merah | kiri
+- W378-CrocRiver: buaya mengintai antara batu loncatan dengan beg bimbit | mata timbul tenggelam, riak | sungai | tiga suku atas | vektor rata grafik | teal + kuning | kiri
+- W379-LocustBars: kawanan belalang memakan carta bar daun | belalang bertenggek dan terbang, bar mengecil | ladang | depan | linocut | hijau + hitam + krim | atas
+- W380-DryRiver: sungai mengering dengan bot tersadai | air surut dan kembali | lembah | udara | batik/marbling | terracotta + biru | kanan
+- W381-ThornVines: pokok berduri melilit jongkong emas | sulur tumbuh melilit lalu berundur | latar kertas | depan | ilustrasi botani vintaj | krim + hijau + merah | kanan
+- W382-StormBarometer: barometer loyang menuju ribut | jarum jatuh, hujan di kaca | dinding kayu | dekat | skeuomorphic loyang | mahogani + emas | kanan
+- W383-SolarStorm: ribut suria menghentam medan magnet bumi | arus zarah melengkung, aurora berdenyut | angkasa | jauh | zarah canvas | hitam + jingga + hijau | kiri bawah
+- W384-ThinIce: retakan ais tasik di sekeliling timbunan syiling | retak merebak, ais bergerak | tasik beku | top-down | tekstur ais prosedural | biru putih + emas | kanan
+- W385-PolarBearFloe: beruang kutub atas serpihan ais kecil | terapung, ais mengecil, cermin air | laut kutub | sisi | origami bersegi | biru + pic | kiri
+- W386-HibernatingBear: beruang tidur dalam gua musim sejuk | bernafas, salji turun | gua hutan | keratan rentas | ilustrasi buku cerita | biru + coklat hangat | atas kiri
+- W387-WolfMoon: serigala atas bukit salji menghadap bulan retak | bulu ditiup, awan lalu, nafas | bukit | siluet dekat | scratchboard | hitam + putih + merah | kanan
+- W388-BullSkull: tengkorak lembu jantan di gurun | bahang, pasir ditiup, tumbuhan bergoyang | gurun | rendah | risograph | jingga + ungu | atas
+- W389-CoinMirage: fatamorgana oasis syiling | herotan bahang, oasis muncul hilang | bukit pasir | jauh | psikedelik jalur | merah jambu + kuning + teal | atas
+- W390-BottleNote: botol dengan nota kosong di laut bergelora | timbul tenggelam, percikan | laut | paras air | impasto berus | hijau laut + kelabu | atas
+- W391-BeachedContainers: kontena terdampar di pantai selepas ribut | ombak datang dan surut, buih | pantai | tiga suku | diorama pasir berbintik | pasir + turquoise | atas
+- W392-PalmGale: pokok palma dalam taufan | melentur kuat, daun dan hujan mendatar | pantai | sisi | siluet duotone | lime + navy | kanan
+- W393-DamCrack: empangan konkrit retak | jet air bocor membesar, retak menjalar | empangan | depan bawah | brutalis geometri | kelabu + biru | kiri
+- W394-FrostWindow: kristal fros merayap di tingkap | fros tumbuh dan cair, bandar kabur di luar | bilik gelap | dekat | fraktal canvas | biru malam + putih | tengah
+- W395-LavaCrust: kerak lahar hitam merekah atas lahar menyala | kepingan hanyut dan merenggang, cahaya mengalir | dekat tanah | makro top-down | medan Voronoi canvas | hitam + jingga | penuh (latar)
+- W396-MeteorCity: meteor menuju kota | meteor membara, cebisan, bintang | langit malam | jauh | poster sci-fi retro | ungu + jingga | kanan
+- W397-BlackSwan: angsa hitam di tasik tenang | berenang, riak, teratai | tasik | sisi | art nouveau | hijau jed + hitam + emas | kanan
+- W398-Tumbleweed: rumput bergolek di lebuh raya kosong | bergolek melantun, tiang lalu | gurun | sisi | komposisi Barat retro berjalur | karat + turquoise | atas
+- W399-RapidsRaft: rakit kayu berisi peti dalam jeram | teroleng antara batu, buih mengalir | sungai | tiga suku | stained glass | biru + hijau + merah | kiri atas
+- W400-DeskCloud: awan hujan kecil atas komputer riba | hujan turun atas meja, lopak beriak, kilat kecil | meja kerja | depan | plastik lembut 3D | lilac + emas | kiri

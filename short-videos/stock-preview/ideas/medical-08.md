@@ -1,0 +1,52 @@
+# medical-08
+
+- D351-BrassScope: mikroskop loyang antik | tombol berputar, tiub turun, cahaya cermin | meja kayu gelap | sisi | still life realistik | loyang, hijau botol | kiri
+- D352-HelixSpheres: heliks DNA bola 3D | berputar pada paksi condong | ruang biru | diagonal | bola 3D canvas | biru, koral | bawah kanan
+- D353-MriTable: mesin MRI | meja meluncur masuk keluar, cincin cahaya | bilik imbasan | 3/4 | render 3D pastel | putih, aqua | kiri
+- D354-FootFilm: filem X-ray tulang kaki | bar imbasan melintas, kotak lampu berkelip | bilik baca | depan | X-ray | hitam, biru pucat | kanan
+- D355-SonarFan: imbasan ultrabunyi kipas | speckle beralun, struktur berdenyut | skrin | depan | canvas speckle | kelabu, amber | kiri
+- D356-CtGantry: gantri CT | tiub sinar-X mengelilingi cincin | pelan | depan | blueprint | biru, putih | kanan
+- D357-RobotArms: robot bedah berbilang lengan | sendi bergerak terselaras | bilik bedah | depan | vektor teknologi gelap | teal gelap, putih | atas
+- D358-GrapeSuture: robot menjahit buah anggur | jarum melengkung menarik benang | dulang keluli | makro | makro realistik | ungu, hijau | kiri
+- D359-WaxRibbon: mikrotom | blok lilin turun melepasi pisau, hirisan tisu jadi reben terapung | tab air makmal | 3/4 oblik | vektor pejal | hijau zaitun, merah jambu, kuning | kanan atas
+- D360-WellPlate: pipet berbilang saluran dan plat telaga | pipet turun lajur demi lajur, warna muncul | meja | isometrik | isometrik | putih, pelangi lembut | atas
+- D361-DistilCoil: set penyulingan kaca | gegelung menitis, didih | makmal | depan | flat grafik | toska, merah | kanan
+- D362-TubeEqualizer: rak tabung uji | paras cecair beralun macam gelombang | rak | depan | cat air | pelangi pudar | atas
+- D363-GelBands: gel elektroforesis | jalur DNA meluncur turun | kotak UV | atas condong | neon | hitam, sian, hijau | kiri
+- D364-NanoPore: DNA melalui liang membran | bebenang ditarik, jejak isyarat | membran | keratan rentas | infografik | ungu, limau | atas
+- D365-ChromosomeX: kromosom X | gegelung berputar terurai | nukleus | close-up | stipple titik | biru nila, merah jambu | kiri
+- D366-Karyogram: susunan pasangan kromosom | pasangan bergoyang bergilir, jalur menyala | kertas cetak | atas | linocut | hitam, krim, merah | bawah kanan
+- D367-MitosisWash: sel membelah (mitosis) | gelendong menarik kromosom | plasma | mikroskop | cat air | ungu, hijau pudar | kanan
+- D368-CellCutaway: sel haiwan dibelah | organel berdenyut, vesikel bergerak | ruang lembut | 3/4 | claymation | oren, biru, ungu | kanan
+- D369-AtpMotor: motor enzim ATP | rotor berputar, proton mengalir | membran mitokondria | sisi | low-poly | jingga, biru | kiri
+- D370-RibbonFold: rantai protein melipat | reben berputar dan melipat | ruang | 3D | reben 3D | gradien hijau-ungu | kiri
+- D371-FlowSorter: sitometri aliran | sel berbaris melalui laser, dipisah kiri kanan | saluran kaca | depan | render kaca | biru, hijau, merah | kiri
+- D372-ElectronColumn: mikroskop elektron | lensa terpisah, pancaran menyempit | ruang gelap | tegak | exploded view | grafit, hijau elektrik | kanan
+- D373-TissueSlide: slaid histologi | medan pandangan meluncur atas tisu | mikroskop | bulat | mozek sel | merah jambu, ungu | kiri
+- D374-PcrCurves: kitar suhu dan lengkung PCR | lengkung S naik, blok suhu bertukar warna | skrin | carta | visual data | gelap, pelangi | atas kiri
+- D375-ReagentShelf: rak botol reagen | cahaya tingkap menyapu botol, bayang warna | makmal lama | depan | stained glass | amber, kobalt, hijau | tengah
+- D376-TubeRobot: lengan robot makmal | mengangkat tiub antara rak | bangku kerja | sisi | ilustrasi gradient lembut | putih, oren | atas
+- D377-ShakerFlasks: penggoncang kelalang | orbit bulat, cecair berpusar | platform | top-down | top-down minimal | merah jambu, kuning | kanan
+- D378-OrganChip: organ atas cip | cecair dua warna mengalir dalam saluran | cip polimer | makro 3/4 | makro lutsinar | merah, biru, kaca | kanan
+- D379-DropletFlow: penjana titisan mikrofluidik | aliran genting jadi titisan | persimpangan saluran | atas | line art | nila, kuning | atas bawah
+- D380-BioPrinter: pencetak bio 3D | muncung melukis perancah lapis demi lapis | ruang pencetak | depan | wireframe | hijau lembut, merah hati | kanan
+- D381-WatchPulse: jam pintar | cincin aktiviti dan nadi berjalan | batu studio | 3/4 | macro produk | hitam, limau | kiri
+- D382-SmartRing: cincin pintar | berputar, sensor berkelip hijau | sutera | makro | still life perhiasan | titanium, champagne | kiri
+- D383-GlucosePatch: sensor glukosa | filamen mengesan, gelombang ke telefon | kulit | keratan rentas | grafik pola lapisan | peach, biru | atas
+- D384-TelePhone: telefon klinik maya | buih sembang ikon muncul, stetoskop melilit | meja kertas | depan | papercut | hijau pudina, karang | kiri
+- D385-DishVillage: teleperubatan ke kampung gunung | isyarat parabola ke satelit | lembah | panorama | gouache | hijau, jingga senja | atas
+- D386-SliceStack: hirisan imbasan otak bertindan | hirisan terbuka dan menyala bergilir | ruang gelap | 3D condong | hologram | sian, ungu | kiri
+- D387-XrayTube: tiub sinar-X vakum | anod berputar, elektron melompat, sinar keluar | ruang gelap | sisi | X-ray | hijau kebiruan, tembaga | bawah
+- D388-CapsuleTunnel: kapsul kamera endoskopi | terowong usus bergerak ke arah kamera | dalam usus | satu titik | terowong 3D | merah jambu, perang | tengah
+- D389-VrTrainer: set kepala VR latihan bedah | organ wireframe berputar terapung | ruang simulasi | 3/4 | sci-fi airbrush | ungu, sian | kiri
+- D390-ChipDoctor: cip AI diagnosis | isyarat mengalir di jejak litar, teras berdenyut | papan litar | top-down | litar PCB | hijau tua, emas | kanan
+- D391-ConfocalSweep: mikroskop pendarfluor | laser mengimbas mendedahkan sel berwarna | hitam | medan pandang | pendarfluor canvas | hijau, merah, biru | kiri bawah
+- D392-LabKnoll: alat makmal disusun kemas | setiap alat berpusing/berisi bergilir | meja | top-down | knolling | kelabu muda, jingga | kanan
+- D393-ChalkBurner: penunu Bunsen dan kelalang | api, didih, coretan bergetar | papan hitam | depan | kapur | hitam, putih, pastel | kanan
+- D394-GlassCity: bandar daripada radas kaca | lampu tingkap, gelembung naik | cakerawala senja | panorama | poster retro | ungu, jingga | atas
+- D395-GenomeRing: genom bulat (circos) | cincin berputar, reben berhubung | abstrak data | depan | seni data generatif | hitam, spektrum | tepi
+- D396-BeadHelix: gelang manik DNA | manik bergerak sepanjang dua tali berpilin | kain linen | top-down | manik makro | tembaga, biru, krim | kiri
+- D397-HelixStair: tangga pilin DNA dari atas | berputar ke bawah tanpa henti | atrium muzium | top-down | seni bina | batu, emas | kanan
+- D398-PixelLab: makmal pixel | gelembung, LED, mesin berkelip | bilik | depan | pixel art | biru, hijau | atas
+- D399-SampleCarousel: penganalisis tiub automatik | karusel berputar, pengimbas menyala | mesin | 3/4 tinggi | diorama | putih, merah, ungu | kiri
+- D400-OrigamiCrane: helai DNA origami | unit kertas melipat dan memanjang | meja | sisi | origami | krim, biru, merah | atas

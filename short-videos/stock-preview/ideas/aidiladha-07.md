@@ -1,0 +1,53 @@
+# aidiladha-07 (K301–K350): hiasan, kad, belon, lampu, pintu, hadiah, baju, kuih, haiwan mainan
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- K301-BalloonLamb: anak biri-biri belon pilin | ruas belon mengembang bergilir | studio pastel | sisi | belon berkilat 3D-look | pic, putih, koral | kiri
+- K302-PopupSheepCard: kad pop-up bukit dan biri-biri | kad membuka dan menutup, lapisan naik | meja | depan atas | kertas pop-up | hijau sage, krim | atas
+- K303-WreathDoor: pintu rumah dengan kalungan zaitun dan bebola bulu | daun pintu terbuka, cahaya melimpah | anjung | depan | flat seni bina | turquoise, bata | kiri
+- K304-PompomGarland: untaian pompom bulu jadi muka biri-biri | berbuai berturutan | dinding bilik kanak-kanak | depan | felt/bulu (bergantung) | mustard, putih | bawah
+- K305-PullAlongSheep: biri-biri kayu beroda ditarik tali | roda berputar, lantai bergerak | lantai jubin | sisi | poster mid-century | oren, teal | atas
+- K306-NestingAnimals: patung bersarang unta, lembu, kambing | patung terbuka, yang kecil muncul | rak | depan | seni rakyat berlak | merah, hijau, emas | kanan
+- K307-SweaterRam: baju sejuk kait bermotif biri-biri jantan | baris jahitan kait naik dan turun | rata | dekat | tekstur kait | biru gelap, putih | tepi
+- K308-CookieCutter: acuan biskut bentuk biri-biri menekan doh | acuan turun naik, doh terpotong | papan tepung | top-down | makro makanan | krim, kayu | kiri
+- K309-WrapBox: kertas pembalut melipat sendiri mengelilingi kotak | empat kepak melipat, reben muncul | studio | isometrik | isometrik | ungu, kuning | atas
+- K310-GiftTower: menara kotak hadiah bercorak | bergoyang mengimbang | pentas warna | depan rendah | flat geometri | merah jambu, biru | kiri
+- K311-OutfitKnolling: baju raya kanak-kanak, songkok, sandal, beg tersusun | setiap barang melaras diri bergilir | meja linen | top-down | knolling | sage, krim, karat | tengah
+- K312-KurtaNeedle: jarum menyulam motif di kolar kurta | jahitan muncul ikut jarum | kain | makro | sulaman | putih, emas, biru | kanan
+- K313-ButtonRam: butang baju menjadi kepala biri-biri jantan | butang berputar, terserak dan berkumpul | meja felt | top-down | asemblaj | pelbagai butang atas teal | kanan
+- K314-BalloonArch: gerbang belon di pintu masuk majlis | belon mengembang bergelombang | dewan | depan | render lembut pastel | sage, emas, putih | tengah
+- K315-SheepNightlight: lampu tidur bentuk biri-biri | cahaya bernafas, bintang di dinding berputar | meja sisi katil malam | sisi | cahaya lembut 3D-look | biru malam, ambar | kanan
+- K316-MarqueeHorns: papan mentol kepala bertanduk | mentol berlari berkejaran | dinding bata | depan | papan mentol vintaj | merah bata, kuning | kiri
+- K317-PaperBagPath: beg kertas berlilin bertebuk biri-biri di laluan | api berkelip, asap embun | laluan taman malam | satu titik lenyap | malam atmosfera | indigo, oren | atas
+- K318-LedHexSheep: panel LED heksagon dinding membentuk biri-biri | warna mengalir antara panel | bilik gelap | depan | LED heksagon | cyan, magenta | kanan
+- K319-KeyholeParty: ruang tamu raya dilihat dari lubang kunci | belon dan kipas bergerak di dalam | lubang kunci loyang | POV | siluet vignette | hitam, emas, hijau | kiri kanan
+- K320-TenPockets: kain sepuluh poket (sepuluh hari Zulhijjah) | haiwan felt timbul dari poket bergilir | dinding | depan | felt berjahit | krim, terakota | atas
+- K321-CakeTurntable: kek dua tingkat berhias biri-biri krim | berputar penuh | meja putar | sisi | unjuran silinder | mint, putih | kiri
+- K322-CupcakeWool: krim bulu dipaip atas kek cawan jadi biri-biri | corong berpusar, krim naik | dapur | dekat | claymation | merah jambu, coklat | kiri
+- K323-BowlingSheep: pin boling dicat biri-biri | bola bergolek, pin jatuh dan bangun | lorong | perspektif | 3D mainan | kayu, biru | atas
+- K324-MarshmallowCocoa: marshmallow biri-biri dalam coklat panas | terapung berpusar, buih | mug | top-down | makro atas | coklat, krim | sudut
+- K325-LollipopRams: lolipop pusar sebagai tanduk | pusaran berputar | balang | depan | gula-gula pop | merah, putih, biru muda | atas
+- K326-ChocolateBox: kotak coklat bentuk haiwan korban | kilat menyapu, coklat diangkat bergilir | satin | tiga suku atas | render gelap mewah | coklat, emas | kanan
+- K327-GingerbreadBarn: kandang biskut halia | aising menitis, asap gula, lampu gula | padang gula | depan | hiasan aising | halia, putih | atas
+- K328-CamelPinata: pinata unta berjumbai | berayun, jumbai beralun, konfeti | halaman | sisi | krep berjumbai (bergantung) | pelangi panas | kiri
+- K329-FlipbookSheep: buku selak dengan biri-biri melompat pagar | halaman berselak laju | meja lukis | tiga suku | lakaran pensel | krim, grafit, merah | kiri
+- K330-BlueprintRockingCamel: pelan teknik mainan unta goyang | unta bergoyang, garisan ukur terlukis | kertas pelan | sisi | blueprint | biru, putih | kanan
+- K331-StackingAnimals: haiwan kayu bertindan imbang | menara bergoyang, kepala mengangguk | bilik mainan | depan | kayu Scandinavia | kayu muda, pastel | kanan
+- K332-BrickCow: lembu dari bata mainan | bata jatuh menyusun dan terurai | alas bata | isometrik | bata voxel | hitam putih, hijau | kiri
+- K333-TangramCamel: tujuh keping tangram | bertukar unta, segi empat, biri-biri | kertas | rata | geometri morph | warna primer | kanan
+- K334-HoneycombSheep: hiasan kertas sarang lebah biri-biri | kipas kertas mengembang jadi bulat dan melipat | meja majlis | depan | kertas honeycomb | putih, biru telur itik | kiri
+- K335-PaperChainSheep: rantai kertas potong biri-biri | akordion membuka dan menutup | dinding | depan | potongan kertas bayang | kuning, putih | bawah
+- K336-SlidingPuzzleCow: teka-teki jubin gelongsor bergambar lembu | jubin bergerak menyelesai | meja | top-down | jubin plastik | biru, putih, merah | kiri
+- K337-CrayonColouring: buku mewarna biri-biri di bukit | krayon mewarna kawasan demi kawasan | meja | top-down | krayon | warna krayon | kanan
+- K338-StickerPeel: pelekat haiwan dan ketupat | bucu terkupas, pelekat terbang dan melekat | belakang beg | rata | pelekat die-cut | terang | tengah
+- K339-BubbleWand: pengayun buih bentuk biri-biri | buih terbentuk dan terapung | taman kabur | sisi | iridesen | hijau, pelangi | kanan
+- K340-SequinSheep: kain labuci dua muka menampakkan biri-biri | sapuan membalikkan labuci berombak | permukaan kain | makro depan | labuci canvas | teal, merah karang, putih | kanan
+- K341-CowWindsock: sarung angin bentuk haiwan di tiang | badan beralun ditiup | langit | rendah | grafik Jepun moden | biru langit, merah | kanan
+- K342-ParadeLamb: belon gergasi biri-biri dalam perarakan | terapung melintas bumbung, tali ditarik | bandar | sisi | poster retro | krem, merah, biru | atas
+- K343-FoggyWindow: biri-biri dilukis atas kaca berkabus | garisan muncul, titisan air turun | tingkap hujan | depan | kondensasi | kelabu biru, bokeh | kiri
+- K344-NapkinRam: napkin dilipat jadi kepala biri-biri di atas pinggan | stim, cahaya lilin, garpu berkilat | meja jamuan | top-down serong | still life lukisan | hijau tua, putih, emas | kanan
+- K345-WaxSealRam: meterai lilin timbul tanduk | cap menekan, lilin merebak | sampul | makro | render makro | merah wain, krim | kiri
+- K346-StampSheet: helaian setem bergambar haiwan | setem tercabut dan kembali, gambar bergerak | album | rata serong | ukiran garis setem | sepia, hijau, biru | kanan
+- K347-LinoRoller: penggelek mencetak corak biri-biri atas kertas balut | penggelek bergolek, cetakan muncul | meja cetak | top-down | cetakan lino | kraf, hijau tua | tepi
+- K348-PlushExploded: anak lembu mainan kain terurai | kepingan kain, kapas dan butang mendekat dan menjauh | latar kosong | depan | exploded view | merah jambu, krim | tepi
+- K349-VirtualPetLamb: mainan telur skrin dengan anak kambing piksel | makan rumput, melompat | latar grafik | depan | pixel art | ungu, hijau LCD | kiri
+- K350-SurpriseCake: potongan kek dengan bentuk biri-biri tersembunyi | hirisan keluar masuk | meja | keratan rentas | ilustrasi keratan | vanila, hijau, coklat | kiri

@@ -1,0 +1,52 @@
+# cyber-08
+
+- Y351-InsulatorFlash: rentetan penebat seramik voltan tinggi | arka elektrik merambat antara cakera, kabel bergetar | langit ribut | makro bawah | makro realistik | biru ribut, coklat seramik, putih | kiri
+- Y352-SubstationArc: pencawang elektrik | arka elektrik pada pengubah, suis terbuka tertutup | tapak pencawang | isometrik | isometrik | navy, kuning, sian | atas
+- Y353-GeothermalField: loji geoterma dengan keratan kerak bumi | magma bergelora, air turun dan wap naik dalam telaga, satu telaga merah melampau tekanan | dataran gunung berapi | keratan sisi | keratan rentas | jingga, coklat, biru | atas
+- Y354-ClarifierTanks: tangki penjernih loji air | lengan pengaut berputar, satu tangki bertukar warna | loji air | aerial | top-down bertekstur | turquoise, hijau, merah | kanan
+- Y355-CoolingTowers: menara penyejuk loji kuasa | wap mengepul, rangka digital menyapu menara | tasik | luas | low-poly | biru sejuk, merah jambu | kiri
+- Y356-TurbineShadow: ladang angin | bilah berputar, awan kertas lalu, satu turbin berhenti merah | bukit laut | luas | papercut | biru muda, putih, coral | atas
+- Y357-SolarFieldDropout: ladang panel solar | petak panel padam dalam riak dan hidup semula | padang pasir | perspektif tinggi | canvas perspektif | biru tua, emas | atas
+- Y358-RefineryNeon: loji penapisan minyak | aliran neon dalam paip, suar membakar | malam | depan | neon | sian, jingga, magenta | atas
+- Y359-PipelineValve: injap roda besar pada saluran paip gurun | roda berputar, jarum tolok naik ke zon merah | gurun | tiga suku | poster vintage | pasir, teal, merah | kiri atas
+- Y360-LngSpheres: kapal LNG bertangki sfera di jeti | lengan pemuat bergerak, injap berkelip merah, laut beralun | jeti | isometrik | isometrik | biru laut, putih, oren | kanan atas
+- Y361-BackupGenerator: set penjana diesel kecemasan | enjin bergegar, kipas berputar, lampu menyala berturutan | bilik loji | sisi | flat vector | navy, hijau mint, amber | atas
+- Y362-DispatchMap: peta bandar penghantaran ambulans | kenderaan berjalan di jalan, laluan bertukar merah | peta | top-down | peta kartografi | krim, biru, merah | kiri
+- Y363-ControlTower: menara kawalan lapangan terbang | antena radar berputar, garis penerbangan melengkung | senja | bawah | fosfor garis canvas | hijau fosfor, hitam | kanan
+- Y364-HoldingPattern: kapal terbang beratur berpusing di atas awan | pesawat mengelilingi gelung bertingkat, suar berdenyut di bawah | atas awan | tinggi | perspektif canvas | biru subuh, putih, merah | kiri
+- Y365-TunnelBorer: mesin korek terowong | kepala pemotong berputar, batu berguguran, cincin amaran merah | terowong bawah tanah | depan simetri | realistik gradient | kuning, kelabu, merah | tepi kanan
+- Y366-SplitFlapScramble: papan kepak berpetak warna tanpa huruf | kepak berpusing dalam gelombang menjadi merah kemudian biru | dinding terminal | makro | mekanikal retro | hitam, kuning, merah | kiri
+- Y367-RailPointsSwitch: wesel landasan kereta api | lidah rel beralih, dua kereta api mainan lalu | trek model | top-down | mainan kayu | kayu, merah, hijau | kiri bawah
+- Y368-SpokeAirways: rangkaian laluan udara hab dan jejari | titik bergerak dari hab, laluan padam dan pulih | latar putih | depan | grafik transit | pelbagai warna, putih | kanan
+- Y369-LevelCrossing: lintasan kereta api kampung | palang turun, lampu berselang, kereta api meluncur | kampung | sisi | ilustrasi buku cerita gouache | hijau, merah, langit | atas
+- Y370-StampingPress: barisan mesin tekan kilang kereta | penekan turun naik bergilir, satu tersasar merah | lantai kilang | sisi | flat vector | kelabu biru, oren, merah | atas
+- Y371-PlcCabinet: kabinet kawalan industri dengan modul dan wayar | LED berkelip, wayar berdenyut merah | bilik kawalan | depan makro | realistik gradient | kelabu, hijau LED, merah | kanan
+- Y372-JunctionChaos: persimpangan empat dengan lampu isyarat | kereta lalu bergilir, lampu berubah tak keruan | bandar | isometrik tinggi | isometrik | kelabu, hijau, kuning | sudut kiri
+- Y373-RotaryParking: menara letak kereta berputar | palet kereta beredar menegak seperti roda, satu palet merah | bandar | depan | geometri flat | lavender, kuning, merah | kiri kanan
+- Y374-FareGates: get tiket automatik stesen | kepak kaca membuka dan menutup dalam gelombang | stesen | depan | Swiss minimal | putih, merah, biru | atas
+- Y375-StreetlampRow: deretan lampu jalan persiaran | lampu padam berturutan dan menyala semula, pantulan air | tepi sungai | luas | siluet berlapis | indigo, emas | atas
+- Y376-DesalinationMembrane: membran penyahgaraman | zarah garam ditahan, titis air bersih menembusi, liang merah bocor | makro dalam tiub | sisi | makro air | biru air, putih, merah | kanan
+- Y377-ValveMaze: labirin paip dan injap | injap berputar bergilir, cecair bertukar laluan | bilik pam | depan | steampunk ukiran | tembaga, hijau tua | tengah kiri
+- Y378-ChemicalDosing: tangki dos kimia loji | pengacau berputar, paras cecair naik melebihi garis selamat | loji | keratan depan | keratan rentas | putih, ungu, hijau | kiri
+- Y379-BucketWheel: jengkaut roda baldi lombong gergasi | roda berputar mencedok, sawat bergerak | lombong terbuka | sisi | ukiran lino | hitam, jingga, krim | kiri atas
+- Y380-SeabedPipelinePatrol: saluran gas dasar laut dengan dron penjaga | dron bawah air menyusur, buih kebocoran dikesan | dasar laut | sisi | kedalaman gradient | biru dalam, hijau, amber | atas
+- Y381-ShipSpoofChart: kapal dagang pada carta laut | kedudukan palsu berganda mengelilingi kapal sebenar | carta laut | top-down | carta nautika antik | krim, biru pudar, merah | kanan
+- Y382-OffshorePlatform: pelantar minyak di laut | ombak beralun, suar membakar, kren berpusing, isyarat palsu merah | laut senja | luas | risograph | navy, kuning, coral | kiri
+- Y383-ChairliftHalt: kerusi gantung resort bersalji | kerusi bergerak pada kabel, salji turun, motor stesen merah | gunung | luas | flat Nordic | biru langit, putih, oren | kiri atas
+- Y384-LouverFacade: fasad kinetik bangunan pintar | bilah tingkap berputar dalam gelombang, satu bahagian merah | bangunan | depan | op-art | hitam putih, merah | sekata
+- Y385-FrequencyMeter: meter analog kekerapan grid | jarum berayun ke zon merah dan kembali | panel bakelit | makro | retro makro realistik | hitam, gading, merah | kiri
+- Y386-FuseRow: barisan fius kaca | filamen putus berkilat satu demi satu kemudian pulih | panel | makro | soft 3D | putih, tembaga, merah | atas
+- Y387-AutomatonTown: automaton kayu berengkol dengan bandar mini | sesondol berputar mengangkat bangunan bergilir, engkol merah berpusing sendiri | meja | depan | mainan kayu | merah bata, emas, biru | kiri
+- Y388-PlasmaSphere: bebola plasma melindungi bandar mini | kilat menari dari teras ke kaca | meja gelap | depan | elektrik canvas | ungu, magenta, biru | kanan
+- Y389-ReactorCore: teras reaktor bercahaya biru | rod kawalan turun naik, buih dan cahaya berdenyut | kolam reaktor | atas serong | glow canvas | biru elektrik, hitam, merah | kiri
+- Y390-SteelRolling: kilang gelek keluli | kepingan membara meluncur atas penggelek, percikan | kilang | sisi | art deco | hijau botol, emas, jingga | atas
+- Y391-PixelPlatform: platform kereta bawah tanah | kereta tiba dan pergi, pintu skrin buka tutup, lampu berkelip | stesen | depan | pixel art | ungu kelabu, oren, turquoise | atas
+- Y392-ParcelSorter: hab pengisihan bungkusan | bungkusan beralih ke pelongsor salah | hab logistik | tiga suku tinggi | kolaj kadbod | kadbod, biru, merah | atas
+- Y393-MineVentilation: lombong bawah tanah berkeratan | kipas udara berputar, troli bergerak, lampu amaran | bukit | keratan sisi | kapur papan hitam | hitam arang, putih, kuning | atas
+- Y394-TurbineBlueprint: turbin stim generator | rotor berputar, bahagian bergetar merah | kertas pelan | sisi keratan | blueprint | biru, putih, merah | bawah
+- Y395-ScadaMimic: skrin proses SCADA tanpa teks | aliran paip, tangki naik turun, ikon amaran timbul | skrin | depan | UI flat gelap | arang, sian, amber | kanan
+- Y396-RunnerRosette: roda turbin hidro sebagai roset kaca | cahaya berputar melalui bilah kaca | tingkap | depan simetri | stained glass | biru, kuning, ungu | tepi
+- Y397-MosaicTrain: kereta api laju | jubin glitch beralih apabila kereta api melintas | terowong stesen | sisi | mozek | turquoise, putih, merah | atas
+- Y398-DrawbridgeStitch: jambatan angkat | daun jambatan naik turun, kapal lalu | sungai | sisi | bordir | linen, navy, merah | atas
+- Y399-TramRainWires: trem bandar dan kabel atas | trem bergerak, percikan pada kabel, hujan | jalan bandar | tiga suku | cat air | kelabu biru, merah, amber | atas kiri
+- Y400-InfrastructureRings: lambang cincin berisi ikon kuasa, air, tren, kapal terbang, hospital | cincin berputar seperti kunci kombinasi, segmen menyala | latar bersih | depan | geometri kinetik | putih, navy, oren | kanan

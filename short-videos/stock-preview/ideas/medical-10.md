@@ -1,0 +1,51 @@
+# medical-10: bencana, pertolongan cemas, simbol dan corak (D451–D500)
+- D451-KitExploded: kotak pertolongan cemas hijau | isi terangkat keluar dan masuk semula | studio | tiga suku | exploded view | hijau + putih + coral | kanan
+- D452-FloodVillage: rumah kampung ditenggelami banjir | air naik turun, perabot hanyut, hujan | kampung | sisi | ukiran kayu linocut | biru nila + krim | langit
+- D453-LifebuoySea: pelampung keselamatan dengan tali | terapung atas ombak, kaustik | laut | top-down | canvas air | turquoise + oren | kanan
+- D454-Seismograph: seismograf gelendong | jarum menulis gegaran, gelendong berputar | makmal | sisi rapat | ilustrasi vintaj | loyang + krim | atas
+- D455-FaultLine: rekahan bumi membelah jalan | plat bergeser, lapisan tanah, kon | jalan | isometrik | isometrik | terakota + kelabu | atas kiri
+- D456-ExtinguisherFoam: alat pemadam api | semburan buih memadam nyalaan, ulang | dapur abstrak | sisi | grafik rata tebal | merah + kuning + putih | kiri
+- D457-ForestFire: hutan pain terbakar | nyalaan dan bara naik, asap | rabung malam | lebar | siluet berlapis | oren + hitam | langit
+- D458-ReliefCamp: pusat pemindahan khemah tersusun | bendera kosong berkibar, lampu, lori bekalan | padang | top-down condong | diorama mainan | hijau + putih + biru | bawah kanan
+- D459-FieldTent: khemah pertolongan cemas bercahaya | dinding kanvas beralun, tanglung ayun, bintang | padang malam | depan | cat air | navy + amber | langit
+- D460-RopeCarabiner: tali penyelamat dan karabiner | tali menggelongsor melalui karabiner, anyaman bergerak | tebing | makro | 3D-look studio | oren + biru keluli | kiri
+- D461-SurvivalKnolling: kit survival | objek berpusing kecil bergilir | meja | top-down | knolling | khaki + oren + teal | tengah
+- D462-SeaFlare: suar tangan merah atas rakit pelampung isyarat | nyalaan memercik, pantulan air | laut malam | rendah | canvas zarah | merah + navy | kiri
+- D463-SignalMirror: cermin isyarat di puncak batu | pancar kilau menyapu lembah | gunung | lebar | geometri minimal | ungu + emas | langit kanan
+- D464-WhistlePop: wisel oren | bergetar, gelombang bunyi mengembang | latar halftone | sisi | pop art | oren + cyan + kuning | kanan
+- D465-CrankRadio: radio kecemasan engkol dan solar | engkol berputar, gelombang, jarum tala | meja kem | depan | poster retro | hijau zaitun + merah | atas
+- D466-BlackoutTorch: lampu suluh dalam rumah terputus bekalan | pancaran menyapu dinding dedah barang kecemasan | bilik gelap | depan | kolaj kertas | navy + kuning | atas
+- D467-GauzeRibbon: gulungan pembalut | terungkai jadi pita gelombang | ruang bersih | tiga suku | simulasi kain gradient | putih + aqua | atas kiri
+- D468-PlasterPattern: plaster luka pelbagai bentuk | berputar suku pusingan bergilir | corak penuh | top-down | corak geometri rata | pic + mint + lilac | tengah pudar
+- D469-SlingFold: pembalut segi tiga anduh | dilipat dan dibuka seperti origami | meja | top-down | origami | biru + krim | kanan
+- D470-IcePack: pek ais gel dan kristal | hablur tumbuh dan cair, kabus sejuk | permukaan beku | makro | kristal canvas | biru ais | kanan
+- D471-FoilBlanket: selimut haba foil | kerutan foil emas perak beralun | abstrak rapat | makro | shading piksel canvas | emas + perak | tengah
+- D472-TsunamiSiren: menara siren amaran di pantai | ombak besar bergulung, gelombang siren | pantai | sisi | ukiyo-e | indigo + krim + merah | langit
+- D473-StormShelter: bunker ribut dan tornado | pusar berputar, debu, pintu bunker berdegar | prairie | lebar | lakaran arang | kelabu + hijau | kiri
+- D474-VolcanoRoute: gunung berapi dan jalan pemindahan | lava mengalir, abu naik, lampu jalan berderet | pulau | lebar | low-poly | magenta + oren | kiri langit
+- D475-SandbagWall: tembok beg pasir | paras air naik turun, pam menyedut | tebing sungai | keratan rentas | keratan rentas | coklat + biru | atas
+- D476-SnowBeacon: transceiver tertanam dalam runtuhan salji | denyut isyarat, prob turun | cerun salji | keratan | garis teknikal dua warna | putih + biru + oren | atas
+- D477-SearchDog: anjing SAR dengan ves di runtuhan | menghidu, ekor, debu cahaya | tapak runtuhan | sisi | gouache | oren + kelabu | kiri
+- D478-SolarStill: penyuling air solar survival | embun mengalir pada kepingan plastik dan menitis ke cawan | gurun | keratan | line art satu garisan | krim + teal | kanan
+- D479-LifeVest: jaket keselamatan terapung | mengembang, wisel dan lampu berkelip, ombak berlapis | laut | depan | papercut | biru + oren | kiri
+- D480-ExitGreen: pintu kecemasan bercahaya hijau | anak panah lantai bergerak, asap nipis | koridor gelap | perspektif | neon | hijau + hitam | kiri
+- D481-SmokeAlarm: pengesan asap di siling | helai asap naik, gelang amaran | siling rumah | bawah | minimal cahaya | putih + merah | kiri
+- D482-HoseReel: gelung hos bomba | pilin berputar, air berdenyut dalam hos | kabinet bomba | depan | kinetik abstrak | merah + loyang | sudut
+- D483-CycloneRadar: radar siklon | pusar awan, sapuan radar | peta laut | top-down | HUD canvas | teal + hijau kuning | kanan
+- D484-RaftStorm: rakit penyelamat berbumbung | dilambung ombak, kilat jauh | laut ribut | sisi | lukisan minyak impresionis | hijau laut + oren | langit
+- D485-FireHydrant: pili bomba di bucu jalan | pancutan air melengkung, simbahan | bandar | depan simetri | art deco | hitam + emas + merah | atas
+- D486-SafeRouteMap: kompas atas peta kontur | jarum mencari, laluan putus-putus ke tempat selamat | meja ekspedisi | top-down | kontur topografi | hijau tua + merah | kiri
+- D487-HexIcons: sel heksagon ikon perubatan | sel timbul bergelombang | corak | depan | 3D-look timbul lembut | putih + teal | kiri
+- D488-CrossTessellation: palang saling kunci bertukar latar dan depan | jubin berputar suku pusingan bergelombang | abstrak | depan | teselasi | zamrud + krim | tengah pudar
+- D489-OpArtHeart: hati daripada jalur op art | jalur mengalir ke luar, hati membonjol | abstrak | depan | op art | hitam putih + merah | keliling
+- D490-SerpentStaff: tongkat ular lambang perubatan | ular bergerak melilit, sisik berkilau | perisai tua | depan | ukiran emas engraving | emas + hijau botol | kiri kanan
+- D491-PlusField: medan tanda tambah 3D | gelombang ketinggian, kamera lalu | ruang digital | perspektif | canvas unjuran 3D | biru + cyan | atas
+- D492-SymbolMorph: simbol berubah palang, hati, titis, daun | bentuk cecair menjelma | latar lembut | depan | cecair morph | aqua + coral | kiri kanan
+- D493-CareQuilt: selimut tampalan berpalang, hati dan daun | kain beralun, jahitan berkilat | tekstil | rapat | quilt kain perca | hijau pain + krim + bata | tengah pudar
+- D494-FlipDots: papan cakera flip | cakera berpusing membentuk palang lalu hati | dinding | depan | flip-dot | hitam + limau + putih | kanan
+- D495-CubeCross: kubus isometrik membentuk palang | lajur naik turun gelombang | abstrak | isometrik | isometrik | putih + turquoise | keliling
+- D496-MendedHeart: hati retak bertampal plaster | melantun, plaster melekat, bintang keluar | bukit kecil | depan | kartun kanak-kanak rata | biru kelabu + merah | kanan
+- D497-AwarenessRibbons: reben kesedaran pelbagai warna | sutera beralun, kilat bergerak | ruang lembut | depan | reben sutera | pastel pelangi | bawah
+- D498-InkRipple: titis dakwat hijau jadi gelang palang lembut | riak mengembang dan pudar | kertas basah | top-down | cat air | hijau + putih | sudut
+- D499-DoctorBag: beg doktor kulit antik | mulut beg buka, alat naik turun, gesper berkilat | meja kayu | depan rendah | 3D-look sfera | perang + loyang | kiri
+- D500-BlackoutCity: bandar selepas bencana mendapat elektrik semula | blok menyala bergilir dari hospital, penjana | malam | isometrik | isometrik | navy + emas | atas

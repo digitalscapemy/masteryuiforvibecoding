@@ -1,0 +1,29 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+
+/** Isometrik flat: tali sawat angka lapan dengan lintasan atas-bawah; kotak beredar, satu jurang kosong lalu berulang. */
+const CX = 1090, CY = 590, N = 160, BW = 0.62, AX = 5.1, AY = 3.5;
+const P = (u: number) => { const s = Math.sin(u), c = Math.cos(u); return [AX * s, AY * s * c * 1.15, 1.05 + 1.0 * c]; };
+const ps = (x: number, y: number, z: number) => [CX + (x - y) * 92, CY + (x + y) * 50 - z * 96];
+// jadual panjang lengkok supaya kelajuan sekata
+const TB = (() => { const n = 1200, a = [0]; let p = P(0); for (let i = 1; i <= n; i++) { const q = P((i / n) * TAU); a.push(a[i - 1] + Math.hypot(q[0] - p[0], q[1] - p[1], q[2] - p[2])); p = q; } return a; })();
+const U = (f: number) => { const w = ((f % 1) + 1) % 1, L = w * TB[1200]; let lo = 0, hi = 1200; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (TB[m] <= L) lo = m; else hi = m; } return ((lo + (L - TB[lo]) / (TB[hi] - TB[lo] || 1)) / 1200) * TAU; };
+const nrm = (u: number) => { const a = P(u - 0.01), b = P(u + 0.01), l = Math.hypot(b[0] - a[0], b[1] - a[1]); return [-(b[1] - a[1]) / l, (b[0] - a[0]) / l]; };
+const poly = (p: number[][]) => 'M' + p.map((q) => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join('L') + 'Z';
+const EG = Array.from({length: N + 1}, (_, i) => { const u = U(i / N), p = P(u), n = nrm(u); return {l: [p[0] + n[0] * BW, p[1] + n[1] * BW, p[2]], r: [p[0] - n[0] * BW, p[1] - n[1] * BW, p[2]], p}; });
+export const W497FigureEightBelt: React.FC = () => {
+  const t = useT(), NB = 16, it: {d: number; el: React.ReactNode}[] = [];
+  const dep = (x: number, y: number, z: number) => x + y + z * 1.15;
+  for (let i = 0; i < N; i++) { const a = EG[i], b = EG[i + 1], q = (v: number[], dz = 0) => ps(v[0], v[1], v[2] - dz), f = (((i / N) * 40 - t * 40 * (1 / 1)) % 1 + 1) % 1; const al = [a.l, a.r].map((v) => ps(v[0], v[1], v[2])), near = al[0][1] + al[1][1] > 0 && a.l[0] + a.l[1] > a.r[0] + a.r[1] ? 'l' : 'r'; it.push({d: dep(a.p[0], a.p[1], a.p[2]) - 0.35, el: <g key={`b${i}`}><path d={poly([q(a[near]), q(b[near]), q(b[near], 0.24), q(a[near], 0.24)])} fill="#173a8c" stroke="#173a8c" strokeWidth={1.5} /><path d={poly([q(a.l), q(b.l), q(b.r), q(a.r)])} fill={f < 0.25 ? '#3f74e0' : '#2f62d0'} stroke={f < 0.25 ? '#3f74e0' : '#2f62d0'} strokeWidth={1.2} /><path d={`M${q(a.l).join(' ')}L${q(b.l).join(' ')}M${q(a.r).join(' ')}L${q(b.r).join(' ')}`} stroke="#ffc93c" strokeWidth={8} strokeLinecap="round" /></g>}); if (i % 13 === 4) { const p = a.p, h = p[2]; if (h > 0.3) { const s = ps(p[0], p[1], h - 0.24), g = ps(p[0], p[1], 0); it.push({d: dep(p[0], p[1], h) - 0.9, el: <g key={`p${i}`}><path d={`M${s[0]} ${s[1]}V${g[1]}`} stroke="#8fa3cc" strokeWidth={17} /><path d={`M${s[0] + 5} ${s[1]}V${g[1]}`} stroke="#6b80b0" strokeWidth={7} /><ellipse cx={g[0]} cy={g[1]} rx={26} ry={13} fill="#6b80b0" /></g>}); } } }
+  for (let k = 0; k < NB; k++) { const u = U(k / NB + t), p = P(u), n = nrm(u), T = [n[1], -n[0]], s = 0.4, gap = k === 0, yel = k % 3 !== 1; const c = [[1, 1], [1, -1], [-1, -1], [-1, 1]].map(([a, b]) => [p[0] + (T[0] * a + n[0] * b) * s, p[1] + (T[1] * a + n[1] * b) * s]), z0 = p[2] + 0.03, z1 = z0 + 0.66 + (k % 2) * 0.12; if (gap) { it.push({d: dep(p[0], p[1], p[2]) + 0.3, el: <g key={k}><path d={poly(c.map((q) => ps(q[0], q[1], z0)))} fill="#fff" opacity={0.35 + 0.25 * wave(t, 6)} stroke="#e2432f" strokeWidth={6} strokeDasharray="13 9" /><path d={poly(c.map((q) => ps(q[0], q[1], z1)))} fill="none" stroke="#e2432f" strokeWidth={4} strokeDasharray="11 9" opacity={0.8} />{c.map((q, i) => <path key={i} d={`M${ps(q[0], q[1], z0).join(' ')}L${ps(q[0], q[1], z1).join(' ')}`} stroke="#e2432f" strokeWidth={4} strokeDasharray="11 9" opacity={0.8} />)}</g>}); continue; } const F = [0, 1, 2, 3].map((i) => { const a = c[i], b = c[(i + 1) % 4], m = [(a[0] + b[0]) / 2 - p[0], (a[1] + b[1]) / 2 - p[1]]; return {a, b, m, v: m[0] + m[1]}; }).filter((f) => f.v > 0.01); const col = yel ? ['#ffdc73', '#ffbf2e', '#d8920f'] : ['#ffffff', '#dfe7fa', '#aebfe4']; it.push({d: dep(p[0], p[1], p[2]) + 0.45, el: <g key={k}>{F.map((f, i) => { const sh = (f.m[1] - f.m[0]) / 0.8 * 0.5 + 0.5; const ml = (w: number, z: number) => ps(f.a[0] + (f.b[0] - f.a[0]) * w, f.a[1] + (f.b[1] - f.a[1]) * w, z); return <g key={i}><path d={poly([ml(0, z0), ml(1, z0), ml(1, z1), ml(0, z1)])} fill={sh > 0.5 ? col[1] : col[2]} stroke={sh > 0.5 ? col[1] : col[2]} strokeWidth={1} /><path d={poly([ml(0.4, z1), ml(0.6, z1), ml(0.6, z1 - 0.26), ml(0.4, z1 - 0.26)])} fill="#2f62d0" opacity={0.85} /></g>; })}<path d={poly(c.map((q) => ps(q[0], q[1], z1)))} fill={col[0]} />{(() => { const m = (a: number, b: number) => ps(p[0] + (T[0] * a + n[0] * b) * s, p[1] + (T[1] * a + n[1] * b) * s, z1); return <path d={poly([m(1, 0.2), m(1, -0.2), m(-1, -0.2), m(-1, 0.2)])} fill="#2f62d0" opacity={0.85} />; })()}</g>}); }
+  it.sort((a, b) => a.d - b.d);
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#ffffff" /><stop offset="1" stopColor="#e3eafa" /></linearGradient></defs><rect width={W} height={H} fill="url(#b)" />
+      <path d={poly([ps(-6.6, -4.2, 0), ps(6.6, -4.2, 0), ps(6.6, 4.2, 0), ps(-6.6, 4.2, 0)])} fill="#d5e0f7" /><path d={Array.from({length: 13}, (_, i) => `M${ps(-6 + i, -4.2, 0).join(' ')}L${ps(-6 + i, 4.2, 0).join(' ')}`).join('') + Array.from({length: 8}, (_, i) => `M${ps(-6.6, -3.5 + i, 0).join(' ')}L${ps(6.6, -3.5 + i, 0).join(' ')}`).join('')} stroke="#fff" strokeWidth={3} opacity={0.8} />
+      <path d={poly(EG.map((e) => ps(e.l[0], e.l[1], 0))) + poly(EG.map((e) => ps(e.r[0], e.r[1], 0)))} fill="none" stroke="#a9bce6" strokeWidth={30} strokeLinejoin="round" opacity={0.7} />
+      {it.map((q) => q.el)}
+    </svg></AbsoluteFill>
+  );
+};

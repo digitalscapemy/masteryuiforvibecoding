@@ -1,0 +1,25 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Aurora daripada bit: tiga langsir jalur menegak bersegmen beralun atas gunung bersalji dan tasik. Gaya cat air. */
+const r0 = mulberry32(38), ST = Array.from({length: 190}, () => [r0() * W, r0() * 640, 0.7 + r0() * 1.8, r0(), 1 + Math.floor(r0() * 3)]), CV = [{y: 470, a: 80, h: 330, c0: [90, 255, 170], c1: [90, 90, 240], p: 0, n: 170, o: 1}, {y: 390, a: 100, h: 300, c0: [80, 230, 220], c1: [170, 80, 230], p: 0.37, n: 150, o: 0.85}, {y: 530, a: 56, h: 240, c0: [170, 255, 130], c1: [60, 170, 230], p: 0.71, n: 190, o: 0.85}];
+const RG = (s: number, y: number, a: number) => { const r = mulberry32(s), p: number[][] = []; let x = -40; while (x < W + 120) { p.push([x, y - (p.length % 2 ? a * (0.5 + r() * 0.7) : r() * a * 0.24)]); x += 70 + r() * 110; } return p; };
+const M1 = RG(5, 730, 210), M2 = RG(11, 790, 130), TREE = Array.from({length: 64}, (_, i) => [i * 31 - 20 + r0() * 14, 40 + r0() * 70]);
+export const Y493BitAurora: React.FC = () => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => {
+    const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.globalCompositeOperation = 'source-over';
+    let g = c.createLinearGradient(0, 0, 0, 820); g.addColorStop(0, '#0a0f34'); g.addColorStop(0.5, '#16305c'); g.addColorStop(1, '#2f6a7c'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    // sapuan cat air
+    for (let i = 0; i < 16; i++) { const x = (i * 421) % W, y = 60 + (i * 137) % 520, r = 160 + (i % 5) * 60, q = c.createRadialGradient(x, y, r * 0.1, x, y, r); q.addColorStop(0, `rgba(${i % 2 ? '70,120,190' : '60,60,150'},.16)`); q.addColorStop(0.85, `rgba(${i % 2 ? '90,150,200' : '80,80,180'},.13)`); q.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = q; c.fillRect(x - r, y - r, 2 * r, 2 * r); }
+    for (const [x, y, s, p, k] of ST) { c.fillStyle = `rgba(255,255,255,${0.4 + 0.45 * wave(t, k, p)})`; c.beginPath(); c.arc(x, y, s, 0, TAU); c.fill(); }
+    const aur = (flip: boolean) => { c.globalCompositeOperation = 'lighter'; for (const v of CV) for (let i = 0; i < v.n; i++) { const u = i / (v.n - 1), x = -60 + u * (W + 120) + 70 * wave(t, 1, u * 1.3 + v.p), y = v.y + v.a * wave(t, 1, u * 0.9 + v.p) + v.a * 0.45 * wave(t, 2, -u * 2.1 + v.p * 2), h = v.h * (0.62 + 0.38 * wave(t, 1, u * 1.7 + v.p + 0.3)) * (0.7 + 0.3 * wave(t, 3, u * 5 + v.p)), fold = 0.55 + 0.45 * wave(t, 1, u * 2.6 + v.p * 3), SG = 13; for (let k = 0; k < SG; k++) { const q = k / SG, bit = Math.abs(Math.sin((i * 12.9898 + k * 78.233 + v.p * 91) * 43.5)) % 1, tw = 0.6 + 0.4 * wave(t, 1 + Math.floor(bit * 4), bit * 7); if (bit < 0.16) continue; const o = v.o * fold * tw * (k === 0 ? 1 : (1 - q) ** 1.3) * Math.min(1, q * 9 + 0.55), Y = y - h * q, bh = (h / SG) * (bit > 0.55 ? 0.82 : 0.4), col = v.c0.map((a, n) => Math.round(a + (v.c1[n] - a) * q ** 0.8)); if (flip) { c.fillStyle = `rgba(${col},${o * 0.32})`; c.fillRect(x + 7 * wave(t, 3, k * 0.13), 868 + (868 - Y) * 0.32 - 60, 9.5, bh * 0.4); } else { c.fillStyle = `rgba(${col},${o})`; c.fillRect(x, Y - bh, 9.5, bh); } } if (!flip) { c.fillStyle = `rgba(${v.c0},${0.1 * fold})`; c.fillRect(x - 5, y - h * 0.9, 21, h * 0.95); } } c.globalCompositeOperation = 'source-over'; };
+    aur(false);
+    const poly = (p: number[][], b: number) => { c.beginPath(); c.moveTo(p[0][0], b); p.forEach((q) => c.lineTo(q[0], q[1])); c.lineTo(p[p.length - 1][0], b); c.closePath(); };
+    [[M1, 880, '#4f7aa0', '#23486e'], [M2, 880, '#2f5a80', '#12304e']].forEach(([m, b, a, d], n) => { const p = m as number[][]; g = c.createLinearGradient(0, 560, 0, 880); g.addColorStop(0, a as string); g.addColorStop(1, d as string); c.fillStyle = g; poly(p, +b); c.fill(); for (let i = 1; i < p.length - 1; i++) if (i % 2) { const [x, y] = p[i], [lx, ly] = p[i - 1], [rx, ry] = p[i + 1], k = n ? 0.3 : 0.42; c.fillStyle = 'rgba(226,246,250,.92)'; c.beginPath(); c.moveTo(x, y); c.lineTo(x + (rx - x) * k, y + (ry - y) * k); c.lineTo(x + (rx - x) * k * 0.4, y + (ry - y) * k * 0.75); c.lineTo(x, y + 40 * k + 26); c.lineTo(x + (lx - x) * k * 0.45, y + (ly - y) * k * 0.7); c.lineTo(x + (lx - x) * k, y + (ly - y) * k); c.fill(); c.fillStyle = 'rgba(14,34,64,.26)'; c.beginPath(); c.moveTo(x, y); c.lineTo(rx, ry + 90); c.lineTo(x + 14, +b); c.fill(); } });
+    // tasik
+    g = c.createLinearGradient(0, 868, 0, H); g.addColorStop(0, '#1f4e68'); g.addColorStop(1, '#081a30'); c.fillStyle = g; c.fillRect(0, 868, W, H - 868); c.save(); c.beginPath(); c.rect(0, 868, W, H - 868); c.clip(); aur(true); for (let i = 0; i < 40; i++) { c.fillStyle = `rgba(170,240,230,${0.09 + 0.07 * wave(t, 2, i * 0.13)})`; c.fillRect(((i * 283) % 1900) + 20 * wave(t, 1, i * 0.17), 884 + (i * 41) % 190, 70 + (i % 5) * 40, 2.6); } c.restore();
+    c.fillStyle = '#0a1c30'; for (const [x, h] of TREE) { c.beginPath(); c.moveTo(x, 872 - h); c.lineTo(x + 15, 880); c.lineTo(x - 15, 880); c.fill(); } c.fillRect(0, 866, W, 9);
+  });
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', width: W, height: H}} />;
+};

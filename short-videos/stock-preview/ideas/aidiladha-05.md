@@ -1,0 +1,54 @@
+# aidiladha-05: agihan daging dan kongsi (K201–K250)
+
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- K201-ParcelFold: kertas kraf melipat diri jadi bungkusan bertali | empat kepak lipat masuk, tali silang, buka semula | meja jahit kosong | top-down | kertas lipat berlapis | kraf, zaitun, merah bata | kanan
+- K202-ThreeShares: satu cakera dibahagi tiga sama rata (rumah, jiran, hati) | tiga sektor merekah keluar dan bercantum | ruang grafik kosong | depan | geometri rata infografik | hijau tua, krim, jingga | kiri
+- K203-SortingChutes: tali sawat menyusun bungkusan ke tiga gelongsor warna | bungkusan jalan, lencong ikut warna | hab agihan | isometrik | isometrik | teal, kuning, koral | atas kiri
+- K204-CommunityFridge: peti sejuk komuniti di kaki lima | pintu membuka, rak terisi satu demi satu | dinding bata waktu senja | depan | ilustrasi rata bertekstur | biru muda, bata, kuning | kiri
+- K205-Steelyard: dacing batang dengan bungkusan dan batu ladung menggelongsor | batang condong, imbang semula | bengkel lama | sisi | ukiran garis (engraving) | sepia, hitam | kanan atas
+- K206-ServingHatch: tingkap hidang di dinding dewan, talam makanan keluar | bidai naik turun, talam meluncur, cahaya hangat | dewan komuniti | depan | ilustrasi mid-century | hijau pudar, mustard, bata | kiri
+- K207-DroneDrop: dron menghantar kotak ke rumah bumbung rata | turun, lepas kotak, naik ke rumah sebelah | kampung gurun | udara serong | low-poly | pasir, terakota, sian | atas
+- K208-OrbitTable: periuk kongsi sebagai matahari, rumah kecil mengorbit menerima cahaya | orbit integer, titis cahaya bergerak keluar | angkasa rata | depan | vektor kosmik | indigo, oren, pudina | kanan
+- K209-PixelFlats: flat bertingkat, bungkusan muncul di setiap tingkap | troli tangga naik, tingkap menyala | pangsapuri malam | depan | pixel art | ungu, kuning, biru | kiri
+- K210-StreetKitchen: khemah dapur jalanan dengan kawah besar | sudip mengacau, api dan wap | lorong pasar malam | depan rendah | plastisin (claymation look) | merah, krim, biru malam | kiri
+- K211-BowlRing: gelang mangkuk berputar bawah senduk menuang sup | setiap mangkuk penuh bila tiba | meja kayu biru | top-down | gouache bertekstur | biru, kuning kunyit | kanan
+- K212-BesekWeave: bakul buluh besek berlapik daun | jalur anyaman menutup jadi penutup | latar kertas botani | tiga suku | cat air botani | hijau daun, jerami | kanan
+- K213-LeafWrapLino: daun jati dan pisang membalut bekal | daun menutup, lidi masuk | alas gelap | top-down | linocut dua warna | hijau hitam, krim | kiri
+- K214-FreezerTunnel: lorong bilik sejuk beku dengan rak bungkusan | kamera menyusur, lampu bergilir, embun beku | gudang sejuk | satu titik lenyap | perspektif canvas | biru ais, putih | tengah atas
+- K215-VanDoorsOpen: belakang van penuh kotak, jalan mengundur | pemandangan jalan berlari, kotak bergoyang | lebuh raya bukit pagi | dari dalam van | bingkai siluet + parallax | jingga pagi, biru tua | tengah
+- K216-ToteEmbroidery: beg kain, benang menyulam biri-biri | jahitan muncul ikut jarum | kain linen | makro depan | sulaman | linen, indigo, merah | kiri
+- K217-StampPress: cap getah menanda bungkusan dengan lambang kambing | cap turun, dakwat, bungkusan bergerak | meja cetak | sisi | risograph | merah jambu fluoresen, biru | atas
+- K218-HeartOfBoxes: ratusan kotak terbang membentuk hati berputar | berselerak ke hati dan kembali | ruang kosong krim | depan | kiub 3D unjuran | kraf, merah, krim | kiri
+- K219-TerraceHop: bungkusan melompat dari rumah teres ke rumah teres | lantunan berantai, pintu mengangguk | jalan rumah teres | sisi | papercut berlapis | pastel, kraf | atas
+- K220-RiverRelief: bot kecil membawa bungkusan ke kampung air | bot terapung, ombak bergerak, lampu | sungai senja | sisi jauh | ukiyo-e cetak kayu | nila, jingga, krim | atas kanan
+- K221-VacuumSeal: beg vakum mengecut rapat pada bungkusan | udara ditarik, bar pemanas menyala | meja keluli | sisi | keratan rentas teknikal | keluli, hijau limau | kanan atas
+- K222-OneLineTwine: satu tali berterusan melukis kotak, biri-biri dan bulan | garis dilukis lalu dilepaskan | kertas kosong | depan | garis tunggal | putih, coklat, emas | bawah
+- K223-CouponRoll: gulungan kupon berlubang bentuk lembu dan kambing | kupon keluar beralun, terkoyak | ruang grafik ceria | sisi | Memphis | kuning, ungu, tosca | kiri
+- K224-TentTableRow: meja panjang bawah kanopi dengan beg agihan | kanopi beralun, beg diisi beransur | padang masjid | satu titik lenyap | gouache siang | hijau, putih, biru | atas
+- K225-DulangSplit: dulang besar terbahagi kepada empat pinggan jiran | potongan meluncur keluar dan kembali | tikar mengkuang | top-down | kertas rata + bayang | tembaga, daun, krim | tepi kanan
+- K226-LightBridge: dua rumah atas bukit disambung jambatan cahaya, bungkusan menyeberang | lampu berlari, bungkusan meluncur | lembah malam | sisi jauh | bokeh malam | biru malam, emas | atas
+- K227-FairMobile: mobil kinetik tiga bungkusan seimbang | lengan berputar dan condong | galeri putih | depan | seni kinetik minimal (bergantung) | putih, merah, hitam | kiri
+- K228-RobotGrid: robot gudang mengangkut rak bungkusan | robot bergerak ikut grid | lantai gudang | top-down | grid UI gelap | grafit, hijau neon lembut, amber | kanan
+- K229-PhoneShares: telefon memilih bahagian korban, ikon haiwan dan bar | kad menatal, bar penuh, denyut tekan | atas permukaan gradient | serong depan | UI kaca | lavender, hijau, putih | kiri
+- K230-SevenPiecePuzzle: puzzle kayu lembu tujuh kepingan | kepingan terangkat bergilir dan masuk | meja kayu | top-down | mainan kayu | tujuh warna, maple | kiri
+- K231-CanLine: tin daging korban berlabel biri-biri di barisan pengetinan | penutup turun, tin bergerak | kilang makanan | sisi | poster retro | merah, krim, teal | atas
+- K232-BasketWheel: roda besar membawa bungkusan dari kampung lembah ke kampung bukit | roda berputar ikut simetri, bakul kekal tegak | lereng bukit | sisi | diorama tanah liat | kelabu ungu, amber, hijau | atas
+- K233-FridgeMagnets: magnet biri-biri dan bulan pada pintu peti | magnet menyusun semula jadi bulatan | dapur | makro depan | plastik berkilat | pudina, merah, kuning | kanan
+- K234-VoxelStack: bungkusan voxel membina piramid | bata demi bata naik dan turun | platform terapung | isometrik | voxel | ungu muda, kraf, merah | kiri
+- K235-SheepBank: tabung biri-biri seramik menelan syiling polos | syiling jatuh, tabung menganjal | studio | sisi | 3D seramik berkilat | merah jambu, emas | kiri
+- K236-BlanketFold: selimut bulu derma berlipat dan bertimbun | lipatan jatuh, timbunan bernafas | rak kabin | depan | rajutan | merah tua, krim, hijau | kanan
+- K237-MealBoxFill: kotak bekal berpetak diisi nasi, kari, sayur, kurma | isi muncul petak demi petak | meja derma | top-down | knolling rata | kuning, hijau, koral | kiri
+- K238-SolarColdBox: peti sejuk vaksin-gaya solar untuk daging di kampung terpencil | tenaga mengalir, kompresor berputar | pelan teknikal | elevasi | blueprint | biru, putih | kanan
+- K239-PaperBagParade: beg kertas mengembang, berjalan dan penuh | setiap beg mengembang bergilir | pentas kertas | depan | stop motion kertas | kraf, merah jambu, biru | atas
+- K240-OrigamiFleet: perahu kertas membawa bungkusan kecil di anak sungai | hanyut, berputar halus, riak | sungai taman | udara | origami | putih, hijau air | kiri
+- K241-EndlessTable: meja panjang merentas bukit dan rumah, alas berjalan membawa hidangan | alas dan hidangan mengalir melepasi pintu rumah | desa berbukit | depan | seni rakyat | merah, hijau, hitam | atas
+- K242-RippleVillage: titisan membentuk gelombang yang menyalakan rumah | gelang riak, rumah terapung naik | tasik malam | serong | konsentrik minimal | hijau tua, emas | atas
+- K243-CascadeBowls: mangkuk kaca bertingkat melimpah butir cahaya | butir melimpah ke mangkuk bawah | ruang gelap | depan | zarah canvas | emas, hitam | kiri
+- K244-SnowSled: kereta luncur berisi bungkusan di pekan bersalji Balkan | salji turun, tanglung berayun, lereng bergerak | pekan kubah salji | sisi | buku cerita musim sejuk | biru, putih, merah | atas
+- K245-CubbyWall: dinding petak kayu bertandan bungkusan, tangga beroda | tangga meluncur, petak terisi | stor komuniti | depan | ilustrasi kayu mid-century | walnut, mustard, teal | tepi kiri
+- K246-GlassOffering: mangkuk, gandum dan roti dalam kaca warna | cahaya merentas panel | tingkap | depan | stained glass | rubi, zamrud, amber | tengah bawah
+- K247-NeonBag: papan neon beg hadiah dan rumah | tiub menyala berturut, denyut hati | dinding bata malam | depan | neon | pink, sian | kiri
+- K248-BlockPrintShare: corak cap blok bakul, biri-biri, daun | corak menggelongsor pepenjuru, blok bertukar | kain | rata | cetak blok | indigo, kunyit, krim | seluruh (tenang)
+- K249-XrayBelt: imbasan sinar-X bungkusan di tali sawat | garis imbas menyapu, isi terdedah | mesin pengimbas | sisi | x-ray | biru, jingga, hijau | atas
+- K250-AlleyTray: talam meluncur di tali antara dua tingkap bertentangan | talam ulang-alik, langsir, bayang bulan | lorong sempit Mediterranean | bawah ke atas | noir cahaya bulan | nila, kuning hangat | tengah

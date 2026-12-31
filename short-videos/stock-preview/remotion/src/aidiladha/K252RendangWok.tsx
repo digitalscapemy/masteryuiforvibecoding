@@ -1,0 +1,25 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {Ctx, mod1} from '../ramadan/M201CompassConstruct';
+import {at, clip, E, glow, lin, P, R, rad, Scene, shadow, steam} from './K201ParcelFold';
+
+/** Rendang pekat dari atas: sudip kayu mengelilingi kuali, ketulan bergerak, minyak menggelegak. */
+const CX = 740, CY = 545, r0 = mulberry32(28), CH = Array.from({length: 34}, (_, i) => ({a: r0() * TAU, d: Math.sqrt((i + 0.6) / 34) * 330, s: 0.8 + r0() * 0.5, q: r0()}));
+const st = (g: Ctx) => {
+  g.fillStyle = '#6b7a3a'; g.fillRect(0, 0, W, H); const r = mulberry32(6); for (let i = -2; i < 12; i++) at(g, i * 200, 540, () => { P(g, 'M-104 -700H104V700H-104Z', lin(g, -104, 0, 104, 0, ['#5e8a3c', '#4d7a38', '#69964a'][(i + 3) % 3], '#7fa855', '#4b7434')); for (let k = -30; k < 30; k++) P(g, `M0 ${k * 26}L104 ${k * 26 - 44}M0 ${k * 26}L-104 ${k * 26 - 44}`, null, 'rgba(25,60,20,0.2)', 3); P(g, 'M0 -700V700', null, '#c3d88a', 9); }, 0.24); g.fillStyle = rad(g, 640, 380, 1350, 'rgba(255,240,180,0.2)', 'rgba(10,25,5,0.6)'); g.fillRect(0, 0, W, H);
+  // bahan di kanan
+  at(g, 1480, 230, () => { shadow(g, 14, 20, 150, 140, 0.5); E(g, 0, 0, 122, 122, '#e8dcc2'); E(g, 0, 0, 100, 100, '#a82a1e'); for (let i = 0; i < 60; i++) E(g, (r() - 0.5) * 150, (r() - 0.5) * 150, 4, 3, i % 2 ? '#ffd27a' : '#d9442c'); }); at(g, 1700, 520, () => { for (let i = 0; i < 4; i++) at(g, i * 24 - 40, i * 14, () => { P(g, 'M-6 -170C10 -60 14 60 4 170C-14 60 -18 -60 -6 -170Z', lin(g, -14, 0, 14, 0, '#e9efb8', '#a9c26a')); }, 0.3 + i * 0.09); }); at(g, 1500, 820, () => { for (let i = 0; i < 5; i++) at(g, 0, 0, () => { E(g, 8, -76, 36, 80, 'rgba(10,30,5,0.35)'); P(g, 'M0 0C-44 -40 -40 -120 0 -160C40 -120 44 -40 0 0Z', i % 2 ? '#2f6b34' : '#3f8240', '#1d4a24', 3); P(g, 'M0 0V-150', null, '#9cc97c', 4); }, i * 1.256); });
+  shadow(g, CX + 34, CY + 50, 580, 560, 0.6);
+};
+const dr = (g: Ctx, t: number) => {
+  for (const s of [-1, 1]) P(g, `M${CX + s * 450} ${CY - 74}C${CX + s * 590} ${CY - 84} ${CX + s * 590} ${CY + 84} ${CX + s * 450} ${CY + 74}`, null, '#17181b', 38); E(g, CX, CY, 478, 478, rad(g, CX - 160, CY - 190, 800, '#6c6f76', '#2f3136', '#101114')); E(g, CX, CY, 440, 440, rad(g, CX + 120, CY + 150, 620, '#4a4d54', '#1f2023', '#0c0c0e'));
+  E(g, CX, CY, 396, 396, '#3b1a0c'); E(g, CX, CY, 388, 388, rad(g, CX - 90, CY - 110, 560, '#a65a25', '#7c3a15', '#4a1f0c')); const A = t * TAU * 2, sx = CX + Math.cos(A) * 220, sy = CY + Math.sin(A) * 220; clip(g, () => g.arc(CX, CY, 388, 0, TAU), () => {
+    for (let k = 0; k < 9; k++) { const p: string[] = []; for (let i = 0; i <= 60; i++) { const a = (i / 60) * 5 + A * 1 - 5.2, d = 60 + k * 38 + 12 * Math.sin(a * 3 + k); p.push(`${i ? 'L' : 'M'}${CX + Math.cos(a) * d} ${CY + Math.sin(a) * d}`); } P(g, p.join(''), null, k % 2 ? 'rgba(230,140,60,0.34)' : 'rgba(50,18,6,0.4)', 11, false); }
+    for (let i = 0; i < 40; i++) { const u = mod1(t * (2 + (i % 3)) + i * 0.37), a = i * 2.4 + t * TAU, d = 380 * Math.sqrt((i + 0.5) / 40), q = Math.sin(u * Math.PI); E(g, CX + Math.cos(a) * d, CY + Math.sin(a) * d, 17 * q, 15 * q, 'rgba(255,170,70,0.55)', `rgba(255,214,130,${0.8 * q})`, 2.5); }
+    for (const c of CH) { const x0 = CX + Math.cos(c.a + t * TAU) * c.d, y0 = CY + Math.sin(c.a + t * TAU) * c.d, dx = x0 - sx, dy = y0 - sy, l = Math.hypot(dx, dy) || 1, ps = 60 * Math.exp(-((l / 110) ** 2)), x = x0 + (dx / l) * ps, y = y0 + (dy / l) * ps; at(g, x, y, () => { E(g, 6, 9, 50, 40, 'rgba(25,8,2,0.5)'); P(g, 'M-50 -20C-48 -36 -30 -38 -12 -34L30 -38C48 -36 52 -22 50 -4L52 20C50 36 34 38 14 34L-28 38C-46 36 -52 24 -48 6Z', rad(g, -14, -18, 84, '#a4602f', '#6b3315', '#3b180a')); P(g, 'M-42 -22C-36 -32 -20 -30 -10 -28L28 -31C40 -30 44 -22 42 -12C20 -16 -20 -14 -42 -8Z', 'rgba(224,150,84,0.5)'); P(g, 'M-34 8L-6 5M8 10L36 7M-24 22L8 19', null, 'rgba(30,8,0,0.4)', 4); E(g, -16, -20, 13, 5, 'rgba(255,230,180,0.6)', null, 0, -0.3); }, c.q * 6 + t * TAU, c.s); }
+    for (let i = 0; i < 26; i++) { const a = i * 1.7 + t * TAU, d = 40 + ((i * 71) % 330); at(g, CX + Math.cos(a) * d, CY + Math.sin(a) * d, () => { i % 3 ? R(g, -11, -3, 22, 6, 3, i % 3 === 1 ? '#c8321f' : '#3f7a35') : P(g, 'M-26 0C-10 -13 14 -13 26 0C14 13 -10 13 -26 0Z', '#4c8a3c', '#2b5a26', 2); }, i + t * TAU); }
+  });
+  const sa = A + 0.5; void sa; at(g, sx, sy, () => { g.save(); g.translate(22, 34); P(g, 'M-20 -40L-14 -520H18L22 -40Z', 'rgba(15,4,0,0.35)'); g.restore(); P(g, 'M-17 -40C-13 -200 -14 -380 -16 -540C-14 -556 16 -556 18 -540C16 -380 17 -200 19 -40Z', lin(g, -18, 0, 20, 0, '#e2a968', '#b97a40', '#7d4a22')); P(g, 'M-50 -50C-56 0 -50 60 0 76C50 60 56 0 50 -50C30 -70 -30 -70 -50 -50Z', lin(g, -50, 0, 50, 0, '#e8b377', '#c18549', '#8a5427')); P(g, 'M-44 30C-30 66 30 66 44 30C30 90 -30 90 -44 30Z', '#7c3a15'); for (const x of [-20, 0, 20]) P(g, `M${x} -52V20`, null, 'rgba(110,60,20,0.3)', 3); }, 0.7 + 0.3 * Math.sin(A));
+  steam(g, CX, CY + 80, 560, 420, t, 16, '255,244,225', 0.15, 3);
+};
+export const K252RendangWok: React.FC = () => <Scene st={st} dr={dr} grain={0.12} />;

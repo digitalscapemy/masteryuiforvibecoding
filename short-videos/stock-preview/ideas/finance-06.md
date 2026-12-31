@@ -1,0 +1,53 @@
+# finance-06: perumahan dan hartanah (W251–W300)
+Format: `- <id>: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
+
+- W251-HouseOfCards: rumah dibina daripada daun terup kosong | goyah, kad gugur dan naik semula | meja hijau | hadapan | SVG 2D sinematik | hijau baldu, krim, merah | kiri
+- W252-SeabedHouse: rumah terdampar di dasar laut (gadai janji bawah air) | rumpai beralun, ikan melintas tingkap, buih cerobong | dasar laut | sisi | laut dalam bergradien | teal, jingga | kanan atas
+- W253-BlankYardSign: papan tanda hartanah kosong di halaman | papan berayun, daun gugur | halaman musim luruh | sisi dekat | gouache | jingga, hijau lumut | kiri
+- W254-HouseKeyTag: kunci rumah dengan tag berbentuk rumah tergantung pada cangkuk | berayun, kilau | dinding kosong | makro | makro logam | loyang, biru debu | kiri
+- W255-GhostSuburb: deretan rumah terbiar | parallax menatal, tumbleweed | pinggir kota senja | sisi menatal | siluet berlapis | ungu, jingga berdebu | atas
+- W256-BoardedWindow: tingkap dipaku papan, cahaya dalam berkelip | papan longgar berayun, cahaya | dinding papan luntur | makro hadapan | tekstur kayu realis | kelabu biru, ambar | kanan
+- W257-ConcreteSkeletons: rangka menara tak siap dengan kren terbiar | kren berputar perlahan, kabus | tapak terbengkalai | luas rendah | kabus atmosfera | kelabu, pic | atas
+- W258-GlassHouse: rumah kaca dilontar batu | batu melayang, retak jaring merebak dan pulih | padang senja | tiga suku | kaca lutsinar | pastel pelangi | kiri
+- W259-RooflineChart: deretan rumah yang tingginya menjadi carta jatuh | rumah memanjang dan menyusut | latar rata | hadapan | Bauhaus | merah, biru tua, krim | kanan atas
+- W260-SinkholeHouse: lubang benam menelan rumah | rumah turun, tanah gugur, naik semula | blok perumahan | isometrik | isometrik | hijau, perang, merah | kanan
+- W261-ErodingCliffHome: rumah di hujung tebing terhakis | ombak memukul, batu jatuh | tepi laut | sisi | lukisan minyak palet | biru gelap, oker | kiri atas
+- W262-SplitHouse: rumah terbelah dua | belahan menjauh dan bercantum | kertas berlapis | hadapan | papercut | biru, krim, koral | atas
+- W263-OvergrownLawn: rumah terbiar ditelan rumput tinggi, mesin rumput berkarat | rumput membesar, rama-rama | halaman | hadapan dekat | flat vektor | hijau, langit, kuning | atas
+- W264-VacantRoom: ruang tamu kosong selepas pindah | cahaya tingkap merentas lantai, habuk | dalam rumah | perspektif satu titik | perspektif 3D | pic, kelabu hangat | tengah dinding
+- W265-LockedFrontDoor: pintu depan dengan rantai mangga dan notis kosong | notis berkibar, bayang pokok | beranda | hadapan | SVG 2D sinematik | hijau tua, bata | kanan
+- W266-MoneyPitHouse: rumah rakus menelan syiling melalui pintu | pintu mengunyah, syiling melompat masuk, bumbung melantun | jalan komik | hadapan | komik halftone | kuning, merah, biru | kiri
+- W267-TowedHome: rumah ditunda atas treler rendah | roda, jalan bergerak, langsir | lebuh raya padang | sisi menatal | poster retro | jingga, teal, krim | atas
+- W268-SnowGlobeHome: rumah dalam bebola salji | salji berpusar | rak kayu | dekat | kaca lutsinar | biru malam, emas | kiri
+- W269-ErasedBlueprint: pelan rumah separuh dipadam | garis dilukis dan hilang | kertas biru | pelan atas | blueprint | biru, putih | kanan
+- W270-NeonHomeDrop: rumah neon dengan anak panah jatuh | panah berlari turun, kerlip | dinding konkrit basah | hadapan | neon | merah, turquoise | kiri
+- W271-PixelTownLights: pekan piksel lampu rumah padam | menatal, lampu padam nyala, asap | pekan malam | sisi | pixel art | biru, kuning, pic | atas
+- W272-CandleHouse: lilin berbentuk rumah meleleh | api, titisan lilin | meja gelap | dekat | lilin lut cahaya | krim, jingga, hitam | kanan
+- W273-AtticLeaks: bumbung bocor dan baldi dalam loteng | titisan, riak baldi, hujan | loteng | keratan rentas | keratan rentas | biru hujan, kuning | kanan
+- W274-HomeSeesaw: jongkang-jongket rumah lawan timbunan syiling | senget silih berganti | padang kosong | sisi | mid-century | pic, hijau, mustard | atas
+- W275-PeelingWallpaper: kertas dinding corak rumah tertanggal | jalur menggulung turun naik, bata terdedah | dinding bilik | hadapan rata | grid geometri | terakota, pudina | tengah
+- W276-StairToHome: tangga tak berkesudahan ke rumah yang menjauh | anak tangga bergerak, rumah terapung | awan | sisi | surreal minimalis | lilac, putih, kuning | kiri atas
+- W277-EmptyBirdhouse: rumah burung kosong atas tiang | bulu jatuh, dahan bergoyang, salji nipis | laman musim sejuk | dekat | cat air | biru kelabu, merah | kanan
+- W278-BrickByBrick: dinding bata berbentuk rumah hilang bata demi bata | bata keluar dan masuk | studio | hadapan | tekstur berbutir | bata, krim | kiri
+- W279-ShrinkingHome: pita ukur mengecil bersama rumah | pita ditarik masuk, rumah mengecut | meja arkitek | sisi | flat vektor | kuning, arang, putih | atas
+- W280-VacantLots: blok bandar isometrik, bangunan tenggelam tinggalkan lot | bangunan turun naik beralun | grid bandar | isometrik | isometrik | putih, ungu, hijau limau | sudut
+- W281-PropertyBoard: papan permainan generik dengan rumah dan dadu | dadu berguling, rumah melompat | meja | top-down | top-down | hijau, merah, krim | tengah
+- W282-FloorplanLights: pelan lantai, bilik gelap satu demi satu | lampu padam nyala, pintu berayun | denah | top-down | visualisasi data | biru gelap, kuning | kanan
+- W283-FoundationCrack: retak asas rumah di bawah tanah | retak membuka, air meresap, akar | bawah rumah | keratan rentas | arang dan pensel | sepia, kelabu | kiri
+- W284-ExcavatorBite: jengkaut mengunyah bangunan pangsapuri | lengan bergerak, serpihan, debu | tapak roboh | sisi | konstruktivis | merah, hitam, krim | atas kiri
+- W285-RoofLiftOff: bumbung rumah tercabut angin | bumbung naik turun, langsir, daun | dataran berangin | sisi | gaya ukiyo-e | nila, krim, merah | kiri
+- W286-HouseConveyor: rumah atas tali sawat menuju pengisih | rumah bergerak, lengan menolak | kilang | sisi | flat vektor | ungu, jingga, pudina | atas
+- W287-QuiltVillage: selimut tampal rumah terbuka jahitannya | tampalan menggulung, benang | selimut | top-down | bordir | merah pudar, biru, krim | tengah
+- W288-LinocutTerrace: rumah teres cetakan lino, cerobong berhenti | asap, awan, kucing tiada | bukit | hadapan | woodcut | hijau hitam, krim | atas
+- W289-CoinSlopeHome: rumah menggelongsor di lereng syiling | syiling runtuh, rumah senget | bukit emas | sisi | claymation | emas, ungu | kiri atas
+- W290-LoneChimney: hanya cerobong dan pendiang bata tinggal di padang | api pendiang, asap, lalang | padang kosong | hadapan | surreal minimalis | pasir, biru, merah | kanan
+- W291-FloatingPlotIsland: pulau terapung dengan rumah kehilangan ketulan tanah | terapung, ketulan jatuh | angkasa lembut | tiga suku | low-poly | hijau, ungu, pic | kiri
+- W292-DownsizeZoom: zum tanpa henti melalui pintu rumah yang makin kecil | zum masuk | ruang berwarna | hadapan | terowong perspektif | pelangi pudar | tepi
+- W293-DrainedPool: kolam renang villa kering dan retak | daun berpusar, bayang palma, titisan | villa terbiar | top-down | top-down | turquoise pudar, pasir | kiri
+- W294-StillPlayground: buaian kosong di taman perumahan | buaian berayun, kabus | taman rumah pangsa | sisi | kabus atmosfera | hijau kelabu, kuning | kanan
+- W295-ExplodedHome: rumah exploded view | bumbung, tingkat, asas berpisah dan bercantum | studio | isometrik | exploded view | putih, jingga, biru | sisi
+- W296-OneLineHome: satu garisan menjadi rumah lalu jatuh jadi graf | garis mengalir | kertas | hadapan | line art | krim, hitam, merah | atas
+- W297-FadingCulDeSac: pelan jalan buntu, rumah lenyap | rumah mengecil hilang dan muncul, kereta bergerak | kejiranan | aerial | peta kontur | hijau pudar, putih | kanan
+- W298-HermitCrabHomes: umang-umang mencari cangkerang rumah | berjalan, menukar rumah, mata bergerak | pantai plastisin | sisi | claymation | merah jambu, pasir | kiri
+- W299-ErasedDoodle: contengan krayon rumah dipadam pemadam | pemadam menggosok, garis kembali | kertas grid | top-down | krayon | putih, biru, merah | kanan
+- W300-TimberRebuild: rangka kayu rumah baru didirikan waktu fajar | tiang naik, bumbung dipasang | bukit pagi | tiga suku | wireframe 3D pejal | kayu, pic, biru | kiri

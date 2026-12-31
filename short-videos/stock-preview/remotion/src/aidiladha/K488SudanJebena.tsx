@@ -1,0 +1,42 @@
+import React from 'react';
+import {f1, H, Lg, lit, mod, mulberry32, Rg, Svg, times, useT, Vig, W, wave} from './K401CounterchangeCamels';
+
+/** Gerai kopi Sudan bawah pokok: jebena atas arang menyala, cawan kecil, bangku tali rendah; tompok cahaya daun bergerak di pasir. */
+const Stool: React.FC<{x: number; y: number; s: number; c: string; c2: string}> = ({x, y, s, c, c2}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}><ellipse cx={14} cy={104} rx={130} ry={18} fill="#4a2410" opacity={0.4} />{[[-88, 0], [88, 0], [-66, -34], [66, -34]].map(([u, v], i) => <path key={i} d={`M${u} ${v}L${u * 1.08} ${v + 104}`} stroke={i > 1 ? '#5a3418' : '#8a5630'} strokeWidth={17} strokeLinecap="round" />)}<path d="M-88 58H88M-66 24H66" stroke="#6b4022" strokeWidth={10} /><path d="M-104 0L-74 -46H74L104 0Z" fill={c} stroke="#6b4022" strokeWidth={9} strokeLinejoin="round" />{times(9, (i) => <path key={i} d={`M${-84 + i * 21} -4L${-60 + i * 15} -42`} stroke={i % 2 ? c2 : lit(c, 0.3)} strokeWidth={8} />)}{times(4, (i) => <path key={i} d={`M${-96 + i * 7} ${-10 - i * 10}H${96 - i * 7}`} stroke={c2} strokeWidth={5} opacity={0.75} />)}</g>
+);
+export const K488SudanJebena: React.FC = () => {
+  const t = useT(), r = mulberry32(14);
+  return (
+    <Svg bg="#d99a62">
+      <defs>
+        <Lg id="wl" x2={1} s={[[0, '#2f8f9a'], [0.6, '#3fa3a8'], [1, '#26727f']]} /><Lg id="gd" s={[[0, '#e2aa70'], [1, '#b06f3c']]} /><Rg id="hot" s={[[0, '#ffd27a', 0.85], [0.4, '#ff8a3a', 0.45], [1, '#ff6a1a', 0]]} /><Rg id="dp" s={[[0, '#fff3c4', 0.8], [0.6, '#fff3c4', 0.5], [1, '#fff3c4', 0]]} /><Lg id="jb" x2={1} y2={0.4} s={[[0, '#8a4a2c'], [0.4, '#5f2f1c'], [1, '#2f150c']]} /><Lg id="sh" x2={1} y2={0} s={[[0, '#2a120a', 0.5], [1, '#2a120a', 0]]} />
+      </defs>
+      {/* dinding biru berlukis */}
+      <rect width={W} height={700} fill="url(#wl)" /><path d={times(200, () => { const x = r() * W, y = r() * 690; return `M${f1(x)} ${f1(y)}q${f1(10 + r() * 20)} ${f1(-4 + r() * 8)} ${f1(26 + r() * 40)} 0`; }).join('')} stroke="#1f5f6b" strokeOpacity={0.22} strokeWidth={4} fill="none" /><rect y={520} width={W} height={180} fill="#f2e2c0" /><path d={times(26, (i) => `M${i * 76 - 10} 700L${i * 76 + 28} 560L${i * 76 + 66} 700Z`).join('')} fill="#d8583a" /><path d={times(26, (i) => `M${i * 76 + 12} 700L${i * 76 + 28} 640L${i * 76 + 44} 700Z`).join('')} fill="#f2b33a" /><path d={`M0 522H${W}`} stroke="#d8583a" strokeWidth={11} />
+      <rect y={696} width={W} height={H - 696} fill="url(#gd)" />
+      <path d={times(520, () => `M${f1(r() * W)} ${f1(710 + r() * 370)}h.1`).join('')} stroke="#8a5028" strokeOpacity={0.4} strokeWidth={4.4} strokeLinecap="round" />
+      {/* batang pokok */}
+      <path d="M1640 730C1600 560 1660 420 1600 200C1580 120 1540 40 1500 -30H1760C1740 60 1740 160 1770 240C1800 400 1780 560 1810 730C1840 760 1880 770 1920 776V800H1540C1580 780 1630 770 1640 730Z" fill="#7a5236" /><path d="M1740 -30C1720 120 1760 300 1750 460C1750 560 1770 680 1790 740M1640 -20C1660 120 1690 240 1680 420C1676 560 1670 660 1676 740M1700 100C1690 260 1720 380 1712 560" stroke="#553520" strokeWidth={11} fill="none" strokeLinecap="round" /><path d="M1600 200C1500 150 1400 150 1290 90" stroke="#7a5236" strokeWidth={52} fill="none" strokeLinecap="round" />
+      {/* tompok cahaya */}
+      {times(46, (i) => { const x = 60 + r() * 1800, y = 730 + r() * 330, R = 24 + r() * 46; return <ellipse key={i} cx={f1(x + 22 * wave(t, 1, i * 0.07) + 8 * wave(t, 3, i * 0.13))} cy={f1(y + 7 * wave(t, 1, i * 0.07 + 0.2))} rx={f1(R)} ry={f1(R * 0.42)} fill="url(#dp)" opacity={f1((0.5 + 0.35 * wave(t, 2, i * 0.17)) * 100) / 100} />; })}
+      {times(26, (i) => { const x = 700 + r() * 1200, y = 40 + r() * 460, R = 20 + r() * 34; return <ellipse key={i} cx={f1(x + 24 * wave(t, 1, i * 0.07))} cy={f1(y + 9 * wave(t, 2, i * 0.1))} rx={f1(R)} ry={f1(R * 0.8)} fill="url(#dp)" opacity={f1((0.32 + 0.24 * wave(t, 2, i * 0.13)) * 100) / 100} />; })}
+      <Stool x={640} y={830} s={1.02} c="#e2b45a" c2="#d8432f" /><Stool x={1560} y={860} s={1.1} c="#5fae8a" c2="#fff0cf" />
+      {/* meja rendah + set kopi */}
+      <g transform="translate(1110 760)"><ellipse cx={30} cy={236} rx={390} ry={34} fill="#4a2410" opacity={0.42} />{[-250, 270].map((x) => <path key={x} d={`M${x} 60L${x * 1.06} 226`} stroke="#6b4022" strokeWidth={24} strokeLinecap="round" />)}<path d="M-330 44L-270 -30H300L356 44Z" fill="#a86f3f" /><path d="M-330 44H356V74H-330Z" fill="#7a4a28" /><path d="M-310 30H336M-296 12H322M-284 -6H310M-274 -20H300" stroke="#8a5630" strokeWidth={4} />
+        {/* tungku arang */}
+        <g transform="translate(20 6)"><circle cy={-52} r={f1(230 + 16 * wave(t, 3))} fill="url(#hot)" /><path d="M-92 -56L-66 14H66L92 -56Z" fill="#b8552f" /><path d="M20 -56L30 14H66L92 -56Z" fill="#7a2f18" /><path d="M-60 -10h32v18h-32zM28 -10h32v18h-32z" fill="#ff9a3a" opacity={0.75 + 0.25 * wave(t, 4)} /><ellipse cy={-56} rx={94} ry={20} fill="#3a1a10" />{times(17, (i) => { const x = -74 + ((i * 37) % 150), y = -62 + ((i * 13) % 14), g = 0.5 + 0.5 * wave(t, 2 + (i % 3), i * 0.19); return <g key={i}><rect x={x - 12} y={y - 8} width={24} height={16} rx={4} transform={`rotate(${(i * 47) % 90} ${x} ${y})`} fill="#2a1410" /><rect x={x - 9} y={y - 5} width={18} height={10} rx={3} transform={`rotate(${(i * 47) % 90} ${x} ${y})`} fill="#ff6a1f" opacity={f1((0.35 + 0.65 * g) * 100) / 100} /></g>; })}
+          {/* jebena */}
+          <g transform={`translate(0 -58) rotate(${f1(0.8 * wave(t, 2))})`}><path d="M-22 -196C-20 -160 -30 -140 -58 -116C-104 -76 -100 -12 -52 4H52C100 -12 104 -76 58 -116C30 -140 20 -160 22 -196Z" fill="url(#jb)" /><path d="M-64 -100C-88 -74 -88 -30 -58 -12" stroke="#c98a5f" strokeWidth={11} strokeOpacity={0.6} fill="none" strokeLinecap="round" /><path d="M54 -110C110 -150 104 -196 26 -180" stroke="#4a2214" strokeWidth={19} fill="none" strokeLinecap="round" /><path d="M-40 -128C-84 -140 -104 -170 -116 -202L-96 -210C-86 -184 -66 -166 -34 -158Z" fill="#5f2f1c" /><path d="M-30 -194H30L22 -216H-22Z" fill="#8a4a2c" /><path d="M-13 -216C-20 -244 20 -244 13 -216Z" fill="#d9b26f" /><path d="M-80 -66Q0 -46 80 -66M-84 -50Q0 -30 84 -50" stroke="#e2b45a" strokeWidth={5} strokeDasharray="8 8" fill="none" /></g>
+          {times(3, (k) => <path key={k} d={'M' + times(22, (i) => { const u = i / 21, x = (k === 2 ? 0 : -106 + k * 10) + u * 60 + 26 * u * Math.sin(u * 7 + k * 2 - 6.28318 * t * 2), y = -272 - u * 330 + (k === 2 ? -30 : 0); return `${f1(x)} ${f1(y)}`; }).join('L')} stroke="#ffffff" strokeOpacity={0.36 - k * 0.07} strokeWidth={20 - k * 4} fill="none" strokeLinecap="round" />)}</g>
+        {/* cawan fincan + gula + halia */}
+        {[-226, -158, 190, 256].map((x, i) => <g key={x} transform={`translate(${x} ${i % 2 ? 4 : 18})`}><ellipse cy={6} rx={38} ry={10} fill="#f6efe0" /><ellipse cy={5} rx={24} ry={5} fill="#c9b690" /><path d="M-24 -34C-22 -8 -14 2 0 2S22 -8 24 -34Z" fill="#fffaf0" /><path d="M-22 -22Q0 -12 22 -22" stroke={i % 2 ? '#2f8f9a' : '#d8432f'} strokeWidth={6} fill="none" /><ellipse cy={-34} rx={24} ry={7} fill="#f0e6d2" /><ellipse cy={-33} rx={19} ry={5} fill="#3a1a0e" /><path d={`M-4 -42Q${f1(-12 + 7 * wave(t, 2, i * 0.2))} -62 -2 -78T${f1(-6 + 8 * wave(t, 2, i * 0.2 + 0.3))} -108`} stroke="#ffffff" strokeOpacity={0.45} strokeWidth={6} fill="none" strokeLinecap="round" /></g>)}
+        <g transform="translate(-92 24)"><path d="M-34 -26H34L24 6H-24Z" fill="#d9a441" /><ellipse cy={-26} rx={34} ry={9} fill="#fffdf4" /><path d="M-20 -30L0 -44L22 -30Z" fill="#fffdf4" /></g>
+      </g>
+      {/* daun atas */}
+      {times(120, (i) => { const x = 560 + r() * 1400, y = -30 + r() ** 1.6 * 250 + (x > 1500 ? 0 : -((1500 - x) * 0.05)); return <path key={i} transform={`translate(${f1(x)} ${f1(y)}) rotate(${f1(r() * 180 + 9 * wave(t, 1, -x / 1900 + r() * 0.2) + 4 * wave(t, 3, r()))}) scale(${f1(0.9 + r() * 0.7)})`} d="M0 0C-16 14 -16 42 0 62C16 42 16 14 0 0Z" fill={['#3f7a3a', '#5f9a48', '#2f5f30', '#8fbf5a'][i % 4]} />; })}
+      {times(6, (i) => { const u = mod(i / 6 + t), x = 700 + ((i * 317) % 1000) + 60 * wave(t, 1, i * 0.23), y = 120 + u * 760; return <path key={i} transform={`translate(${f1(x)} ${f1(y)}) rotate(${f1(i * 60 + 360 * t)}) scale(0.8)`} d="M0 -22C-12 -10 -12 10 0 24C12 10 12 -10 0 -22Z" fill={i % 2 ? '#d9b23a' : '#8fbf5a'} opacity={Math.min(1, u * 8, (1 - u) * 8)} />; })}
+      <rect width={620} height={H} fill="url(#sh)" opacity={0.5} /><Vig c="#2a1208" o={0.36} />
+    </Svg>
+  );
+};

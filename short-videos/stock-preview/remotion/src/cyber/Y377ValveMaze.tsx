@@ -1,0 +1,42 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, useT, W, wave} from '../lib';
+
+/** Steampunk: labirin paip tembaga dan injap; wap, tolok dan cecair hijau bertukar laluan apabila injap berpusing bergilir. */
+const IN = '#20130c';
+const ss = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+const PIPES: {d: string; w: number; fl: number; dir: number}[] = [
+  {d: 'M-30 170H420V420H760V170H1180V360H1500V170H1960', w: 66, fl: 0, dir: 1}, {d: 'M-30 860H300V600H600V860H1010V600H1340V860H1960', w: 66, fl: 1, dir: 1},
+  {d: 'M180 -30V330H-30', w: 46, fl: 0, dir: -1}, {d: 'M1660 -30V300H1800V620H1960', w: 46, fl: 1, dir: 1}, {d: 'M880 1110V520H1240V1110', w: 46, fl: 0, dir: 1}, {d: 'M150 1110V720H440V1110', w: 40, fl: 1, dir: -1}, {d: 'M1570 1110V520H1680V1110', w: 40, fl: 0, dir: 1},
+];
+const VAL: {x: number; y: number; r: number; p: number; c: string}[] = [{x: 590, y: 420, r: 92, p: 0.08, c: '#b8322a'}, {x: 1340, y: 360, r: 84, p: 0.28, c: '#2f7a5c'}, {x: 805, y: 860, r: 92, p: 0.36, c: '#2f7a5c'}, {x: 1650, y: 860, r: 84, p: 0.68, c: '#b8322a'}, {x: 300, y: 720, r: 62, p: 0.18, c: '#c9932e'}, {x: 970, y: 170, r: 66, p: 0.58, c: '#c9932e'}];
+const GAU: [number, number, number, number][] = [[1060, 720, 74, 0.1], [100, 480, 78, 0.5], [1500, 640, 60, 0.7]];
+const RIV = (() => { const o: [number, number][] = []; for (let i = 0; i < 9; i++) for (let j = 0; j < 6; j++) o.push([i * 240 + 14, j * 216 + 14]); return o; })();
+const SCR = (() => { const r = mulberry32(10); return Array.from({length: 90}, () => `M${(r() * W).toFixed(0)} ${(r() * H).toFixed(0)}l${((r() - 0.5) * 90).toFixed(0)} ${((r() - 0.5) * 22).toFixed(0)}`).join(''); })();
+
+export const Y377ValveMaze: React.FC = () => {
+  const t = useT(), turn = (p: number) => ss(p, p + 0.12, t);
+  const flow = (k: number) => 0.5 + 0.5 * Math.cos(6.283 * (t - 0.25 + k * 0.5));
+  return (
+    <AbsoluteFill style={{background: '#1d2a22'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+        <defs><radialGradient id="bg" cx="0.45" cy="0.4" r="0.8"><stop offset="0" stopColor="#4a5f4c" /><stop offset="0.6" stopColor="#2c3d31" /><stop offset="1" stopColor="#121b15" /></radialGradient><radialGradient id="gf" cx="0.4" cy="0.35" r="0.8"><stop offset="0" stopColor="#fff8e2" /><stop offset="1" stopColor="#d9c79a" /></radialGradient><radialGradient id="st"><stop offset="0" stopColor="#f3ead6" stopOpacity="0.65" /><stop offset="1" stopColor="#f3ead6" stopOpacity="0" /></radialGradient><linearGradient id="br" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#ffdf9a" /><stop offset="0.5" stopColor="#c08a34" /><stop offset="1" stopColor="#6d4714" /></linearGradient></defs>
+        <rect width={W} height={H} fill="url(#bg)" />{[240, 480, 720, 960, 1200, 1440, 1680].map((x) => <path key={x} d={`M${x} 0V1080`} stroke="#121b15" strokeWidth={6} opacity={0.7} />)}{[216, 432, 648, 864].map((y) => <path key={y} d={`M0 ${y}H1920`} stroke="#121b15" strokeWidth={6} opacity={0.7} />)}{RIV.map(([x, y], i) => <g key={i}><circle cx={x} cy={y} r={9} fill="#121b15" /><circle cx={x - 2} cy={y - 2} r={7} fill="#6b8270" /></g>)}<path d={SCR} stroke="#8ba08d" strokeWidth={2} opacity={0.25} />
+        {/* paip kecil dahulu */}
+        {[...PIPES].sort((a, b) => a.w - b.w).map((q, i) => { const o = flow(q.fl); return <g key={i} fill="none" strokeLinejoin="round"><path d={q.d} stroke="#0a100c" strokeWidth={q.w + 14} opacity={0.5} transform="translate(12 18)" /><path d={q.d} stroke={IN} strokeWidth={q.w + 9} /><path d={q.d} stroke="#6b3517" strokeWidth={q.w} /><path d={q.d} stroke="#b0642f" strokeWidth={q.w * 0.72} transform={`translate(${-q.w * 0.07} ${-q.w * 0.09})`} /><path d={q.d} stroke="#e39a5c" strokeWidth={q.w * 0.3} transform={`translate(${-q.w * 0.17} ${-q.w * 0.19})`} /><path d={q.d} stroke="#ffe0b8" strokeWidth={q.w * 0.09} transform={`translate(${-q.w * 0.2} ${-q.w * 0.23})`} opacity={0.9} />
+          {/* tingkap kaca cecair */}
+          <path d={q.d} stroke={IN} strokeWidth={q.w * 0.36} strokeDasharray="96 124" transform="translate(4 5)" /><path d={q.d} stroke={o > 0.02 ? '#58e07a' : '#1d3a26'} strokeWidth={q.w * 0.25} strokeDasharray="90 130" strokeDashoffset={-3} transform="translate(4 5)" opacity={0.2 + 0.8 * o} /><path d={q.d} stroke="#e8ffd6" strokeWidth={q.w * 0.12} strokeDasharray="14 41" strokeDashoffset={-q.dir * t * 55 * 16} opacity={o} transform="translate(4 5)" strokeLinecap="round" /></g>; })}
+        {/* bebibir pada siku */}
+        {[[420, 170], [420, 420], [760, 420], [760, 170], [1180, 170], [1180, 360], [1500, 360], [1500, 170], [300, 860], [300, 600], [600, 600], [600, 860], [1010, 860], [1010, 600], [1340, 600], [1340, 860]].map(([x, y], i) => <g key={i}><circle cx={x} cy={y} r={52} fill={IN} /><circle cx={x} cy={y} r={46} fill="url(#br)" />{[0, 60, 120, 180, 240, 300].map((a) => <circle key={a} cx={x + 34 * Math.cos(a / 57.3)} cy={y + 34 * Math.sin(a / 57.3)} r={6} fill="#5a3a12" />)}<circle cx={x} cy={y} r={21} fill="#8f6420" stroke={IN} strokeWidth={4} /></g>)}
+        {/* gear */}
+        {[[1790, 440, 96, 14, 1], [560, 250, 66, 10, -1], [672, 268, 44, 8, 1]].map(([x, y, r, n, d], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${d * t * 360 * (i === 2 ? 5 : i === 1 ? 4 : 2)})`}>{Array.from({length: n}, (_, k) => <rect key={k} x={-10} y={-r - 14} width={20} height={26} rx={3} fill="#c08a34" stroke={IN} strokeWidth={4} transform={`rotate(${(k * 360) / n})`} />)}<circle r={r} fill="url(#br)" stroke={IN} strokeWidth={5} />{[0, 72, 144, 216, 288].map((a) => <circle key={a} cy={-r * 0.58} r={r * 0.2} fill="#2c3d31" stroke={IN} strokeWidth={4} transform={`rotate(${a})`} />)}<circle r={r * 0.22} fill="#6d4714" stroke={IN} strokeWidth={4} /></g>)}
+        {/* tolok */}
+        {GAU.map(([x, y, r, p], i) => <g key={i} transform={`translate(${x} ${y})`}><circle r={r + 13} fill={IN} cx={5} cy={8} opacity={0.6} /><circle r={r + 11} fill="url(#br)" stroke={IN} strokeWidth={5} /><circle r={r - 5} fill="url(#gf)" stroke={IN} strokeWidth={4} />{Array.from({length: 11}, (_, k) => <path key={k} d={`M0 ${-r + 11}V${-r + 25}`} stroke={k > 7 ? '#b8322a' : IN} strokeWidth={k % 5 ? 4 : 7} transform={`rotate(${-120 + k * 24})`} />)}<g transform={`rotate(${95 * wave(t, 1, p) + 6 * wave(t, 11, p)})`}><path d={`M-5 14L0 ${-r + 20}L5 14Z`} fill="#b8322a" /></g><circle r={9} fill={IN} /><path d={`M${-r * 0.6} ${-r * 0.4}A${r * 0.72} ${r * 0.72} 0 0 1 ${r * 0.1} ${-r * 0.7}`} stroke="#fff" strokeWidth={6} fill="none" opacity={0.8} strokeLinecap="round" /></g>)}
+        {/* injap */}
+        {VAL.map((v, i) => { const a = 180 * turn(v.p) + 180 * ss(v.p + 0.5 > 1 ? v.p - 0.5 : v.p + 0.5, (v.p + 0.5 > 1 ? v.p - 0.5 : v.p + 0.5) + 0.12, t); return <g key={i} transform={`translate(${v.x} ${v.y})`}><path d={`M${-v.r * 0.8} ${-v.r * 0.42}H${v.r * 0.8}V${v.r * 0.42}H${-v.r * 0.8}Z`} fill="url(#br)" stroke={IN} strokeWidth={6} /><circle r={v.r} cx={9} cy={14} fill="none" stroke="#0a100c" strokeWidth={24} opacity={0.5} /><g transform={`rotate(${a})`}>{[0, 45, 90, 135].map((q) => <path key={q} d={`M${-v.r} 0H${v.r}`} stroke={IN} strokeWidth={19} transform={`rotate(${q})`} />)}{[0, 45, 90, 135].map((q) => <path key={q} d={`M${-v.r} 0H${v.r}`} stroke={v.c} strokeWidth={11} transform={`rotate(${q})`} />)}<circle r={v.r} fill="none" stroke={IN} strokeWidth={31} /><circle r={v.r} fill="none" stroke={v.c} strokeWidth={22} />{Array.from({length: 16}, (_, k) => <path key={k} d={`M0 ${-v.r - 9}v18`} stroke={IN} strokeWidth={5} opacity={0.45} transform={`rotate(${k * 22.5})`} />)}<circle cy={-v.r} r={14} fill="#ffdf9a" stroke={IN} strokeWidth={4} /></g><path d={`M${-v.r * 0.84} ${-v.r * 0.6}A${v.r * 1.03} ${v.r * 1.03} 0 0 1 ${v.r * 0.1} ${-v.r * 1.03}`} stroke="#fff" strokeWidth={7} fill="none" opacity={0.55} strokeLinecap="round" /><circle r={v.r * 0.27} fill="url(#br)" stroke={IN} strokeWidth={5} /></g>; })}
+        {/* wap bocor */}
+        {[[420, 420, 1], [1340, 600, -1], [1500, 170, 1]].map(([x, y, d], j) => Array.from({length: 7}, (_, i) => { const k = (t * 5 + i / 7 + j * 0.3) % 1; return <circle key={`${j}${i}`} cx={x + d * (40 + k * 150) + 14 * Math.sin(i * 3 + k * 6)} cy={y - 40 - k * 170} r={20 + k * 78} fill="url(#st)" opacity={Math.sin(Math.PI * k) * (0.5 + 0.4 * wave(t, 1, j * 0.33))} />; }))}
+      </svg>
+    </AbsoluteFill>
+  );
+};

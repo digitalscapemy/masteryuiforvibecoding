@@ -1,0 +1,52 @@
+# medical-02: alat bilik kecemasan dan ICU (D051–D100)
+
+- D051-PaddleArc: dua pad defibrilator | arka elektrik menyambar antara keduanya | ruang gelap | hadapan | canvas tenaga | biru elektrik, hitam | atas bawah
+- D052-AedCabinet: kabinet AED dinding | pintu terbuka tutup, hati menyala | lobi | hadapan | ilustrasi flat | hijau, putih | kanan
+- D053-BedsideMonitor: monitor pesakit | tiga jalur gelombang menyapu | ICU gelap | hadapan | UI skrin | hitam, hijau, cyan, amber | tepi kiri
+- D054-VentilatorBellows: belos ventilator | naik turun dalam silinder kaca | meja klinik | rapat | kaca realistik | teal, kelabu | kiri
+- D055-DripChamber: kebuk titisan infusi | titisan jatuh, riak | latar bokeh | makro | makro gradient | biru muda | kanan
+- D056-SyringePumps: susunan pam picagari | omboh menolak, LED bergerak | tiang ICU | hadapan | isometrik lembut | putih, ungu | kanan
+- D057-OxygenRow: tong oksigen | jarum tolok bergerak, kilauan | bilik simpanan | mata sejajar | still life | hijau, putih, keluli | atas
+- D058-SurgicalLamp: lampu bedah | kelopak LED berputar menyala | bilik bedah | dari bawah | radial simetri | putih, teal | penjuru
+- D059-CrashCart: troli kecemasan | laci buka tutup bergilir | studio | isometrik | isometrik | merah, kelabu | kiri
+- D060-Laryngoscope: laringoskop | bilah melipat buka, lampu menyala | kertas | sisi | line art | krim, hitam, kuning | kanan
+- D061-MaskBreath: topeng oksigen | wap nafas muncul hilang, beg simpanan kembang | ruang lembut | 3/4 | render lembut | hijau pucat | kanan
+- D062-BagValve: beg pam nafas manual | dihimpit dan kembang, udara keluar | studio | sisi | flat geometri | ungu, biru | atas
+- D063-SuctionJar: balang sedutan | cecair berpusar, buih | dinding ICU | rapat | kaca lutsinar | aqua, kuning | kanan
+- D064-PulseOximeter: oksimeter klip | cahaya merah, bar denyut | permukaan gelap | makro 3/4 | makro produk | merah, navy | kiri
+- D065-FlowHumidifier: meter aliran oksigen | bebola terapung, buih humidifier | dinding klinik | hadapan | gradient bersih | hijau, putih | kiri
+- D066-StethoscopePulse: stetoskop | denyut bergerak sepanjang tiub | meja | atas | papercut | navy, coral | tengah
+- D067-InstrumentTray: alat bedah tersusun | kilauan menyapu, dulang beralih | dulang keluli | atas tegak | knolling | teal, perak | bawah
+- D068-SutureNeedle: jarum jahitan melengkung | menjahit garis kain | kain bedah hijau | rapat atas | bordir | hijau, putih | atas
+- D069-Autoclave: autoklaf | roda pintu berputar, stim | bilik steril | hadapan | steampunk bersih | tembaga, putih | kanan
+- D070-EcmoCircuit: litar ECMO | cecair merah biru mengalir, pam berputar | rajah | hadapan | skematik | putih, merah, biru | tepi atas
+- D071-IcuBed: katil ICU elektrik | kepala dan kaki naik turun | bilik rawatan | sisi | ilustrasi lembut | biru muda, kayu | atas
+- D072-NebulizerMist: nebulizer | kabus berpusar naik | meja malam | rapat | canvas zarah | teal, putih | kanan atas
+- D073-CompressionPiston: alat tekanan dada mekanikal | omboh turun naik ikut rentak | bengkel teknikal | hadapan | exploded view | oren, kelabu | kiri
+- D074-LeadCables: wayar elektrod berwarna | wayar beralun, denyut mengalir ke pad | permukaan putih | atas | garisan abstrak | pelangi atas putih | kanan
+- D075-TriageTags: tag triage warna | berayun pada tali | khemah kecemasan | hadapan | kertas realistik (bergantung) | hijau, kuning, merah, hitam | bawah
+- D076-BedBoard: papan status katil | kad katil bertukar warna, bergerak | pusat arahan | hadapan | UI data | navy, hijau, amber | kanan
+- D077-Tourniquet: turniket | batang pemulas berputar, tali mengetat | latar rata | atas | risograph | oren, hitam | kiri
+- D078-VentRibbons: gelombang ventilator | reben 3D beralun | ruang gelap | perspektif | canvas 3D | cyan, magenta | atas
+- D079-IcuRoom: bilik ICU lengkap | monitor, infusi, tirai bergerak | bilik terpotong | isometrik | diorama | pastel biru | penjuru
+- D080-SwingDoors: pintu ayun bilik kecemasan | buka tutup, cahaya mencurah | koridor | hadapan | cahaya dramatik | hijau, putih | tepi
+- D081-PrivacyCurtain: tirai katil | ditarik dan dibuka, lipatan beralun | wad kecemasan | hadapan | tekstil | hijau mint | tengah
+- D082-CallLights: lampu panggilan atas pintu | menyala bergilir | koridor malam | perspektif | siluet cahaya | biru malam, amber | bawah
+- D083-DefibExploded: defibrilator terurai | lapisan berpisah bercantum | studio | isometrik | exploded view | kuning, kelabu | kanan
+- D084-VentBlueprint: pelan ventilator | garis dilukis, aliran udara | kertas pelan | hadapan | blueprint | biru, putih | kanan
+- D085-NeonDrip: beg infusi neon | titisan neon jatuh | dinding jubin | hadapan | neon | hijau, merah jambu | kanan
+- D086-PixelWard: stesen jururawat 8-bit | skrin berkelip, kipas, titisan | wad | sisi | pixel art | biru, hijau | atas
+- D087-PaperTheatre: bilik bedah kertas | lapisan bergerak, pancaran lampu | teater kertas | hadapan | papercut berlapis | teal berlapis | tengah bawah
+- D088-GasOutlets: panel gas perubatan | hos berwarna, aliran bergerak | dinding katil | hadapan | flat bersih | putih, hijau, kuning, biru | atas
+- D089-FluidWarmer: pemanas cecair gegelung | cecair biru jadi oren dalam gegelung | makmal gelap | hadapan | kaca bercahaya | biru ke oren | kiri
+- D090-DripForest: hutan tiang infusi | titisan jadi daun, kabus | hutan surreal | jauh | metafora surreal | hijau kabus | atas
+- D091-OxygenMolecules: molekul oksigen | pasangan sfera melalui injap | aliran abstrak | rapat | sfera 3D | merah, biru muda | atas
+- D092-GaugeWall: dinding tolok tekanan | jarum bergerak ikut gelombang | panel | hadapan | corak ulang | krim, keluli, merah | keseluruhan
+- D093-ErHourglass: jam pasir kecemasan | pasir jatuh jadi garis denyut | ruang malam | hadapan | metafora | merah, emas | kiri
+- D094-PulseMountains: garis denyut jadi banjaran gunung | matahari dan garis bergerak | alam | jauh | landskap metafora | coral, ungu | atas
+- D095-KidneyDish: dulang ginjal keluli | cecair antiseptik beriak, kapas terapung | meja | atas serong | cat air | biru, perak | kanan
+- D096-TraumaShears: gunting trauma | memotong kain kasa mara | meja kertas | atas | stop motion kertas | kuning, putih | bawah
+- D097-CuffTube: tiub pernafasan | belon cuff kembang kempis, udara lalu | latar rata | sisi | keratan rentas | biru pucat | kanan
+- D098-TheatrePlan: bilik bedah dari atas | bulatan lampu bergerak, lengan alat berputar | bilik bedah | atas tegak | top-down | hijau gelap, putih | tepi
+- D099-UvRobot: robot UV | meluncur antara katil, sinar ungu | ICU malam | 3/4 | cahaya volumetrik | ungu, navy | atas
+- D100-DeviceKnobs: panel tombol alat | tombol berputar, LED naik turun | panel peranti | makro | skeuomorphic | kelabu gelap, hijau | kiri atas

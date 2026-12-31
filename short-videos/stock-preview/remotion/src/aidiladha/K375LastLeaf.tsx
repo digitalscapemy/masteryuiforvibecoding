@@ -1,0 +1,31 @@
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const S = (x: number) => { const v = Math.max(0, Math.min(1, x)); return v * v * (3 - 2 * v); }, r = mulberry32(75);
+/** Tompok cat air: bentuk tak sekata bertindih, lutsinar. */
+const wash = (R: number, n: number, k: number) => 'M' + Array.from({length: n}, (_, i) => { const a = (i / n) * TAU, q = R * (1 + (r() - 0.5) * k); return `${(Math.cos(a) * q).toFixed(1)} ${(Math.sin(a) * q * 0.8).toFixed(1)}`; }).join('L') + 'Z';
+const WS = Array.from({length: 16}, (_, i) => ({d: wash(170 + r() * 260, 26, 0.24), x: r() * W, y: r() * 700, c: ['#e9b48a', '#c9d3d6', '#f0cfa0', '#b7c6cf'][i % 4]})), BR: [number, number, number, number, number, number][] = [];
+const go = (x: number, y: number, a: number, L: number, w: number, d: number) => { const x1 = x + Math.cos(a) * L, y1 = y + Math.sin(a) * L; BR.push([x, y, x1, y1, w, d]); if (d > 5) return; const n = d === 1 ? 3 : 2; for (let i = 0; i < n; i++) go(x1, y1, a + (i - (n - 1) / 2) * 0.72 + (r() - 0.5) * 0.4, L * (0.66 + r() * 0.16), w * 0.62, d + 1); };
+go(1500, 960, -Math.PI / 2 - 0.06, 250, 62, 0);
+const old = Array.from({length: 46}, () => [1180 + r() * 660, 948 + r() * 80, r() * 360, r()]), sp = Array.from({length: 60}, () => [r() * W, r() * H, 2 + r() * 7, r()]);
+const LEAF = 'M0 -62C34 -46 46 -10 34 20C24 44 8 52 0 60C-8 52 -24 44 -34 20C-46 -10 -34 -46 0 -62Z', NODE = BR.filter((b) => b[5] === 6).map((b) => [b[2], b[3]] as [number, number]).sort((a, b) => a[0] - b[0] + (b[1] - a[1]) * 0.6)[0];
+export const K375LastLeaf: React.FC = () => {
+  const t = useT(), u = (t + 0.3) % 1, f = S((u - 0.12) / 0.4), p = Math.max(0, Math.min(1, (u - 0.12) / 0.4)), gone = S((u - 0.6) / 0.14), grow = S((u - 0.56) / 0.2) * (1 - S((u - 0.93) / 0.07)), born = S((u - 0.94) / 0.06) + (u < 0.94 ? 1 : 0);
+  const lx = NODE[0] - (NODE[0] - 878) * p + Math.sin(p * TAU * 2) * 120 * Math.sin(p * Math.PI), ly = NODE[1] + 42 + f * (900 - NODE[1]), la = Math.sin(p * TAU * 2 + 0.6) * 46 * Math.sin(p * Math.PI) + f * 74, atTree = p <= 0;
+  const Leaf: React.FC<{o: number}> = ({o}) => <g opacity={o}><path d={LEAF} fill="#e0672c" opacity={0.75} /><path d={LEAF} fill="#f4a23c" opacity={0.7} transform="translate(-4 -5) scale(0.82)" /><path d="M0 -20C22 -10 26 10 20 24C10 40 2 44 0 50Z" fill="#b8401c" opacity={0.45} /><path d="M0 -58V84M0 -26L-20 -40M0 -26L20 -40M0 2L-25 -10M0 2L25 -10M0 28L-17 18M0 28L17 18" stroke="#8a3216" strokeWidth={3.5} fill="none" strokeLinecap="round" /></g>;
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs><radialGradient id="k375g"><stop offset="0" stopColor="#fff0a8" stopOpacity="0.7" /><stop offset="1" stopColor="#fff0a8" stopOpacity="0" /></radialGradient><radialGradient id="k375p" cx="0.4" cy="0.4" r="0.9"><stop offset="0" stopColor="#fdf9f0" /><stop offset="1" stopColor="#ece2d0" /></radialGradient></defs>
+      <rect width={W} height={H} fill="url(#k375p)" />{WS.map((w, i) => <g key={i} transform={`translate(${w.x + wave(t, 1, i * 0.13) * 16} ${w.y})`}><path d={w.d} fill={w.c} opacity={0.14} /><path d={w.d} fill={w.c} opacity={0.13} transform="scale(0.72) rotate(30)" /></g>)}{sp.map(([x, y, s, k], i) => <circle key={i} cx={x} cy={y} r={s} fill={k > 0.5 ? '#d98a52' : '#8fa6b0'} opacity={0.12} />)}
+      <path d="M0 940Q300 880 700 930T1920 900V1080H0Z" fill="#a9b592" opacity={0.6} /><path d="M0 980Q500 920 1000 970T1920 950V1080H0Z" fill="#8a7a5c" opacity={0.55} /><path d="M0 1020Q600 980 1920 1010V1080H0Z" fill="#6a5a44" opacity={0.55} />
+      <g transform={`rotate(${wave(t, 1) * 0.5} 1500 960)`}>{BR.map(([x, y, a, b, w, d], i) => <g key={i}><path d={`M${x} ${y}L${a} ${b}`} stroke="#5c5a5e" strokeOpacity={0.5} strokeWidth={w} strokeLinecap="round" /><path d={`M${x - w * 0.12} ${y}L${a - w * 0.1} ${b}`} stroke="#3a3436" strokeOpacity={0.55} strokeWidth={w * 0.62} strokeLinecap="round" />{d < 3 && <path d={`M${x - w * 0.24} ${y}L${a - w * 0.18} ${b}`} stroke="#b9a99a" strokeOpacity={0.35} strokeWidth={w * 0.18} strokeLinecap="round" />}</g>)}
+        {(atTree || u > 0.94) && <g transform={`translate(${NODE[0]} ${NODE[1]}) rotate(${wave(t, 3) * 8}) scale(${u > 0.94 ? S((u - 0.94) / 0.06) : 1}) translate(0 52) rotate(180) scale(0.8)`}><Leaf o={1} /></g>}</g>
+      <path d="M1400 978Q1462 950 1468 850H1530Q1540 950 1610 978Q1500 990 1400 978Z" fill="#4a4446" opacity={0.75} />
+      {old.map(([x, y, a, k], i) => <path key={i} d={LEAF} transform={`translate(${x} ${y}) rotate(${a + wave(t, 2, k) * 4}) scale(${0.3 + k * 0.22} ${0.18 + k * 0.12})`} fill={['#c9743c', '#a85a30', '#d99a4c'][i % 3]} opacity={0.55} />)}
+      {/* tunas di tempat daun jatuh */}
+      <ellipse cx={878} cy={962} rx={150} ry={22} fill="#4a3826" opacity={0.4} />
+      <g transform={`translate(878 960) rotate(${wave(t, 2, 0.1) * 3})`}><circle cy={-60} r={300} fill="url(#k375g)" opacity={grow} /><path d={`M0 0Q${-6 * grow} ${-70 * grow - 14} ${4 * grow} ${-40 - 130 * grow}`} stroke="#6f9a4a" strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.9} />{[[-1, 0.9, 0], [1, 0.9, 0], [-1, 0.6, 1], [1, 0.62, 1]].map(([s, z, k], i) => { const g2 = k ? S(grow * 1.6 - 0.6) : S(0.35 + grow); return <g key={i} transform={`translate(${(k ? 0 : 4) * grow} ${(k ? -20 - 70 * grow : -40 - 130 * grow)}) scale(${s * z * g2} ${z * g2}) rotate(-28)`}><path d="M0 0C26 -40 84 -46 112 -12C80 18 30 22 0 0Z" fill="#7fae4c" opacity={0.85} /><path d="M6 -3C36 -30 76 -34 100 -14" stroke="#4f7a34" strokeWidth={3.5} fill="none" /></g>; })}</g>
+      {p > 0 && u < 0.75 && <g><ellipse cx={lx} cy={964} rx={54 * p} ry={9 * p} fill="#4a3826" opacity={0.3 * (1 - gone)} /><g transform={`translate(${lx} ${ly}) rotate(${la + 180 * (1 - Math.min(1, p * 3))}) scale(${0.8 + 0.1 * Math.sin(p * Math.PI)} ${(0.8 - f * 0.34) * (1 - gone * 0.6)})`}><Leaf o={1 - gone} /></g></g>}
+      {Array.from({length: 14}, (_, i) => { const q = Math.max(0, Math.min(1, (u - 0.55) / 0.3)), a = (i / 14) * TAU; return q > 0 && q < 1 ? <circle key={i} cx={878 + Math.cos(a) * q * 170} cy={920 - Math.abs(Math.sin(a)) * q * 210} r={5 * Math.sin(q * Math.PI)} fill="#f0b84c" opacity={0.8} /> : null; })}<circle cx={-20} cy={-20} r={born} />
+    </svg>
+  );
+};

@@ -1,0 +1,38 @@
+import React from 'react';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Claymation-look: sel haiwan bulat dipotong suku; nukleus, mitokondria, Golgi, ER, vesikel bergerak antara organel. */
+const r = mulberry32(368), CX = 700, CY = 550;
+const LUMP = Array.from({length: 40}, () => { const a = r() * TAU, d = Math.sqrt(r()) * 420; return [Math.cos(a) * d, Math.sin(a) * d * 0.9, 14 + r() * 40, r() * 180]; });
+const RIB = Array.from({length: 34}, () => { const a = r() * TAU, d = 210 + r() * 170; return [Math.cos(a) * d * 1.02, Math.sin(a) * d * 0.8, r()]; });
+const Mito: React.FC<{x: number; y: number; a: number; s: number; t: number; p: number}> = ({x, y, a, s, t, p}) => (<g transform={`translate(${x} ${y + 5 * wave(t, 1, p)}) rotate(${a + 7 * wave(t, 1, p)}) scale(${s * (1 + 0.04 * wave(t, 2, p))} ${s})`}><ellipse cx={8} cy={16} rx={92} ry={48} fill="#7a2a1c" opacity={0.35} /><rect x={-88} y={-46} width={176} height={92} rx={46} fill="url(#mt)" /><rect x={-70} y={-31} width={140} height={62} rx={31} fill="#a8321f" /><path d="M-56 18C-50 -30 -34 -30 -30 6S-12 34 -6 -4S14 -34 20 4S38 30 44 -8S54 -20 60 0" stroke="#ffb27a" strokeWidth={14} fill="none" strokeLinecap="round" /><path d="M-62 -34Q-40 -42 0 -40" stroke="#ffd9bd" strokeWidth={8} strokeLinecap="round" fill="none" opacity={0.8} /></g>);
+
+export const D368CellCutaway: React.FC = () => {
+  const t = useT();
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs>
+        <radialGradient id="a" cx="0.36" cy="0.45" r="0.95"><stop offset="0" stopColor="#ffe7c7" /><stop offset="0.6" stopColor="#f6bf8a" /><stop offset="1" stopColor="#d98a56" /></radialGradient><radialGradient id="ot" cx="0.34" cy="0.24" r="0.9"><stop offset="0" stopColor="#c9ecff" /><stop offset="0.45" stopColor="#5cb2e6" /><stop offset="1" stopColor="#1d5f9e" /></radialGradient><radialGradient id="cy" cx="0.42" cy="0.36" r="0.8"><stop offset="0" stopColor="#e6f7ff" /><stop offset="0.7" stopColor="#aadcf2" /><stop offset="1" stopColor="#6fb4da" /></radialGradient>
+        <radialGradient id="nu" cx="0.35" cy="0.28" r="0.85"><stop offset="0" stopColor="#d8b2ff" /><stop offset="0.5" stopColor="#8f55d8" /><stop offset="1" stopColor="#4b2192" /></radialGradient><radialGradient id="nc" cx="0.35" cy="0.3"><stop offset="0" stopColor="#ff9fcf" /><stop offset="1" stopColor="#c23a86" /></radialGradient><linearGradient id="mt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ff9a5f" /><stop offset="1" stopColor="#cf4e27" /></linearGradient><radialGradient id="vs" cx="0.35" cy="0.3"><stop offset="0" stopColor="#fff2b8" /><stop offset="0.6" stopColor="#ffc93c" /><stop offset="1" stopColor="#c98a12" /></radialGradient><radialGradient id="ly" cx="0.35" cy="0.3"><stop offset="0" stopColor="#c8f2a6" /><stop offset="1" stopColor="#4f9a3f" /></radialGradient>
+        <radialGradient id="sh"><stop offset="0" stopColor="#8a4420" stopOpacity="0.55" /><stop offset="1" stopColor="#8a4420" stopOpacity="0" /></radialGradient>
+      </defs>
+      <rect width={W} height={H} fill="url(#a)" /><ellipse cx={CX + 40} cy={1015} rx={560} ry={60} fill="url(#sh)" />
+      <g transform={`translate(${CX} ${CY}) scale(${1 + 0.008 * wave(t, 2)} ${1 - 0.008 * wave(t, 2)})`}>
+        <ellipse rx={500} ry={458} fill="url(#ot)" />{LUMP.map(([x, y, s, a], i) => <ellipse key={i} cx={x * 1.1} cy={y * 1.1} rx={s} ry={s * 0.4} transform={`rotate(${a} ${x} ${y})`} fill={i % 2 ? '#fff' : '#1d5f9e'} opacity={0.1} />)}
+        <ellipse cx={10} cy={12} rx={446} ry={404} fill="#123f70" /><ellipse cx={4} cy={6} rx={438} ry={396} fill="#f29ab8" /><ellipse cx={12} cy={16} rx={414} ry={372} fill="url(#cy)" />
+        {/* ER: lipatan mengelilingi nukleus */}
+        {[0, 1, 2].map((k) => <g key={k} fill="none" strokeLinecap="round"><path d={`M${-250 - k * 42} ${-120 + k * 10}C${-300 - k * 40} ${40 + 6 * wave(t, 1, k * 0.2)} ${-240 - k * 40} ${190 + k * 30} ${-80} ${226 + k * 40}`} stroke="#1c7f86" strokeWidth={34} transform="translate(5 9)" opacity={0.6} /><path d={`M${-250 - k * 42} ${-120 + k * 10}C${-300 - k * 40} ${40 + 6 * wave(t, 1, k * 0.2)} ${-240 - k * 40} ${190 + k * 30} ${-80} ${226 + k * 40}`} stroke="#35b9b6" strokeWidth={32} /><path d={`M${-256 - k * 42} ${-116 + k * 10}C${-306 - k * 40} ${40 + 6 * wave(t, 1, k * 0.2)} ${-246 - k * 40} ${184 + k * 30} ${-86} ${219 + k * 40}`} stroke="#a8f0e6" strokeWidth={8} opacity={0.8} />{Array.from({length: 9}, (_, i) => { const u = i / 8, x = (1 - u) ** 2 * (-250 - k * 42) + 2 * u * (1 - u) * (-300 - k * 40) + u * u * -80, y = (1 - u) ** 2 * (-120 + k * 10) + 2 * u * (1 - u) * (160 + k * 24) + u * u * (226 + k * 40); return <circle key={i} cx={x - 14} cy={y + 10} r={8} fill="#5a2a8a" />; })}</g>)}
+        {/* nukleus */}
+        <g transform={`translate(-70 -10) scale(${1 + 0.018 * wave(t, 2, 0.2)})`}><ellipse cx={16} cy={24} rx={186} ry={172} fill="#2f1a66" opacity={0.35} /><ellipse rx={180} ry={168} fill="url(#nu)" />{Array.from({length: 15}, (_, i) => { const a = i * 2.4, d = 38 * Math.sqrt(i + 1); return <ellipse key={i} cx={Math.cos(a) * d} cy={Math.sin(a) * d * 0.92} rx={11} ry={7} fill="#3a177a" opacity={0.6} transform={`rotate(${a * 57} ${Math.cos(a) * d} ${Math.sin(a) * d * 0.92})`} />; })}<circle cx={30} cy={20} r={58} fill="url(#nc)" /><path d="M-120 -76Q-90 -124 -36 -138" stroke="#f3e2ff" strokeWidth={17} strokeLinecap="round" fill="none" opacity={0.75} /></g>
+        {/* Golgi */}
+        <g transform={`translate(230 110) rotate(${-24 + 3 * wave(t, 1)})`} fill="none" strokeLinecap="round">{[0, 1, 2, 3].map((k) => <g key={k}><path d={`M${-96 + k * 9} ${-46 + k * 34}Q0 ${2 + k * 34 + 5 * wave(t, 2, k * 0.15)} ${96 - k * 9} ${-46 + k * 34}`} stroke="#b8781a" strokeWidth={26} transform="translate(4 8)" /><path d={`M${-96 + k * 9} ${-46 + k * 34}Q0 ${2 + k * 34 + 5 * wave(t, 2, k * 0.15)} ${96 - k * 9} ${-46 + k * 34}`} stroke="#ffc24a" strokeWidth={24} /><path d={`M${-88 + k * 9} ${-50 + k * 34}Q0 ${-4 + k * 34 + 5 * wave(t, 2, k * 0.15)} ${40 - k * 9} ${-32 + k * 34}`} stroke="#fff0bd" strokeWidth={7} /></g>)}</g>
+        <Mito x={170} y={-220} a={24} s={0.95} t={t} p={0} /><Mito x={-120} y={-296} a={-12} s={0.72} t={t} p={0.3} /><Mito x={330} y={-70} a={70} s={0.7} t={t} p={0.55} /><Mito x={60} y={300} a={-8} s={0.86} t={t} p={0.75} />
+        {[[-330, -170, 34], [-20, 210, 26], [350, 60, 0], [270, 270, 38]].map(([x, y, s], i) => s ? <g key={i} transform={`translate(${x + 8 * wave(t, 1, i * 0.3)} ${y + 8 * wave(t, 1, i * 0.2)})`}><circle cx={4} cy={8} r={s} fill="#1f4f2a" opacity={0.35} /><circle r={s} fill="url(#ly)" /><circle cx={-s * 0.3} cy={-s * 0.35} r={s * 0.22} fill="#fff" opacity={0.7} /></g> : null)}
+        {RIB.map(([x, y, p], i) => Math.hypot(x + 70, (y + 10) * 1.05) < 200 ? null : <circle key={i} cx={x + 7 * wave(t, 1, p)} cy={y + 7 * wave(t, 1, p + 0.3)} r={7} fill="#5a2a8a" opacity={0.75} />)}
+        {/* vesikel: ER -> Golgi -> membran */}
+        {Array.from({length: 6}, (_, i) => { const q = (t * 1 + i / 6) % 1, x = q < 0.5 ? -60 + (q / 0.5) * 230 : 270 + ((q - 0.5) / 0.5) * 140, y = q < 0.5 ? 250 - 40 * Math.sin((q / 0.5) * Math.PI) - (q / 0.5) * 70 : 90 + 90 * ((q - 0.5) / 0.5), o = Math.min(1, q * 12) * Math.min(1, (1 - q) * 9) * (Math.abs(q - 0.5) < 0.04 ? Math.abs(q - 0.5) / 0.04 : 1); return <g key={i} transform={`translate(${x} ${y}) scale(${o})`}><circle cx={3} cy={6} r={22} fill="#7a4a08" opacity={0.35} /><circle r={21} fill="url(#vs)" /><circle cx={-6} cy={-7} r={6} fill="#fff" opacity={0.85} /></g>; })}
+        <path d="M-430 -120A444 404 0 0 1 -200 -372" stroke="#fff" strokeWidth={20} strokeLinecap="round" fill="none" opacity={0.55} />
+      </g>
+    </svg>
+  );
+};

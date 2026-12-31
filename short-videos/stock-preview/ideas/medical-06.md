@@ -1,0 +1,54 @@
+# medical-06: ubat dan farmasi (D251–D300)
+
+- D251-CapsuleBurst: kapsul terbuka | dua belah terpisah, butiran warna berputar keluar masuk | studio gradient | condong | 3D lembut gradient | merah, putih, teal | kiri
+- D252-SyrupSpoon: sirap ubat batuk dituang ke sudu | aliran likat, riak dalam sudu | latar hangat | sisi makro | makro cecair | merah ceri, perak | kanan
+- D253-PillConveyor: tablet atas konveyor kilang | pengimbas cahaya memeriksa, tablet rosak dilontar | kilang bersih | sisi | vektor industri | biru, putih, hijau | atas
+- D254-BlisterPress: mesin pek blister | acuan menekan, jalur foil bergerak | lantai kilang | isometrik | isometrik | perak, turquoise | atas kiri
+- D255-PharmacyShelf: rak farmasi dengan tangga gelongsor | tangga meluncur, botol bergetar | kedai ubat lama | depan | poster retro | hijau botol, krim, tembaga | tengah atas
+- D256-HerbGrinder: pengisar ubat roda dan palung besi | roda bergolek ulang-alik menghancurkan akar | meja kayu | sisi | cat air | coklat, hijau, krim | atas
+- D257-TinctureDropper: botol ambar dan penitis | titis minyak jatuh dan beriak | rak batu | dekat | kaca realistik | ambar, hijau tua | kiri
+- D258-PillRain: tablet dan kapsul jatuh berlapis | jatuh berpusing dengan kedalaman | latar terang | rata | pop art | merah jambu, kuning, cyan | tengah
+- D259-PillOrganizer: kotak ubat tujuh petak | penutup buka tutup bergelombang, ubat melompat | meja | atas | top-down bayang keras | pelangi pastel | atas bawah
+- D260-CapsuleGumball: mesin gula-gula bola berisi kapsul | tombol berputar, kapsul keluar | lorong pixel | depan | pixel art | merah, biru malam | kanan
+- D261-FizzTablet: tablet larut dalam gelas air | gelembung dan buih naik | meja cerah | depan | kaca realistik | jingga, putih, biru | kanan
+- D262-EyeDropBottle: botol titis mata | titis jatuh ke permukaan air, gelang riak | ruang minimal | sisi | minimal cecair | biru, putih | kiri
+- D263-ReishiShelf: cendawan lingzhi pada balak | cendawan tumbuh berlapis, spora terapung | hutan malam | aras mata | linocut | merah bata, hitam, emas | kanan
+- D264-ApothecaryJars: balang seramik ubat antik | penutup terangkat, wap herba keluar | almari lama | depan | ukiran vintaj | sepia, biru kobalt | atas
+- D265-PillGlobe: glob tersusun daripada ratusan kapsul | berputar 3D dengan gelombang warna | ruang gelap | tengah | unjuran 3D canvas | teal, jingga, putih | kiri
+- D266-TimeRelease: butiran lepas perlahan | lapisan salutan larut satu demi satu | keratan | makro | keratan rentas sains | ungu, kuning, merah jambu | kanan
+- D267-RotaryPress: mesin tablet berputar | penebuk naik turun atas turet, tablet keluar | bilik mesin | tiga suku | mekanikal keluli | keluli, kuning | atas
+- D268-BottleCap: botol pil jingga | penutup berpusing naik, pil melompat | studio | depan | claymation | jingga, putih, biru | kiri
+- D269-LabelPrinter: pencetak label farmasi | jalur label dengan bar dan ikon keluar | kaunter | sisi | line art | hitam, putih, hijau | kanan
+- D270-CountingTray: dulang kira tablet | spatula menolak tablet lima-lima ke longkang | kaunter | atas | gouache rata | hijau zaitun, pic, putih | atas
+- D271-GinsengRoot: akar ginseng | akar tumbuh dan bergoyang dalam tanah, buah merah | ladang tanah | keratan | botani vintaj | krim, hijau, merah | kanan
+- D272-DecoctionPot: periuk tanah rebusan herba | wap berpusar, penutup bergetar atas arang | dapur gelap | dekat | cat minyak | jingga bara, coklat | kiri
+- D273-PatchRelease: tampalan ubat atas kulit | molekul meresap melalui lapisan | keratan | sisi | keratan rentas sains | pic, biru, putih | atas
+- D274-LozengeTwist: lozeng pelega tekak dalam pembalut | pembalut berpusing buka tutup | latar corak | atas | pop art | kuning madu, ungu | tengah
+- D275-PillPlanets: tablet sebagai planet | kapsul mengorbit tablet bergelang | angkasa | tiga suku | surreal angkasa | nila, emas, merah jambu | atas kiri
+- D276-CapsuleFlowers: kapsul berbunga | kelopak keluar dari kapsul, batang bergoyang | taman kertas | sisi | papercut berlapis | hijau, koral, kuning | atas
+- D277-IsoPharmacy: kedai farmasi mini | pintu gelongsor, papan palang hijau berputar, bungkusan bergerak | jalan kecil | isometrik | isometrik | hijau pudina, putih, pic | kiri
+- D278-MedParcel: kotak penghantaran ubat | botol dan kotak turun masuk, penutup tutup | gudang | isometrik | isometrik | kadbod, biru | kanan
+- D279-RobotPicker: robot gudang farmasi | lengan bergerak antara rak ambil kotak | gudang automatik | depan | skematik industri | navy, cyan, jingga | kanan
+- D280-DosingCup: cawan sukatan | cecair naik turun ikut tanda | latar satu warna | depan | minimal cecair | ungu, putih | kiri
+- D281-SachetPowder: serbuk dari sachet ke dalam air | awan serbuk berpusar | gelap studio | makro | zarah canvas | biru gelap, jingga | kanan
+- D282-InsulinPen: pen insulin | bahagian terpisah, dail berputar, bercantum | latar cerah | condong | exploded view | biru, kelabu, putih | bawah kanan
+- D283-PillFerris: roda ferris berkabin kapsul | roda berpusing, kabin kekal tegak | taman tema senja | depan | geometri Bauhaus | merah, krim, biru | kiri
+- D284-CapsuleSubmarine: kapal selam kapsul | belayar dalam salur dengan sel merah | dalam badan | sisi | kartun kanak-kanak | merah, kuning | atas
+- D285-SoftgelGold: softgel minyak ikan | bergolek dengan kaustik cahaya | permukaan putih | makro | makro kaca emas | emas, krim | atas
+- D286-AloeDrip: daun lidah buaya dipotong | gel menitis dan memanjang | latar hijau | dekat | low-poly | hijau, lutsinar | kiri
+- D287-CapsuleFiller: papan pengisi kapsul | serbuk hujan mengisi badan kapsul, penutup turun | meja kerja | sisi | risograph | jingga, biru | atas
+- D288-PillAbacus: sempoa manik kapsul | manik meluncur bergilir | bingkai kayu | depan | kayu realistik | walnut, merah, putih | kanan
+- D289-BalmTin: tin balsem herba | tutup berputar terbuka, wap mentol berpusar | meja batik | atas | Art Deco emas | hijau tua, emas | kanan
+- D290-BathCabinet: kabinet ubat bilik air | pintu cermin buka tutup, botol berkilat | bilik air | depan | gouache dalaman | pudina, putih, jingga | kiri
+- D291-PillSnail: siput membawa kapsul (lepas perlahan) | siput merangkak, kapsul berkilat | daun hutan | sisi | buku cerita | hijau, biru, merah | atas
+- D292-GreenCrossLed: papan LED palang hijau farmasi | corak LED berubah bergelombang | malam hujan | depan | neon LED | hijau, hitam | tepi
+- D293-AmpouleSeal: ampul kaca di talian penutup | api menutup hujung, ampul bergerak | pelan teknikal | sisi | blueprint | biru, putih, jingga | atas
+- D294-TabletFlip: grid tablet berbalik dua warna | gelombang balikan pepenjuru | latar rata | rata | op-art corak | biru, koral, krim | penuh
+- D295-HygieiaBowl: ular dan mangkuk Hygieia (lambang farmasi) | ular melilit perlahan, cecair berkilau | tingkap kaca | depan | stained glass | hijau, emas, biru | tepi
+- D296-VBlender: pengadun serbuk bentuk V | bekas berputar, dua warna serbuk bercampur | kilang | depan keratan | keratan mesin | keluli, merah jambu, biru | kiri
+- D297-CapsuleRocket: kapsul sebagai roket | melancar melalui awan dengan asap | langit | condong | poster kolaj kertas | biru, merah, krim | kiri
+- D298-CoatingPan: dram penyalut tablet | dram berputar, tablet bergolek, pistol menyembur salutan | kilang bersih | depan | 3D lembut gradient | ungu, keluli, kuning | kanan
+- D299-AspirinCrystals: kristal aspirin | jarum kristal memancar tumbuh dan berubah warna | slaid mikroskop | atas | mikroskopi terkutub canvas | pelangi, hitam | tepi
+- D300-KnitPills: corak kait kapsul dan daun | baris rajutan tersusun berjalan | kain bulu | rata | kait | krim, merah, hijau | tengah
+
+Teknik: 3D lembut 2, makro 2, vektor, isometrik 3, poster retro, cat air, kaca 2, pop art 2, top-down, pixel, minimal 2, linocut, ukiran, 3D canvas, keratan sains 2, mekanikal 2, claymation, line art, gouache 2, botani, cat minyak, surreal, papercut, skematik, zarah, exploded, Bauhaus, kartun, low-poly, risograph, kayu, Art Deco, buku cerita, neon, blueprint, op-art, stained glass, kolaj, mikroskopi, kait.

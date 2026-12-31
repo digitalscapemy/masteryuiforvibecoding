@@ -1,0 +1,52 @@
+# cyber-07
+
+- Y301-PhoneInfection: telefon tegak dengan grid ikon app | jangkitan merah merebak dari satu app ke app lain kemudian dibersihkan | latar studio ungu | depan, sedikit senget | flat vector | ungu, merah, putih | kiri
+- Y302-WebcamSlider: kanta webcam laptop dengan penutup gelongsor | penutup meluncur tutup dan buka, LED bertukar merah ke hijau | bezel laptop | makro | makro realistik gradient | grafit, hijau, merah | kanan
+- Y303-BabyMonitorNursery: bayi monitor atas laci dalam bilik kanak-kanak | gelombang isyarat pastel diganggu gelombang merah, mainan putar berpusing | bilik bayi | depan | cat air | peach, mint, merah lembut | kanan atas
+- Y304-PrinterRogue: printer pejabat memuntahkan kertas berikon pepijat | kertas keluar bertalu-talu dan melayang | meja | depan | claymation-look | kuning, biru, putih | kiri
+- Y305-UsbPlunge: pemacu USB menusuk port laptop | USB masuk, duri dakwat merah menjalar dalam badan laptop kemudian surut | meja | sisi | ukiran lino | krim, hitam, merah | kanan atas
+- Y306-SmartHomeBreach: rumah pintar terbuka bumbung | setiap bilik bertukar merah satu demi satu | pulau hijau | isometrik | isometrik | biru malam, kuning, merah | kiri
+- Y307-CarNetworkXray: kereta bersambung lut sinar dengan rangkaian ECU | nadi merah masuk dari antena ke brek dan enjin | grid | sisi | blueprint | biru, putih, merah | atas
+- Y308-RecorderPen: pen perakam pintar | pen menulis lengkung, dakwat jadi titik data yang mengalir keluar | latar gelap | dekat | zarah canvas | hitam, magenta, sian | kanan atas
+- Y309-DeskFanSurge: kipas meja pintar | bilah berputar laju, kertas dan pokok ditiup, LED merah | meja tepi tingkap | tiga suku | gradient mediterranean | teal, oren, merah | kanan
+- Y310-SmartSpeakerEavesdrop: pembesar suara pintar mendengar | gelombang bunyi diserap masuk ke gril dan LED cincin berputar | rak | depan | risograph | biru, merah jambu fluoro, krim | kanan
+- Y311-CameraFlock: dinding kamera keselamatan bertenggek seperti burung | semua kamera menoleh serentak | dinding bata | depan | low-poly | jingga senja, kelabu | tengah bawah
+- Y312-HairDryerBotnet: pengering rambut pintar retro | udara meniup blok data dan paket merah, kipas belakang berputar | bilik solek 60-an | sisi | poster vintage | mint, merah bata, krim | kanan
+- Y313-SmartBulbWave: barisan mentol pintar bergantung | mentol berkelip dalam gelombang, satu merah menular | siling gelap | depan | realistik gradient | hitam hangat, amber, merah | bawah
+- Y314-ThermostatHijack: termostat bulat pada dinding | dail berputar dari biru ke merah berbara | dinding plaster | depan makro | soft 3D neumorphic | putih, biru, jingga | kiri
+- Y315-SmartPlugSpark: palam pintar dan soket | palam masuk keluar, arus bergerak sepanjang wayar | dinding | sisi | line art satu garisan | putih, hitam, kuning | atas
+- Y316-TeddySpy: beruang mainan bersambung internet dengan kanta di butang | cahaya imbasan menyapu, telinga bergerak | rak mainan | depan | bordir / felt | coklat, krim, merah | kanan
+- Y317-DroneHijack: dron ditarik isyarat palsu | dron bergoyang tertarik gelombang merah dari menara, kipas berputar | bukit ladang | udara tiga suku | low-poly | biru subuh, hijau, merah | kiri
+- Y318-GamepadNeon: alat kawalan permainan | tiub neon menyala ikut turutan, kabel berdenyut merah | dinding bata | depan | neon | biru, merah jambu | kiri kanan
+- Y319-ConferenceTap: peranti mesyuarat di tengah meja bulat | riak suara merebak ke kerusi kosong, satu riak merah keluar bilik | bilik mesyuarat | top-down | top-down 3D | walnut, kelabu, merah | kiri
+- Y320-RemoteBeam: alat kawalan jauh TV | kipas isyarat berwarna memancar, satu jalur merah menyelit | latar kertas berlapis | atas | papercut | hijau, kuning, terracotta | kanan
+- Y321-TvGlitchRoom: TV pintar di ruang tamu | skrin glitch blok warna, lampu bilik ikut berubah | ruang tamu | depan | pixel art | ungu, turquoise, merah | atas
+- Y322-JuiceJacking: stesen pengecas awam berkeratan rentas | arus hijau masuk telefon, data merah disedut balik dalam kabel | lapangan menunggu | keratan sisi | keratan rentas | kelabu biru, hijau, merah | kanan
+- Y323-SmartGlassesScan: cermin mata pintar | kanta memaparkan kotak imbasan dan pantulan cahaya menyapu | meja kaca | tiga suku | glassmorphism | lavender, biru muda | atas
+- Y324-DoorbellPorch: loceng pintu berkamera pada malam hujan | cincin LED berdenyut, hujan dan imbasan kamera | beranda | tiga suku | cat gouache | biru tua, amber | kanan
+- Y325-PhoneExploded: lapisan telefon terpisah | lapisan mengembang dan bercantum, cip hasad menyala | ruang kosong | aksonometrik | exploded view | putih, kelabu, merah | kiri
+- Y326-CircuitInfection: papan litar dengan cip pusat | jejak kuprum bertukar merah dari cip lalu pulih hijau | papan litar | top-down makro | makro litar | hijau tua, emas, merah | kiri
+- Y327-TabletShards: tablet dengan skrin retak berwarna | serpihan berkilau dan cahaya melaluinya bergerak | tingkap | depan | stained glass | kobalt, ruby, amber | kanan
+- Y328-EarbudIntercept: fon telinga tanpa wayar dan bekas pengecas | gelombang bunyi dipintas gelombang asing | permukaan batu | tiga suku | soft 3D pastel | putih, coral, langit | atas
+- Y329-PlayerPiano: piano automatik dikawal gulungan berlubang | kekunci tertekan sendiri dalam gelombang, lubang merah menatal | ruang tamu | depan | ukiran dakwat | sepia, hitam, merah | atas
+- Y330-GarageReplay: pintu garaj dan rakaman isyarat | pintu naik turun apabila gelombang dimainkan semula | jalan rumah | depan | poster vintage | jingga, teal, krim | atas
+- Y331-KeyFobRelay: kunci kereta tanpa wayar dan dua kotak geganti | gelombang melompat dari rumah ke kereta, lampu kereta menyala | halaman rumah | isometrik | isometrik | ungu, kuning, turquoise | atas
+- Y332-LocationTrail: telefon peta dengan pin lokasi | pin bergerak sepanjang laluan, jejak titik direkod | peta topografi | top-down | topografi papercut | hijau zaitun, krim, merah | kiri
+- Y333-SimSwap: kad SIM keemasan | dua kad bertukar tempat melalui putaran | latar baldu | makro | logam makro | emas, indigo | bawah
+- Y334-MemoryCardMelt: kad memori mencair menjadi petak data | titisan blok jatuh ke lopak | meja | depan | pop art halftone | kuning, sian, magenta | kanan
+- Y335-BatteryDrain: bank kuasa lut sinar | sel bateri susut satu demi satu kemudian diisi semula | meja teknik | tiga suku makro | kaca lut sinar | ais, limau, merah | kiri
+- Y336-ChipWormApple: cip pemproses sebagai epal dimakan ulat | ulat digital keluar masuk lubang | latar polka | depan | kolaj kertas | merah, hijau, krim | kanan
+- Y337-CoffeeMachineRansom: mesin kopi pintar diambil alih | kopi mencurah melimpah, lampu merah, wap berpusar | dapur | depan | komik ink | biru, merah, putih | kanan
+- Y338-PetFeederSpill: pemberi makan haiwan automatik | biskut mencurah melimpah mangkuk, ekor kucing terhibas di belakang | dapur | depan | claymation-look | oren, turquoise, krim | kiri
+- Y339-MowerCropGlitch: robot pemotong rumput | robot memotong corak pepijat pada halaman | laman | aerial | top-down bertekstur | hijau dua ton, putih | kanan
+- Y340-DashcamGlitchRoad: pandangan dashcam jalan malam | jalan bergerak ke arah penonton, blok glitch dan garis imbasan | lebuh raya | POV | synthwave canvas | ungu, merah jambu, sian | atas
+- Y341-HoloProjector: projektor pintar | pancaran memaparkan grid bandar, blok glitch merah menyelinap | ruang gelap | tiga suku | glow wireframe | ungu tua, sian, merah | kiri atas
+- Y342-PatchConveyor: peranti pada konveyor menerima plaster tampalan | mesin cap menekan plaster pada setiap peranti | kilang | sisi | kinetik flat | biru muda, kuning, hijau | atas
+- Y343-HiddenCamBloom: kamera tersembunyi dalam bunga berpasu | kelopak membuka mendedahkan kanta, kanta mengimbas | kertas botani | depan | ilustrasi botani antik | krim, hijau tua, merah | kanan
+- Y344-FaradayPouch: telefon dimasukkan ke kantung Faraday tenunan | telefon meluncur masuk, gelombang isyarat terputus | meja | depan | tekstil tenunan | arang, tembaga, biru | kiri
+- Y345-LostPhoneBeach: telefon hilang separuh tertimbus pasir | ombak datang pergi, cincin pengesan berdenyut | pantai | top-down | cat air | turquoise, pasir, coral | kanan
+- Y346-TravelGadgets: susunan gajet kembara atas kain | kabel berdenyut, LED berkelip, satu pengecas palsu merah | tilam hotel | top-down | pensel warna | coklat, krim, merah | kiri
+- Y347-ScooterLockdown: skuter elektrik kongsi di bandar | roda berputar, halangan digital turun naik di hadapan, bandar bergerak | jalan bandar | sisi | pixel art | hijau limau, ungu malam | atas
+- Y348-ArcadeHaywire: mesin arked diceroboh | skrin berubah corak, butang berkelip, token melompat keluar | sudut arked | isometrik | isometrik | coral, navy, krim | kanan
+- Y349-DeviceMandala: mandala cip, telefon, kamera dan jam | cincin berputar berlawanan arah | latar gelap | depan simetri | geometri kaleidoskop | emas, teal, navy | luar mandala
+- Y350-GadgetPattern: corak Memphis peranti bersambung | corak menatal pepenjuru, tanda amaran timbul bergilir | latar rata | top-down | corak Memphis | pastel, hitam, merah | sekata

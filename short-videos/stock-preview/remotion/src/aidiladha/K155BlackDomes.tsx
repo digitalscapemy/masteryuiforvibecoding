@@ -1,0 +1,54 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, pulse, TAU, useT, W, wave} from '../lib';
+
+type C = CanvasRenderingContext2D;
+const Cv: React.FC<{draw: (c: C) => void}> = ({draw}) => {
+  const r = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => { const c = r.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.globalAlpha = 1; draw(c); });
+  return <canvas ref={r} width={W * 2} height={H * 2} style={{width: W, height: H}} />;
+};
+const lin = (c: C, x0: number, y0: number, x1: number, y1: number, ...s: [number, string][]) => { const g = c.createLinearGradient(x0, y0, x1, y1); s.forEach(([o, k]) => g.addColorStop(o, k)); return g; };
+const rad = (c: C, x: number, y: number, r: number, ...s: [number, string][]) => { const g = c.createRadialGradient(x, y, 0, x, y, r); s.forEach(([o, k]) => g.addColorStop(o, k)); return g; };
+const poly = (c: C, f: string | CanvasGradient, ...p: number[][]) => { c.fillStyle = f; c.beginPath(); p.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.closePath(); c.fill(); };
+const fr = (x: number) => ((x % 1) + 1) % 1;
+
+/** Isometrik: masjid putih berkubah hitam di tepi kolam ikan, pancutan air dan ikan mengeliling. */
+const O = [1230, 560], I = (x: number, y: number, z = 0) => [O[0] + (x - y) * 0.866, O[1] + (x + y) * 0.5 - z];
+const box = (c: C, x: number, y: number, z: number, w: number, d: number, h: number, a: string, l: string, r: string) => { poly(c, l, I(x, y + d, z), I(x + w, y + d, z), I(x + w, y + d, z + h), I(x, y + d, z + h)); poly(c, r, I(x + w, y, z), I(x + w, y + d, z), I(x + w, y + d, z + h), I(x + w, y, z + h)); poly(c, a, I(x, y, z + h), I(x + w, y, z + h), I(x + w, y + d, z + h), I(x, y + d, z + h)); };
+const WHT: [string, string, string] = ['#ffffff', '#f0ece4', '#cfd3da'];
+/** Kubah bawang hitam. */
+const dome = (c: C, x: number, y: number, z: number, r: number, sh: number) => { const [px, py] = I(x, y, z), k = r * 1.2; c.fillStyle = lin(c, px - k, 0, px + k, 0, [0, '#fff'], [1, '#c3c8d1']); c.beginPath(); c.ellipse(px, py, k * 0.86, k * 0.46, 0, 0, Math.PI); c.lineTo(px - k * 0.86, py - r * 0.42); c.lineTo(px + k * 0.86, py - r * 0.42); c.fill(); const by = py - r * 0.42; const P = () => { c.beginPath(); c.moveTo(px - k * 0.84, by); c.bezierCurveTo(px - k * 1.12, by - r * 0.62, px - k * 0.62, by - r * 1.24, px, by - r * 1.78); c.bezierCurveTo(px + k * 0.62, by - r * 1.24, px + k * 1.12, by - r * 0.62, px + k * 0.84, by); c.ellipse(px, by, k * 0.84, k * 0.44, 0, 0, Math.PI); }; P(); c.fillStyle = rad(c, px - k * 0.4, by - r * 0.9, r * 1.9, [0, '#7c8494'], [0.24, '#3b414f'], [0.7, '#171a24'], [1, '#080a10']); c.fill(); c.save(); P(); c.clip(); c.strokeStyle = 'rgba(180,196,220,0.2)'; c.lineWidth = Math.max(1.4, r * 0.03); for (let i = -4; i < 5; i++) { c.beginPath(); c.moveTo(px + i * k * 0.2, by + k * 0.44 * Math.sqrt(Math.max(0, 1 - (i * 0.24) ** 2))); c.bezierCurveTo(px + i * k * 0.29, by - r * 0.6, px + i * k * 0.14, by - r * 1.2, px, by - r * 1.78); c.stroke(); } const g = px - k + sh * k * 2; c.fillStyle = lin(c, g - k * 0.5, 0, g + k * 0.5, 0, [0, 'rgba(220,236,255,0)'], [0.5, 'rgba(220,236,255,0.3)'], [1, 'rgba(220,236,255,0)']); c.fillRect(px - k * 1.2, by - r * 2, k * 2.4, r * 2.6); c.restore(); c.fillStyle = '#e8b84e'; c.fillRect(px - 2, by - r * 2.2, 4, r * 0.46); c.beginPath(); c.arc(px, by - r * 1.9, r * 0.075 + 2, 0, TAU); c.fill(); };
+const PETA = 300;
+
+export const K155BlackDomes: React.FC = () => {
+  const t = useT(), sh = -0.4 + 1.8 * fr(t * 1);
+  return <AbsoluteFill><Cv draw={(c) => {
+    c.fillStyle = lin(c, 0, 0, W, H, [0, '#cdebc4'], [0.55, '#9fd39a'], [1, '#6fb27c']); c.fillRect(0, 0, W, H);
+    for (let i = -14; i < 16; i++) for (let j = -14; j < 16; j++) if ((i + j) & 1) poly(c, 'rgba(255,255,255,0.10)', I(i * 120, j * 120), I(i * 120 + 120, j * 120), I(i * 120 + 120, j * 120 + 120), I(i * 120, j * 120 + 120));
+    // dataran dan kolam di hadapan kiri
+    poly(c, '#5b9d6c', I(-420, -360, -6), I(520, -360, -6), I(520, 960, -6), I(-420, 960, -6)); box(c, -410, -350, -4, 900, 1290, 14, '#fbf7ec', '#dcd5c4', '#c6bfae'); for (let i = 0; i < 15; i++) for (let j = 0; j < 21; j++) if ((i + j) % 2) poly(c, '#efe8d8', I(-410 + i * 60, -350 + j * 61.4, 10), I(-350 + i * 60, -350 + j * 61.4, 10), I(-350 + i * 60, -289 + j * 61.4, 10), I(-410 + i * 60, -289 + j * 61.4, 10));
+    const PX = -230, PY = 330, PW = 540, PD = 500; box(c, PX - 26, PY - 26, 8, PW + 52, PD + 52, 14, '#ffffff', '#d8d2c4', '#bfb9ab'); poly(c, '#4aa9b4', I(PX, PY, 18), I(PX + PW, PY, 18), I(PX + PW, PY + PD, 18), I(PX, PY + PD, 18));
+    c.save(); c.beginPath(); [I(PX, PY, 18), I(PX + PW, PY, 18), I(PX + PW, PY + PD, 18), I(PX, PY + PD, 18)].forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.closePath(); c.clip(); poly(c, 'rgba(12,72,90,0.45)', I(PX, PY, 18), I(PX + PW, PY, 18), I(PX + PW, PY + 40, 18), I(PX + 40, PY + 40, 18), I(PX + 40, PY + PD, 18), I(PX, PY + PD, 18));
+    // pantulan kubah
+    for (const [x, r] of [[-60, 70], [90, 110], [250, 70]]) { const p = I(x, PY + 60, 18); c.fillStyle = 'rgba(14,36,52,0.34)'; c.beginPath(); c.ellipse(p[0] + 5 * wave(t, 2, r / 100), p[1] + r * 0.9, r * 0.8, r * 1.1, 0, 0, TAU); c.fill(); }
+    // ikan
+    for (let i = 0; i < 16; i++) { const R = 118 + (i % 4) * 34, d = i % 2 ? 1 : -1, a = d * TAU * t * (i % 4 === 0 ? 2 : 1) + i * 0.92, w = Math.sin(TAU * (6 * t) + i) * 0.22, cx = PX + PW / 2, cy = PY + PD / 2, x = cx + Math.cos(a) * R, y = cy + Math.sin(a) * R * 0.92, hd = a + (d * Math.PI) / 2, F = (u: number, v: number) => I(x + u * Math.cos(hd) - v * Math.sin(hd), y + u * Math.sin(hd) + v * Math.cos(hd), 18), k = ['#ff7f3f', '#fff3e0', '#f5b53a', '#e4553b'][i % 4]; const s = F(6, 14); c.fillStyle = 'rgba(8,54,72,0.3)'; c.beginPath(); c.ellipse(s[0], s[1] + 12, 19, 7, 0, 0, TAU); c.fill(); poly(c, k, F(26, 0), F(16, 9), F(-8, 7), F(-22, 1.5), F(-40, 11 + w * 30), F(-34, w * 30), F(-40, -11 + w * 30), F(-22, -1.5), F(-8, -7), F(16, -9)); poly(c, i % 3 ? '#ffffff' : '#c93b28', F(12, 6), F(2, 7), F(2, -7), F(12, -6)); }
+    for (let i = 0; i < 4; i++) { const u = fr(2 * t + i / 4), p = I(PX + PW / 2, PY + PD / 2, 18); c.strokeStyle = `rgba(236,252,252,${0.75 * (1 - u)})`; c.lineWidth = 4; c.beginPath(); c.ellipse(p[0], p[1], 34 + 250 * u, (34 + 250 * u) * 0.56, 0, 0, TAU); c.stroke(); } c.restore();
+    // pancutan
+    { const cx = PX + PW / 2, cy = PY + PD / 2; for (let i = 0; i < 12; i++) for (let q = 0; q < 9; q++) { const u = fr(3 * t + q / 9 + i * 0.03), a = (i / 12) * TAU, r = 76 * u, p = I(cx + Math.cos(a) * r, cy + Math.sin(a) * r, 40 + 330 * u * (1 - u)); c.fillStyle = `rgba(255,255,255,${0.95 - 0.5 * u})`; c.beginPath(); c.arc(p[0], p[1], 5.4 - 2 * u, 0, TAU); c.fill(); } box(c, cx - 16, cy - 16, 18, 32, 32, 26, '#ffffff', '#dcd8cf', '#b8bcc4'); }
+    // masjid: badan bertingkat
+    poly(c, 'rgba(40,70,60,0.3)', I(-330, 250, 10), I(420, 250, 10), I(480, 310, 10), I(-250, 310, 10));
+    const win = (x: number, y: number, z: number, h: number, w: number, side: 'l' | 'r') => { const P = (u: number, v: number) => side === 'l' ? I(x + u, y, z + v) : I(x, y + u, z + v); poly(c, side === 'l' ? '#2f4a5e' : '#263d50', P(0, 0), P(w, 0), P(w, h * 0.66), P(w * 0.5, h), P(0, h * 0.66)); poly(c, side === 'l' ? '#f1c96c' : '#caa04c', P(-3, -5), P(w + 3, -5), P(w + 3, 0), P(-3, 0)); };
+    box(c, -300, -270, 10, 220, 500, 150, ...WHT); box(c, 230, -270, 10, 190, 500, 150, ...WHT); for (let i = 0; i < 6; i++) win(420, -250 + i * 80, 40, 92, 44, 'r'); for (let i = 0; i < 3; i++) win(-286 + i * 68, 230, 40, 92, 44, 'l'); for (let i = 0; i < 2; i++) win(254 + i * 82, 230, 40, 92, 48, 'l');
+    dome(c, -190, -130, 160, 62, sh); dome(c, 325, -130, 160, 62, sh + 0.1); box(c, -110, -230, 10, 370, 420, 230, ...WHT); dome(c, -190, 90, 160, 66, sh + 0.05); 
+    // gerbang tengah menonjol
+    box(c, -70, 180, 10, 290, 80, 200, ...WHT); const g0 = 260; for (let i = 0; i < 3; i++) { const x = -52 + i * 92; poly(c, '#d9b45a', I(x - 5, g0, 10), I(x + 79, g0, 10), I(x + 79, g0, 124), I(x + 37, g0, 172), I(x - 5, g0, 124)); poly(c, '#24394c', I(x + 4, g0, 10), I(x + 70, g0, 10), I(x + 70, g0, 118), I(x + 37, g0, 156), I(x + 4, g0, 118)); const q = I(x + 37, g0, 96); c.fillStyle = `rgba(255,214,120,${0.8 + 0.2 * wave(t, 2, i * 0.3)})`; c.beginPath(); c.arc(q[0], q[1], 6, 0, TAU); c.fill(); } for (let i = 0; i < 11; i++) box(c, -70 + i * 27.4, 246, 210, 14, 14, 15, ...WHT); for (let i = 0; i < 13; i++) { const p = I(-60 + i * 23, g0, 188); c.save(); c.translate(p[0], p[1]); c.rotate(0.5); c.fillStyle = i % 2 ? '#2f8a72' : '#d9b45a'; c.fillRect(-5, -5, 10, 10); c.restore(); }
+    dome(c, 75, -20, 240, 124, sh + 0.05); dome(c, -72, 140, 240, 44, sh); dome(c, 222, 140, 240, 44, sh + 0.1); dome(c, 325, 96, 160, 66, sh + 0.12);
+    // menara
+    for (const [x, y] of [[-390, 330], [470, 330]]) { const seg = (z: number, r: number, h: number) => { const p = I(x, y, z), k = r * 1.2; c.fillStyle = lin(c, p[0] - k, 0, p[0] + k, 0, [0, '#ffffff'], [0.5, '#f0ece4'], [1, '#b9bfca']); c.beginPath(); c.ellipse(p[0], p[1], k, k * 0.56, 0, 0, Math.PI); c.lineTo(p[0] - k, p[1] - h); c.lineTo(p[0] + k, p[1] - h); c.fill(); }; const s = I(x, y, 10); poly(c, 'rgba(40,70,60,0.26)', [s[0] - 22, s[1]], [s[0] + 26, s[1] - 6], [s[0] + 300, s[1] + 128], [s[0] + 262, s[1] + 146]); seg(10, 26, 200); seg(206, 36, 14); seg(220, 21, 110); seg(328, 30, 12); seg(340, 15, 42); for (const z of [60, 120]) { const p = I(x, y, z); c.fillStyle = '#2f4a5e'; c.beginPath(); c.roundRect(p[0] - 5, p[1] - 6, 10, 26, 5); c.fill(); } dome(c, x, y, 380, 21, sh); }
+    // pokok palma
+    for (const [x, y, p] of [[-340, 420, 0], [-340, 760, 0.3], [420, 480, 0.5], [420, 820, 0.8], [60, 910, 0.2]]) { const b = I(x, y, 10), T = I(x, y, 128); c.fillStyle = 'rgba(40,70,60,0.26)'; c.beginPath(); c.ellipse(b[0] + 46, b[1] + 22, 62, 24, 0.4, 0, TAU); c.fill(); c.strokeStyle = '#9a7452'; c.lineWidth = 11; c.beginPath(); c.moveTo(b[0], b[1]); c.quadraticCurveTo(b[0] + 6, (b[1] + T[1]) / 2, T[0], T[1]); c.stroke(); for (let i = 0; i < 10; i++) { const a = (i / 10) * TAU + 0.05 * wave(t, 2, p + i * 0.1); const ex = T[0] + Math.cos(a) * 74, ey = T[1] + Math.sin(a) * 34 + 20; c.fillStyle = Math.sin(a) > 0 ? '#2f8f58' : '#58b56c'; c.beginPath(); c.moveTo(T[0], T[1] - 4); c.quadraticCurveTo(T[0] + Math.cos(a) * 42, T[1] + Math.sin(a) * 20 - 34, ex, ey); c.quadraticCurveTo(T[0] + Math.cos(a) * 38, T[1] + Math.sin(a) * 20 - 10, T[0], T[1] + 5); c.fill(); } }
+    for (let i = 0; i < 2; i++) { const x = -500 + fr(i / 2 + t) * (W + 1000), y = 280 + i * 420; c.save(); c.translate(x, y); c.scale(1, 0.5); c.fillStyle = rad(c, 0, 0, 420, [0, 'rgba(20,70,60,0.2)'], [1, 'rgba(20,70,60,0)']); c.beginPath(); c.arc(0, 0, 420, 0, TAU); c.fill(); c.restore(); } void PETA;
+  }} /></AbsoluteFill>;
+};

@@ -1,0 +1,25 @@
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+type Sg = {x0: number; y0: number; x1: number; y1: number; cx: number; cy: number; w: number; d: number};
+const grow = (seed: number, dir: number) => { const r = mulberry32(seed), out: Sg[] = [], tips: [number, number][] = []; const go = (x: number, y: number, a: number, L: number, w: number, d: number) => { const x1 = x + Math.cos(a) * L, y1 = y + Math.sin(a) * L * (dir > 0 ? 0.92 : 0.86), b = (r() - 0.5) * 0.7, cx = x + Math.cos(a + b) * L * 0.55, cy = y + Math.sin(a + b) * L * 0.5; out.push({x0: x, y0: y, x1, y1, cx, cy, w, d}); if (d >= 6) { tips.push([x1, y1]); return; } const n = d < 2 ? 3 : 2; for (let i = 0; i < n; i++) go(x1, y1, a + (i - (n - 1) / 2) * (0.72 - d * 0.05) + (r() - 0.5) * 0.26, L * (0.7 + r() * 0.14), w * 0.63, d + 1); }; go(960, 548, (dir * Math.PI) / 2, 150, 58, 0); return {out, tips}; };
+const UP = grow(12, -1), DN = grow(12, 1), r = mulberry32(73), lf = UP.tips.flatMap(([x, y]) => Array.from({length: 2}, () => ({x: x + (r() - 0.5) * 46, y: y + (r() - 0.5) * 42, s: 16 + r() * 16, k: r(), a: r() * 360}))), rock = Array.from({length: 46}, () => [r() * W, 600 + r() * 470, 8 + r() * 26, r() * 360, r()]);
+export const K373TreeMirrorRoots: React.FC = () => {
+  const t = useT(), mov = DN.out.filter((s) => s.d > 0), at = (s: Sg, u: number) => { const v = 1 - u; return [v * v * s.x0 + 2 * v * u * s.cx + u * u * s.x1, v * v * s.y0 + 2 * v * u * s.cy + u * u * s.y1]; };
+  const line = (a: Sg[], c: string, k: number, o = 1) => { const by = [0, 1, 2, 3, 4, 5, 6].map((d) => ({d, p: a.filter((s) => s.d === d)})); return by.map(({d, p}) => <path key={d} d={p.map((s) => `M${s.x0.toFixed(1)} ${s.y0.toFixed(1)}Q${s.cx.toFixed(1)} ${s.cy.toFixed(1)} ${s.x1.toFixed(1)} ${s.y1.toFixed(1)}`).join('')} stroke={c} strokeOpacity={o} strokeWidth={Math.max(2.4, (p[0]?.w ?? 1) * k)} fill="none" strokeLinecap="round" />); };
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs><linearGradient id="k373s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#f3e7c6" /><stop offset="1" stopColor="#fbf5e4" /></linearGradient><linearGradient id="k373e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#5b3a24" /><stop offset="1" stopColor="#24130c" /></linearGradient><radialGradient id="k373g"><stop offset="0" stopColor="#ffe08a" stopOpacity="0.55" /><stop offset="1" stopColor="#ffe08a" stopOpacity="0" /></radialGradient></defs>
+      <rect width={W} height={560} fill="url(#k373s)" /><circle cx={960} cy={300} r={420} fill="#fff" opacity={0.55} />
+      <rect y={548} width={W} height={532} fill="url(#k373e)" />{[620, 720, 840, 960].map((y, i) => <path key={y} d={`M0 ${y}Q480 ${y - 34 + i * 10} 960 ${y}T1920 ${y - 6}V${y + 20}Q1440 ${y + 34} 960 ${y + 14}T0 ${y + 24}Z`} fill={i % 2 ? '#7a5030' : '#1a0d08'} opacity={0.3} />)}{rock.map(([x, y, s, a, k], i) => <path key={i} transform={`translate(${x} ${y}) rotate(${a}) scale(${s / 10})`} d="M-10 1L-6 -7L4 -8L10 0L6 7L-5 7Z" fill={k > 0.5 ? '#8a6a50' : '#3d2418'} opacity={0.75} />)}
+      <circle cx={960} cy={790} r={420} fill="url(#k373g)" opacity={0.45 + 0.15 * wave(t, 2)} />
+      <path d={'M0 552' + Array.from({length: 97}, (_, i) => `L${i * 20} ${548 + Math.sin(i * 1.7) * 3}`).join('') + 'V566H0Z'} fill="#6f9a48" />{Array.from({length: 120}, (_, i) => <path key={i} d={`M${i * 16 + 4} 552q${wave(t, 2, i * 0.04) * 5} -10 ${wave(t, 2, i * 0.04) * 9} ${-14 - (i * 7) % 16}`} stroke={i % 2 ? '#7fae52' : '#4f7a38'} strokeWidth={4} strokeLinecap="round" fill="none" />)}
+      {line(DN.out, '#d9b98c', 1)}{line(DN.out, '#fff0d0', 0.3, 0.6)}
+      <g transform={`rotate(${wave(t, 1) * 0.5} 960 548)`}>{line(UP.out, '#5a3a24', 1)}{line(UP.out, '#a47a54', 0.28, 0.7)}
+        {lf.map((l, i) => { const k = 1 + 0.14 * wave(t, 2, -Math.hypot(l.x - 960, l.y - 548) / 600), g = Math.max(0, wave(t, 2, -Math.hypot(l.x - 960, l.y - 548) / 600 + 0.1)); return <path key={i} transform={`translate(${l.x.toFixed(1)} ${l.y.toFixed(1)}) rotate(${(l.a + wave(t, 2, l.k) * 8).toFixed(1)}) scale(${((l.s / 22) * k).toFixed(3)})`} d="M0 20C-19 6 -17 -16 0 -26C17 -16 19 6 0 20Z" fill={`hsl(${92 - l.k * 26} ${42 + l.k * 18}% ${32 + l.k * 16 + g * 9}%)`} />; })}</g>
+      {/* nutrien bergerak dari hujung akar ke batang */}
+      {mov.filter((_, i) => i % 2 === 0).map((s, i) => { const p = 1 - ((t * 4 + s.d * -0.23 + i * 0.013 + 9) % 1), [x, y] = at(s, p); return <circle key={i} cx={x} cy={y} r={(6.5 - s.d * 0.6) * Math.min(1, Math.sin(p * Math.PI) * 3)} fill="#fff3b0" opacity={0.95} />; })}
+      {[0, 1, 2, 3].map((i) => { const p = (t * 4 + i / 4) % 1, y = 690 - p * 260; return <circle key={i} cx={960 + wave(t, 4, i / 4) * 8} cy={y} r={8 * Math.sin(p * Math.PI)} fill="#fff3b0" />; })}
+      {[[330, 250, 0], [250, 310, 0.3]].map(([x, y, p], i) => <path key={i} transform={`translate(${x + wave(t, 1, p) * 50} ${y + wave(t, 2, p) * 12})`} d={`M-30 ${-wave(t, 8, p) * 10}Q-14 -14 0 0Q14 -14 30 ${-wave(t, 8, p) * 10}`} stroke="#5a3a24" strokeWidth={6} fill="none" strokeLinecap="round" />)}<circle r={TAU} cx={-20} cy={-20} />
+    </svg>
+  );
+};

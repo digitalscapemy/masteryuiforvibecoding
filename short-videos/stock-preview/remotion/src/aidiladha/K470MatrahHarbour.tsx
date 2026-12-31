@@ -1,0 +1,32 @@
+import React from 'react';
+import {f1, H, Lg, lerp, mod, mulberry32, Rg, Svg, times, useT, Vig, W, wave} from './K401CounterchangeCamels';
+
+/** Siluet berlapis: gunung batu bergerigi, menara pengawal dan deretan rumah kornis; bot nelayan membelok dalam teluk, camar berpusing. */
+const RD = [[330, 120, 5, '#a9b9cf'], [410, 130, 9, '#8399b8'], [500, 110, 13, '#5f7699'], [585, 80, 17, '#42587a']] as [number, number, number, string][];
+const jag = RD.map(([b, a, sd]) => { const r = mulberry32(sd), p: string[] = []; let y = b; for (let x = -20; x <= W + 20; x += 26 + r() * 40) { const e = b - a * (0.5 + 0.5 * Math.sin(x / (170 + sd * 9) + sd)); y = lerp(y, e, 0.6) + (r() - 0.5) * a * 0.5; p.push(`${f1(x)} ${f1(y)}`); } return p.join('L'); });
+export const K470MatrahHarbour: React.FC = () => {
+  const t = useT(), HZ = 690;
+  const boat = (k: number) => { const a = 6.2832 * (t + k), x = 1060 + 620 * Math.cos(a), d = 0.5 + 0.5 * Math.sin(a), y = 760 + 200 * d, s = 0.55 + 0.62 * d, dx = -Math.sin(a); return {x, y, s, f: dx, d}; };
+  const bs = [0, 0.36, 0.68].map(boat).sort((a, b) => a.d - b.d);
+  return (
+    <Svg bg="#f3c9a4">
+      <defs><Lg id="sk" s={[[0, '#7f9cc4'], [0.4, '#c9cdd9'], [0.62, '#f7d3b0'], [0.7, '#ffe6c0']]} /><Lg id="se" s={[[0, '#f3cfae'], [0.25, '#8fa6bf'], [1, '#2f4a6b']]} /><Rg id="sn" s={[[0, '#fff8e2'], [0.14, '#fff0c8'], [0.17, '#ffe2ac', 0.6], [1, '#ffe2ac', 0]]} /><Lg id="hz" s={[[0, '#ffe9cc', 0], [1, '#ffe9cc', 0.62]]} /></defs>
+      <rect width={W} height={HZ} fill="url(#sk)" /><circle cx={560} cy={330} r={430} fill="url(#sn)" opacity={0.95 + 0.05 * wave(t, 1)} />
+      {jag.map((p, i) => <g key={i}><path d={`M-20 ${HZ}L${p}V${HZ}Z`} fill={RD[i][3]} /><rect y={RD[i][0] - 60} width={W} height={HZ - RD[i][0] + 60} fill="url(#hz)" opacity={0.55 - i * 0.1} /></g>)}
+      {/* menara pengawal di rabung */}
+      {[[1180, 420, 1], [1660, 470, 0.8], [330, 480, 0.7]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s})`} fill="#34486a"><path d="M-34 120L-28 0H28L34 120Z" /><path d="M-36 0V-14H-24V-6H-12V-14H0V-6H12V-14H24V-6H36V0Z" /><rect x={-7} y={26} width={14} height={20} fill="#ffdca0" opacity={0.6 + 0.35 * wave(t, 2, i * 0.3)} /><path d="M0 -14V-66" stroke="#34486a" strokeWidth={5} /></g>)}
+      {/* deretan rumah kornis */}
+      <g>{times(26, (i) => { const x = i * 76 - 20, h = 62 + ((i * 47) % 58), w = 72; return <g key={i} transform={`translate(${x} ${HZ - h})`}><rect width={w} height={h} fill={i % 3 ? '#f7e8d4' : '#ead4bb'} /><rect x={w * 0.72} width={w * 0.28} height={h} fill="#b9a69c" opacity={0.6} /><path d={`M-2 0h${w + 4}v-7h-9v-6h-9v6h-9v-6h-9v6h-9v-6h-9v6h-9v-6h-9v6h-4z`} fill={i % 3 ? '#f7e8d4' : '#ead4bb'} />{times(2, (k) => <path key={k} d={`M${10 + k * 23} ${h - 16}v-22q7 -12 14 0v22z`} fill="#6b7f9a" />)}{h > 90 && <path d="M10 34v-14q7 -11 14 0v14zM33 34v-14q7 -11 14 0v14z" fill="#6b7f9a" />}</g>; })}
+        <g transform={`translate(860 ${HZ})`}><rect x={-18} y={-190} width={36} height={190} fill="#fbf0de" /><rect x={-24} y={-150} width={48} height={9} fill="#d9c3ab" /><path d="M-16 -190Q0 -240 16 -190Z" fill="#4f9aa8" /><path d="M0 -218V-242" stroke="#e2b45a" strokeWidth={5} /></g><path d={`M930 ${HZ}V${HZ - 90}Q980 ${HZ - 170} 1030 ${HZ - 90}V${HZ}Z`} fill="#4f9aa8" /><path d={`M930 ${HZ - 86}h100v86h-100z`} fill="#f7e8d4" /></g>
+      <rect y={HZ - 6} width={W} height={12} fill="#8a7f86" />
+      <rect y={HZ} width={W} height={H - HZ} fill="url(#se)" />
+      {times(30, (i) => { const y = HZ + 14 + i * 13, w = 30 + i * 6; return <path key={i} d={`M${f1(560 - w + 14 * wave(t, 2, i * 0.17))} ${y}h${f1(w * 2 + 16 * wave(t, 1, i * 0.23))}`} stroke="#fff3d6" strokeWidth={5} strokeOpacity={f1((0.75 - i * 0.02) * 100) / 100} strokeLinecap="round" />; })}
+      {times(44, (i) => { const y = HZ + 20 + ((i * 53) % 370), k = (y - HZ) / 390, x = mod(i * 331, 1960) + (20 + 30 * k) * wave(t, 1, i * 0.21); return <path key={i} d={`M${f1(x)} ${y}q${f1(30 + 40 * k)} ${f1(-6 - 8 * k)} ${f1(60 + 80 * k)} 0`} stroke="#dbe6ee" strokeOpacity={0.35} strokeWidth={f1(2.4 + 4 * k)} fill="none" strokeLinecap="round" />; })}
+      {bs.map((b, i) => <g key={i} transform={`translate(${f1(b.x)} ${f1(b.y + 3 * wave(t, 3, i * 0.3))})`}><path d={`M${f1(-b.f * 60 * b.s)} ${f1(18 * b.s)}C${f1(-b.f * 160 * b.s)} ${f1(6 * b.s)} ${f1(-b.f * 260 * b.s)} ${f1((10 - 20 * Math.abs(1 - Math.abs(b.f))) * b.s)} ${f1(-b.f * 360 * b.s)} ${f1(2 * b.s)}M${f1(-b.f * 60 * b.s)} ${f1(26 * b.s)}C${f1(-b.f * 160 * b.s)} ${f1(34 * b.s)} ${f1(-b.f * 240 * b.s)} ${f1(30 * b.s)} ${f1(-b.f * 330 * b.s)} ${f1(40 * b.s)}`} stroke="#ffffff" strokeOpacity={0.6} strokeWidth={f1(6 * b.s)} fill="none" strokeLinecap="round" /><ellipse cx={0} cy={f1(26 * b.s)} rx={f1((60 + 60 * Math.abs(b.f)) * b.s)} ry={f1(9 * b.s)} fill="#1b2f4a" opacity={0.45} /><g transform={`scale(${f1((b.f < 0 ? -1 : 1) * (0.42 + 0.58 * Math.abs(b.f)) * b.s * 100) / 100} ${f1(b.s * 100) / 100})`}><path d="M-110 -16C-96 26 60 30 128 -36L84 -20H-100Z" fill="#23344f" /><path d="M-104 -16H86L128 -36" stroke="#e8593a" strokeWidth={7} fill="none" /><rect x={-70} y={-62} width={54} height={46} fill="#f7e8d4" /><rect x={-60} y={-54} width={22} height={18} fill="#34486a" /><path d="M-78 -62H-6L-14 -74H-70Z" fill="#e8593a" /><path d="M20 -20V-96" stroke="#23344f" strokeWidth={5} /><path d={`M22 -94q20 ${f1(-6 + 5 * wave(t, 4, i * 0.2))} 40 2l-40 18z`} fill="#4f9aa8" /></g></g>)}
+      {times(10, (i) => { const a = 6.2832 * (t + i * 0.1), R = 120 + (i % 4) * 60, x = 1350 + R * 2 * Math.cos(a), y = 260 + R * 0.6 * Math.sin(a), w = 13 * wave(t, 9, i * 0.21), s = 0.8 + 0.4 * Math.sin(a); return <path key={i} d={`M${f1(x - 26 * s)} ${f1(y - w)}Q${f1(x - 10 * s)} ${f1(y - 7 - w * 0.4)} ${f1(x)} ${f1(y)}Q${f1(x + 10 * s)} ${f1(y - 7 - w * 0.4)} ${f1(x + 26 * s)} ${f1(y - w)}`} stroke="#ffffff" strokeWidth={5} fill="none" strokeLinecap="round" />; })}
+      {/* bollard depan */}
+      <path d={`M0 ${H}V1036Q960 1016 ${W} 1040V${H}Z`} fill="#1b2a42" />{[180, 700, 1240, 1760].map((x, i) => <g key={x} transform={`translate(${x} 1040)`} fill="#1b2a42"><path d="M-24 0L-18 -52H18L24 0Z" /><rect x={-30} y={-66} width={60} height={18} rx={8} /><path d={i < 3 ? `M20 -40Q${i === 0 ? 260 : 270} ${f1(16 + 8 * wave(t, 1, i * 0.2))} ${[520, 540, 520][i] - 20} -40` : 'M0 0'} stroke="#1b2a42" strokeWidth={8} fill="none" /></g>)}
+      <Vig c="#14213a" o={0.36} />
+    </Svg>
+  );
+};

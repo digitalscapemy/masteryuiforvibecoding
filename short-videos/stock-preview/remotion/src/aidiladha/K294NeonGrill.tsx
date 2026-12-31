@@ -1,0 +1,22 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {Ctx, mod1} from '../ramadan/M201CompassConstruct';
+import {glow, lin, P, R, Scene} from './K201ParcelFold';
+
+/** Papan neon gril cerek di dinding jubin gelap: lidah api neon berselang tiga corak, wap merah jambu mengalir. */
+const st = (g: Ctx) => { g.fillStyle = '#0d0a18'; g.fillRect(0, 0, W, H); const r = mulberry32(6); for (let j = 0; j < 14; j++) for (let i = -1; i < 14; i++) { const x = i * 150 + (j % 2) * 75, y = j * 78, k = r(); R(g, x + 3, y + 3, 144, 72, 5, lin(g, x, y, x, y + 72, `rgb(${38 + k * 12},${26 + k * 10},${58 + k * 14})`, `rgb(${22 + k * 8},${15 + k * 6},${38 + k * 10})`)); P(g, `M${x + 10} ${y + 9}H${x + 138}`, null, 'rgba(255,190,240,0.10)', 3); } g.fillStyle = lin(g, 0, 0, W, 0, 'rgba(8,4,18,0.72)', 'rgba(8,4,18,0.25)', 'rgba(8,4,18,0)'); g.fillRect(0, 0, W, H); };
+const neon = (g: Ctx, d: string, c: string, on: number, w = 11, cache = true, off = 0.22) => { P(g, d, null, `rgba(0,0,0,${off * 2})`, w + 6, cache); P(g, d, null, `rgba(${c},${off})`, w * 0.9, cache); if (on <= 0.01) return; for (const [m, a] of [[7, 0.05], [4.6, 0.08], [2.9, 0.15], [1.7, 0.4], [1, 0.95]]) P(g, d, null, `rgba(${c},${a * on})`, w * m, cache); P(g, d, null, `rgba(255,246,238,${0.95 * on})`, w * 0.42, cache); };
+const OR = '255,122,30', MG = '255,48,168', YL = '255,206,70', CY = '70,220,255', RD = '255,60,60';
+const FL = ['M-150 0C-196 -70 -120 -110 -132 -178C-80 -140 -70 -90 -78 -50C-50 -90 -20 -140 -40 -226C40 -170 44 -100 28 -54C60 -80 74 -120 66 -160C130 -110 176 -60 150 0', 'M-150 0C-180 -60 -160 -110 -96 -150C-100 -100 -84 -70 -62 -52C-60 -120 0 -140 10 -232C56 -170 60 -110 52 -56C84 -76 100 -110 112 -170C160 -110 180 -50 150 0', 'M-150 0C-200 -90 -140 -130 -150 -196C-90 -150 -86 -96 -92 -54C-60 -70 -46 -110 -58 -160C-6 -130 6 -90 -4 -50C40 -90 70 -140 54 -216C130 -150 186 -80 150 0'];
+const dr = (g: Ctx, t: number) => {
+  const fk = 0.9 + 0.06 * wave(t, 7) + 0.04 * wave(t, 13, 0.3), cx = 1290; glow(g, cx, 520, 820, '255,60,150', 0.24 * fk); glow(g, cx, 470, 480, '255,130,40', 0.3 * fk); g.save(); g.translate(cx, 0);
+  // api berselang di atas jeriji
+  const ph = t * 9; FL.forEach((d, i) => { const u = Math.abs(mod1(ph / 3 - i / 3 + 0.5) - 0.5) * 3, on = Math.max(0, Math.min(1, (0.62 - u) * 4.2)); g.save(); g.translate(0, 470); g.scale(1.5, 1.25); neon(g, d, OR, on * fk, 8, true, 0.07); g.restore(); g.save(); g.translate(0, 470); g.scale(0.78, 0.7); neon(g, d, YL, on * fk, 11, true, 0.05); g.restore(); });
+  neon(g, 'M-330 500H330', CY, fk); for (let i = 0; i < 9; i++) neon(g, `M${-260 + i * 65} 500V524`, CY, fk, 8); neon(g, 'M-310 540C-300 700 -160 780 0 780C160 780 300 700 310 540Z', MG, fk, 13); neon(g, 'M-210 640C-170 700 -100 728 -30 732', MG, fk * 0.8, 8); neon(g, 'M-170 768L-250 1010M170 768L250 1010M-218 916H218', CY, fk, 11); neon(g, 'M-304 566H-366V612H-296M304 566H366V612H296', YL, fk, 8);
+  // cucuk sate silang di atas
+  for (const s of [-1, 1]) { g.save(); g.translate(s * 430, 330); g.rotate(s * 0.5); neon(g, 'M0 -190V230', YL, fk, 7); for (let k = 0; k < 4; k++) { const on = 0.35 + 0.65 * (0.5 + 0.5 * Math.cos((t * 4 - k / 4 + (s > 0 ? 0.5 : 0)) * TAU)); neon(g, `M-44 ${-140 + k * 74}h88a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z`, k % 2 ? RD : MG, on * fk, 8); } g.restore(); }
+  for (let i = 0; i < 3; i++) { let d = ''; for (let q = 0; q <= 26; q++) d += `${q ? 'L' : 'M'}${-120 + i * 120 + 24 * Math.sin(q * 0.42 - t * TAU * 3 + i * 1.4)} ${176 - q * 6.4}`; neon(g, d, '255,120,210', fk * (0.6 + 0.4 * wave(t, 3, i / 3)), 7, false); } g.restore();
+  // percikan + pantulan basah jubin
+  for (let i = 0; i < 30; i++) { const u = mod1(t * 2 + i * 0.381), x = cx + Math.sin(i * 2.7) * 300 + 60 * u * Math.sin(i), y = 460 - u * 420, a = Math.sin(u * Math.PI); P(g, `M${x} ${y}l${5 * Math.sin(i)} -13`, null, `rgba(255,190,90,${a})`, 5, false); } for (let j = 0; j < 14; j++) for (let i = -1; i < 14; i++) { const x = i * 150 + (j % 2) * 75 + 75, y = j * 78 + 10, dd = Math.hypot(x - cx, y - 540), a = Math.max(0, 1 - dd / 1000) * 0.34 * fk * (0.85 + 0.15 * wave(t, 3, i * 0.13 + j * 0.2)); if (a > 0.02) P(g, `M${x - 60} ${y}H${x + 60}`, null, j < 7 ? `rgba(255,150,80,${a})` : `rgba(255,80,190,${a})`, 4); }
+};
+export const K294NeonGrill: React.FC = () => <Scene st={st} dr={dr} ph={0.055} grain={0.06} />;

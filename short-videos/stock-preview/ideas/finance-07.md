@@ -1,0 +1,52 @@
+# finance-07: perniagaan dan kerja (W301–W350)
+Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- W301-ShutFactory: kilang bata tutup dengan cerobong | kepulan terakhir putus, lalang bergoyang, awan lalu | padang industri | depan jauh | vektor rata senja | ungu + jingga | atas
+- W302-ShopShutter: pintu gulung kedai | turun menutup kedai lalu naik semula | kaki lima | depan rapat | poster vektor bersih | hijau tua + kuning | kiri
+- W303-EmptyBoardroom: meja mesyuarat panjang dengan kerusi kosong | cahaya tingkap menyapu lantai | bilik lembaga | perspektif satu titik | lukisan cahaya gradient | biru sejuk + emas | atas
+- W304-DeskBox: kotak pejabat berisi pasu, mug, bingkai | barang melompat masuk satu demi satu, penutup menutup | meja | depan | claymation | kuning pudar + tanah | kanan
+- W305-ConveyorHalt: tali sawat kotak tersekat | bergerak, berhenti, lampu merah, bergerak semula | lantai kilang | isometrik | isometrik | teal + jingga | kanan
+- W306-ContainerWall: dinding kontena berwarna | kontena ditarik keluar meninggalkan ruang kosong | limbungan | ortografik depan | geometri Bauhaus | merah, biru, mustard | tengah
+- W307-AnchoredShips: kapal kargo beratur di luar pelabuhan tutup | hanyut pada sauh, ombak bergerak | laut | top-down | peta top-down | biru laut + merah | kiri
+- W308-SupplyRoute: laluan bekalan kilang-trak-kapal-kedai terputus | denyut barang berhenti di sambungan rosak | kanvas data | rata | line art | putih atas biru gelap + merah | atas
+- W309-RobotArmIdle: lengan robot kilang terkulai | hilang kuasa, jatuh lesu, bangun semula | sel robot | sisi | render teduhan 3D | kelabu + jingga | kiri
+- W310-NightOffice: pejabat terbuka waktu malam | lampu padam barisan demi barisan | tingkat pejabat | isometrik | isometrik | indigo + ambar | atas kiri
+- W311-SilentHeadsets: deretan set kepala pusat panggilan | gelombang bunyi mengecil satu demi satu hingga rata | meja panjang | sisi | gelombang neon lembut minimal | hitam biru + kuning | atas
+- W312-BoardedStreet: deretan kedai dipaku papan | daun kering dan surat khabar melintas, tatal sisi | jalan utama | sisi | papercut | terracotta + krim | atas
+- W313-ChairsOnTables: kerusi restoran terbalik atas meja | hujan di tingkap, cahaya kereta lalu | restoran tutup | dalam ke luar | siluet cahaya belakang | biru hujan + ambar | atas
+- W314-SwivelChair: satu kerusi eksekutif kosong | berputar perlahan bawah lampu sorot | pentas gelap | depan | canvas 3D jejaring | hitam + merah | kiri
+- W315-EmptyHangers: rel penyangkut baju kosong di butik | penyangkut berayun dan menggelongsor | butik | depan | retro pertengahan abad | pic + teal + mustard | bawah
+- W316-WarehouseAisle: gudang kosong tak berhujung | kamera maju antara rak, lampu lalu | gudang | satu titik lenyap | wireframe perspektif | hijau gelap + kuning | tengah
+- W317-TruckQueue: trak beratur di palang tutup | enjin bergetar, asap, palang naik turun, trak maju satu | sempadan jalan | sisi | gouache rata | biru lembut + merah | atas
+- W318-IdleGantry: kren gantri pelabuhan dalam kabus | kabus mengalir, camar, riak air | dermaga | jauh | dakwat sumi | kelabu + merah kecil | kanan
+- W319-HardHat: topi keselamatan ditinggalkan atas bangku kayu | sinar tingkap bergerak, habuk, labah-labah turun naik | bilik persalinan | dekat | lukisan minyak | kuning + hijau kelabu | kanan
+- W320-PunchClock: jam perakam waktu dengan rak kad | kad keluar satu demi satu, jarum berputar | dinding kilang | depan | poster pertengahan abad 60-an | olive + jingga | kanan
+- W321-ResumePile: timbunan resume kosong | kertas jatuh dan menimbun, tertiup | meja | tiga suku | kolaj kertas | krim + biru | kanan
+- W322-CorkBoard: papan gabus iklan kerja | nota tertanggal dan jatuh, nota baharu dilekat | dinding | depan | tekstur realistik | gabus + nota pastel | kiri
+- W323-MusicalChairs: bulatan kerusi yang makin kurang | kerusi menghilang satu demi satu sambil bulatan berputar | lantai | top-down | geometri minimal | merah jambu + navy | tengah
+- W324-OrgChart: carta organisasi runtuh | kotak jatuh dari bawah ke atas lalu disusun semula | kanvas | rata | infografik garis | putih + koral | kiri
+- W325-LonelyTypewriter: mesin taip pejabat | kekunci melompat sendiri, kertas naik, gelongsor kembali | meja | depan | kartun dakwat getah (rubber hose) | krim + hitam + merah | kiri
+- W326-CashRegister: mesin daftar tunai lama kosong | laci terbuka, tuil bergerak, sawang bergoyang | kaunter | tiga suku | ukiran kayu | hitam + krim + merah bata | kiri
+- W327-CafeNeon: papan neon cawan kopi | berkelip, padam, menyala semula | dinding bata hujan | depan | neon | merah jambu + sian | kanan
+- W328-BarberPole: tiang gunting rambut dan kerusi kosong | jalur berpusing perlahan, langsir bergoyang | kedai gunting | depan | poster vintaj litograf | merah + biru + gading | kanan
+- W329-EmptyCinema: panggung wayang tanpa penonton | sinar projektor berkelip, habuk | dewan | dari belakang | art deco | zamrud + emas | tengah skrin
+- W330-DeflatedBag: beg beli-belah mengempis | mengembung dan kempis, tisu keluar | studio | depan | plastisin lembut | koral + pic | kiri
+- W331-PrinterCharts: pencetak memuntahkan carta merosot | kertas keluar tak henti lalu melayang | pejabat | tiga suku | vektor rata bergaris | lavender + merah | kanan
+- W332-MeetingTable: meja mesyuarat dari atas dengan mug, laptop, buku nota | wap hilang, laptop tertutup satu demi satu | meja bulat | top-down | top-down | kayu + teal | kiri
+- W333-PhoneOffHook: telefon meja lama, gagang tergantung | gagang berayun, wayar bergulung lentur | tepi meja | sisi | halftone pop art | merah + kuning + biru | kanan
+- W334-DeskPlant: pokok pejabat layu | layu, daun gugur, segar semula | ambang tingkap | depan | cat air | hijau + kelabu | kanan
+- W335-BadgeDenied: pas pekerja dan pembaca akses | pas menghampiri, lampu merah, berundur | dinding pintu kaca | dekat | glassmorphism | ungu gelap + merah | kiri
+- W336-LastPour: senduk faundri menuang logam cair terakhir | tuangan menipis dan terhenti, percikan, senduk tegak semula | faundri | sisi | steampunk metalik | gangsa + jingga | kiri
+- W337-CarLine: barisan pemasangan kereta terhenti | badan kereta bergerak, lengan kimpal, percikan | kilang | sisi | blueprint | biru + putih | atas
+- W338-MissingChip: papan litar dengan soket cip kosong | denyut data berhenti, cip turun dan naik | PCB | makro top-down | gaya PCB | hijau + emas | kanan
+- W339-GroundedJets: pesawat kargo tersadai di padang pasir | bayang bergerak, debu lalu | landasan | udara | risograph | jingga + biru | kanan
+- W340-FreightHalt: kereta api kargo di isyarat merah | salji/awan lalu, isyarat berkelip, gerabak bergerak satu jarak | dataran | sisi | cetakan balok kayu Jepun | indigo + merah | atas
+- W341-SewingFloor: mesin jahit kilang pakaian | jarum turun naik lalu berhenti, benang putus | kain | depan | bordir benang | linen + merah + biru | atas
+- W342-TarpStall: gerai pasar malam diselimuti kanvas | kanvas berkibar, mentol bergoyang, lopak beriak | pasar malam | depan | cat air basah malam | biru + kuning | kiri
+- W343-TornContract: kontrak kosong koyak dua | koyakan merebak, dua bahagian berpisah lalu bercantum | meja | atas | kertas timbul | putih + merah | tengah
+- W344-RustedDigger: jengkaut tersadai berkarat | pokok menjalar tumbuh, burung hinggap, cahaya bergerak | tapak kerja | tiga suku | low-poly | karat + hijau | kiri
+- W345-ParcelChute: bungkusan menimbun di pusat isihan | meluncur turun gelongsor ke timbunan | hab isihan | isometrik | voxel | ungu + kuning | kiri
+- W346-SleepingRobots: robot gudang kehabisan bateri | bergerak ikut grid lalu berhenti, ikon bateri merah | lantai gudang | top-down | grid suis | navy + lime | kanan
+- W347-EmptyLockers: loker pekerja | pintu terbuka satu demi satu, kosong | bilik loker | depan | blok warna | teal + pic | kanan
+- W348-MineCart: kereta lombong ditinggalkan bawah tanah | tanglung berayun, air menitis, kristal berkelip | terowong | keratan rentas | buku cerita bertekstur | coklat + sian | atas
+- W349-LoneSuitcase: satu bagasi di tali tuntutan lapangan terbang | tali berpusing, lampu panel berkelip | dewan kosong | sisi | pixel art | kuning + ungu | atas
+- W350-DinerNight: kedai makan jalanan kosong dengan bangku bulat | lampu lantai mengalir, asap kopi, kipas | malam | depan | vaporwave | magenta + sian | kiri
