@@ -3,7 +3,7 @@ import {AbsoluteFill} from 'remotion';
 import {H, mulberry32, TAU, useT, W, wave} from '../lib';
 
 /** Dulang kunafa rupa plastisin: dulang berayun putar, sepotong terangkat dan keju menegang. */
-const CX = 1230, CY = 720, R = 470, K = 0.46; // pemampatan elips
+const CX = 1330, CY = 740, R = 470, K = 0.46; // pemampatan elips
 const TK = 74; // tebal
 const A0 = -0.02, DA = 0.62; // sudut potongan (menghadap depan)
 const pt = (r: number, a: number, z = 0): [number, number] => [CX + Math.cos(a) * r, CY + Math.sin(a) * r * K - z];
@@ -16,8 +16,8 @@ const arc = (r: number, a0: number, a1: number, z: number, n = 40) => Array.from
 
 export const M029KunafaTurn: React.FC = () => {
   const t = useT();
-  const rot = 0.34 * wave(t, 1) + 1.15; // putaran dulang (rad)
-  const o = 0.5 - 0.5 * Math.cos(TAU * (t + 0.2)), up = 40 + 250 * o * o * (3 - 2 * o), out = 60 + 90 * o;
+  const rot = 0.24 * wave(t, 1) + 2.42; // putaran dulang (rad)
+  const o = 0.5 - 0.5 * Math.cos(TAU * (t + 0.2)), up = 24 + 190 * o * o * (3 - 2 * o), out = 40 + 300 * o;
   const c0 = A0 + rot, c1 = A0 + DA + rot, mid = (c0 + c1) / 2, dx = Math.cos(mid) * out, dy = Math.sin(mid) * out * K - up;
   const tick = Math.floor(t * 100); const jit = (i: number) => Math.sin(i * 12.9 + (tick % 10) * 0.6283) * 0.9; // getar halus stop-motion, 10 langkah berulang
   const sIn = (a: number, d: number) => pt(d * R * 0.97, a + rot, TK);
@@ -46,14 +46,14 @@ export const M029KunafaTurn: React.FC = () => {
         {/* dulang */}
         <ellipse cx={CX} cy={CY + 40} rx={R + 66} ry={(R + 66) * K} fill="#4a5474" /><path d={`M${CX - R - 66} ${CY - 6}V${CY + 40}A${R + 66} ${(R + 66) * K} 0 0 0 ${CX + R + 66} ${CY + 40}V${CY - 6}Z`} fill="url(#rim)" /><ellipse cx={CX} cy={CY - 6} rx={R + 66} ry={(R + 66) * K} fill="url(#rim)" /><ellipse cx={CX} cy={CY - 2} rx={R + 44} ry={(R + 44) * K} fill="#6d7898" /><ellipse cx={CX} cy={CY + 8} rx={R + 24} ry={(R + 24) * K} fill="#b8c1d8" />
         {Array.from({length: 40}, (_, i) => { const p = pt(R + 55, (i / 40) * TAU + rot, 6); return <ellipse key={i} cx={p[0]} cy={p[1]} rx={8} ry={5} fill={i % 2 ? '#fff' : '#58628a'} opacity={0.8} />; })}
+        {/* ruang potongan */}
+        <path d={`M${pt(8, mid, 0)}L${arc(R * 0.98, c0, c1, 0, 14).join('L')}Z`} fill="#8d97b4" />
+        <path d={`M${pt(8, mid, TK)}L${pt(R * 0.97, c1, TK)}L${pt(R * 0.97, c1, 0)}L${pt(8, mid, 0)}Z`} fill="#fff0d2" /><path d={`M${pt(8, mid, 20)}L${pt(R * 0.97, c1, 20)}L${pt(R * 0.97, c1, 0)}L${pt(8, mid, 0)}Z`} fill="#e67d1c" /><path d={`M${pt(8, mid, TK)}L${pt(R * 0.97, c1, TK)}L${pt(R * 0.97, c1, TK - 18)}L${pt(8, mid, TK - 18)}Z`} fill="#c9560c" />
         {/* badan kunafa tanpa potongan */}
-        <path d={`M${arc(R * 0.97, 0, Math.PI, 0).join('L')}L${arc(R * 0.97, Math.PI, 0, TK).join('L')}Z`} fill="#c9560c" />{Array.from({length: 70}, (_, i) => { const a = (i / 70) * TAU + rot, p = pt(R * 0.97, a, 0); return Math.sin(a) > 0.02 && !inCut(a - rot) && <path key={i} d={`M${p[0]} ${p[1] - 6}q${8 + jit(i) * 3} ${-TK * 0.5} ${2} ${-TK + 8}`} stroke={COL[i % 5]} strokeWidth={11} strokeLinecap="round" fill="none" />; })}
+        <path d={`M${arc(R * 0.97, 0, c0, 0).join('L')}L${arc(R * 0.97, c0, 0, TK).join('L')}Z`} fill="#c9560c" />{c1 < Math.PI && <path d={`M${arc(R * 0.97, c1, Math.PI, 0, 10).join('L')}L${arc(R * 0.97, Math.PI, c1, TK, 10).join('L')}Z`} fill="#c9560c" />}{Array.from({length: 70}, (_, i) => { const a = (i / 70) * TAU + rot, p = pt(R * 0.97, a, 0); return Math.sin(a) > 0.02 && !inCut(a - rot) && <path key={i} d={`M${p[0]} ${p[1] - 6}q${8 + jit(i) * 3} ${-TK * 0.5} ${2} ${-TK + 8}`} stroke={COL[i % 5]} strokeWidth={11} strokeLinecap="round" fill="none" />; })}
         <path d={`M${arc(R * 0.97, c1, c0 + TAU, TK, 80).join('L')}L${pt(8, mid, TK)}Z`} fill="#e67d1c" />
         {piece(false)}
         <path d={`M${arc(R * 0.97, c1, c0 + TAU, TK, 80).join('L')}L${pt(8, mid, TK)}Z`} fill="url(#kt)" />
-        {/* ruang potongan */}
-        <path d={`M${pt(8, mid, 0)}L${arc(R * 0.98, c0, c1, 0, 14).join('L')}Z`} fill="#8d97b4" /><path d={`M${pt(8, mid, TK)}L${pt(R * 0.97, c0, TK)}L${pt(R * 0.97, c0, 0)}L${pt(8, mid, 0)}Z`} fill="#fff3da" /><path d={`M${pt(8, mid, TK)}L${pt(R * 0.97, c0, TK)}L${pt(R * 0.97, c0, TK - 18)}L${pt(8, mid, TK - 18)}Z`} fill="#d9660f" />
-        <path d={`M${pt(8, mid, TK)}L${pt(R * 0.97, c1, TK)}L${pt(R * 0.97, c1, 0)}L${pt(8, mid, 0)}Z`} fill="#f4dcae" /><path d={`M${pt(8, mid, TK)}L${pt(R * 0.97, c1, TK)}L${pt(R * 0.97, c1, TK - 18)}L${pt(8, mid, TK - 18)}Z`} fill="#c9560c" />
         {/* benang keju */}
         {Array.from({length: 11}, (_, i) => {
           const e = i % 2 ? c0 + 0.03 : c1 - 0.03, f = 0.16 + (i / 11) * 0.78, p = pt(R * f, e, 34), q = pt(R * f, e + (i % 2 ? 0.1 : -0.1), 30), x2 = q[0] + dx, y2 = q[1] + dy, w = (11 + (i % 3) * 7) * (1 - 0.6 * o), sag = (22 + (i % 4) * 16) * (0.4 + o) + 5 * wave(t, 3, i * 0.2), mx = (p[0] + x2) / 2, my = (p[1] + y2) / 2 + sag;
@@ -62,14 +62,14 @@ export const M029KunafaTurn: React.FC = () => {
         {/* potongan terangkat */}
         <g transform={`translate(${dx} ${dy}) rotate(${-5 * o} ${cN[0]} ${cN[1]})`}>
           <path d={wedge(0)} fill="#b9500a" />
-          {face(c0, 0)}{face(c1, 1)}
+          {face(c1, 1)}{face(c0, 0)}
           {frontSide && <path d={`M${arc(R * 0.97, c0, c1, 0, 14).join('L')}L${arc(R * 0.97, c1, c0, TK, 14).join('L')}Z`} fill="#d9660f" />}
           {frontSide && Array.from({length: 12}, (_, i) => { const p = pt(R * 0.97, c0 + ((i + 0.5) / 12) * DA, 0); return <path key={i} d={`M${p[0]} ${p[1] - 5}q6 ${-TK * 0.5} 1 ${-TK + 8}`} stroke={COL[i % 5]} strokeWidth={11} strokeLinecap="round" fill="none" />; })}
           <path d={wedge(TK)} fill="#e67d1c" />{piece(true)}<path d={wedge(TK)} fill="url(#kt)" opacity={0.6} />
           {[0.25, 0.5, 0.78].map((f, i) => { const p = pt(R * 0.97, c0 + f * DA, 14), l = 16 + 26 * (0.5 + 0.5 * wave(t, 2, i * 0.33)); return frontSide && <path key={i} d={`M${p[0] - 12} ${p[1]}Q${p[0] - 8} ${p[1] + l} ${p[0]} ${p[1] + l + 10}Q${p[0] + 8} ${p[1] + l} ${p[0] + 12} ${p[1]}Z`} fill="#fffaea" />; })}
         </g>
         {/* jag sirap plastisin di kiri */}
-        <g transform="translate(420 850)"><ellipse cx={14} cy={104} rx={170} ry={36} fill="url(#sd)" /><path d="M-100 100C-140 20 -96 -40 -70 -90H66C92 -40 138 20 100 100C60 116 -60 116 -100 100Z" fill="#2fa39a" /><path d="M20 -90H66C92 -40 138 20 100 100C80 108 50 112 20 113C70 40 60 -20 20 -90Z" fill="#1d7a78" /><path d="M94 -34C170 -44 170 56 108 54" stroke="#1d7a78" strokeWidth={24} fill="none" strokeLinecap="round" /><path d="M-74 -84C-110 -100 -112 -120 -92 -124C-40 -112 40 -112 70 -124L68 -84Z" fill="#46c4b8" /><ellipse cx={-6} cy={-108} rx={62} ry={10} fill="#e89a24" /><path d="M-86 10C-90 40 -84 62 -74 80" stroke="#a5f0e4" strokeWidth={14} strokeLinecap="round" fill="none" opacity={0.7} />{[-52, 0, 48].map((x) => <circle key={x} cx={x} cy={30 + Math.abs(x) * 0.1} r={15} fill="#ffd35a" />)}</g>
+        <g transform="translate(300 890) scale(0.85)"><ellipse cx={14} cy={104} rx={170} ry={36} fill="url(#sd)" /><path d="M-100 100C-140 20 -96 -40 -70 -90H66C92 -40 138 20 100 100C60 116 -60 116 -100 100Z" fill="#2fa39a" /><path d="M20 -90H66C92 -40 138 20 100 100C80 108 50 112 20 113C70 40 60 -20 20 -90Z" fill="#1d7a78" /><path d="M94 -34C170 -44 170 56 108 54" stroke="#1d7a78" strokeWidth={24} fill="none" strokeLinecap="round" /><path d="M-74 -84C-110 -100 -112 -120 -92 -124C-40 -112 40 -112 70 -124L68 -84Z" fill="#46c4b8" /><ellipse cx={-6} cy={-108} rx={62} ry={10} fill="#e89a24" /><path d="M-86 10C-90 40 -84 62 -74 80" stroke="#a5f0e4" strokeWidth={14} strokeLinecap="round" fill="none" opacity={0.7} />{[-52, 0, 48].map((x) => <circle key={x} cx={x} cy={30 + Math.abs(x) * 0.1} r={15} fill="#ffd35a" />)}</g>
       </svg>
     </AbsoluteFill>
   );

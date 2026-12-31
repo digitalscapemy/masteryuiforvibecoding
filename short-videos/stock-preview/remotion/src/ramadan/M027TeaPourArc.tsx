@@ -32,7 +32,7 @@ export const M027TeaPourArc: React.FC = () => {
         <rect width={W} height={H} fill="#eab545" />
         {/* bentuk besar latar: lengkung ladam + matahari jalur */}
         <path d="M940 1080V520C860 300 1080 90 1330 90C1580 90 1800 300 1720 520V1080Z" fill={CR} /><path d="M1000 1080V530C930 340 1110 150 1330 150C1550 150 1730 340 1660 530V1080Z" fill="#e6c98c" />
-        <g transform={`translate(1330 520) rotate(${t * 15})`}>{Array.from({length: 24}, (_, i) => <path key={i} transform={`rotate(${i * 15})`} d="M0 -236L15 -300L0 -340L-15 -300Z" fill={i % 2 ? RU : OL} />)}</g><circle cx={1330} cy={520} r={222} fill={RU} opacity={0.9} /><circle cx={1330} cy={520} r={168} fill="#c9552c" />
+        <g transform={`translate(1330 520) rotate(${t * 30})`}>{Array.from({length: 24}, (_, i) => <path key={i} transform={`rotate(${i * 15})`} d="M0 -236L15 -300L0 -340L-15 -300Z" fill={i % 2 ? RU : OL} />)}</g><circle cx={1330} cy={520} r={222} fill={RU} opacity={0.9} /><circle cx={1330} cy={520} r={168} fill="#c9552c" />
         <path d="M0 0H70V1080H0ZM96 0H112V1080H96Z" fill={G} opacity={0.9} />{Array.from({length: 14}, (_, i) => <path key={i} d={`M35 ${8 + i * 80}L57 ${40 + i * 80}L35 ${72 + i * 80}L13 ${40 + i * 80}Z`} fill={i % 2 ? CR : MU} />)}
         {/* meja */}
         <path d={`M0 ${GY + 6}H1920V1080H0Z`} fill={G} /><path d={`M0 ${GY + 34}H1920V${GY + 44}H0Z`} fill={MU} /><path d={Array.from({length: 24}, (_, i) => `M${i * 84} 1080L${i * 84 + 42} ${GY + 84}L${i * 84 + 84} 1080Z`).join('')} fill={OL} />

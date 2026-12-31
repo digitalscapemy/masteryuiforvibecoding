@@ -13,8 +13,8 @@ const SEL = (() => { const r = mulberry32(18); return Array.from({length: 40}, (
 
 const Ice: React.FC<{x: number; y: number; s: number; r: number; o?: number}> = ({x, y, s, r, o = 1}) => (
   <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`} opacity={o}>
-    <path d="M-62 -34Q-62 -46 -50 -50L4 -66Q12 -68 20 -64L58 -42Q66 -36 66 -26V28Q66 38 56 43L6 64Q-2 67 -10 63L-54 40Q-62 36 -62 26Z" fill="#fff" opacity={0.42} />
-    <path d="M-62 -34Q-62 -46 -50 -50L4 -66Q12 -68 20 -64L58 -42Q66 -36 60 -30L6 -10Q0 -8 -6 -11Z" fill="#fff" opacity={0.75} /><path d="M2 -8L64 -32V28Q66 38 56 43L2 66Z" fill="#f27a9c" opacity={0.3} />
+    <path d="M-62 -34Q-62 -46 -50 -50L4 -66Q12 -68 20 -64L58 -42Q66 -36 66 -26V28Q66 38 56 43L6 64Q-2 67 -10 63L-54 40Q-62 36 -62 26Z" fill="#dff1ff" fillOpacity={0.62} stroke="#8fb6d8" strokeWidth={4} strokeOpacity={0.75} />
+    <path d="M-62 -34Q-62 -46 -50 -50L4 -66Q12 -68 20 -64L58 -42Q66 -36 60 -30L6 -10Q0 -8 -6 -11Z" fill="#fff" opacity={0.75} /><path d="M2 -8L64 -32V28Q66 38 56 43L2 66Z" fill="#7fb0d8" opacity={0.42} />
     <path d="M-52 -26L-8 -4V50M8 -2V52M14 -8L56 -24" stroke="#fff" strokeWidth={5} opacity={0.8} fill="none" strokeLinecap="round" /><path d="M-50 -6V20" stroke="#fff" strokeWidth={9} opacity={0.95} strokeLinecap="round" /><circle cx={34} cy={14} r={6} fill="#fff" opacity={0.8} /><circle cx={24} cy={32} r={3.5} fill="#fff" opacity={0.8} />
   </g>
 );
