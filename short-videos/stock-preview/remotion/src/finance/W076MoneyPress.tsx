@@ -5,7 +5,7 @@ import {H, mulberry32, TAU, useT, W, wave} from '../lib';
 /** Risograph isometrik: mesin mencetak wang generik tanpa henti; helaian meluncur di sawat lalu melayang ke timbunan yang semakin tinggi. */
 type V = [number, number, number];
 const G = '#1f7a5c', P = '#ff5c8a', C = '#f6efdf', D = '#173d3a';
-const iso = ([x, y, z]: V): [number, number] => [1110 + (x - y) * 0.866 * 0.82, 500 + ((x + y) * 0.5 - z) * 0.82];
+const iso = ([x, y, z]: V): [number, number] => [1110 + (x - y) * 0.866 * 0.82, 565 + ((x + y) * 0.5 - z) * 0.82];
 const pg = (v: V[]) => v.map((p) => iso(p).map((q) => q.toFixed(1)).join(',')).join(' ');
 const r = mulberry32(176), SP = Array.from({length: 500}, () => ({x: r() * W, y: r() * H, s: 0.8 + r() * 2.4, o: 0.12 + r() * 0.3}));
 const Box: React.FC<{a: V; b: V; t: string; l: string; r: string; h?: boolean}> = ({a, b, t, l, r: rr, h}) => { const L: V[] = [[a[0], b[1], a[2]], [b[0], b[1], a[2]], [b[0], b[1], b[2]], [a[0], b[1], b[2]]], R: V[] = [[b[0], a[1], a[2]], [b[0], b[1], a[2]], [b[0], b[1], b[2]], [b[0], a[1], b[2]]], T: V[] = [[a[0], a[1], b[2]], [b[0], a[1], b[2]], [b[0], b[1], b[2]], [a[0], b[1], b[2]]]; return <g><polygon points={pg(L)} fill={l} />{h && <polygon points={pg(L)} fill="url(#w76d)" transform="translate(5 4)" opacity={0.5} />}<polygon points={pg(R)} fill={rr} />{h && <polygon points={pg(R)} fill="url(#w76k)" transform="translate(5 4)" opacity={0.6} />}<polygon points={pg(T)} fill={t} /></g>; };
