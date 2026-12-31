@@ -33,3 +33,8 @@ F082-EggCandling
 F083-FeatherDrift
 F084-HoofPrints
 F085-FanBarn
+F086-PaddockRotation
+F087-HorseWalker
+F088-EarTags
+F089-BarnCat
+F090-DucklingPaddle
