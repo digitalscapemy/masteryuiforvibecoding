@@ -22,7 +22,7 @@ const Sheep: React.FC<{leg: number; sq: number; rot: number; ear: number}> = ({l
 const FX = 960, STEP = 480, HOPS = 2;
 
 export const M471ClaySheep: React.FC = () => {
-  const t = useT(), u = t * HOPS, k = Math.floor(u), f = u - k, gy = (x: number) => 800 - 46 * Math.cos(((x - FX) / 1100) * Math.PI) + 30;
+  const t = (useT() + 0.21) % 1, u = t * HOPS, k = Math.floor(u), f = u - k, gy = (x: number) => 800 - 46 * Math.cos(((x - FX) / 1100) * Math.PI) + 30;
   const sh = Array.from({length: 6}, (_, j) => {
     // setiap ulangan: jarak STEP ditempuh dengan satu lompatan utama; yang di pagar melompat lebih tinggi
     const i = j - 3, off = i + 0.5, q = sm((f - 0.16) / 0.6), x = FX - (off - q) * STEP * -1 - 0, X = FX + (off + q - 1) * STEP;

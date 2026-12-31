@@ -74,7 +74,7 @@ export const M473ToyTrain: React.FC = () => {
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
         <defs><linearGradient id="fl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#f6ddb8" /><stop offset="1" stopColor="#d9ab7c" /></linearGradient></defs>
         <rect width={W} height={H} fill="url(#fl)" /><g stroke="#b98657" strokeWidth={2.5} opacity={0.35}>{Array.from({length: 24}, (_, i) => <path key={i} d={`M${-1300 + i * 180} ${H}L${-1300 + i * 180 + 1870} 0`} />)}</g>
-        <g transform="translate(-60 150) scale(.92)">
+        <g transform="translate(20 236) scale(.8)">
           <path d={pl(rug(-10))} fill="#7a3b3b" opacity={0.22} transform="translate(14 18)" /><path d={pl(rug(0))} fill="#f3e3cc" /><path d={pl(rug(26))} fill="#3f8f88" /><path d={pl(rug(54))} fill="#f7ead2" /><path d={pl(rug(70))} fill="#f2c9a8" />
           <g fill="none" stroke="#fff6e4" strokeWidth={5} opacity={0.55}>{Array.from({length: 30}, (_, i) => { const x = -A - 60 + (i % 6) * 232, y = -B - 40 + Math.floor(i / 6) * 224; return <path key={i} d={pl(Array.from({length: 16}, (_, q): V => { const a = (q / 16) * TAU, r = q % 2 ? 62 : 84; return [x + Math.cos(a) * r, y + Math.sin(a) * r, 0]; }))} />; })}</g>
           <path d={rail(0)} fill="none" stroke="#7a4b30" strokeWidth={66} strokeLinejoin="round" opacity={0.18} transform="translate(8 16)" /><path d={rail(0)} fill="none" stroke="#d9a468" strokeWidth={64} strokeLinejoin="round" transform="translate(0 7)" /><path d={rail(0)} fill="none" stroke="#f2cd98" strokeWidth={62} strokeLinejoin="round" />

@@ -50,7 +50,7 @@ export const M474BlockStack: React.FC = () => {
           );
         })}
         {/* mainan kecil di hujung rak */}
-        <g transform={`translate(212 ${BY}) rotate(${5 * wave(t, 2)} 0 0)`}><path d="M-70 -30A72 72 0 0 0 70 -30Z" transform="translate(0 0)" fill={C.r} /><rect x={-9} y={-110} width={18} height={80} fill={C.w} /><circle cy={-132} r={28} fill={C.y} /><circle cx={-9} cy={-141} r={8} fill="#fff" opacity={0.6} /></g>
+        <g transform={`translate(212 ${BY - 40}) rotate(${5 * wave(t, 2)} 0 0)`}><path d="M-70 -30A72 72 0 0 0 70 -30Z" transform="translate(0 0)" fill={C.r} /><rect x={-9} y={-110} width={18} height={80} fill={C.w} /><circle cy={-132} r={28} fill={C.y} /><circle cx={-9} cy={-141} r={8} fill="#fff" opacity={0.6} /></g>
         <g transform={`translate(1690 ${BY})`}>{[[-60, 44, C.b], [0, 60, C.y], [66, 38, C.g]].map(([x, r, c], i) => <g key={i} transform={`translate(${x} ${-(r as number)}) rotate(${12 * wave(t, 1, i * 0.3)})`}><circle r={r as number} fill={c as string} /><path d={`M0 ${-(r as number)}A${r} ${r} 0 0 1 0 ${r}Z`} fill="#fff3dc" opacity={0.85} /><circle r={r as number} fill="url(#li)" /></g>)}</g>
       </svg>
     </AbsoluteFill>

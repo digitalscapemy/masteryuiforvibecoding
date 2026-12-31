@@ -22,16 +22,16 @@
 - [x] M468-RibbonBow: reben satin | kain mengalir melalui simpulan | permukaan hadiah | makro atas | gradient satin | zamrud + champagne | bawah
 - [x] M469-FlowerSwing: buaian berbunga | berayun, kelopak luruh | bawah pokok besar | sisi | cat air | hijau lembut + merah jambu | kanan
 - [x] M470-CongkakSeeds: congkak | biji melompat rumah ke rumah | tikar mengkuang | atas | top-down ukiran | kayu gelap + kulit siput | atas bawah
-- [ ] M471-ClaySheep: biri-biri plastisin | melompat pagar bintang | bukit clay | sisi | claymation 12 fps-look | hijau + ungu + putih | atas
-- [ ] M472-PixelCamelRun: unta pixel | permainan sisi menatal, kutip bintang | gurun 8-bit | sisi | pixel art | 16 warna | atas
-- [ ] M473-ToyTrain: kereta api kayu | mengelilingi trek | permaidani bilik | isometrik | mainan isometrik | kayu + warna primer | tengah
-- [ ] M474-BlockStack: blok kayu | bertindih menjadi masjid dan terurai | rak bilik | depan | Bauhaus blok | krim + primer lembut | kiri kanan
-- [ ] M475-NeonTeapot: papan neon teko | aliran teh menyala berlari | dinding bata | depan | papan neon | jingga + turquoise | kanan
-- [ ] M476-SandPendulum: bandul pasir | melukis roset atas dulang | studio | atas | zen kinetik | pasir + arang | sudut
-- [ ] M477-StarProjector: lampu projektor | bintang cahaya menyapu dinding | bilik kanak-kanak | depan | cahaya volumetrik | indigo + kuning | atas
-- [ ] M478-SparklerJar: percik bunga api tangan dalam balang | percikan berterusan | malam beranda | makro | bokeh foto-look | hitam + emas | kiri
-- [ ] M479-PopArtCannon: meriam buluh | letusan cincin komik | halaman | sisi | pop art halftone | kuning + merah + sian | kiri atas
-- [ ] M480-ConfettiMemphis: kon parti | konfeti memancut | ruang grafik | sudut bawah | Memphis 80-an | warna terang | tengah
+- [x] M471-ClaySheep: biri-biri plastisin | melompat pagar bintang | bukit clay | sisi | claymation 12 fps-look | hijau + ungu + putih | atas
+- [x] M472-PixelCamelRun: unta pixel | permainan sisi menatal, kutip bintang | gurun 8-bit | sisi | pixel art | 16 warna | atas
+- [x] M473-ToyTrain: kereta api kayu | mengelilingi trek | permaidani bilik | isometrik | mainan isometrik | kayu + warna primer | tengah
+- [x] M474-BlockStack: blok kayu | bertindih menjadi masjid dan terurai | rak bilik | depan | Bauhaus blok | krim + primer lembut | kiri kanan
+- [x] M475-NeonTeapot: papan neon teko | aliran teh menyala berlari | dinding bata | depan | papan neon | jingga + turquoise | kanan
+- [x] M476-SandPendulum: bandul pasir | melukis roset atas dulang | studio | atas | zen kinetik | pasir + arang | sudut
+- [x] M477-StarProjector: lampu projektor | bintang cahaya menyapu dinding | bilik kanak-kanak | depan | cahaya volumetrik | indigo + kuning | atas
+- [x] M478-SparklerJar: percik bunga api tangan dalam balang | percikan berterusan | malam beranda | makro | bokeh foto-look | hitam + emas | kiri
+- [x] M479-PopArtCannon: meriam buluh | letusan cincin komik | halaman | sisi | pop art halftone | kuning + merah + sian | kiri atas
+- [x] M480-ConfettiMemphis: kon parti | konfeti memancut | ruang grafik | sudut bawah | Memphis 80-an | warna terang | tengah
 - [ ] M481-FeltMobile: mobile bayi felt | berputar, bayang | bilik bayi | bawah sedikit | felt berjahit | oat + mustard + sage | bawah
 - [ ] M482-CandyKaleidoscope: gula-gula raya dalam kaleidoskop | cermin berputar | abstrak | radial | kaleidoskop | gula-gula | tengah
 - [ ] M483-PaperPlanes: kapal terbang kertas | gelung melalui awan kertas | langit kertas | sisi | papercut berlapis | putih + biru langit | bawah
