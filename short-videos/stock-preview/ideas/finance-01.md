@@ -9,10 +9,10 @@
 - W007-BullDeflate: belon lembu jantan kembung | mengempis lalu kembung semula | taman istana lompat | 3/4 | claymation | kuning, turquoise | kanan
 - W008-ArrowDrill: anak panah merah bergerudi menembusi lapisan bumi | berpilin, strata naik, serpihan | bawah tanah | keratan rentas | keratan rentas | coklat, merah, krim | kanan
 - W009-BarTopple: bar carta rebah berturut lalu bangkit | rebah gelombang | pelantar putih | isometrik | isometrik | putih, biru, merah | atas
-- W010-PenRecorder: mesin pen rakam graf atas gulungan kertas | pen berayun, kertas bergerak | meja makmal kayu | top-down | still life atas | krim, kayu, loyang | kiri
-- W011-LiftShaft: lif menjunam dalam bangunan | tingkat naik melepasi kabin, takal berputar | menara art deco | keratan rentas | art deco | emas, hijau tua | kanan
+- W010-VinylSkip: piring hitam beralur graf jatuh | piring berputar, jarum melompat | meja kayu | top-down | still life atas | arang, merah, kayu | kiri
+- W011-MeteorArrows: anak panah merah berapi jatuh seperti meteor | hujan pepenjuru, ekor api, kilat hentaman | atas menara bar art deco | sisi | art deco | emas, hijau tua, merah | kiri atas
 - W012-BarEscalator: eskalator dari bar carta | anak tangga turun tanpa henti | ruang kosong monokrom | sisi serong | isometrik | kelabu, jingga | kiri atas
-- W013-ParachuteBlocks: blok lilin merah jatuh berpayung terjun | turun berayun antara awan | langit tinggi | bawah | kraf kertas | biru muda, merah | tengah atas
+- W013-KiteCandles: layang-layang berekor blok lilin merah hilang angin | menjunam dan ditarik semula, ekor beralun | langit tinggi | bawah | kraf kertas | biru muda, merah | kiri atas
 - W014-PieSlices: pai bakar sebagai carta pai | hirisan ditarik keluar dan kembali | meja dapur | top-down | makanan realistik | keemasan, merah ceri | kanan
 - W015-NightDesk: enam monitor carta jatuh, kerusi kosong | graf hidup, lampu kota berkelip | bilik dagangan malam | satu titik lenyap | ilustrasi suasana | biru malam, merah | atas
 - W016-TickerDome: mesin pita ticker kubah kaca | roda berputar, pita berlubang meluncur | meja mahogani | hadapan | ukiran lama | sepia | kanan
@@ -21,20 +21,20 @@
 - W019-PlaneNosedive: kapal terbang kertas menjunam gelung | ikut garis putus | muka buku nota | hadapan | lukisan krayon | kertas, merah, biru | kiri bawah
 - W020-WaxCandles: lilin sebenar disusun seperti carta lilin | api menari, lilin meleleh | meja gelap | hadapan | still life gelap | merah, gading, hitam | kanan
 - W021-WireTerrain: rupa bumi wireframe turun naik | gelombang meluncur ke arah penonton | ruang digital | rendah | wireframe 3D | sian, magenta | langit
-- W022-MarbleRamps: guli atas landasan zigzag graf | bergolek jatuh ke landasan seterusnya | dinding mainan kayu | hadapan | mainan kayu | kayu mapel, merah | kanan
+- W022-ViseSqueeze: ragum bengkel menghimpit blok carta hijau | rahang berputar menghimpit, blok menipis lalu kembang | bangku kayu | hadapan | bengkel realistik | keluli, hijau, kayu | atas
 - W023-KnitUnravel: kain kait bergraf | jahitan terurai dan terjalin semula, bebola benang berpusing | sofa bulu | makro atas | kait benang | krim, merah, hijau lumut | kiri
 - W024-GlassBear: tingkap kaca beruang dan bar menurun | cahaya bergerak melalui kaca | katedral bursa | hadapan | kaca warna | merah delima, biru, ambar | bawah kanan
 - W025-PixelCoinRun: permainan arked platform bar runtuh | platform jatuh, cip permata melompat | skrin 8-bit | sisi | pixel art | ungu, hijau, merah | atas
 - W026-RocketTrajectory: roket jatuh dari puncak lengkok | trajektori dilukis, roket pusing turun | pelan jurutera | hadapan | blueprint | biru, putih | kanan atas
 - W027-NeonDown: papan anak panah turun mentol berjujukan | mentol mengalir ke bawah, berkelip | dinding bata malam | serong | neon | merah, merah jambu | kiri
-- W028-FearGauge: tolok risiko jarum loyang | jarum menyapu ke merah dan bergetar | panel instrumen | makro | instrumen makro | loyang, hijau ke merah | kiri
+- W028-ClosingBell: loceng gong elektrik penutup bursa di dinding | tukul memukul, gelombang bunyi, gong bergetar | dinding mahogani | 3/4 dekat | realistik loyang | loyang, merah, kayu | kiri
 - W029-CrtScope: osiloskop CRT dengan isyarat huru-hara | gelombang bertukar amplitud | bengkel elektronik | 3/4 hadapan | retro CRT | hijau fosfor, krem | kanan
 - W030-DepthErosion: carta kedalaman dua bukit | bukit hijau terhakis, merah menolak | antara muka kaca | hadapan | kaca legap UI | teal, merah, putih | atas tengah
 - W031-SandBars: bar carta dari pasir | butir mengalir turun jadi busut, bar terbina semula | dataran pasir | hadapan | zarah canvas | pasir, terakota | atas kanan
 - W032-MarketBubble: buih sabun berisi bar kecil | kembung, bergetar, pecah jadi titisan | padang lembut | dekat | buih iridesen | pastel pelangi | kiri
 - W033-WreckingBall: bola perobohan menghentam blok bar | ayun, blok terbang dan kembali | tapak bina | sisi | risograph | merah, biru, kertas | kiri atas
 - W034-BullBearCarousel: karusel lembu jantan dan beruang | berputar, naik turun | karnival malam | hadapan | ilustrasi buku cerita | merah, krim, emas | kiri
-- W035-CableCarDrop: kereta kabel atas garisan graf menurun | kabin turun tanpa henti | alps | sisi jauh | poster pelancongan | biru, merah, salji | kiri bawah
+- W035-SledgeSlope: anak panah merah meluncur di trek luge berais berbentuk graf | meluncur selekoh, serbuk salji | banjaran salji | sisi jauh | poster pelancongan | biru, merah, salji | kiri bawah
 - W036-HoloCandles: gelang carta lilin hologram di alas | berputar 3D, garis imbas | pentas gelap | 3/4 atas | hologram | sian, merah | kanan
 - W037-StringCrash: seni tali paku membentuk lengkung jatuh | benang bergerak antara paku | papan kayu gelap | hadapan | seni tali | putih, merah, walnut | kanan atas
 - W038-OrigamiZigzag: anak panah kertas lipat zigzag | lipatan membuka dan menutup | meja studio | hadapan atas | origami | merah, kelabu muda | bawah kiri
@@ -42,7 +42,7 @@
 - W040-LedWall: dinding mentol LED carta jatuh | piksel menatal | fasad bursa malam | makro serong | matriks LED | merah, ambar, hitam | atas
 - W041-GlassTubes: bar carta = tiub kaca bercecair | cecair surut bergilir, buih | rak makmal | hadapan | kaca makmal | biru, magenta, putih | kanan
 - W042-ChartShredder: kertas graf masuk mesin pericih | kertas turun, jalur beralun | pejabat | hadapan | vektor rata | kuning, arang, merah | kiri
-- W043-SubmarineDive: kapal selam ikut graf ke laut dalam | menyelam, ikan dan zon laut naik | lautan | sisi | gouache | teal, kuning | kanan
+- W043-BathysphereDive: kapsul batisfera turun ikut kabel ke laut dalam | zon laut naik, ikan, lampu menyuluh | lautan | sisi | gouache | teal, kuning | kanan
 - W044-SnakesBoard: papan ular dan tangga pasaran | ular beralun turun, buah dadu berguling | meja permainan | top-down | ilustrasi permainan | hijau, krim, merah | kanan
 - W045-YoyoMarket: yo-yo merah turun naik | jatuh berpusing, tali menegang | latar titik | hadapan | pop-art halftone | kuning, merah, sian | kanan
 - W046-WebPress: mesin cetak akhbar dengan gambar graf jatuh | gulungan berputar, web kertas laju | kilang cetak | sisi | linocut | hitam, krim, merah | kiri atas

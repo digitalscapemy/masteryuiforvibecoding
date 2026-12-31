@@ -9,8 +9,8 @@
 - W057-TornPocket: poket jean koyak | syiling jatuh dari lubang, benang bergerak | denim makro | hadapan | jahitan tekstil | indigo, jingga, emas | kiri
 - W058-RustSpread: syiling berkarat | tompok karat dan patina merebak dan surut | batu basah | makro atas | makro tekstur | tembaga, turquoise | kanan
 - W059-PiggyCracks: tabung babi seramik retak | retakan menjalar, serpih terpisah, bercantum emas | rak | sisi | seramik kintsugi | merah jambu, emas | kiri
-- W060-WasherCash: wang dalam mesin basuh | dram berputar, buih | dobi | hadapan | retro rata 70-an | oren, coklat, teal | kanan
-- W061-NoteTreeWither: pokok berdaun wang gugur | daun luruh berpusing | bukit kering | sisi | dakwat Cina | hitam, hijau pudar, merah | kanan
+- W060-BlenderCash: wang kertas dikisar dalam pengisar | pusaran, bilah berputar, badan bergetar | kaunter dapur | hadapan | retro rata 70-an | oren, coklat, teal | kanan
+- W061-CoinFlowerWilt: bunga berpusat syiling layu | tangkai tunduk, kelopak gugur, bangun semula | bukit kering | sisi | dakwat Cina | hitam, emas pudar, merah | kanan
 - W062-MothWallet: dompet kosong dengan rama-rama kelabu | dompet mengangguk buka, rama-rama terbang | meja | hadapan | kartun garis | coklat, krim | atas kanan
 - W063-CoinStairs: syiling melantun turun tangga | lantunan berturut | tangga marmar | isometrik | isometrik | putih, emas, bayang ungu | kiri bawah
 - W064-FurnaceBelt: syiling atas sawat masuk relau | jatuh, api menyala, asap | kilang peleburan | keratan rentas | keratan rentas | merah bara, kelabu | atas kiri
@@ -19,9 +19,9 @@
 - W067-PusherArcade: mesin tolak syiling arked | rak bergerak, syiling jatuh tepi | arked | atas hadapan | arked berkilau | ungu, merah jambu, emas | atas
 - W068-AntlionPit: corong pasir menelan syiling | pasir gelongsor, syiling tenggelam | gurun | serong atas | ilustrasi berbintik | pasir, jingga, ungu | atas
 - W069-BlackHoleMoney: lohong hitam menelan syiling | cakera orbit, lensa cahaya | angkasa | serong | sains fiksyen | hitam, jingga, biru | kiri atas
-- W070-NoteBoats: bot lipat wang dalam lopak hujan | terapung, tenggelam, riak hujan | jalan basah | serong atas | cat air | kelabu biru, hijau | kiri atas
+- W070-InkBleedNote: wang kertas basah, dakwatnya luntur keluar | warna merebak, titisan hujan | air cetek | atas | cat air | hijau, kelabu biru | kiri
 - W071-ChocoCoin: syiling coklat berkerajang mencair | coklat meleleh, kerajang tertanggal | plat merah jambu | dekat | makanan realistik | coklat, emas, merah jambu | kanan
-- W072-NoteScissors: gunting memotong wang kertas | bilah buka tutup, hirisan jatuh | meja potong | atas | kolaj | kertas, hijau, koral | bawah
+- W072-ZipperNote: zip membuka wang kertas mendedah kekosongan | gelangsar bergerak, gigi terpisah | meja warna | atas | kolaj | kertas, hijau, koral | bawah
 - W073-CoinTunnel: syiling dalam syiling makin kecil | zum masuk tanpa henti | ruang abstrak | tengah | Op-art konsentrik | emas, biru dakwat | tengah
 - W074-DryTap: paip menitis syiling terakhir | titisan emas jadi syiling, bekas retak kering | dinding jubin | sisi | minimal grafik | terakota, emas, putih | kiri
 - W075-MouseCoin: tikus menggigit syiling keju | mengunyah, ekor bergerak | lubang dinding | sisi | ilustrasi buku cerita | hangat, kelabu | kanan
@@ -37,16 +37,16 @@
 - W085-PipeLeak: paip syiling bocor di sambungan | syiling mengalir, titis bocor, injap berputar | pelan paip | hadapan | blueprint | biru, putih, emas | kiri bawah
 - W086-MosaicFall: mozek kuno syiling | tesera gugur dan kembali | dinding purba | hadapan | mozek | terakota, emas, biru | kiri
 - W087-RunawayCoin: syiling bergolek menuruni bukit | bergolek, bukit parallax | bukit bergaris | sisi | poster pertengahan abad | mustard, hijau, merah | langit
-- W088-NoteClothesline: wang basah di ampaian | beralun, menitis | bumbung cerah | hadapan | papercut | biru langit, hijau | atas
+- W088-ClawDrop: cakar mesin permainan mengangkat syiling lalu terlepas | cakar turun, cengkam, naik, syiling jatuh | mesin kaca pesta | hadapan | papercut | biru langit, merah jambu, emas | kanan
 - W089-CoinEclipse: gerhana syiling | cakera gelap melintas, korona | angkasa minimal | hadapan | minimal kosmik | hitam, emas | kiri
 - W090-NoteCranes: burung lipat dari wang berhijrah pergi | kepak, formasi V | langit senja | bawah | origami | pic, hijau, biru | bawah kiri
 - W091-TideTowers: menara syiling di pantai dihakis ombak | ombak datang, menara tenggelam sedikit | pantai | 3/4 atas | akrilik tebal | pasir, turquoise, emas | atas
 - W092-CrackedJar: balang simpanan retak | aras syiling turun melalui lubang | ambang tingkap | hadapan | still life cahaya | hijau sage, emas | kanan
 - W093-PegBoard: syiling jatuh melalui paku pachinko | melantun kiri kanan ke petak | papan kayu | hadapan | mainan kayu | mapel, merah, emas | kiri
-- W094-FizzCoin: syiling larut dalam gelas | buih deras, syiling mengecil | studio putih | hadapan | minimal studio | putih, biru, emas | kanan
+- W094-PeelCoin: syiling dikupas seperti oren, dalamnya kosong | kulit pilin memanjang dan bergulung | studio putih | hadapan | minimal studio | putih, biru, emas | kanan
 - W095-MossyBundle: berkas wang ditumbuhi lumut cendawan | cendawan membesar, spora | lantai hutan | dekat | ilustrasi botani | hijau lumut, krim | kiri
 - W096-StitchedCoin: syiling bersulam terurai | jarum menarik benang | gelung sulam linen | atas | bordir | linen, emas, merah | kanan
-- W097-GuillocheMorph: corak guilloche wang kertas | roset berubah dan retak | kertas sekuriti | hadapan | guilloche generatif | hijau, ungu, krim | tengah
+- W097-NoteStripsShift: wang kertas dipotong jalur yang bergeser terpisah | jalur beralun keluar fasa | meja kertas | hadapan | kolaj kinetik | hijau, ungu, krim | atas
 - W098-HamsterCoin: hamster berlari dalam roda syiling | roda berputar tanpa maju | sangkar | sisi | claymation | biru pudar, jingga, emas | kiri
 - W099-WellView: pandangan dari dasar perigi, syiling jatuh | syiling membesar ke arah penonton, riak | perigi batu | bawah ke atas | perspektif silinder | batu biru, emas | tengah
 - W100-CoinFuse: gulungan syiling seperti dinamit dengan fius | percik berjalan, asap | meja kayu | sisi | komik | merah, kuning, biru tua | kanan
