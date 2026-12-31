@@ -38,3 +38,13 @@ Y037-PunchCard
 Y038-Turnstile
 Y039-FrozenLock
 Y040-MagpieKey
+Y041-KeyTree
+Y042-HoneycombVault
+Y043-BeachKey
+Y044-WaxSeal
+Y045-FlipDot
+Y046-LaserPedestal
+Y047-KeyInStone
+Y048-ParticleKeyhole
+Y049-PaintExchange
+Y050-ZipperLock
