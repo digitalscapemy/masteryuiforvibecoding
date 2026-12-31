@@ -34,7 +34,8 @@ export const Y102RodLaptop: React.FC = () => {
         </defs>
         <rect width={W} height={H} fill="url(#bg)" />
         {Array.from({length: 9}, (_, i) => <polygon key={i} points={poly([-1500 + i * 420, -1400], [-1430 + i * 420, -1400], [-1430 + i * 420, 1700], [-1500 + i * 420, 1700])} fill="#fff" opacity={0.045} />)}
-        <ellipse cx={860} cy={900} rx={900} ry={220} fill="url(#sh)" />
+        <g transform="translate(300 112) scale(0.76)">
+        <ellipse cx={860} cy={1000} rx={1000} ry={240} fill="url(#sh)" />
         {/* tasik */}
         <Box x={-460} y={180} z={-70} w={920} d={620} h={60} c={['#3b22a5', '#ffd35a', '#e0a92c']} />
         <polygon points={poly([-440, 200, -10], [440, 200, -10], [440, 780, -10], [-440, 780, -10])} fill="url(#wt)" />
@@ -61,6 +62,7 @@ export const Y102RodLaptop: React.FC = () => {
         <path d={`M${P(60, -250, 160).join(' ')}Q${m.join(' ')} ${tip.join(' ')}`} fill="none" stroke="#ff8a3d" strokeWidth={14} strokeLinecap="round" />
         <path d={`M${tip.join(' ')}Q${tip[0] - 24 + wave(t, 2) * 14} ${(tip[1] + fl[1]) / 2} ${fl[0]} ${fl[1] - 44}`} stroke="#fff" strokeWidth={4} fill="none" />
         <g transform={`translate(${fl[0]} ${fl[1]}) rotate(${wave(t, 2, 0.2) * 7})`}><path d="M0 -58V-34" stroke="#2d1457" strokeWidth={8} /><path d="M-30 0A30 34 0 0 1 30 0Z" fill="#ef3f55" /><path d="M-30 0H30A30 24 0 0 1 -30 0Z" fill="#fff" /><path d="M-18 -10A20 22 0 0 1 -4 -26" stroke="#ffb3bb" strokeWidth={6} fill="none" strokeLinecap="round" /></g>
+        </g>
       </svg>
     </AbsoluteFill>
   );
