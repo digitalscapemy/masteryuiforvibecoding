@@ -43,3 +43,8 @@ F292-MowingStripes
 F293-ScytheSwing
 F294-AugerScrew
 F295-BarnFan
+F296-ChainMaze
+F297-BarnQuilt
+F298-RiceTransplanter
+F299-HandPlane
+F300-HologramTractor
