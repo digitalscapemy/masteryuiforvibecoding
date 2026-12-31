@@ -1,1 +1,6 @@
 F001-CattlePasture
+F002-MilkingCarousel
+F003-MilkDropCrown
+F004-CowbellMacro
+F005-CheeseCave
+F006-HenNest
