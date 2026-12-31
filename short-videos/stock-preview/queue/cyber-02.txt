@@ -15,7 +15,6 @@ Y064-ZombiePC
 Y065-CableSnake
 Y066-RootkitRoots
 Y067-PolymorphBlob
-Y068-JackBox
 Y069-MoleMiner
 Y070-ClawCrane
 Y071-JarQuarantine
@@ -48,3 +47,4 @@ Y097-LeechBattery
 Y098-VacuumBugs
 Y099-AmberBug
 Y100-SpecimenBoard
+Y068-UfoAbduct

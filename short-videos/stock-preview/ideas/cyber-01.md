@@ -38,7 +38,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - Y036-ClockworkLock: gear dalam pintu kunci | gear berpusing, palang bergerak | dalam mekanisme | depan | steampunk | gangsa, tembaga | kiri
 - Y037-PunchCard: kad tebuk akses | kad melalui pembaca, lampu lubang berkelip | mesin lama | depan | mid-century | mustard, teal, krim | atas
 - Y038-Turnstile: pintu pagar akses berpusing | lengan berputar, panel bertukar hijau | lobi | isometrik | isometrik | biru, putih, lime | kiri
-- Y039-FrozenLock: mangga dalam bongkah ais | ais mencair membeku, titisan, salji | tasik beku | depan | low-poly | biru ais, tembaga | kiri
+- Y039-PearlKeyhole: tiram menjaga mutiara berlubang kunci | cangkerang buka tutup, mutiara berkilau, gelembung | dasar laut deco | depan | art deco | hitam, emas, merah jambu lembut | kiri
 - Y040-MagpieKey: burung murai mencuri kunci | kepak sayap, kunci terayun di paruh | awan dan dahan | sisi | ukiyo-e | indigo, krim, vermilion | kanan
 - Y041-KeyTree: pokok berdaun kunci | daun kunci beralun, daun gugur | bukit | depan | art nouveau | emas, hijau zaitun | tepi
 - Y042-HoneycombVault: sarang heksagon simpanan kata laluan | sel terbuka tutup bergelombang | dinding heks | depan | heksagon 3D | ambar, arang | kanan

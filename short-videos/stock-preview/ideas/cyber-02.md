@@ -17,7 +17,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - Y065-CableSnake: ular kabel | badan melingkar, kepala palam mematuk soket | dinding | depan | vektor tebal | kuning, hitam, biru | kanan
 - Y066-RootkitRoots: akar rootkit mencengkam cip | akar memanjang, denyut naik ke tumbuhan | keratan tanah | keratan | keratan rentas | tanah, merah, hijau | atas
 - Y067-PolymorphBlob: gumpalan berubah bentuk | metaball bercantum, duri tumbuh | makmal kosong | depan | canvas metaball | lime, ungu | kiri
-- Y068-JackBox: kotak kejutan malware | engkol berpusing, robot pepijat melompat | bilik mainan | depan | mainan retro | merah, kuning, teal | kanan
+- Y068-UfoAbduct: piring terbang mencuri folder dari ladang pelayan | sinar menarik folder naik, lampu berkelip | padang malam | sisi | poskad sci-fi retro | teal, jingga, krim | kanan
 - Y069-MoleMiner: tikus tanah melombong kuasa CPU | beliung mengetuk kristal, troli bergerak | lombong dalam komputer | sisi | kartun 2D | ungu, jingga | atas
 - Y070-ClawCrane: mesin cakar mencuri folder | cakar turun, angkat, lepas | arked malam | depan | kota retro arked | pink, teal, kuning | kiri
 - Y071-JarQuarantine: pepijat dalam balang kaca | pepijat merangkak, cincin imbas | rak makmal | depan | still life kaca | teal gelap, merah | kanan
