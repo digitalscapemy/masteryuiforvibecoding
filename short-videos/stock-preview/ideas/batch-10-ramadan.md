@@ -17,11 +17,11 @@
 - [x] M463-MusicBox: kotak muzik | silinder pin berputar, sikat bergetar | meja antik | tiga suku | ukiran vintaj | mahogani + loyang | kanan
 - [x] M464-SnowGlobe: bebola kaca | glitter berpusar | ambang tingkap | depan | kaca realistik | biru senja + emas | kiri kanan
 - [x] M465-PopUpBook: buku pop-up | muka membuka, bangunan terbit | meja kanak-kanak | depan atas | CSS 3D transform | kertas pastel | atas
-- [ ] M466-DominoCircle: domino bulat | gelombang jatuh dan bangun | lantai putih | isometrik | isometrik minimal | putih + spektrum | tengah bulatan
-- [ ] M467-GumballMachine: mesin gula-gula | bola bergolek ikut pilin | kedai manis | depan | pop retro | merah + kuning + mint | kanan
-- [ ] M468-RibbonBow: reben satin | kain mengalir melalui simpulan | permukaan hadiah | makro atas | gradient satin | zamrud + champagne | bawah
-- [ ] M469-FlowerSwing: buaian berbunga | berayun, kelopak luruh | bawah pokok besar | sisi | cat air | hijau lembut + merah jambu | kanan
-- [ ] M470-CongkakSeeds: congkak | biji melompat rumah ke rumah | tikar mengkuang | atas | top-down ukiran | kayu gelap + kulit siput | atas bawah
+- [x] M466-DominoCircle: domino bulat | gelombang jatuh dan bangun | lantai putih | isometrik | isometrik minimal | putih + spektrum | tengah bulatan
+- [x] M467-GumballMachine: mesin gula-gula | bola bergolek ikut pilin | kedai manis | depan | pop retro | merah + kuning + mint | kanan
+- [x] M468-RibbonBow: reben satin | kain mengalir melalui simpulan | permukaan hadiah | makro atas | gradient satin | zamrud + champagne | bawah
+- [x] M469-FlowerSwing: buaian berbunga | berayun, kelopak luruh | bawah pokok besar | sisi | cat air | hijau lembut + merah jambu | kanan
+- [x] M470-CongkakSeeds: congkak | biji melompat rumah ke rumah | tikar mengkuang | atas | top-down ukiran | kayu gelap + kulit siput | atas bawah
 - [ ] M471-ClaySheep: biri-biri plastisin | melompat pagar bintang | bukit clay | sisi | claymation 12 fps-look | hijau + ungu + putih | atas
 - [ ] M472-PixelCamelRun: unta pixel | permainan sisi menatal, kutip bintang | gurun 8-bit | sisi | pixel art | 16 warna | atas
 - [ ] M473-ToyTrain: kereta api kayu | mengelilingi trek | permaidani bilik | isometrik | mainan isometrik | kayu + warna primer | tengah

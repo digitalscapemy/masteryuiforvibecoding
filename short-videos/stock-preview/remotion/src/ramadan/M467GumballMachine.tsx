@@ -23,7 +23,7 @@ export const M467GumballMachine: React.FC = () => {
     if (u < 0.05) { const q = u / 0.05; x = CX + (sp(0).x - CX) * q; y = GY + GR - 10 + (SY0 - GY - GR + 10) * q; z = -1; }
     else if (u < 0.56) { const p = sp((u - 0.05) / 0.51); x = p.x; y = p.y; z = p.z; a = u * 1500; }
     else if (u < 0.63) { const q = (u - 0.56) / 0.07; x = S1.x + (CX + 240 - S1.x) * q; y = S1.y + (905 - S1.y) * q * q; a = 840 + q * 90; }
-    else { const q = (u - 0.63) / 0.37, d = q * 0.55 + q * q * 0.45; x = CX + 240 + d * 1160; y = 905 + d * 58; a = 930 + d * 2460; }
+    else { const q = (u - 0.63) / 0.37, d = q * 0.55 + q * q * 0.45; x = CX + 240 + d * 1160; y = 905 + 7 * Math.min(1, q * 8) + d * 1160 * 0.0591; a = 930 + d * 2460; }
     return {i, x, y, z, r, a};
   });
   const helix = (front: boolean) => { let d = ''; for (let i = 0; i < 100; i++) { const p = sp(i / 100), n = sp((i + 1) / 100); if ((p.z + n.z > 0) === front) d += `M${p.x.toFixed(1)} ${(p.y + BR).toFixed(1)}L${n.x.toFixed(1)} ${(n.y + BR).toFixed(1)}`; } return d; };
