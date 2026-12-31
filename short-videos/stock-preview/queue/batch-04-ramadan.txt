@@ -3,3 +3,8 @@ M152-BatikCapStamp
 M153-IndigoVat
 M154-PotterWheel
 M155-IznikPlate
+M156-ZelligeChip
+M157-WoodLathe
+M158-CarvedPanel
+M159-PearlInlayBox
+M160-GoldDamascene
