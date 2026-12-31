@@ -23,3 +23,8 @@ F272-BoomFold
 F273-BalerCore
 F274-MachineShed
 F275-PruningShears
+F276-WateringCan
+F277-OilCan
+F278-ToolboxOpen
+F279-WeldSeam
+F280-SpannerMandala
