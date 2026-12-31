@@ -1,0 +1,53 @@
+# Batch 02 Ramadan (M051–M100): makanan dan minuman iftar, sahur dan raya dari pelbagai negara
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- M051-SambusaFry: sambusa segi tiga | berpusing dan terapung dalam minyak berbuih | kuali besi | top-down | gradient realistik | emas, arang | kiri
+- M052-PideOven: roti pide Ramadan Turki | mengembang di depan api | ketuhar batu | depan, gua melengkung | ilustrasi hangat | bata, jingga | kanan
+- M053-SimitOrbit: gelang simit bijan | roda berkait berputar seperti gear | latar grafik | rata | kinetik geometri | teal, karamel | kiri
+- M054-HummusSwirl: hummus | pinggan berputar, minyak zaitun mengisi alur pilin | meja jubin | makro top-down | clay lembut | krim, turquoise | kanan
+- M055-FalafelPita: bebola falafel | melompat masuk poket pita | pentas grafik | sisi | poster retro | mustard, hijau | atas
+- M056-MaamoulMold: acuan kayu maamoul | mengecap biskut atas jalur bergerak | meja pastri Syam | sisi | linocut dua warna | merah bata, krim | atas
+- M057-QatayefFold: qatayef | bulatan lempeng melipat jadi separuh bulan | hamparan kertas | top-down | papercut | merah jambu, krim | tengah kosong
+- M058-SandCoffee: cezve kopi Turki | meluncur dalam pasir panas, buih naik | dulang pasir tembaga | close-up rendah | still life gelap | tembaga, hitam | kiri
+- M059-TulipTea: gelas teh tulip | sudu mengacau, kiub gula larut, teh berpusar | tepi tingkap | sisi | render kaca | merah teh, biru pucat | kanan
+- M060-TagineLid: tagine Maghribi | tudung kon terangkat, wap keluar | meja zellige | depan | gouache | kobalt, jingga | kiri
+- M061-ChebakiaHoney: chebakia | madu menitis atas kelopak goreng | jaring dawai | makro sisi | makro berkilat | ambar | kanan
+- M062-CouscousRain: couscous | butir jatuh membentuk bukit | mangkuk gsaa | depan | pointilisme | kuning, ungu | atas
+- M063-BiryaniLayers: biryani | lapisan nasi terpisah dan bercantum dalam periuk dibelah | periuk degh | keratan rentas | keratan rentas grafik | kunyit, hijau | kiri
+- M064-JalebiSpiral: jalebi | corong melukis pilin adunan | minyak panas | top-down | risograph | jingga, merah jambu | kanan
+- M065-GulabJamun: gulab jamun | bebola terapung naik turun dalam sirap | mangkuk perak | tiga suku | sfera 3D | maroon, perak | atas
+- M066-SheerKhurma: sheer khurma | susu dan seviyan berpusar | mangkuk porselin | top-down | cat air | putih, pic | kiri
+- M067-KebabNeon: lidi kebab | berputar, bara berkelip | dinding bata malam | depan | neon | merah, cyan | kiri
+- M068-ShawarmaSpit: shawarma | pencucuk menegak berputar, kepingan bergerak | kedai jalanan | depan | vektor rata geometri | merah, kuning | kanan
+- M069-MandiPit: lubang mandi Yaman | bara dan haba beredar bawah tanah | tanah gurun | keratan rentas bumi | blueprint garis | biru, putih | atas
+- M070-KabsaMosaic: talam nasi kabsa | kepingan mozek berkilau berputar bergelang | dinding | top-down | mozek | emas, hijau | kanan
+- M071-LuqaimatDrizzle: luqaimat | sirap kurma mengalir turun timbunan | pinggan | sisi | low-poly | emas, ungu | kiri
+- M072-ApricotLeather: helaian qamar al-din | berkibar lut cahaya di jemuran | halaman Damsyik | bawah ke atas | gel lutsinar | aprikot, langit | bawah
+- M073-HibiscusSteep: karkade | kelopak kering berenang, warna merah merebak | balang kaca | sisi | resapan dakwat | merah delima, putih | kanan
+- M074-SugarcanePress: tebu | penggelek berputar, tebu masuk, jus mengalir | gerai | isometrik | isometrik mekanikal | hijau, kuning | atas
+- M075-SahurWindow: meja sahur | wap, langit subuh berubah di tingkap | dapur | depan | line art satu garis | biru tua, emas | kiri
+- M076-MurtabakToss: doh murtabak | dilambung, mengembang dan berpusing | atas kuali | sisi | pop art halftone | biru, kuning | kiri
+- M077-SatayFan: satay | kipas mengkuang mengibas bara, lidi berpusing | pemanggang arang | sisi | cetak blok kayu | nila, merah | atas
+- M078-CendolStrata: cendol | helai hijau tenggelam dalam santan dan gula melaka | gelas tinggi | sisi | grafik lapisan cecair | hijau, krim | kanan
+- M079-IceShaver: air batu campur | bongkah ais berputar, serpihan menimbun | mesin kisar | sisi | mainan 3D pastel | pastel | kiri
+- M080-LapisPeel: kuih lapis | lapisan beralun dan terkelupas satu demi satu | latar warna | makro | abstrak jalur | merah jambu, putih | atas
+- M081-OndeOnde: onde-onde | bergolek dalam kelapa, gula melaka memancut | dulang | sisi | claymation | hijau pandan | kanan
+- M082-BahuluMold: acuan bahulu tembaga | kek mengembang bergilir, tudung bergerak | dapur kampung | top-down | logam timbul | tembaga, kuning | kiri
+- M083-NastarJar: tart nanas | jatuh memenuhi balang dan balang berputar | rak raya | sisi | kaca vektor | merah, emas | kiri
+- M084-DodolVortex: dodol | pengayuh mengelilingi kawah besar | kawah luar rumah | top-down | gradient realistik | coklat gelap | kanan
+- M085-LassiChurn: pengacau lassi madhani | tali menarik, kayu berputar, buih naik | tempayan tanah liat | depan | miniatur Mughal | hijau zamrud, merah jambu | kiri
+- M086-PinkTeaSamovar: samovar teh merah jambu Kashmir | wap, cawan terisi | permaidani bunga | depan | folk art | merah jambu, tembaga | kanan
+- M087-NaanTandoor: naan | mengembang keliling dinding tandoor | mulut tandoor | terus ke bawah | gradient api | jingga, hitam | tengah kiri
+- M088-LanzhouNoodles: mi tarik Lanzhou | helai berayun dan berganda | ruang gelap | depan | ink wash garis kinetik | hitam, kertas | bawah
+- M089-MantiSteamer: kukusan manti | tingkat terbuka dan tertutup, wap | dapur Asia Tengah | isometrik | isometrik | kelabu biru, kuning | kanan
+- M090-SuzaniBread: roti non Uzbek | jahitan benang mengisi corak roti | kain suzani | top-down | bordir | merah, krim | kiri
+- M091-KahkSugar: biskut kahk | gula tepung turun dari ayak seperti salji | meja pastri Mesir | sisi rendah | ilustrasi pastel | ungu lembut | kanan
+- M092-BasbousaGrid: basbousa | potongan berlian naik turun bergelombang | dulang | isometrik | isometrik gelombang | keemasan, hijau | atas
+- M093-LabnehDrip: kain labneh | air dadih menitis ke mangkuk | rak kayu | sisi | still life minimal | putih, kelabu | kiri
+- M094-LokumCubes: lokum | kiub jatuh berpusing dalam 3D | ruang | terapung | CSS 3D | ros, pistachio | kiri
+- M095-SaffronBloom: benang safron | warna emas mekar dalam air | piring putih | makro top-down | canvas zarah | emas, putih | kanan
+- M096-AyranFountain: ayran | pancutan berbuih dari kendi tembaga | kedai Anatolia | sisi | poster 70an | biru, krim | kanan
+- M097-BayramCandy: gula-gula bungkus raya | berpusing bergilir dalam corak | corak penuh | rata | pop corak | terang | tengah
+- M098-CrescentIcing: biskut bulan sabit | beg paip melukis icing | dulang pembakar | top-down | pastel pastri | mint, putih | kiri
+- M099-DateShake: susu kurma | pusaran dalam pengisar | kaunter | sisi | potongan grafik kaca | coklat susu | kanan
+- M100-WatermelonFan: hirisan tembikai | kipas hirisan membuka dan menutup | latar Bauhaus | rata | Bauhaus | merah, hijau | kiri
