@@ -12,7 +12,7 @@
 - Y261-EnergyCeiling: lapisan tenaga mendatar menahan hujan merah atas ladang pelayan | hentaman, percikan, riak | malam | jauh | canvas tenaga | indigo, sian, merah | atas
 - Y262-Portcullis: jeriji besi turun di pintu gerbang batu | jeriji, obor | gerbang | hadapan | ukiran kayu | hitam, krim, jingga | kanan
 - Y263-PixelRampart: benteng piksel dengan meriam menembak pepijat berbaris | bola meriam, asap, bendera kosong | padang | sisi | pixel art | hijau, batu, magenta | atas
-- Y264-MeerkatLookout: meerkat berjaga di atas busut memerhati ufuk | timbul, kepala toleh | savana | sisi | krayon | coklat, kuning, biru | kiri
+- Y264-TortoiseVault: kura-kura dengan tempurung peti data menahan tebuan merah | kepala dan kaki masuk, kepingan menyala, tebuan melantun, keluar semula | padang rumput berbunga | sisi | krayon | hijau, toska, merah | kiri atas (ganti MeerkatLookout, sama dengan W411)
 - Y265-CircuitRhino: badak berperisai litar | melangkah di tempat, cahaya litar | padang | sisi | stained glass | kelabu biru, ambar | kanan
 - Y266-ShieldPhalanx: barisan perisai bulat bertaut menahan hujan jarum | perisai bertaut, jarum patah | medan | hadapan | poster retro | gangsa, merah, krim | atas
 - Y267-BambooBarrier: rumpun buluh lentur menghalang kumbang merah | buluh beralun, kumbang berpatah balik | kabus | hadapan | ink wash | kelabu, hijau, merah | kiri

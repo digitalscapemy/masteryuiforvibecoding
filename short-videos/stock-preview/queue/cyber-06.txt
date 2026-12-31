@@ -11,7 +11,7 @@ Y260-RobotDog
 Y261-EnergyCeiling
 Y262-Portcullis
 Y263-PixelRampart
-Y264-MeerkatLookout
+Y264-TortoiseVault
 Y265-CircuitRhino
 Y266-ShieldPhalanx
 Y267-BambooBarrier
