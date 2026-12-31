@@ -28,3 +28,8 @@ F077-CalfBottle
 F078-LambSleep
 F079-TackRoom
 F080-GravityFeeder
+F081-IncubatorTray
+F082-EggCandling
+F083-FeatherDrift
+F084-HoofPrints
+F085-FanBarn
