@@ -1,0 +1,52 @@
+# cyber-01: kunci, mangga, kata laluan, kunci fizikal, peti besi digital, biometrik
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- Y001-PinTumbler: silinder kunci pin | anak kunci masuk, pin naik sebaris, plug berpusing | dalam badan kunci | keratan sisi | keratan rentas | tembaga, teal gelap | kiri atas
+- Y002-FingerprintScan: cap jari bercahaya | garis imbas turun, alur menyala, titik padan | panel sensor | depan | line art bercahaya | cyan, navy | kanan
+- Y003-VaultDoor: pintu peti besi bulat | roda berputar, bolt keluar masuk | dinding bank keluli | depan | metalik SVG | keluli, ambar | kiri
+- Y004-SafeDial: dail peti besi tanpa angka | berpusing kiri kanan, lampu cakera menyala | muka peti | makro | makro studio | hitam, krom, hijau | kanan
+- Y005-SkeletonEtch: kunci antik berukir | tersingkap garis ukiran, cahaya menyapu | kertas lama | atas | ukiran etching | sepia, krim | bawah
+- Y006-PasswordField: medan kata laluan | titik ditaip, meter kekuatan penuh | panel kaca | depan | glassmorphism UI | ungu, biru, hijau | atas
+- Y007-IrisMacro: iris mata | anak mata mengecil, cincin imbas berputar | makro hitam | makro | canvas gentian | amber, teal | kiri
+- Y008-KeycapWave: papan kekunci dengan satu kekunci mangga | kekunci beralun | meja | isometrik | isometrik | pastel pic, biru | atas
+- Y009-ComboClay: mangga silinder gelang bentuk warna | gelang berpusing sebaris, gelung melompat | meja lembut | depan | claymation-look | karang, kuning, mint | kanan
+- Y010-NestedBoxes: peti dalam peti dalam peti | dinding terbuka satu demi satu, teras bercahaya | ruang kosong | isometrik | isometrik | nila, emas | kiri
+- Y011-KeyholePapercut: lubang kunci ke dunia dalam | lapisan bergerak parallax, awan melintas | bingkai kertas | depan | papercut | biru senja, pic | kiri
+- Y012-PixelChest: peti harta data | penutup buka, bit terbang keluar, tutup | gua permainan | sisi | pixel art | ungu, emas | atas
+- Y013-CardReader: kad akses dan pembaca | kad menghampiri, gelombang, lampu hijau, kembali | dinding pejabat | depan | vektor rata | oren, biru tua, krim | kiri
+- Y014-HardwareToken: token keselamatan perkakas | masuk port, cincin menyala, keluar | tepi komputer | sisi dekat | produk minimal | putih, lime | atas
+- Y015-VoiceRing: cap suara biometrik | gelombang bulat berdenyut dan sepadan | ruang gelap | depan | canvas radial | magenta, biru | tengah
+- Y016-PatternUnlock: corak buka kunci sembilan titik | garis melukis laluan, berubah hijau | dinding bata gelap | depan | neon | merah jambu, hijau | kanan
+- Y017-IvyGate: pintu taman lama berkunci | daun ivy beralun, cahaya lubang kunci | tembok taman | depan | cat air | hijau, batu, biru | kanan
+- Y018-PadlockExploded: mangga terurai komponen | bahagian terpisah dan bercantum | kertas pelan | sisi | blueprint exploded view | biru, putih | kanan
+- Y019-KeyCutter: mesin pemotong kunci | roda berputar, kunci bergerak, percikan | bengkel | sisi | poster retro | merah, krim, teal | atas
+- Y020-LeatherDiary: diari kulit berselak | selak terbuka, halaman menyelak, terkunci | meja tulis | tiga suku | gouache | perang, burgundy | kiri
+- Y021-GlassRosette: roset kunci bersimetri | cahaya bergerak melalui kaca | tingkap | depan | stained glass | delima, kobalt, emas | tepi
+- Y022-SymbolReels: gelendong teka kata laluan | tiga gelendong simbol berputar dan berhenti | mesin retro | depan | retro chrome | merah, kuning, teal | atas
+- Y023-CircuitLock: mangga cip atas papan litar | denyut mengalir di jejak ke mangga | PCB | atas | PCB top-down | hijau, tembaga | kanan
+- Y024-DepositWall: dinding kotak simpanan | pintu kecil terbuka beralun | bilik kebal | depan | corak berulang metalik | loyang, hijau tua | tengah
+- Y025-KeySundial: kunci gergasi jam matahari | bayang berputar sekeliling | gurun | atas senget | minimal 3D | terakota, biru langit | kiri
+- Y026-SnailLock: siput bercengkerang mangga | merangkak atas dahan, sesungut bergerak | taman | sisi | buku cerita | hijau lembut, pic | atas
+- Y027-DoorCorridor: koridor pintu berkunci tanpa hujung | kamera melalui pintu demi pintu | lorong | satu titik lenyap | perspektif terowong | ungu gelap, jingga | tengah
+- Y028-OtpToken: token kod sekali guna | cincin masa susut, jubin bentuk bertukar | meja putih | atas | neumorphism | putih, biru lembut | kanan
+- Y029-KeyConstellation: buruj berbentuk kunci | bintang bersambung, berkelip, meteor | langit gunung | bawah | langit berbintang | nila, perak | bawah
+- Y030-CrossStitch: sulaman mangga | jahitan muncul dibuat jarum | kain linen | atas | bordir | linen, merah, nila | kiri
+- Y031-KeyShoal: kawanan ikan berbentuk kunci | berenang keliling batu berlubang kunci | dasar laut | sisi | bawah air rata | aqua, emas, karang | atas
+- Y032-LockFence: jambatan pagar penuh mangga | mangga berkilau dan bergoyang, sungai mengalir | jambatan bandar | sisi | risograph | merah jambu, biru | atas
+- Y033-TwoHalves: dua separuh kunci bercantum | meluncur, bercantum, berpusing, berpisah | latar geometri | depan | Bauhaus | merah, kuning, biru, krim | kiri
+- Y034-StickyNotes: nota lekat kata laluan pada monitor | nota tertanggal jatuh, nota baru | meja pejabat | depan | kolaj kertas | kuning, kelabu, pink | kanan
+- Y035-WaxKey: kunci lilin mencair | api menari, titisan jatuh, sumbu menyala | meja gelap | sisi | still life barok | hitam, emas, gading | kanan
+- Y036-ClockworkLock: gear dalam pintu kunci | gear berpusing, palang bergerak | dalam mekanisme | depan | steampunk | gangsa, tembaga | kiri
+- Y037-PunchCard: kad tebuk akses | kad melalui pembaca, lampu lubang berkelip | mesin lama | depan | mid-century | mustard, teal, krim | atas
+- Y038-Turnstile: pintu pagar akses berpusing | lengan berputar, panel bertukar hijau | lobi | isometrik | isometrik | biru, putih, lime | kiri
+- Y039-FrozenLock: mangga dalam bongkah ais | ais mencair membeku, titisan, salji | tasik beku | depan | low-poly | biru ais, tembaga | kiri
+- Y040-MagpieKey: burung murai mencuri kunci | kepak sayap, kunci terayun di paruh | awan dan dahan | sisi | ukiyo-e | indigo, krim, vermilion | kanan
+- Y041-KeyTree: pokok berdaun kunci | daun kunci beralun, daun gugur | bukit | depan | art nouveau | emas, hijau zaitun | tepi
+- Y042-HoneycombVault: sarang heksagon simpanan kata laluan | sel terbuka tutup bergelombang | dinding heks | depan | heksagon 3D | ambar, arang | kanan
+- Y043-BeachKey: jejak kunci pada pasir | ombak datang memadam, muncul semula | pantai | dari udara | aerial | pasir, turquoise | atas
+- Y044-WaxSeal: mohor lilin lubang kunci pada sampul | cap turun naik, lilin berkilau | meja kayu | atas | still life atas | krim, merah tua | kiri
+- Y045-FlipDot: papan flip-dot mangga | cakera terbalik, mangga buka tutup | dinding stesen | depan | flip-dot mekanikal | hitam, kuning | tepi
+- Y046-LaserPedestal: kunci atas pedestal dikawal laser | sinar menyapu, kunci berpusing | bilik muzium | depan | cahaya gelap | hitam, merah, emas | kiri
+- Y047-KeyInStone: kunci tertanam dalam batu | sinar cahaya, daun jatuh, kilau | hutan kabus | depan | low-poly fantasi | hijau, kelabu, emas | kanan
+- Y048-ParticleKeyhole: zarah data masuk lubang kunci | aliran berpusar ke lubang | ruang hitam | depan | canvas zarah | biru, putih, ungu | kiri
+- Y049-PaintExchange: pertukaran kunci dengan campuran cat | dua baldi menuang, warna bercampur | studio | sisi | cecair bold flat | kuning, biru, hijau | atas
+- Y050-ZipperLock: zip kain data dengan mangga | zip buka dan tutup, dalam bercahaya | kain denim | atas | tekstil | denim, tembaga | tepi

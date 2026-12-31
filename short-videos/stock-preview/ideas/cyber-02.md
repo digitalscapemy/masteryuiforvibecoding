@@ -1,0 +1,52 @@
+# cyber-02: malware dan ransomware sebagai makhluk/objek
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- Y051-BeetleChip: kumbang mekanikal atas cip | kaki berjalan, sesungut mengimbas | permukaan cip | atas | metalik SVG | merah, hitam, tembaga | kanan
+- Y052-WormTunnel: cacing digital mengorek blok data | badan beruas bergerak, blok runtuh | bawah tanah data | keratan | keratan rentas | ungu, hijau toksik | atas
+- Y053-TrojanHorse: kuda kayu beroda | bergolek, pintu perut terbuka, mata merah | depan gerbang pelayan | sisi | papercut | oren, biru malam | kiri
+- Y054-SpreadGrid: jangkitan merebak antara nod | sel bertukar merah kemudian pulih | grid rangkaian | atas | automata sel | hijau, merah, navy | tepi
+- Y055-ChainedFolder: folder berantai | rantai mengetat, folder bergetar | ruang pastel | depan | claymation-look | biru, kuning, ungu | kanan
+- Y056-LogicBomb: bom logik bersumbu | sumbu terbakar, percikan | latar titik | depan | pop art komik | merah, kuning, biru | kanan
+- Y057-FileCage: dokumen dalam sangkar | dokumen melompat, pintu bergoyang | pentas gelap | depan | lampu pentas | ungu gelap, emas | kiri
+- Y058-SpiderBotnet: labah-labah di tengah sarang peranti | denyut ke peranti, labah-labah bergerak | sarang | depan | line art | putih, merah, hitam | tepi
+- Y059-KrakenLaptop: kraken memegang laptop | sesungut melingkar, ombak | laut ribut | sisi | ukiyo-e | indigo, krim, merah | kiri atas
+- Y060-PiranhaFiles: piranha makan fail | ikan menerkam, serpihan | sungai | sisi | vektor rata | hijau, oren | atas
+- Y061-MosquitoData: nyamuk menyedot data telefon | sayap bergetar, abdomen mengisi bit | tepi telefon | makro sisi | makro studio | merah, kelabu | kiri
+- Y062-ChameleonLogger: sesumpah atas papan kekunci | lidah menyentuh kekunci, warna bertukar | meja tropika | sisi | gouache | hijau, pink, kuning | atas
+- Y063-PopupSwarm: tetingkap pop-up membiak | tetingkap muncul bertindan dan hilang | skrin lama | depan | UI retro | teal, kelabu, magenta | kiri
+- Y064-ZombiePC: komputer zombi bangkit | keluar dari tanah, skrin merah, kabus | kubur malam | depan | ilustrasi Halloween | hijau, ungu | atas
+- Y065-CableSnake: ular kabel | badan melingkar, kepala palam mematuk soket | dinding | depan | vektor tebal | kuning, hitam, biru | kanan
+- Y066-RootkitRoots: akar rootkit mencengkam cip | akar memanjang, denyut naik ke tumbuhan | keratan tanah | keratan | keratan rentas | tanah, merah, hijau | atas
+- Y067-PolymorphBlob: gumpalan berubah bentuk | metaball bercantum, duri tumbuh | makmal kosong | depan | canvas metaball | lime, ungu | kiri
+- Y068-JackBox: kotak kejutan malware | engkol berpusing, robot pepijat melompat | bilik mainan | depan | mainan retro | merah, kuning, teal | kanan
+- Y069-MoleMiner: tikus tanah melombong kuasa CPU | beliung mengetuk kristal, troli bergerak | lombong dalam komputer | sisi | kartun 2D | ungu, jingga | atas
+- Y070-FlytrapBug: perangkap lalat menangkap pepijat digital | rahang tutup buka, pepijat berlegar | rumah hijau | dekat | botani | hijau, merah jambu | kiri
+- Y071-JarQuarantine: pepijat dalam balang kaca | pepijat merangkak, cincin imbas | rak makmal | depan | still life kaca | teal gelap, merah | kanan
+- Y072-FileMold: kulat merosakkan dokumen | tompok tumbuh dan pulih | grid dokumen | atas | risograph | hijau, pink, krim | tepi
+- Y073-GhostScreen: hantu keluar dari monitor | hantu melayang keluar masuk skrin | bilik malam | sisi | kartun lembut | biru, lavender | kanan
+- Y074-BatFolder: kelawar keluar dari folder gua | kelawar terbang berkumpulan | gua dan bulan | depan | linocut | hitam, krim, oren | kiri
+- Y075-WolfSheep: serigala berbulu biri-biri | mata berkelip, ekor bergerak, kawanan ragut | padang | sisi | kraf felt | hijau, putih, kelabu | atas
+- Y076-CuckooEgg: telur palsu berlitar dalam sarang | telur berdenyut merah, bulu beralun | dahan | atas senget | cat air | biru telur, perang | kanan
+- Y077-DiskMites: hama atas piring cakera keras | piring berputar, lengan bergerak, hama terpegang | dalam cakera | atas | makro metalik | krom, merah | kanan
+- Y078-RansomClock: jam penggera tanpa angka berantai | jarum berpusing, loceng bergetar, rantai | meja merah | depan | poster retro | merah, hitam, krim | kiri
+- Y079-LockedSheets: helaian dokumen jadi jubin terkunci | gelombang terbalik | lantai grid | isometrik | isometrik | putih, merah, nila | atas
+- Y080-ScorpionPlug: kala jengking berekor palam | sepit buka tutup, ekor menyengat | pasir malam | atas senget | neon | ungu, cyan | kiri
+- Y081-PinballBug: pinball pepijat | bola pepijat melantun, bumper menyala, flipper | meja pinball | atas | arked | biru, pink, kuning | tepi
+- Y082-PixelInvaders: penceroboh malware | barisan bergerak, kapal menembak | angkasa | depan | pixel art | hitam, hijau, magenta | bawah
+- Y083-WhackMalware: kotak ketuk pepijat | pepijat keluar masuk lubang, tukul mengetuk | karnival | isometrik | isometrik | kuning, merah, biru | atas
+- Y084-DragonHoard: naga menjaga timbunan fail | nafas, asap, fail berkilau | gua | sisi | low-poly | merah, emas, ungu | kanan
+- Y085-RatCable: tikus berantena menggigit kabel | gigi mengunyah, percikan, ekor | bawah lantai | sisi | ukiran etching | sepia, merah | atas
+- Y086-JellyfishSpy: obor-obor pengintip | loceng berdenyut, tentakel data | laut dalam | depan | canvas bioluminesen | biru gelap, magenta | kiri
+- Y087-InkSpread: dakwat hitam menelan kertas putih data | dakwat berkembang dan surut | air jernih | atas | dakwat dalam air | putih, hitam, merah | tepi
+- Y088-WiperBlade: bilah pengelap memadam data | bilah menyapu, mozek hilang dan kembali | cermin hujan | depan | mozek | biru, kelabu, jingga | atas
+- Y089-AntBotnet: semut mengangkut bit data | barisan bergerak ke sarang | meja putih | atas | infografik top-down | putih, hitam, biru | tepi
+- Y090-MushroomSpores: cendawan melepaskan spora hasad | topi berdenyut, spora naik | hutan litar | rendah | fantasi bercahaya | teal, jingga | kanan
+- Y091-CrystalFolder: hablur menyelubungi folder | kristal tumbuh dan pecah semula | gua ais gelap | depan | faset kristal | ungu, pink | kiri
+- Y092-BlackHole: lohong hitam menelan fail | fail berpusar, cakera berputar | angkasa | senget | canvas zarah | jingga, hitam | kanan
+- Y093-ThornLaptop: duri melilit laptop | batang menjalar, bunga merah buka | taman gelap | depan | art nouveau gelap | hijau tua, merah | atas
+- Y094-MalwareCauldron: kawah ramuan malware | buih naik, wap, sudip mengacau | bilik batu | depan | buku cerita | hijau, ungu | kanan
+- Y095-SharkRaft: jerung mengelilingi laptop atas rakit | sirip berkeliling, rakit terapung | laut | aerial senget | minimal 3D | biru, pasir, merah | atas
+- Y096-PuppetCursor: kursor dikawal tali boneka | palang bergerak, kursor menari | pentas kecil | depan | teater kertas | merah, krim, navy | kiri
+- Y097-MagnetClean: magnet menarik pepijat keluar | pepijat naik melekat, cip bersih | latar geometri | depan | Bauhaus | merah, biru, krim | kanan
+- Y098-VacuumBugs: robot vakum membersih pepijat | bergerak zigzag, pepijat disedut | lantai litar | atas | top-down rata | mint, navy, merah | tepi
+- Y099-AmberBug: pepijat litar dalam ambar | cahaya melalui, gelembung, putaran kilau | batu ambar | makro | makro lutsinar | ambar, perang | kiri
+- Y100-SpecimenBoard: papan spesimen malware | pepijat berkedut di jarum, kad terbalik | bingkai muzium | depan | ilustrasi vintage | krim, hijau, tembaga | tepi
