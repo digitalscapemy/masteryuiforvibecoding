@@ -33,3 +33,8 @@ M332-PlaneWindow
 M333-PopupSuitcase
 M334-VoyageMap
 M335-PeacockStitch
+M336-ButterflyGlass
+M337-BulbulRose
+M338-DragonflyLotus
+M339-JellyfishLanterns
+M340-SnowflakeGrowth

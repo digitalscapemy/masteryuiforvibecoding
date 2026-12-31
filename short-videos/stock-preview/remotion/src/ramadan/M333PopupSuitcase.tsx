@@ -10,7 +10,7 @@ const Panel: React.FC<{y: number; w: number; h: number; x?: number; k: number; c
 );
 const Dome = ({x, y, r, c, e}: {x: number; y: number; r: number; c: string; e: string}) => <g transform={`translate(${x} ${y})`}><path d={`M${-r} 0C${-r * 1.18} ${-r * 0.7} ${-r * 0.4} ${-r * 0.95} 0 ${-r * 1.5}C${r * 0.4} ${-r * 0.95} ${r * 1.18} ${-r * 0.7} ${r} 0Z`} fill={c} /><path d={`M0 0V${-r * 1.5}C${r * 0.4} ${-r * 0.95} ${r * 1.18} ${-r * 0.7} ${r} 0Z`} fill={e} /><path d={`M0 ${-r * 1.48}V${-r * 1.9}`} stroke="#f2b84b" strokeWidth={5} /><circle cy={-r * 1.94} r={7} fill="#f2b84b" /></g>;
 export const M333PopupSuitcase: React.FC = () => {
-  const t = useT(), e = 0.5 - 0.5 * Math.cos(TAU * t), k = (d: number) => 0.1 + 0.9 * ease((e - d) / 0.62), yaw = wave(t, 1) * 5;
+  const t = (useT() + 0.5) % 1, e = 0.5 - 0.5 * Math.cos(TAU * t), k = (d: number) => 0.1 + 0.9 * ease((e - d) / 0.62), yaw = wave(t, 1) * 5;
   const win = (x: number, y: number, c = '#ffe29a', s = 1) => <path key={`${x}${y}`} transform={`translate(${x} ${y}) scale(${s})`} d="M-13 22V-6Q-12 -20 0 -28Q12 -20 13 -6V22Z" fill={c} />;
   return (
     <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 38%, #c5ecdf, #7cc7b7 60%, #4a9c97)'}}>

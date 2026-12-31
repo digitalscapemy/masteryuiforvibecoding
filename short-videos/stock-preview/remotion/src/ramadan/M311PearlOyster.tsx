@@ -11,7 +11,7 @@ const fan = (R: number, sy: number, a0: number, a1: number, scal: number, n = 13
   return `${(CX + r * Math.cos(a) * 1.12).toFixed(1)} ${(HY - r * Math.sin(a) * sy).toFixed(1)}`;
 });
 export const M311PearlOyster: React.FC = () => {
-  const t = useT(), o = 0.5 - 0.5 * Math.cos(TAU * t), sy = 0.42 + 0.56 * o, r = mulberry32(5), glow = 0.55 + 0.45 * o;
+  const t = (useT() + 0.5) % 1, o = 0.5 - 0.5 * Math.cos(TAU * t), sy = 0.42 + 0.56 * o, r = mulberry32(5), glow = 0.55 + 0.45 * o;
   const A0 = Math.PI * 1.06, A1 = -Math.PI * 0.06;
   return (
     <AbsoluteFill style={{background: '#1b1248'}}>

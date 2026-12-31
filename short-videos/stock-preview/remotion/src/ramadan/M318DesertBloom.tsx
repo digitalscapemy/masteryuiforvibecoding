@@ -21,7 +21,7 @@ const Bloom: React.FC<{x: number; y: number; h: number; s: number; t: number; ph
   );
 };
 export const M318DesertBloom: React.FC = () => {
-  const t = useT(), r = mulberry32(19);
+  const t = (useT() + 0.5) % 1, r = mulberry32(19);
   // jubin tanah retak dalam perspektif
   const px = (gx: number, gz: number): [number, number] => { const z = 1 / (0.16 + gz * 0.13), y = 560 + 118 * z * 0.98; return [960 + (gx - 8) * 118 * z * 0.62, y]; };
   const G = Array.from({length: 18 * 12}, (_, i) => { const x = i % 18, y = Math.floor(i / 18); return px(x - 0.5 + (r() - 0.5) * 0.62, 9.6 - y * 0.92 + (r() - 0.5) * 0.5); });
