@@ -33,7 +33,7 @@
 - Y482-ScytaleRibbon: reben dililit pada rod sifer purba | rod berputar, reben bergulung | meja batu | dekat | render gradient 3D | marmar, kulit, nila | atas
 - Y483-BadgeShuffle: lencana identiti dengan avatar geometri bertukar tempat | lencana meluncur dan bertukar corak | papan kertas | depan | papercut | pelbagai warna atas krim | kanan
 - Y484-ParticleTerrain: rupa bumi zarah data | gelombang bergerak ke depan | ufuk | rendah | canvas zarah | biru, merah jambu | atas
-- Y485-PermutationCube: kiub blok sifer memusing lapisan | lapisan berputar bergilir | ruang | isometrik | voxel | putih, biru, jingga | kanan
+- Y485-PermutationCube: jubin bulat dalam tiga cincin sepusat | jubin melompat bertukar tempat, cincin berputar bertentangan, kembali tersusun | cakera putih | isometrik | 3D bersih | putih, biru, jingga | kanan
 - Y486-PhotonFilters: foton melalui penapis polarisasi | denyut cahaya, penapis berpusing | bangku optik | sisi tiga suku | render gradient 3D | hitam, hijau, merah | atas
 - Y487-QuantumChandelier: peti sejuk kuantum emas | kabel bergetar cahaya, wap sejuk | makmal | bawah | makro | emas, biru sejuk | kiri
 - Y488-ChipMetropolis: cip sebagai bandar malam | cahaya lalu lintas ikut litar | papan litar | isometrik | isometrik | biru malam, ambar | atas
