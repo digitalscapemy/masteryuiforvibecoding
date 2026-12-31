@@ -10,8 +10,8 @@
 - D409-CrutchShadow: sepasang tongkat ketiak bersandar | bayang tingkap menyapu dinding | rumah pemulihan | depan | still life cahaya bayang | terakota + kayu | kiri
 - D410-StepTrainer: tangga latihan fisio + bar pemegang | bebola melompat naik turun tangga | gim rehabilitasi | tiga suku | low-poly | biru + kuning | kanan
 - D411-SpiralRamp: ramp aksesibiliti berpilin | troli kecil turun pilin, bayang berputar | atrium | top-down | geometri minimal | putih + koral | kanan
-- D412-CorridorGlide: koridor hospital | kamera maju, lampu siling dan pintu lalu | dalam bangunan | perspektif terowong | canvas unjuran 3D | teal gelap + putih | tengah
-- D413-LiftDoors: lif hospital dengan katil di dalam | pintu buka tutup, penunjuk anak panah | lobi | depan | grafik rata tebal | kuning + kelabu + navy | sisi kiri kanan
+- D412-SkybridgeGlass: jambatan kaca antara dua blok hospital | kamera maju, rusuk kaca dan bandar lalu | tingkat tinggi | perspektif terowong | canvas unjuran 3D | teal gelap + jingga senja | tengah
+- D413-LobbyVending: mesin minuman panas di lobi hospital | cawan jatuh, air mengalir, lampu bergilir | lobi | depan | grafik rata tebal | kuning + kelabu + navy | kanan
 - D414-WaitingAquarium: akuarium di ruang menunggu, kerusi berderet | ikan berenang, buih, rumpai | ruang menunggu | depan | vektor rata gradient | biru laut + koral | atas
 - D415-ReceptionOrchid: loceng kaunter dan orkid | loceng ditekan berbunyi gelombang, orkid mengangguk | kaunter resepsi | makro rendah | 3D-look studio | marmar + tembaga + ungu | kiri
 - D416-RainyWindowWard: tingkap hospital malam dari luar dalam hujan | titis air mengalir pada kaca, bokeh | jalan malam | rapat | bokeh canvas | navy + amber | kanan
@@ -27,22 +27,22 @@
 - D426-WalkerRiso: walker beroda dengan bakul bunga | berjalan di laluan, bunga goyang | taman rumah jagaan | sisi | risograph halftone | pink + biru | langit
 - D427-FloorPlan: pelan lantai hospital | garis dilukis dan dipadam, laluan bergerak | kertas pelan | top-down | blueprint | biru cetak + putih | tepi kanan
 - D428-DollhouseHospital: keratan rentas hospital | lif naik turun, kipas, skrin, lampu | bangunan dibelah | depan | keratan rentas | krim + warna bilik | langit atas
-- D429-PrivacyCurtain: langsir pemisah katil | kain beralun, cincin menggelongsor pada rel | petak wad | depan rapat | simulasi kain gradient | hijau mint | kanan
+- D429-HospiceRocker: kerusi goyang dengan selimut di beranda hospis | kerusi berayun, langsir kain dan lavender | beranda petang | sisi | pastel kapur | ungu + jingga lembut | langit kiri
 - D430-MealTray: dulang makanan pesakit | sup berwap, jeli bergoyang, sudu | atas meja katil | top-down | knolling | biru muda + oren | kanan
 - D431-BedsideBouquet: bunga dan epal di meja tepi katil | kelopak bergerak, cahaya sapuan | tepi tingkap | depan | lukisan minyak impresionis | kuning + ungu | kiri
 - D432-LinenLaundry: dobi hospital | dram mesin basuh berputar, buih | bilik dobi | depan corak | grafik rata tebal | putih + hijau + oren | bawah
-- D433-PneumaticTubes: tiub pneumatik hospital | kapsul meluncur dalam rangkaian paip | dinding servis | depan | grafik paip isometrik | biru + merah jambu | sudut kanan atas
+- D433-WayfindingLines: garis warna pada lantai hospital | denyut warna mengalir mengikut selekoh ke pintu | persimpangan koridor | isometrik dari atas | grafik paip isometrik | putih + empat warna | sudut kanan atas
 - D434-GuideDog: anjing pemandu dengan abah-abah | berjalan setempat, garisan lintasan lalu | bandar | sisi | ukiran kayu linocut | hijau tua + emas | kiri
 - D435-TactilePath: jubin taktil kuning | cahaya rendah menyapu bonjol, daun meluncur | kaki lima | makro condong | tekstur timbul | kuning + kelabu | tepi
 - D436-HorseBandage: kuda dengan balutan kaki | angguk, ekor, jerami, habuk cahaya | kandang hospital veterinar | sisi | lakaran arang | sepia | kiri
 - D437-TeddyCast: beruang teddy berkaki simen | lambai, hati jahitan berdenyut | katil kanak-kanak | depan | bulu felt jahitan | coklat + biru + merah | kanan
 - D438-BabyScale: penimbang bayi antik dengan selimut dan but rajut | jarum dail berayun, pan turun naik | klinik ibu dan anak | depan | ilustrasi vintaj | krim + hijau pudar | kanan
 - D439-GiraffeHeight: carta tinggi zirafah | leher memanjang memendek, penanda gelongsor | bilik pediatrik | depan | kartun kanak-kanak rata | biru langit + kuning | kiri
-- D440-AlpineClinic: klinik gunung bersalji | kereta kabel naik turun, salji turun | puncak alp | lebar | low-poly | putih biru + merah kayu | langit
+- D440-AlpineClinic: klinik gunung bersalji | salji turun, asap cerobong, kincir tenaga angin | puncak alp | lebar | low-poly | putih biru + merah kayu | langit
 - D441-PixelHospital: bandar kecil hospital | tingkap berkelip, awan, air pancut, kereta lalu | jalan pekan | sisi | pixel art | 16 warna terang | langit
 - D442-ChapelGlass: tingkap surau senyap hospital, motif merpati dan hati | cahaya warna bergerak ke lantai | bilik renungan | depan | stained glass | permata | bawah kiri
-- D443-HealingTreeMosaic: pokok tangan daun di lobi klinik | jubin daun terbalik beralun warna | dinding lobi | depan | mozek | hijau + emas + biru | kanan
-- D444-NightClinicNeon: papan palang hijau klinik 24 jam, kucing di kaki lima | tiub berkelip, pantulan lopak | lorong malam | sudut rendah | neon | hijau + ungu | kiri
+- D443-LotusMosaic: teratai mozek di lobi klinik | jubin air beralun warna, kelopak menyala bergilir | dinding lobi | depan | mozek | merah jambu + emas + teal | kanan
+- D444-VetNeon: papan neon tapak kaki dan ikan klinik haiwan 24 jam, kucing di kaki lima | tiub menyala bergilir, pantulan lopak | lorong malam | sudut rendah | neon | jingga + teal | kiri
 - D445-RabbitCarrier: arnab dalam bakul pembawa haiwan | hidung gerak, telinga, pintu berayun | ruang menunggu vet | depan | vektor garis tebal comic | merah jambu + navy | kanan
 - D446-StairLift: kerusi lif tangga di rumah | naik turun rel tangga, jam bandul | rumah dua tingkat | sisi | isometrik | hangat bata + hijau | kiri atas
 - D447-ScooterPark: skuter mobiliti di bawah pokok | daun gugur, skuter bergerak setempat | laluan taman luruh | sisi | papercut | oren + merah + teal | kiri
