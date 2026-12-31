@@ -13,7 +13,6 @@ M162-IronScroll
 M163-PunchedTin
 M164-MosaicGlobe
 M165-BookSewing
-M166-LeatherGilding
 M167-EbruMarbling
 M168-PaperMould
 M169-LapisMuller
@@ -39,7 +38,6 @@ M188-LanternBlueprint
 M189-OudWorkshop
 M190-AjrakhBlocks
 M191-CandleDipping
-M192-WauAssembly
 M193-AccordionLantern
 M194-PaperQuilling
 M195-CarpetUnroll
@@ -48,3 +46,5 @@ M197-LatticeJoinery
 M199-SewingMachine
 M200-TailorScissors
 M198-BobbinLace
+M192-WauAssembly
+M166-LeatherGilding

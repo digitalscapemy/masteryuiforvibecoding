@@ -21,31 +21,30 @@ const Tool: React.FC<{c: string; o?: number}> = ({c, o = 1}) => (
 export const M166LeatherGilding: React.FC = () => {
   const t = useT(), ry = -24 + wave(t, 1) * 5, rx = 34 + wave(t, 1, 0.25) * 2.5, head = t, [x, y] = at(head), wheel = t * L / (TAU * 30), g = 0.55 + 0.45 * wave(t, 1, 0.1);
   const trail = Array.from({length: 110}, (_, i) => { const p = head - i / 110; const [u, v, r] = at(p); return {u, v, r, k: i / 110}; });
-  const zr = (ry * Math.PI) / 180, xr = (rx * Math.PI) / 180, dx = x - BW / 2, dy = y - BH / 2, x1 = dx * Math.cos(zr) - dy * Math.sin(zr), y1 = dx * Math.sin(zr) + dy * Math.cos(zr), ps = 2100 / (2100 - y1 * Math.sin(xr));
-  const sx = BW / 2 + x1 * ps, sy = BH * 0.4 + (BH * 0.1 + y1 * Math.cos(xr)) * ps;
-  const layer = (z: number): React.CSSProperties => ({position: 'absolute', left: 0, top: 0, width: BW, height: BH, transform: `translateZ(${z}px)`});
+  /** Unjuran affine satah buku pada ketinggian z (bukan CSS 3D: lapisan GPU boleh hilang semasa render video). */
+  const zr = (ry * Math.PI) / 180, xr = (rx * Math.PI) / 180, cz = Math.cos(zr), sz = Math.sin(zr), cy = Math.cos(xr), OX = 730, OY = 520;
+  const pr = (x0: number, y0: number, z: number) => { const dx = x0 - BW / 2, dy = y0 - BH / 2; return [OX + dx * cz - dy * sz, OY + (dx * sz + dy * cz) * cy - z * Math.sin(xr)]; };
+  const mat = (z: number) => { const o = pr(0, 0, z); return `matrix(${cz} ${sz * cy} ${-sz} ${cz * cy} ${o[0]} ${o[1]})`; };
+  const [sx, sy] = pr(x, y, 3);
   return (
     <AbsoluteFill style={{background: 'radial-gradient(1500px 1000px at 35% 40%, #a8794c 0%, #6b4226 48%, #2e1a10 100%)', overflow: 'hidden'}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>{Array.from({length: 9}, (_, i) => <g key={i}><path d={`M-20 ${i * 136 + 20}L1940 ${i * 136 - 60}`} stroke="#1d0f07" strokeOpacity={0.45} strokeWidth={5} /><path d={`M${-20} ${i * 136 + 80}C500 ${i * 136 + 20} 900 ${i * 136 + 110} 1940 ${i * 136}`} stroke="#d9a56c" strokeOpacity={0.12} strokeWidth={6} fill="none" /></g>)}</svg>
-      <div style={{position: 'absolute', left: 420, top: 120, width: BW, height: BH, perspective: 2100, perspectiveOrigin: '50% 40%'}}>
-        <div style={{position: 'absolute', width: BW, height: BH, transformStyle: 'preserve-3d', transform: `rotateX(${rx}deg) rotateZ(${ry}deg)`}}>
-          <div style={{...layer(-46), background: 'rgba(12,5,2,.6)', boxShadow: '0 0 60px 50px rgba(12,5,2,.6)', transform: 'translate3d(34px,44px,-46px)'}} />
-          {/* blok kertas */}
-          {Array.from({length: 10}, (_, i) => <div key={i} style={{...layer(-42 + i * 4), left: 8, top: 8, width: BW - 14, height: BH - 16, background: i % 2 ? '#f6ead0' : '#d9c59c'}} />)}
-          <div style={{...layer(-44), background: '#0c3a2c', borderRadius: 6}} />
-          <div style={{...layer(0), borderRadius: 6, background: 'linear-gradient(130deg,#1f7a58 0%,#12553d 45%,#0a3627 100%)', boxShadow: 'inset 0 0 0 3px rgba(255,255,255,.12)'}}>
-            <svg width={BW} height={BH} style={{overflow: 'visible'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        <defs><linearGradient id="cv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#1f7a58" /><stop offset="0.45" stopColor="#12553d" /><stop offset="1" stopColor="#0a3627" /></linearGradient></defs>
+        {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <rect key={i} transform={`translate(${34} ${46}) ${mat(-46)}`} x={-i * 7} y={-i * 7} width={BW + i * 14} height={BH + i * 14} rx={i * 8} fill="#0c0502" opacity={0.11} />)}
+        <rect transform={mat(-46)} width={BW} height={BH} rx={6} fill="#0c3a2c" />
+        {Array.from({length: 22}, (_, i) => <rect key={i} transform={mat(-44 + i * 2)} x={8} y={8} width={BW - 14} height={BH - 16} fill={i % 3 ? '#f6ead0' : '#cdb88c'} />)}
+        {[-5, -3, -1].map((z) => <rect key={z} transform={mat(z)} width={BW} height={BH} rx={6} fill="#062a1e" />)}
+        <g transform={mat(0)}><rect width={BW} height={BH} rx={6} fill="url(#cv)" /><rect x={2} y={2} width={BW - 4} height={BH - 4} rx={5} fill="none" stroke="#fff" strokeOpacity={0.16} strokeWidth={3} />
               <defs><linearGradient id="gd" gradientUnits="userSpaceOnUse" x1={BW * t * 2 - BW} y1="0" x2={BW * t * 2} y2={BH * 0.6}><stop offset="0" stopColor="#b98526" /><stop offset="0.5" stopColor="#ffeaa6" /><stop offset="1" stopColor="#b98526" /></linearGradient></defs>
               {PORE.map((p, i) => <circle key={i} cx={p.x} cy={p.y} r={p.s} fill={i % 2 ? '#04231a' : '#5fc09a'} opacity={p.o} />)}
               <g transform="translate(-1.5 -2)"><Tool c="#04231a" o={0.8} /></g><Tool c="#e2b04a" /><Tool c="#fff3c2" o={0.42 * g} />
               <rect x={M} y={M} width={w} height={h} fill="none" stroke="#04231a" strokeWidth={24} opacity={0.65} /><rect x={M} y={M} width={w} height={h} fill="none" stroke="#a97a28" strokeWidth={17} opacity={0.75} />
               {trail.map((q, i) => <g key={i} transform={`translate(${q.u} ${q.v}) rotate(${q.r})`}><rect x={-12} y={-9} width={26} height={18} fill={q.k < 0.1 ? '#fff6cf' : '#ffd766'} opacity={(1 - q.k) ** 1.5} /></g>)}
               {Array.from({length: 92}, (_, i) => { const [u, v, r] = at((i + 0.5) / 92); return <path key={i} transform={`translate(${u} ${v}) rotate(${r})`} d="M-9 6C-9 -6 9 -6 9 6M0 5V-1" stroke="#6b4310" strokeWidth={2.6} fill="none" />; })}
-            </svg>
-          </div>
-        </div>
-      </div>
-      <div style={{position: 'absolute', left: 420 + sx - 150, top: 120 + sy - 518, width: 300, height: 520, transformOrigin: '50% 100%', transform: `rotate(${16 + wave(t, 2) * 3}deg)`}}>
+        </g>
+      </svg>
+      <div style={{position: 'absolute', left: sx - 150, top: sy - 518, width: 300, height: 520, transformOrigin: '50% 100%', transform: `rotate(${16 + wave(t, 2) * 3}deg)`}}>
         <div style={{position: 'absolute', left: 90, top: 486, width: 190, height: 54, borderRadius: 30, background: 'radial-gradient(closest-side, rgba(0,0,0,.6), rgba(0,0,0,0))'}} />
               <svg width={300} height={520} style={{overflow: 'visible'}}>
                 <defs><linearGradient id="bs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#8a5c18" /><stop offset="0.35" stopColor="#ffe7a0" /><stop offset="0.7" stopColor="#c48f33" /><stop offset="1" stopColor="#6d450f" /></linearGradient><linearGradient id="wo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#5b2f17" /><stop offset="0.35" stopColor="#c98350" /><stop offset="1" stopColor="#3f1e0e" /></linearGradient></defs>
