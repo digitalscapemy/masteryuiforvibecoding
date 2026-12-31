@@ -30,8 +30,8 @@ export const M100WatermelonFan: React.FC = () => {
         </g>
         {/* aksen kanan atas & bawah kiri */}
         <g transform={`translate(1790 132) rotate(${90 * ez((tt % 0.5) / 0.3) + (tt >= 0.5 ? 90 : 0)})`}><rect x={-72} y={-72} width={144} height={144} fill={BLK} /><path d="M-72 -72H72L-72 72Z" fill={RED} /><circle r={0} /></g>
-        {[0, 1, 2, 3].map((i) => <rect key={i} x={700} y={700 + i * 44} width={150 + 90 * (0.5 + 0.5 * wave(t, 2, i * 0.13))} height={20} fill={i % 2 ? YEL : CRM} />)}
-        <g transform="translate(770 980)">{[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={i * 62 - 40} cy={-Math.abs(wave(t, 2, i * 0.1)) * 34} r={19} fill={i % 2 ? RED : CRM} />)}</g>
+        {[0, 1, 2, 3].map((i) => <rect key={i} x={682} y={690 + i * 44} width={44 + 46 * (0.5 + 0.5 * wave(t, 2, i * 0.13))} height={20} fill={i % 2 ? YEL : CRM} />)}
+        <g transform="translate(712 1010) scale(0.62)">{[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={i * 62 - 40} cy={-Math.abs(wave(t, 2, i * 0.1)) * 34} r={19} fill={i % 2 ? RED : CRM} />)}</g>
         {/* kiri: ruang teks, garis nipis */}
         <rect x={90} y={940} width={420} height={13} fill={BLK} /><rect x={90} y={972} width={420 * (0.55 + 0.35 * wave(t, 1))} height={13} fill={RED} /><circle cx={128} cy={870} r={38} fill={GRN} /><path d="M196 908L236 832L276 908Z" fill={YEL} /><rect x={306} y={834} width={74} height={74} fill={BLU} transform={`rotate(${90 * ez((t % 0.5) / 0.4) } 343 871)`} />
         {GR}<circle r={TAU * 0} />

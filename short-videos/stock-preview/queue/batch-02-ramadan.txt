@@ -40,3 +40,11 @@ M088-LanzhouNoodles
 M091-KahkSugar
 M092-BasbousaGrid
 M094-LokumCubes
+M087-NaanTandoor
+M093-LabnehDrip
+M095-SaffronBloom
+M096-AyranFountain
+M097-BayramCandy
+M098-CrescentIcing
+M099-DateShake
+M100-WatermelonFan
