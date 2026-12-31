@@ -41,3 +41,10 @@ D140-CrimsonDelta
 D141-CardiacCycleDial
 D142-HeartBalloon
 D143-HeartMetronome
+D144-SickleRiso
+D145-GlassHeartFill
+D146-GivingTree
+D147-ChalkHeart
+D148-CardiacField
+D149-NanoCleaners
+D150-HeartPlanet

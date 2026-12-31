@@ -14,7 +14,7 @@ const Clay: React.FC<{s: number; id: number}> = ({s, id}) => {
   return <g><path d={d} fill={`url(#p${id % 3})`} /><path d={`M${-s * 0.4} ${-s * 0.1}q${s * 0.3} ${-s * 0.3} ${s * 0.7} 0M${-s * 0.3} ${s * 0.16}q${s * 0.3} ${-s * 0.26} ${s * 0.6} 0`} stroke="#c57a1f" strokeWidth={3} opacity={0.4} fill="none" strokeLinecap="round" /><ellipse cx={-s * 0.32} cy={-s * 0.4} rx={s * 0.24} ry={s * 0.12} fill="#fffbe4" opacity={0.8} transform="rotate(-20)" /></g>;
 };
 export const D113PlateletPatch: React.FC = () => {
-  const t = useT(), out = ss(0.88, 0.985, t), fib = ss(0.5, 0.72, t);
+  const t = (useT() + 0.62) % 1, out = ss(0.88, 0.985, t), fib = ss(0.5, 0.72, t);
   const wall = (y: number, k: number) => `M-40 ${y}H${860 + k * 12}C${905 + k * 8} ${y} ${915 - k * 6} ${y + 50} ${900 - k * 6} ${y + 110}L${880 - k * 6} 1200H-40ZM${W + 40} ${y + 4}H${1165 - k * 12}C${1118 - k * 8} ${y + 4} ${1108 + k * 6} ${y + 50} ${1122 + k * 6} ${y + 110}L${1140 + k * 6} 1200H${W + 40}Z`;
   const F = [[800, 752, 1230, 770], [840, 800, 1190, 700], [830, 700, 1200, 830], [900, 860, 1130, 690], [880, 680, 1150, 860], [790, 770, 1080, 676], [950, 690, 1240, 764]];
   return (

@@ -8,7 +8,7 @@ const HEART = ['.11...11.', '1221.1221', '123222221', '122222221', '.1222221.', 
 const DROP = ['...1...', '..121..', '..121..', '.12221.', '1232221', '1322221', '1222221', '.12221.', '..111..'];
 const CLOUD = ['....1111....', '..11111111..', '.1111111111.', '111111111111'];
 export const D118PixelLives: React.FC = () => {
-  const t = useT(), ref = useRef<HTMLCanvasElement>(null);
+  const t = (useT() + 0.75) % 1, ref = useRef<HTMLCanvasElement>(null);
   useLayoutEffect(() => {
     const g = ref.current!.getContext('2d', {willReadFrequently: true})!; g.setTransform(2 * PX, 0, 0, 2 * PX, 0, 0);
     const f = Math.floor(t * 120 + 1e-6), T = f / 120; // 12 fps gaya permainan

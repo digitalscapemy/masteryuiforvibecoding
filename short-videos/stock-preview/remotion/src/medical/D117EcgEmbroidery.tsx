@@ -11,7 +11,7 @@ const ST: number[][] = []; // jahitan sama panjang di sepanjang garis
 const R = mulberry32(117);
 const WE = Array.from({length: 90}, () => R());
 export const D117EcgEmbroidery: React.FC = () => {
-  const t = useT(), n = ST.length - 1;
+  const t = (useT() + 0.72) % 1, n = ST.length - 1;
   // 0..0.8 menjahit, 0.86..1 benang dicabut (panjang mengecil dari kiri)
   const head = Math.min(1, t / 0.8) * n, tail = t < 0.86 ? 0 : ((t - 0.86) / 0.14) ** 1.6 * n * 1.001, hi = Math.min(n - 1, Math.floor(head)), f = head - hi, ndl = t < 0.8 ? 1 : t < 0.87 ? 1 - (t - 0.8) / 0.07 : t > 0.95 ? (t - 0.95) / 0.05 : 0;
   const back = t > 0.87, a = back ? ST[0] : ST[hi], b = back ? ST[1] : ST[hi + 1], ff = back ? 0 : f, nx = a[0] + (b[0] - a[0]) * ff, ny = a[1] + (b[1] - a[1]) * ff, lift = Math.abs(Math.sin(Math.PI * ff)) * 34;
