@@ -12,7 +12,7 @@ M261-MilkyWaySalt
 M262-ObservatoryDome
 M263-MeridianArc
 M264-EyepieceHilal
-M265-DotGlobeTerminator
+M265-SlotCanyonSky
 M266-OrreryTable
 M267-PaperGears
 M268-LongcaseClock

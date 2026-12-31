@@ -16,7 +16,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - M262-ObservatoryDome: balai cerap | kubah berputar, celah membuka | puncak bukit | isometrik | low-poly | biru malam, pic | kanan
 - M263-MeridianArc: sekstan gergasi Samarkand | tompok cahaya bergerak pada arka batu | parit bawah tanah | keratan rentas | keratan rentas | okre, turquoise | kanan atas
 - M264-EyepieceHilal: hilal dalam kanta | hilal hanyut, reticle berpusing | dalam teleskop | POV | POV optik | hitam, jingga senja | tepi kiri
-- M265-DotGlobeTerminator: glob titik siang malam | bumi berputar, lampu kota menyala | ruang data | orbit | hologram titik | cyan, jingga | kiri
+- M265-SlotCanyonSky: ngarai sempit | jalur langit siang ke malam, sabit melintas, pasir mencurah | dasar ngarai | mendongak | lapisan kontur | jingga batu pasir, biru, ungu malam | kiri
 - M266-OrreryTable: orrery loyang | lengan planet beredar bertingkat | meja baldu | 3/4 atas | render 3D loyang | burgundi, loyang | atas kiri
 - M267-PaperGears: gear kalendar | gear berkait berpusing | dinding kertas | depan | papercut | koral, krim, teal | tengah kiri
 - M268-LongcaseClock: jam berdiri masjid | bandul berayun, pemberat | sudut bilik berpermaidani | depan | interior rata | zaitun, terakota | kanan
