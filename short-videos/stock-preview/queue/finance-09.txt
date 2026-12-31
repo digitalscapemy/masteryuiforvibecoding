@@ -32,3 +32,13 @@ W431-SquirrelReserve
 W432-BatteryBuffer
 W433-BeaverDam
 W434-PangolinCurl
+W435-MendedChart
+W436-TrampolineRebound
+W437-PolicyMultitool
+W438-BurntFieldShoots
+W439-HermitCrabMove
+W440-PortfolioDonut
+W441-GlassDomeHail
+W442-TugboatRescue
+W443-SurgeBarrier
+W444-JumpStartGear
