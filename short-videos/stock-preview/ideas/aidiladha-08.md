@@ -7,19 +7,19 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - K354-DuneFootprints: jejak kaki di rabung pasir | jejak muncul dan dipadam angin | gurun | dari atas serong | minimal gradien | pasir, biru senja | atas
 - K355-SkyStairs: tangga batu terapung ke pintu cahaya | anak tangga naik turun bergelombang, awan | langit | sisi | surealis | merah jambu, ungu | kiri
 - K356-MountainGapLight: celah gunung melepaskan cahaya | sinar menyapu, lapisan kabus | banjaran | depan | papercut berlapis | biru, kuning | atas
-- K357-RopeReweave: tali berbulu dianyam semula | lembar berpilin bersatu | latar kosong | makro | lukisan makro | jut, hitam | atas bawah
+- K357-CaveToLight: keluar dari gua ke cahaya | dinding gua melintas berterusan | terowong batu | POV | terowong lapisan | biru gelap, emas | tengah
 - K358-AcaciaShadow: pokok akasia sendirian | bayang berputar sehari | gurun | top-down | udara minimal | terakota, hijau | kanan
 - K359-KnotLoosen: simpulan tali merungkai | simpul ketat jadi longgar | latar | depan | vektor tebal 3D | biru, putih | bawah
-- K360-HeartVessel: bekas kaca bentuk hati diisi titis cahaya | titisan jatuh, paras berombak | gelap | depan | kaca lutsinar | biru gelap, emas | kiri
+- K360-StainedDawn: gunung dan jalan pada kaca warna | cahaya fajar merambat dari panel ke panel | tingkap | depan | kaca warna | merah jambu, biru, kuning | atas
 - K361-FlamePass: satu lilin menyalakan barisan lilin | api berpindah berturutan | gelap | sisi | cahaya malam | hitam, ambar | atas
 - K362-RamConstellation: buruj biri-biri jantan | garisan bintang bersambung, langit berputar | atas gunung | rendah | peta bintang | nila, putih | kiri
-- K363-HornGalaxy: tanduk pilin menjadi galaksi | berputar, debu bintang ikut pilin | angkasa | depan | zarah canvas | ungu, emas | kanan
+- K363-DecoSunGate: gerbang matahari terbuka | dua daun pintu geometri membuka, sinar berputar | tiada tempat | depan | art deco | hitam, emas, hijau | sisi
 - K364-ReedsBow: padang rumput tunduk serentak | gelombang tunduk melintas | bukit | sisi | garis ritma | hijau, krim | atas
 - K365-CageOpen: sangkar terbuka melepaskan burung | pintu dibuka, burung keluar berputar | balkoni | sisi | art nouveau | hijau zaitun, emas | kanan
 - K366-SandbagRelease: belon udara melepaskan guni pasir dan naik | guni jatuh, belon naik turun | atas gurun | sisi | poster perjalanan | kuning, merah | kanan
 - K367-ChainToVine: rantai besi bertukar jadi pokok menjalar | daun tumbuh sepanjang mata rantai | dinding | dekat | botani teknikal | kelabu, hijau | bawah
 - K368-CairnPath: susunan batu imbang di laluan gunung | batu teratas diletak, awan lalu | denai gunung | sisi | gouache | hijau lumut, biru | kanan
-- K369-DesertLighthouse: rumah api dalam lautan pasir | sinar berputar, pasir beralun | gurun malam | sisi | flat surealis | nila, krem | kiri
+- K369-BottleDesertTree: pokok hidup dalam botol kaca di gurun | pokok bernafas, titisan air dalam botol, pasir berlalu | gurun | sisi | surealis kaca | pasir, hijau | kiri
 - K370-ForkedRoad: jalan bercabang, satu bercahaya | cahaya bergerak di jalan terpilih | dataran | isometrik | isometrik | hijau, hitam, emas | atas
 - K371-LadderStar: tangga kayu bersandar pada bintang | bintang berayun, anak tangga menyala | bukit malam | depan | buku kanak-kanak | biru, kuning | kanan
 - K372-DoorInDesert: pintu berdiri di gurun membuka taman hijau | daun pintu membuka, dedaun keluar | gurun | depan | realisme magis | pasir, hijau | kiri
@@ -48,6 +48,6 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - K395-StickBundle: berkas kayu diikat tali | kayu berkumpul, tali mengetat | latar kertas | depan | ukiran kayu | hitam, merah, krim | kanan
 - K396-AnchorDeep: sauh teguh dalam arus | rumpai dan ikan ikut arus, tali tegang | dasar laut | rendah | kaca warna | biru, hijau, kuning | kiri
 - K397-ShadowRam: timbunan batu yang bayangnya biri-biri jantan | cahaya bergerak, bayang terbentuk | dinding galeri | depan | seni bayang | putih hangat, kelabu | atas
-- K398-MosaicTreeOfLife: pokok kehidupan mozek | jubin emas berkilau dari akar ke daun | dinding | depan | mozek | turquoise, emas | sisi
+- K398-MosaicRiver: sungai mozek dari gunung ke laut cahaya | jubin air mengalir | dinding | depan | mozek | biru, emas | atas
 - K399-StitchedRoad: benang jarum menjadi jalan merentas bukit | jarum maju, jahitan muncul | kain | rata | bordir | linen, merah | atas
 - K400-StormTree: pokok teguh dalam ribut | dahan melentur, garis angin, daun terbang | padang | sisi | cetakan lino | hitam, kuning | kiri

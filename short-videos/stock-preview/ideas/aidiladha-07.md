@@ -30,11 +30,11 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - K327-GingerbreadBarn: kandang biskut halia | aising menitis, asap gula, lampu gula | padang gula | depan | hiasan aising | halia, putih | atas
 - K328-CamelPinata: pinata unta berjumbai | berayun, jumbai beralun, konfeti | halaman | sisi | krep berjumbai (bergantung) | pelangi panas | kiri
 - K329-FlipbookSheep: buku selak dengan biri-biri melompat pagar | halaman berselak laju | meja lukis | tiga suku | lakaran pensel | krim, grafit, merah | kiri
-- K330-ZoetropeSheep: zoetrop dengan jalur biri-biri berlari | dram berputar, celah lalu | meja antik | sisi | optik vintaj | loyang, hitam | kanan
+- K330-BlueprintRockingCamel: pelan teknik mainan unta goyang | unta bergoyang, garisan ukur terlukis | kertas pelan | sisi | blueprint | biru, putih | kanan
 - K331-StackingAnimals: haiwan kayu bertindan imbang | menara bergoyang, kepala mengangguk | bilik mainan | depan | kayu Scandinavia | kayu muda, pastel | kanan
 - K332-BrickCow: lembu dari bata mainan | bata jatuh menyusun dan terurai | alas bata | isometrik | bata voxel | hitam putih, hijau | kiri
 - K333-TangramCamel: tujuh keping tangram | bertukar unta, biri-biri, rumah | kertas | rata | geometri morph | warna primer | kanan
-- K334-OrigamiFlock: kawanan biri-biri origami | kaki dan kepala melipat, berbaris lalu | bukit kertas | sisi | origami facet | putih, lavender | atas
+- K334-HoneycombSheep: hiasan kertas sarang lebah biri-biri | kipas kertas mengembang jadi bulat dan melipat | meja majlis | depan | kertas honeycomb | putih, biru telur itik | kiri
 - K335-PaperChainSheep: rantai kertas potong biri-biri | akordion membuka dan menutup | dinding | depan | potongan kertas bayang | kuning, putih | bawah
 - K336-SlidingPuzzleCow: teka-teki jubin gelongsor bergambar lembu | jubin bergerak menyelesai | meja | top-down | jubin plastik | biru, putih, merah | kiri
 - K337-CrayonColouring: buku mewarna biri-biri di bukit | krayon mewarna kawasan demi kawasan | meja | top-down | krayon | warna krayon | kanan
