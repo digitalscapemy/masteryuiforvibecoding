@@ -16,10 +16,10 @@ const Pit: React.FC<{r: number; s?: number}> = ({r, s = 1}) => (
   <g transform={`scale(${s})`}><circle r={112} fill="url(#pt)" /><g transform={`rotate(${r})`} opacity={0.5}><path d="M-70 -66C-20 -40 34 -46 84 -22M-96 -10C-44 16 30 6 98 34M-72 54C-24 70 24 66 66 74M-20 -104C-6 -60 10 -30 4 6" stroke="#5a2a12" strokeWidth={4.5} fill="none" strokeLinecap="round" /></g><ellipse cx={-42} cy={-50} rx={29} ry={17} transform="rotate(-42 -42 -50)" fill="#ffe7c8" opacity={0.75} /><path d="M34 92A98 98 0 0 0 96 16" stroke="#f0b27c" strokeWidth={8} strokeLinecap="round" fill="none" opacity={0.6} /></g>
 );
 /** lompatan: dua kali setiap loop. h 0..1, sq picit semasa mendarat */
-const hop = (t: number) => { const u = (t * 2) % 1, a = 0.16, b = 0.84; if (u > a && u < b) { const v = (u - a) / (b - a); return {h: 4 * v * (1 - v), v, sq: -0.35 * (1 - 4 * v * (1 - v))}; } const w = u <= a ? u + 1 - b : u - b, L = a + 1 - b, z = w / L; return {h: 0, v: 0, sq: Math.sin(Math.PI * z) * (z < 0.5 ? 1 : 0.75) * 1 - 0.35 * Math.abs(2 * z - 1) ** 6}; };
+const hop = (t: number) => { const u = (t * 2) % 1, a = 0.16, b = 0.84; if (u > a && u < b) { const v = (u - a) / (b - a); return {h: 4 * v * (1 - v), v, sq: -0.35 * (1 - 4 * v * (1 - v))}; } const w = u <= a ? u + 1 - b : u - b, L = a + 1 - b, z = w / L; return {h: 0, v: 0, sq: Math.sin(Math.PI * z) - 0.35 * Math.abs(2 * z - 1) ** 6}; };
 
 export const F120AvocadoPit: React.FC = () => {
-  const t = useT(), p = hop(t), sq = Math.max(0, p.sq), n = Math.floor(t * 2) % 2, r = mulberry32(2), dir = n ? -1 : 1, bx = Math.sin(Math.PI * p.v) * 46 * dir;
+  const t = useT() + 0.2, p = hop(t), sq = Math.max(0, p.sq), n = Math.floor(t * 2) % 2, r = mulberry32(2), dir = n ? -1 : 1, bx = Math.sin(Math.PI * p.v) * 46 * dir;
   return (
     <AbsoluteFill style={{background: '#f6d8c4'}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>

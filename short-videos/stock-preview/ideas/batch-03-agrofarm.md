@@ -22,7 +22,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F118-CranberryBog: kranberi terapung | beri berpusar dalam gelang boom | paya dibanjiri | udara tegak | zarah canvas | merah, biru tua | kanan
 - F119-KiwiGlass: keratan kiwi | cahaya beredar melalui panel | tingkap | depan | stained glass | hijau, emas | kiri
 - F120-AvocadoPit: avokado belah | biji melantun keluar dan masuk | latar pastel | depan | minimal 3D lembut | hijau pistachio, coklat | kanan
-- F121-PassionfruitPulp: markisa | isi berkilat berputar dan menitis | dulang gelap | makro atas | cecair berkilat | ungu, kuning emas | kanan
+- F121-PassionfruitPour: markisa belah condong | isi emas berbiji mengalir turun ke kolam berkilat | meja gelap | sisi dekat | cecair berkilat | ungu, kuning emas | kanan
 - F122-CiderPress: alat perah skru epal | skru turun, jus mengalir ke baldi | bangsal lama | sisi | ukiran garis | hitam atas krim, merah | kanan
 - F123-JamKettle: periuk jem beri | menggelegak, senduk kayu mengacau, wap | dapur desa | depan | storybook hangat | merah tua, tembaga | kanan atas
 - F124-PickleJar: balang jeruk mangga | kepingan dan cili melayang dalam air garam, buih naik | tingkap berlampu | depan dekat | kaca lampu belakang | hijau kuning, amber | kiri
