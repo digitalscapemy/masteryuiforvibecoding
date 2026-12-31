@@ -3,3 +3,8 @@ M202-StrapworkBreath
 M203-ZelligeAssemble
 M204-PenroseGlow
 M205-StarTunnel
+M206-TruchetWeave
+M207-StellatedCrystal
+M208-IsoPillarsStar
+M209-KaleidoGems
+M210-WhiteReliefSun
