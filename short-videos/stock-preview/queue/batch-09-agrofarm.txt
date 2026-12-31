@@ -13,3 +13,8 @@ F412-BacteriaSwim
 F413-PollenSpheres
 F414-TreeRings
 F415-MantisLinocut
+F416-CompostThermal
+F417-LeafCyanotype
+F418-PixelFireflies
+F419-CrackedEarth
+F420-BarnOwlHunt
