@@ -36,7 +36,7 @@
 - K184-ChinarMosque: masjid kayu bermenara tirus dan pokok chinar | daun merah gugur berpusar, tasik beriak | Kashmir | seberang taman | lukisan miniatur | merah, emas, teal | kiri
 - K185-VolcanoMosque: masjid kampung di kaki gunung berapi | asap naik, awan beredar, kabus sawah | Jawa | jauh | poster grain | oren, ungu, hijau | atas
 - K186-ShoeboxDiorama: diorama masjid dalam kotak kasut | lapisan meluncur, matahari kertas naik turun | meja kraf | depan | diorama kadbod | kraf, biru, merah | kiri kanan
-- K187-TangramMosque: tujuh kepingan tangram | bergerak dari petak menjadi masjid | meja putih | tegak dari atas | tangram | warna primer lembut | kanan
+- K187-KirigamiMosque: kertas berhiris yang diregang | hirisan terbuka menjadi kubah dan gerbang timbul | meja putih | serong atas | kirigami 3D | putih, koral | kanan
 - K188-PinArt: papan jarum timbul | jarum naik membentuk kubah dan menara | mainan meja | serong | pinscreen canvas | perak, hitam, biru | kiri
 - K189-SandTable: bola besi melukis kubah di pasir | bola bergerak, alur terbentuk dan disapu | meja pasir bulat | tegak dari atas | pasir zen | pasir, tembaga | kiri
 - K190-SandCastle: masjid istana pasir | ombak datang dekat dan undur, bendera kecil berkibar | pantai | paras pasir | 3D ilustrasi musim panas | pasir, toska | langit

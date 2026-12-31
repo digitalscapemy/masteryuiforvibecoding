@@ -33,7 +33,7 @@
 - K131-PackingCase: beg terbuka dan barang haji | barang meluncur masuk ke susunan rapi | lantai kayu | top-down knolling | papercraft | koral, krim, toska | kiri kanan
 - K132-MistFan: kipas tangan penyembur air dan botol | bilah berputar, kabus halus keluar | latar studio | dekat sisi | produk 3D licin | biru ais, kuning | kanan
 - K133-TopoValley: garis kontur lembah berpusat pada kubus kecil | kontur merebak keluar seperti gelombang | peta Makkah | tegak dari atas | peta topografi | hijau gelap, krim, emas | kiri
-- K134-ArafahRadio: radio transistor lama | tombol berpusing, jarum bergerak, gelombang bunyi keluar | meja khemah | depan | pop art halftone | kuning, merah, teal | kanan
+- K134-RawasheenHouse: rumah lama Makkah bertingkap kayu rawasheen | daun tingkap terbuka bergilir, langsir berkibar | lorong Hijaz | depan paras jalan | lakaran pen dan basuhan warna | teal, kayu, krim | kanan
 - K135-RugRings: sejadah tersusun membulat ke pusat | cincin sejadah menyala dan berputar satu simetri | abstrak saf keliling | tegak dari atas | mozek tesera | merah, hijau, emas | tengah gelap
 - K136-NurStairs: gunung batu dengan tangga berliku | titik lampu mendaki zigzag ke gua | Jabal Nur | jauh malam | cukil kayu | hitam, biru, oren | kiri langit
 - K137-ThawrNest: sarang merpati di mulut gua | merpati mengangguk, sawang berkilau embun | gua Thawr | dari dalam gua | siluet berlatar cahaya | jingga, coklat gelap | tengah cahaya
@@ -49,4 +49,4 @@
 - K147-SevenOrbits: tujuh bola kaca pada tujuh gelang | setiap bola melengkapkan pusingan | arca studio | depan | arca kinetik | putih, tembaga, biru | sudut
 - K148-NubianMural: rumah berdinding mural perjalanan haji | kapal, unta dan kapal terbang mural bergerak | kampung tepi Nil | depan | mural rakyat | biru, kuning, putih | langit
 - K149-HotelWindow: bilik hotel menghadap menara | langsir beralun, teko berwap, lampu menara berkelip | Makkah malam | dalaman | noir vektor berlapis | ambar, biru gelap | kiri dinding
-- K150-MinaTunnel: terowong batu dengan jalur lampu | lampu dan kipas jet meluncur ke arah kamera | terowong Mina | perspektif satu titik | neon | jingga, turkuois, hitam | tengah
+- K150-GreenBeacon: lampu hijau penanda permulaan tawaf | pancaran hijau berdenyut dan melintasi lantai marmar basah | dataran malam | rendah | neon | hijau, hitam, emas | kiri
