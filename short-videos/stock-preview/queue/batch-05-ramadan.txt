@@ -36,3 +36,9 @@ M235-WatercolorHexes
 M236-LowPolyRipple
 M237-PlotterRoll
 M238-LaserStar
+M239-SoapFrame
+M240-NeedleField
+M241-MarbleTrack
+M242-DrosteMosaic
+M243-Kaleidocycle
+M244-LatticeFlight

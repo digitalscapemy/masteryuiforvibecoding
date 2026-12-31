@@ -10,7 +10,7 @@ const N = 30;
 const pr = (p: P3): P2 => { const k = 5.2 / (5.2 - p[2]); return [CX + p[0] * S * k, CY - p[1] * S * k]; };
 const film = (h: number): P3 => { const f = (l: number) => 0.5 - 0.5 * Math.cos((TAU * h * 1.33) / l), q = 1 / (1 + h * 0.12); return [90 + 165 * mixq(f(0.65), q), 90 + 165 * mixq(f(0.55), q), 96 + 159 * mixq(f(0.45), q)]; };
 const mixq = (v: number, q: number) => 0.55 + (v - 0.55) * q;
-const draw = (g: Ctx, t: number) => {
+const draw = (g: Ctx, t: number, L: 0 | 1 | 2) => {
   const a = (t * TAU) / 4 + 0.35, R = (p: P3): P3 => rotX(rotY(p, a), 0.3), W = V.map(R), bob = 9 * wave(t, 1);
   g.save(); g.translate(0, bob);
   const T: {p: P3[]; z: number; c: P3; o: number}[] = [];
@@ -21,8 +21,9 @@ const draw = (g: Ctx, t: number) => {
   }
   const bars = E.map(([i, j]) => ({i, j, z: (W[i][2] + W[j][2]) / 2})).sort((p, q) => p.z - q.z);
   const bar = (b: (typeof bars)[0]) => { const A = pr(W[b.i]), B = pr(W[b.j]), k = 1 + b.z * 0.24, an = Math.atan2(B[1] - A[1], B[0] - A[0]) + Math.PI / 2, nx = Math.cos(an) * 9 * k, ny = Math.sin(an) * 9 * k, sg = ny < 0 || (ny === 0 && nx < 0) ? 1 : -1, l = g.createLinearGradient(A[0] + nx * sg, A[1] + ny * sg, A[0] - nx * sg, A[1] - ny * sg); ['#e79a63', '#ffe6c8', '#d57a43', '#8a3f1c', '#c56a3a'].forEach((c, q) => l.addColorStop(q / 4, c)); g.strokeStyle = l; g.lineCap = 'round'; g.lineWidth = 15 * k; g.beginPath(); g.moveTo(...A); g.lineTo(...B); g.stroke(); };
-  bars.filter((b) => b.z < 0).forEach(bar); T.sort((p, q) => p.z - q.z);
-  for (const f of T) { const P = f.p.map(pr), s = css(f.c, f.o); g.fillStyle = s; g.beginPath(); g.moveTo(...P[0]); g.lineTo(...P[1]); g.lineTo(...P[2]); g.closePath(); g.fill(); }
+  if (L === 0) bars.filter((b) => b.z < 0).forEach(bar);
+  if (L === 1) for (const f of T.sort((p, q) => p.z - q.z)) { const P = f.p.map(pr), s = css(f.c, f.o); g.fillStyle = s; g.beginPath(); g.moveTo(...P[0]); g.lineTo(...P[1]); g.lineTo(...P[2]); g.closePath(); g.fill(); }
+  if (L < 2) { g.restore(); return; }
   // sempadan Plateau: garis terang dari pusat ke bucu
   const O = pr([0, 0, 0]); for (const w of W) { const B = pr(w); g.strokeStyle = 'rgba(255,255,255,0.75)'; g.lineWidth = 3; g.beginPath(); g.moveTo(...O); g.lineTo(...B); g.stroke(); g.strokeStyle = 'rgba(160,120,200,0.25)'; g.lineWidth = 9; g.stroke(); }
   bars.filter((b) => b.z >= 0).forEach(bar);
@@ -31,4 +32,4 @@ const draw = (g: Ctx, t: number) => {
 };
 const BB = (() => { const r = mulberry32(27); return Array.from({length: 15}, () => ({x: 80 + r() * 1760, r: 12 + r() ** 2 * 54, p: r(), h: r(), k: 1})); })();
 const bub = (g: Ctx, t: number) => { for (const b of BB) { const u = (b.p + t * b.k) % 1, x = b.x + 26 * wave(t, 2, b.h), y = 1180 - u * 1320, l = g.createRadialGradient(x, y, b.r * 0.55, x, y, b.r), h = film(0.6 + b.h + 0.2 * wave(t, 1, b.h)), o = b.x > 1150 ? 0.55 : 1; l.addColorStop(0, 'rgba(255,255,255,0.04)'); l.addColorStop(0.8, css(mixc(h, [255, 255, 255], 0.3), 0.28 * o)); l.addColorStop(1, css(h, 0.75 * o)); g.fillStyle = l; g.beginPath(); g.arc(x, y, b.r, 0, TAU); g.fill(); g.fillStyle = `rgba(255,255,255,${0.85 * o})`; g.beginPath(); g.ellipse(x - b.r * 0.42, y - b.r * 0.46, b.r * 0.2, b.r * 0.1, -0.8, 0, TAU); g.fill(); } };
-export const M239SoapFrame: React.FC = () => <AbsoluteFill style={{background: 'linear-gradient(125deg, #fbe3ea 0%, #e6def8 45%, #cfeaf2 100%)'}}><Cv draw={(g, t) => { bub(g, t); draw(g, t); }} /></AbsoluteFill>;
+export const M239SoapFrame: React.FC = () => <AbsoluteFill style={{background: 'linear-gradient(125deg, #fbe3ea 0%, #e6def8 45%, #cfeaf2 100%)'}}><Cv draw={(g, t) => { bub(g, t); draw(g, t, 0); }} /><Cv res={0.4} draw={(g, t) => draw(g, t, 1)} /><Cv draw={(g, t) => draw(g, t, 2)} /></AbsoluteFill>;
