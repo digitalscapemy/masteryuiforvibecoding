@@ -11,7 +11,7 @@ const half = (g: Ctx, x: number, y: number, w: number, h: number, gap: number, f
 const goat = (g: Ctx, c: string) => { P(g, 'M-96 44C-104 -4 -70 -34 -20 -30C20 -34 44 -36 60 -62L58 -84C74 -92 96 -84 118 -62C126 -52 118 -44 104 -46L92 -40C92 -14 88 16 72 30V96H54V44H-52V96H-70V50C-76 60 -86 62 -96 44Z', c); P(g, 'M66 -82C54 -120 22 -130 -4 -116M80 -86C76 -124 48 -146 16 -140', null, c, 11); P(g, 'M108 -46C108 -30 104 -20 98 -12', null, c, 7); P(g, 'M-96 34C-112 26 -116 8 -108 -4', null, c, 9); };
 const parcels = (g: Ctx, t: number, f: (i: number) => void) => { const {mv} = phase(t); for (let q = -2; q < 4; q++) at(g, SX + (q - 0) * GAP - mv * GAP + 0, TY, () => f(q)); };
 const pink = (g: Ctx, t: number) => {
-  const {dn, i} = phase(t); half(g, 0, 0, W, 620, 17, (u, v) => 0.15 + 0.75 * v ** 1.6, 'rgba(255,79,125,0.55)'); g.fillStyle = PK; g.fillRect(0, 960, W, 120);
+  const {dn, i} = phase(t); half(g, 0, 0, W + 34, 620, 17, (u, v) => 0.15 + 0.75 * v ** 1.6, 'rgba(255,79,125,0.55)'); g.fillStyle = PK; g.fillRect(0, 960, W, 120);
   parcels(g, t, (q) => { const d = q === 0 ? dn : 0; at(g, 0, 0, () => { R(g, -190, 24 + 14 * d, 380, 252 - 14 * d, 16, 'rgba(255,79,125,0.34)'); half(g, -186, 150, 372, 120, 13, (u, v) => v * 0.9, PK); }); const on = q < 0 || (q === 0 && phase(t).f > 0.25); if (on) at(g, 0, 158, () => { E(g, 0, 0, 108, 98, null, PK, 10); goat(g, PK); }, -0.05, 0.86); });
   // pemegang cap (merah jambu)
   at(g, SX, 24 + 258 * dn, () => { P(g, 'M-44 -330H44V60H-44Z', PK); E(g, 0, 40, 86, 44, PK); half(g, -40, -320, 80, 360, 12, (u) => 0.9 * u, 'rgba(150,0,60,0.5)'); });

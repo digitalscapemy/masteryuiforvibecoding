@@ -42,4 +42,4 @@ const dr = (g: Ctx, t: number) => {
     at(g, ax + 14, ay + 22, () => P(g, 'M0 0L104 -164', null, 'rgba(60,40,15,0.28)', 9)); at(g, ax, ay, () => { P(g, 'M0 0L96 -158C104 -170 118 -160 112 -148Z', lin(g, 40, -70, 60, -60, '#ffffff', '#93a3ae')); P(g, 'M94 -148L104 -160', null, '#53626d', 4); });
   }, 0, 1.28);
 };
-export const K216ToteEmbroidery: React.FC = () => <Scene st={st} dr={dr} grain={0.1} />;
+export const K216ToteEmbroidery: React.FC = () => <Scene st={st} dr={dr} ph={0.6} grain={0.1} />;

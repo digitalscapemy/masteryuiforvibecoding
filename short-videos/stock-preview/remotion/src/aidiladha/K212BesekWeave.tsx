@@ -41,4 +41,4 @@ const dr = (g: Ctx, t: number) => {
   }, 0.02 * wave(t, 2));
   for (let i = 0; i < 5; i++) { const u = (t + i / 5) % 1, a = Math.sin(u * Math.PI); at(g, 260 + i * 260 + 60 * wave(t, 2, i / 5), 120 + u * 640, () => P(g, 'M0 -26C12 -10 12 10 0 26C-12 10 -12 -10 0 -26Z', `rgba(110,160,90,${0.55 * a})`), u * TAU + i); }
 };
-export const K212BesekWeave: React.FC = () => <Scene st={st} dr={dr} grain={0.16} />;
+export const K212BesekWeave: React.FC = () => <Scene st={st} dr={dr} ph={0.45} grain={0.16} />;

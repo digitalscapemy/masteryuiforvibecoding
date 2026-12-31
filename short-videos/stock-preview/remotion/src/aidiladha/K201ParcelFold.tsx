@@ -48,8 +48,8 @@ export const ibox = (g: Ctx, I: Iso, x: number, y: number, z: number, w: number,
   Pg(g, [I(x + w, y, z), I(x + w, y + d, z), I(x + w, y + d, z + h), I(x + w, y, z + h)], c[2]);
   Pg(g, [I(x, y, z + h), I(x + w, y, z + h), I(x + w, y + d, z + h), I(x, y + d, z + h)], c[0]);
 };
-export const Scene: React.FC<{bg?: string; st?: (g: Ctx) => void; dr: (g: Ctx, t: number) => void; top?: (g: Ctx) => void; grain?: number}> = ({bg = '#000', st, dr, top, grain = 0.07}) => (
-  <AbsoluteFill style={{background: bg}}>{st && <Cs draw={st} />}<Cv draw={dr} />{top && <Cs draw={top} />}{grain > 0 && <Grain o={grain} />}</AbsoluteFill>
+export const Scene: React.FC<{bg?: string; st?: (g: Ctx) => void; dr: (g: Ctx, t: number) => void; top?: (g: Ctx) => void; grain?: number; ph?: number}> = ({bg = '#000', st, dr, top, grain = 0.07, ph = 0}) => (
+  <AbsoluteFill style={{background: bg}}>{st && <Cs draw={st} />}<Cv draw={ph ? (g, t) => dr(g, (t + ph) % 1) : dr} />{top && <Cs draw={top} />}{grain > 0 && <Grain o={grain} />}</AbsoluteFill>
 );
 
 /* ---- Scene: kertas kraf melipat jadi bungkusan bertali ---- */
