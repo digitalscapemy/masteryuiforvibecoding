@@ -6,7 +6,7 @@ D355-SonarFan
 D356-CtGantry
 D357-RobotArms
 D358-GrapeSuture
-D359-RotorSpin
+D359-WaxRibbon
 D360-WellPlate
 D361-DistilCoil
 D362-TubeEqualizer

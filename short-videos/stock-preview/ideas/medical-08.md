@@ -8,7 +8,7 @@
 - D356-CtGantry: gantri CT | tiub sinar-X mengelilingi cincin | pelan | depan | blueprint | biru, putih | kanan
 - D357-RobotArms: robot bedah berbilang lengan | sendi bergerak terselaras | bilik bedah | depan | vektor teknologi gelap | teal gelap, putih | atas
 - D358-GrapeSuture: robot menjahit buah anggur | jarum melengkung menarik benang | dulang keluli | makro | makro realistik | ungu, hijau | kiri
-- D359-RotorSpin: rotor emparan | berputar, tiub berkilat | dalam emparan | top-down | logam konik | kelabu, jingga | kanan
+- D359-WaxRibbon: mikrotom | blok lilin turun melepasi pisau, hirisan tisu jadi reben terapung | tab air makmal | 3/4 oblik | vektor pejal | hijau zaitun, merah jambu, kuning | kanan atas
 - D360-WellPlate: pipet berbilang saluran dan plat telaga | pipet turun lajur demi lajur, warna muncul | meja | isometrik | isometrik | putih, pelangi lembut | atas
 - D361-DistilCoil: set penyulingan kaca | gegelung menitis, didih | makmal | depan | flat grafik | toska, merah | kanan
 - D362-TubeEqualizer: rak tabung uji | paras cecair beralun macam gelombang | rak | depan | cat air | pelangi pudar | atas
