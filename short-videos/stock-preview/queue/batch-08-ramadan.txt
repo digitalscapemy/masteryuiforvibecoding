@@ -33,3 +33,8 @@ M382-CarpetUnroll
 M383-HarbourLighthouse
 M384-DesertTrain
 M385-CableCars
+M386-StoneBridge
+M387-SebilFountain
+M388-DoorKnockers
+M389-MajlisTent
+M390-HerbDrawers
