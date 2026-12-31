@@ -20,3 +20,9 @@ M169-LapisMuller
 M170-GoldLeafFall
 M171-IkatWarp
 M172-SuzaniNeedle
+M173-TatreezCross
+M174-BeadedSlipper
+M175-SarongPlaid
+M176-PandanMat
+M177-CoilBasket
+M178-FoodCover
