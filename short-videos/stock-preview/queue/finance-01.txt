@@ -8,3 +8,15 @@ W007-BullDeflate
 W008-ArrowDrill
 W009-BarTopple
 W010-VinylSkip
+W011-MeteorArrows
+W012-BarEscalator
+W013-KiteCandles
+W014-PieSlices
+W015-NightDesk
+W016-TickerDome
+W017-TreemapFlip
+W018-SlinkySteps
+W019-PlaneNosedive
+W020-WaxCandles
+W021-WireTerrain
+W022-ViseSqueeze
