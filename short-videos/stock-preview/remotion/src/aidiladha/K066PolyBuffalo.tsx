@@ -43,7 +43,7 @@ const PL = (() => { const r = mulberry32(6), o: {x: number; z: number; h: number
 const box = (h: number, y0: number, y1: number, c: string): Tri[] => { const q = hex3(c), v = (x: number, y: number, z: number): V3 => [x * h, y, z * h], f = (a: V3, b: V3, d: V3, e: V3): Tri[] => [{v: [a, b, d], c: q}, {v: [a, d, e], c: q}]; return [[1, 1, 1, -1], [1, -1, -1, -1], [-1, -1, -1, 1], [-1, 1, 1, 1]].flatMap(([a, b, d, e]) => f(v(a, y0, b), v(d, y0, e), v(d, y1, e), v(a, y1, b))); };
 const top = (h: number, y: number, c: string): Tri[] => { const q = hex3(c); return [{v: [[-h, y, -h], [h, y, -h], [h, y, h]], c: q}, {v: [[-h, y, -h], [h, y, h], [-h, y, h]], c: q}]; };
 export const K066PolyBuffalo: React.FC = () => {
-  const t = useT(), yaw = t * TAU + 0.55, X = 1220, Y = 620, S = 1.16, P = 0.44, L: V3 = [-0.55, -1, -0.6];
+  const t = useT(), yaw = t * TAU + 0.55, X = 1220, Y = 580, S = 1.16, P = 0.44, L: V3 = [-0.55, -1, -0.6];
   const pr = (x: number, y: number, z: number): [number, number, number] => { const a = x * Math.cos(yaw) + z * Math.sin(yaw), b = -x * Math.sin(yaw) + z * Math.cos(yaw), c = y * Math.cos(P) - b * Math.sin(P), d = y * Math.sin(P) + b * Math.cos(P), k = 1400 / (1400 + d); return [X + a * S * k, Y + c * S * k, d]; };
   const D = (tr: Tri[], amb = 0.5) => shade(tr, yaw, P, L, X, Y, S, amb, [255, 245, 220]).map((f, i) => <path key={i} d={f.d} fill={f.f} stroke={f.f} strokeWidth={0.8} />);
   const nod = tr(BUF, t);
