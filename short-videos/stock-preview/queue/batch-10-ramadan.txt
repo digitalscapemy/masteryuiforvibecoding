@@ -28,3 +28,8 @@ M477-StarProjector
 M478-SparklerJar
 M479-PopArtCannon
 M480-ConfettiMemphis
+M481-FeltMobile
+M482-CandyKaleidoscope
+M483-PaperPlanes
+M484-ClawMachine
+M485-ClothesRail

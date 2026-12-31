@@ -32,11 +32,11 @@
 - [x] M478-SparklerJar: percik bunga api tangan dalam balang | percikan berterusan | malam beranda | makro | bokeh foto-look | hitam + emas | kiri
 - [x] M479-PopArtCannon: meriam buluh | letusan cincin komik | halaman | sisi | pop art halftone | kuning + merah + sian | kiri atas
 - [x] M480-ConfettiMemphis: kon parti | konfeti memancut | ruang grafik | sudut bawah | Memphis 80-an | warna terang | tengah
-- [ ] M481-FeltMobile: mobile bayi felt | berputar, bayang | bilik bayi | bawah sedikit | felt berjahit | oat + mustard + sage | bawah
-- [ ] M482-CandyKaleidoscope: gula-gula raya dalam kaleidoskop | cermin berputar | abstrak | radial | kaleidoskop | gula-gula | tengah
-- [ ] M483-PaperPlanes: kapal terbang kertas | gelung melalui awan kertas | langit kertas | sisi | papercut berlapis | putih + biru langit | bawah
-- [ ] M484-ClawMachine: mesin cakar | cakar turun mengangkat bintang | arked | depan | kawaii vektor | ungu + merah jambu | kiri kanan
-- [ ] M485-ClothesRail: baju raya pada penyangkut | berayun bergilir | butik | depan | fesyen flat | pasir + hijau + biru | atas
+- [x] M481-FeltMobile: mobile bayi felt | berputar, bayang | bilik bayi | bawah sedikit | felt berjahit | oat + mustard + sage | bawah
+- [x] M482-CandyKaleidoscope: gula-gula raya dalam kaleidoskop | cermin berputar | abstrak | radial | kaleidoskop | gula-gula | tengah
+- [x] M483-PaperPlanes: kapal terbang kertas | gelung melalui awan kertas | langit kertas | sisi | papercut berlapis | putih + biru langit | bawah
+- [x] M484-ClawMachine: mesin cakar | cakar turun mengangkat bintang | arked | depan | kawaii vektor | ungu + merah jambu | kiri kanan
+- [x] M485-ClothesRail: baju raya pada penyangkut | berayun bergilir | butik | depan | fesyen flat | pasir + hijau + biru | atas
 - [ ] M486-SteamIron: seterika | meluncur, kedut hilang, wap | papan seterika | atas | corak tekstil grafik | teal + karang | atas
 - [ ] M487-CottonCandy: mesin gula kapas | benang gula berputar jadi awan | gerai | depan atas | pastel lembut | merah jambu + biru | atas
 - [ ] M488-BahuluMould: acuan bahulu tembaga | adunan naik jadi keemasan | dapur bara | condong | chiaroscuro | tembaga + kuning | atas
