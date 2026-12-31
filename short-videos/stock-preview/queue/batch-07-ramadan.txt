@@ -18,3 +18,8 @@ M317-YakPass
 M318-DesertBloom
 M319-PigeonPost
 M320-IznikTulips
+M321-StorkNest
+M322-CraneMigration
+M323-FennecDen
+M324-OryxDunes
+M325-TurtleMosaic
