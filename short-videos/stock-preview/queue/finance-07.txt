@@ -38,3 +38,13 @@ W337-CarLine
 W338-MissingChip
 W339-GroundedJets
 W340-FreightHalt
+W341-SewingFloor
+W342-TarpStall
+W343-TornContract
+W344-RustedDigger
+W345-ParcelChute
+W346-SleepingRobots
+W347-EmptyLockers
+W348-MineCart
+W349-LoneSuitcase
+W350-DinerNight
