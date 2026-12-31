@@ -28,3 +28,8 @@ M377-TukTuk
 M378-TinyPlanet
 M379-PuddleReflection
 M380-DrinkDispensers
+M381-BookMarket
+M382-CarpetUnroll
+M383-HarbourLighthouse
+M384-DesertTrain
+M385-CableCars
