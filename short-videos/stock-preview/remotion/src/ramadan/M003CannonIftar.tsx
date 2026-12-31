@@ -60,14 +60,14 @@ export const M003CannonIftar: React.FC = () => {
         {/* bola meriam bertimbun */}
         {[[1722, 822], [1778, 822], [1834, 822], [1750, 774], [1806, 774], [1778, 726]].map(([x, y], i) => <g key={i}><circle cx={x} cy={y} r={29} fill="#12303a" /><path d={`M${x - 17} ${y - 10}A20 20 0 0 1 ${x + 4} ${y - 20}`} stroke="#6f9a96" strokeWidth={6} fill="none" strokeLinecap="round" /></g>)}
         {/* asap */}
-        {[0, 1, 2].map((layer) => <g key={layer} fill={['#6f3a3c', '#e9a06a', '#ffe7bf'][layer]}>
-          {fl.map((a, si) => PUFF.map((p, i) => {
-            const u = a - p.d * 0.5; if (u <= 0 || u > 0.5) return null;
-            const q = u / 0.5, dist = 640 * p.v * (1 - Math.exp(-q * 6)), g = Math.min(1, q * 9) * (1 - q) ** 0.85, s = p.s * (0.55 + q * 1.35) * g;
-            const an = Math.PI + p.a * (0.7 + q), x = MX - 10 + Math.cos(an) * dist, y = MY - 40 + Math.sin(an) * dist * 0.75 - q * 170 + Math.sin(TAU * (q * 2 + p.p)) * 12;
-            return <circle key={si + '-' + i} cx={x - layer * 9} cy={y - layer * 11 + 10} r={Math.max(0, s * (1 - layer * 0.17))} />;
-          }))}
-        </g>)}
+        {fl.map((a, si) => { const q0 = a / 0.5; if (q0 >= 1) return null; return <g key={si} opacity={Math.min(1, (1 - q0) * 2.1) ** 1.2}>{[0, 1, 2].map((layer) => <g key={layer} fill={['#6f3a3c', '#e9a06a', '#ffe7bf'][layer]}>
+          {PUFF.map((p, i) => {
+            const q = q0 - p.d; if (q <= 0) return null;
+            const dist = 640 * p.v * (1 - Math.exp(-q * 6)), s = p.s * (0.6 + q * 1.5) * Math.min(1, q * 9);
+            const an = Math.PI + p.a * (0.7 + q * 0.6), x = MX - 10 + Math.cos(an) * dist, y = MY - 40 + Math.sin(an) * dist * 0.75 - q * 150 + Math.sin(TAU * (q * 2 + p.p)) * 12;
+            return <circle key={i} cx={x - layer * 9} cy={y - layer * 11 + 10} r={s * (1 - layer * 0.15)} />;
+          })}
+        </g>)}</g>; })}
         <g opacity={flash}><circle cx={MX - 60} cy={MY - 30} r={380} fill="url(#fg)" />
           {[-34, -16, 0, 18, 36].map((a, i) => <path key={a} transform={`translate(${MX} ${MY - 34}) rotate(${a})`} d={`M0 -24L${-250 + Math.abs(a) * 3} 0L0 24Z`} fill={i % 2 ? '#ffd25e' : '#fff6cf'} />)}</g>
         {GRAIN.map((g, i) => <circle key={i} cx={g[0]} cy={g[1]} r={g[2]} fill={g[3] ? '#fff2d0' : '#2a1218'} opacity={0.18} />)}

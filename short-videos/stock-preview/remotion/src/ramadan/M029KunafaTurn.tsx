@@ -17,7 +17,7 @@ const arc = (r: number, a0: number, a1: number, z: number, n = 40) => Array.from
 export const M029KunafaTurn: React.FC = () => {
   const t = useT();
   const rot = 0.24 * wave(t, 1) + 2.42; // putaran dulang (rad)
-  const o = 0.5 - 0.5 * Math.cos(TAU * (t + 0.2)), up = 24 + 190 * o * o * (3 - 2 * o), out = 40 + 300 * o;
+  const o = 0.5 - 0.5 * Math.cos(TAU * (t + 0.2)), up = 72 + 150 * o * o * (3 - 2 * o), out = 105 + 240 * o;
   const c0 = A0 + rot, c1 = A0 + DA + rot, mid = (c0 + c1) / 2, dx = Math.cos(mid) * out, dy = Math.sin(mid) * out * K - up;
   const tick = Math.floor(t * 100); const jit = (i: number) => Math.sin(i * 12.9 + (tick % 10) * 0.6283) * 0.9; // getar halus stop-motion, 10 langkah berulang
   const sIn = (a: number, d: number) => pt(d * R * 0.97, a + rot, TK);
