@@ -41,7 +41,6 @@ export const M031FigTreeCourt: React.FC = () => {
           <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#e8cdb0" /><stop offset="1" stopColor="#c99d78" /></linearGradient>
           <linearGradient id="bark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#c2aa92" /><stop offset="1" stopColor="#7d6452" /></linearGradient>
           <radialGradient id="fig" cx="0.35" cy="0.35" r="0.8"><stop offset="0" stopColor="#a06aa8" /><stop offset="0.6" stopColor="#5e2f6b" /><stop offset="1" stopColor="#331640" /></radialGradient><radialGradient id="figg" cx="0.35" cy="0.35" r="0.8"><stop offset="0" stopColor="#d3dc7c" /><stop offset="1" stopColor="#77963a" /></radialGradient>
-          <filter id="b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5" /></filter>
         </defs>
         <rect width={W} height={870} fill="url(#wl)" />
         {PLA.map((p, i) => <ellipse key={i} cx={p.x} cy={p.y} rx={p.w} ry={p.h} transform={`rotate(${p.a} ${p.x} ${p.y})`} fill={p.k > 0.5 ? '#fff' : '#dcc7ac'} opacity={p.o * 1.6} />)}
@@ -49,7 +48,7 @@ export const M031FigTreeCourt: React.FC = () => {
         <path d="M0 0H1920V44H0Z" fill="#b75c3c" />{Array.from({length: 41}, (_, i) => <g key={i}><path d={`M${i * 48 - 10} -10H${i * 48 + 30}V52A20 20 0 0 1 ${i * 48 - 10} 52Z`} fill={i % 3 ? '#cf6f49' : '#c0623e'} /><path d={`M${i * 48 - 4} 0V50`} stroke="#eda07a" strokeWidth={5} opacity={0.7} /></g>)}<path d="M0 74C400 84 1500 84 1920 74V96H0Z" fill="#7a5a8c" opacity={0.22} />
         <rect y={870} width={W} height={210} fill="url(#fl)" />{Array.from({length: 34}, (_, i) => { const r = Math.floor(i / 12), y = [872, 922, 996][r], h = [48, 72, 90][r], w = [170, 200, 240][r], x = (i % 12) * w - (r % 2) * w / 2; return <rect key={i} x={x} y={y} width={w - 7} height={h - 6} rx={3} fill={['#e6c6a4', '#dcb690', '#d3a981'][(i * 5) % 3]} opacity={0.75} />; })}<path d="M0 870H1920" stroke="#b98a68" strokeWidth={5} opacity={0.5} />
         {/* bayang pokok atas dinding + lantai */}
-        <g transform={`translate(${TX - 330} ${TY - 46}) skewX(9) scale(1.12 1.03)`} opacity={0.36} filter="url(#b)"><Tree t={t - 0.03} shade="#8a76b8" /></g>
+        <g transform={`translate(${TX - 330} ${TY - 46}) skewX(9) scale(1.12 1.03)`} opacity={0.32}><Tree t={t - 0.03} shade="#8a76b8" /></g>
         <path d={`M${TX - 60} 930C${TX - 260} 950 ${TX - 420} 890 ${TX - 420} 868H${TX - 330}C${TX - 300} 890 ${TX - 160} 905 ${TX + 10} 905Z`} fill="#8a76b8" opacity={0.32} />
         {/* dinding: tingkap biru + kendi */}
         <g transform="translate(1770 470)"><path d="M-90 190V-60C-90 -140 -30 -160 0 -196C30 -160 90 -140 90 -60V190Z" fill="#e6d6be" /><path d="M-70 176V-54C-70 -118 -24 -136 0 -164C24 -136 70 -118 70 -54V176Z" fill="#2f6f9c" /><path d="M-6 -150H6V176H-6ZM-70 10H70V22H-70Z" fill="#dbeaf0" />{[-52, -30, 24, 46].map((x) => <path key={x} d={`M${x} -70V0M${x} 34V166`} stroke="#1c4d72" strokeWidth={7} />)}<path d="M-104 190H104V212H-104Z" fill="#e6d6be" /></g>
