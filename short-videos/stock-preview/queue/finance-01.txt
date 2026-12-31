@@ -1,0 +1,10 @@
+W001-CandleDescent
+W002-CoasterCrash
+W003-GraphWaterfall
+W004-RidgeCharts
+W005-SplitFlapArrows
+W006-PolyBear
+W007-BullDeflate
+W008-ArrowDrill
+W009-BarTopple
+W010-VinylSkip
