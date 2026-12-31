@@ -1,3 +1,12 @@
 Y301-PhoneInfection
 Y302-WebcamSlider
 Y303-BabyMonitorNursery
+Y304-PrinterRogue
+Y305-UsbPlunge
+Y306-SmartHomeBreach
+Y307-CarNetworkXray
+Y308-RecorderPen
+Y309-DeskFanSurge
+Y310-SmartSpeakerEavesdrop
+Y311-CameraFlock
+Y312-HairDryerBotnet
