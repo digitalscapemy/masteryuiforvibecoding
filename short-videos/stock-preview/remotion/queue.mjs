@@ -11,10 +11,17 @@ const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 const sleep = (s) => new Promise((r) => setTimeout(r, s * 1000));
 const fail = fs.existsSync(ff) ? JSON.parse(fs.readFileSync(ff)) : {};
 const [t, n] = [batch.endsWith('ramadan') ? 'M' : 'F', +batch.slice(6, 8)];
+const df = path.join(root, 'done.json'), ada = path.join(root, '../queue/ADA.txt');
+const own = fs.existsSync(df) ? JSON.parse(fs.readFileSync(df)) : [];
+const have = new Set([...own, ...(fs.existsSync(ada) ? fs.readFileSync(ada, 'utf8').split(/\s+/).filter(Boolean) : [])].map((i) => `${nameOf(i)}-4K60.mp4`));
+let nextList = 0;
 for (;;) {
-  const l = spawnSync('python3', ['-I', up, '--list'], {encoding: 'utf8', maxBuffer: 1e8});
-  if (l.status) { log('senarai gagal', l.stderr.slice(-200)); await sleep(30); continue; }
-  const have = new Set(JSON.parse(l.stdout).map((v) => v.name));
+  // Senarai R2 hanya pengesahan. Gagal = guna rekod sendiri (ADA.txt + done.json) dan cuba lagi 15 minit kemudian.
+  if (Date.now() > nextList) {
+    const l = spawnSync('python3', ['-I', up, '--list'], {encoding: 'utf8', maxBuffer: 1e8});
+    if (l.status) { log('senarai gagal, guna rekod sendiri', l.stderr.slice(-120)); nextList = Date.now() + 15 * 60e3; }
+    else JSON.parse(l.stdout).forEach((v) => have.add(v.name));
+  }
   const mine = [...have].filter((x) => new RegExp(`-${t}\\d{3}-`).test(x) && Math.ceil(+x.match(/-[FM](\d{3})-/)[1] / 50) === n).length;
   const ids = fs.existsSync(q) ? fs.readFileSync(q, 'utf8').split(/\s+/).filter(Boolean) : [];
   const id = ids.find((i) => !have.has(`${nameOf(i)}-4K60.mp4`) && (fail[i] ?? 0) < 2);
@@ -24,5 +31,6 @@ for (;;) {
   const u = r.status === 0 ? spawnSync('python3', ['-I', up, mp4, '--meta', meta], {encoding: 'utf8'}) : r;
   if (u.status !== 0) { fail[id] = (fail[id] ?? 0) + 1; fs.writeFileSync(ff, JSON.stringify(fail)); log('GAGAL', id, (u.stderr || u.stdout || String(u.error)).slice(-600)); continue; }
   fs.rmSync(mp4, {force: true});
+  have.add(path.basename(mp4)); own.push(id); fs.writeFileSync(df, JSON.stringify(own));
   log('OK', id, `${((Date.now() - s) / 60e3).toFixed(1)} min`, `${mine + 1}/${target}`);
 }
