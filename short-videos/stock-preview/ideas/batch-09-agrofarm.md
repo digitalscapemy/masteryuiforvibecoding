@@ -22,7 +22,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F418-PixelFireflies: kelip-kelip pokok bakau | kelipan serentak merebak | tebing sungai kampung | sisi | pixel art | biru malam, kuning hijau | langit kiri
 - F419-CrackedEarth: tanah merekah | rekahan menutup bila lembap, anak pokok menegak | dasar kolam kering | top-down | mozek voronoi | tanah liat, hijau | kiri
 - F420-BarnOwlHunt: burung hantu jelapang | kepak luncur atas ladang | ladang malam | sisi | kertas bertekstur lapis | nila, krim | kiri atas
-- F421-FoodWebMobile: rantai makanan | mobile kayu berputar berimbang | bilik putih | depan | mobile kinetik | warna primer lembut | kanan
+- F421-WoodpeckerOak: belatuk menebuk batang ek penuh buah ek | kepala mengetuk, serpih gugur, anak menjenguk | hutan luruh hijau pirus | sisi | mid-century rata | pirus, mustard, merah | kiri
 - F422-TinyPlanet: planet ekosistem | berputar penuh dengan pokok, awan, ladang | angkasa pastel | sfera tepi | flat tiny planet | pic, hijau | sekeliling
 - F423-HedgehogLeaves: landak kebun | berjalan mengendus menolak daun luruh | lantai dusun musim luruh | sisi rendah | buku cerita guas | jingga, krim, coklat | atas
 - F424-MonsoonWoodblock: awan monsun dan tirai hujan | hujan serong bergerak, ombak sawah | lembah gunung | jauh | cetak blok Jepun | indigo, pic | atas
