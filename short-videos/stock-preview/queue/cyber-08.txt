@@ -18,3 +18,13 @@ Y367-RailPointsSwitch
 Y368-SpokeAirways
 Y369-LevelCrossing
 Y370-StampingPress
+Y371-PlcCabinet
+Y372-JunctionChaos
+Y373-RotaryParking
+Y374-FareGates
+Y375-StreetlampRow
+Y376-HydrantBurst
+Y377-ValveMaze
+Y378-ChemicalDosing
+Y379-BucketWheel
+Y380-SeabedPipelinePatrol
