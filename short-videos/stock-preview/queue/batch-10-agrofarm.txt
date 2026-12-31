@@ -43,3 +43,8 @@ F492-LavenderStill
 F493-PumpkinWheel
 F494-HarvestWreath
 F495-Cornucopia
+F496-StrawStar
+F497-FeltKites
+F498-CornMaze
+F499-LeafTessellation
+F500-CoinSprout
