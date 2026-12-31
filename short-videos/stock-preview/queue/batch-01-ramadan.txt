@@ -38,3 +38,13 @@ M037-PagodaMosque
 M038-ModernMosque
 M039-StiltMosqueTide
 M040-IglooStars
+M041-UnderDome
+M042-ShoesRow
+M043-PrayerBeadsWave
+M044-StringStarWeb
+M045-OrigamiStars
+M046-KnitMoon
+M047-ClayVillage
+M048-PixelBazaar
+M049-BlueprintDome
+M050-GiftEnvelope
