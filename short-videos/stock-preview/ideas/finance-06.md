@@ -31,7 +31,7 @@ Format: `- <id>: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W278-BrickByBrick: dinding bata berbentuk rumah hilang bata demi bata | bata keluar dan masuk | studio | hadapan | tekstur berbutir | bata, krim | kiri
 - W279-ShrinkingHome: pita ukur mengecil bersama rumah | pita ditarik masuk, rumah mengecut | meja arkitek | sisi | flat vektor | kuning, arang, putih | atas
 - W280-VacantLots: blok bandar isometrik, bangunan tenggelam tinggalkan lot | bangunan turun naik beralun | grid bandar | isometrik | isometrik | putih, ungu, hijau limau | sudut
-- W281-PropertyBoard: papan permainan generik dengan rumah dan dadu | dadu berguling, rumah melompat | meja | top-down | top-down | hijau, merah, krim | tengah
+- W281-PropertyBoard: pelan bandar pesisir, lot tanah dengan bendera dan rumah kayu | bendera hijau ke merah, rumah diangkat satu demi satu | bandar tepi laut | top-down | model kayu atas pelan | krim, terakota, hijau, biru laut | kiri
 - W282-FloorplanLights: pelan lantai, bilik gelap satu demi satu | lampu padam nyala, pintu berayun | denah | top-down | visualisasi data | biru gelap, kuning | kanan
 - W283-FoundationCrack: retak asas rumah di bawah tanah | retak membuka, air meresap, akar | bawah rumah | keratan rentas | arang dan pensel | sepia, kelabu | kiri
 - W284-ExcavatorBite: jengkaut mengunyah bangunan pangsapuri | lengan bergerak, serpihan, debu | tapak roboh | sisi | konstruktivis | merah, hitam, krim | atas kiri
