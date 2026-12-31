@@ -44,7 +44,7 @@ Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - W392-PalmGale: pokok palma dalam taufan | melentur kuat, daun dan hujan mendatar | pantai | sisi | siluet duotone | lime + navy | kanan
 - W393-DamCrack: empangan konkrit retak | jet air bocor membesar, retak menjalar | empangan | depan bawah | brutalis geometri | kelabu + biru | kiri
 - W394-FrostWindow: kristal fros merayap di tingkap | fros tumbuh dan cair, bandar kabur di luar | bilik gelap | dekat | fraktal canvas | biru malam + putih | tengah
-- W395-LavaCrust: permukaan lahar menelan jubin syiling | kerak pecah mengalir, cahaya berdenyut | dekat tanah | makro top-down | medan Voronoi canvas | hitam + jingga | kiri
+- W395-LavaCrust: kerak lahar hitam merekah atas lahar menyala | kepingan hanyut dan merenggang, cahaya mengalir | dekat tanah | makro top-down | medan Voronoi canvas | hitam + jingga | penuh (latar)
 - W396-MeteorCity: meteor menuju kota | meteor membara, cebisan, bintang | langit malam | jauh | poster sci-fi retro | ungu + jingga | kanan
 - W397-BlackSwan: angsa hitam di tasik tenang | berenang, riak, teratai | tasik | sisi | art nouveau | hijau jed + hitam + emas | kanan
 - W398-Tumbleweed: rumput bergolek di lebuh raya kosong | bergolek melantun, tiang lalu | gurun | sisi | komposisi Barat retro berjalur | karat + turquoise | atas

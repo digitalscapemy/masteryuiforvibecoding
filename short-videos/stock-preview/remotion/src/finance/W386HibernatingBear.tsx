@@ -1,0 +1,41 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Buku cerita: beruang coklat tidur dalam gua bawah tanah semasa musim sejuk; dada naik turun, nafas berwap, salji turun di luar. */
+const r = mulberry32(386);
+const SN = Array.from({length: 120}, () => ({x: r() * W, p: r(), k: 1 + Math.floor(r() * 2), s: 2 + r() * 6, w: r()}));
+const STN = Array.from({length: 120}, () => ({x: r() * W, y: 520 + r() * 560, a: 6 + r() * 26, b: 4 + r() * 14, q: r() * 180, c: ['#4a3024', '#6b4833', '#3a241b', '#80593e'][Math.floor(r() * 4)]}));
+const GRN = Array.from({length: 420}, () => ({x: r() * W, y: r() * H, s: 0.7 + r() * 1.8}));
+const LEAF = Array.from({length: 60}, () => ({x: 700 + r() * 860, y: 926 + r() * 50, a: r() * 360, c: ['#a8602c', '#c98a3a', '#7a4424', '#b5762f'][Math.floor(r() * 4)]}));
+const HOLE = 'M560 960C500 820 560 660 720 590C860 530 1040 540 1180 560C1360 580 1560 640 1640 780C1680 860 1670 930 1630 964C1300 1000 800 996 560 960Z';
+const FUR = Array.from({length: 150}, () => { const a = Math.PI * (1.04 + r() * 0.92), q = 0.45 + r() * 0.52; return {x: Math.cos(a) * 330 * q, y: Math.sin(a) * 236 * q, a: (a * 360) / TAU + 90 + (r() - 0.5) * 30, l: r() > 0.5}; });
+export const W386HibernatingBear: React.FC = () => {
+  const t = useT(), b = 0.5 - 0.5 * Math.cos(TAU * 2 * t), sc = 1 + b * 0.045;
+  const pine = (x: number, y: number, s: number, i: number) => <g key={x} transform={`translate(${x} ${y}) scale(${s}) rotate(${1.3 * wave(t, 1, i * 0.17)})`}><path d="M-10 10V-50H10V10Z" fill="#33231c" />{[0, 1, 2, 3].map((k) => <g key={k}><path d={`M${-96 + k * 18} ${-34 - k * 62}Q0 ${-62 - k * 62} ${96 - k * 18} ${-34 - k * 62}L0 ${-146 - k * 62}Z`} fill={k % 2 ? '#2f5266' : '#274659'} /><path d={`M${-80 + k * 17} ${-46 - k * 62}Q-20 ${-78 - k * 62} 0 ${-144 - k * 62}Q14 ${-92 - k * 62} ${58 - k * 12} ${-60 - k * 62}Q10 ${-82 - k * 62} ${-80 + k * 17} ${-46 - k * 62}Z`} fill="#f1f7fc" /></g>)}</g>;
+  return (
+    <AbsoluteFill style={{background: '#7d9dbb'}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs><linearGradient id="s386" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#4d6f96" /><stop offset="1" stopColor="#cfe0ec" /></linearGradient><linearGradient id="g386" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#6d4a36" /><stop offset="1" stopColor="#2e1b15" /></linearGradient><radialGradient id="h386" cx=".5" cy=".62" r=".6"><stop offset="0" stopColor="#9c6a3c" /><stop offset=".5" stopColor="#55331f" /><stop offset="1" stopColor="#1f110d" /></radialGradient><radialGradient id="b386" cx=".42" cy=".2" r=".95"><stop offset="0" stopColor="#a87042" /><stop offset=".5" stopColor="#7c4b2a" /><stop offset="1" stopColor="#46261a" /></radialGradient><radialGradient id="l386"><stop offset="0" stopColor="#ffd08a" stopOpacity=".6" /><stop offset="1" stopColor="#ffb45a" stopOpacity="0" /></radialGradient></defs>
+      <rect width={W} height={560} fill="url(#s386)" /><circle cx={1560} cy={150} r={62} fill="#fffbe8" opacity={0.95} /><circle cx={1560} cy={150} r={104} fill="#fffbe8" opacity={0.17} />
+      <path d="M-20 420C200 330 420 380 640 330S1080 400 1320 330S1700 340 1940 300V600H-20Z" fill="#a9c2d6" />{[[80, 440, 0.7], [240, 420, 0.86], [620, 400, 0.62], [820, 420, 0.75], [1180, 400, 0.7], [1420, 390, 0.84], [1780, 380, 0.78]].map(([x, y, s], i) => pine(x, y, s, i))}
+      {pine(160, 520, 1.3, 9)}{pine(1700, 500, 1.36, 11)}
+      {/* tanah + salji */}
+      <path d="M-20 500C180 470 420 486 620 460C800 430 1000 380 1180 400C1380 420 1560 470 1940 470V1100H-20Z" fill="url(#g386)" />{STN.map((s, i) => <ellipse key={i} cx={s.x} cy={s.y} rx={s.a} ry={s.b} fill={s.c} opacity={0.6} transform={`rotate(${s.q} ${s.x} ${s.y})`} />)}
+      <path d="M-20 440C160 420 420 440 610 416C800 384 1000 330 1190 352C1390 374 1580 430 1940 424V500C1780 520 1660 480 1540 506C1420 530 1320 470 1200 476C1080 480 1000 450 880 486C760 520 640 490 520 520C400 544 200 500 -20 526Z" fill="#f4f9fd" /><path d="M-20 526C200 500 400 544 520 520C640 490 760 520 880 486C1000 450 1080 480 1200 476C1320 470 1420 530 1540 506C1660 480 1780 520 1940 500" stroke="#b6cde0" strokeWidth={13} fill="none" strokeLinecap="round" />
+      {/* akar */}{[[640, 520, 1], [980, 480, -1], [1360, 500, 1], [1580, 520, -1]].map(([x, y, s], i) => <path key={i} d={`M${x} ${y}C${x + 20 * s} ${y + 50} ${x - 24 * s} ${y + 90} ${x + 30 * s} ${y + 150}M${x + 4 * s} ${y + 66}C${x + 50 * s} ${y + 90} ${x + 60 * s} ${y + 110} ${x + 90 * s} ${y + 120}`} stroke="#94683f" strokeWidth={11 - i} fill="none" strokeLinecap="round" />)}
+      <path d={HOLE} fill="url(#h386)" /><path d={HOLE} fill="none" stroke="#2a1711" strokeWidth={14} opacity={0.7} /><circle cx={1120} cy={800} r={460} fill="url(#l386)" opacity={0.6 + 0.12 * b} />
+      {/* lubang udara dengan cahaya */}<path d="M1420 590C1440 540 1430 500 1450 452L1510 456C1500 520 1520 560 1500 612Z" fill="#dcebf5" /><path d="M1424 592L1500 612L1420 960H1180Z" fill="#e8f3fa" opacity={0.17} />
+      {LEAF.map((l, i) => <path key={i} transform={`translate(${l.x} ${l.y}) rotate(${l.a})`} d="M-24 0C-10 -16 12 -16 26 0C12 12 -10 12 -24 0Z" fill={l.c} />)}
+      {/* beruang */}
+      <ellipse cx={1110} cy={958} rx={430} ry={26} fill="#160b08" opacity={0.6} />
+      <g transform={`translate(1130 956) scale(${1 + b * 0.008} ${sc})`}><path d="M-370 0C-420 -90 -330 -250 -140 -286C60 -320 280 -260 350 -110C380 -40 360 0 320 4C120 16 -200 16 -370 0Z" fill="url(#b386)" />{FUR.map((f, i) => <path key={i} transform={`translate(${f.x} ${f.y - 14}) rotate(${f.a})`} d="M0 0q6 -13 2 -26" stroke={f.l ? '#c08a56' : '#4a2a1a'} strokeWidth={4.4} strokeLinecap="round" fill="none" opacity={0.6} />)}<circle cx={352} cy={-70} r={26} fill="#8a5632" /></g>
+      <g transform="translate(1130 956)"><path d="M150 0C150 -70 210 -108 270 -96C330 -84 350 -20 330 4Z" fill="#5f3720" /><path d="M170 2C190 -30 250 -36 290 -20" stroke="#3a2015" strokeWidth={6} fill="none" strokeLinecap="round" />
+        {/* kepala di atas tapak */}<path d="M-470 4C-490 -34 -430 -58 -370 -46C-310 -38 -230 -36 -210 -8C-206 6 -220 10 -240 10H-440C-456 10 -466 10 -470 4Z" fill="#5f3720" />{[-452, -430, -408].map((x) => <path key={x} d={`M${x} 6q-6 -12 4 -20`} stroke="#2a1711" strokeWidth={5} fill="none" strokeLinecap="round" />)}
+        <g transform={`translate(0 ${-b * 5}) rotate(${-b * 1.4} -300 -60)`}><circle cx={-236} cy={-176} r={35} fill="#6b3f24" /><circle cx={-236} cy={-174} r={19} fill="#a8734a" /><path d="M-430 -66C-440 -110 -390 -170 -300 -178C-210 -186 -150 -140 -156 -84C-160 -34 -220 -22 -300 -26C-360 -26 -420 -30 -430 -66Z" fill="#87522e" /><circle cx={-322} cy={-176} r={33} fill="#7a4828" /><circle cx={-322} cy={-172} r={17} fill="#b98457" /><path d="M-458 -56C-464 -92 -410 -104 -372 -92C-346 -80 -348 -38 -380 -32C-420 -26 -452 -30 -458 -56Z" fill="#c79a6c" /><path d="M-462 -70C-470 -90 -436 -100 -424 -86C-418 -72 -452 -58 -462 -70Z" fill="#22120d" /><path d="M-440 -50C-424 -40 -404 -42 -394 -50" stroke="#5f3720" strokeWidth={5} fill="none" strokeLinecap="round" /><path d="M-346 -112q18 13 38 2" stroke="#2a1711" strokeWidth={8} fill="none" strokeLinecap="round" /></g></g>
+      {/* nafas */}{[0, 0.5].map((p) => [0, 1, 2].map((k) => { const q = (t * 2 + p * 0 + k * 0.07 + 0.42) % 1, u = q / 0.6; return p === 0 && u < 1 ? <circle key={k} cx={650 - u * 90 - k * 10} cy={880 - u * 74 - k * 13} r={11 + u * 27} fill="#eef5fa" opacity={Math.sin(u * Math.PI) * 0.36} /> : null; }))}
+      {/* burung kecil atas salji */}<g transform={`translate(420 ${448 - 14 * Math.max(0, wave(t, 5)) ** 3})`}><ellipse cx={0} cy={-18} rx={24} ry={19} fill="#c4473a" /><circle cx={16} cy={-38} r={13} fill="#5a4a4a" /><path d="M27 -40L42 -36L27 -32Z" fill="#f0b040" /><path d="M-20 -22L-48 -30L-24 -10Z" fill="#5a4a4a" /><circle cx={20} cy={-41} r={2.4} fill="#fff" /></g>
+      {SN.map((s, i) => { const q = (t * s.k + s.p) % 1, y = -20 + q * 480; return <circle key={i} cx={s.x + 30 * Math.sin(TAU * q + s.w * 6)} cy={y} r={s.s} fill="#fff" opacity={0.92 * Math.min(1, (1 - q) * 9)} />; })}
+      {GRN.map((g, i) => <circle key={i} cx={g.x} cy={g.y} r={g.s} fill={i % 2 ? '#fff' : '#1a0e0a'} opacity={0.13} />)}
+    </svg></AbsoluteFill>
+  );
+};
