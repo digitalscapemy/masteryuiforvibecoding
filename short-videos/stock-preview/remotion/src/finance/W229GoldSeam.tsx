@@ -19,7 +19,7 @@ const FL = [16, 74, 142, 216, 290, 364, 430, 488];
 const DU = many(6, 46, (r) => ({x: 700 + r() * 1200, y: r() * H, s: 1 + r() * 3, p: r()}));
 
 export const W229GoldSeam: React.FC = () => {
-  const t = useT();
+  const t = (useT() + 0.5) % 1;
   const g = ss(0.08, 0.5, t) * (1 - ss(0.88, 0.99, t)), gap = 26 * (1 - ss(0.02, 0.3, t) + ss(0.86, 1, t));
   const parts: [number[][] | null, number[][] | null, number][] = [[null, CK[2], 3], [CK[2], CK[1], 2], [CK[1], CK[0], 1], [CK[0], null, 0]];
   const lin = (p: number[][]) => p.map((q) => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join('L');
