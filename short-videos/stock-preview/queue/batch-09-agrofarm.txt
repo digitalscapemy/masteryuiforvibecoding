@@ -38,3 +38,8 @@ F437-FrostCrystals
 F438-SoilJar
 F439-WindStreamlines
 F440-WaterCycle
+F441-SnowBlanket
+F442-CellStreaming
+F443-VeinNeon
+F444-BeeSwarm
+F445-MothLantern

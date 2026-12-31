@@ -25,8 +25,9 @@ const kale = [[300, 1090, 1.4, -8], [700, 1110, 1.0, 6], [1240, 1110, 1.1, -5], 
 
 export const F437FrostCrystals: React.FC = () => {
   const t = useT(), g = (0.3 + 0.7 * (0.5 + 0.5 * Math.cos(TAU * t))) * (tMax + 0.03);
-  const paths = ['', '', '']; let tips = '';
-  SEG.forEach((s) => { if (g <= s.s) return; const q = Math.min(1, (g - s.s) / (s.e - s.s)), x = s.x + (s.x2 - s.x) * q, y = s.y + (s.y2 - s.y) * q; paths[s.d] += `M${s.x.toFixed(1)} ${s.y.toFixed(1)}L${x.toFixed(1)} ${y.toFixed(1)}`; if (q < 1) tips += `M${(x - 2.5).toFixed(1)} ${y.toFixed(1)}a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0`; });
+  const paths: string[][] = [[], [], []], n = [0, 0, 0]; let tips = '';
+  SEG.forEach((s) => { if (g <= s.s) return; const q = Math.min(1, (g - s.s) / (s.e - s.s)), x = s.x + (s.x2 - s.x) * q, y = s.y + (s.y2 - s.y) * q; { const k = Math.floor(n[s.d]++ / 60); paths[s.d][k] = (paths[s.d][k] ?? '') + `M${s.x.toFixed(1)} ${s.y.toFixed(1)}L${x.toFixed(1)} ${y.toFixed(1)}`; } if (q < 1 && s.d < 2) tips += `M${(x - 2.5).toFixed(1)} ${y.toFixed(1)}a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0`; });
+  const Ps: React.FC<{d: string[]; stroke?: string; strokeWidth: number; strokeOpacity?: number}> = ({d, ...p}) => <g {...p}>{d.map((q, i) => <path key={i} d={q} />)}</g>;
   return (
     <AbsoluteFill>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
@@ -42,8 +43,8 @@ export const F437FrostCrystals: React.FC = () => {
         {kale.map(([x, y, s, a], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s}) rotate(${a + 1.5 * wave(t, 1, i * 0.2)})`} opacity={0.5}>{[-58, -34, -12, 12, 36, 60].map((b, k) => <g key={b} transform={`rotate(${b})`}><path d="M0 0C-16 -80 -50 -110 -44 -160C-66 -190 -40 -226 -24 -232C-26 -262 10 -280 20 -252C48 -250 58 -212 44 -190C60 -150 20 -90 6 0Z" fill="url(#kl)" stroke="#a9d3e4" strokeOpacity={0.5} strokeWidth={4} /><path d="M2 -10V-230M2 -90L-26 -140M2 -100L30 -150M2 -150L-22 -196M2 -160L26 -204" stroke="#bfe3ee" strokeOpacity={0.45} strokeWidth={4} fill="none" />{k > 9 ? null : null}</g>)}</g>)}
         {snow.map((s, i) => { const p = (t * s.k + s.p) % 1; return <circle key={i} cx={s.x + 40 * Math.sin(TAU * (p + s.w))} cy={-20 + p * (H + 40)} r={s.s} fill="#fff" opacity={0.42} />; })}
         <rect width={W} height={H} fill="url(#ed)" opacity={0.45 + 0.55 * (g / tMax)} />
-        <g transform="translate(5 7)" stroke="#0f2c5e" strokeOpacity={0.35} fill="none" strokeLinecap="round"><path d={paths[0]} strokeWidth={8} /><path d={paths[1]} strokeWidth={4.5} /></g>
-        <g fill="none" strokeLinecap="round"><path d={paths[0]} stroke="#8fd0f7" strokeOpacity={0.35} strokeWidth={22} /><path d={paths[1]} stroke="#a9dcfa" strokeOpacity={0.25} strokeWidth={13} /><path d={paths[2]} stroke="#e3f5ff" strokeWidth={1.7} strokeOpacity={0.88} /><path d={paths[1]} stroke="#eefaff" strokeWidth={2.8} /><path d={paths[0]} stroke="#bfe6fb" strokeWidth={7} /><path d={paths[0]} stroke="#ffffff" strokeWidth={3.4} /></g>
+        <g transform="translate(5 7)" stroke="#0f2c5e" strokeOpacity={0.35} fill="none" strokeLinecap="round"><Ps d={paths[0]} strokeWidth={8} /><Ps d={paths[1]} strokeWidth={4.5} /></g>
+        <g fill="none" strokeLinecap="round"><Ps d={paths[0]} stroke="#8fd0f7" strokeOpacity={0.35} strokeWidth={22} /><Ps d={paths[2]} stroke="#e3f5ff" strokeWidth={1.7} strokeOpacity={0.88} /><Ps d={paths[1]} stroke="#eefaff" strokeWidth={2.8} /><Ps d={paths[0]} stroke="#bfe6fb" strokeWidth={7} /><Ps d={paths[0]} stroke="#ffffff" strokeWidth={3.4} /></g>
         <path d={tips} fill="#fff" />
         {spark.map((s, i) => { const o = g > s.e ? Math.max(0, wave(t, s.k, s.p)) ** 4 : 0; return o > 0.03 ? <g key={i} transform={`translate(${s.x} ${s.y})`} opacity={o}><circle r={s.s * 1.8} fill="url(#fl)" opacity={0.6} /><path d={`M0 ${-s.s * 2}L${s.s * 0.2} ${-s.s * 0.2}L${s.s * 2} 0L${s.s * 0.2} ${s.s * 0.2}L0 ${s.s * 2}L${-s.s * 0.2} ${s.s * 0.2}L${-s.s * 2} 0L${-s.s * 0.2} ${-s.s * 0.2}Z`} fill="#fff" /></g> : null; })}
       </svg>
