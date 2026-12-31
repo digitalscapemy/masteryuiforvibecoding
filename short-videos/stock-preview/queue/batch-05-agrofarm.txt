@@ -23,3 +23,8 @@ F222-PeaPod
 F223-BeanSorter
 F224-RiceRacks
 F225-WheatShocks
+F226-SeedDrawers
+F227-ThresherCutaway
+F228-FlourSieve
+F229-GrainTrain
+F230-GrainBarge
