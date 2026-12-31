@@ -8,3 +8,8 @@ M357-ShopShutters
 M358-FlatbreadOven
 M359-PortCranes
 M360-MetroMap
+M361-PlaneWindow
+M362-HomewardHighway
+M363-TruckArt
+M364-SamovarTeahouse
+M365-HangingPots
