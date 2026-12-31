@@ -33,3 +33,8 @@ M032-OliveBranchShadow
 M033-JasmineGate
 M034-FelucaNile
 M035-CappadociaStone
+M036-MudBrickMosque
+M037-PagodaMosque
+M038-ModernMosque
+M039-StiltMosqueTide
+M040-IglooStars

@@ -46,7 +46,7 @@ export const M036MudBrickMosque: React.FC = () => {
             {TW.map(([x, hw, tp, h], i) => <g key={i} transform={`translate(${x} 0)`}>
               <path d={tw(hw, tp, h)} fill={E} stroke={D} strokeWidth={11} strokeLinejoin="round" /><path d={TEX[i][0]} fill={O} /><path d={TEX[i][1]} fill={D} opacity={0.75} />
               <g clipPath={`url(#t${i})`}><path d={`M${sh * hw * 0.9 + (sh > 0 ? 0 : 0)} 20V${-h - 80}H${sh > 0 ? -hw - 20 : hw + 20}V20Z`} fill={D} opacity={0.34 * Math.abs(sh)} /></g>
-              {Array.from({length: Math.floor(h / 76)}, (_, k) => { const v = 0.24 + (k / Math.floor(h / 76)) * 0.72, w = at(hw, tp, v); return <g key={k}><Toron x={-w * 0.86} y={-h * v} sh={sh} dir={-1} /><Toron x={w * 0.86} y={-h * v} sh={sh} dir={1} />{k % 2 === 0 && <Toron x={0} y={-h * v - 12} sh={sh} dir={sh > 0 ? 0.4 : -0.4} />}</g>; })}
+              {Array.from({length: Math.floor(h / 76)}, (_, k) => { const v = 0.24 + (k / Math.floor(h / 76)) * 0.72, w = at(hw, tp, v); return <g key={k}><Toron x={-w * 0.86} y={-h * v} sh={sh} dir={-1} /><Toron x={w * 0.86} y={-h * v} sh={sh} dir={1} />{k % 2 === 0 && <Toron x={0} y={-h * v - 12} sh={sh} dir={0.3 + sh * 0.1} />}</g>; })}
               <path d={`M-4 ${-h - 70}V${-h - 100}H4V${-h - 70}Z`} fill={D} /><ellipse cy={-h - 108} rx={12} ry={16} fill={S} stroke={D} strokeWidth={6} />
               {i !== 2 && <path d={`M${-hw * 0.3} -30V-108Q0 -150 ${hw * 0.3} -108V-30Z`} fill={D} />}
             </g>)}
