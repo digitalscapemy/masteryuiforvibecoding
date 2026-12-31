@@ -38,3 +38,8 @@ M187-LightTableGlass
 M188-LanternBlueprint
 M189-OudWorkshop
 M190-AjrakhBlocks
+M191-CandleDipping
+M192-WauAssembly
+M193-AccordionLantern
+M194-PaperQuilling
+M195-CarpetUnroll
