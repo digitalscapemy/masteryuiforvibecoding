@@ -40,13 +40,13 @@ export const F214ChickpeaWatercolor: React.FC = () => {
     <AbsoluteFill style={{background: '#f8f2e4'}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
         <defs>
-          <filter id="wc" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="11" /></filter>
+          
           <radialGradient id="pap" cx="0.6" cy="0.4" r="0.9"><stop offset="0" stopColor="#fffbf0" /><stop offset="1" stopColor="#efe3c8" /></radialGradient>
           <pattern id="gr" width="90" height="90" patternUnits="userSpaceOnUse">{Array.from({length: 70}, (_, i) => { const r = mulberry32(i + 2); return <circle key={i} cx={r() * 90} cy={r() * 90} r={0.8 + r() * 1.6} fill={i % 2 ? '#c9b48c' : '#fff'} opacity={0.32} />; })}</pattern>
         </defs>
         <rect width={W} height={H} fill="url(#pap)" />
         {/* tompok basah latar */}
-        <g filter="url(#wc)">{[[430, 330, 420, 230, '#cfe0bd', 1], [760, 720, 460, 250, '#e9d9a6', 2], [300, 820, 330, 190, '#d9c6e0', 3], [1010, 300, 260, 150, '#dbe8d2', 4]].map(([x, y, a, b, c, s], i) => <path key={i} transform={`translate(${x} ${y}) scale(${1 + 0.09 * wave(t, 1, i * 0.25)}) rotate(${wave(t, 1, i * 0.3) * 5})`} d={blob(s as number, a as number, b as number, 0.2, 14)} fill={c as string} opacity={0.62} />)}</g>
+        <g>{[[430, 330, 420, 230, '#cfe0bd', 1], [760, 720, 460, 250, '#e9d9a6', 2], [300, 820, 330, 190, '#d9c6e0', 3], [1010, 300, 260, 150, '#dbe8d2', 4]].map(([x, y, a, b, c, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${1 + 0.09 * wave(t, 1, i * 0.25)}) rotate(${wave(t, 1, i * 0.3) * 5})`} opacity={0.9}>{[1.05, 1.025, 1, 0.975, 0.95].map((k) => <path key={k} d={blob(s as number, (a as number) * k, (b as number) * k, 0.2, 14)} fill={c as string} opacity={0.2} />)}</g>)}</g>
         {[[520, 360, 330, 180, 11], [800, 730, 360, 190, 12]].map(([x, y, a, b, s], i) => <path key={i} transform={`translate(${x} ${y}) scale(${1 + 0.06 * wave(t, 1, 0.4 + i * 0.3)})`} d={blob(s, a, b, 0.22, 22)} fill="none" stroke={i ? '#cdb56a' : '#9dbb84'} strokeWidth={3} opacity={0.35} />)}
         {/* ranting utama */}
         <g transform={`rotate(${wave(t, 1) * 1.1} 560 1100)`}>
