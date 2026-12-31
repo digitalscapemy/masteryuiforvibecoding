@@ -32,7 +32,7 @@ export const M429ChandelierRings: React.FC = () => {
               <circle cx={o.cx} cy={o.cy + 8} r={o.r} fill="none" stroke="#02061a" strokeWidth={w * 2.6} opacity={0.35} />
               <circle cx={o.cx} cy={o.cy} r={o.r} fill="none" stroke="url(#gd)" strokeWidth={w * 2} /><circle cx={o.cx} cy={o.cy} r={o.r} fill="none" stroke="#3a2208" strokeWidth={w * 1.1} />
               <g transform={`rotate(${(rot * 180) / Math.PI} ${o.cx} ${o.cy})`}><circle cx={o.cx} cy={o.cy} r={o.r} fill="none" stroke="#ffe29a" strokeWidth={w * 0.5} strokeDasharray={`${(TAU * o.r) / (g.n * 6)} ${(TAU * o.r) / (g.n * 6)}`} /></g>
-              {cups.map((a, i) => { const [x, y, k] = pr(g.r, a, g.z - 40, dx, dy), f = 1 + 0.09 * wave(t, 6, i * 0.37 + gi * 0.2) + 0.05 * wave(t, 10, i * 0.23), s = 29 * k; return <g key={i} transform={`translate(${x} ${y})`}><circle r={s * 3.5 * f} fill="url(#gl)" opacity={0.62} /><circle r={s} fill="url(#cp)" /><circle r={s} fill="none" stroke="#fff4d0" strokeWidth={3 * k} /><circle r={s * 0.62} fill="none" stroke="#c98a3a" strokeWidth={2 * k} opacity={0.7} /><circle r={s * 0.36 * f} fill="#fffef6" /></g>; })}
+              {cups.map((a, i) => { const [x, y, k] = pr(g.r, a, g.z - 40, dx, dy), f = 1 + 0.09 * wave(t, 6, (i % (g.n > 20 ? g.n / 8 : g.n / 4)) * 0.37 + gi * 0.2) + 0.05 * wave(t, 10, (i % (g.n > 20 ? g.n / 8 : g.n / 4)) * 0.23), s = 29 * k; return <g key={i} transform={`translate(${x} ${y})`}><circle r={s * 3.5 * f} fill="url(#gl)" opacity={0.62} /><circle r={s} fill="url(#cp)" /><circle r={s} fill="none" stroke="#fff4d0" strokeWidth={3 * k} /><circle r={s * 0.62} fill="none" stroke="#c98a3a" strokeWidth={2 * k} opacity={0.7} /><circle r={s * 0.36 * f} fill="#fffef6" /></g>; })}
             </g>
           );
         })}

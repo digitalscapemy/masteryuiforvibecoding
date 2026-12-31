@@ -30,3 +30,13 @@ M430-RattanPendant
 M431-SnowGlobe
 M432-MusallaCorner
 M433-MushafSpinesWave
+M429-ChandelierRings
+M434-JuzBoxOpen
+M435-AmberBeadMacro
+M436-HammamStill
+M437-TempayanLadle
+M438-WaterGlassCaustics
+M439-BroomSweep
+M440-MajlisCushions
+M441-ScarfRing
+M442-SahurRadio
