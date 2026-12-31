@@ -1,0 +1,25 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {Ctx, mod1} from '../ramadan/M201CompassConstruct';
+import {at, clip, E, P, R, Scene} from './K201ParcelFold';
+
+/** Linocut: cobek batu rata, ulekan bergerak bulat menggiling cili jadi sambal. */
+const K = '#1a1512', C = '#f3e6cc', RD = '#c62d1f', CX = 700, CY = 560;
+const st = (g: Ctx) => {
+  g.fillStyle = C; g.fillRect(0, 0, W, H); const r = mulberry32(6); g.save(); g.beginPath(); g.rect(40, 40, W - 80, H - 80); g.clip(); g.fillStyle = K; g.fillRect(0, 0, W, H); // daun pisang dengan urat dicungkil
+  for (let i = -2; i < 12; i++) at(g, 80 + i * 210, 540, () => { P(g, 'M0 -800V800', null, C, 9); for (let k = -26; k < 26; k++) for (const s of [-1, 1]) { const w = 2.5 + r() * 4; if (r() > 0.12) P(g, `M${s * 12} ${k * 32 + 10}L${s * (60 + r() * 34)} ${k * 32 - 22 - r() * 10}`, null, C, w, false); } }, 0.3); g.restore(); E(g, CX + 16, CY + 26, 505, 420, K); for (let i = 0; i < 130; i++) { const a = (i / 130) * TAU, q = 520 + r() * 40; P(g, `M${CX + Math.cos(a) * q} ${CY + 14 + Math.sin(a) * q * 0.83}l${Math.cos(a) * (20 + r() * 40)} ${Math.sin(a) * (16 + r() * 34)}`, null, C, 4 + r() * 4, false); }
+};
+const chili = (g: Ctx, s = 1) => { P(g, 'M-70 4C-50 -22 20 -24 74 10C30 6 -20 20 -58 22C-76 22 -80 10 -70 4Z', RD, K, 5); P(g, 'M-68 10C-86 6 -92 -8 -104 -12', null, K, 9); P(g, 'M-50 -2C-20 -12 10 -10 34 -2', null, C, 5); void s; };
+const dr = (g: Ctx, t: number) => {
+  const A = t * TAU * 3, px = CX + Math.cos(A) * 170, py = CY + 10 + Math.sin(A) * 120;
+  E(g, CX, CY + 14, 470, 386, K); E(g, CX, CY - 6, 466, 380, C); E(g, CX, CY - 6, 446, 362, K); E(g, CX, CY + 4, 424, 342, C); E(g, CX, CY + 8, 412, 330, K); const r = mulberry32(8); for (let i = 0; i < 210; i++) { const a = r() * TAU, q = Math.sqrt(r()) * 400; P(g, `M${CX + Math.cos(a) * q} ${CY + 8 + Math.sin(a) * q * 0.8}l${6 + r() * 12} ${r() * 5}`, null, C, 2.6); }
+  // sambal: gelang merah beralun ikut putaran
+  let d = ''; for (let i = 0; i <= 90; i++) { const a = (i / 90) * TAU, q = 275 + 20 * Math.sin(5 * a + 1) + 26 * Math.exp(-(((((a - A) % TAU) + TAU * 4.5) % TAU - Math.PI) ** 2) * 2.2) + 9 * Math.sin(11 * a); d += `${i ? 'L' : 'M'}${CX + Math.cos(a) * q} ${CY + 14 + Math.sin(a) * q * 0.78}`; } P(g, d + 'Z', RD, null, 0, false);
+  for (let k = 0; k < 7; k++) { let e = ''; for (let i = 0; i <= 40; i++) { const a = A - 0.3 - (i / 40) * (4.4 - k * 0.3), q = 60 + k * 30 + 6 * Math.sin(i * 0.5 + k); e += `${i ? 'L' : 'M'}${CX + Math.cos(a) * q} ${CY + 14 + Math.sin(a) * q * 0.78}`; } P(g, e, null, k % 2 ? C : K, k % 2 ? 6 : 8, false); }
+  for (let i = 0; i < 60; i++) { const a = i * 2.4 + t * TAU, q = 30 + ((i * 47) % 240); E(g, CX + Math.cos(a) * q, CY + 14 + Math.sin(a) * q * 0.78, 6, 5, i % 3 ? C : K); } for (let i = 0; i < 4; i++) { const a = i * 1.57 + t * TAU + 0.4, q = 236 + 20 * wave(t, 3, i / 4); at(g, CX + Math.cos(a) * q, CY + 14 + Math.sin(a) * q * 0.76, () => chili(g), a + 1.4, 0.8); }
+  // ulekan
+  at(g, px, py, () => { E(g, 18, 34, 96, 54, K); P(g, 'M-84 -14C-96 40 -50 66 0 66C50 66 96 40 84 -14C60 -70 44 -90 46 -150L52 -330C52 -372 -52 -372 -52 -330L-46 -150C-44 -90 -60 -70 -84 -14Z', C, K, 11); for (let i = 0; i < 17; i++) P(g, `M${12 + i * 0.6} ${-330 + i * 23}L${40 + (i > 9 ? (i - 9) * 6 : 0)} ${-326 + i * 23}`, null, K, 6); for (let i = 0; i < 6; i++) P(g, `M${-60 + i * 8} ${10 + i * 7}q30 14 ${70 - i * 6} 6`, null, K, 4); E(g, 0, -352, 38, 14, C, K, 7); }, 0.2 * Math.cos(A), 1); for (let i = 0; i < 9; i++) { const u = mod1(t * 6 + i / 9), a = i * 2.3; E(g, px + Math.cos(a) * 90 * u + 0, py + 40 + Math.sin(a) * 40 * u - 90 * Math.sin(u * Math.PI), 8 * (1 - u), 8 * (1 - u), RD, K, 3); }
+  // bahan kanan
+  const it = (x: number, y: number, a: number, i: number, f: () => void) => at(g, x, y, () => { f(); }, a + 0.05 * wave(t, 2, i / 5)); clip(g, () => g.rect(1290, 40, 590, 1000), () => { g.fillStyle = C; g.fillRect(1290, 40, 590, 1000); P(g, 'M1290 40V1040', null, K, 12); for (let i = 0; i < 40; i++) P(g, `M1310 ${70 + i * 25}l${10 + (i % 3) * 6} 4`, null, K, 4); }); it(1590, 200, -0.3, 0, () => at(g, 0, 0, () => chili(g), 0, 1.9)); it(1620, 400, 0.25, 1, () => at(g, 0, 0, () => chili(g), 0, 1.7)); it(1480, 620, 0, 2, () => { E(g, 0, 0, 78, 70, C, K, 9); for (let i = -2; i < 3; i++) P(g, `M0 -70C${i * 34} -40 ${i * 34} 40 0 70`, null, K, 5); P(g, 'M0 -70C-6 -96 6 -110 2 -124', null, K, 9); }); it(1700, 640, 0.3, 3, () => { P(g, 'M0 -84C-24 -44 -74 -30 -70 22C-66 60 -30 66 0 64C30 66 66 60 70 22C74 -30 24 -44 0 -84Z', C, K, 9); P(g, 'M0 -70C-14 -20 -36 0 -30 60M0 -70C14 -20 36 0 30 60', null, K, 5); }); it(1590, 870, -0.15, 4, () => { P(g, 'M0 90C-150 40 -150 -80 0 -110C150 -80 150 40 0 90Z', K); P(g, 'M0 86V-104', null, C, 7); for (let i = 0; i < 6; i++) for (const s of [-1, 1]) P(g, `M0 ${64 - i * 26}C${s * 40} ${50 - i * 26} ${s * 66} ${30 - i * 24} ${s * 88} ${4 - i * 16}`, null, C, 5); });
+};
+export const K261CobekSambal: React.FC = () => <Scene st={st} dr={dr} grain={0.18} />;
