@@ -3,3 +3,8 @@ M302-CamelPortrait
 M303-OasisCutaway
 M304-BedouinTent
 M305-SleepingCat
+M306-HoopoeCrest
+M307-FalconCanyon
+M308-DhowGreatWave
+M309-LighthouseIsle
+M310-ReefStarShoal
