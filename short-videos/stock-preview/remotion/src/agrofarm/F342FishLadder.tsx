@@ -12,7 +12,7 @@ export const F342FishLadder: React.FC = () => {
   // satu ikan = satu kolam setiap 1/3 loop; jujukan berulang sama untuk semua kolam
   const J = 3, f = (t * J) % 1;
   const leap = (u: number) => { // u 0..1: renang 0..0.42 kemudian lompat
-    if (u < 0.42) { const v = u / 0.42, e = v * v; return {dx: 60 + e * 140, dy: 40 - 26 * e, a: -8 - 44 * e, air: false, v}; }
+    if (u < 0.42) { const v = u / 0.42, e = v * v; return {dx: 60 + e * 140, dy: 40 - 26 * e, a: 50 * (1 - Math.min(1, v * 2.2)) ** 2 - 8 * Math.min(1, v * 2.2) - 54 * e, air: false, v}; }
     const v = (u - 0.42) / 0.58; return {dx: 200 + v * 160, dy: 14 - v * SHH - 4 * 128 * v * (1 - v) + 26 * v, a: -62 + 112 * v, air: true, v};
   };
   const Fish = (i: number) => { const s = step(i), q = leap(f), w = wave(t, 12, 0) * (q.air ? 6 : 12), under = q.v > 0.93 && q.air ? 1 - (q.v - 0.93) / 0.07 * 0 : 1; return <g key={i} transform={`translate(${s.x + q.dx} ${s.y + q.dy}) rotate(${q.a}) scale(1.12)`} opacity={under}>

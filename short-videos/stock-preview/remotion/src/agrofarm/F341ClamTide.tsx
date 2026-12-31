@@ -25,6 +25,7 @@ export const F341ClamTide: React.FC = () => {
         <path d={`M-80 10C-74 ${-60 - op} -20 ${-86 - op} 22 ${-70 - op}C62 ${-56 - op} 84 -26 80 8Z`} fill={d} /><path d={`M-68 6C-40 ${-14 - op * 1.2} 40 ${-16 - op * 1.2} 72 4Z`} fill="#f7d5b8" />
         <Cr d="M-84 14C-78 -44 -34 -78 6 -72C54 -66 86 -26 84 12C40 34 -44 34 -84 14Z" c={d} w={9} f={a} />
         {[0.78, 0.56, 0.34].map((k) => <Cr key={k} d={`M${-84 * k} ${14 * k + 10 * (1 - k)}C${-78 * k} ${-44 * k + 10 * (1 - k)} ${-34 * k} ${-78 * k + 12 * (1 - k)} ${6 * k} ${-72 * k + 12 * (1 - k)}C${54 * k} ${-66 * k + 12 * (1 - k)} ${86 * k} ${-26 * k + 10 * (1 - k)} ${84 * k} ${12 * k + 10 * (1 - k)}`} c={b} w={7} />)}
+        <path d="M-84 14C-66 46 62 48 84 12C40 36 -44 36 -84 14Z" fill={b} stroke={d} strokeWidth={9} strokeLinejoin="round" /><path d="M-54 30C-24 40 30 40 58 28" stroke={a} strokeWidth={6} fill="none" strokeLinecap="round" />
         <path d="M-52 -30C-36 -50 -14 -58 4 -56" stroke="#fffaf0" strokeWidth={10} strokeLinecap="round" fill="none" strokeDasharray="22 6" opacity={0.85} />
       </g>
     );

@@ -11,7 +11,7 @@ export const F344CastNet: React.FC = () => {
   // 0-.3 terbang+kembang, .3-.42 jatuh, .42-.6 di air, .6-.95 ditarik kuncup dan balik ke sudut
   const open = e(t / 0.3) * (1 - e((t - 0.58) / 0.34)), fly = e(t / 0.3) * (1 - e((t - 0.64) / 0.33)), alt = 1 - e((t - 0.24) / 0.16) * (1 - e((t - 0.6) / 0.3)), wet = 1 - alt;
   const cx = 2060 + (C.x - 2060) * fly, cy = -150 + (C.y + 150) * fly, spin = 0.9 * open + 0.3 * wave(t, 1) * 0.2, R = 40 + 430 * open;
-  const P = (i: number, j: number) => { const u = j / RG, a = (i / SP) * TAU + spin * (1.1 - u * 0.5) + 0.02 * Math.sin(TAU * (3 * t + i * 0.13)); const flare = 1 + 0.09 * (1 - wet) * Math.sin(i * 1.7 + TAU * 4 * t) * u * open, rr = R * Math.pow(u, 0.92) * flare; return [cx + Math.cos(a) * rr, cy + Math.sin(a) * rr * (0.94 + 0.06 * wet)] as const; };
+  const P = (i: number, j: number) => { const u = j / RG, a = (i / SP) * TAU + spin * (1.1 - u * 0.5) + 0.02 * Math.sin(TAU * (3 * t + i / 8)); const flare = 1 + 0.09 * (1 - wet) * Math.sin((i / SP) * TAU * 8 + TAU * 4 * t) * u * open, rr = R * Math.pow(u, 0.92) * flare; return [cx + Math.cos(a) * rr, cy + Math.sin(a) * rr * (0.94 + 0.06 * wet)] as const; };
   const f = (p: readonly [number, number]) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`;
   const mesh = (col: string, w: number, o: number, tr?: string) => (
     <g stroke={col} fill="none" opacity={o} transform={tr} strokeLinejoin="round">
