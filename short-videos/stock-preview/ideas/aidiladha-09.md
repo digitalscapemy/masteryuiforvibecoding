@@ -46,7 +46,7 @@ Format: `- id: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
 - K442-TerryLoopMacro: gelung kain tuala putih ihram | gelung ditiup beralun, cahaya menyapu | makro kain | condong rendah | makro fabrik canvas | putih, biru sejuk | atas
 - K443-MarigoldFrame: bingkai kalungan bunga marigold cat air | bunga berpusing dan kelopak gugur | kertas cat air | depan | cat air | oren, kuning, hijau | tengah
 - K444-SandalGridPop: grid sandal haji berwarna | pasangan sandal melangkah bergilir, warna latar bertukar | grafik | top-down | pop art | pink, kuning, biru | kiri
-- K445-StringCardioid: lengkung kardioid seni benang atas papan bulat | benang bertukar pengganda, bentuk bernafas | papan kayu | depan | string art | putih, merah atas kayu gelap | kanan
+- K445-RingPuzzleGoat: teka-teki gelang kayu bercat gambar kambing gurun | lima gelang sepusat berputar berlainan arah, gambar berselerak lalu sejajar | kain tenun terakota | top-down | mainan kayu bercat | krim, biru, terakota | kanan
 - K446-TreeRingContours: keratan batang pokok | gelang tahunan mengalir keluar dari teras | meja kayu | top-down | kontur organik canvas | madu, coklat | kiri
 - K447-MatchboxLabels: grid kotak mancis vintaj bergambar haiwan (tanpa tulisan) | laci mancis menggelongsor keluar masuk bergilir | meja kolektor | depan | grafik vintaj | warna pudar | kanan
 - K448-WarliHerd: kawanan lembu segi tiga gaya Warli dalam pusaran | kawanan berjalan ikut pusaran | dinding tanah | depan | Warli | tanah merah, putih | tengah pusaran

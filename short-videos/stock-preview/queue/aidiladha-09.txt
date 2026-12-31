@@ -42,9 +42,9 @@ K441-HajjIconPattern
 K442-TerryLoopMacro
 K443-MarigoldFrame
 K444-SandalGridPop
-K445-StringCardioid
 K446-TreeRingContours
 K447-MatchboxLabels
 K448-WarliHerd
 K449-BrassTrayMedallion
 K450-HornScrollFrame
+K445-RingPuzzleGoat
