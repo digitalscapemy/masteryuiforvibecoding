@@ -8,3 +8,13 @@ W307-AnchoredShips
 W308-SupplyRoute
 W309-RobotArmIdle
 W310-NightOffice
+W311-SilentHeadsets
+W312-BoardedStreet
+W313-ChairsOnTables
+W314-SwivelChair
+W315-EmptyHangers
+W316-WarehouseAisle
+W317-TruckQueue
+W318-IdleGantry
+W319-HardHat
+W320-PunchClock
