@@ -1,0 +1,24 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {H, TAU, useT, W, wave} from '../lib';
+
+/** Teserak kaca: putaran 4D dua satah (xw dan yz, satu pusingan setiap loop), 24 muka lut sinar, 32 tepi, teras data. */
+const V = Array.from({length: 16}, (_, i) => [0, 1, 2, 3].map((k) => ((i >> k) & 1 ? 1 : -1))), E: [number, number][] = [], F: number[][] = [];
+for (let i = 0; i < 16; i++) for (let k = 0; k < 4; k++) if (!((i >> k) & 1)) E.push([i, i | (1 << k)]);
+for (let a = 0; a < 4; a++) for (let b = a + 1; b < 4; b++) for (let i = 0; i < 16; i++) if (!((i >> a) & 1) && !((i >> b) & 1)) F.push([i, i | (1 << a), i | (1 << a) | (1 << b), i | (1 << b)]);
+export const Y468TesseractVault: React.FC = () => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => {
+    const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.globalCompositeOperation = 'source-over'; const CX = 1230, CY = 540;
+    const g = c.createRadialGradient(CX, CY, 40, CX - 200, CY, 1300); g.addColorStop(0, '#3a2a78'); g.addColorStop(0.4, '#1c1546'); g.addColorStop(1, '#0a0820'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    for (let i = 0; i < 90; i++) { const z = 0.3 + ((i * 0.618) % 1) * 0.7; c.fillStyle = `rgba(190,255,230,${0.12 + 0.22 * z * (0.5 + 0.5 * wave(t, 1 + (i % 3), i * 0.17))})`; c.beginPath(); c.arc((i * 263) % W, (i * 149 + 40 * wave(t, 1, i * 0.1)) % H, 1.2 + 2 * z, 0, TAU); c.fill(); }
+    const a = TAU * t, b = TAU * t, tilt = 0.52, yaw = 0.62 + 0.12 * wave(t, 1);
+    const P = V.map(([x, y, z, w]) => { [x, w] = [x * Math.cos(a) - w * Math.sin(a), x * Math.sin(a) + w * Math.cos(a)]; [y, z] = [y * Math.cos(b) - z * Math.sin(b), y * Math.sin(b) + z * Math.cos(b)]; const k = 1.75 / (2.75 - w); x *= k; y *= k; z *= k; [x, z] = [x * Math.cos(yaw) - z * Math.sin(yaw), x * Math.sin(yaw) + z * Math.cos(yaw)]; [y, z] = [y * Math.cos(tilt) - z * Math.sin(tilt), y * Math.sin(tilt) + z * Math.cos(tilt)]; const d = 262 / (1 - z * 0.16); return [CX + x * d, CY + y * d, z, w]; });
+    const core = () => { const s = 1 + 0.06 * wave(t, 4), r = 170 * s, gg = c.createRadialGradient(CX, CY, 0, CX, CY, r); gg.addColorStop(0, 'rgba(255,255,255,1)'); gg.addColorStop(0.2, 'rgba(170,255,220,.95)'); gg.addColorStop(0.5, 'rgba(90,240,190,.35)'); gg.addColorStop(1, 'rgba(90,240,190,0)'); c.fillStyle = gg; c.fillRect(CX - r, CY - r, 2 * r, 2 * r); for (let i = 0; i < 26; i++) { const q = TAU * (i / 26 + t), v = (i * 0.618) % 1, R = 64 + 20 * wave(t, 2, v), y = (v - 0.5) * 120; c.fillStyle = i % 3 ? '#d8fff0' : '#ffd98a'; const S = 4 + 3 * Math.sin(q); c.fillRect(CX + R * Math.cos(q) - S, CY + y + 18 * Math.sin(q) - S, 2 * S, 2 * S); } };
+    const Q = F.map((f) => ({f, z: f.reduce((s, i) => s + P[i][2], 0) / 4, w: f.reduce((s, i) => s + P[i][3], 0) / 4})).sort((m, n) => m.z - n.z); let done = false;
+    for (const q of Q) { if (!done && q.z > 0) { core(); done = true; } const p = q.f.map((i) => P[i]), ar = Math.abs((p[1][0] - p[0][0]) * (p[3][1] - p[0][1]) - (p[3][0] - p[0][0]) * (p[1][1] - p[0][1])) / 90000, k = (q.w + 1) / 2, gr = c.createLinearGradient(p[0][0], p[0][1], p[2][0], p[2][1]); gr.addColorStop(0, `rgba(${150 - 40 * k},${170 + 80 * k},255,${0.05 + 0.13 * Math.min(1, ar)})`); gr.addColorStop(1, `rgba(${190 - 90 * k},${140 + 115 * k},${230 - 20 * k},.05)`); c.fillStyle = gr; c.beginPath(); p.forEach((v, i) => (i ? c.lineTo(v[0], v[1]) : c.moveTo(v[0], v[1]))); c.closePath(); c.fill(); }
+    if (!done) core();
+    c.lineCap = 'round'; E.map(([i, j]) => ({i, j, z: P[i][2] + P[j][2], w: (P[i][3] + P[j][3]) / 2})).sort((m, n) => m.z - n.z).forEach((e) => { const p = P[e.i], q = P[e.j], k = (e.w + 1) / 2, o = 0.55 + 0.2 * e.z; [[17, 0.12], [8, 0.35], [3.6, 1]].forEach(([w, al]) => { const gr = c.createLinearGradient(p[0], p[1], q[0], q[1]), col = (h: number) => `rgba(${Math.round(176 - 60 * h)},${Math.round(130 + 125 * h)},${Math.round(255 - 50 * h)},${Math.max(0.12, o) * al})`; gr.addColorStop(0, col((p[3] + 1) / 2)); gr.addColorStop(1, col((q[3] + 1) / 2)); c.strokeStyle = gr; c.lineWidth = w * (0.6 + 0.6 * k); c.beginPath(); c.moveTo(p[0], p[1]); c.lineTo(q[0], q[1]); c.stroke(); }); const u = (t * 4 + e.i * 0.13 + e.j * 0.07) % 1; c.fillStyle = `rgba(255,255,255,${Math.sin(Math.PI * u) * o})`; c.beginPath(); c.arc(p[0] + (q[0] - p[0]) * u, p[1] + (q[1] - p[1]) * u, 4.5, 0, TAU); c.fill(); });
+    P.forEach((p) => { const r = 9 + 7 * (p[3] + 1) * 0.5 + 3 * p[2], gg = c.createRadialGradient(p[0], p[1], 0, p[0], p[1], r * 3); gg.addColorStop(0, '#fff'); gg.addColorStop(0.3, 'rgba(160,255,220,.9)'); gg.addColorStop(1, 'rgba(120,240,210,0)'); c.fillStyle = gg; c.fillRect(p[0] - r * 3, p[1] - r * 3, r * 6, r * 6); });
+  });
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', width: W, height: H}} />;
+};
