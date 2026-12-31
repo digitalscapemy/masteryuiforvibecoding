@@ -3,3 +3,8 @@ M352-StraitFerry
 M353-MahyaLamps
 M354-HillTram
 M355-BazaarAerial
+M356-FoodTruck
+M357-ShopShutters
+M358-FlatbreadOven
+M359-PortCranes
+M360-MetroMap
