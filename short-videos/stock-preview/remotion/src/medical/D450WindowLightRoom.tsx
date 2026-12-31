@@ -1,0 +1,40 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Bilik pesakit tunggal yang kosong: petak cahaya matahari melintasi lantai dan dinding, langsir nipis bernafas, laut di luar. Minimal; ruang teks dinding kiri. */
+export const D450WindowLightRoom: React.FC = () => {
+  const t = useT(), s = wave(t, 1), k = s * 170, warm = 0.55 + 0.12 * wave(t, 1, 0.25);
+  const pane = (i: number, j: number) => { const x = 940 + i * 176, y = 846 + j * 78, sk = -0.95, X = (u: number, v: number) => `${(x + u + (v - 846) * sk + k * (0.6 + (v - 846) / 420)).toFixed(1)} ${v.toFixed(1)}`; return `M${X(0, y)}L${X(158, y)}L${X(158, y + 66)}L${X(0, y + 66)}Z`; };
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs>
+        <linearGradient id="lw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#efe4d2" /><stop offset="1" stopColor="#f9f2e4" /></linearGradient><linearGradient id="rw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#dccfbb" /><stop offset="1" stopColor="#c9b99f" /></linearGradient><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#d9bf9c" /><stop offset="1" stopColor="#b8956b" /></linearGradient>
+        <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8cc8ee" /><stop offset="1" stopColor="#e4f3f6" /></linearGradient><linearGradient id="se" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#5aa6cc" /><stop offset="1" stopColor="#2f7fae" /></linearGradient><linearGradient id="ct" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#fff" stopOpacity="0.92" /><stop offset="0.5" stopColor="#eef3f3" stopOpacity="0.8" /><stop offset="1" stopColor="#fff" stopOpacity="0.92" /></linearGradient>
+        <radialGradient id="gl"><stop offset="0" stopColor="#fff8e0" stopOpacity="0.75" /><stop offset="1" stopColor="#fff8e0" stopOpacity="0" /></radialGradient><clipPath id="wn"><rect x={930} y={150} width={620} height={470} /></clipPath><clipPath id="fc"><path d="M0 1080L560 800H1640L1920 900V1080Z" /></clipPath><linearGradient id="ry" x1="0.3" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff4d0" stopOpacity="0.6" /><stop offset="1" stopColor="#fff4d0" stopOpacity="0" /></linearGradient>
+      </defs>
+      <rect width={W} height={H} fill="url(#lw)" /><path d="M0 0L560 60V800L0 1080Z" fill="#e2d5c0" /><path d="M1640 60L1920 0V900L1640 800Z" fill="url(#rw)" /><path d="M0 0H1920L1640 60H560Z" fill="#fffaf0" /><path d="M0 1080L560 800H1640L1920 900V1080Z" fill="url(#fl)" />
+      {Array.from({length: 13}, (_, i) => <path key={i} d={`M${560 + i * 90} 800L${-700 + i * 290} 1080`} stroke="#9c7748" strokeWidth={2.6} opacity={0.35} />)}<path d="M0 1064L560 784H1640L1920 884" stroke="#fffaf0" strokeWidth={17} fill="none" strokeLinejoin="round" />
+      <path d="M560 60V790M1640 60V790" stroke="#b5a184" strokeWidth={3} opacity={0.5} />
+      {/* cahaya di dinding kiri */}
+      <path d={`M${150 + k * 0.5} ${330}L${330 + k * 0.5} ${318}L${330 + k * 0.5} ${600}L${150 + k * 0.5} ${640}Z`} fill="#fff1c4" opacity={0.5 * warm} />
+      {/* tingkap */}
+      <rect x={904} y={124} width={672} height={522} rx={5} fill="#fffaf0" /><g clipPath="url(#wn)"><rect x={930} y={150} width={620} height={300} fill="url(#sk)" />{[[0.1, 230, 1], [0.6, 300, 0.7]].map(([p, y, z], i) => <path key={i} transform={`translate(${860 + ((p + t) % 1) * 780} ${y}) scale(${z})`} d="M-90 20C-110 4 -84 -18 -60 -12C-50 -44 -4 -44 8 -20C28 -38 66 -26 62 -4C88 -6 92 20 74 20Z" fill="#fff" opacity={0.95} />)}<rect x={930} y={430} width={620} height={200} fill="url(#se)" />{Array.from({length: 26}, (_, i) => { const r = mulberry32(i + 2), y = 438 + r() ** 1.3 * 170; return <rect key={i} x={930 + r() * 600 + wave(t, 1, r()) * 14} y={y} width={14 + (y - 430) * 0.4} height={3} rx={1.5} fill="#fff" opacity={0.3 + 0.35 * wave(t, 2 + (i % 2), r())} />; })}<path d="M930 440C980 400 1040 404 1080 420C1120 410 1150 430 1170 442Z" fill="#7fae8c" /><g transform={`translate(${1330 + wave(t, 1) * 30} ${446 + wave(t, 2) * 3}) rotate(${wave(t, 2, 0.2) * 3})`}><path d="M-26 0H26L16 12H-16Z" fill="#fff" /><path d="M0 -4V-56L30 -8Z" fill="#fff" /><path d="M-4 -8V-46L-22 -8Z" fill="#ffd9a8" /></g></g>
+      <path d="M1240 150V620M930 385H1550" stroke="#fffaf0" strokeWidth={17} /><rect x={930} y={150} width={620} height={470} fill="none" stroke="#d9ccb4" strokeWidth={4} /><path d="M880 640H1600V668H880Z" fill="#fff" /><path d="M880 664H1600V674H880Z" fill="#c9b99f" />
+      <ellipse cx={1240} cy={390} rx={620} ry={440} fill="url(#gl)" opacity={0.42} />
+      {/* langsir */}
+      <path d="M840 96H1640" stroke="#a98a5e" strokeWidth={11} strokeLinecap="round" />{[0, 1].map((q) => <g key={q}>{[0, 1, 2, 3, 4].map((i) => { const x = (q ? 1480 : 860) + i * 27, v = (0.5 + 0.5 * wave(t, 1, 0.1)) * (q ? -1 : 1) * 38 + wave(t, 2, i * 0.1 + q * 0.3) * 13; return <path key={i} d={`M${x} 98H${x + 29}C${x + 30 + v * 0.3} 320 ${x + 24 + v} 560 ${x + 33 + v * 1.3} 764H${x - 4 + v * 1.3}C${x - 6 + v} 560 ${x - 2 + v * 0.3} 320 ${x} 98Z`} fill="url(#ct)" />; })}</g>)}
+      {/* petak cahaya lantai */}
+      <g clipPath="url(#fc)">{[0, 1, 2, 3].map((i) => [0, 1, 2].map((j) => <path key={`${i}${j}`} d={pane(i, j)} fill="#fff3c9" opacity={0.75 * warm + 0.12} />))}</g>
+      <path d={`M930 150L1550 150L${1560 + k} 1080H${700 + k}Z`} fill="url(#ry)" opacity={0.42 * warm + 0.1} />
+      {/* kerusi */}
+      <g transform="translate(1390 900)"><path d="M-150 34C-60 6 120 6 190 30C120 56 -80 60 -150 34Z" fill="#6b4c2c" opacity={0.32} transform={`translate(${-40 - s * 16} 8)`} /><path d="M-92 0L-104 40M96 0L108 40M-70 -10L-76 22M76 -10L82 22" stroke="#8a6238" strokeWidth={13} strokeLinecap="round" /><path d="M-96 -110C-108 -250 -70 -290 0 -290C70 -290 108 -250 96 -110Z" fill="#7fa8b8" /><path d="M40 -284C90 -270 106 -220 96 -110H60C66 -200 62 -250 40 -284Z" fill="#658e9f" /><path d="M-122 -120C-124 -150 -84 -156 -80 -120V-60H80V-120C84 -156 124 -150 122 -120V-20C120 4 100 6 80 6H-80C-100 6 -120 4 -122 -20Z" fill="#8fb8c7" /><path d="M-82 -84C-60 -104 60 -104 82 -84V-44H-82Z" fill="#a9cdd9" /><path d="M-64 -230C-50 -262 -20 -272 10 -272" stroke="#b9d9e3" strokeWidth={9} fill="none" strokeLinecap="round" /><path d="M-30 -96C-50 -150 -20 -190 26 -184C66 -176 62 -110 40 -92Z" fill="#ffd9a0" /></g>
+      {/* hujung katil */}
+      <g><path d="M-40 1010L250 890C290 876 330 876 360 890L560 960C590 974 580 1000 550 1012L380 1090H-40Z" fill="#fff" /><path d="M-40 1040L250 916C290 902 330 904 360 916L500 966L330 1090H-40Z" fill="#e4eef0" /><path d="M-40 990L200 890L420 970L180 1090H-40Z" fill="#8fb8c7" /><path d="M-40 990L200 890L250 908L0 1020L-40 1040Z" fill="#a9cdd9" /></g>
+      {/* meja sisi + gelas */}
+      <g transform="translate(720 880)"><ellipse cx={-26} cy={46} rx={96} ry={13} fill="#6b4c2c" opacity={0.3} /><path d="M-52 -96L-64 44M52 -96L64 44" stroke="#8a6238" strokeWidth={11} strokeLinecap="round" /><ellipse cy={-100} rx={86} ry={20} fill="#c99a63" /><ellipse cy={-106} rx={86} ry={20} fill="#e0b680" /><path d="M-40 -170H-2L-6 -110H-36Z" fill="#cfeaf2" opacity={0.85} /><path d="M-38 -142H-4L-6 -110H-36Z" fill="#9fd4e4" opacity={0.9} /><path d="M16 -140C16 -156 56 -156 56 -140L50 -108H22Z" fill="#fff" />{[-26, 0, 24].map((r, i) => <g key={r} transform={`translate(36 -146) rotate(${r + wave(t, 2, i * 0.2) * 3})`}><path d="M0 0V-78" stroke="#6f9a6b" strokeWidth={5} />{[0, 72, 144, 216, 288].map((a) => <ellipse key={a} transform={`translate(0 -84) rotate(${a})`} cy={-12} rx={8} ry={13} fill={i === 1 ? '#fff' : '#ffc2a8'} />)}<circle cy={-84} r={6} fill="#ffcf5e" /></g>)}</g>
+      {Array.from({length: 34}, (_, i) => { const r = mulberry32(i + 30), u = (r() + t) % 1; return <circle key={i} cx={760 + r() * 820 + wave(t, 1, r()) * 40} cy={960 - u * 700} r={1.5 + r() * 2.6} fill="#fffbe8" opacity={0.85 * Math.sin(Math.PI * u)} />; })}
+      <path d={`M0 ${0}`} data-t={TAU} />
+    </svg></AbsoluteFill>
+  );
+};
