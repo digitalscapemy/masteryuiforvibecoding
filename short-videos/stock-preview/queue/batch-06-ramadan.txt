@@ -12,7 +12,6 @@ M261-MilkyWaySalt
 M262-ObservatoryDome
 M263-MeridianArc
 M264-EyepieceHilal
-M265-SlotCanyonSky
 M266-OrreryTable
 M267-PaperGears
 M268-LongcaseClock
@@ -48,3 +47,4 @@ M299-TusiCouple
 M300-BeaconChain
 M284-FlowerClock
 M287-TidePredictor
+M265-BrassTelescope
