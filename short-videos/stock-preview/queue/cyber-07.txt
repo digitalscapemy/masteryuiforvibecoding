@@ -43,3 +43,8 @@ Y342-PatchConveyor
 Y343-HiddenCamBloom
 Y344-FaradayPouch
 Y345-LostPhoneBeach
+Y346-TravelGadgets
+Y347-ScooterLockdown
+Y348-ArcadeHaywire
+Y349-DeviceMandala
+Y350-GadgetPattern

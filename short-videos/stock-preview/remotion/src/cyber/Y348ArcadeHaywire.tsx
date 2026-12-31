@@ -8,7 +8,7 @@ const xy = (x: number, y: number, z = 0) => [OX + (x - y) * S * 0.866, OY + (x +
 const p = (x: number, y: number, z = 0) => xy(x, y, z).map((v) => v.toFixed(1)).join(' ');
 const F = (...q: [number, number, number][]) => 'M' + q.map((v) => p(...v)).join('L') + 'Z';
 const TK = (() => { const r = mulberry32(19); return Array.from({length: 22}, () => ({p: r(), vx: 1.2 + r() * 3.6, vy: (r() - 0.35) * 3.4, h: 1.4 + r() * 2.4, k: 1 + Math.floor(r() * 2), s: r()})); })();
-const FL = (() => { const o: [number, number, number][] = []; for (let i = -7; i < 13; i++) for (let j = -7; j < 11; j++) o.push([i, j, (i + j + 40) % 2]); return o; })();
+const FL = (() => { const o: [number, number, number][] = []; for (let i = -1; i < 27; i++) for (let j = -1; j < 14; j++) o.push([i, j, (i + j + 40) % 2]); return o; })();
 // profil sisi (y,z) mesin; muka depan di y+
 const PROF: [number, number][] = [[0, 0], [3.1, 0], [3.1, 2.7], [3.5, 3.1], [3.5, 3.4], [2.35, 3.95], [1.75, 6.5], [2.6, 6.9], [2.6, 7.9], [0, 7.9]];
 
@@ -17,14 +17,14 @@ export const Y348ArcadeHaywire: React.FC = () => {
   const face = (i: number) => { const a = PROF[i], b = PROF[i + 1]; return F([0, a[0], a[1]], [XW, a[0], a[1]], [XW, b[0], b[1]], [0, b[0], b[1]]); };
   const on = (u: number, a: [number, number], b: [number, number], v: number) => p(u * XW, a[0] + (b[0] - a[0]) * v, a[1] + (b[1] - a[1]) * v);
   const sA = PROF[5], sB = PROF[6], kA = PROF[4], kB = PROF[5], cell = (i: number, j: number) => { const u0 = 0.1 + i * 0.08, v0 = 0.1 + j * 0.1; return `M${on(u0, sA, sB, v0)}L${on(u0 + 0.074, sA, sB, v0)}L${on(u0 + 0.074, sA, sB, v0 + 0.09)}L${on(u0, sA, sB, v0 + 0.09)}Z`; };
-  const mode = Math.floor(t * 4);
+  const mode = Math.floor(t * 4 + 0.5) % 4;
   return (
     <AbsoluteFill style={{background: '#ff7f66'}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
         <defs><linearGradient id="wl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#ff9a80" /><stop offset="1" stopColor="#f0604f" /></linearGradient><radialGradient id="gl"><stop offset="0" stopColor="#fff1c4" stopOpacity="0.75" /><stop offset="1" stopColor="#fff1c4" stopOpacity="0" /></radialGradient></defs>
-        <rect width={W} height={H} fill="url(#wl)" /><path d={`M${p(-1.2, -1.2, 11)}L${p(16, -1.2, 11)}L${p(16, -1.2, 0)}L${p(-1.2, -1.2, 0)}Z`} fill="#f4735f" /><path d={`M${p(-1.2, -1.2, 11)}L${p(-1.2, 14, 11)}L${p(-1.2, 14, 0)}L${p(-1.2, -1.2, 0)}Z`} fill="#ff8b74" />
-        {Array.from({length: 9}, (_, i) => <path key={i} d={`M${p(i * 2, -1.2, 0)}L${p(i * 2, -1.2, 11)}M${p(-1.2, i * 2, 0)}L${p(-1.2, i * 2, 11)}`} stroke="#ffb09c" strokeWidth={3} opacity={0.5} />)}
-        {FL.filter(([i, j]) => i >= -1.2 && j >= -1.2).map(([i, j, k], n) => <path key={n} d={F([i - 0.2, j - 0.2, 0], [i + 0.8, j - 0.2, 0], [i + 0.8, j + 0.8, 0], [i - 0.2, j + 0.8, 0])} fill={k ? '#2a3a6e' : '#f7ead2'} />)}
+        <rect width={W} height={H} fill="url(#wl)" /><path d={`M${p(-1.2, -1.2, 11)}L${p(27, -1.2, 11)}L${p(27, -1.2, 0)}L${p(-1.2, -1.2, 0)}Z`} fill="#f4735f" /><path d={`M${p(-1.2, -1.2, 11)}L${p(-1.2, 14, 11)}L${p(-1.2, 14, 0)}L${p(-1.2, -1.2, 0)}Z`} fill="#ff8b74" />
+        {Array.from({length: 14}, (_, i) => <path key={i} d={`M${p(i * 2, -1.2, 0)}L${p(i * 2, -1.2, 11)}M${p(-1.2, i * 2, 0)}L${p(-1.2, i * 2, 11)}`} stroke="#ffb09c" strokeWidth={3} opacity={0.5} />)}
+        {FL.filter(([i, j]) => Math.abs(xy(i, j)[0] - 960) < 1080 && xy(i, j)[1] < 1160).map(([i, j, k], n) => <path key={n} d={F([i - 0.2, j - 0.2, 0], [i + 0.8, j - 0.2, 0], [i + 0.8, j + 0.8, 0], [i - 0.2, j + 0.8, 0])} fill={k ? '#2a3a6e' : '#f7ead2'} />)}
         {/* neon dinding: bintang & petir */}
         {[[7, 7.4, 0], [10.4, 6.2, 1]].map(([x, z, k]) => { const [a, b] = xy(x, -1.15, z), o = 0.55 + 0.45 * wave(t, 4, k * 0.5); return <g key={k} transform={`matrix(0.866 0.5 0 1 ${a} ${b})`} fill="none" strokeLinejoin="round" strokeLinecap="round"><path d={k ? 'M14 -70L-34 12H-2L-14 74L36 -12H4Z' : 'M0 -66L19 -20L66 -18L30 12L42 58L0 32L-42 58L-30 12L-66 -18L-19 -20Z'} stroke="#fff1c4" strokeWidth={26} opacity={0.22 * o} /><path d={k ? 'M14 -70L-34 12H-2L-14 74L36 -12H4Z' : 'M0 -66L19 -20L66 -18L30 12L42 58L0 32L-42 58L-30 12L-66 -18L-19 -20Z'} stroke={k ? '#ffe066' : '#fff7e6'} strokeWidth={10} opacity={0.4 + 0.6 * o} /></g>; })}
         {/* bayang */}
