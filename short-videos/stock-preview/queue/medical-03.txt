@@ -37,3 +37,7 @@ D136-VeinLeaf
 D137-ContourHeart
 D138-StringCardioid
 D139-VectorLoop
+D140-CrimsonDelta
+D141-CardiacCycleDial
+D142-HeartBalloon
+D143-HeartMetronome
