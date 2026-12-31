@@ -11,7 +11,7 @@ const SLOT = Array.from({length: 9}, (_, i) => ({x: ((i % 3) - 1) * 84 + (Math.f
 const BALL = Array.from({length: 9}, () => ({x: R() * W, y: R() * 720, r: 24 + R() * 90, p: R()}));
 
 export const Y246TimeCapsule: React.FC = () => {
-  const t = useT();
+  const t = (useT() + 0.62) % 1;
   const open = ss(t / 0.12) - ss((t - 0.76) / 0.12), gone = ss((t - 0.9) / 0.08), pulse2 = Math.exp(-(((t - 0.885) / 0.03) ** 2));
   const ly = 470 - 235 * open, tilt = 14 * open;
   return (

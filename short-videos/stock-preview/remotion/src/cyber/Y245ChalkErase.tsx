@@ -22,7 +22,7 @@ const DOT = Array.from({length: 230}, () => ({x: R() * W, y: R() * 940, r: 0.7 +
 const S3 = (u: number) => { const x = Math.min(1, Math.max(0, u)); return x * x * x * (x * (6 * x - 15) + 10); };
 
 export const Y245ChalkErase: React.FC = () => {
-  const t = useT();
+  const t = (useT() + 0.5) % 1;
   // 0-.42 rajah dilukis dari kiri ke kanan, .42-.58 kekal, .58-.92 dipadam, .92-1 pemadam kembali
   const er = Math.min(1, Math.max(0, (t - 0.58) / 0.32)), front = 120 + er * 1020, erasing = t > 0.58 && t < 0.9;
   const ex = t > 0.5 ? (t < 0.58 ? 1500 + (120 - 1500) * ((x) => x * x * (3 - 2 * x))((t - 0.5) / 0.08) : t < 0.9 ? front : front + (1500 - front) * ((x) => x * x * (3 - 2 * x))((t - 0.9) / 0.1)) : 1500;

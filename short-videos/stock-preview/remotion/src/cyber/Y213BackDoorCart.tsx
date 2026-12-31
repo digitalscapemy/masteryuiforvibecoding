@@ -20,7 +20,7 @@ const Cart: React.FC<{rot: number; j: number; t: number}> = ({rot, j, t}) => (
 );
 
 export const Y213BackDoorCart: React.FC = () => {
-  const t = useT();
+  const t = (useT() + 0.45) % 1;
   const u = ss(0.12, 0.9, t) * 0.5 + 0.5 * Math.min(1, Math.max(0, (t - 0.12) / 0.78)), cx = 690 + u * 1490;
   const op = ss(0.02, 0.14, t) * (1 - ss(0.58, 0.72, t)), dw = DW * (1 - 0.86 * op), lit = 0.18 + 0.82 * op;
   const fl = 0.92 + 0.05 * wave(t, 9) + 0.03 * wave(t, 23);

@@ -7,7 +7,7 @@ const NX = 74, NZ = 46, K = 3; // 3 titisan setiap loop
 const F: [number, number, number][] = [[-1, -0.62, 0.07], [-0.3, -0.62, 0.07], [-0.12, -0.44, 0.07], [1, -0.44, 0.07], [1, 0.62, 0.07], [-1, 0.62, 0.07]];
 
 export const Y250WireRipple: React.FC = () => {
-  const t = useT(), ref = useRef<HTMLCanvasElement>(null);
+  const t = (useT() + 0.1) % 1, ref = useRef<HTMLCanvasElement>(null);
   useLayoutEffect(() => {
     const g = ref.current!.getContext('2d', {willReadFrequently: true})!; g.setTransform(2, 0, 0, 2, 0, 0);
     let b = g.createLinearGradient(0, 0, 0, H); b.addColorStop(0, '#04100e'); b.addColorStop(0.42, '#0f3f38'); b.addColorStop(0.5, '#12503f'); b.addColorStop(1, '#030b0b'); g.fillStyle = b; g.fillRect(0, 0, W, H);

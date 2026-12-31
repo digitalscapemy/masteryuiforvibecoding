@@ -13,7 +13,7 @@ const S = 300, WH = ['#ffffff', '#dfe8f0', '#b9c8d6'], BL = ['#7fb8f0', '#3f86d6
 const ell = (x: number, y: number, z: number, r: number) => { const [a, b] = I(x, y, z); return {cx: a, cy: b, rx: r * 1.225, ry: r * 0.707}; };
 
 export const Y227NasExploded: React.FC = () => {
-  const t = useT(), e0 = 0.5 - 0.5 * Math.cos(6.2832 * t), e = e0 * e0 * (3 - 2 * e0), ex = 0.12 + 0.88 * e;
+  const t = (useT() + 0.42) % 1, e0 = 0.5 - 0.5 * Math.cos(6.2832 * t), e = e0 * e0 * (3 - 2 * e0), ex = 0.12 + 0.88 * e;
   const z = {base: -330 + 170 * (1 - ex), pcb: -330 + 26 + 90 * ex + 170 * (1 - ex), drv: -330 + 44 + 220 * ex + 170 * (1 - ex), lid: -330 + 270 + 440 * ex + 170 * (1 - ex)};
   const side = 210 * ex;
   return (
