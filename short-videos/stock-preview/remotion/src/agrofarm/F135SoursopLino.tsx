@@ -11,8 +11,8 @@ const Leaf: React.FC<{x: number; y: number; a: number; s: number; t: number; p: 
   <g transform={`translate(${x} ${y}) rotate(${a + wave(t, 1, p) * 4}) scale(${s})`}>
     <path d={LEAF} fill={PA} stroke={PA} strokeWidth={22} strokeLinejoin="round" /><path d={LEAF} fill={lime ? LIME : INK} />{lime && <path d={LEAF} fill="none" stroke={INK} strokeWidth={9} />}
     <path d="M0 0C160 -10 340 -8 520 0C340 10 160 10 0 0Z" fill={lime ? INK : PA} />
-    <g fill="none" stroke={lime ? INK : PA} strokeLinecap="round">{VEIN.map((v, i) => <g key={i}><path d={v.up} strokeWidth={6} /><path d={v.dn} strokeWidth={6} /></g>)}</g>
-    <path d={VEIN.flatMap((v, i) => v.cut.flatMap(([cx, h, l], k) => { const g = 1 + 0.55 * wave(t, 2, -i * 0.07 - k * 0.05 + p); return h > 12 ? [gouge(cx, -h, -0.5, l * g, 2.6), gouge(cx, h, 0.5, l * g, 2.6)] : []; })).join('')} fill={lime ? INK : PA} />
+    <g clipPath="url(#lc)"><g fill="none" stroke={lime ? INK : PA} strokeLinecap="round">{VEIN.map((v, i) => <g key={i}><path d={v.up} strokeWidth={6} /><path d={v.dn} strokeWidth={6} /></g>)}</g>
+    <path d={VEIN.flatMap((v, i) => v.cut.flatMap(([cx, h, l], k) => { const g = 1 + 0.55 * wave(t, 2, -i * 0.07 - k * 0.05 + p); return h > 12 ? [gouge(cx, -h, -0.5, l * g, 2.6), gouge(cx, h, 0.5, l * g, 2.6)] : []; })).join('')} fill={lime ? INK : PA} /></g>
   </g>
 );
 const FR = 'M-6 -300C90 -306 168 -236 194 -120C220 0 196 150 120 246C76 302 20 330 -34 322C-130 306 -196 210 -212 90C-226 -30 -196 -170 -122 -250C-90 -284 -48 -298 -6 -300Z';
@@ -32,11 +32,11 @@ export const F135SoursopLino: React.FC = () => {
   return (
     <AbsoluteFill style={{background: PA}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
-        <defs><pattern id="ik" width="190" height="190" patternUnits="userSpaceOnUse">{Array.from({length: 150}, (_, i) => <circle key={i} cx={(i * 73.7) % 190} cy={(i * 41.3) % 190} r={0.7 + ((i * 11) % 7) * 0.28} fill={PA} opacity={0.5} />)}</pattern><linearGradient id="fa" x1="0" y1="0" x2="1" y2="0"><stop offset="0.22" stopColor="#000" /><stop offset="0.5" stopColor="#fff" /></linearGradient><mask id="fm"><rect width={W} height={H} fill="url(#fa)" /></mask></defs>
+        <defs><clipPath id="lc"><path d={LEAF} /></clipPath><pattern id="ik" width="190" height="190" patternUnits="userSpaceOnUse">{Array.from({length: 150}, (_, i) => <circle key={i} cx={(i * 73.7) % 190} cy={(i * 41.3) % 190} r={0.7 + ((i * 11) % 7) * 0.28} fill={PA} opacity={0.5} />)}</pattern><linearGradient id="fa" x1="0" y1="0" x2="1" y2="0"><stop offset="0.22" stopColor="#000" /><stop offset="0.5" stopColor="#fff" /></linearGradient><mask id="fm"><rect width={W} height={H} fill="url(#fa)" /></mask></defs>
         <rect width={W} height={H} fill={PA} />
         {/* alur cukilan memancar keluar, mengalir */}
         <g mask="url(#fm)"><path d={BGC.map((b) => { const u = (b.p + t) % 1, d = b.d + u * 110, k = Math.sin(Math.PI * u); return gouge(CX + Math.cos(b.a) * d, CY + Math.sin(b.a) * d, b.a, b.l * k, b.w); }).join('')} fill={INK} opacity={0.85} /></g>
-        <Leaf x={1240} y={170} a={168} s={1.1} t={t} p={0.1} lime /><Leaf x={1360} y={160} a={8} s={1.12} t={t} p={0.4} /><Leaf x={1270} y={190} a={132} s={1.05} t={t} p={0.6} /><Leaf x={1350} y={200} a={46} s={1.08} t={t} p={0.85} lime />
+        <Leaf x={1240} y={170} a={168} s={1.1} t={t} p={0.1} lime /><Leaf x={1360} y={160} a={12} s={0.96} t={t} p={0.4} /><Leaf x={1270} y={190} a={132} s={1.05} t={t} p={0.6} /><Leaf x={1350} y={200} a={46} s={1.08} t={t} p={0.85} lime />
         {/* dahan */}
         <g><path d="M1960 40C1760 84 1560 120 1340 128C1180 134 1020 110 880 60L890 36C1040 84 1180 98 1330 90C1540 80 1750 40 1930 -20Z" fill={PA} stroke={PA} strokeWidth={26} strokeLinejoin="round" /><path d="M1960 40C1760 84 1560 120 1340 128C1180 134 1020 110 880 60L890 36C1040 84 1180 98 1330 90C1540 80 1750 40 1930 -20Z" fill={INK} /><path d={Array.from({length: 34}, (_, i) => gouge(920 + i * 29, 74 + Math.sin((i / 34) * 3) * 34 - Math.max(0, i - 20) * 4.4, i < 18 ? 0.2 - i * 0.012 : -0.15, 24, 2.6)).join('')} fill={PA} /></g>
         <g transform={`translate(1306 108) rotate(${wave(t, 1, 0.05) * 5})`}>

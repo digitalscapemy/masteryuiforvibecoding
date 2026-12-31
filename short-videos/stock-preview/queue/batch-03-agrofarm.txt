@@ -28,3 +28,8 @@ F127-PlumNeon
 F128-PersimmonCurtain
 F129-PixelOrchard
 F130-KumquatTurntable
+F131-SmoothieVortex
+F132-PopsicleDrip
+F133-OrangePeelHelix
+F134-BananaRipen
+F135-SoursopLino

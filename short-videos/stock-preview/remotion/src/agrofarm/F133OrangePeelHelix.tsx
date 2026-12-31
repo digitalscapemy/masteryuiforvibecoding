@@ -3,7 +3,7 @@ import {AbsoluteFill} from 'remotion';
 import {H, mulberry32, TAU, useT, W} from '../lib';
 
 /** Oren dikupas: jalur kulit berpilin 3D mengelilingi isi, mengembang dan merapat sambil berputar. Ruang teks kiri. */
-const CX = 1290, CY = 530, S = 250, F = 6, TILT = 0.3, TURN = 4.2, NU = 250, NV = 6;
+const CX = 1290, CY = 530, S = 200, F = 6, TILT = 0.3, TURN = 5, NU = 480, NV = 6;
 type V = [number, number, number];
 const PORE = (() => { const r = mulberry32(7); return Array.from({length: NU * NV * 2}, () => [r(), r(), r()]); })();
 
@@ -26,15 +26,15 @@ export const F133OrangePeelHelix: React.FC = () => {
     }
     // kulit: jalur berpilin dari kutub atas ke bawah
     const rib = (u: number, v: number, th: number): V => { // u 0..1 panjang, v -.5...5 lebar, th tebal
-      const w = (1 / TURN) * 0.94 * (1 + op * 0.12), ph = Math.max(0.0, Math.min(1, (u * (TURN - 1) + 0.5 + v * 0.98) / TURN)) * Math.PI, ang = rot + u * TURN * TAU * (1 - op * 0.16), low = Math.max(0, u - 0.15), r = (1.02 + th) * (1 + op * (0.16 + low * 0.42)), y = Math.cos(ph) * (1.0 + th) * (1 + op * 0.36) - op * low * 0.34 + op * 0.16;
-      return [Math.cos(ang) * Math.sin(ph) * r + 0 * w, y, Math.sin(ang) * Math.sin(ph) * r];
+      const ph = Math.max(0.0, Math.min(1, (u * (TURN - 1) + 0.5 + v * 0.98) / TURN)) * Math.PI, ang = rot + u * TURN * TAU * (1 - op * 0.16), pc = Math.max(0, Math.min(1, (u * (TURN - 1) + 0.5) / TURN)) * Math.PI, r = (1.02 + th) * Math.sin(ph) + op * (0.1 + 0.42 * Math.sin(pc) + 0.12 * u), y = (1.02 + th) * Math.cos(ph) + op * Math.cos(pc) * 0.92;
+      return [Math.cos(ang) * r, y, Math.sin(ang) * r];
     };
     for (let i = 0; i < NU; i++) for (let j = 0; j < NV; j++) {
       const u0 = i / NU, u1 = (i + 1) / NU, v0 = j / NV - 0.5, v1 = (j + 1) / NV - 0.5, a = rib(u0, v0, 0), b = rib(u1, v0, 0), c = rib(u1, v1, 0), d = rib(u0, v1, 0), e1 = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], e2 = [d[0] - a[0], d[1] - a[1], d[2] - a[2]];
       let n = [e1[1] * e2[2] - e1[2] * e2[1], e1[2] * e2[0] - e1[0] * e2[2], e1[0] * e2[1] - e1[1] * e2[0]]; const l = Math.hypot(...n) || 1, mid = [(a[0] + c[0]) / 2, (a[1] + c[1]) / 2, (a[2] + c[2]) / 2], sg = n[0] * mid[0] + n[2] * mid[2] + n[1] * mid[1] * 0.4 < 0 ? -1 : 1; n = n.map((q) => (q / l) * sg);
-      const p = [a, b, c, d].map(P), view = [-mid[0] * 0.17, -mid[1] * 0.17 + st, ct], front = n[0] * view[0] + n[1] * view[1] + n[2] * view[2] > 0, k = front ? 1 : -1, li = 0.55 + 0.55 * Math.max(0, (n[0] * -0.45 + n[1] * 0.6 + n[2] * 0.62) * k), edge = j === 0 || j === NV - 1, q = PORE[i * NV + j];
+      const p = [a, b, c, d].map(P), view = [-mid[0] * 0.17, -mid[1] * 0.17 + st, ct], front = n[0] * view[0] + n[1] * view[1] + n[2] * view[2] > 0, k = front ? 1 : -1, li = (front ? 0.55 : 0.72) + (front ? 0.55 : 0.3) * Math.max(0, (n[0] * -0.45 + n[1] * 0.6 + n[2] * 0.62) * k), edge = j === 0 || j === NV - 1, q = PORE[i * NV + j];
       items.push({z: (p[0][2] + p[2][2]) / 2, f: () => {
-        const cc = front ? [250, 136, 22] : edge ? [255, 214, 150] : [255, 240, 208], sp = front ? Math.max(0, n[0] * -0.24 + n[1] * 0.45 + n[2] * 0.86) ** 22 * 60 : 0; g.fillStyle = g.strokeStyle = `rgb(${cc.map((v) => Math.min(255, v * li + sp) | 0).join(',')})`; g.lineWidth = 1.2; g.beginPath(); p.forEach((w, x) => (x ? g.lineTo(w[0], w[1]) : g.moveTo(w[0], w[1]))); g.closePath(); g.fill(); g.stroke();
+        const cc = front ? [250, 136, 22] : edge ? [255, 214, 150] : [255, 236, 196], sp = front ? Math.max(0, n[0] * -0.24 + n[1] * 0.45 + n[2] * 0.86) ** 22 * 60 : 0; g.fillStyle = g.strokeStyle = `rgb(${cc.map((v) => Math.min(255, v * li + sp) | 0).join(',')})`; g.lineWidth = 1.2; g.beginPath(); p.forEach((w, x) => (x ? g.lineTo(w[0], w[1]) : g.moveTo(w[0], w[1]))); g.closePath(); g.fill(); g.stroke();
         if (front) for (let m = 0; m < 2; m++) { const w = PORE[(i * NV + j + m * NU * NV) % PORE.length], x = p[0][0] + (p[1][0] - p[0][0]) * w[0] + (p[3][0] - p[0][0]) * w[1], y = p[0][1] + (p[1][1] - p[0][1]) * w[0] + (p[3][1] - p[0][1]) * w[1]; g.fillStyle = `rgba(190,80,6,${0.4})`; g.beginPath(); g.arc(x, y, 1.9, 0, TAU); g.fill(); g.fillStyle = 'rgba(255,220,150,.5)'; g.beginPath(); g.arc(x - 1.2, y - 1.3, 1.1, 0, TAU); g.fill(); }
         else if (q[2] > 0.6) { g.strokeStyle = 'rgba(226,170,110,.35)'; g.lineWidth = 2; g.beginPath(); g.moveTo(p[0][0], p[0][1]); g.lineTo(p[2][0], p[2][1]); g.stroke(); }
         if (edge) { const [x, y] = j === 0 ? [p[0], p[1]] : [p[3], p[2]]; g.strokeStyle = 'rgba(255,240,206,.95)'; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); g.moveTo(x[0], x[1]); g.lineTo(y[0], y[1]); g.stroke(); }
