@@ -11,3 +11,17 @@ W460-EndlessStairs
 W461-TorusCirculation
 W462-NewtonGlobes
 W463-HerdSwarm
+W464-HexFloorDrop
+W465-MoireRings
+W466-GoldLeafCracks
+W467-Harmonograph
+W468-CoinFlipField
+W469-GlassAtlas
+W470-ChaosButterfly
+W471-ArrowTide
+W472-RadialCrash
+W473-PaperVortex
+W474-NestedSpheres
+W475-BlackoutPlanet
+W476-ClockWall
+W477-RopeGlobe

@@ -19,7 +19,7 @@
 - W468-CoinFlipField: medan syiling berbalik | gelombang syiling flip emas ke merah | dinding | top-down | corak ubin 3D | emas, marun | pudar kiri
 - W469-GlassAtlas: glob kaca warna | panel berkelip merah merebak dan pulih | tingkap | depan | stained glass | aqua, amber, plum | kiri
 - W470-ChaosButterfly: penarik Lorenz | jejak zarah mengalir dua sayap | hitam | tiga suku | canvas zarah | tembaga, biru | bawah
-- W471-ArrowTide: medan anak panah | berpusing dari naik ke turun dalam gelombang | dinding grafik | depan | Swiss grafik | merah, putih, hitam | kiri bersih
+- W471-ArrowTide: arus anak panah tebal bertentangan | jalur putih naik, jalur merah turun, sempadan beralih | dinding grafik | depan | Swiss grafik | merah, putih, hitam | kiri bersih
 - W472-RadialCrash: palang bulat | palang memancar naik runtuh ikut pusingan | skrin | depan | neon | magenta, biru | tengah
 - W473-PaperVortex: terowong kertas berpilin | lapisan berputar ke pusat, nota ditelan | lubang kertas | atas | papercut berlapis | merah gelap ke pic | sudut
 - W474-NestedSpheres: sfera bersarang dibelah | kulit terbuka satu demi satu, teras emas | ruang muzium | tiga suku | exploded view | gading, terakota, emas | kanan
