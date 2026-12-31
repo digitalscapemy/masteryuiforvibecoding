@@ -25,3 +25,9 @@ W474-NestedSpheres
 W475-BlackoutPlanet
 W476-ClockWall
 W477-RopeGlobe
+W478-SandGraph
+W480-SierpinskiLoss
+W481-PixelTradeIsland
+W482-FeltYarnRoutes
+W483-OuroborosDebt
+W484-MagnifierBurn
