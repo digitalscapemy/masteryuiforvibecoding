@@ -49,7 +49,7 @@ export const F070GooseVane: React.FC = () => {
         <path d={`M${PX} 800C${PX + 60} 870 ${PX + 150} 930 ${PX + 330} 990C${PX + 460} 1030 ${PX + 560} 1050 ${PX + 660} 1070V1120H${PX - 660}V1070C${PX - 560} 1050 ${PX - 460} 1030 ${PX - 330} 990C${PX - 150} 930 ${PX - 60} 870 ${PX} 800Z`} fill="url(#rf)" />
         <g clipPath="url(#rc)">{SHG.map((row, y) => row.map((v, x) => <path key={`${x}${y}`} d={`M${PX - 700 + x * 40 + (y % 2) * 20} ${800 + y * 27}h38v18q-19 14 -38 0Z`} fill={v > 0.5 ? '#ffb98e' : '#1d1030'} opacity={0.08 + v * 0.16 * (1 - Math.max(0, x - 14) / 40)} stroke="#1d1030" strokeWidth={2} />))}</g>
         <path d={`M${PX} 800C${PX - 60} 870 ${PX - 150} 930 ${PX - 330} 990C${PX - 460} 1030 ${PX - 560} 1050 ${PX - 660} 1070`} stroke="#ffca98" strokeWidth={6} fill="none" opacity={0.8} />
-        <path d={`M0 1040L420 960L960 1040V1090H0Z`} fill="#251732" /><path d="M0 1040L420 960L960 1040" stroke="#c97a7a" strokeWidth={5} fill="none" opacity={0.6} />
+        <path d={`M0 1040L420 960L1240 1100H0Z`} fill="#251732" /><path d="M0 1040L420 960L1240 1100" stroke="#c97a7a" strokeWidth={5} fill="none" opacity={0.6} />
       </svg>
     </AbsoluteFill>
   );

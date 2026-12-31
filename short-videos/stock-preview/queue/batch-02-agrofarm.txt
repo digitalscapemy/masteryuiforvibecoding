@@ -18,3 +18,8 @@ F067-GuineaFeathers
 F068-PeacockBatik
 F069-Dovecote
 F070-GooseVane
+F071-PheasantGlass
+F072-CamelChew
+F073-YakBlizzard
+F074-BarnOwlBox
+F075-SwiftletHouse
