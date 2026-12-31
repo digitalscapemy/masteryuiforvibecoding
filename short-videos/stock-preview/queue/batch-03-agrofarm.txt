@@ -33,3 +33,8 @@ F132-PopsicleDrip
 F133-OrangePeelHelix
 F134-BananaRipen
 F135-SoursopLino
+F136-CustardScales
+F137-BreadfruitCutout
+F138-CacaoMosaic
+F139-CherryKnit
+F140-FruitSkewers

@@ -1,0 +1,47 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Malam beku di kebun aprikot berbunga: deretan lilin anti-fros menyala antara barisan pokok, asap hanyut. Ruang teks langit. */
+const VX = 960, VY = 640, F = 900, CAMY = 2.1;
+const pr = (x: number, y: number, z: number): [number, number, number] => { const s = F / z; return [VX + x * s, VY + (CAMY - y) * s, s]; };
+const ROWS = [-7.4, -4.3, 4.3, 7.4], DZ = 2.5;
+const TREES = (() => { const r = mulberry32(7), o: {x: number; z: number; br: number[][]; bl: number[][]; p: number}[] = []; for (let i = 0; i < 13; i++) for (const x of ROWS) { const br: number[][] = [], bl: number[][] = []; for (let k = 0; k < 7; k++) { const a = -Math.PI / 2 + (k - 3) * 0.36 + (r() - 0.5) * 0.2, l = 1.5 + r() * 0.9, ex = Math.cos(a) * l * 1.1, ey = 1.15 - Math.sin(a) * l; br.push([0, 1.05, ex * 0.4, 1.2 + (ey - 1.1) * 0.62, ex, ey]); for (let m = 0; m < 27; m++) { const q = 0.32 + r() * 0.76, sp = 0.52; bl.push([ex * q + (r() - 0.5) * sp, 1.1 + (ey - 1.1) * q + (r() - 0.5) * sp, 0.05 + r() * 0.062, r()]); } } o.push({x: x + (r() - 0.5) * 0.3, z: 4.6 + i * DZ, br, bl, p: r()}); } return o.sort((a, b) => b.z - a.z); })();
+const CAND = (() => { const r = mulberry32(5), o: {x: number; z: number; p: number}[] = []; for (let i = 0; i < 26; i++) for (const x of [-5.9, -2.7, 2.7, 5.9]) o.push({x: x + (r() - 0.5) * 0.16, z: 3.5 + i * 1.35, p: r()}); return o.sort((a, b) => b.z - a.z); })();
+const STARS = (() => { const r = mulberry32(2); return Array.from({length: 240}, () => [r() * W, r() ** 1.3 * 560, 0.6 + r() * 1.6, r(), 1 + Math.floor(r() * 3)]); })();
+
+export const F150FrostCandles: React.FC = () => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => {
+    const g = ref.current!.getContext('2d')!; g.setTransform(2, 0, 0, 2, 0, 0); g.globalCompositeOperation = 'source-over';
+    const sky = g.createLinearGradient(0, 0, 0, VY + 20); sky.addColorStop(0, '#060c24'); sky.addColorStop(0.5, '#10204a'); sky.addColorStop(0.86, '#2a3c6c'); sky.addColorStop(1, '#6a5468'); g.fillStyle = sky; g.fillRect(0, 0, W, H);
+    for (const s of STARS) { g.fillStyle = `rgba(226,236,255,${0.5 + 0.4 * wave(t, s[4], s[3])})`; g.beginPath(); g.arc(s[0], s[1], s[2], 0, TAU); g.fill(); }
+    g.fillStyle = '#16244c'; g.beginPath(); g.moveTo(0, VY + 10); [[0, 560], [240, 500], [430, 560], [640, 520], [840, 590], [1010, 560], [1210, 490], [1420, 560], [1640, 480], [1920, 550]].forEach(([x, y]) => g.lineTo(x, y)); g.lineTo(W, VY + 10); g.fill(); g.fillStyle = 'rgba(214,226,250,.32)'; [[240, 500, 60], [1210, 490, 66], [1640, 480, 76]].forEach(([x, y, w]) => { g.beginPath(); g.moveTo(x, y); g.lineTo(x + w, y + w * 0.4); g.lineTo(x + w * 0.3, y + w * 0.34); g.lineTo(x, y + w * 0.56); g.lineTo(x - w * 0.4, y + w * 0.34); g.lineTo(x - w, y + w * 0.34); g.fill(); });
+    const gr = g.createLinearGradient(0, VY, 0, H); gr.addColorStop(0, '#54424c'); gr.addColorStop(0.2, '#2a2c3e'); gr.addColorStop(1, '#0e1622'); g.fillStyle = gr; g.fillRect(0, VY, W, H - VY);
+    const flick = (p: number) => 0.86 + 0.1 * wave(t, 7, p) + 0.07 * wave(t, 11, p * 2.3);
+    // rumput beku + cahaya di tanah
+    g.globalCompositeOperation = 'lighter';
+    for (const c of CAND) { const [x, y, s] = pr(c.x, 0, c.z), rad = s * 1.55, k = flick(c.p) * Math.min(1, 12 / c.z), h = g.createRadialGradient(0, 0, 0, 0, 0, 1); h.addColorStop(0, `rgba(255,160,60,${0.42 * k})`); h.addColorStop(0.4, `rgba(220,100,30,${0.16 * k})`); h.addColorStop(1, 'rgba(180,70,20,0)'); g.save(); g.translate(x, y); g.scale(rad, rad * 0.24); g.fillStyle = h; g.beginPath(); g.arc(0, 0, 1, 0, TAU); g.fill(); g.restore(); }
+    g.globalCompositeOperation = 'source-over'; const r = mulberry32(9); g.lineCap = 'round';
+    for (let i = 0; i < 1500; i++) { const z = 2.6 + (1 - Math.sqrt(r())) * 24, x = (r() - 0.5) * 24, [sx, sy, s] = pr(x, 0, z); if (sx < -20 || sx > W + 20 || sy > H + 30) continue; const near = Math.min(...[-5.9, -2.7, 2.7, 5.9].map((q) => Math.abs(q - x))), wm = Math.max(0, 1 - near / 1.1), h = s * (0.07 + r() * 0.09), sw = wave(t, 1, x / 12 + z / 20) * h * 0.16; g.strokeStyle = wm > 0.3 ? `rgba(${196 + wm * 50},${130 + wm * 30},${84},${0.5})` : `rgba(${120 + r() * 50},${150 + r() * 40},${190},.36)`; g.lineWidth = Math.max(0.7, s * 0.009); g.beginPath(); g.moveTo(sx, sy); g.quadraticCurveTo(sx + sw * 0.3, sy - h * 0.6, sx + sw + (r() - 0.5) * h * 0.4, sy - h); g.stroke(); }
+    const drawTree = (T: (typeof TREES)[0]) => {
+      const hz = Math.min(0.72, (T.z - 4) / 38), mixH = (c: number[], a = 1) => `rgba(${(c[0] + (74 - c[0]) * hz) | 0},${(c[1] + (70 - c[1]) * hz) | 0},${(c[2] + (104 - c[2]) * hz) | 0},${a})`, sw = wave(t, 1, T.p) * 0.03;
+      const [bx, by, s] = pr(T.x, 0, T.z); g.strokeStyle = mixH([64, 40, 36]); g.lineWidth = s * 0.2; g.beginPath(); g.moveTo(bx, by); g.quadraticCurveTo(bx + s * 0.06, by - s * 0.6, bx, by - s * 1.12); g.stroke(); g.strokeStyle = mixH([216, 118, 56], 0.75); g.lineWidth = s * 0.05; g.beginPath(); g.moveTo(bx + (T.x < 0 ? 1 : -1) * s * 0.07, by); g.quadraticCurveTo(bx + s * 0.06 + (T.x < 0 ? 1 : -1) * s * 0.07, by - s * 0.6, bx + (T.x < 0 ? 1 : -1) * s * 0.06, by - s * 1.1); g.stroke();
+      for (const b of T.br) { g.strokeStyle = mixH([72, 44, 40]); g.lineWidth = s * 0.075; g.beginPath(); g.moveTo(bx + b[0] * s, by - b[1] * s); g.quadraticCurveTo(bx + b[2] * s, by - b[3] * s, bx + (b[4] + sw) * s, by - b[5] * s); g.stroke(); }
+      const fk = 0.92 + 0.09 * wave(t, 5, T.p) + 0.05 * wave(t, 9, T.p); for (const q of T.bl) { const hot = Math.max(0, Math.min(1, (2.75 - q[1]) / 1.7)) * fk, c = [150 + hot * 105, 142 + hot * 52, 186 - hot * 40], x = bx + (q[0] + sw * q[1] * 0.6) * s, y = by - q[1] * s, rr = q[2] * s * 1.25; g.fillStyle = mixH(c.map((v) => v * (0.62 + q[3] * 0.4))); g.beginPath(); g.arc(x, y, rr, 0, TAU); g.fill(); if (s > 60) { g.fillStyle = mixH([Math.min(255, c[0] * 1.12), Math.min(255, c[1] * 1.12), Math.min(255, c[2] * 1.1)], 0.85); g.beginPath(); g.arc(x + rr * 0.1, y + rr * 0.24, rr * 0.55, 0, TAU); g.fill(); } }
+    };
+    const drawC = (c: (typeof CAND)[0]) => {
+      const [x, y, s] = pr(c.x, 0, c.z), k = flick(c.p), h = s * 0.3, w = s * 0.13; g.fillStyle = 'rgba(6,8,16,.5)'; g.beginPath(); g.ellipse(x, y, w * 1.4, w * 0.36, 0, 0, TAU); g.fill();
+      const m = g.createLinearGradient(x - w, 0, x + w, 0); m.addColorStop(0, '#3a3440'); m.addColorStop(0.35, '#b8a49a'); m.addColorStop(1, '#2c2834'); g.fillStyle = m; g.fillRect(x - w, y - h, w * 2, h); g.fillStyle = '#ffcf7a'; g.beginPath(); g.ellipse(x, y - h, w, w * 0.26, 0, 0, TAU); g.fill();
+      const fh = s * 0.42 * k, ln = (wave(t, 3, c.p) * 0.05 + 0.03 * wave(t, 8, c.p)) * s; g.globalCompositeOperation = 'lighter'; const gl = g.createRadialGradient(x, y - h - fh * 0.4, 0, x, y - h - fh * 0.4, s * 0.95); gl.addColorStop(0, `rgba(255,180,80,${0.55 * k})`); gl.addColorStop(0.3, `rgba(255,120,40,${0.18 * k})`); gl.addColorStop(1, 'rgba(255,90,20,0)'); g.fillStyle = gl; g.fillRect(x - s, y - h - fh * 0.4 - s, s * 2, s * 2); g.globalCompositeOperation = 'source-over';
+      const fl = (q: number, c2: string) => { g.fillStyle = c2; g.beginPath(); g.moveTo(x - w * 0.72 * q, y - h); g.bezierCurveTo(x - w * 0.95 * q, y - h - fh * 0.45 * q, x + ln * 0.5 - w * 0.2 * q, y - h - fh * 0.62 * q, x + ln * q, y - h - fh * q); g.bezierCurveTo(x + ln * 0.5 + w * 0.3 * q, y - h - fh * 0.62 * q, x + w * 0.95 * q, y - h - fh * 0.45 * q, x + w * 0.72 * q, y - h); g.fill(); }; fl(1, '#ff8a26'); fl(0.72, '#ffc64e'); fl(0.42, '#fff6d4');
+    };
+    const smoke = (z0: number, z1: number, sd: number) => { const q = mulberry32(sd); for (let i = 0; i < 9; i++) { const z = z0 + q() * (z1 - z0), k = 1, u = (q() + t * k) % 1, x = -13 + u * 26, y = 0.9 + q() * 1.5 + Math.sin(u * TAU) * 0.2, [sx, sy, s] = pr(x, y, z), rd = s * (1.7 + q() * 1.3), a = 0.13 * Math.sin(Math.PI * u), h = g.createRadialGradient(0, 0, 0, 0, 0, 1); h.addColorStop(0, `rgba(206,170,170,${a})`); h.addColorStop(1, 'rgba(206,170,170,0)'); g.save(); g.translate(sx, sy); g.scale(rd * 1.7, rd * 0.5); g.fillStyle = h; g.beginPath(); g.arc(0, 0, 1, 0, TAU); g.fill(); g.restore(); } };
+    const mg = g.createLinearGradient(0, VY - 70, 0, VY + 60); mg.addColorStop(0, 'rgba(230,140,90,0)'); mg.addColorStop(0.55, 'rgba(230,140,90,.42)'); mg.addColorStop(1, 'rgba(230,140,90,0)'); g.fillStyle = mg; g.fillRect(0, VY - 70, W, 130);
+    const all = [...TREES.map((T) => ({z: T.z, f: () => drawTree(T)})), ...CAND.map((c) => ({z: c.z, f: () => drawC(c)})), {z: 22, f: () => smoke(18, 26, 3)}, {z: 13, f: () => smoke(11, 15, 6)}, {z: 7.6, f: () => smoke(6.6, 9, 9)}].sort((a, b) => b.z - a.z); all.forEach((a) => a.f());
+    // percikan + kelopak
+    const q = mulberry32(33); for (let i = 0; i < 46; i++) { const k = 1 + Math.floor(q() * 2), u = (q() + t * k) % 1, x = q() * W, y = 980 - u * 520, a = Math.sin(Math.PI * u); g.fillStyle = `rgba(255,${170 + q() * 60},90,${0.75 * a})`; g.beginPath(); g.arc(x + Math.sin(TAU * (u + q())) * 30, y, 1 + q() * 1.8, 0, TAU); g.fill(); }
+    const v = g.createRadialGradient(960, 640, 420, 960, 560, 1200); v.addColorStop(0, 'rgba(2,4,14,0)'); v.addColorStop(1, 'rgba(2,4,14,.6)'); g.fillStyle = v; g.fillRect(0, 0, W, H);
+  }, [t]);
+  return <AbsoluteFill style={{background: '#10204a'}}><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
+};

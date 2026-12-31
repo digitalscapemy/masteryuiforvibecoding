@@ -48,7 +48,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F144-MelonSling: tembikai wangi dalam jaring gantung | jaring kulit terlukis, sulur berpusing | rumah hijau | depan | line art satu warna | hijau tua atas pudina | kiri
 - F145-CandleFruitBowl: mangkuk buah klasik | cahaya lilin beralih, bayang hidup | meja kayu | aras meja | lukisan minyak chiaroscuro | emas, hitam | kiri
 - F146-FruitUnderwater: hirisan buah tenggelam | jatuh perlahan dan berputar, buih naik | dalam air | bawah air | realistik lutsinar | biru, sitrus | tengah
-- F147-BerryIceCubes: beri dalam kiub ais | kiub berputar dalam grid | meja sejuk | isometrik | CSS 3D | biru ais, merah | kanan
+- F147-BerryIceCubes: beri dalam kiub ais | kiub berpusing terapung | ruang sejuk | condong 3D | CSS 3D transform | biru ais, merah | kiri
 - F148-LemonMajolica: jubin lemon | jubin berpaling bergilir | dinding Mediterranean | rata | jubin seramik lukisan tangan | biru kobalt, kuning | bawah
 - F149-AvocadoSprout: biji avokado bertusuk dalam gelas | akar memanjang, pucuk bergoyang | ambang tingkap | aras mata | keratan rentas sains | hijau, coklat, biru muda | kanan
 - F150-FrostCandles: lilin anti-fros dalam kebun | api berkelip, asap hanyut antara barisan | kebun aprikot malam | perspektif lorong | malam bercahaya | biru gelap, api jingga | atas
