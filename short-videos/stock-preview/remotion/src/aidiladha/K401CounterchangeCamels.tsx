@@ -19,7 +19,7 @@ export const mix = (a: string, b: string, k: number) => { const p = rgb(a), q = 
 export const lit = (c: string, k: number) => (k < 0 ? mix(c, '#000000', -k) : mix(c, '#ffffff', k));
 export const times = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
 export const pol = (r: number, a: number, cx = 0, cy = 0): [number, number] => [cx + r * Math.cos(a), cy + r * Math.sin(a)];
-export const f1 = (x: number) => Math.round(x * 10) / 10;
+export const f1 = (x: number) => Math.round(x * 100) / 100;
 export const poly = (p: number[][], close = true) => 'M' + p.map((q) => `${f1(q[0])} ${f1(q[1])}`).join('L') + (close ? 'Z' : '');
 type Stops = [number, string, number?][];
 export const Lg: React.FC<{id: string; s: Stops; x1?: number; y1?: number; x2?: number; y2?: number; u?: boolean}> = ({id, s, x1 = 0, y1 = 0, x2 = 0, y2 = 1, u}) => (

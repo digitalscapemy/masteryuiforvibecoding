@@ -1,0 +1,44 @@
+import React from 'react';
+import {f1, H, lerp, Lg, mod, mulberry32, Rg, sm, Svg, times, useT, Vig, W, wave} from './K401CounterchangeCamels';
+import {Coco} from './K451TerengganuStiltHouse';
+
+/** Diorama kotak: stesen kereta api kampung berlapis kadbod; kereta masuk, berhenti di platform, kemudian berlepas; isyarat semafor bertukar. */
+export const K494RuralStation: React.FC = () => {
+  const t = useT(), r = mulberry32(7);
+  // kedudukan depan kereta: masuk (0..0.34), henti (..0.6), keluar (..1)
+  const q = mod(t + 0.42), x = q < 0.36 ? lerp(-1750, 210, 1 - (1 - q / 0.36) ** 2.4) : q < 0.6 ? 210 : lerp(210, 2150, ((q - 0.6) / 0.4) ** 2.2), sig = sm((q - 0.5) / 0.05) * (1 - sm((q - 0.92) / 0.05)), sp = ((q < 0.36 ? 210 - x : x - 210) / 30) * 57.3;
+  const Sh: React.FC<{d: string; c: string; dy?: number}> = ({d, c, dy = 10}) => <g><path d={d} fill="#1c2a20" opacity={0.26} transform={`translate(${dy * 0.5} ${dy})`} /><path d={d} fill={c} /></g>;
+  const coach = (k: number, c: string) => (
+    <g key={k} transform={`translate(${k * 470} 0)`}><rect x={2} y={-216} width={458} height={176} rx={12} fill={c} /><rect x={2} y={-216} width={458} height={24} rx={12} fill="#f3ead2" /><rect x={2} y={-92} width={458} height={15} fill="#f0b63a" />{times(7, (i) => <g key={i} transform={`translate(${28 + i * 60} -178)`}><rect width={46} height={62} rx={7} fill="#24403a" /><rect x={4} y={4} width={38} height={54} rx={5} fill="#ffe3a0" /><path d="M23 4v54" stroke="#24403a" strokeWidth={3} /></g>)}<path d="M460 -52h12v-20h-12z" fill="#24221f" /><rect x={20} y={-42} width={420} height={18} fill="#24221f" />{[70, 130, 330, 390].map((u) => <g key={u} transform={`translate(${u} -20) rotate(${f1(sp)})`}><circle r={22} fill="#3a3630" /><circle r={13} fill="#a8a294" /><path d="M-13 0H13M0 -13V13" stroke="#3a3630" strokeWidth={4} /></g>)}</g>);
+  return (
+    <Svg bg="#e9dcc0">
+      <defs><Lg id="sk" s={[[0, '#a9d3d9'], [0.6, '#f0ead0'], [1, '#fbdca4']]} /><Lg id="bx" x2={1} s={[[0, '#c99a66'], [1, '#9a6f42']]} /><Rg id="lt" cx={0.35} cy={0.1} r={0.9} s={[[0, '#fff6d8', 0.4], [0.6, '#fff6d8', 0]]} /><clipPath id="in"><rect x={64} y={56} width={W - 128} height={H - 112} rx={10} /></clipPath></defs>
+      <rect width={W} height={H} fill="url(#bx)" /><path d={times(90, (i) => `M${i * 22} 0V${H}`).join('')} stroke="#7a5430" strokeOpacity={0.2} strokeWidth={5} />
+      <g clipPath="url(#in)"><rect width={W} height={H} fill="url(#sk)" />
+        <circle cx={430} cy={250} r={76} fill="#fff3c0" />
+        {times(3, (i) => <Sh key={i} c="#ffffff" d={`M${f1(420 + i * 520 + 30 * wave(t, 1, i * 0.3))} ${190 + (i % 2) * 70}q-40 0 -40 -30q0 -30 40 -26q14 -44 60 -30q34 -34 66 4q50 -8 48 34q30 4 28 48z`} />)}
+        <Sh c="#a6c9a4" d="M0 560Q260 420 560 500T1100 470T1920 520V900H0Z" /><Sh c="#7fb084" d="M0 640Q300 530 700 600T1400 570T1920 620V900H0Z" />
+        {times(9, (i) => <Coco key={i} x={110 + i * 210 + ((i * 47) % 50)} y={690} h={250 + ((i * 53) % 90)} b={i % 2 ? 26 : -28} t={t} ph={i * 0.19} c="#2f6b45" c2="#4f9158" tr="#8a6b48" />)}
+        <Sh c="#5f9a5a" d="M0 700Q400 650 900 690T1920 676V900H0Z" />
+        {/* bangunan stesen */}
+        <g transform="translate(1080 0)"><Sh c="#f3ead2" d="M0 470H560V740H0Z" /><path d={times(14, (i) => `M${i * 40} 470V740`).join('')} stroke="#d9ccaa" strokeWidth={4} /><rect y={640} width={560} height={100} fill="#3f7a5c" />
+          {[40, 180, 420].map((u, i) => <g key={u} transform={`translate(${u} 506)`}><rect x={-7} y={-7} width={94} height={114} fill="#2f5f48" /><rect width={80} height={100} fill="#ffe3a0" opacity={0.9} /><path d="M40 0V100M0 34H80M0 67H80" stroke="#2f5f48" strokeWidth={5} /><path d={`M-7 -7L${f1(-34 - 4 * wave(t, 1, i * 0.3))} 4V118L-7 107ZM87 -7L${f1(114 + 4 * wave(t, 1, i * 0.3))} 4V118L87 107Z`} fill="#4f9474" /></g>)}<rect x={300} y={506} width={84} height={234} fill="#2f5f48" /><rect x={308} y={514} width={68} height={226} fill="#24403a" /><path d="M308 514H342V740H308Z" fill="#4f9474" />
+          <Sh c="#b8503a" d="M-60 478L20 356H540L620 478Z" /><path d={times(6, (i) => `M${-46 + i * 13} ${458 - i * 20}H${606 - i * 13}`).join('')} stroke="#8a3426" strokeWidth={4} opacity={0.6} /><Sh c="#b8503a" d="M190 420L280 306L370 420Z" /><circle cx={280} cy={376} r={24} fill="#f3ead2" stroke="#2f5f48" strokeWidth={6} /><g stroke="#24221f" strokeWidth={5} strokeLinecap="round"><path d="M0 0V-16" transform={`translate(280 376) rotate(${f1(t * 360)})`} /><path d="M0 0V-10" transform="translate(280 376) rotate(120)" /></g><path d={times(34, (i) => `M${-60 + i * 20} 478h20l-10 18z`).join('')} fill="#f3ead2" /></g>
+        {/* platform */}
+        <Sh c="#d9c9a4" d="M560 740H1920V830H560Z" /><rect x={560} y={740} width={1360} height={13} fill="#f0b63a" /><path d={times(24, (i) => `M${560 + i * 60} 753v77`).join('')} stroke="#b8a67e" strokeWidth={4} />
+        {[[660, 0], [860, 1]].map(([u, k]) => <g key={u} transform={`translate(${u} 740)`}><path d="M0 -40H120M0 -62H120M8 -84H112" stroke="#8a5a34" strokeWidth={12} strokeLinecap="round" /><path d="M14 0V-88M106 0V-88" stroke="#24403a" strokeWidth={8} />{k ? <g><rect x={30} y={-92} width={56} height={46} rx={5} fill="#3f7fa8" /><path d="M46 -92q12 -18 24 0" stroke="#24221f" strokeWidth={5} fill="none" /></g> : <g><path d="M36 -46C30 -90 84 -90 78 -46Z" fill="#e2a24a" /><path d="M42 -70H72" stroke="#8a5a2c" strokeWidth={4} /></g>}</g>)}
+        <g transform="translate(985 740)"><path d="M0 0V-250" stroke="#24403a" strokeWidth={13} /><rect x={-74} y={-250} width={148} height={54} rx={6} fill="#24403a" /><rect x={-66} y={-242} width={132} height={38} rx={4} fill="#f3ead2" />{times(5, (i) => <path key={i} transform={`translate(${-44 + i * 22} -223)`} d="M0 -9L9 0L0 9L-9 0Z" fill={i % 2 ? '#b8503a' : '#3f7a5c'} />)}</g>
+        {/* semafor */}
+        <g transform="translate(330 850)"><rect x={-9} y={-430} width={18} height={430} fill="#f3ead2" /><path d={times(6, (i) => `M-9 ${-60 - i * 70}h18v34h-18z`).join('')} fill="#24221f" /><g transform={`translate(0 -400) rotate(${f1(-42 * sig)})`}><path d="M-12 -14H150V14H-12Z" fill="#d8432f" /><path d="M112 -14h18v28h-18z" fill="#ffffff" /></g><circle cy={-400} r={11} fill="#24221f" /><circle cx={-22} cy={-352} r={13} fill={sig > 0.5 ? '#5fd07a' : '#ff5a3a'} /></g>
+        {/* rel + kereta */}
+        <Sh c="#a08a68" d="M0 860H1920V960H0Z" /><path d={times(48, (i) => `M${i * 41 + 4} 878h26v18h-26z`).join('')} fill="#6b4a30" /><path d="M0 872H1920" stroke="#5f6468" strokeWidth={9} /><path d="M0 869H1920" stroke="#c9ced2" strokeWidth={3} />
+        <g transform={`translate(${f1(x)} ${f1(870 + (q > 0.36 && q < 0.6 ? 0 : 1) * wave(t, 16))})`}><rect x={-460} y={-6} width={1400} height={22} rx={10} fill="#1c2a20" opacity={0.3} />
+          <g transform="translate(-460 0)">{coach(0, '#3f7a5c')}{coach(1, '#3f7a5c')}</g>
+          <g transform="translate(484 0)"><path d="M0 -40V-206H250V-226H330L372 -150H420Q446 -146 446 -110V-40Z" fill="#b8503a" /><path d="M0 -92H446V-77H0Z" fill="#f0b63a" /><path d="M264 -206H322L350 -152H264Z" fill="#ffe3a0" stroke="#24221f" strokeWidth={5} /><rect x={180} y={-186} width={56} height={56} rx={5} fill="#ffe3a0" stroke="#24221f" strokeWidth={5} />{times(6, (i) => <path key={i} d={`M${20 + i * 24} -180v60`} stroke="#8a3426" strokeWidth={8} />)}<circle cx={432} cy={-116} r={11} fill="#fff6d0" /><rect x={10} y={-42} width={430} height={20} fill="#24221f" /><path d="M440 -40L470 -8H420Z" fill="#24221f" />{[60, 130, 310, 380].map((u) => <g key={u} transform={`translate(${u} -20) rotate(${f1(sp)})`}><circle r={24} fill="#3a3630" /><circle r={14} fill="#a8a294" /><path d="M-14 0H14M0 -14V14" stroke="#3a3630" strokeWidth={4} /></g>)}</g></g>
+        {/* rumput depan */}
+        <Sh c="#4f8a4a" d={`M0 ${H}V970` + times(33, (i) => `L${i * 60 + 15} ${940 + ((i * 23) % 22)}L${i * 60 + 34} 976L${i * 60 + 50} ${946 + ((i * 31) % 20)}L${i * 60 + 60} 974`).join('') + `V${H}Z`} />{times(20, (i) => { const u = 90 + i * 92 + r() * 30, s = 5 * wave(t, 2, -u / 1500); return <g key={i} transform={`translate(${f1(u + s)} ${f1(966 + r() * 24)})`}><path d={`M0 40Q${f1(-s * 0.5)} 20 0 0`} stroke="#2f5f38" strokeWidth={5} fill="none" />{times(5, (k) => <circle key={k} cx={f1(9 * Math.cos(k * 1.257))} cy={f1(9 * Math.sin(k * 1.257))} r={7} fill={['#ffffff', '#f7b0c0', '#ffd860'][i % 3]} />)}<circle r={5} fill="#e29a2a" /></g>; })}
+        <rect width={W} height={H} fill="url(#lt)" /></g>
+      <rect x={64} y={56} width={W - 128} height={H - 112} rx={10} fill="none" stroke="#5a3c20" strokeOpacity={0.55} strokeWidth={14} /><rect x={72} y={64} width={W - 144} height={H - 128} rx={8} fill="none" stroke="#1c1208" strokeOpacity={0.25} strokeWidth={26} /><rect x={48} y={40} width={W - 96} height={H - 80} rx={14} fill="none" stroke="#e2bd8a" strokeWidth={8} /><Vig c="#2a1a0a" o={0.3} />
+    </Svg>
+  );
+};

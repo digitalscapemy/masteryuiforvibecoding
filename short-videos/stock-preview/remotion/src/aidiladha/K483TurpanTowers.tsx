@@ -14,7 +14,7 @@ export const K483TurpanTowers: React.FC = () => {
       {/* gunung menyala */}
       <path d="M0 700L90 560L190 640L320 500L450 620L560 520L690 650L840 540L960 630L1090 500L1240 640L1390 520L1520 630L1680 540L1790 640L1920 560V800H0Z" fill="#d9704a" /><path d={times(26, (i) => `M${40 + i * 74} ${620 + (i % 3) * 20}l${-20 + (i % 2) * 40} 120`).join('')} stroke="#b8532f" strokeWidth={12} opacity={0.45} strokeLinecap="round" />
       {tower(1230, 190, 560, 240, '#c98f5a', 0)}{tower(1470, 230, 520, 280, '#d9a26c', 1)}{tower(1740, 200, 580, 220, '#c08450', 0)}
-      <rect y={790} width={W} height={290} fill="#c9964f" /><path d="M1130 800Q1500 780 1920 800V1080H1130Z" fill="#8fa84a" />
+      <rect y={790} width={W} height={290} fill="#c9964f" /><path d="M1160 802Q1500 780 1920 800V1080H1010Q1060 900 1160 802Z" fill="#8fa84a" />
       {/* menara utama terpotong */}
       <ellipse cx={660} cy={Y1 + 26} rx={600} ry={34} fill="#5a3418" opacity={0.4} />
       <rect x={X0} y={Y0} width={X1 - X0} height={Y1 - Y0} fill="url(#in)" />
