@@ -3,3 +3,15 @@ D402-StiltClinic
 D403-WardMorning
 D404-NurseryMobile
 D405-JungleMural
+D406-VetDog
+D407-ClinicBus
+D408-WheelchairLine
+D409-CrutchShadow
+D410-StepTrainer
+D411-SpiralRamp
+D412-SkybridgeGlass
+D413-LobbyVending
+D414-WaitingAquarium
+D415-ReceptionOrchid
+D416-RainyWindowWard
+D417-HealingGarden
