@@ -24,12 +24,12 @@
 - Y473-RadioStatic: radio lama mencari isyarat dalam statik | jarum dail menyapu, tombol berputar, gelombang jernih | bilik retro | depan | retro 70-an | jingga, coklat, teal | kiri
 - Y474-TruchetCipher: jubin truchet berputar membentuk laluan baru | jubin berpusing suku pusingan | permukaan | depan | corak geometri | merah bata, krim, biru | corak penuh, tenang kanan
 - Y475-VoronoiShards: sel voronoi bernafas | titik bergerak, sel berubah | permukaan | depan | stained glass | ungu, biru, ambar | kanan gelap
-- Y476-Harmonograph: lukisan harmonograf | lengkung berubah fasa | kertas | depan | line art | biru dakwat, krim | kiri
+- Y476-EllipticCurve: lengkung eliptik y²=x³+ax+b dengan garis P–Q dan titik pantulan | keluarga lengkung mengalir, titik bergerak, garis memotong | kertas graf | depan | line art dakwat | biru, merah, krim | kiri
 - Y477-VinylHiddenGroove: piring hitam dengan alur mesej tersembunyi | piring berputar, alur rahsia menyala | pemain piring hitam | atas | retro 70-an | jingga, coklat, krim | kanan
 - Y478-EntropyCage: sangkar bebola rawak loyang berputar | bebola berguling di dalam | meja kayu | depan | ilustrasi vintaj | kayu, loyang, hijau | kiri
 - Y479-CheckerWarp: papan dam op art melengkung | bonjol bergerak mengelilingi | permukaan | depan | op art | hitam, putih, biru | sudut
 - Y480-BeadCurtain: langsir manik berkod | manik beralun, corak bergerak turun | pintu | depan | manik tekstil | navy, merah, krim | kiri
-- Y481-MusicBoxCylinder: silinder peti muzik dengan pin sebagai kod | silinder berputar, gigi sikat terangkat | meja | dekat | ilustrasi vintaj | sepia, loyang | atas
+- Y481-SemaphoreTower: menara semafor telegraf optik di puncak bukit | lengan bertukar isyarat, menara jauh meniru | bukit senja | sisi | poster perjalanan vintaj | jingga, hijau pudar | kiri atas
 - Y482-ScytaleRibbon: reben dililit pada rod sifer purba | rod berputar, reben bergulung | meja batu | dekat | render gradient 3D | marmar, kulit, nila | atas
 - Y483-BadgeShuffle: lencana identiti dengan avatar geometri bertukar tempat | lencana meluncur dan bertukar corak | papan kertas | depan | papercut | pelbagai warna atas krim | kanan
 - Y484-ParticleTerrain: rupa bumi zarah data | gelombang bergerak ke depan | ufuk | rendah | canvas zarah | biru, merah jambu | atas

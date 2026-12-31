@@ -23,12 +23,12 @@ Y472-ForgerInspector
 Y473-RadioStatic
 Y474-TruchetCipher
 Y475-VoronoiShards
-Y476-Harmonograph
+Y476-EllipticCurve
 Y477-VinylHiddenGroove
 Y478-EntropyCage
 Y479-CheckerWarp
 Y480-BeadCurtain
-Y481-MusicBoxCylinder
+Y481-SemaphoreTower
 Y482-ScytaleRod
 Y483-BadgeShuffle
 Y484-ParticleTerrain
