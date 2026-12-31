@@ -31,7 +31,7 @@ export const D104PaperHeart: React.FC = () => {
               {[26, 18, 11, 5].map((o, k) => <g key={k} transform={`translate(${o} ${o * 1.35})`}><path fillRule="evenodd" d={BIG + HEART} transform={T(i)} fill="#2a0a1c" opacity={0.13} /></g>)}
               {i === 6 && <g transform={T(6)}>
                 {vein('M-20 -300C-10 -120 -120 -60 -150 90', '#3fb0a8', 26)}{vein('M20 -300C10 -80 120 40 60 280', '#ff8d78', 28)}{vein('M36 -60C120 -60 180 -20 200 70', '#ff8d78', 18)}{vein('M-70 -90C-20 0 -60 100 -30 220', '#3fb0a8', 17)}
-                {[0, 1, 2, 3, 4, 5].map((k) => { const u = (k / 6 + t * 3) % 1; return <circle key={k} cx={20 + 60 * u + 60 * Math.sin(Math.PI * u)} cy={-280 + 560 * u} r={15 * Math.sin(Math.PI * u) ** 0.5} fill="#ffe3c9" />; })}
+                {[0, 1, 2, 3, 4, 5].map((k) => { const u = (k / 6 + t * 3) % 1; return <circle key={k} cx={20 + 60 * u + 60 * Math.sin(Math.PI * u)} cy={-280 + 560 * u} r={26 * Math.sin(Math.PI * u) ** 0.5} fill="#ffe3c9" />; })}
               </g>}
             </g>
             <path d={HEART} transform={T(i)} fill="none" stroke="#fff6ea" strokeWidth={3.4} opacity={0.55} />
