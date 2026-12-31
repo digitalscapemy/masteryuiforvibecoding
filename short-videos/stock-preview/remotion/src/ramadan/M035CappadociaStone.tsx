@@ -22,7 +22,7 @@ const BAL = [{x: 420, y: 0.0, s: 1.15, c: ['#e8604c', '#ffd9a0'], k: 1}, {x: 690
 const TEX = (() => { const r = mulberry32(40); return Array.from({length: 260}, () => ({x: r() * W, y: r() * H, w: 20 + r() * 110, h: 2 + r() * 6, k: r(), o: 0.05 + r() * 0.1})); })();
 
 const Balloon: React.FC<{b: typeof BAL[0]; t: number; i: number}> = ({b, t, i}) => {
-  const u = (t + b.y) % 1, y = 980 - u * 1240, x = b.x + 26 * wave(t, 1, b.y), burn = Math.max(0, wave(t, 5, b.y)) ** 2;
+  const u = (t + b.y) % 1, y = 1250 - u * 1440, x = b.x + 26 * wave(t, 1, b.y), burn = Math.max(0, wave(t, 5, b.y)) ** 2;
   return <g transform={`translate(${x} ${y}) scale(${b.s}) rotate(${2 * wave(t, 1, b.y + 0.2)})`}>
     {Array.from({length: 8}, (_, k) => { const a = -1 + k / 4, c = a + 0.25, q = (v: number) => Math.sin((v * Math.PI) / 2) * 92; return <path key={k} d={`M0 -112C${q(a) * 1.24} -112 ${q(a) * 1.3} -14 ${a * 22} 62H${c * 22}C${q(c) * 1.3} -14 ${q(c) * 1.24} -112 0 -112Z`} fill={mix(b.c[k % 2], '#4e3a64', Math.max(0, a) * 0.42)} />; })}
     <path d="M-62 -34C-30 -20 30 -20 62 -34" stroke="#fff" strokeWidth={7} opacity={0.55} fill="none" /><ellipse cy={40} rx={28} ry={34} fill="#ffe28a" opacity={0.25 + burn * 0.6} />
@@ -41,7 +41,7 @@ export const M035CappadociaStone: React.FC = () => {
         {/* mesa jauh */}
         <path d="M0 640L120 560L260 556L330 600L470 590L560 530L820 524L900 590L1080 600L1200 540L1500 536L1580 580L1760 570L1920 520V800H0Z" fill="#c3a3c9" /><path d="M560 530L820 524L900 590L700 640ZM1200 540L1500 536L1460 640L1290 620ZM120 560L260 556L240 640Z" fill="#dfb6c6" opacity={0.75} />
         {BAL.filter((b) => b.s < 0.5).map((b, i) => <Balloon key={i} b={b} t={t} i={i} />)}
-        <path d="M0 720L200 660L420 700L640 650L900 710L1200 670L1500 720L1920 660V900H0Z" fill="#a98ab6" /><path d="M200 660L420 700L300 780ZM640 650L900 710L720 800ZM1200 670L1500 720L1330 800Z" fill="#c39cba" opacity={0.75} />
+        <path d="M0 720L200 660L420 700L640 650L900 710L1200 670L1500 720L1920 660V1080H0Z" fill="#a98ab6" /><path d="M200 660L420 700L300 780ZM640 650L900 710L720 800ZM1200 670L1500 720L1330 800Z" fill="#c39cba" opacity={0.75} />
         {[1, 2].map((z) => <g key={z}>
           {z === 2 && <rect y={650} width={W} height={150} fill="url(#ms)" opacity={0.75 + 0.15 * wave(t, 1)} />}
           {z === 2 && <path d="M560 960L760 850L1000 880L1300 840L1600 870L1920 830V1080H560Z" fill="#8c6a92" />}
