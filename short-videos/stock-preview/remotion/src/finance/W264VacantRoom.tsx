@@ -18,7 +18,7 @@ const WLP = many(7, 60, (r) => ({x: r() * W, y: r() * 700, r: 40 + r() * 130, o:
 
 export const W264VacantRoom: React.FC = () => {
   const t = useT();
-  const X = 820, T = -430, B = 330, Z0 = 700, Z1 = 1750, sh = wave(t, 1) * 150, li = 0.85 + 0.15 * wave(t, 1, 0.3), cu = wave(t, 2) * 26;
+  const X = 820, T = -430, B = 330, Z0 = 600, Z1 = 1750, sh = wave(t, 1) * 150, li = 0.85 + 0.15 * wave(t, 1, 0.3), cu = wave(t, 2) * 26;
   const Beam = (dx: number) => { const fx = -250 + sh + dx, fz = 1150; return [P(fx, B, fz), P(fx + 170, B, fz), P(fx + 300, B, fz + 330), P(fx + 130, B, fz + 330)]; };
   return (
     <AbsoluteFill style={{background: '#c9b8a4'}}>
@@ -27,7 +27,7 @@ export const W264VacantRoom: React.FC = () => {
           {L('wb', 1, '#e8d3bd', '#d3b89e')}{L('wl', 0, '#a8917d', '#cdb49c')}{L('wr', 0, '#d9bfa6', '#b39a84')}{L('fl', 1, '#a5764e', '#6b472c')}{L('ce', 1, '#cbb8a6', '#e3d3c2')}{G('lt', '#fff0cf 0 .8', '#fff0cf 1 0')}{L('ry', 2, '#fff4d9 0 .5', '#fff4d9 1 0')}{L('sk', 1, '#a9d3ee', '#fff0d4')}{G('vg', '#2a1a10 .5 0', '#2a1a10 1 .55')}<clipPath id="bw"><path d={q(P(-X, T, Z1), P(X, T, Z1), P(X, B, Z1), P(-X, B, Z1))} /></clipPath><clipPath id="fc"><path d={q(P(-X, B, Z1), P(X, B, Z1), P(X, B, Z0), P(-X, B, Z0))} /></clipPath>
         </defs>
         <path d={q(P(-X, T, Z0), P(X, T, Z0), P(X, T, Z1), P(-X, T, Z1))} fill="url(#ce)" /><path d={q(P(-X, B, Z1), P(X, B, Z1), P(X, B, Z0), P(-X, B, Z0))} fill="url(#fl)" />
-        <g clipPath="url(#fc)">{seq(18).map((i) => <path key={i} d={pth([P(-X + i * 97, B, Z1), P(-X + i * 97, B, Z0)], false)} stroke="#4a2f1c" strokeWidth={3} opacity={0.7} />)}{seq(46).map((i) => { const c = i % 17, z = Z0 + ((i * 263) % 1050); return <path key={i} d={pth([P(-X + c * 97, B, z), P(-X + c * 97 + 97, B, z)], false)} stroke="#4a2f1c" strokeWidth={3} opacity={0.6} />; })}{seq(17).map((i) => i % 3 === 0 ? <path key={i} d={q(P(-X + i * 97, B, Z1), P(-X + i * 97 + 97, B, Z1), P(-X + i * 97 + 97, B, Z0), P(-X + i * 97, B, Z0))} fill="#fff" opacity={0.06} /> : null)}</g>
+        <g clipPath="url(#fc)">{seq(18).map((i) => <path key={i} d={pth([P(-X + i * 97, B, Z1), P(-X + i * 97, B, Z0)], false)} stroke="#4a2f1c" strokeWidth={3} opacity={0.7} />)}{seq(46).map((i) => { const c = i % 17, z = Z0 + ((i * 263) % 1150); return <path key={i} d={pth([P(-X + c * 97, B, z), P(-X + c * 97 + 97, B, z)], false)} stroke="#4a2f1c" strokeWidth={3} opacity={0.6} />; })}{seq(17).map((i) => i % 3 === 0 ? <path key={i} d={q(P(-X + i * 97, B, Z1), P(-X + i * 97 + 97, B, Z1), P(-X + i * 97 + 97, B, Z0), P(-X + i * 97, B, Z0))} fill="#fff" opacity={0.06} /> : null)}</g>
         <path d={q(P(-X, T, Z1), P(X, T, Z1), P(X, B, Z1), P(-X, B, Z1))} fill="url(#wb)" />{WLP.map((w, i) => <circle key={i} cx={w.x} cy={w.y} r={w.r} fill={i % 2 ? '#fff' : '#6b472c'} opacity={w.o} clipPath="url(#bw)" />)}
         <path d={q(P(-X, T, Z0), P(-X, T, Z1), P(-X, B, Z1), P(-X, B, Z0))} fill="url(#wl)" /><path d={q(P(X, T, Z0), P(X, T, Z1), P(X, B, Z1), P(X, B, Z0))} fill="url(#wr)" />
         {[[-420, -190, 230, 170], [40, -230, 180, 240]].map(([x, y, w, h], i) => <g key={i}><path d={q(P(x, y, Z1), P(x + w, y, Z1), P(x + w, y + h, Z1), P(x, y + h, Z1))} fill="#f0dfcb" /><path d={q(P(x, y, Z1), P(x + w, y, Z1), P(x + w, y + h, Z1), P(x, y + h, Z1))} fill="none" stroke="#bfa48a" strokeWidth={3} /><circle cx={P(x + w / 2, y - 16, Z1)[0]} cy={P(0, y - 16, Z1)[1]} r={4} fill="#5a4030" /></g>)}

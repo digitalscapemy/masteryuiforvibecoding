@@ -6,6 +6,7 @@ import {H, mulberry32, useT, W, wave} from '../lib';
 /** smoothstep a..b */
 const ss = (a: number, b: number, x: number) => { const v = Math.max(0, Math.min(1, (x - a) / (b - a))); return v * v * (3 - 2 * v); };
 const fr = (x: number) => ((x % 1) + 1) % 1;
+const pth = (p: (readonly number[])[], z = true) => 'M' + p.map((q) => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join('L') + (z ? 'Z' : '');
 const seq = (n: number) => Array.from({length: n}, (_, i) => i);
 const stops = (s: string[]) => s.map((q, i) => { const [c, o, a] = q.split(' '); return <stop key={i} offset={o ?? i / Math.max(1, s.length - 1)} stopColor={c} stopOpacity={a ?? 1} />; });
 /** gradient linear: v=1 menegak, 0 mendatar, 2 pepenjuru */
@@ -37,7 +38,7 @@ export const W262SplitHouse: React.FC = () => {
         {[[0.05, 170, 1.2], [0.38, 90, 0.9], [0.7, 250, 1], [0.88, 130, 0.7]].map(([p, y, s], i) => <g key={i} transform={`translate(${-260 + fr(p + t) * 2440} ${y}) scale(${s})`}><S d={CL} f="#fff" o={0.13} /></g>)}
         <S d="M0 720Q240 560 520 690T1080 640T1560 680T1920 600V1100H0Z" f="#a9cdb8" /><S d="M0 790Q340 660 700 770T1400 740T1920 760V1100H0Z" f="#7fb094" />
         {[[170, 800, 1.1], [330, 830, 0.8], [1640, 810, 1.15], [1800, 830, 0.85]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s}) rotate(${wave(t, 1, i * 0.3) * 1.2})`}><S d="M-9 0V-60H9V0Z" f="#a86a4a" /><S d="M-74 -50L0 -190L74 -50Z" f="#3f8a72" /><S d="M-58 -120L0 -240L58 -120Z" f="#55a088" /></g>)}
-        <S d="M0 850H1920V1100H0Z" f="#5a9478" /><path d={`M960 846L${990 + g * 60} 900L${940 - g * 20} 960L${1000 + g * 70} 1020L${960 + g * 90} 1100H${960 - g * 130}L${930 - g * 90} 1020L${900 - g * 60} 950L${950 - g * 90} 890Z`} fill="#1f3350" opacity={Math.min(1, g * 5)} /><path d={`M960 852L${976 + g * 34} 900L${940 - g * 6} 960L${984 + g * 44} 1020L${960 + g * 60} 1100H${960 - g * 90}L${940 - g * 60} 1020L${914 - g * 34} 950L${954 - g * 56} 890Z`} fill="#122236" opacity={Math.min(1, g * 5)} />
+        <S d="M0 850H1920V1100H0Z" f="#5a9478" />{[[1.35, '#1f3350'], [0.8, '#0f1c2e']].map(([k, f]) => { const p = [[0, 850], [26, 880], [-18, 920], [30, 965], [-14, 1010], [34, 1050], [10, 1095]], w = (y: number) => g * (16 + (y - 850) * 0.62) * +k; return <path key={k} d={pth([...p.map(([x, y]) => [960 + x - w(y), y]), ...[...p].reverse().map(([x, y]) => [960 + x + w(y), y])])} fill={String(f)} opacity={Math.min(1, g * 6)} />; })}
         <g opacity={0.25}><ellipse cx={960 - dx - 160} cy={858} rx={230} ry={16} fill="#1f3350" /><ellipse cx={960 + dx + 160} cy={858} rx={230} ry={16} fill="#1f3350" /></g>
         <Half s={-1} /><Half s={1} />
         {seq(12).map((i) => { const r = mulberry32(i + 5), a = r() * 260 - 130, y = 300 + r() * 460, o = Math.sin(Math.min(1, g) * Math.PI * 0.5); return <g key={i} transform={`translate(${960 + a * g * 0.9} ${y + wave(t, 1, r()) * 26}) rotate(${wave(t, 1, r()) * 50 + r() * 200}) scale(${o})`}><S d="M-14 -10L12 -14L16 8L-8 14Z" f={['#f7ead2', '#e8705a', '#f08e78'][i % 3]} x={3} y={5} /></g>; })}

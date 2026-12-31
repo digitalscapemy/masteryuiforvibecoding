@@ -8,3 +8,13 @@ W257-ConcreteSkeletons
 W258-GlassHouse
 W259-RooflineChart
 W260-SinkholeHouse
+W261-ErodingCliffHome
+W263-OvergrownLawn
+W265-LockedFrontDoor
+W262-SplitHouse
+W264-VacantRoom
+W266-HouseInVise
+W267-TowedHome
+W268-SnowGlobeHome
+W269-ErasedBlueprint
+W270-NeonHomeDrop
