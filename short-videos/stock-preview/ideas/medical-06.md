@@ -14,7 +14,7 @@
 - D262-EyeDropBottle: botol titis mata | titis jatuh ke permukaan air, gelang riak | ruang minimal | sisi | minimal cecair | biru, putih | kiri
 - D263-ReishiShelf: cendawan lingzhi pada balak | cendawan tumbuh berlapis, spora terapung | hutan malam | aras mata | linocut | merah bata, hitam, emas | kanan
 - D264-ApothecaryJars: balang seramik ubat antik | penutup terangkat, wap herba keluar | almari lama | depan | ukiran vintaj | sepia, biru kobalt | atas
-- D265-DrugMolecule: molekul ubat bola dan batang | berputar 3D dengan ikatan berkilat | ruang gelap | tengah | unjuran 3D canvas | teal, jingga, putih | kiri
+- D265-PillGlobe: glob tersusun daripada ratusan kapsul | berputar 3D dengan gelombang warna | ruang gelap | tengah | unjuran 3D canvas | teal, jingga, putih | kiri
 - D266-TimeRelease: butiran lepas perlahan | lapisan salutan larut satu demi satu | keratan | makro | keratan rentas sains | ungu, kuning, merah jambu | kanan
 - D267-RotaryPress: mesin tablet berputar | penebuk naik turun atas turet, tablet keluar | bilik mesin | tiga suku | mekanikal keluli | keluli, kuning | atas
 - D268-BottleCap: botol pil jingga | penutup berpusing naik, pil melompat | studio | depan | claymation | jingga, putih, biru | kiri
@@ -47,7 +47,7 @@
 - D295-HygieiaBowl: ular dan mangkuk Hygieia (lambang farmasi) | ular melilit perlahan, cecair berkilau | tingkap kaca | depan | stained glass | hijau, emas, biru | tepi
 - D296-VBlender: pengadun serbuk bentuk V | bekas berputar, dua warna serbuk bercampur | kilang | depan keratan | keratan mesin | keluli, merah jambu, biru | kiri
 - D297-CapsuleRocket: kapsul sebagai roket | melancar melalui awan dengan asap | langit | condong | poster kolaj kertas | biru, merah, krim | kiri
-- D298-ReceptorLock: molekul ubat berlabuh pada reseptor | molekul masuk soket, membran beralun | permukaan sel | sisi | 3D lembut gradient | ungu, turquoise, kuning | atas
+- D298-CoatingPan: dram penyalut tablet | dram berputar, tablet bergolek, pistol menyembur salutan | kilang bersih | depan | 3D lembut gradient | ungu, keluli, kuning | kanan
 - D299-AspirinCrystals: kristal aspirin | jarum kristal memancar tumbuh dan berubah warna | slaid mikroskop | atas | mikroskopi terkutub canvas | pelangi, hitam | tepi
 - D300-KnitPills: corak kait kapsul dan daun | baris rajutan tersusun berjalan | kain bulu | rata | kait | krim, merah, hijau | tengah
 

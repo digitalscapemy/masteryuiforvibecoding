@@ -26,9 +26,9 @@
 - D224-StoneBreak: batu karang buah pinggang | gelombang kejutan memecah, serpihan bercantum semula | ruang ungu | makro | kristal 3D canvas | ambar, ungu | kiri
 - D225-BladderGauge: pundi kencing sebagai tangki | air terisi dan kosong, titisan masuk | latar minimal | depan | minimal cecair | kuning lembut, biru | kiri
 - D226-DialyzerFibers: penapis dialisis gentian berongga | darah dan dialisat mengalir berlawanan arah | makmal | sisi keratan | keratan rentas sains | merah, biru, putih | atas
-- D227-KidneyDelta: delta sungai berbentuk buah pinggang | air mengalir ke cabang | dari satelit | atas | peta satelit | hijau, nila, pasir | tepi
+- D227-KidneyTank: akuarium kaca berbentuk buah pinggang | air berputar dan ditapis, ikan dan gelembung bergerak | rak kayu | depan | akuarium kaca | turquoise, hijau, kayu | kanan
 - D228-BoneChalk: tulang patah sembuh | retak dijahit kalus, garis kapur dilukis | papan hitam | depan | kapur | hitam, putih, kapur warna | atas
-- D229-SpineWave: tulang belakang | melentur seperti ular dan berpusing | studio gelap | tiga suku | unjuran 3D SVG | gading, biru | kiri
+- D229-HairCuticle: batang rambut dengan sisik kutikula | sisik terbuka kemudian licin apabila gelombang perapi lalu | mikroskop elektron | makro condong | mikrograf SEM kelabu canvas | perak, aksen biru | atas kiri
 - D230-SpongyBone: tulang span trabekula | liang menipis dan menebal semula | dalam tulang | makro | canvas medan prosedural | krim, merah tua | kanan
 - D231-KneeHinge: sendi lutut | engsel bengkok lurus dengan rawan dan bendalir | latar teknikal | sisi | mekanikal rata | biru kelabu, jingga | kiri
 - D232-RibcageWood: sangkar rusuk dengan cahaya | rusuk membuka menutup seperti bernafas | cetakan kayu | depan | linocut | hitam, merah, krim | tepi
