@@ -41,3 +41,10 @@ D097-CuffTube
 D098-TheatrePlan
 D099-UvRobot
 D100-DeviceKnobs
+D076-BedBoard
+D077-Tourniquet
+D078-VentRibbons
+D079-IcuRoom
+D080-SwingDoors
+D081-PrivacyCurtain
+D082-CallLights
