@@ -21,7 +21,7 @@ const BK = 'M-24 -8C-104 18 -128 116 -58 158C-20 176 40 172 78 156L36 6C24 -16 -
 export const F294ExcavatorDitch: React.FC = () => {
   const t0 = useT(), t = (t0 + 0.2) % 1, [bx, by, ba] = pose(t);
   const dx = bx - PV.x, dy = by - PV.y, D = Math.min(L1 + L2 - 1, Math.hypot(dx, dy)), th = Math.atan2(dy, dx), al = Math.acos((L1 * L1 + D * D - L2 * L2) / (2 * L1 * D)), a1 = th + al, ex = PV.x + Math.cos(a1) * L1, ey = PV.y + Math.sin(a1) * L1;
-  const fill = ss((t - 0.14) / 0.17) * (1 - ss((t - 0.67) / 0.09)), pile = 0.84 + 0.16 * ss((t - 0.76) / 0.12) - 0.16 * ss((t - 0.2) / 0.3) * (t < 0.6 ? 1 : 0) - (t >= 0.6 ? 0.16 : 0) + (t < 0.6 ? 0.16 : 0);
+  const fill = ss((t - 0.14) / 0.17) * (1 - ss((t - 0.67) / 0.09)), pile = t < 0.6 ? 1 - 0.16 * ss((t - 0.2) / 0.3) : 0.84 + 0.16 * ss((t - 0.76) / 0.12);
   const shake = (wave(t0, 23) * 1.3) + (t > 0.12 && t < 0.38 ? wave(t0, 31) * 2 : 0), sc = Math.min(1, pile);
   const cut = 1000 - 0; void cut;
   const seg = (x: number, y: number, X: number, Y: number) => ({l: Math.hypot(X - x, Y - y), a: (Math.atan2(Y - y, X - x) * 180) / Math.PI});
