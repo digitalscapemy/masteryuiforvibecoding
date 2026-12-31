@@ -1,0 +1,15 @@
+W151-TrolleySlope
+W152-LoafInflate
+W153-FuelPumpRetro
+W154-MeterDisc
+W155-BulbCoinFilament
+W156-PumpCoinBalloon
+W157-TagLadderClouds
+W158-ThermometerCoin
+W159-GoldenEggs
+W160-MilkRowShrink
+W161-RiceScoopCoins
+W162-OilPourGold
+W163-TomatoTags
+W164-BurnerCoins
+W165-PlugCordGraph
