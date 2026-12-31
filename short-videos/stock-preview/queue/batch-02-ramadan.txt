@@ -34,3 +34,9 @@ M083-NastarJar
 M084-DodolVortex
 M089-MantiSteamer
 M090-SuzaniBread
+M085-LassiChurn
+M086-PinkTeaSamovar
+M088-LanzhouNoodles
+M091-KahkSugar
+M092-BasbousaGrid
+M094-LokumCubes
