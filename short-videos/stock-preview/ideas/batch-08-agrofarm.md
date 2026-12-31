@@ -12,12 +12,12 @@ Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F359-CallusDish: kalus tisu dalam piring petri | pucuk mekar keluar dari kalus | meja makmal | atas | cat air | putih, sage, ungu lembut | kanan
 - F360-GeneScissors: gunting molekul potong pita gen | gunting buka tutup, segmen baharu masuk | latar kertas | depan | papercut | koral, navy, kuning | atas
 - F361-WeatherMast: stesen cuaca ladang | anemometer berputar, bilah angin menoleh | bukit ladang | rendah | ukiran kayu | hitam, krim, merah | langit kiri
-- F362-NdviQuilt: petak kesihatan tanaman sebagai selimut | warna indeks mengalir merentas jahitan | kain | atas | bordir | merah–kuning–hijau | tengah tenang
+- F362-PhoneFarm: telefon pintar dengan ladang tumbuh dari skrin | suis hidup, penyembur berpusing, tanaman naik lalu surut | latar merah jambu | isometrik | isometrik | merah jambu, navy, hijau | keliling
 - F363-TerrainTwin: kembar digital ladang | gelombang imbas bentuk rupa bumi, grid | ruang data | drone rendah | wireframe canvas | cyan, hitam | langit
-- F364-OpticalSorter: mesin isih biji optik | biji jatuh, jet udara tolak biji rosak | kilang benih | keratan sisi | neon gelap | magenta, kuning, hitam | kiri
+- F364-BulbSprout: mentol kaca dengan tunas sebagai filamen | tunas membesar dan bercahaya, daun membuka | meja kayu gelap | depan | still life realistik | ambar, coklat, hijau | kiri
 - F365-TransplantArm: lengan robot pindah anak benih | ambil dari dulang, letak dalam pasu | tapak semaian | isometrik | isometrik | putih, oren, hijau | kanan atas
-- F366-NightTractor: traktor tanpa pemandu malam | tayar pusing, ladang bergulir, lampu | ladang malam | sisi | pixel art | indigo, kuning | langit
-- F367-ValveManifold: manifold injap titisan pintar | injap buka bergilir, aliran bergerak | pelan | ortografik | blueprint | biru, putih | kanan
+- F366-CryoTank: tangki krio simpanan benih | penutup terbuka, rak tiub naik, wap tumpah ke lantai | makmal sejuk | depan rendah | sinematik wap canvas | keluli, biru ais | kanan atas
+- F367-SensorBalloon: belon penderia bertambat | naik turun, win menggulung tali, denyut turun | ladang anggur berbukit | sisi lebar | gouache buku cerita | teal, oren, krim | kanan atas
 - F368-DosingPump: pam peristaltik nutrien | rotor memicit tiub, dos berwarna bergerak | bilik baja | depan | grafik mid-century | mustard, teal, krim | kiri
 - F369-PrismLeaf: daun terima spektrum cahaya | jalur spektrum berlari melalui kaca | tingkap | depan | stained glass | pelangi, plumbum | bawah kanan
 - F370-PhenotypeScan: pokok jagung atas meja putar | satah laser naik turun, pokok berputar | kebuk pertumbuhan | depan | garis neon | hijau neon, hitam | kiri
@@ -37,7 +37,7 @@ Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F384-SoilCores: teras sampel tanah | lampu imbas lalu atas tiub, tiub berguling | meja makmal cerah | atas | flat-lay | terakota, putih | bawah
 - F385-Centrifuge: emparan sap | rotor pusing dengan tiub hijau | makmal | tepat atas | radial industri | perak, hijau | luar bulatan
 - F386-WellPlate: plat telaga dan pipet berbilang | pipet turun baris demi baris, telaga menyala | makmal | tiga suku | CSS 3D terang | putih, toska, ungu | atas
-- F387-AlgaeReactor: fotobioreaktor alga | cecair naik lingkaran, gelembung | rumah kaca | sisi | kaca realistik | hijau, biru langit | kiri
+- F387-LidarOrchard: pengimbas LiDAR di tengah dusun | pokok titik berputar, tirai laser menyapu | ruang putih | serong tinggi | awan titik canvas | pelangi atas putih | atas
 - F388-ThermalField: imej haba tanaman | isoterma mengalir merentas barisan | ladang | atas dron | peta haba canvas | ungu, oren, kuning | tengah gelap
 - F389-CropBars: carta bar daripada blok tanaman | bar naik turun gelombang | ruang studio | isometrik | isometrik data | putih, hijau berlapis | atas
 - F390-WeatherRadar: radar hujan atas ladang | sapuan pusing, sel ribut menyala | konsol | atas | skrin radar | hijau fosfor, hitam | kanan
@@ -52,5 +52,5 @@ Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F399-AeroRoots: akar aeroponik | kabus bergulung, titis pada akar | kebuk gelap | bawah | sinematik kabus | biru teal, putih | bawah
 - F400-SeedSpiral: spiral filotaksis data | titik membesar ikut gelombang, putaran | ruang abstrak | depan | generatif | plum, pic, emas | sudut kanan
 
-Simpanan (kalau ada yang diganti): kebun gelang orbit, tangki krio benih, awan titik LiDAR dusun, telefon ladang isometrik, tolok hujan berjungkit, kelalang sintesis.
-Sekatan: isometrik 4, neon/garis 3, keratan 3, makro kaca 3; tiada idea bertumpu pada matahari kecuali F356.
+Diganti 31 Dis kerana subjek bertindih dengan batch lain: NdviQuilt (F248), OpticalSorter (F223), NightTractor (F260), ValveManifold (F345), AlgaeReactor (F327).
+Sekatan: isometrik 5, neon/garis 3, keratan 3, makro kaca 3; tiada idea bertumpu pada matahari kecuali F356.

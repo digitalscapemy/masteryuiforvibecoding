@@ -9,12 +9,8 @@ F358-StomataLens
 F359-CallusDish
 F360-GeneScissors
 F361-WeatherMast
-F362-NdviQuilt
 F363-TerrainTwin
-F364-OpticalSorter
 F365-TransplantArm
-F366-NightTractor
-F367-ValveManifold
 F368-DosingPump
 F369-PrismLeaf
 F370-PhenotypeScan
@@ -34,7 +30,6 @@ F383-HoloWheat
 F384-SoilCores
 F385-Centrifuge
 F386-WellPlate
-F387-AlgaeReactor
 F388-ThermalField
 F389-CropBars
 F390-WeatherRadar
@@ -48,3 +43,8 @@ F397-Chloroplast
 F398-GraftClip
 F399-AeroRoots
 F400-SeedSpiral
+F362-PhoneFarm
+F364-BulbSprout
+F366-CryoTank
+F367-SensorBalloon
+F387-LidarOrchard
