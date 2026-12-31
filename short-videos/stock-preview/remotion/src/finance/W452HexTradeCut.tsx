@@ -1,0 +1,30 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+
+/** Peta dunia heksagon isometrik: bungkusan bergerak atas arka dagang, beberapa arka terputus dan pulih. */
+const MAP = ['..###......####.....######..', '.######..#######..##########', '..#####...#####..##########.', '...####....###...#########..', '....##....#####..#######....', '.....##...######...####.#...', '.....###...####.....##..##..', '.....####..###.......#...##.', '......##....##..........###.', '......#......#..........##..', '......#.....................'];
+const SX = 58, SY = 29;
+const C = (x: number, y: number, z = 0): [number, number] => [360 + (x + (y % 2) * 0.5) * SX - y * 14 + 0, 300 + y * SY * 1.62 + x * 6 - z];
+const HEX = (cx: number, cy: number, r = 31) => 'M' + Array.from({length: 6}, (_, i) => { const a = (i / 6) * TAU + TAU / 12; return `${(cx + Math.cos(a) * r).toFixed(1)} ${(cy + Math.sin(a) * r * 0.86).toFixed(1)}`; }).join('L') + 'Z';
+const CELLS = MAP.flatMap((r, y) => [...r].map((c, x) => ({x, y, on: c === '#'}))).filter((c) => c.on);
+const HUB: [number, number][] = [[4, 2], [7, 7], [12, 2], [12, 6], [20, 2], [22, 4], [25, 7], [18, 1]];
+const RT: {a: number; b: number; cut: number; h: number}[] = [{a: 0, b: 2, cut: -1, h: 170}, {a: 2, b: 4, cut: 0.2, h: 190}, {a: 0, b: 1, cut: -1, h: 110}, {a: 1, b: 3, cut: 0.42, h: 130}, {a: 3, b: 5, cut: -1, h: 190}, {a: 4, b: 6, cut: 0.62, h: 150}, {a: 7, b: 2, cut: -1, h: 120}, {a: 5, b: 6, cut: -1, h: 90}, {a: 0, b: 3, cut: 0.52, h: 260}];
+export const W452HexTradeCut: React.FC = () => {
+  const t = useT();
+  const bz = (a: [number, number], b: [number, number], h: number, u: number) => { const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2 - h * 2], k = 1 - u; return [k * k * a[0] + 2 * k * u * m[0] + u * u * b[0], k * k * a[1] + 2 * k * u * m[1] + u * u * b[1]]; };
+  const brk = (c: number) => { if (c < 0) return 0; const d = t - c; return d < 0 || d > 0.34 ? 0 : Math.min(1, d / 0.03) * Math.min(1, (0.34 - d) / 0.05); };
+  const hb = HUB.map((h, i) => RT.reduce((s, r) => (r.a === i || r.b === i ? Math.max(s, brk(r.cut)) : s), 0));
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#e6f1fb" /><stop offset="1" stopColor="#b4d1ec" /></linearGradient><radialGradient id="g"><stop offset="0" stopColor="#ff5b4d" stopOpacity="0.7" /><stop offset="1" stopColor="#ff5b4d" stopOpacity="0" /></radialGradient></defs>
+      <rect width={W} height={H} fill="url(#b)" />{Array.from({length: 13}, (_, y) => Array.from({length: 34}, (_, x) => { const [cx, cy] = C(x - 4, y - 1); return <path key={`${x}${y}`} d={HEX(cx, cy + 12, 29)} fill="none" stroke="#fff" strokeWidth={2} opacity={0.3 + 0.2 * wave(t, 1, (x + y) * 0.05)} />; }))}
+      {CELLS.map(({x, y}) => { const ds = HUB.map((h, i) => ({d: Math.hypot(h[0] - x, h[1] - y), i})), red = Math.min(1, ds.reduce((s, q) => s + hb[q.i] * Math.max(0, 1 - q.d / 3.2), 0)), z = 16 + 6 * wave(t, 1, x * 0.07 + y * 0.11) - 9 * red, [cx, cy] = C(x, y, z), m = (a: number[], b: number[]) => `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * red)).join(',')})`; return <g key={`${x}_${y}`}><path d={HEX(cx, cy + z + 14)} fill="#5a86b4" opacity={0.25} /><path d={HEX(cx, cy + 15)} fill={m([44, 98, 158], [158, 44, 48])} /><path d={`M${cx - 26.8} ${cy}V${cy + 15}H${cx + 26.8}V${cy}Z`} fill={m([44, 98, 158], [158, 44, 48])} /><path d={HEX(cx, cy)} fill={m((x + y) % 3 ? [94, 160, 222] : [112, 176, 234], [242, 108, 94])} stroke="#fff" strokeWidth={1.6} strokeOpacity={0.5} /></g>; })}
+      {HUB.map((h, i) => { const [cx, cy] = C(h[0], h[1], 26); return hb[i] > 0 ? <circle key={i} cx={cx} cy={cy} r={130} fill="url(#g)" opacity={hb[i] * (0.7 + 0.3 * wave(t, 8))} /> : null; })}
+      {RT.map((r, n) => { const a = C(...HUB[r.a], 30), b = C(...HUB[r.b], 30), k = brk(r.cut), N = 48, pts = Array.from({length: N + 1}, (_, i) => bz(a, b, r.h, i / N)), gap = 0.5 * k * 0.42, col = k > 0.05 ? '#e2413a' : '#1f4f86', seg = (u0: number, u1: number, dr: number) => 'M' + pts.filter((_, i) => i / N >= u0 && i / N <= u1).map(([x, y], i, A) => { const f = dr < 0 ? i / A.length : 1 - i / A.length; return `${x.toFixed(1)} ${(y + k * 60 * f * f).toFixed(1)}`; }).join('L'); return <g key={n} fill="none" strokeLinecap="round"><path d={`M${a}Q${(a[0] + b[0]) / 2} ${(a[1] + b[1]) / 2 + 24} ${b}`} stroke="#3c6a9c" strokeWidth={5} opacity={0.14} />{k < 0.02 ? <path d={seg(0, 1, 1)} stroke={col} strokeWidth={6} /> : <><path d={seg(0, 0.5 - gap, -1)} stroke={col} strokeWidth={6} strokeDasharray="16 9" /><path d={seg(0.5 + gap, 1, 1)} stroke={col} strokeWidth={6} strokeDasharray="16 9" /></>}
+        {k < 0.02 && [0, 1].map((j) => { const u = (t * 2 + j / 2 + n * 0.13) % 1, p = bz(a, b, r.h, u), s = Math.min(1, Math.sin(Math.PI * u) * 4) * (r.cut >= 0 ? Math.min(1, Math.abs(t - r.cut) * 26, Math.abs(t - r.cut - 0.34) * 26) : 1); return <g key={j} transform={`translate(${p[0]} ${p[1]}) scale(${s})`}><path d="M-20 -8L0 -18L20 -8V14L0 25L-20 14Z" fill="#f29a3a" /><path d="M-20 -8L0 2V25L-20 14Z" fill="#c9701c" /><path d="M-20 -8L0 -18L20 -8L0 2Z" fill="#ffcf83" /><path d="M-10 -13L10 -3" stroke="#fff" strokeWidth={4} /></g>; })}
+        {k > 0.05 && (() => { const p = bz(a, b, r.h, 0.5); return <g transform={`translate(${p[0]} ${p[1] + 6}) scale(${k})`}><circle r={30} fill="#fff" stroke="#e2413a" strokeWidth={7} /><path d="M-11 -11L11 11M11 -11L-11 11" stroke="#e2413a" strokeWidth={8} /></g>; })()}</g>; })}
+      {HUB.map((h, i) => { const [cx, cy] = C(h[0], h[1], 26); return <g key={i} transform={`translate(${cx} ${cy})`}><ellipse rx={18 + 16 * ((t * 3 + i * 0.2) % 1)} ry={(18 + 16 * ((t * 3 + i * 0.2) % 1)) * 0.7} fill="none" stroke={hb[i] > 0.1 ? '#e2413a' : '#1f4f86'} strokeWidth={4} opacity={1 - ((t * 3 + i * 0.2) % 1)} /><ellipse rx={15} ry={11} fill="#fff" /><ellipse rx={9} ry={6.5} fill={hb[i] > 0.1 ? '#e2413a' : '#1f4f86'} /></g>; })}
+    </svg></AbsoluteFill>
+  );
+};

@@ -1,0 +1,13 @@
+W451-FracturedGlobe
+W452-HexTradeCut
+W453-CoinHourglass
+W454-MissingPiece
+W455-LabyrinthBall
+W456-CoinJamGear
+W457-HalftoneCoin
+W458-ChainBreakCubes
+W459-DeflatingWorld
+W460-EndlessStairs
+W461-TorusCirculation
+W462-NewtonGlobes
+W463-HerdSwarm
