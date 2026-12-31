@@ -9,27 +9,44 @@ box(0, 0, 0, 1, 0, 0, 'k'); box(0, 0, 0, 1, 3, 3, 'k'); box(5, 5, 0, 1, 0, 0, 'k
 for (const [x, z] of [[0, 0], [0, 3], [5, 0], [5, 3]]) put(x, 1, z, 'w');
 box(0, 5, 2, 4, 0, 3, 'w'); put(1, 4, 3, 'k'); put(2, 4, 3, 'k'); put(1, 3, 3, 'k'); put(2, 4, 2, 'k'); put(1, 4, 2, 'k'); put(4, 2, 3, 'k'); put(4, 3, 3, 'k'); put(5, 2, 3, 'k'); put(4, 4, 0, 'k'); put(5, 4, 0, 'k'); put(5, 4, 1, 'k'); put(5, 3, 1, 'k'); put(5, 3, 0, 'k');
 box(6, 7, 4, 6, 1, 2, 'w'); box(8, 8, 4, 4, 1, 2, 'p'); put(6, 6, 2, 'k'); put(6, 6, 0, 'k'); put(6, 6, 3, 'k'); put(6, 7, 0, 'y'); put(6, 7, 3, 'y'); put(3, 2, 1, 'p'); put(-1, 4, 1, 'w'); put(-1, 3, 1, 'k');
-const C: Record<string, [string, string, string]> = {w: ['#ffffff', '#dfe3ea', '#c3cad6'], k: ['#4a4a55', '#34343e', '#25252d'], p: ['#ffb3b8', '#f28d95', '#d56f79'], y: ['#ffd84a', '#f0b92c', '#cf971a']};
+// maple, walnut, ceri, oak: [atas, kiri, kanan, serat]
+const C: Record<string, [string, string, string, string]> = {w: ['#f6e3c3', '#e6cba0', '#cfae7f', '#b98f5a'], k: ['#80563a', '#68432b', '#50321f', '#33200f'], p: ['#dc9a72', '#c67f58', '#a96645', '#8a4a2c'], y: ['#dba85c', '#c48f45', '#a67433', '#7f541f']};
 const U = 62, VH = 58, iso = (x: number, y: number, z: number) => [(x - z) * U * 0.866, (x + z) * U * 0.5 - y * VH] as const;
-const r = mulberry32(32), ord = [...vx].sort((a, b) => a.y - b.y || a.z - b.z || a.x - b.x).map((v, i, l) => ({...v, d: i / l.length, sx: (r() - 0.5) * 260, top: !vx.some((q) => q.x === v.x && q.z === v.z && q.y === v.y + 1)})).sort((a, b) => a.x + a.z + a.y * 1.001 - (b.x + b.z + b.y * 1.001));
-const Brick: React.FC<{c: string; stud: boolean; face?: boolean}> = ({c, stud, face}) => { const [a, l, d] = C[c], w = U * 0.866, h = U * 0.5; return (
-  <g><path d={`M0 0L${w} ${h}L0 ${2 * h}L${-w} ${h}Z`} transform={`translate(0 ${-VH})`} fill={a} /><path d={`M${-w} ${h - VH}L0 ${2 * h - VH}V${2 * h}L${-w} ${h}Z`} fill={l} /><path d={`M${w} ${h - VH}L0 ${2 * h - VH}V${2 * h}L${w} ${h}Z`} fill={d} /><path d={`M${-w} ${h - VH}L0 ${2 * h - VH}L${w} ${h - VH}M0 ${2 * h - VH}V${2 * h}`} stroke="#0002" strokeWidth={2} fill="none" />
-    {stud && <><path d={`M-20 ${h - VH - 9}V${h - VH}A20 11 0 0 0 20 ${h - VH}V${h - VH - 9}Z`} fill={l} /><ellipse cy={h - VH - 10} rx={20} ry={11} fill={a} stroke="#0001" strokeWidth={2} /></>}
-    {face && <g transform={`translate(${w * 0.5} ${h * 1.5 - VH * 0.5}) skewY(-30)`}><circle r={13} fill="#25252d" /><circle cx={4} cy={-4} r={4} fill="#fff" /></g>}
+const r = mulberry32(32), ord = [...vx].sort((a, b) => a.y - b.y || a.z - b.z || a.x - b.x).map((v, i, l) => ({...v, d: i / l.length, sx: (r() - 0.5) * 260})).sort((a, b) => a.x + a.z + a.y * 1.001 - (b.x + b.z + b.y * 1.001));
+const w = U * 0.866, h = U * 0.5, gr = mulberry32(3320);
+type P = [number, number];
+// serat kayu pada satu muka: asal o, paksi u (arah serat) dan v
+const grain = (o: P, u: P, v: P) => { const at = (a: number, b: number) => `${(o[0] + u[0] * a + v[0] * b).toFixed(1)} ${(o[1] + u[1] * a + v[1] * b).toFixed(1)}`, k = 0.3 + gr() * 0.4, m = 0.25 + gr() * 0.5; let d = ''; for (let i = 0; i < 6; i++) { const b = 0.1 + i * 0.16 + (gr() - 0.5) * 0.05, g = (k - b) * 0.28 * Math.exp(-Math.abs(k - b) * 4); d += `M${at(0.05, b)}C${at(m - 0.15, b)} ${at(m - 0.1, b - g)} ${at(m, b - g)}S${at(m + 0.15, b)} ${at(0.95, b + (gr() - 0.5) * 0.04)}`; } return d; };
+const GR = Array.from({length: 9}, () => [grain([0, -VH], [w, h], [-w, h]), grain([-w, h - VH], [w, h], [0, VH]), grain([w, h - VH], [-w, h], [0, VH])]);
+const Block: React.FC<{c: string; n: number; face?: boolean}> = ({c, n, face}) => { const [a, l, d, g] = C[c], G = GR[n % 9], tone = ((n * 37) % 11) / 11; return (
+  <g strokeLinejoin="round" strokeLinecap="round">
+    <path d={`M0 ${-VH}L${w} ${h - VH}V${h}L0 ${2 * h}L${-w} ${h}V${h - VH}Z`} fill={d} stroke={g} strokeWidth={3} />
+    <path d={`M0 ${-VH}L${w} ${h - VH}L0 ${2 * h - VH}L${-w} ${h - VH}Z`} fill={a} /><path d={`M${-w} ${h - VH}L0 ${2 * h - VH}V${2 * h}L${-w} ${h}Z`} fill={l} />
+    <path d={G[0]} stroke={g} strokeWidth={1.6} fill="none" opacity={0.42} /><path d={G[1]} stroke={g} strokeWidth={1.8} fill="none" opacity={0.5} /><path d={G[2]} stroke={g} strokeWidth={1.8} fill="none" opacity={0.55} />
+    <path d={`M0 ${-VH}L${w} ${h - VH}V${h}L0 ${2 * h}L${-w} ${h}V${h - VH}Z`} fill={tone > 0.5 ? '#fff' : '#4a2408'} opacity={Math.abs(tone - 0.5) * 0.18} />
+    <path d={`M${-w + 3} ${h - VH + 1}L0 ${2 * h - VH}L${w - 3} ${h - VH + 1}M0 ${2 * h - VH}V${2 * h - 3}`} stroke="#fff3da" strokeWidth={3.5} fill="none" opacity={c === 'k' ? 0.28 : 0.6} />
+    {face && <g transform={`translate(${w * 0.5} ${h * 1.5 - VH * 0.5}) skewY(-30)`}><circle r={12} fill="#2b190c" /><circle cx={4} cy={-4} r={3.5} fill="#fff3da" /></g>}
   </g>); };
+const [CX, CY] = iso(4, 0, 2), RX = 5.9 * U * 1.2247, RY = 5.9 * U * 0.7071;
+const LOOSE: [number, number, string, number][] = [[205, 850, 'k', 2], [385, 930, 'w', 5], [130, 985, 'y', 7]];
 export const K332BrickCow: React.FC = () => {
-  const t = (useT() + 0.55) % 1, OX = 1090, OY = 600, base: React.ReactNode[] = [];
-  for (let x = -3; x < 11; x++) for (let z = -3; z < 7; z++) { const [a, b] = iso(x, 0, z), h = U * 0.5; base.push(<g key={`${x}${z}`} transform={`translate(${a} ${b})`}><path d={`M-20 ${h - 8}V${h}A20 11 0 0 0 20 ${h}V${h - 8}Z`} fill="#2f9a4e" /><ellipse cy={h - 9} rx={20} ry={11} fill="#54c673" /></g>); }
-  const cn = [[-3, -3], [11, -3], [11, 7], [-3, 7]].map(([x, z]) => iso(x, 0, z));
+  const t = (useT() + 0.55) % 1, OX = 1090, OY = 600;
   return (
     <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
-      <defs><linearGradient id="k332b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#ffe9b8" /><stop offset="1" stopColor="#ffc56e" /></linearGradient></defs>
+      <defs>
+        <linearGradient id="k332b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#eef0e6" /><stop offset="1" stopColor="#c9d3c0" /></linearGradient>
+        <linearGradient id="k332r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#a87a4a" /><stop offset="0.45" stopColor="#c99a66" /><stop offset="1" stopColor="#7c5530" /></linearGradient>
+        <clipPath id="k332c"><ellipse cx={CX} cy={CY} rx={RX} ry={RY} /></clipPath>
+      </defs>
       <rect width={W} height={H} fill="url(#k332b)" />
-      {[[210, 880, '#e84b3c'], [400, 960, '#2f7fd6'], [120, 700, '#fff']].map(([x, y, c], i) => <g key={i} transform={`translate(${x} ${y})`}><path d="M0 0L108 62L54 93L-54 31Z" fill={c as string} /><path d="M-54 31L54 93V137L-54 75Z" fill="#0002" /><path d="M-54 31L54 93V137L-54 75Z" fill={c as string} opacity={0.75} /><path d="M54 93L108 62V106L54 137Z" fill={c as string} opacity={0.55} />{[[0, 22], [54, 53], [-20, 34], [32, 64]].map(([a, b], k) => <g key={k}><path d={`M${a - 14} ${b - 6}v7a14 8 0 0 0 28 0v-7Z`} fill="#0002" /><ellipse cx={a} cy={b - 7} rx={14} ry={8} fill={c as string} stroke="#0002" strokeWidth={2} /></g>)}</g>)}
+      {LOOSE.map(([x, y, c, n], i) => <g key={i} transform={`translate(${x} ${y})`}><path d={`M${-w} ${h}L0 ${2 * h}L${w} ${h}L${w + 58} ${h + 26}L58 ${2 * h + 26}Z`} fill="#5d6b52" opacity={0.28} /><Block c={c} n={n} /></g>)}
       <g transform={`translate(${OX} ${OY})`}>
-        <path d={`M${cn.map((p) => `${p[0]} ${p[1] + 34}`).join('L')}Z`} fill="#8a5a1a" opacity={0.3} transform="translate(24 34)" /><path d={`M${cn.map((p) => `${p[0]} ${p[1] + 20}`).join('L')}Z`} fill="#257a3d" /><path d={`M${cn.map((p) => p.join(' ')).join('L')}Z`} fill="#3fb260" />{base}
-        <path d={`M${[[-1, 0], [9, 0], [9, 4.6], [-1, 4.6]].map(([x, z]) => iso(x, 0, z).join(' ')).join('L')}Z`} fill="#1c5c2e" opacity={0.3 * S((t - 0.05) / 0.3) * (1 - S((t - 0.75) / 0.2))} />
-        {ord.map((v, i) => { const a = Math.min(1, Math.max(0, (t - 0.03 - v.d * 0.34) / 0.09)), out = S((t - 0.72 - (1 - v.d) * 0.16) / 0.1), e = a * a, land = a >= 1 ? 1 : e, y = (1 - land) * -760 - out * 760, sq = a >= 1 && t < 0.72 ? 0 : 0; if (a <= 0 || out >= 1) return null; const [px, py] = iso(v.x, v.y, v.z); return <g key={i} transform={`translate(${px + (1 - land) * v.sx * 0.3 + out * v.sx} ${py + y + sq})`} opacity={Math.min(1, a * 5, (1 - out) * 5)}><Brick c={v.c} stud={v.top || a < 1 || out > 0} face={v.y === 6 && v.x === 7} /></g>; })}
+        <ellipse cx={CX + 34} cy={CY + 52} rx={RX} ry={RY} fill="#5d6b52" opacity={0.3} />
+        <path d={`M${CX - RX} ${CY}v26a${RX} ${RY} 0 0 0 ${2 * RX} 0v-26Z`} fill="url(#k332r)" /><ellipse cx={CX} cy={CY} rx={RX} ry={RY} fill="#deb886" />
+        <g clipPath="url(#k332c)" fill="none" stroke="#a9794a">{Array.from({length: 26}, (_, i) => { const y = CY - RY + i * (2 * RY / 25), b = 16 * Math.sin(i * 1.7); return <path key={i} d={`M${CX - RX} ${y}C${CX - RX * 0.4} ${y + b} ${CX + RX * 0.2} ${y - b} ${CX + RX} ${y + b * 0.4}`} strokeWidth={i % 3 ? 2 : 4} opacity={i % 3 ? 0.35 : 0.22} />; })}</g>
+        <ellipse cx={CX} cy={CY} rx={RX - 5} ry={RY - 3} fill="none" stroke="#f6deb6" strokeWidth={5} opacity={0.7} />
+        <path d={`M${[[0, 0], [8.6, 0], [8.6, 4.5], [0, 4.5]].map(([x, z]) => iso(x, 0, z).join(' ')).join('L')}Z`} fill="#5a3515" opacity={0.32 * S((t - 0.05) / 0.3) * (1 - S((t - 0.75) / 0.2))} />
+        {ord.map((v, i) => { const a = Math.min(1, Math.max(0, (t - 0.03 - v.d * 0.34) / 0.09)), out = S((t - 0.72 - (1 - v.d) * 0.16) / 0.1), land = a * a; if (a <= 0 || out >= 1) return null; const [px, py] = iso(v.x, v.y, v.z); return <g key={i} transform={`translate(${px + (1 - land) * v.sx * 0.3 + out * v.sx} ${py - (1 - land) * 760 - out * 760})`} opacity={Math.min(1, a * 5, (1 - out) * 5)}><Block c={v.c} n={i} face={v.y === 6 && v.x === 7} /></g>; })}
       </g>
     </svg>
   );

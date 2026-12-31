@@ -32,7 +32,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - K329-FlipbookSheep: buku selak dengan biri-biri melompat pagar | halaman berselak laju | meja lukis | tiga suku | lakaran pensel | krim, grafit, merah | kiri
 - K330-BlueprintRockingCamel: pelan teknik mainan unta goyang | unta bergoyang, garisan ukur terlukis | kertas pelan | sisi | blueprint | biru, putih | kanan
 - K331-StackingAnimals: haiwan kayu bertindan imbang | menara bergoyang, kepala mengangguk | bilik mainan | depan | kayu Scandinavia | kayu muda, pastel | kanan
-- K332-BrickCow: lembu dari bata mainan | bata jatuh menyusun dan terurai | alas bata | isometrik | bata voxel | hitam putih, hijau | kiri
+- K332-BrickCow: lembu dari kiub kayu licin | kiub jatuh menyusun dan terurai | papan kayu bulat | isometrik | kayu asli berserat | maple, walnut, hijau pucat | kiri
 - K333-TangramCamel: tujuh keping tangram | bertukar unta, segi empat, biri-biri | kertas | rata | geometri morph | warna primer | kanan
 - K334-HoneycombSheep: hiasan kertas sarang lebah biri-biri | kipas kertas mengembang jadi bulat dan melipat | meja majlis | depan | kertas honeycomb | putih, biru telur itik | kiri
 - K335-PaperChainSheep: rantai kertas potong biri-biri | akordion membuka dan menutup | dinding | depan | potongan kertas bayang | kuning, putih | bawah
