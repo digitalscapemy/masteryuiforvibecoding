@@ -17,7 +17,8 @@ export const M163PunchedTin: React.FC = () => {
   const t0 = useT(), t = (t0 + 0.8) % 1, n = (t - T0) / S, lit = 1 - sm((t - 0.9) / 0.06) + sm((t - 0.99) / 0.01) * 0, base = t > 0.9 ? 1 - sm((t - 0.9) / 0.06) : sm((t + 0.0) / 0.05);
   const fl = 0.93 + 0.04 * wave(t0, 5) + 0.03 * wave(t0, 8, 0.3), done = Math.max(0, Math.min(N, Math.floor(n) + 1));
   const i0 = Math.max(0, Math.min(N - 1, Math.floor(n))), u = n < 0 ? 0 : n >= N ? 1 : n - Math.floor(n), i1 = Math.min(N - 1, i0 + 1), k = n >= 0 && n < N - 1 ? sm((u - 0.2) / 0.55) : 0;
-  const nx = NEW[i0][0] + (NEW[i1][0] - NEW[i0][0]) * k, ny = NEW[i0][1] + (NEW[i1][1] - NEW[i0][1]) * k;
+  const wr = n > N - 1 ? sm((n - N + 1) / 3) : 0;
+  const nx = NEW[i0][0] + (NEW[i1][0] - NEW[i0][0]) * k + (NEW[0][0] - NEW[N - 1][0]) * wr, ny = NEW[i0][1] + (NEW[i1][1] - NEW[i0][1]) * k + (NEW[0][1] - NEW[N - 1][1]) * wr;
   const rest = n < 0 ? 1 - sm((t - T0 + 0.05) / 0.05) : n > N - 1 ? sm((n - N + 1) / 3) : 0, lift = Math.max(rest * 330, n >= 0 && n < N - 1 ? Math.sin(Math.PI * Math.min(1, u)) * 34 : 0);
   return (
     <AbsoluteFill style={{background: '#0a1626'}}>
