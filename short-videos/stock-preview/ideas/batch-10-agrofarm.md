@@ -14,7 +14,7 @@
 - F462-PastaDie: pasta keluar dari acuan gangsa | helaian memanjang | kilang pasta | makro bawah | makro | emas, hitam | kiri
 - F463-NoodleCurtain: mi dijemur pada buluh | tirai mi beralun | halaman kilang mi | hadapan | risograph | jingga, biru | bawah
 - F464-CitrusGears: gear daripada hirisan buah dan sayur | gear berputar saling mengunci | mesin khayalan | atas | kolaj | kuning, hijau, merah | kanan atas
-- F465-ChocolateRibbon: coklat cair dilipat | reben coklat jatuh berlipat | meja granit | makro sisi | makro likat | coklat gelap | kanan
+- F465-ChocolateCurtain: biskut melalui tirai coklat cair | sawat dawai bergerak, tirai menyalut, muncung melukis zigzag putih | kilang coklat | sisi makro | makro likat | coklat, krim, pic | atas
 - F466-FactoryDollhouse: kilang sos tomato tiga tingkat | tomato gelongsor, periuk, botol keluar | kilang | keratan rentas hadapan | keratan rentas | merah, pirus | langit
 - F467-CaneRollers: tebu diperah penggelek | penggelek berputar, jus mengalir | gerai jus | sisi | line art tebal berwarna | limau, dakwat | kanan
 - F468-OilPressExploded: mesin perah minyak kelapa | bahagian terpisah dan bercantum, skru berputar | studio | sisi | exploded view | putih, tembaga, hijau | atas
