@@ -11,3 +11,8 @@ Y160-CableLayers
 Y161-JammedSatellite
 Y162-MeshGlobe
 Y163-DishArray
+Y164-HilltopTower
+Y165-FakeTreeMast
+Y166-PatchPanel
+Y167-KinkedHose
+Y168-PacketGridlock
