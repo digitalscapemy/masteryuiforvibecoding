@@ -7,14 +7,11 @@ F456-PortCrane
 F457-CargoPlane
 F458-TradeGlobe
 F459-BoxUnfold
-F460-BreadOven
 F461-ClayDough
 F462-PastaDie
 F463-NoodleCurtain
-F464-CitrusGears
 F465-ChocolateCurtain
 F466-FactoryDollhouse
-F467-CaneRollers
 F468-OilPressExploded
 F469-OnggiJars
 F470-CanHelix
@@ -22,12 +19,9 @@ F471-PepperMill
 F472-StewPotClay
 F473-SlicingBoard
 F474-SaladOrbit
-F475-BlenderVortex
 F476-SoftServe
 F477-ButterChurn
-F478-QuiltFields
 F479-DeltaRobot
-F480-OpticalSorter
 F481-PackagingWeb
 F482-CratePixel
 F483-FrozenPeas
@@ -35,7 +29,6 @@ F484-VeggieVending
 F485-SidewalkRover
 F486-FloatingMarket
 F487-DialScale
-F488-GrainTrain
 F489-CheckoutBelt
 F490-TeaInfusion
 F491-CoffeeDrum
@@ -48,3 +41,10 @@ F497-FeltKites
 F498-CornMaze
 F499-LeafTessellation
 F500-CoinSprout
+F460-TaffyPuller
+F464-PancakeFlip
+F467-ToasterPop
+F475-SugarCrystals
+F478-PieLattice
+F480-PriceCandles
+F488-GroceryCart
