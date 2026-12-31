@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {H, W} from '../lib';
-import {Ctx, Cv, Grain, mod1} from './M201CompassConstruct';
+import {Ctx, Plates, Grain, mod1} from './M201CompassConstruct';
 
 /** Cetak blok indigo atas linen: lajur ogee berpalmet bergerak naik dan turun berselang, jalur tengah kosong. */
 const IN = '#1f2f6b', PALE = '#f3e8d2', RED = '#b4432c', P = 360, CW = 232;
@@ -31,7 +31,7 @@ export const M228OgeeBlockprint: React.FC = () => {
   const lin = 'repeating-linear-gradient(0deg, rgba(120,92,52,0.16) 0 1px, rgba(255,250,236,0.1) 1px 3px, rgba(120,92,52,0.05) 3px 4px), repeating-linear-gradient(90deg, rgba(120,92,52,0.15) 0 1px, rgba(255,250,236,0.1) 1px 3px, rgba(120,92,52,0.04) 3px 5px)';
   return (
     <AbsoluteFill style={{background: '#efe2c8'}}>
-      <Cv draw={draw} style={{mixBlendMode: 'multiply'}} />
+      <Plates bg="#efe2c8" plates={[draw]} />
       <Grain o={0.18} size={1.7} seed={6} blend="screen" /><Grain o={0.1} size={5} seed={11} blend="screen" />
       <AbsoluteFill style={{background: lin}} /><AbsoluteFill style={{background: 'radial-gradient(circle at 50% 45%, rgba(255,250,235,0.3) 0%, rgba(80,54,20,0) 50%, rgba(80,54,20,0.24) 110%)'}} />
     </AbsoluteFill>

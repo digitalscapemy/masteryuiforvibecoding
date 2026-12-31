@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {H, mulberry32, TAU, W} from '../lib';
-import {css, Ctx, Cv, Grain, mod1, P2, P3, pol, rgb, smooth, starPts, trace} from './M201CompassConstruct';
+import {css, Ctx, Plates, Grain, mod1, P2, P3, pol, rgb, smooth, starPts, trace} from './M201CompassConstruct';
 
 /** Heksagon cat air mekar dari titis, bertindih, kemudian pudar kering; pusat kertas dibiar kosong. */
 const COL: P3[] = ['#e8629a', '#2fa8a0', '#f2b233', '#7a6fd0', '#f0835a', '#4fb3d9'].map(rgb), R = 158;
@@ -24,6 +24,6 @@ const draw = (g: Ctx, t: number) => {
   }
 };
 export const M235WatercolorHexes: React.FC = () => (
-  <AbsoluteFill style={{background: '#fdfaf3'}}><Cv draw={draw} style={{mixBlendMode: 'multiply'}} /><Grain o={0.16} size={2.2} seed={3} blend="screen" /><Grain o={0.13} size={1.4} seed={13} />
+  <AbsoluteFill style={{background: '#fdfaf3'}}><Plates bg="#fdfaf3" plates={[draw]} /><Grain o={0.16} size={2.2} seed={3} blend="screen" /><Grain o={0.13} size={1.4} seed={13} />
     <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 50%, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0) 30%)'}} /></AbsoluteFill>
 );

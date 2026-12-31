@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {H, mulberry32, TAU, W} from '../lib';
-import {Ctx, Cv, Grain, mod1, poly, smooth, starPts} from './M201CompassConstruct';
+import {Ctx, Plates, Grain, mod1, poly, smooth, starPts} from './M201CompassConstruct';
 
 /** Petak Truchet berpusing 90 darjah (dua kali setiap loop) dan laluan lengkung bersambung semula. Gaya risograph dua plat. */
 const S = 150, r = mulberry32(17);
@@ -35,8 +35,7 @@ const plate = (g: Ctx, t: number, k: number) => {
 };
 export const M206TruchetWeave: React.FC = () => (
   <AbsoluteFill style={{background: CR}}>
-    <Cv draw={(g, t) => plate(g, t, 0)} style={{mixBlendMode: 'multiply'}} />
-    <Cv draw={(g, t) => { g.translate(5, 4); plate(g, t, 1); }} style={{mixBlendMode: 'multiply'}} />
+    <Plates bg={CR} plates={[(g, t) => plate(g, t, 0), (g, t) => { g.translate(5, 4); plate(g, t, 1); }]} />
     <Grain o={0.3} size={1.6} seed={5} />
     <Grain o={0.3} size={0.9} seed={12} blend="screen" />
     <div style={{position: 'absolute', left: 0, top: 0, width: W, height: H, boxShadow: 'inset 0 0 160px rgba(120,80,30,0.18)'}} />

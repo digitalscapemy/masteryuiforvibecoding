@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {H, TAU, W, wave} from '../lib';
-import {clamp, Ctx, Cv, Grain, smooth} from './M201CompassConstruct';
+import {clamp, Ctx, Plates, Grain, smooth} from './M201CompassConstruct';
 
 /** Separa ton: titik merah membesar mengecil, bintang lapan berpusing keluar dari gelombang. */
 const C = [1260, 540];
@@ -20,8 +20,7 @@ const plate = (g: Ctx, t: number, ang: number, P: number, col: string, k: number
 };
 export const M218HalftoneMorph: React.FC = () => (
   <AbsoluteFill style={{background: '#f6ead2'}}>
-    <Cv draw={(g, t) => plate(g, t, Math.PI / 4, 21, '#ee3d36', 0)} style={{mixBlendMode: 'multiply'}} />
-    <Cv draw={(g, t) => plate(g, t, Math.PI / 12, 21, '#3b2a78', 1)} style={{mixBlendMode: 'multiply'}} />
+    <Plates bg="#f6ead2" plates={[(g, t) => plate(g, t, Math.PI / 4, 21, '#ee3d36', 0), (g, t) => plate(g, t, Math.PI / 12, 21, '#3b2a78', 1)]} />
     <Grain o={0.24} size={1.3} seed={8} /><Grain o={0.2} size={2.4} seed={18} blend="screen" />
   </AbsoluteFill>
 );

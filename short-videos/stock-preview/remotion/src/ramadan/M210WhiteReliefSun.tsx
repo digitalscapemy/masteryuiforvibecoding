@@ -24,7 +24,7 @@ const draw = (g: Ctx, t: number) => {
     s.forEach((v, i) => { const j = (i + 1) % 16, zi = h * (i % 2 ? 30 : 52), zj = h * (j % 2 ? 30 : 52), z1 = 0; facet(g, [v[0], v[1], z1], [s[j][0], s[j][1], z1], [top[i][0], top[i][1], zi], L); facet(g, [s[j][0], s[j][1], z1], [top[j][0], top[j][1], zj], [top[i][0], top[i][1], zi], L); facet(g, [top[i][0], top[i][1], zi], [top[j][0], top[j][1], zj], [x, y, h * 14], L); });
   }
 };
-const Glow: React.FC = () => <Cv res={1} draw={(g, t) => { const a = t * TAU - 2.3, x = W / 2 + Math.cos(a) * 900, y = H / 2 + Math.sin(a) * 620, l = g.createRadialGradient(x, y, 0, x, y, 1500); l.addColorStop(0, `rgba(255,226,178,${0.5 + 0.03 * wave(t, 1)})`); l.addColorStop(1, 'rgba(255,226,178,0)'); g.fillStyle = l; g.fillRect(0, 0, W, H); const d = g.createRadialGradient(W - x, H - y, 0, W - x, H - y, 1300); d.addColorStop(0, 'rgba(80,88,130,0.14)'); d.addColorStop(1, 'rgba(80,88,130,0)'); g.fillStyle = d; g.fillRect(0, 0, W, H); }} style={{mixBlendMode: 'multiply'}} />;
+const glow = (g: Ctx, t: number) => { g.save(); g.globalCompositeOperation = 'multiply'; const a = t * TAU - 2.3, x = W / 2 + Math.cos(a) * 900, y = H / 2 + Math.sin(a) * 620, l = g.createRadialGradient(x, y, 0, x, y, 1500); l.addColorStop(0, `rgba(255,226,178,${0.5 + 0.03 * wave(t, 1)})`); l.addColorStop(1, 'rgba(255,226,178,0)'); g.fillStyle = l; g.fillRect(0, 0, W, H); const d = g.createRadialGradient(W - x, H - y, 0, W - x, H - y, 1300); d.addColorStop(0, 'rgba(80,88,130,0.14)'); d.addColorStop(1, 'rgba(80,88,130,0)'); g.fillStyle = d; g.fillRect(0, 0, W, H); g.restore(); };
 export const M210WhiteReliefSun: React.FC = () => (
-  <AbsoluteFill><Cv draw={draw} /><Glow /><Grain o={0.1} size={1.2} seed={2} /></AbsoluteFill>
+  <AbsoluteFill><Cv draw={(g, t) => { draw(g, t); glow(g, t); }} /><Grain o={0.1} size={1.2} seed={2} /></AbsoluteFill>
 );

@@ -54,14 +54,22 @@ export const Px: React.FC<{f: (x: number, y: number, t: number, out: Float32Arra
   });
   return <canvas ref={ref} width={Math.round(W * res)} height={Math.round(H * res)} style={{position: 'absolute', left: 0, top: 0, width: W, height: H, ...style}} />;
 };
-/** Butiran halus statik. */
+/** Beberapa plat dicampur (multiply) dalam satu kanvas CPU; jauh lebih laju daripada mix-blend-mode CSS. */
+export const Plates: React.FC<{bg: string; plates: ((g: Ctx, t: number) => void)[]}> = ({bg, plates}) => {
+  const tmp = useMemo(() => { const c = document.createElement('canvas'); c.width = W * 2; c.height = H * 2; return c; }, []);
+  return <Cv draw={(g, t) => {
+    g.fillStyle = bg; g.fillRect(0, 0, W, H); const o = tmp.getContext('2d', {willReadFrequently: true})!;
+    for (const p of plates) { o.setTransform(2, 0, 0, 2, 0, 0); o.globalAlpha = 1; o.globalCompositeOperation = 'source-over'; o.clearRect(0, 0, W, H); o.save(); p(o, t); o.restore(); g.save(); g.globalCompositeOperation = 'multiply'; g.drawImage(tmp, 0, 0, W, H); g.restore(); }
+  }} />;
+};
+/** Butiran halus statik (setara multiply/screen kelabu, tanpa blend mode). */
 export const Grain: React.FC<{o?: number; size?: number; seed?: number; blend?: React.CSSProperties['mixBlendMode']}> = ({o = 0.12, size = 1, seed = 1, blend = 'multiply'}) => {
   const url = useMemo(() => {
     const c = document.createElement('canvas'); c.width = c.height = 512; const g = c.getContext('2d')!, im = g.createImageData(512, 512), r = mulberry32(seed);
-    for (let i = 0; i < im.data.length; i += 4) { const v = 110 + r() * 145; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; }
+    for (let i = 0; i < im.data.length; i += 4) { const v = 110 + r() * 145; const w = blend === 'screen'; im.data[i] = im.data[i + 1] = im.data[i + 2] = w ? 255 : 0; im.data[i + 3] = w ? v : 255 - v; }
     g.putImageData(im, 0, 0); return c.toDataURL();
-  }, [seed]);
-  return <div style={{position: 'absolute', inset: 0, backgroundImage: `url(${url})`, backgroundSize: 512 * size, opacity: o, mixBlendMode: blend}} />;
+  }, [seed, blend]);
+  return <div style={{position: 'absolute', inset: 0, backgroundImage: `url(${url})`, backgroundSize: 512 * size, opacity: o}} />;
 };
 
 /* ---- Scene: jangka loyang melukis bunga enam di atas kertas kulit ---- */
