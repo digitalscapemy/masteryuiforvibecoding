@@ -33,3 +33,8 @@ F482-CratePixel
 F483-FrozenPeas
 F484-VeggieVending
 F485-SidewalkRover
+F486-FloatingMarket
+F487-DialScale
+F488-GrainTrain
+F489-CheckoutBelt
+F490-TeaInfusion

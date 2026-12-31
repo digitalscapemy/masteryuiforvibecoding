@@ -1,0 +1,43 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W, wave} from '../lib';
+
+/** Vektor rata: barangan segar bergerak atas sawat kaunter pasar raya melepasi cahaya pengimbas. */
+const D = 290, BY = 770, N = 10, SX = 1180, K = '#3b2f63';
+const IT: React.ReactNode[] = [
+  <g key={0}><path d="M-62 0V-170L-40 -214H40L62 -170V0Z" fill="#fff" /><path d="M20 0V-170L40 -214L62 -170V0Z" fill="#d6ddf5" /><path d="M-40 -214H40V-240H-40Z" fill="#5fa8e8" /><path d="M-62 -60C-30 -84 -10 -40 20 -62V0H-62Z" fill="#5fa8e8" /><path d="M20 -62C36 -72 50 -66 62 -60V0H20Z" fill="#3f7fc4" /><path d="M-22 -96C-34 -118 -22 -136 -20 -144C-16 -136 -6 -118 -22 -96Z" fill="#5fa8e8" /></g>,
+  <g key={1}><path d="M-96 -40C-70 14 40 20 104 -48L98 -66C40 -26 -30 -30 -66 -96L-84 -92C-92 -76 -102 -56 -96 -40Z" fill="#ffd23f" /><path d="M-90 -22C-50 24 60 14 104 -48C50 -10 -40 0 -96 -40Z" fill="#f2ae1c" /><path d="M-84 -92L-76 -116L-62 -112L-66 -96Z" fill="#8a6a2a" /></g>,
+  <g key={2}><circle cy={-86} r={86} fill="#7cc653" /><path d="M-80 -70C-96 -130 -50 -176 -6 -160C40 -186 96 -140 80 -78C70 -30 -50 -20 -80 -70Z" fill="#9bdc6a" /><path d="M0 -10C-4 -60 0 -110 8 -152M2 -50L-44 -92M2 -50L46 -88M4 -96L-22 -128M4 -96L34 -126" stroke="#e2f7bd" strokeWidth={7} fill="none" strokeLinecap="round" /></g>,
+  <g key={3}><path d="M-120 0L-108 -52H108L120 0Z" fill="#b8b2cf" /><path d="M-108 -52H108L112 -34H-112Z" fill="#d6d1e6" />{[-78, -26, 26, 78].map((x, i) => <path key={i} d={`M${x - 24} -50C${x - 24} -84 ${x - 12} -98 ${x} -98C${x + 12} -98 ${x + 24} -84 ${x + 24} -50Z`} fill={i % 2 ? '#f5d9b8' : '#e8b98a'} />)}{[-78, -26, 26, 78].map((x) => <path key={x} d={`M${x - 12} -70c2 -10 6 -14 10 -16`} stroke="#fff" strokeWidth={5} strokeLinecap="round" fill="none" />)}</g>,
+  <g key={4}><path d="M-110 0C-130 -20 -130 -60 -106 -76C-70 -106 70 -106 106 -76C130 -60 130 -20 110 0Z" fill="#c97f3c" /><path d="M-100 -20C-116 -44 -104 -66 -80 -76C-40 -92 50 -92 90 -74C60 -50 -60 -44 -100 -20Z" fill="#e6a55c" />{[-60, -10, 40].map((x) => <path key={x} d={`M${x - 14} -84Q${x + 14} -72 ${x + 22} -46`} stroke="#fbe3b8" strokeWidth={10} fill="none" strokeLinecap="round" />)}</g>,
+  <g key={5}><path d="M-52 0V-130C-52 -156 -22 -158 -20 -178V-206H20V-178C22 -158 52 -156 52 -130V0Z" fill="#ff8f3c" /><path d="M12 0V-206H20V-178C22 -158 52 -156 52 -130V0Z" fill="#e06a1e" /><rect x={-26} y={-226} width={52} height={24} rx={5} fill="#5fb36a" /><rect x={-52} y={-108} width={104} height={62} fill="#fff6e2" /><circle cy={-77} r={21} fill="#ff8f3c" /><path d="M0 -98C10 -114 24 -110 28 -106C22 -96 10 -94 0 -98Z" fill="#5fb36a" /></g>,
+  <g key={6}><path d="M-88 0L88 0V-70L-88 -34Z" fill="#ffd76a" /><path d="M-88 -34L88 -70L60 -92L-88 -34Z" fill="#ffe79c" />{[[-40, -14, 9], [10, -26, 13], [52, -16, 8], [58, -48, 9], [-10, -8, 6]].map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} fill="#e8b23a" />)}<path d="M-88 0H88" stroke="#e2523a" strokeWidth={9} /></g>,
+  <g key={7}>{[[-46, -40], [0, -40], [46, -40], [-23, -84], [23, -84], [0, -126]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y})`}><circle r={33} cy={6} fill={i % 2 ? '#e2523a' : '#c93a3a'} /><path d="M-18 -2A22 22 0 0 1 -4 -18" stroke="#ffb0a0" strokeWidth={6} strokeLinecap="round" fill="none" /><path d="M0 -24V-34" stroke="#6b4a2c" strokeWidth={5} /></g>)}<path d="M-88 0C-100 -80 -40 -170 -12 -184H12C40 -170 100 -80 88 0Z" fill="#fff" opacity={0.28} /><path d="M-18 -184L-30 -214H30L18 -184Z" fill="#fff" opacity={0.6} /><path d="M-18 -184H18" stroke="#5fb36a" strokeWidth={9} strokeLinecap="round" /></g>,
+  <g key={8}><path d="M-60 0C-90 -40 -70 -130 -30 -140H30C70 -130 90 -40 60 0Z" fill="#8a4a9a" /><path d="M20 0C60 -40 50 -120 24 -140H30C70 -130 90 -40 60 0Z" fill="#6a3280" /><path d="M-30 -138C-40 -166 -14 -180 0 -196C14 -180 40 -166 30 -138C14 -128 -14 -128 -30 -138Z" fill="#5fb36a" /><path d="M-52 -40C-58 -70 -48 -100 -34 -114" stroke="#c493d4" strokeWidth={10} strokeLinecap="round" fill="none" /></g>,
+  <g key={9}>{[[-50, 12, -14], [0, 0, 0], [48, 14, 12]].map(([x, y, a], i) => <g key={i} transform={`translate(${x} ${-4}) rotate(${a}) translate(0 ${-y * 0})`}><path d="M-22 -120C-28 -70 -12 -20 0 0C12 -20 28 -70 22 -120C12 -132 -12 -132 -22 -120Z" fill="#ff8a3d" /><path d="M-16 -90h16M2 -62h14M-12 -36h10" stroke="#d9641e" strokeWidth={5} strokeLinecap="round" /><path d="M0 -124C-22 -156 -20 -184 -12 -200C0 -186 2 -166 2 -150C6 -172 16 -186 26 -190C28 -166 18 -142 0 -124Z" fill="#5fb36a" /></g>)}<path d="M-46 -84Q0 -70 46 -84" stroke="#e2523a" strokeWidth={10} fill="none" strokeLinecap="round" /></g>,
+];
+export const F489CheckoutBelt: React.FC = () => {
+  const t = useT(), off = t * N * D, per = N * D, xs = Array.from({length: N}, (_, i) => ({i, x: ((i * D + off) % per) - 360}));
+  const near = Math.min(...xs.map((o) => Math.abs(o.x - SX))), hit = Math.exp(-((near / 60) ** 2));
+  return (
+    <AbsoluteFill style={{background: '#d9d0f5'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+        <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#efe9ff" /><stop offset="1" stopColor="#cbbff0" /></linearGradient><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ff5a7a" stopOpacity="0" /><stop offset="1" stopColor="#ff5a7a" stopOpacity="0.55" /></linearGradient></defs>
+        <rect width={W} height={H} fill="url(#bg)" />
+        {/* rak latar lembut */}
+        <g opacity={0.42}>{[0, 1, 2].map((a) => <g key={a} transform={`translate(${60 + a * 640} 250)`}><rect width={520} height={400} rx={10} fill="#b3a5e6" />{[0, 1, 2].map((r) => <g key={r}><rect x={16} y={20 + r * 126} width={488} height={104} fill="#9b8bd8" />{Array.from({length: 9}, (_, i) => { const h = 50 + ((i * 29 + r * 17 + a * 13) % 38), c = ['#ffd3a8', '#ffb3b8', '#bfe8b0', '#fff0b0', '#b8dcf7'][(i + r * 2 + a) % 5]; return (i + r) % 3 ? <rect key={i} x={26 + i * 53} y={124 + r * 126 - h} width={42} height={h} rx={6} fill={c} /> : <circle key={i} cx={47 + i * 53} cy={102 + r * 126} r={22} fill={c} />; })}<rect x={8} y={122 + r * 126} width={504} height={9} fill="#efe9ff" /></g>)}</g>)}</g>
+        {[300, 960, 1620].map((x, i) => <g key={i} transform={`translate(${x} 0) rotate(${1.6 * wave(t, 1, i * 0.3)})`}><path d="M0 0V84" stroke={K} strokeWidth={6} /><path d="M-90 124C-80 74 80 74 90 124Z" fill={['#5fb36a', '#ff8f3c', '#5fb36a'][i]} /><ellipse cy={124} rx={90} ry={11} fill="#fffbe6" /><path d="M-84 128L-190 560H190L84 128Z" fill="#fffbe6" opacity={0.18} /></g>)}
+        {/* kaunter */}
+        <rect y={BY + 6} width={W} height={330} fill="#7a68c4" /><rect y={BY + 96} width={W} height={260} fill="#6654b0" />{Array.from({length: 12}, (_, i) => <path key={i} d={`M${i * 170 + 40} ${BY + 130}v170`} stroke="#5646a0" strokeWidth={6} strokeLinecap="round" />)}
+        <rect y={BY} width={W} height={76} fill={K} /><rect y={BY} width={W} height={12} fill="#584a8c" />{Array.from({length: 36}, (_, i) => <path key={i} d={`M${((i * 58 + off) % 2088) - 80} ${BY + 14}l-12 58`} stroke="#4c3f7a" strokeWidth={6} strokeLinecap="round" />)}<rect y={BY + 74} width={W} height={16} fill="#efe9ff" /><rect y={BY + 90} width={W} height={7} fill="#b3a5e6" />
+        {/* pengimbas belakang */}
+        <path d={`M${SX - 96} ${BY}V400Q${SX - 96} 350 ${SX - 46} 350H${SX + 46}Q${SX + 96} 350 ${SX + 96} 400V${BY}H${SX + 66}V410Q${SX + 66} 384 ${SX + 40} 384H${SX - 40}Q${SX - 66} 384 ${SX - 66} 410V${BY}Z`} fill={K} /><rect x={SX - 40} y={372} width={80} height={20} rx={8} fill="#ff5a7a" />
+        <path d={`M${SX - 34} 392L${SX - 64} ${BY}H${SX + 64}L${SX + 34} 392Z`} fill="url(#gl)" opacity={0.55 + 0.45 * hit} />
+        {xs.map((o) => <g key={o.i}><ellipse cx={o.x + 8} cy={BY + 6} rx={104} ry={9} fill="#1f1838" opacity={0.45} /><g transform={`translate(${o.x} ${BY + 4}) scale(1.08)`}>{IT[o.i]}</g></g>)}
+        {/* garis laser & kilat */}
+        <g opacity={0.35 + 0.65 * hit}>{[0, 1, 2].map((i) => <path key={i} d={`M${SX - 60} ${BY - 40 - i * 62 + 22 * wave(t, 20, i * 0.3)}H${SX + 60}`} stroke="#ff3a62" strokeWidth={5} strokeLinecap="round" />)}</g>
+        <g transform={`translate(${SX} 300)`}><rect x={-6} y={0} width={12} height={54} fill={K} /><circle cy={-10} r={26} fill={K} /><circle cy={-10} r={17} fill={hit > 0.4 ? '#7dffa8' : '#4f9a78'} />{hit > 0.05 && [-60, -20, 20, 60].map((a) => <path key={a} d={`M0 ${-46 - 12 * hit}v${-18 * hit}`} transform={`rotate(${a} 0 -10)`} stroke="#5fb36a" strokeWidth={8} strokeLinecap="round" opacity={hit} />)}</g>
+      </svg>
+    </AbsoluteFill>
+  );
+};
