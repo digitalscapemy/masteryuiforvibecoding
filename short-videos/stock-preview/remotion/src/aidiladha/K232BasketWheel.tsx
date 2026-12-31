@@ -1,0 +1,27 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {Ctx, P2, pol} from '../ramadan/M201CompassConstruct';
+import {at, E, Fill, glow, lin, P, Pg, R, rad, Scene, shadow} from './K201ParcelFold';
+
+/** Diorama tanah liat: roda besar mengangkat bakul bungkusan dari kampung lembah ke kampung atas bukit. */
+const CX = 880, CY = 600, RR = 356, N = 8;
+const lump = (g: Ctx, d: string, x: number, y: number, r: number, a: string, b: string, c: string) => { P(g, d, rad(g, x, y, r, a, b, c)); };
+const hs = (g: Ctx, x: number, y: number, s: number, i: number) => at(g, x, y, () => { const [a, b] = [['#f2cfa6', '#c18a63'], ['#e6b7a0', '#b0745f'], ['#f5e2c3', '#c9a57d']][i % 3]; shadow(g, 14, 4, 100, 16, 0.4, '40,20,50'); lump(g, 'M-70 0C-74 -50 -72 -92 -62 -104H62C72 -92 74 -50 70 0Z', -30, -80, 170, a, b, '#6d4350'); lump(g, 'M-90 -94C-60 -130 -30 -160 0 -170C30 -160 60 -130 90 -94C50 -84 -50 -84 -90 -94Z', -26, -140, 150, ['#ff9d6e', '#7fb7a4', '#e9b44c'][i % 3], ['#c85b42', '#4a8172', '#b67c2a'][i % 3], '#5b2d48'); P(g, 'M-16 0V-40C-16 -62 16 -62 16 -40V0Z', '#ffd27a'); for (const q of [-44, 44]) R(g, q - 12, -74, 24, 26, 8, '#ffd27a'); glow(g, 0, -34, 100, '255,190,90', 0.4); }, 0, s);
+const tree = (g: Ctx, x: number, y: number, s: number, i: number) => at(g, x, y, () => { shadow(g, 10, 2, 46, 10, 0.4, '40,20,50'); R(g, -7, -44, 14, 46, 6, '#8a5a4c'); E(g, 0, -78, 40, 46, rad(g, -14, -98, 80, i % 2 ? '#b7d68c' : '#8fc99b', i % 2 ? '#6f9a5a' : '#4f8f74', '#2e4a5a')); E(g, -14, -98, 11, 8, 'rgba(255,255,255,0.28)'); }, 0, s);
+const st = (g: Ctx) => {
+  g.fillStyle = lin(g, 0, 0, 0, H, '#5a4d86', '#a77a9c', '#f0b48e', '#f7d3a0'); g.fillRect(0, 0, W, H); glow(g, 500, 640, 700, '255,220,160', 0.5);
+  lump(g, 'M-40 1100V560C160 430 330 470 520 560C760 660 980 500 1240 470C1500 440 1700 520 1960 470V1100Z', 500, 420, 1200, '#b98bb0', '#8b6a9a', '#5b4a7c');
+  lump(g, 'M1080 1100C1120 900 1190 700 1290 520C1340 430 1420 396 1530 392C1680 388 1800 372 1960 392V1100Z', 1420, 400, 860, '#a9c07c', '#6c8f63', '#3a4e60'); const r = mulberry32(4); for (let i = 0; i < 26; i++) { const x = 1300 + r() * 600, y = 470 + r() * 560; for (let k = 0; k < 3; k++) E(g, x, y, 22 + k * 15, 12 + k * 8, null, 'rgba(255,255,255,0.05)', 4, r()); }
+  lump(g, 'M-40 1100V900C120 850 330 870 560 912C820 960 1040 940 1200 960C1500 1000 1700 960 1960 990V1100Z', 420, 860, 1000, '#9fc489', '#5f8f68', '#33505f');
+  hs(g, 1500, 398, 1.02, 0); hs(g, 1660, 392, 1.16, 1); hs(g, 1830, 392, 0.98, 2); tree(g, 1580, 404, 0.9, 0); tree(g, 1752, 400, 1, 1); tree(g, 1895, 396, 1.1, 0); hs(g, 120, 892, 1.2, 2); hs(g, 300, 886, 1, 0); hs(g, 462, 902, 0.86, 1); tree(g, 212, 900, 1, 1); tree(g, 390, 904, 0.86, 0); tree(g, 30, 912, 1.2, 0);
+};
+const box = (g: Ctx, x: number, y: number, s: number, i: number) => at(g, x, y, () => { const c = [['#ffdf9f', '#d99a4c'], ['#fff1dc', '#cfb08c'], ['#ffc18a', '#cd7a45']][i % 3]; R(g, -26, -44, 52, 44, 9, rad(g, -12, -36, 70, c[0], c[1], '#7a4436')); R(g, -6, -44, 12, 44, 3, i % 2 ? '#d64f43' : '#3f8f80'); R(g, -26, -28, 52, 10, 3, i % 2 ? '#d64f43' : '#3f8f80'); }, 0, s);
+const dr = (g: Ctx, t: number) => {
+  const a0 = (t * TAU * 2) / N; for (const s of [-1, 1]) lump(g, `M${CX + s * 16} ${CY - 10}L${CX + s * 210} 948C${CX + s * 214} 966 ${CX + s * 168} 968 ${CX + s * 160} 948L${CX - s * 16} ${CY + 14}Z`, CX, CY, 520, '#c98a78', '#8e5a5c', '#4d3552');
+  at(g, CX, CY, () => { for (const [R0, w, c, d] of [[RR, 34, '#7b4a58', 6], [RR, 26, '#e59a72', 0], [RR - 90, 18, '#7b4a58', 4], [RR - 90, 13, '#f0b98a', 0]] as const) E(g, d * 0.6, d, R0, R0, null, c, w); for (let i = 0; i < N; i++) at(g, 0, 0, () => { R(g, -11, -RR, 24, RR, 10, '#7b4a58'); R(g, -10, -RR, 18, RR, 9, lin(g, -10, 0, 8, 0, '#ffc79a', '#d07f62')); }, a0 + (i * TAU) / N); for (let i = 0; i < 24; i++) { const [x, y] = pol(RR, a0 + (i * TAU) / 24); E(g, x, y, 6.5, 6.5, '#ffe6bd'); } E(g, 0, 0, 66, 66, rad(g, -22, -24, 110, '#ffd9a0', '#e0835c', '#6d3a4c')); E(g, 0, 0, 24, 24, '#6d3a4c'); });
+  for (let i = 0; i < N; i++) { const a = a0 + (i * TAU) / N + TAU / 16, [x, y] = pol(RR, a, CX, CY), up = Math.cos(a) < 0; const full = true; void up; at(g, x, y, () => { P(g, 'M0 0L-56 62M0 0L56 62', null, '#5b2d48', 6); E(g, 0, 0, 9, 9, '#5b2d48'); const j = i % 2; if (full) { box(g, -26, 74, 1, j); box(g, 26, 76, 0.94, j + 1); box(g, 2, 38, 0.7, j + 2); } lump(g, 'M-58 58C-56 96 -44 112 -30 114H30C44 112 56 96 58 58Z', -20, 66, 100, '#ffce8f', '#c9814f', '#6d3a4c'); for (let k = 0; k < 3; k++) P(g, `M${-54 + k * 5} ${74 + k * 13}H${54 - k * 5}`, null, 'rgba(110,50,60,0.35)', 4); R(g, -64, 52, 128, 13, 6, '#f7dcb0'); }, 0.07 * wave(t, 2, i / N)); }
+  // pelantar atas dan bawah + bungkusan yang sampai
+  R(g, 1210, 520, 170, 22, 10, '#8e5a5c'); R(g, 560, 938, 190, 22, 10, '#8e5a5c'); for (let i = 0; i < 3; i++) box(g, 1290 + i * 40, 520, 0.8 + 0.05 * wave(t, 2, i / 3), i); for (let i = 0; i < 3; i++) box(g, 580 + i * 44, 940, 0.84 + 0.05 * wave(t, 2, i / 3 + 0.5), i + 1);
+  for (let i = 0; i < 3; i++) { const x = 330 + i * 480 + 46 * wave(t, 1, i / 3), y = 150 + (i % 2) * 90; for (const [dx, dy, q] of [[-60, 10, 40], [0, -10, 56], [62, 8, 42], [20, 20, 46]]) E(g, x + dx, y + dy, q * 1.15, q * 0.76, rad(g, x + dx - 14, y + dy - 18, q * 1.9, '#fff5e6', '#f0c9b8', '#b98bb0')); }
+};
+export const K232BasketWheel: React.FC = () => <Scene st={st} dr={dr} grain={0.1} />;

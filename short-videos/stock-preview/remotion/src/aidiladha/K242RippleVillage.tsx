@@ -1,0 +1,21 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {Ctx, clamp} from '../ramadan/M201CompassConstruct';
+import {at, E, glow, lin, P, Pg, rad, Scene} from './K201ParcelFold';
+
+/** Satu titisan memulakan gelang riak; setiap rumah terapung menyala apabila riak menyentuhnya. */
+const CX = 960, CY = 690, SQ = 0.36, HS = [[-250, 40, 0.86], [250, -30, 0.9], [-90, -190, 0.62], [430, 170, 1.05], [-470, -120, 0.78], [120, 250, 1.02], [-420, 290, 1.12], [560, -170, 0.7], [-690, 90, 0.94], [740, 60, 0.96], [-200, -330, 0.52], [320, -330, 0.54]].map(([x, y, s]) => ({x, y, s, d: Math.hypot(x, y)})).sort((a, b) => a.y - b.y);
+const V = 1000; // kelajuan riak
+const st = (g: Ctx) => { g.fillStyle = lin(g, 0, 0, 0, H, '#04231f', '#0a3d36', '#0d4a40', '#052a25'); g.fillRect(0, 0, W, H); glow(g, CX, CY, 900, '70,190,150', 0.2); const r = mulberry32(9); for (let i = 0; i < 130; i++) { const y = 420 + r() * 640; Pg(g, [[r() * W, y], [r() * W * 0 + r() * W, y]], null, 'rgba(160,240,205,0.018)', 2, false); } for (let i = 0; i < 90; i++) E(g, r() * W, r() * 330, 0.8 + r() * 1.6, 0.8 + r() * 1.6, `rgba(255,240,200,${0.15 + r() * 0.5})`); };
+const dr = (g: Ctx, t: number) => {
+  const f = (t * 2) % 1, hitT = 0.3; // titisan jatuh dua kali
+  for (let w = 0; w < 3; w++) { const a = f - hitT + w; if (a < 0) continue; for (let k = 0; k < 4; k++) { const R0 = a * V * 0.62 - k * 44; if (R0 < 4 || R0 > 1300) continue; const o = Math.exp(-a * 1.15) * (1 - k * 0.2) * clamp(a * 12, 0, 1); E(g, CX, CY, R0, R0 * SQ, null, `rgba(190,255,226,${0.62 * o})`, 6 - k); E(g, CX, CY + 5, R0 + 5, (R0 + 5) * SQ, null, `rgba(3,30,26,${0.6 * o})`, 6); } }
+  const lit = (d: number) => { let m = 0; for (let w = 0; w < 4; w++) { const a = f - hitT + w - d / (V * 0.62); if (a > 0) m = Math.max(m, clamp(a * 16, 0, 1) * Math.exp(-a * 1.5)); } return m; };
+  for (const h of HS) { const k = Math.min(1, 0.16 + 1.15 * lit(h.d)), q = Math.sin(clamp((k > 0 ? 1 : 0) * 1, 0, 1)) * 0, b = 16 * k + 4 * wave(t, 2, h.d / 300) + q, x = CX + h.x, y = CY + h.y * SQ * 1.6; glow(g, x, y - 50 * h.s, 190 * h.s, '255,190,90', 0.1 + 0.7 * k);
+    at(g, x, y + 8, () => { for (let i = 0; i < 6; i++) E(g, 8 * wave(t, 3, i / 5 + h.d), 14 + i * 15, 46 - i * 5, 3.6, `rgba(255,205,120,${(0.06 + 0.5 * k) * (1 - i / 6)})`); E(g, 0, 0, 92, 20, 'rgba(2,24,20,0.6)'); }, 0, h.s);
+    at(g, x, y - b * h.s, () => { E(g, 0, 0, 86, 17, '#124f45'); E(g, 0, -4, 84, 15, '#1f7463'); const w = (a: number, c: number) => `rgb(${Math.round(a + (255 - a) * k * c)},${Math.round(70 + 140 * k * c)},${Math.round(66 + 50 * k * c)})`; P(g, 'M-48 -4V-62H48V-4Z', w(26, 0.32), null, 0, false); P(g, 'M12 -4V-62H48V-4Z', 'rgba(0,20,20,0.25)'); P(g, 'M-62 -58L0 -112L62 -58Z', w(16, 0.2), null, 0, false); P(g, 'M0 -112L62 -58H14Z', 'rgba(0,20,20,0.28)'); P(g, 'M-11 -4V-32C-11 -46 11 -46 11 -32V-4Z', `rgba(255,${190 + 50 * k},${100 + 80 * k},${0.16 + 0.84 * k})`, null, 0, false); for (const u of [-32, 32]) { g.fillStyle = `rgba(255,${190 + 50 * k},${100 + 80 * k},${0.16 + 0.84 * k})`; g.fillRect(u - 8, -48, 16, 17); } }, 0, h.s * 1.12); }
+  // titisan emas + mahkota kecil
+  if (f < hitT) { const u = f / hitT, y = -60 + (CY + 60) * u * u; glow(g, CX, y, 150, '255,215,120', 0.6); at(g, CX, y, () => { P(g, 'M0 -58C22 -16 30 4 30 20C30 40 16 50 0 50C-16 50 -30 40 -30 20C-30 4 -22 -16 0 -58Z', rad(g, -8, 8, 60, '#fff6cf', '#ffd36b', '#d8922a')); E(g, -10, 16, 6, 12, 'rgba(255,255,255,0.85)', null, 0, 0.3); }, 0, 0.82); E(g, CX, CY, 40 * u, 14 * u, `rgba(255,215,120,${0.3 * u})`); }
+  const s = (f - hitT) / 0.24; if (s > 0 && s < 1) { const j = Math.sin(s * Math.PI); for (let i = 0; i < 12; i++) { const a = (i * TAU) / 12, R1 = 26 + 74 * s, x = CX + Math.cos(a) * R1, y = CY + Math.sin(a) * R1 * SQ - 120 * j * (0.7 + (i % 3) * 0.2); glow(g, x, y, 30, '255,215,120', 0.7 * j); E(g, x, y, 7 * j, 8 * j, '#ffe39a'); } P(g, `M${CX - 26} ${CY}C${CX - 10} ${CY - 20 * j} ${CX - 9} ${CY - 110 * j} ${CX} ${CY - 170 * j}C${CX + 9} ${CY - 110 * j} ${CX + 10} ${CY - 20 * j} ${CX + 26} ${CY}Z`, lin(g, 0, CY - 170, 0, CY, '#ffe9ad', 'rgba(255,200,90,0.35)'), null, 0, false); }
+};
+export const K242RippleVillage: React.FC = () => <Scene st={st} dr={dr} ph={0.3} grain={0.06} />;

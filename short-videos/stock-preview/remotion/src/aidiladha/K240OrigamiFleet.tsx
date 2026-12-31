@@ -1,0 +1,28 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {Ctx, P2, mod1} from '../ramadan/M201CompassConstruct';
+import {at, E, glow, lin, P, Pg, R, rad, Scene, shadow} from './K201ParcelFold';
+
+/** Dari atas: perahu origami membawa bungkusan kecil hanyut di anak sungai berliku, riak dan daun teratai. */
+const cx = (y: number) => 1180 + 190 * Math.sin((y / H) * TAU * 1 + 0.6), HW = 330;
+const st = (g: Ctx) => {
+  g.fillStyle = lin(g, 0, 0, W, H, '#a9cf9a', '#7db183', '#5b9474'); g.fillRect(0, 0, W, H); const r = mulberry32(19); for (let i = 0; i < 2200; i++) { const x = r() * W, y = r() * H; P(g, `M${x} ${y}l${(r() - 0.5) * 10} ${-8 - r() * 14}`, null, r() > 0.5 ? 'rgba(235,250,190,0.24)' : 'rgba(20,80,60,0.18)', 2, false); }
+  for (const [w, c] of [[HW + 74, '#6a9a72'], [HW + 52, '#dfe8cf'], [HW + 26, '#b9d2bd'], [HW, '#58b7ae']] as const) { const p: P2[] = []; for (let y = -40; y <= H + 40; y += 20) p.push([cx(y) - w - 14 * Math.sin(y / 70), y]); for (let y = H + 40; y >= -40; y -= 20) p.push([cx(y) + w + 14 * Math.sin(y / 60 + 1), y]); Pg(g, p, c); }
+  for (let i = 0; i < 9; i++) { const p: P2[] = []; for (let y = -40; y <= H + 40; y += 20) p.push([cx(y) - 240 + i * 60, y]); Pg(g, p, null, 'rgba(255,255,255,0.05)', 46, false); }
+  for (let i = 0; i < 46; i++) { const y = r() * H, s = r() > 0.5 ? 1 : -1, x = cx(y) + s * (HW + 48 + r() * 24), q = 14 + r() * 24; shadow(g, x + 6, y + 10, q * 1.2, q, 0.4, '10,50,50'); E(g, x, y, q, q * 0.8, rad(g, x - q * 0.3, y - q * 0.3, q * 1.4, '#f7f4e8', '#b7bcae', '#7c8a82'), null, 0, r() * 3); }
+  for (const [x, y, s] of [[230, 180, 1.2], [420, 760, 1.5], [130, 940, 1], [660, 420, 0.9], [1800, 240, 1.3], [1850, 900, 1.2]]) for (let k = 0; k < 9; k++) at(g, x, y, () => P(g, 'M0 0C-26 -40 -20 -96 0 -124C20 -96 26 -40 0 0Z', k % 2 ? '#3f8a63' : '#58a573', 'rgba(20,70,50,0.35)', 2), (k * TAU) / 9 + x, s);
+};
+const boat = (g: Ctx, s: number, c: [string, string, string], pc: string, rb: string) => at(g, 0, 0, () => {
+  g.save(); g.translate(18, 28); Pg(g, [[0, -150], [66, -20], [54, 80], [0, 150], [-54, 80], [-66, -20]], 'rgba(8,60,70,0.34)'); g.restore();
+  Pg(g, [[0, -150], [66, -20], [54, 80], [0, 150]], c[1]); Pg(g, [[0, -150], [-66, -20], [-54, 80], [0, 150]], c[0]); Pg(g, [[0, -118], [40, -14], [34, 62], [0, 116], [-34, 62], [-40, -14]], c[2]); Pg(g, [[0, -118], [40, -14], [34, 62], [0, 116]], 'rgba(0,30,40,0.12)'); Pg(g, [[0, -150], [66, -20], [40, -14], [0, -118]], 'rgba(255,255,255,0.3)'); Pg(g, [[0, -150], [0, -118]], null, 'rgba(40,60,70,0.3)', 2, false); Pg(g, [[-66, -20], [-40, -14], [-34, 62], [-54, 80]], 'rgba(0,40,50,0.08)'); Pg(g, [[0, 150], [0, 116]], null, 'rgba(40,60,70,0.3)', 2, false);
+  R(g, -24, -22, 60, 62, 5, 'rgba(20,40,40,0.3)'); R(g, -30, -32, 60, 62, 5, pc); R(g, 14, -32, 16, 62, 5, 'rgba(90,40,10,0.2)'); g.fillStyle = rb; g.fillRect(-6, -32, 12, 62); g.fillRect(-30, -8, 60, 12); for (const q of [-1, 1]) at(g, 0, -2, () => Pg(g, [[0, 0], [24, -15], [27, 9]], rb, 'rgba(0,0,0,0.15)', 1.5), 0.3, q, 1);
+}, 0, s);
+const BT: {u: number; o: number; s: number; c: [string, string, string]; p: string; r: string}[] = [{u: 0.02, o: -90, s: 1.12, c: ['#ffffff', '#dfe8ea', '#c5d3d8'], p: '#dfae70', r: '#d8453c'}, {u: 0.24, o: 110, s: 0.98, c: ['#ffd9d2', '#f3b0a6', '#d98f86'], p: '#f5e6c8', r: '#2f7f8a'}, {u: 0.46, o: -30, s: 1.2, c: ['#fff0bf', '#f2cf79', '#d3aa4e'], p: '#d89a5c', r: '#2f8a5c'}, {u: 0.7, o: 130, s: 1, c: ['#ffffff', '#dfe8ea', '#c5d3d8'], p: '#dfae70', r: '#e39a2e'}, {u: 0.84, o: -150, s: 0.92, c: ['#cfe6ff', '#9cc3ea', '#769fca'], p: '#f5e6c8', r: '#d8453c'}];
+const SP = H + 460;
+const dr = (g: Ctx, t: number) => {
+  for (let i = 0; i < 44; i++) { const u = mod1(t * 2 + i / 44), y = u * (H + 100) - 50, o = ((i * 137) % 560) - 280, l = 46 + (i % 5) * 16, p: P2[] = []; for (let k = 0; k <= 6; k++) { const v = y - l / 2 + (k / 6) * l * 1.6; p.push([cx(v) + o + 7 * Math.sin(k * 1.1), v]); } Pg(g, p, null, `rgba(255,255,255,${0.34 * Math.sin(u * Math.PI)})`, 4.5, false); }
+  for (const [x, y, s] of [[960, 260, 0.9], [1400, 860, 1.1], [1330, 180, 0.7]]) at(g, x + 6 * wave(t, 1, s), y, () => { E(g, 10, 14, 66, 62, 'rgba(8,60,70,0.3)'); P(g, 'M0 0L58 -28C78 20 44 66 -4 66C-52 64 -74 24 -62 -18C-50 -58 10 -74 44 -46Z', lin(g, -60, -60, 60, 60, '#8fd08a', '#3f9668')); for (let k = 0; k < 7; k++) at(g, 0, 0, () => P(g, 'M0 0L0 -52', null, 'rgba(230,255,200,0.4)', 2.6), 1.6 + k * 0.72); if (s > 0.8) for (let k = 0; k < 8; k++) at(g, -6, 8, () => Pg(g, [[0, 0], [-11, -22], [0, -42], [11, -22]], k % 2 ? '#ffc2d4' : '#ff9dba'), (k * TAU) / 8); }, 0.08 * wave(t, 1, s), s);
+  BT.map((b) => ({b, y: mod1(b.u + t) * SP - 230})).sort((p, q) => p.y - q.y).forEach(({b, y}) => { const x = cx(y) + b.o + 14 * wave(t, 2, b.u), sl = (cx(y + 10) - cx(y - 10)) / 20; at(g, x, y, () => { for (let k = 0; k < 3; k++) { const u = mod1(t * 4 + k / 3 + b.u); P(g, `M${-40 - 70 * u} ${-130 - 90 * u}Q0 ${150 - 60 * u} ${0} ${150 + 0}`, null, 'rgba(0,0,0,0)', 1, false); Pg(g, [[-58 - 60 * u, 60 - 130 * u], [0, 170 + 10 * u], [58 + 60 * u, 60 - 130 * u]], null, `rgba(255,255,255,${0.5 * (1 - u) * Math.min(1, u * 6)})`, 5, false); } }, -Math.atan(sl)); at(g, x, y, () => at(g, 0, 0, () => boat(g, b.s, b.c, b.p, b.r), Math.PI), -Math.atan(sl) + 0.07 * wave(t, 2, b.u + 0.2)); });
+  for (let i = 0; i < 14; i++) { const u = mod1(t + i / 14), y = u * (H + 80) - 40, x = cx(y) + ((i * 83) % 520) - 260 + 20 * wave(t, 2, i / 14); at(g, x, y, () => P(g, 'M0 -13C10 -6 10 6 0 13C-10 6 -10 -6 0 -13Z', '#ffb7cb'), u * TAU * 2 + i); }
+};
+export const K240OrigamiFleet: React.FC = () => <Scene st={st} dr={dr} grain={0.1} />;

@@ -1,0 +1,27 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {Ctx, P2, mix, seg} from '../ramadan/M201CompassConstruct';
+import {at, clip, E, glow, lin, P, Pg, R, rad, Scene, shadow} from './K201ParcelFold';
+
+/** Rajutan: selimut bulu derma jatuh satu demi satu ke timbunan di atas rak kabin, bola benang bergolek. */
+const PAL = [['#b8322f', '#f4e6cf', '#8a201f'], ['#f1e3c8', '#3d6b52', '#cdb994'], ['#3d6b52', '#f1e3c8', '#274b39'], ['#d99a3d', '#7a2323', '#ab7226'], ['#7a2323', '#f1e3c8', '#541414']];
+/** Tekstur rajut: jahitan V berulang + jalur motif, dalam kotak w x h. */
+const knit = (g: Ctx, w: number, h: number, i: number) => {
+  const [a, b, c] = PAL[i], S = 16; g.fillStyle = c; g.fillRect(-w / 2, -h, w, h); for (let r = 0; r <= h / S; r++) for (let k = 0; k <= w / S; k++) { const x = -w / 2 + k * S, y = -h + r * S, m = (k + 4) % 12, on = (r === 2 && m % 2 === 0) || (r === 4 && (m === 3 || m === 4 || m === 8 || m === 9)) || (r === 5 && m > 2 && m < 10) || (r === 6 && (m === 3 || m === 9)) || (r === 8 && m % 2 === 1); const col = on ? b : a; for (const s of [-1, 1]) E(g, x + 8 + s * 3.8, y + 8, 3.7, 8.6, col, null, 0, s * -0.42); }
+  g.fillStyle = lin(g, 0, -h, 0, 0, 'rgba(255,255,255,0.24)', [0.35, 'rgba(255,255,255,0)'], 'rgba(30,0,0,0.42)'); g.fillRect(-w / 2, -h, w, h); g.fillStyle = lin(g, -w / 2, 0, w / 2, 0, 'rgba(255,230,190,0.2)', [0.5, 'rgba(0,0,0,0)'], 'rgba(20,0,10,0.4)'); g.fillRect(-w / 2, -h, w, h);
+};
+const TEX: HTMLCanvasElement[] = []; const FW = 640, FH = 148;
+const tex = (i: number) => { if (!TEX[i]) { const c = document.createElement('canvas'); c.width = FW * 2; c.height = FH * 2; const g = c.getContext('2d', {willReadFrequently: true})!; g.scale(2, 2); g.translate(FW / 2, FH); g.beginPath(); g.moveTo(-FW / 2 + 40, -FH); g.lineTo(FW / 2 - 14, -FH); g.quadraticCurveTo(FW / 2, -FH, FW / 2, -FH + 18); g.lineTo(FW / 2, -18); g.quadraticCurveTo(FW / 2, 0, FW / 2 - 14, 0); g.lineTo(-FW / 2 + 40, 0); g.bezierCurveTo(-FW / 2 - 14, 0, -FW / 2 - 14, -FH, -FW / 2 + 40, -FH); g.clip(); knit(g, FW, FH, i); g.strokeStyle = 'rgba(30,0,0,0.45)'; g.lineWidth = 5; for (const y of [0.34, 0.67]) { g.beginPath(); g.moveTo(-FW / 2 + 60, -FH * y); g.quadraticCurveTo(0, -FH * y + 5, FW / 2, -FH * y); g.stroke(); } TEX[i] = c; } return TEX[i]; };
+const st = (g: Ctx) => {
+  const r = mulberry32(8); for (let i = 0; i < 15; i++) { const x = i * 130; g.fillStyle = lin(g, x, 0, x + 128, 0, ['#4a3429', '#543b2e', '#432e25'][i % 3], ['#5d4334', '#4d372b', '#573e30'][i % 3]); g.fillRect(x, 0, 128, H); g.fillStyle = 'rgba(15,6,3,0.7)'; g.fillRect(x + 126, 0, 4, H); for (let k = 0; k < 12; k++) { const u = x + r() * 120; P(g, `M${u} 0C${u + 10} 300 ${u - 10} 600 ${u + 4} ${H}`, null, `rgba(20,8,4,${0.1 + r() * 0.2})`, 1 + r() * 2.5); } }
+  glow(g, 560, 300, 1000, '255,190,120', 0.42); g.fillStyle = lin(g, 900, 0, W, 0, 'rgba(10,4,4,0)', 'rgba(10,4,4,0.5)'); g.fillRect(900, 0, 1020, H);
+  R(g, 90, 912, 1500, 54, 10, lin(g, 0, 912, 0, 966, '#c99462', '#8b5a36')); g.fillStyle = 'rgba(255,230,190,0.4)'; g.fillRect(96, 914, 1488, 5); for (const x of [220, 1420]) P(g, `M${x} 966V1050L${x + 90} 966`, '#5b3823'); shadow(g, 840, 980, 760, 26, 0.5);
+};
+const yarn = (g: Ctx, x: number, y: number, q: number, c: string, d: string, a: number) => { shadow(g, x, y + q, q * 1.1, 14, 0.5); E(g, x, y, q, q, rad(g, x - q * 0.35, y - q * 0.4, q * 1.6, c, d, '#1c0a0a')); clip(g, () => g.arc(x, y, q, 0, TAU), () => at(g, x, y, () => { for (let i = 0; i < 22; i++) at(g, 0, 0, () => E(g, 0, 0, q * 1.05, q * (0.12 + 0.12 * (i % 7)), null, i % 2 ? 'rgba(20,0,0,0.28)' : 'rgba(255,240,220,0.22)', 4), i * 0.9); }, a)); };
+const dr = (g: Ctx, t: number) => {
+  const N = 5, X = 640, base = 914, h = 140; const ks = Array.from({length: N}, (_, i) => { const a = 0.04 + i * 0.1, o = 0.7 + (N - 1 - i) * 0.05; return {in: Math.max(0, Math.min(1, (t - a) / 0.1)), out: Math.max(0, Math.min(1, (t - o) / 0.09)), a}; }); let y = base;
+  shadow(g, X, base + 4, 380, 24, 0.55); for (let i = 0; i < N; i++) { const k = ks[i]; if (k.in <= 0 || k.out >= 1) continue; const sq = ks.slice(i).reduce((s, q, j) => { const d = t - q.a - 0.1; return s + (d > 0 ? Math.exp(-d / 0.022) * Math.cos(d * 150) * 0.12 * (j === 0 ? 1 : 0.5) : 0); }, 0), dy = (1 - k.in ** 2) * 900 + k.out ** 2 * 900, sx = (i % 2 ? 1 : -1) * (8 + 60 * (1 - k.in)), rt = (i % 2 ? 1 : -1) * (0.12 * (1 - k.in) + 0.12 * k.out) + 0.004 * wave(t, 2, i / 5), sy = 1 - sq; if (dy < 5 && i > 0) shadow(g, X + sx, y, 330, 12, 0.5); at(g, X + sx, y - dy, () => g.drawImage(tex(i), -FW / 2, -FH, FW, FH), rt, 1 + sq * 0.4, sy); y -= h * sy; }
+  yarn(g, 1130 + 16 * wave(t, 1), 834, 78, '#e8584c', '#a62a28', 0.22 * wave(t, 1)); yarn(g, 1290 + 12 * wave(t, 1, 0.1), 852, 60, '#fff3da', '#cbb289', 0.24 * wave(t, 1, 0.1)); P(g, `M${1130 + 16 * wave(t, 1)} 910C1180 924 1240 890 1330 908S1460 920 1500 912`, null, '#c8403a', 7, false); for (const [a, b] of [[-0.5, 0], [0.34, 1]] as const) at(g, 1130 + 16 * wave(t, 1), 834, () => { R(g, -5, -230, 10, 250, 5, lin(g, -5, 0, 5, 0, '#f3d2a0', '#a9733f')); E(g, 0, -232, 13, 13, b ? '#3d6b52' : '#d99a3d'); }, a + 0.02 * wave(t, 1));
+  for (let i = 0; i < 26; i++) { const u = (t + i / 26) % 1, x = 200 + ((i * 211) % 1500); E(g, x + 40 * wave(t, 1, i / 9), 900 - u * 800, 2.6, 2.6, `rgba(255,225,180,${0.5 * Math.sin(u * Math.PI)})`); } glow(g, 1640, 120, 500, '255,190,110', 0.24 + 0.05 * wave(t, 3));
+};
+export const K236BlanketFold: React.FC = () => <Scene st={st} dr={dr} ph={0.58} grain={0.08} />;
