@@ -9,7 +9,7 @@
 - W408-BridgeRepair: jambatan putus dibaiki | papan demi papan dipasang kren | gaung sungai | isometrik | isometrik mainan | pasir, teal, oren | atas kiri
 - W409-KeystoneArch: batu kunci melengkapkan gerbang batu | batu kunci turun masuk, sela merapat | tapak binaan bukit | depan | lakaran pensel crosshatch | grafit, merah | kanan
 - W410-NestEggStorm: telur emas dalam sarang burung | dahan melentur, daun terbang, sarang bertahan | pokok ribut | sisi | pastel minyak | biru kelabu, emas | kiri
-- W411-OwlLookout: burung hantu berjaga | kepala menoleh, mata berkelip, bulan awan lalu | dahan malam | depan | linocut dua warna | hitam, kuning | kiri
+- W411-MeerkatSentry: meerkat berjaga di atas busut | muncul dari lubang bergilir, menoleh, bayang helang lalu | padang kering | paras tanah | linocut dua warna | hitam, kuning | kanan
 - W412-SoftLanding: kapal terbang mendarat lembut | landasan bergulung, kapal turun dan mencecah | lapangan terbang senja | sisi belakang | risograph | pink, biru, krim | atas
 - W413-ShockSpring: penyerap hentak | spring mampat dan kembali, garis daya | lukisan teknikal | keratan depan | blueprint | biru, putih | kanan
 - W414-SeawallShapes: benteng laut menahan ombak merah | ombak separuh bulatan menghempas dan surut | pantai abstrak | sisi | Bauhaus geometri | merah, biru, kuning, krim | atas kanan
