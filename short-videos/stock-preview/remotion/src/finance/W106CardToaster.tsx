@@ -18,7 +18,7 @@ export const W106CardToaster: React.FC = () => {
   // dua kad, selang separuh fasa udara
   const fly = (p: number) => { const u = (t - p + 1) % 1; if (u < 0.42) { const q = u / 0.42; return {h: 4 * q * (1 - q) * 560, a: q * 360, on: true, u}; } return {h: 0, a: 0, on: false, u}; };
   const press = ss(0.5, 0.58, t) * (1 - ss(0.985, 1, t)), glow = ss(0.55, 0.72, t) * (1 - ss(0.94, 1, t));
-  const A = fly(0), B = fly(0.05), squash = Math.exp(-((t * 40) ** 2) / 3) + Math.exp(-(((t - 0.44) * 30) ** 2)) * 0.6 + Math.exp(-(((1 - t) * 40) ** 2) / 3);
+  const A = fly(0), B = fly(0.05), squash = Math.exp(-(((t - 0.03) / 0.012) ** 2)) - 0.5 * Math.exp(-(((t - 0.055) / 0.012) ** 2)) + Math.exp(-(((t - 0.44) * 60) ** 2)) * 0.6;
   const lev = 640 + press * 170;
   const card = (f: {h: number; a: number}, dx: number, c: string[], tilt: number) => <g transform={`translate(${X + dx} ${SLOT + 10 + press * 90 - f.h}) rotate(${f.a + tilt})`}><Face c={c} /></g>;
   return (
@@ -41,11 +41,11 @@ export const W106CardToaster: React.FC = () => {
         {[0, 1, 2, 3, 4, 5].map((i) => { const u = (t * 2 + i / 6) % 1; return <path key={i} d={`M${X - 180 + i * 72} ${SLOT - 40 - u * 330}c-34 -40 34 -70 0 -${110}s34 -70 0 -110`} stroke="#eafaf6" strokeWidth={15 * Math.sin(Math.PI * u)} strokeLinecap="round" fill="none" opacity={0.3 * Math.sin(Math.PI * u) * (0.35 + glow)} />; })}
         <g transform={`translate(${X} 940) scale(${1 + squash * 0.05} ${1 - squash * 0.06}) translate(${-X} -940)`}>
           <rect x={X - 250} y={SLOT - 24} width={500} height={60} rx={22} fill="#2a2f33" />
-          <g clipPath="url(#up)">{!A.on && card(A, 12, ['#7a59b8', '#543a8c', '#d2c0fa'], 0)}</g>
           <g clipPath="url(#up)">{!B.on && card(B, -12, ['#f08150', '#c4562a', '#ffd9a8'], 0)}</g>
+          <g clipPath="url(#up)">{!A.on && card(A, 12, ['#7a59b8', '#543a8c', '#d2c0fa'], 0)}</g>
         </g>
-        {A.on && <g clipPath="url(#up)">{card(A, 12 + 150 * Math.sin(Math.PI * (A.u / 0.42)), ['#7a59b8', '#543a8c', '#d2c0fa'], 0)}</g>}
         {B.on && <g clipPath="url(#up)">{card({h: B.h * 0.74, a: -B.a}, -12 - 170 * Math.sin(Math.PI * (B.u / 0.42)), ['#f08150', '#c4562a', '#ffd9a8'], 0)}</g>}
+        {A.on && <g clipPath="url(#up)">{card(A, 12 + 150 * Math.sin(Math.PI * (A.u / 0.42)), ['#7a59b8', '#543a8c', '#d2c0fa'], 0)}</g>}
         <g transform={`translate(${X} 940) scale(${1 + squash * 0.05} ${1 - squash * 0.06}) translate(${-X} -940)`}>
           <rect x={X - 280} y={905} width={90} height={40} rx={12} fill="#2a2f33" /><rect x={X + 190} y={905} width={90} height={40} rx={12} fill="#2a2f33" />
           <path d={`M${X - 330} 920V${SLOT + 70}Q${X - 330} ${SLOT} ${X - 250} ${SLOT}H${X + 250}Q${X + 330} ${SLOT} ${X + 330} ${SLOT + 70}V920Z`} fill="url(#bd)" />
