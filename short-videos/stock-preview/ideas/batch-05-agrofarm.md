@@ -1,0 +1,53 @@
+# Batch 05 Agrofarm: bijirin dan kekacang (F201–F250)
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- F201-RicePanicle: tangkai padi masak menunduk | tangkai berat berayun, butir ikut lambat | tepi sawah senja | makro sisi | ilustrasi gradient cahaya belakang | emas, hijau zaitun | kiri
+- F202-Transplanter: jentera tanam anak padi | jari penanam berputar, barisan anak padi bergerak | petak berair | isometrik atas | isometrik | toska, merah, hijau muda | atas kiri
+- F203-SeedlingTray: dulang semaian padi | palang nozel menyapu, daun muda rebah ikut air | meja semaian | atas tegak | top-down | hijau limau, kelabu arang | tepi kanan
+- F204-WaterMill: kisar tepung berkuasa air | roda kayu besar berputar, air jatuh | lembah berbatu | tiga suku sisi | ukiran kayu | hitam, krim, biru | langit kanan
+- F205-StoneQuern: batu pengisar dua keping | batu atas berputar, tepung melimpah | meja studio | depan sedikit atas | claymation-look | terakota, krim, hijau sage | kiri
+- F206-WheatDeco: tangkai gandum simetri | sinar berputar, butir berkilau berurutan | panel hiasan | depan simetri | art deco emas | hitam, emas, zamrud | tengah atas/bawah
+- F207-SorghumLino: tangkai sorgum merah | tangkai bergoyang bersilang, burung melintas | savana | depan rendah | cetakan lino | merah bata, hitam, kuning | atas
+- F208-SoyXray: lenggai soya telus | biji di dalam menyala berurutan, garis imbas bergerak | kotak cahaya makmal | depan | X-ray | biru hitam, putih kebiruan | kanan
+- F209-PeanutPegs: pokok kacang tanah | tangkai buah turun menembusi tanah, kacang membesar | bedengan | keratan rentas | keratan ilustrasi | coklat, hijau, kuning | langit atas
+- F210-SiloBlueprint: menara silo dan lif timba | timba naik dalam menara, bijirin turun paip | pelan loji | elevasi | blueprint | biru, putih | kiri
+- F211-WinnowBasket: nyiru menampi | padi melambung dan jatuh, sekam ditiup pergi | laman kampung | sisi | papercut berlapis | jingga, krim, coklat | atas kanan
+- F212-TreadlePounder: lesung kaki | tuas kayu mengangkat alu dan menumbuk | wakaf beratap | sisi | siluet wayang | kuning lampu, hitam | kanan atas
+- F213-LentilRibbon: ribuan dal berwarna | arus reben beralun dan berpilin | ruang abstrak | depan | zarah canvas | jingga, hijau, merah, hitam | atas dan bawah
+- F214-ChickpeaWatercolor: ranting kacang kuda | lenggai kembang, daun kecil membuka tutup | kertas botani | depan | cat air | hijau pudar, ungu, kertas | kanan
+- F215-BarleyLines: ladang barli | rambut barli beralun bagai laut | ladang luas | serong tinggi | line art | krim, hijau tua | langit
+- F216-OatRollers: penggelek emping oat | dua penggelek keluli berputar, butir masuk jadi emping | dalam kilang | sisi makro | logam 3D-look | keluli, krim, biru gelap | kiri kanan
+- F217-MilletFinch: sekoi ekor musang dan burung pipit | burung mematuk, tangkai melentur | tepi sungai | sisi | cetakan ukiyo-e | nila, oker, merah jambu | kiri
+- F218-QuinoaWeave: tangkai quinoa | benang tenunan mengisi baris berganti warna | kain Andes | depan rata | tenunan benang | magenta, kuning, ungu | jalur kosong bawah
+- F219-BuckwheatInk: bunga soba putih | kelopak bergetar, kabus melintas gunung | ladang gunung | depan | dakwat sumi-e | kelabu, putih, merah batang | atas
+- F220-SproutJar: taugeh dalam balang kaca | taugeh memanjang dan melentur, titis air turun | rak dapur | depan makro | kaca studio | hijau pucat, putih | kanan
+- F221-BeanTendril: kacang panjang memanjat ajir | sulur berpusar membelit, lenggai berayun | pergola | depan | art nouveau | hijau, plum, krim | kiri
+- F222-PeaPod: lenggai kacang pis | kulit membuka, kacang melompat berurutan | latar warna | close-up depan | 3D glosi | hijau segar, merah jambu | atas
+- F223-BeanSorter: pengisih warna kacang | kacang jatuh, jet udara menolak yang rosak | mesin | depan | infografik rata | kuning, merah, biru laut | kiri
+- F224-RiceRacks: ikatan padi pada para buluh | ikatan bergoyang, pepatung terbang | sawah gunung musim luruh | perspektif paras mata | latar anime dilukis | biru langit, emas | langit
+- F225-WheatShocks: longgokan ikatan gandum | bayang menyapu ikut cahaya, awan bergerak | ladang bertunggul | serong tinggi | low-poly | kuning, ungu | atas
+- F226-SeedDrawers: kabinet laci benih | laci keluar masuk bergelombang tunjuk benih berbeza | bilik simpanan benih | depan CSS 3D | CSS 3D transform | walnut, loyang, warna benih | kiri
+- F227-ThresherCutaway: mesin peluruh | dram bergigi berputar, bijirin turun, jerami keluar | bangsal | keratan sisi | lukisan mekanikal vintaj | hijau, merah, krim | atas
+- F228-FlourSieve: ayak tepung | ayak bergegar, tepung turun jadi bukit | meja gelap | depan rendah | chiaroscuro | hitam, putih hangat | kiri
+- F229-GrainTrain: gerabak bijirin | kereta api melintas, muncung mengisi | prairi | sisi | poster perjalanan retro | jingga, toska, krim | langit
+- F230-GrainBarge: tongkang bijirin | tali sawat menuang ke palka, air beralun | jeti sungai | isometrik | isometrik lembut | biru, kuning, bata | kiri bawah
+- F231-RiceExploded: struktur sebutir beras | sekam, dedak, endosperma berpisah dan bercantum | ruang putih | tiga suku | exploded view | emas, coklat, putih | kanan
+- F232-StarchPolar: butir kanji bawah cahaya terkutub | palang gelap berputar, warna gangguan berubah | mikroskop | atas | mikroskopi | magenta, biru, kuning | tengah gelap
+- F233-LupinDabs: ladang lupin | ribuan calitan bunga beralun | lereng tasik | perspektif | impresionis | ungu, merah jambu, toska | langit
+- F234-TempehBloom: soya jadi tempe | miselium putih merebak dan surut antara biji | atas daun pisang | makro atas | makro bertekstur | krim, hijau tua | kiri
+- F235-SeedDrill: mesin tabur benih | cakera membelah alur, benih jatuh satu-satu | bawah tanah | keratan sisi, pan | grafik editorial | coklat gelap, jingga, biru | langit
+- F236-PaddyGlass: petak sawah berair | cahaya bergerak dalam setiap keping | dari udara | atas | kaca berwarna | hijau, biru, ambar | petak besar terang
+- F237-Lumbung: lumbung padi bumbung tanduk | pelita berayun, kelip-kelip | kampung malam | depan rendah | kotak cahaya papercut | nila, ambar | langit
+- F238-MudGranary: jelapang lumpur | bumbung jerami terangkat tunjuk bijirin | kampung Sahel | depan | risograph | oren, biru, merah jambu | atas
+- F239-DelftWindmill: kincir angin kisar gandum | layar berputar | jubin dinding | depan | jubin Delft | biru, putih | jubin kosong
+- F240-OxThreshFloor: lembu mengirik gandum | dua pasang lembu mengelilingi tiang | lantai bulat | atas tegak | grafik rata tekstur | kuning, terakota | sudut
+- F241-GrainAuger: skru pengangkut | heliks berputar mengangkat jagung | tiub lutsinar | serong | 3D-look kaca | kuning, keluli, ungu gelap | kiri atas
+- F242-BeanMandala: pelbagai kacang | gelang berputar berlawanan arah | meja gelap | atas tegak | susunan mandala | pelbagai warna tanah | tengah
+- F243-WheatNeon: papan neon tangkai gandum | tiub menyala berurutan, pantulan berkelip | dinding bata bakeri | depan | neon | ambar, merah jambu, biru | kanan
+- F244-CornHusk: tongkol jagung | kelobot terkupas dan menutup | latar grafik | depan | pop grafik tegas | kuning, hijau, merah | kiri kanan
+- F245-PixelElevator: lori menuang bijirin | katil lori naik, lif mengisi silo | stesen bijirin | sisi | pixel art | 16 warna senja | langit
+- F246-WingedKaleido: kacang botol | keratan bintang berputar jadi corak | kaleidoskop | simetri | kaleidoskop | hijau, putih, ungu | pusat
+- F247-StrawRope: tali jerami | pintalan berputar sepanjang tali | ruang gelap | makro mendatar | makro gentian | emas, nila | atas dan bawah
+- F248-FieldQuilt: ladang bijirin sebagai kuilt | jahitan berlari, traktor kecil jahitan | katil kain | atas serong | bordir dan aplik | pastel tanah | petak langit
+- F249-GrainChladni: butir beras pada plat getaran | corak gelombang bertukar bentuk | makmal bunyi | serong atas | simulasi canvas | hitam, putih, tembaga | kiri
+- F250-RyeFrost: tangkai rai berembun beku | kristal ais tumbuh dan cair, salji turun | ladang musim sejuk | makro | kristal lut sinar | biru ais, perak, jingga lemah | kanan
