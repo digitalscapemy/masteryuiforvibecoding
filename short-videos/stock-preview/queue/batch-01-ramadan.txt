@@ -13,3 +13,8 @@ M012-CamelCaravan
 M013-CharityBox
 M014-ZakatGrain
 M015-HennaTable
+M016-InkCalligraphyTools
+M017-IlluminatedMargin
+M018-TileKiln
+M019-GlassblowLamp
+M020-CopperHammer
