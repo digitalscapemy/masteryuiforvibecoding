@@ -2,11 +2,11 @@
 
 `- <id>: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
 
-- [ ] M451-PeonyFireworks: bunga api berbentuk peoni | mekar, gugur, pantulan | tasik gurun malam | jauh, simetri air | zarah SVG | biru tua + emas + magenta | tengah atas antara letupan
-- [ ] M452-GiftBoxBurst: kotak hadiah | tudung terangkat, bintang terbit | pentas studio | isometrik | isometrik 3D | hijau zamrud + krim + emas | kanan
-- [ ] M453-SpinningTops: gasing kayu | berputar dan melilit orbit | lantai kayu | atas (top-down) | top-down tekstur | kayu maple + warna cat | kiri
-- [ ] M454-WauKites: wau bulan | berlegar, ekor beralun | pantai petang | dari bawah | ilustrasi tegas | turquoise + merah + kuning | tengah bawah
-- [ ] M455-CamelCarousel: karusel unta | pusingan, turun naik | funfair raya | sisi | buku cerita | krim + marun + teal | langit kiri kanan
+- [x] M451-PeonyFireworks: bunga api berbentuk peoni | mekar, gugur, pantulan | tasik gurun malam | jauh, simetri air | zarah SVG | biru tua + emas + magenta | tengah atas antara letupan
+- [x] M452-GiftBoxBurst: kotak hadiah | tudung terangkat, bintang terbit | pentas studio | isometrik | isometrik 3D | hijau zamrud + krim + emas | kanan
+- [x] M453-SpinningTops: gasing kayu | berputar dan melilit orbit | lantai kayu | atas (top-down) | top-down tekstur | kayu maple + warna cat | kiri
+- [x] M454-WauKites: wau bulan | berlegar, ekor beralun | pantai petang | dari bawah | ilustrasi tegas | turquoise + merah + kuning | tengah bawah
+- [x] M455-CamelCarousel: karusel unta | pusingan, turun naik | funfair raya | sisi | buku cerita | krim + marun + teal | langit kiri kanan
 - [ ] M456-NeonFerris: roda Ferris | berputar, lampu berlari | malam bandar | depan | neon tiub | ungu + sian + merah jambu | kiri
 - [ ] M457-MarbleRun: guli dalam trek kinetik | bergolek, jatuh, naik lif | dinding pastel | depan | flat kinetik | peach + sage + biru | kanan atas
 - [ ] M458-LanternCradle: buaian Newton loyang | ayunan momentum | meja gelap | sisi rapat | studio 3D-look | hitam + tembaga | atas
