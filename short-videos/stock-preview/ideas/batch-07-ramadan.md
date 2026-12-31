@@ -1,0 +1,52 @@
+# Batch 07 Ramadan: alam dan perjalanan (M301–M350)
+
+- M301-SandRipples: riak pasir gurun | angin menolak barisan riak | dataran pasir | tegak dari atas | canvas heightfield | emas pasir | kiri
+- M302-CamelPortrait: potret unta berjumbai | mengunyah, telinga dan jumbai bergerak | tepi khemah | close-up sisi | ilustrasi flat | terakota + teal | kiri
+- M303-OasisCutaway: oasis dan akuifer | air bawah tanah naik ke mata air | gurun | keratan rentas | keratan rentas | pasir + biru | langit kiri
+- M304-BedouinTent: khemah Badwi | kain berkibar, unggun menyala | gurun malam | hadapan rendah | papercut | indigo + jingga | atas
+- M305-SleepingCat: kucing oren tidur | dada bernafas, ekor menyapu | ambang tingkap berkusyen | sisi dekat | claymation-look | krim + oren | kiri atas
+- M306-HoopoeCrest: burung hud-hud | jambul membuka dan menutup | dahan zaitun kering | sisi | low-poly | jingga + hijau pudar | kanan
+- M307-FalconCanyon: falcon meluncur | jurang kontur bergerak di bawah | ngarai | dari atas burung | risograph | merah jambu + biru | sudut atas
+- M308-DhowGreatWave: dhow dan ombak gergasi | ombak menggulung, kapal naik turun | Laut Arab ribut | sisi laut | cetak blok kayu | prussian + krim | kanan atas
+- M309-LighthouseIsle: rumah api | alur cahaya berputar, bot mengelilingi | pulau batu | isometrik | isometrik | teal + karang | kiri
+- M310-ReefStarShoal: kawanan ikan | berenang membentuk bintang lapan | Laut Merah | dari bawah air | canvas kawanan | biru + kuning | tepi kiri kanan
+- M311-PearlOyster: tiram mutiara | cangkerang membuka | dasar laut | makro depan | 3D gradient lembut | ungu mutiara | atas
+- M312-HejazTrain: kereta api wap | roda dan rod berpusing, landasan bergerak | gurun batu | sisi | poster retro | oker + marun | atas
+- M313-BalloonQuilt: belon udara panas | naik turun, tampalan corak | lembah pagi | hadapan jauh | kolaj fabrik | pastel | tengah kiri
+- M314-FlamingoLake: flamingo | mencelup kepala, riak | tasik garam merah jambu | sisi rendah | minimal flat | merah jambu | atas
+- M315-WadiWatercolor: sungai wadi | arus mengalir antara batu dan palma | lembah | udara tegak | cat air | hijau + pasir | kiri
+- M316-ShikaraLotus: perahu shikara | hanyut, teratai membuka | tasik Kashmir | sisi depan | gouache | biru pagi + merah | atas kiri
+- M317-YakPass: yak berselimut tenun | berjalan melawan salji | laluan gunung Pamir | sisi | linocut | hitam + merah + putih | kanan
+- M318-DesertBloom: bunga gurun | tumbuh dan mekar dari tanah retak | padang gurun | aras tanah | makro tumbuhan | ungu + tanah | atas
+- M319-PigeonPost: merpati pos | mengepak membawa sampul bermeterai | atas awan | sisi | art deco | navy + emas | kiri
+- M320-IznikTulips: tulip | berombak ditiup angin dalam jubin | dinding taman Uthmaniyah | depan rata | jubin Iznik | kobalt + merah | tengah bawah kiri
+- M321-StorkNest: bangau putih | mendongak dan mengatup paruh | sarang atas tiang marmar | sisi tinggi | ilustrasi flat | biru + merah bata | kanan
+- M322-CraneMigration: burung jenjang | terbang berformasi V | atas gunung berkabus | jauh | dakwat sumi | hitam + kelabu | kiri bawah
+- M323-FennecDen: rubah fennec | telinga menangkap bunyi, mata berkelip | pintu sarang malam | depan | low-poly | biru malam + krim | kiri
+- M324-OryxDunes: oryx Arab | menoleh, bayang memanjang | gurun putih | sisi | art deco | putih + tembaga | kanan
+- M325-TurtleMosaic: penyu | mengayuh sirip | laut | dari atas | mozek | turquoise + zamrud | kanan
+- M326-WhalePointillism: paus bongkok | berenang, ekor beralun | laut bintang | sisi | pointillism canvas | ungu biru | atas
+- M327-MangroveFireflies: pokok berembang kelip-kelip | menyala serentak bergelombang | sungai kampung | paras air | siluet | hijau hitam + kuning | atas kiri
+- M328-JungleWaterfall: air terjun hutan | air jatuh berlapis | hutan hujan | hadapan | papercut | zamrud | tengah atas
+- M329-CaveSkylight: gua cenote | tiang cahaya menyapu kolam | gua batu kapur | dalam gua | gradient sinematik | teal + hitam | kiri
+- M330-JeepDunes: 4x4 | memanjat gelung bukit pasir | gurun mainan | isometrik | isometrik | kuning + merah | sudut
+- M331-HomecomingVan: van balik kampung berbumbung bagasi | melantun atas jalan, pokok melintas | jalan kampung | sisi | poster retro | hijau + kuning | atas
+- M332-PlaneWindow: tingkap kapal terbang | awan bergerak di luar | kabin | dalam kabin | realistik gradient | biru senja | kiri dinding
+- M333-PopupSuitcase: beg kembara | landskap kertas naik dari dalam beg | meja | depan atas | kertas pop-up 3D | merah + mint | atas
+- M334-VoyageMap: peta lama | laluan putus-putus dilukis, kapal kecil bergerak | peta kulit | atas meja | peta antik | sepia | kiri
+- M335-PeacockStitch: merak | ekor berkipas, jahitan berkilat bergilir | kain baldu | depan | bordir | biru + emas | atas
+- M336-ButterflyGlass: rama-rama | sayap membuka menutup | panel kaca | depan | stained glass | pelbagai warna | sisi
+- M337-BulbulRose: bulbul dan mawar | menyanyi, kelopak bergoyang | taman Parsi | sisi | miniatur Parsi | emas + hijau | kanan
+- M338-DragonflyLotus: pepatung | berlegar atas teratai | kolam | sisi | line art art nouveau | krim + hijau | atas kanan
+- M339-JellyfishLanterns: ubur-ubur | mengembang menguncup, sesungut beralun | laut dalam | sisi | neon | ungu + cyan | kiri
+- M340-SnowflakeGrowth: kristal salji | cabang tumbuh dan surut | kaca beku | makro depan | line art kristal | biru ais | kiri kanan
+- M341-SnowyOwl: burung hantu salji | menoleh dan berkelip | dahan bersalji | depan | felt wool | putih + biru | kiri
+- M342-MonsoonLeaf: daun keladi hujan | titisan bergolek dan menitis | hutan monsun | makro | makro 3D gradient | hijau | kiri
+- M343-RiverLights: rakit pelita | hanyut ikut liku sungai | sungai malam | udara tegak | canvas cahaya | hitam + emas | kanan
+- M344-VolcanoSea: gunung berapi atas laut awan | asap mengepul, awan mengalir | Jawa Timur | pandang jauh | risograph | ungu + jingga | atas kiri
+- M345-Switchback: jalan liku gunung | jejak lampu kereta mengalir | lereng malam | serong dari atas | jejak cahaya | hitam + merah putih | kanan atas
+- M346-BeachTide: ombak pantai | buih naik turun atas pasir | pantai | dron tegak | canvas air | turquoise + krim | bawah kanan
+- M347-GiraffeAcacia: zirafah | leher mencapai pokok akasia | savana Afrika Timur | sisi | siluet | merah senja | kiri
+- M348-MughalElephant: gajah berhias | belalai dan loceng berayun, telinga mengipas | halaman istana | sisi | miniatur Mughal | hijau + merah jambu | atas kanan
+- M349-ArabianHorse: kuda Arab | surai mengalir | ruang kosong | sisi kepala | satu garisan | gading + tembaga | kanan
+- M350-StarTrailArch: gerbang batu gurun | jejak bintang berputar | AlUla malam | rendah | canvas pendedahan panjang | biru + emas | atas kiri
