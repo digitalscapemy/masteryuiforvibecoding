@@ -1,0 +1,51 @@
+# cyber-09: bilik operasi dan tindak balas (Y401–Y450)
+- Y401-OpsRoomWall: bilik operasi dengan dinding skrin dan kerusi kosong | graf bergerak, satu skrin merah berdenyut | bilik gelap | satu titik lenyap | perspektif sinematik 2D | biru tua, teal, merah | siling atas
+- Y402-RotaryBeacon: lampu amaran berputar | pantulan berpusing, sinar menyapu dinding | dinding konkrit | dekat paras mata | render gradient 3D | merah, arang | kiri
+- Y403-ThreatMapDots: peta dunia titik dengan lengkung serangan | lengkung terbang, riak di sasaran | ruang gelap | depan | dot matrix canvas | biru malam, jingga | bawah
+- Y404-ForensicFootprints: jejak kasut bercahaya di lantai pusat data | lampu UV menyapu, jejak menyala satu demi satu | koridor pelayan | top-down | top-down | ungu, hijau pendar | kanan
+- Y405-MagnifierBug: kaca pembesar mencari fail tercemar | kaca bergerak atas grid fail dan membesarkan satu merah | meja kertas | depan | papercut | krim, teal, merah | kiri
+- Y406-RobotRepairCrew: pasukan robot kecil membaiki rak pelayan | mengangkat modul, mengimpal | platform terapung | isometrik | isometrik | pastel biru, kuning | kanan atas
+- Y407-PanicButton: butang merah besar dalam kotak kaca | penutup terbuka, butang ditekan sendiri, riak | meja studio | tiga suku | claymation | merah, kuning, mint | kiri
+- Y408-EvidenceBoard: papan bukti dengan benang merah | benang bersambung dari pin ke pin | dinding pejabat | depan | kolaj | gabus, merah, sepia | kanan bawah
+- Y409-HoloTable: meja taktik hologram bandar | bangunan naik, gelombang imbasan | bilik gelap | isometrik | isometrik | cyan, hitam, ambar | atas
+- Y410-MegaphoneSiren: hon siren menjerit | gelang bunyi keluar, titik berdenyut | latar grafik | sisi | pop art halftone | kuning, merah, biru | kanan
+- Y411-ScopeRecovery: osiloskop rangkaian: gegar lalu pulih | jejak bergerak, kacau lalu tenang | makmal | dekat | osiloskop retro | hijau fosfor | bawah
+- Y412-BellJarNode: nod dijangkiti dalam kubah kaca | nod memukul dinding, asap merah berpusar | meja kayu | paras mata | cat air | putih kertas, merah, sage | kiri
+- Y413-TapeLibraryArm: perpustakaan pita sandaran dengan lengan robot | lengan ambil katrij dan masukkan ke pemacu | peti besi bawah tanah | keratan sisi | keratan rentas | kelabu, jingga | atas
+- Y414-FireDrones: dron menyiram pelayan terbakar | air turun, api mengecil dan membesar | bumbung bandar | sudut rendah | poster retro | jingga, biru petrol, krim | atas kiri
+- Y415-CommanderChair: kerusi komander menghadap tingkap galaksi data | rangkaian bintang berputar | dek komando | dari belakang | siluet | nila, magenta | atas
+- Y416-PatchSwitchboard: papan suis telefon lama | palam berpindah soket, lampu menyala | bilik telefon | depan | ilustrasi vintaj | kayu, loyang, krim | kanan
+- Y417-ResponseStopwatch: jam randik tanpa angka | jarum menyapu, lengkung masa mengisi | latar bentuk | depan | bauhaus | merah, biru, kuning, krim | kanan
+- Y418-BreakerLever: tuil pemutus litar ditarik | tuil turun, percikan, litar padam dan hidup | dinding bilik kuasa | depan | ukiran kayu | hitam, krim, vermilion | kiri
+- Y419-BlackBoxRecorder: perakam penerbangan jingga dibuka lapis | lapisan mengembang dan menutup, gelombang data | ruang studio | aksonometrik | exploded view | jingga, putih, kelabu | atas kanan
+- Y420-SnifferRobotDog: anjing robot menjejak data | berjalan, hidung mengimbas serpih cahaya | dataran | sisi | low-poly | ungu, teal, kuning | atas
+- Y421-SalvageRov: ROV mengangkat peti data karam | lampu menyapu, peti naik, buih | dasar laut | sisi | gouache | hijau laut, karat | atas kiri
+- Y422-ShardsRestore: skrin pecah bercantum semula | serpihan terbang keluar dan kembali | ruang kosong | depan | low-poly | biru ais, putih | kiri
+- Y423-LogicBombDefuse: bom logik dan penyepit robot | penyepit memilih wayar, lampu bertukar hijau | meja kerja | depan | claymation | koral, krim, hijau | kanan
+- Y424-StackLight: menara lampu isyarat hijau-ambar-merah | lampu naik peringkat, pantulan | lantai kilang kabur | makro | makro | kelabu, hijau, ambar, merah | kiri
+- Y425-PowderKeyboard: berus serbuk atas papan kekunci kosong | berus menyapu, kekunci panas menyala | meja forensik | makro condong | makro | hitam, emas | atas
+- Y426-LogCascade: air terjun baris log dengan satu anomali | baris mengalir, satu merah ditangkap bingkai | skrin penuh | depan | canvas 2D | hijau tua, putih, merah | kanan
+- Y427-NightShiftTower: bangunan operasi di bandar malam | tingkap menyala bergilir, pesawat, awan | bandar | jauh | siluet | nila, ambar | kanan atas
+- Y428-RedHotline: telefon merah talian kecemasan | gagang bergegar berdering, garis bunyi | meja | depan | pop art halftone | merah, cyan, putih | kiri
+- Y429-PneumaticTickets: tiub pneumatik menghantar kapsul insiden | kapsul meluncur melalui tiub kaca | dinding bangunan | keratan depan | keratan rentas | tembaga, krim, hijau botol | tengah atas
+- Y430-NightDesk: meja syif malam: kopi, laptop, papan kekunci | wap berpusar, skrin berubah | meja | top-down | top-down | kayu gelap, biru skrin | kanan bawah
+- Y431-NetworkSeismograph: seismograf merekod gegaran rangkaian | dram berputar, jarum melukis | makmal | tiga suku | ukiran gravur | sepia, dakwat | atas
+- Y432-AlertTriage: konveyor memilih amaran ke tiga tong | bola jatuh ke tong ikut warna | kilang ringkas | sisi | flat vektor | lavender, mint, koral | atas
+- Y433-TracebackGraph: jejak balik ke punca dalam graf | cahaya mundur dari nod ke nod | ruang gelap | depan | neon | magenta, cyan | kiri
+- Y434-SignalFunnel: jutaan isyarat ditapis jadi satu amaran emas | zarah berpusar masuk corong | ruang gelap | sisi | canvas zarah | biru, emas | kiri dan kanan
+- Y435-FrozenLaptop: laptop dijangkiti dibekukan ais | hablur tumbuh dan surut, wap sejuk | tundra | tiga suku | low-poly | biru ais, merah | atas
+- Y436-ChipSurgery: pembedahan cip pada papan induk | lengan halus mengimpal, lampu bedah | meja bedah | top-down | top-down | hijau PCB, perak, putih | kiri
+- Y437-CircuitPhoenix: burung api dari litar bangkit | sayap mengepak, bara naik | langit | depan | stained glass | jingga, emas, biru kobalt | bawah
+- Y438-PatchStitch: tampalan dijahit atas kain litar koyak | jarum menjahit, benang ketat | kain | dekat | bordir | denim, jingga, krim | kanan
+- Y439-SignalLamp: lampu isyarat kapal berkelip | bidai buka tutup, sinar ke kapal jauh | laut malam | sisi | siluet | biru malam, kuning | atas
+- Y440-RobotHuddle: lima robot mengelilingi glob rangkaian | robot melompat bergilir, glob berputar | dek | depan | pixel art | ungu, hijau, merah jambu | atas
+- Y441-EvidenceBag: pemacu USB dalam beg bukti | kilau plastik bergerak, LED berkelip | meja keluli | makro | makro | kelabu, merah, kuning | kanan
+- Y442-ServerPatient: pelayan berbalut atas katil dengan titisan data | titisan jatuh, lampu pulih | wad lembut | depan | cat air | biru pucat, pic | kanan
+- Y443-ConsoleFaders: panel konsol tombol dan peluncur | peluncur bergerak, LED meter | konsol | dekat condong | render gradient 3D | grafit, cyan, ambar | atas
+- Y444-PeriscopeCity: pandangan periskop bandar data | bandar wireframe lalu, retikel mengunci | laut data | melalui kanta | wireframe 3D canvas | hijau, hitam | keliling bulatan
+- Y445-EvidenceFilm: jalur filem bukti dengan bingkai ditanda | filem bergerak, bingkai merah berhenti dalam kanta | bilik gelap | condong | film noir | hitam putih, merah | atas dan bawah
+- Y446-ThreatGauge: tolok tahap ancaman | jarum naik sektor dan turun | latar bentuk | depan | bauhaus | hijau, kuning, merah, dakwat | atas
+- Y447-RadioDock: radio dua hala di dok pengecas | lengkung isyarat bergilir | meja | depan | risograph | biru, merah jambu, krim | atas
+- Y448-TabletopDrill: papan permainan latihan insiden | bidak bergerak atas laluan, kad terbalik | meja | isometrik | isometrik | hijau, krim, terakota | sudut kiri
+- Y449-FishboneCause: rajah tulang ikan punca insiden | nod menyala dari ekor ke kepala | kertas pelan | depan | blueprint | biru, putih | atas
+- Y450-ShutterDawn: bilik kawalan, bidai terbuka ke fajar | bidai naik, lampu bertukar hijau | bilik kawalan | depan | perspektif sinematik 2D | jingga fajar, biru | atas
