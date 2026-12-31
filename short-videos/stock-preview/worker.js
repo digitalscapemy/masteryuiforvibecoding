@@ -20,7 +20,7 @@ const okKey = (k) => /^(batch-\d{3}|preview)\/[\w.-]+\.(mp4|jpg)$/.test(k) || k 
 async function videos(env) {
   const out = []; let cursor;
   do {
-    const r = await env.B.list({ prefix: 'batch-', cursor, limit: 1000, include: ['customMetadata'] });
+    const r = await env.B.list({ prefix: 'batch-', cursor, limit: 100, include: ['customMetadata'] });
     for (const o of r.objects) if (o.key.endsWith('.mp4')) out.push({ key: o.key, batch: +o.key.slice(6, 9), size: o.size, at: +o.uploaded, m: o.customMetadata || {} });
     cursor = r.truncated ? r.cursor : undefined;
   } while (cursor);
@@ -133,7 +133,7 @@ async function up(req, env, u) {
     const m = await env.B.createMultipartUpload(k, { httpMetadata: { contentType: 'video/mp4' }, customMetadata: meta });
     return json({ key: k, id: m.uploadId });
   }
-  if (op === 'list') return json((await videos(env)).map((v) => ({ name: base(v.key), batch: v.batch, size: v.size, at: v.at, th: v.m.th })));
+  if (op === "list") try { return json((await videos(env)).map((v) => ({ name: base(v.key), batch: v.batch, size: v.size, at: v.at, th: v.m.th }))); } catch (e) { return res(String((e && e.stack) || e), 500); }
   if (!okKey(key)) return res('Kunci tak sah', 400);
   if (op === 'small') { await env.B.put(key, req.body, { httpMetadata: { contentType: req.headers.get('Content-Type') } }); return json({ ok: 1 }); }
   const m = env.B.resumeMultipartUpload(key, P.get('id'));
