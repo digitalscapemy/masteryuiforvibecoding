@@ -32,3 +32,9 @@ M181-TanneryVats
 M182-DyedSkeins
 M183-LeatherPouf
 M184-LeatherBraid
+M185-GlazePour
+M186-GlassBeadTorch
+M187-LightTableGlass
+M188-LanternBlueprint
+M189-OudWorkshop
+M190-AjrakhBlocks
