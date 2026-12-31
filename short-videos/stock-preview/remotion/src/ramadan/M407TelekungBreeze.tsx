@@ -27,7 +27,9 @@ const Cloth: React.FC<{x: number; w0: number; w1: number; h: number; t: number; 
       <path d={out} fill="#fdfcf6" />
       <g clipPath={`url(#${id})`}>
         {Array.from({length: N}, (_, i) => { const u = i / N, k = wave(t, 2, ph - u * 0.55 - 0.2 + 0.25) * 0.5 + 0.5 * Math.sin(u * 31 + ph * 9), o = Math.max(0, k) * 0.34; return <path key={i} d={p([...line(u, 0.05), ...line(u + 1.15 / N, 0.05).reverse()]) + 'Z'} fill={tint} opacity={o} />; })}
-        <path d={p([...row(0.5), ...line(1, 0.5, 1), ...row(1).reverse(), ...line(0, 0.5, 1).reverse()]) + 'Z'} fill={tint} opacity={0.12} />
+        {[0.4, 0.5, 0.6, 0.7, 0.8].map((v) => <path key={v} d={p([...row(v), ...line(1, v, 1), ...row(1).reverse(), ...line(0, v, 1).reverse()]) + 'Z'} fill={tint} opacity={0.04} />)}
+        {/* bukaan muka + renda, dan jahitan tudung */}
+        {(() => { const el = (k: number, n = 28) => Array.from({length: n}, (_, i) => { const a = (i * TAU) / n; return P(0.5 + Math.cos(a) * 0.19 * k, 0.17 + Math.sin(a) * 0.105 * k * (Math.sin(a) < 0 ? 1.1 : 0.95)); }); return <g><path d={p(el(1.28)) + 'Z'} fill="#fff" stroke="#8fb0c6" strokeWidth={3} /><path d={p(el(1)) + 'Z'} fill={tint} opacity={0.75} /><path d={p(el(1)) + 'Z'} fill="none" stroke="#5f88a3" strokeWidth={3} />{el(1.14, 22).map(([a, b], i) => <circle key={i} cx={a} cy={b} r={3.6} fill="#c99a86" opacity={0.8} />)}<path d={p([P(0.12, 0.44), P(0.3, 0.52), P(0.5, 0.545), P(0.7, 0.52), P(0.88, 0.44)])} fill="none" stroke="#8fb0c6" strokeWidth={4} strokeDasharray="10 8" strokeLinecap="round" /></g>; })()}
         {/* renda */}
         {[0.9, 0.955].map((v, k) => <path key={v} d={p(row(v))} stroke={['#7d9fb8', '#b98a7a'][k]} strokeWidth={5} strokeDasharray={k ? '3 12' : '14 7'} strokeLinecap="round" fill="none" opacity={0.7} />)}
         {Array.from({length: 11}, (_, i) => { const [a, b] = P((i + 0.5) / 11, 0.928); return <g key={i} opacity={0.75}>{[0, 1, 2, 3, 4].map((m) => <ellipse key={m} cx={a} cy={b - 6} rx={3.2} ry={6} fill="#8fb0c6" transform={`rotate(${m * 72} ${a} ${b})`} />)}<circle cx={a} cy={b} r={2.6} fill="#d19a7e" /></g>; })}
@@ -66,9 +68,9 @@ export const M407TelekungBreeze: React.FC = () => {
         {/* tiang + tali */}
         {[150, 1770].map((x) => <g key={x}><path d={`M${x} 170V1010`} stroke="#a3754e" strokeWidth={22} strokeLinecap="round" opacity={0.85} /><path d={`M${x + 5} 176V1004`} stroke="#6f4a2e" strokeWidth={6} opacity={0.45} /><path d={`M${x - 60} 236H${x + 60}`} stroke="#a3754e" strokeWidth={15} strokeLinecap="round" opacity={0.85} /></g>)}
         <path d={'M' + Array.from({length: 41}, (_, i) => { const x = 150 + i * 40.5; return `${x} ${LY(x)}`; }).join('L')} stroke="#6b6357" strokeWidth={5} fill="none" />
-        <Cloth id="a" x={470} w0={300} w1={420} h={610} t={t} ph={0} tint="#8fb4cc" />
-        <Cloth id="b" x={905} w0={270} w1={400} h={560} t={t} ph={0.22} tint="#b9a7c4" />
-        <Cloth id="c" x={1290} w0={240} w1={330} h={480} t={t} ph={0.46} tint="#9cc0b8" />
+        <Cloth id="a" x={470} w0={220} w1={390} h={610} t={t} ph={0} tint="#8fb4cc" />
+        <Cloth id="b" x={905} w0={210} w1={350} h={560} t={t} ph={0.22} tint="#b9a7c4" />
+        <Cloth id="c" x={1300} w0={190} w1={310} h={500} t={t} ph={0.46} tint="#9cc0b8" />
         {SPL.map((s, i) => <circle key={i} cx={s.x} cy={s.y} r={s.r} fill={s.c} opacity={s.o} />)}
       </svg>
     </AbsoluteFill>

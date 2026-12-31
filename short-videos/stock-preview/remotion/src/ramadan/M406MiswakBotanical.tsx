@@ -46,7 +46,7 @@ export const M406MiswakBotanical: React.FC = () => {
         <rect width={W} height={H} fill="url(#pp)" />
         {FOX.map((f, i) => <circle key={i} cx={f.x} cy={f.y} r={f.r} fill="#8a5a24" opacity={f.o} />)}
         <rect x={48} y={48} width={W - 96} height={H - 96} fill="none" stroke={INK} strokeWidth={5} /><rect x={62} y={62} width={W - 124} height={H - 124} fill="none" stroke={INK} strokeWidth={1.8} />
-        <g transform="translate(1330 610)">
+        <g transform="translate(1270 606) scale(0.93)">
           {/* dahan kanan dan kiri */}
           {[1, -1].map((f) => (
             <g key={f} transform={`translate(${f * 60} 130) scale(${f} 1) rotate(${(f > 0 ? 8 : 20) + sw(1, f * 0.12) * 2.6}) scale(${f > 0 ? 0.86 : 0.8})`}>
@@ -60,7 +60,7 @@ export const M406MiswakBotanical: React.FC = () => {
           {[0, 4, 1, 3, 2].map((i) => <Stick key={i} s={ST[i]} o={0.12 + 0.88 * ss(0.5 + 0.75 * sw(1, 0.2 - i * 0.12))} />)}
           {/* tali */}
           <g transform="translate(0 116)">
-            {[0, 15, 30, 45].map((y, i) => <g key={y}><path d={`M-122 ${y - 8}C-60 ${y + 18} 60 ${y + 18} 126 ${y - 8}`} stroke={INK} strokeWidth={16} fill="none" strokeLinecap="round" /><path d={`M-122 ${y - 8}C-60 ${y + 18} 60 ${y + 18} 126 ${y - 8}`} stroke="#e2c188" strokeWidth={10} fill="none" strokeLinecap="round" /><path d={`M-122 ${y - 8}C-60 ${y + 18} 60 ${y + 18} 126 ${y - 8}`} stroke={INK} strokeWidth={10} strokeDasharray="2 9" strokeDashoffset={i * 4} fill="none" /></g>)}
+            {[0, 15, 30, 45].map((y, i) => <g key={y}><path d={`M-150 ${y - 12}C-70 ${y + 18} 70 ${y + 18} 154 ${y - 12}`} stroke={INK} strokeWidth={16} fill="none" strokeLinecap="round" /><path d={`M-150 ${y - 12}C-70 ${y + 18} 70 ${y + 18} 154 ${y - 12}`} stroke="#e2c188" strokeWidth={10} fill="none" strokeLinecap="round" /><path d={`M-150 ${y - 12}C-70 ${y + 18} 70 ${y + 18} 154 ${y - 12}`} stroke={INK} strokeWidth={10} strokeDasharray="2 9" strokeDashoffset={i * 4} fill="none" /></g>)}
             <g transform="translate(14 34)">{[[`M0 0C-60 -50 -120 -20 -70 12C-46 26 -20 14 0 0`], [`M0 0C60 -46 118 -10 66 18C44 28 18 14 0 0`], [`M0 0C-20 50 -${52 - sw(1, 0.1) * 8} 80 -${46 - sw(1, 0.1) * 14} 126`], [`M0 0C24 44 ${34 + sw(1, 0.3) * 8} 80 ${58 + sw(1, 0.3) * 14} 112`]].map(([d], i) => <g key={i}><path d={d} stroke={INK} strokeWidth={14} fill="none" strokeLinecap="round" /><path d={d} stroke="#e2c188" strokeWidth={8} fill="none" strokeLinecap="round" /></g>)}<ellipse rx={18} ry={14} fill="#e2c188" stroke={INK} strokeWidth={3.5} /></g>
           </g>
         </g>
