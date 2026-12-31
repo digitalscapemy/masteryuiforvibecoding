@@ -1,0 +1,28 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+
+/** Art deco: bulan hitam melintasi matahari di atas pusat bandar simetri; korona emas berdenyut dan tingkap menyala ketika gelap. */
+const G = '#e8b64c', GL = '#ffe5a0', GD = '#8a5f1c', K = '#0a0908';
+const TWR = [[0, 620, 150], [128, 470, 108], [234, 560, 96], [330, 380, 100], [430, 450, 86], [520, 300, 96], [616, 350, 80], [700, 230, 90], [796, 280, 76], [880, 190, 90]];
+export const W373EclipseDowntown: React.FC = () => {
+  const t = useT(), u = (t + 0.5) % 1, mx = (u - 0.5) * 1240, dk = Math.exp(-((mx / 165) ** 2)), CX = 960, CY = 330, R = 178;
+  return (
+    <AbsoluteFill style={{background: '#15110c'}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs><radialGradient id="b373" gradientUnits="userSpaceOnUse" cx={CX} cy={CY} r={1150}><stop offset="0" stopColor="#7a5420" /><stop offset=".4" stopColor="#3a2812" /><stop offset="1" stopColor="#0d0a08" /></radialGradient><radialGradient id="c373"><stop offset=".3" stopColor="#fff3c8" stopOpacity=".95" /><stop offset=".5" stopColor="#ffcf62" stopOpacity=".4" /><stop offset="1" stopColor="#ffb52e" stopOpacity="0" /></radialGradient><linearGradient id="t373" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#5a3f16" /><stop offset=".5" stopColor="#2a1d0c" /><stop offset="1" stopColor="#0f0b07" /></linearGradient><linearGradient id="m373" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={GL} /><stop offset="1" stopColor={GD} /></linearGradient></defs>
+      <rect width={W} height={H} fill="url(#b373)" />
+      {/* sinar deco */}
+      <g transform={`translate(${CX} ${CY}) rotate(${t * 15})`}>{Array.from({length: 48}, (_, i) => <path key={i} transform={`rotate(${i * 7.5})`} d={`M0 ${-R - 22}L${i % 2 ? 9 : 17} -1400H${i % 2 ? -9 : -17}Z`} fill={i % 2 ? G : GL} opacity={(i % 2 ? 0.12 : 0.24) * (1 - dk * 0.62)} />)}</g>
+      <circle cx={CX} cy={CY} r={620} fill="url(#c373)" opacity={0.6 + dk * 0.4} /><circle cx={CX} cy={CY} r={R} fill="#fff6d6" />
+      {/* korona */}<g transform={`translate(${CX} ${CY})`} opacity={dk}>{Array.from({length: 40}, (_, i) => { const L = 90 + 60 * Math.sin(i * 2.4) + 26 * wave(t, 3, i * 0.17); return <path key={i} transform={`rotate(${i * 9})`} d={`M-13 ${-R + 4}Q0 ${-R - L * 0.5} 0 ${-R - L}Q0 ${-R - L * 0.5} 13 ${-R + 4}Z`} fill={GL} opacity={0.75} />; })}<circle r={R + 7} fill="none" stroke="#fff" strokeWidth={9} /></g>
+      <clipPath id="k373"><circle cx={CX} cy={CY} r={R + 1} /></clipPath><circle cx={CX + mx} cy={CY - Math.abs(mx) * 0.06} r={R - 1} fill={K} clipPath="url(#k373)" /><circle cx={CX + mx} cy={CY - Math.abs(mx) * 0.06} r={R - 1} fill="#120e0a" opacity={0.5 + dk * 0.5} /><circle cx={CX + mx} cy={CY - Math.abs(mx) * 0.06} r={R - 1} fill="none" stroke={G} strokeWidth={3.5} opacity={0.6} />
+      {dk > 0.5 && <g transform={`translate(${CX + R * 0.72 * (mx > 0 ? -1 : 1)} ${CY - R * 0.7})`} opacity={(dk - 0.5) * 2 * Math.min(1, Math.abs(mx) / 14)}><path d="M0 -90L10 -10L90 0L10 10L0 90L-10 10L-90 0L-10 -10Z" fill="#fff" /><circle r={18} fill="#fff" /></g>}
+      {/* awan deco berjalur */}{[[-1, 560], [1, 560], [-1, 170], [1, 170]].map(([s, y], i) => <g key={i} transform={`translate(${CX + s * (640 + 14 * wave(t, 1, i * 0.25))} ${y}) scale(${s} 1)`} fill="none" stroke={G} strokeWidth={6} opacity={0.75} strokeLinecap="round">{[0, 1, 2].map((k) => <path key={k} d={`M${-60 + k * 30} ${k * 17}H${190 - k * 26}a22 22 0 0 0 0 -44`} />)}</g>)}
+      {/* bandar simetri */}
+      {[1, -1].map((s) => <g key={s} transform={`translate(${CX} 0) scale(${s} 1)`}>{[...TWR].reverse().map(([x, h, w], i) => { const y = 1010 - h, st = i % 2; return <g key={i}>{x === 0 ? null : <g><path d={st ? `M${x} 1010V${y + 40}H${x + w * 0.18}V${y + 18}H${x + w * 0.34}V${y - 6}H${x + w * 0.66}V${y + 18}H${x + w * 0.82}V${y + 40}H${x + w}V1010Z` : `M${x} 1010V${y + 30}L${x + w / 2} ${y - 34}L${x + w} ${y + 30}V1010Z`} fill="url(#t373)" stroke={G} strokeWidth={4} />{[0.22, 0.5, 0.78].map((q) => <path key={q} d={`M${x + w * q} ${y + 62}V1000`} stroke={G} strokeWidth={3} opacity={0.5} />)}{Array.from({length: Math.floor((h - 90) / 34)}, (_, k) => [0.36, 0.64].map((q, m) => <rect key={`${k}${q}`} x={x + w * q - 6} y={y + 74 + k * 34} width={12} height={18} fill={GL} opacity={((k * 3 + m + i) % 3 ? 1 : 0.35) * (0.12 + 0.88 * dk)} />))}</g>}</g>; })}</g>)}
+      <g><path d="M810 1010V470H846V420H880V372H912V330H936L960 210L984 330H1008V372H1040V420H1074V470H1110V1010Z" fill="url(#t373)" stroke={G} strokeWidth={5} />{[-1, 1].map((s) => [30, 62, 96].map((x) => <path key={`${s}${x}`} d={`M${960 + s * x} ${430 + x * 0.6}V1000`} stroke={G} strokeWidth={3.5} opacity={0.6} />))}<path d="M960 236V1000" stroke={GL} strokeWidth={5} opacity={0.8} />{[0, 1, 2].map((i) => <path key={i} d={`M${922 - i * 16} ${402 + i * 44}Q960 ${362 + i * 44} ${998 + i * 16} ${402 + i * 44}`} stroke={GL} strokeWidth={5} fill="none" />)}{Array.from({length: 13}, (_, k) => [-112, -46, 46, 112].map((x) => <rect key={`${k}${x}`} x={960 + x - 6} y={520 + k * 36} width={12} height={20} fill={GL} opacity={((k + x) % 5 ? 1 : 0.4) * (0.14 + 0.86 * dk)} />))}</g>
+      <path d="M0 1006H1920V1080H0Z" fill={K} /><path d="M0 1006H1920M0 1022H1920" stroke="url(#m373)" strokeWidth={5} />{Array.from({length: 33}, (_, i) => <path key={i} d={`M${i * 60} 1074L${i * 60 + 30} 1034L${i * 60 + 60} 1074`} stroke={G} strokeWidth={4} fill="none" />)}
+      <rect width={W} height={H} fill="#050403" opacity={dk * 0.24} /><path d="M22 22H1898V1058H22Z" fill="none" stroke={G} strokeWidth={5} /><path d="M38 38H1882V1042H38Z" fill="none" stroke={G} strokeWidth={2} /><g opacity={0}>{TAU}</g>
+    </svg></AbsoluteFill>
+  );
+};

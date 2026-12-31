@@ -1,0 +1,29 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Petanda buruk: gagak berkumpul atas dahan gondol waktu senja merah; seekor demi seekor hinggap, mengibas dan terbang semula. */
+const ss = (x: number) => { const v = Math.min(1, Math.max(0, x)); return v * v * (3 - 2 * v); };
+const K = '#14070b', r = mulberry32(372);
+const EMB = Array.from({length: 40}, () => ({x: r() * W, y: 300 + r() * 760, p: r(), s: 2 + r() * 4}));
+const FAR = Array.from({length: 16}, () => ({p: r(), y: 120 + r() * 280, s: 0.25 + r() * 0.3, w: r()}));
+const PE = [[1040, 470, 1.15, 1, 0], [1250, 420, 1.0, -1, 0.16], [1480, 372, 1.25, 1, 0.34], [1650, 600, 1.05, -1, 0.5], [1370, 690, 1.2, -1, 0.68], [1130, 735, 0.95, 1, 0.84]];
+const Sit: React.FC<{h: number; hop: number}> = ({h, hop}) => <g><path d="M-14 -4L-20 14M8 -2L6 16" stroke={K} strokeWidth={7} strokeLinecap="round" /><path d="M-96 34C-70 10 -58 -22 -30 -46C-10 -64 26 -66 44 -48C60 -20 44 6 10 10C-30 16 -60 26 -96 34Z" fill={K} /><path d="M-112 46C-84 22 -66 8 -40 4L-26 14C-54 26 -84 40 -112 46Z" fill={K} /><g transform={`translate(38 -52) rotate(${h})`}><circle cx={4} cy={-10} r={25} fill={K} /><path d="M20 -22C40 -20 58 -10 66 0C46 0 32 2 18 2Z" fill={K} /><path d="M24 -4L58 -2" stroke="#7a1a1a" strokeWidth={3} /><circle cx={12} cy={-14} r={4.4} fill="#ff5a2a" /></g><path d={`M-20 -40C0 ${-30 - hop * 20} 14 -10 -40 22`} stroke="#5c1418" strokeWidth={5} fill="none" opacity={0.8} /></g>;
+const Fly: React.FC<{f: number}> = ({f}) => <g><path d="M-84 20C-56 4 -30 -14 10 -18C40 -20 60 -12 66 -2C46 8 -10 16 -40 14L-92 32Z" fill={K} /><path d="M52 -18C66 -22 84 -10 92 -2C76 0 62 2 52 0Z" fill={K} /><path d={`M-16 -10C-20 ${-60 * f} -60 ${-130 * f} -96 ${-150 * f}C-80 ${-116 * f} -84 ${-100 * f} -100 ${-104 * f}C-76 ${-70 * f} -70 ${-60 * f} -84 ${-58 * f}C-50 ${-30 * f} -20 0 24 -8Z`} fill={K} /><path d={`M10 -12C24 ${-56 * f} 8 ${-120 * f} -10 ${-146 * f}C-4 ${-100 * f} -16 ${-60 * f} -24 -6Z`} fill="#34090e" /></g>;
+export const W372RavenBranch: React.FC = () => {
+  const t = useT();
+  return (
+    <AbsoluteFill style={{background: '#a51d1c'}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs><linearGradient id="s372" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3d0a16" /><stop offset=".4" stopColor="#a3191d" /><stop offset=".75" stopColor="#ef5a26" /><stop offset="1" stopColor="#ffa94a" /></linearGradient><radialGradient id="n372"><stop offset="0" stopColor="#ffdf9a" /><stop offset=".42" stopColor="#ffb75a" /><stop offset=".44" stopColor="#ff8a3a" stopOpacity=".5" /><stop offset="1" stopColor="#ff6a2a" stopOpacity="0" /></radialGradient></defs>
+      <rect width={W} height={H} fill="url(#s372)" /><circle cx={620} cy={650} r={480} fill="url(#n372)" opacity={0.95} />
+      {[0, 1, 2, 3].map((i) => { const x = ((t + i * 0.27) % 1) * (W + 1200) - 600, y = 240 + i * 120; return <path key={i} d={`M${x - 420} ${y}C${x - 200} ${y - 30} ${x + 120} ${y - 26} ${x + 420} ${y - 4}C${x + 160} ${y + 14} ${x - 160} ${y + 16} ${x - 420} ${y}Z`} fill="#5c1018" opacity={0.36} />; })}
+      {FAR.map((b, i) => { const q = (t + b.p) % 1, f = wave(t, 12, b.w) * 30; return <path key={i} transform={`translate(${W + 80 - q * (W + 160)} ${b.y + 30 * Math.sin(TAU * q * 2 + b.w * 6)}) scale(${b.s})`} d={`M-60 ${-f}Q-28 ${-26 - f * 0.4} 0 0Q28 ${-26 - f * 0.4} 60 ${-f}Q26 ${-6 - f * 0.2} 0 16Q-26 ${-6 - f * 0.2} -60 ${-f}Z`} fill={K} />; })}
+      <path d="M-20 960C200 900 420 940 640 910S1100 960 1400 900S1760 930 1940 890V1100H-20Z" fill="#5c1018" />{Array.from({length: 22}, (_, i) => { const x = i * 92 - 10, h = 60 + ((i * 47) % 90); return <path key={i} d={`M${x - 5} 940L${x} ${930 - h}L${x + 5} 940ZM${x} ${950 - h}l${18 + (i % 3) * 8} -26M${x} ${970 - h}l${-20 - (i % 4) * 5} -22`} fill="#3b0b13" stroke="#3b0b13" strokeWidth={5} strokeLinecap="round" />; })}<path d="M-20 1010C300 960 700 1010 1100 980S1700 1000 1940 960V1100H-20Z" fill="#2a070e" />
+      {/* pokok gondol */}
+      <g fill="none" stroke={K} strokeLinecap="round"><path d="M1960 1110C1840 960 1800 820 1810 640C1816 480 1870 330 1960 180" strokeWidth={96} /><path d="M1810 700C1700 560 1560 440 1380 414C1240 396 1100 440 960 494" strokeWidth={34} /><path d="M1480 428C1400 340 1330 300 1230 250" strokeWidth={17} /><path d="M1240 408C1160 360 1110 350 1040 356M1090 446C1030 420 990 420 930 436M980 486C930 510 900 540 880 580" strokeWidth={10} /><path d="M1820 820C1700 700 1560 690 1420 716C1280 738 1180 760 1040 772" strokeWidth={28} /><path d="M1330 730C1260 690 1210 680 1130 690M1130 762C1080 790 1040 820 1010 870M1560 694C1500 640 1470 620 1410 590" strokeWidth={11} /><path d="M1800 520C1720 420 1640 350 1520 300C1450 270 1400 220 1370 150M1610 336C1590 270 1600 200 1640 130M1560 318C1480 330 1440 340 1390 330" strokeWidth={15} /><path d="M1700 640C1660 610 1640 600 1600 606" strokeWidth={14} /></g>
+      {/* gagak */}
+      {PE.map(([x, y, s, d, p], i) => { const q = (t + p) % 1, a = 0.16, out = q < a ? 1 - ss(q / a) : q > 1 - a ? ss((q - 1 + a) / a) : 0, dir = q < a ? 1 : -1, sit = out === 0, bob = Math.max(0, wave(t, 3, p)) ** 8; if (sit) return <g key={i} transform={`translate(${x} ${y - 14 - bob * 8}) scale(${s * d} ${s})`}><Sit h={14 * wave(t, 2, p) + (bob > 0.3 ? -14 : 0)} hop={bob} /></g>; return <g key={i} transform={`translate(${x - (dir > 0 ? -1 : 1) * out * 900 * (i % 2 ? 1 : 1)} ${y - 30 - out * 420 - Math.sin(out * Math.PI) * 60}) scale(${s * -1 * (1 - out * 0.35)} ${s * (1 - out * 0.35)}) rotate(${dir > 0 ? 10 : -12})`}><Fly f={wave(t, 18, p) * 0.9 + 0.15} /></g>; })}
+      {EMB.map((e, i) => { const q = (t * (1 + (i % 2)) + e.p) % 1; return <circle key={i} cx={e.x + 60 * Math.sin(q * 6 + i)} cy={e.y - q * 260} r={e.s} fill="#ffd08a" opacity={Math.sin(q * Math.PI) * 0.6} />; })}
+    </svg></AbsoluteFill>
+  );
+};

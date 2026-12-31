@@ -1,0 +1,36 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Peta kontur: cerun bukit meluncur ke bawah, garis kontur herot mengalir seperti lidah, jalan merah terputus, kemudian peta pulih. */
+const ss = (x: number) => { const v = Math.min(1, Math.max(0, x)); return v * v * (3 - 2 * v); };
+const r = mulberry32(375), CX = 700, CY = 300;
+const SC = Array.from({length: 170}, () => ({u: (r() - 0.5) * 2, v: r(), s: 5 + r() * 17, a: r() * 360, k: 3 + Math.floor(r() * 3), c: ['#8a5a34', '#b07a48', '#6b4226', '#c99763'][Math.floor(r() * 4)]}));
+const TREE = Array.from({length: 120}, () => ({x: r() * W, y: r() * H, s: 7 + r() * 8})).filter((q) => Math.hypot(q.x - 690, (q.y - 560) * 0.8) > 330);
+export const W375LandslideMap: React.FC = () => {
+  const t = useT(), g = ss((t - 0.1) / 0.42) * (1 - ss((t - 0.76) / 0.2)), sk = (t > 0.05 && t < 0.5 ? Math.sin(((t - 0.05) / 0.45) * Math.PI) : 0) * 3 * wave(t, 44);
+  // lidah runtuhan: anjakan ke bawah di sekitar x=cx(y)
+  const path = (y: number) => 700 + (y - 380) * 0.14 + 34 * Math.sin(y / 150);
+  const def = (x: number, y: number): [number, number] => { const w = 150 + Math.max(0, y - 420) * 0.12, d = (x - path(y)) / w, m = Math.exp(-(d ** 2) * 1.7) * Math.exp(-(((y - 540) / 300) ** 2) * 1.1), f = 1 + 0.25 * Math.sin(x / 26 + y / 40); return [x + g * m * 26 * Math.sin(y / 34), y + g * m * 190 * f]; };
+  const ring = (R: number, i: number) => { const n = 132; return Array.from({length: n}, (_, k) => { const a = (k / n) * TAU, q = R * (1 + 0.1 * Math.sin(2 * a + 0.6 + R / 500) + 0.06 * Math.sin(5 * a + R / 160) + 0.03 * Math.sin(9 * a - R / 90)), [x, y] = def(CX + Math.cos(a) * q * 1.22, CY + Math.sin(a) * q); return `${x.toFixed(1)} ${y.toFixed(1)}`; }).join('L') + (i < 0 ? '' : 'Z'); };
+  const FILL = ['#efe2c2', '#ead9b2', '#e4cea0', '#dcc18c', '#d3b278', '#c8a066', '#bb8c54', '#ab7844', '#996437'];
+  const road = (y0: number, ph: number) => Array.from({length: 97}, (_, i) => { const x = -20 + i * 20.4, y = y0 + 50 * Math.sin(x / 210 + ph) + 20 * Math.sin(x / 90), [X, Y] = def(x, y); return {X, Y, x, y, b: Math.abs(x - path(y)) < 40 + g * 118 && g > 0.02}; });
+  return (
+    <AbsoluteFill style={{background: '#f4ead0'}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs><radialGradient id="v375" cx=".4" cy=".4" r=".85"><stop offset=".5" stopColor="#6b4226" stopOpacity="0" /><stop offset="1" stopColor="#6b4226" stopOpacity=".32" /></radialGradient></defs>
+      <g transform={`translate(${sk} ${sk * 0.4})`}><rect x={-20} width={W + 40} height={H} fill="#f4ead0" />{Array.from({length: 13}, (_, i) => <path key={`v${i}`} d={`M${i * 160} 0V1080`} stroke="#cdb98c" strokeWidth={1.6} opacity={0.6} />)}{Array.from({length: 8}, (_, i) => <path key={`h${i}`} d={`M0 ${i * 160}H1920`} stroke="#cdb98c" strokeWidth={1.6} opacity={0.6} />)}
+        {Array.from({length: 27}, (_, i) => { const R = 1190 - i * 43; return <path key={i} d={`M${ring(R, i)}`} fill={i % 3 === 0 ? FILL[Math.floor(i / 3)] : 'none'} stroke="#8a5a34" strokeWidth={i % 3 === 0 ? 5 : 2.2} opacity={i % 3 === 0 ? 1 : 0.8} strokeLinejoin="round" />; })}
+        {/* sungai */}<path d="M-20 980C300 930 520 1010 820 960S1300 1000 1560 900S1800 820 1940 830" fill="none" stroke="#5f9fb0" strokeWidth={26} strokeLinecap="round" /><path d="M-20 980C300 930 520 1010 820 960S1300 1000 1560 900S1800 820 1940 830" fill="none" stroke="#c4e2e4" strokeWidth={5} strokeDasharray="44 36" strokeDashoffset={-t * 80 * 6} strokeLinecap="round" />
+        {TREE.map((q, i) => <g key={i}><circle cx={q.x + 2} cy={q.y + 3} r={q.s} fill="#5c4a28" opacity={0.3} /><circle cx={q.x} cy={q.y} r={q.s} fill={i % 2 ? '#7f9455' : '#6b8349'} /><circle cx={q.x - q.s * 0.25} cy={q.y - q.s * 0.3} r={q.s * 0.45} fill="#a4b878" /></g>)}
+        {/* jalur runtuhan */}
+        {(() => { const L = 330 + g * 470, n = 30, a: string[] = [], b: string[] = []; for (let i = 0; i <= n; i++) { const u = i / n, y = 350 + u * L, w = (62 + 104 * u ** 1.4 + 12 * Math.sin(u * 17)) * Math.min(1, (1 - u) * 5 + 0.25) * Math.min(1, u * 6 + 0.2); a.push(`${path(y) - w} ${y}`); b.unshift(`${path(y) + w} ${y}`); } return <g opacity={Math.min(1, g * 4)}><path d={`M${[...a, ...b].join('L')}Z`} fill="#a4693a" stroke="#6b4226" strokeWidth={7} strokeLinejoin="round" />{[0.2, 0.4, 0.58, 0.74, 0.88].map((u) => { const y = 350 + u * L, w = 52 + 90 * u; return <path key={u} d={`M${path(y) - w} ${y - 26}Q${path(y)} ${y + 46} ${path(y) + w} ${y - 26}`} fill="none" stroke="#6b4226" strokeWidth={4} opacity={0.7} />; })}{SC.map((s, i) => { const v = s.v * L, y = 350 + v, w = (54 + 92 * s.v ** 1.4) * 0.86; return v < L * 0.96 ? <path key={i} transform={`translate(${path(y) + s.u * w} ${y}) rotate(${s.a + g * 120})`} d={'M' + Array.from({length: s.k + 2}, (_, k) => { const a2 = (k / (s.k + 2)) * TAU; return `${(Math.cos(a2) * s.s).toFixed(1)} ${(Math.sin(a2) * s.s * 0.8).toFixed(1)}`; }).join('L') + 'Z'} fill={s.c} stroke="#4f2f1a" strokeWidth={1.6} /> : null; })}</g>; })()}
+        {/* jalan */}
+        {[[500, 0.4], [760, 2.1]].map(([y0, ph], k) => { const P = road(y0, ph), segs: string[] = []; let cur = ''; P.forEach((q) => { if (q.b) { if (cur) segs.push(cur); cur = ''; } else cur += `${cur ? 'L' : 'M'}${q.X.toFixed(1)} ${q.Y.toFixed(1)}`; }); if (cur) segs.push(cur); return <g key={k} fill="none" strokeLinecap="round" strokeLinejoin="round">{segs.map((d, i) => <g key={i}><path d={d} stroke="#7c2018" strokeWidth={19} /><path d={d} stroke="#e2483a" strokeWidth={12} /><path d={d} stroke="#fff3dc" strokeWidth={2.6} strokeDasharray="15 12" /></g>)}{g > 0.05 && [-1, 1].map((s) => { const x = path(y0) + s * (52 + g * 124), y = y0 + 50 * Math.sin(x / 210 + ph) + 20 * Math.sin(x / 90); return <g key={s} transform={`translate(${x} ${y}) scale(${Math.min(1, g * 3) * (1 + 0.07 * wave(t, 6, k * 0.5))})`}><circle r={33} fill="#e2483a" stroke="#fff3dc" strokeWidth={6} /><path d="M-13 -13L13 13M13 -13L-13 13" stroke="#fff3dc" strokeWidth={8} /></g>; })}</g>; })}
+        {/* rumah */}{[[300, 610], [1080, 700], [1180, 640], [420, 850], [980, 860]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y})`}><rect x={-19} y={-15} width={44} height={34} fill="#5c4a28" opacity={0.35} /><rect x={-22} y={-18} width={44} height={34} fill="#fff3dc" stroke="#6b4226" strokeWidth={4} /><path d="M-22 -1H22" stroke="#b3472f" strokeWidth={14} opacity={0.75} /></g>)}
+        {/* puncak + kompas kanan */}<path d={`M${CX} ${CY - 30}L${CX + 24} ${CY + 14}H${CX - 24}Z`} fill="#6b2a1c" transform={`translate(0 ${g * 20})`} />
+      </g>
+      <g transform="translate(1660 250)"><circle r={118} fill="#f4ead0" stroke="#8a5a34" strokeWidth={5} /><circle r={98} fill="none" stroke="#8a5a34" strokeWidth={2.5} />{Array.from({length: 24}, (_, i) => <path key={i} d={`M0 -98V${i % 6 ? -88 : -78}`} stroke="#8a5a34" strokeWidth={4} transform={`rotate(${i * 15})`} />)}<g transform={`rotate(${14 * wave(t, 2) + 7 * wave(t, 5) * g})`}><path d="M0 -72L17 0H-17Z" fill="#e2483a" /><path d="M0 72L17 0H-17Z" fill="#8a5a34" /><circle r={9} fill="#f4ead0" stroke="#6b4226" strokeWidth={4} /></g></g>
+      <rect width={W} height={H} fill="url(#v375)" />
+    </svg></AbsoluteFill>
+  );
+};

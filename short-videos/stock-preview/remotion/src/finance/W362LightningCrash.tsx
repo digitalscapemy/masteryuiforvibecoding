@@ -1,0 +1,30 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, useT, W, wave} from '../lib';
+
+/** Noir: kilat menyambar mengikut bentuk garis pasaran yang jatuh, menerangi awan dan siluet bandar hujan. Tiga sambaran setiap loop. */
+const r = mulberry32(362);
+const BLD = Array.from({length: 30}, (_, i) => ({x: i * 68 - 30 + r() * 14, w: 54 + r() * 34, h: 110 + r() * 230 + (i % 7 === 3 ? 130 : 0), k: Math.floor(r() * 4), l: Array.from({length: 14}, () => r())}));
+const RAIN = Array.from({length: 150}, () => ({x: r() * (W + 300), p: r(), k: 3 + Math.floor(r() * 3), l: 50 + r() * 100, o: 0.08 + r() * 0.2}));
+const CLD = Array.from({length: 34}, () => ({x: r() * W, y: -20 + r() * 210, a: 150 + r() * 260, b: 50 + r() * 70, p: r(), c: r()}));
+const B: number[][][] = [[[230, 120], [330, 260], [410, 205], [520, 400], [600, 340], [700, 560], [770, 505], [850, 760]], [[140, 110], [260, 190], [330, 330], [440, 290], [500, 470], [640, 430], [690, 610], [800, 780]], [[360, 90], [420, 240], [540, 210], [610, 390], [740, 350], [800, 590], [880, 560], [960, 770]]];
+const jag = (p: number[][], n: number, a: number, sd: number) => { const q = mulberry32(sd); const o: number[][] = []; for (let i = 0; i < p.length - 1; i++) for (let k = 0; k < n; k++) { const u = k / n; o.push([p[i][0] + (p[i + 1][0] - p[i][0]) * u + (k ? (q() - 0.5) * a : 0), p[i][1] + (p[i + 1][1] - p[i][1]) * u + (k ? (q() - 0.5) * a : 0)]); } o.push(p[p.length - 1]); return o; };
+const BOLT = B.map((p, i) => ({m: jag(p, 5, 22, i + 9), b: [2, 4, 5].map((k, j) => jag([p[k], [p[k][0] - 70 - j * 20, p[k][1] + 90], [p[k][0] - 90 - j * 34, p[k][1] + 210]], 4, 24, i * 7 + j))}));
+const D = (p: number[][]) => 'M' + p.map((v) => v.map((n) => n.toFixed(1)).join(' ')).join('L');
+export const W362LightningCrash: React.FC = () => {
+  const t = useT(), tt = (t + 0.505) % 1, hits = [0.12, 0.45, 0.78], fl = hits.map((h) => { const d = (tt - h + 1) % 1; return Math.min(1, d / 0.006) * Math.exp(-d * 13) * (0.8 + 0.2 * Math.cos(d * 190)); }), F = Math.max(...fl), on = hits.map((h) => Math.min(1, ((tt - h + 1) % 1) / 0.03));
+  return (
+    <AbsoluteFill style={{background: '#07060d'}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs><linearGradient id="s362" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0c0a18" /><stop offset=".7" stopColor="#241d42" /><stop offset="1" stopColor="#4a3d76" /></linearGradient><linearGradient id="f362" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8f7bff" /><stop offset="1" stopColor="#d6ccff" /></linearGradient><radialGradient id="g362"><stop offset="0" stopColor="#c9bcff" stopOpacity=".85" /><stop offset=".4" stopColor="#8a6cff" stopOpacity=".35" /><stop offset="1" stopColor="#7a55ff" stopOpacity="0" /></radialGradient><radialGradient id="c362"><stop offset="0" stopColor="#151126" /><stop offset=".6" stopColor="#151126" stopOpacity=".8" /><stop offset="1" stopColor="#151126" stopOpacity="0" /></radialGradient><radialGradient id="d362"><stop offset="0" stopColor="#b8a8ff" stopOpacity=".9" /><stop offset="1" stopColor="#6d55d8" stopOpacity="0" /></radialGradient></defs>
+      <rect width={W} height={H} fill="url(#s362)" /><rect width={W} height={H} fill="url(#f362)" opacity={F * 0.42} />
+      {CLD.map((c, i) => { const x = c.x + 60 * wave(t, 1, c.p); return <g key={i}><ellipse cx={x} cy={c.y} rx={c.a} ry={c.b} fill="url(#c362)" />{F > 0.02 && c.x < 1100 && <ellipse cx={x + 10} cy={c.y + c.b * 0.45} rx={c.a * 0.8} ry={c.b * 0.5} fill="url(#d362)" opacity={F * 0.5 * (0.4 + c.c * 0.6)} />}</g>; })}
+      {/* grid graf samar */}{[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M100 ${220 + i * 130}H1060`} stroke="#b8a8ff" strokeWidth={2} strokeDasharray="4 14" opacity={0.1 + F * 0.3} />)}
+      {BOLT.map((b, i) => { const L = fl[i], n = Math.max(2, Math.round(b.m.length * on[i])), M = b.m.slice(0, n); return L > 0.012 ? <g key={i} fill="none" strokeLinejoin="round" strokeLinecap="round" opacity={Math.min(1, L * 1.6)}><circle cx={600} cy={440} r={620} fill="url(#g362)" opacity={L} /><path d={D(M)} stroke="#8a6cff" strokeWidth={56} opacity={0.16} /><path d={D(M)} stroke="#a28bff" strokeWidth={28} opacity={0.32} /><path d={D(M)} stroke="#e4dcff" strokeWidth={13} /><path d={D(M)} stroke="#fff" strokeWidth={6} />{on[i] > 0.7 && b.b.map((q, k) => <g key={k}><path d={D(q)} stroke="#a28bff" strokeWidth={12} opacity={0.35} /><path d={D(q)} stroke="#efeaff" strokeWidth={3.6} /></g>)}{on[i] >= 1 && <circle cx={B[i][7][0]} cy={B[i][7][1]} r={170} fill="url(#g362)" />}</g> : null; })}
+      {/* siluet bandar dua lapis */}
+      {BLD.map((b, i) => <rect key={`f${i}`} x={b.x + 30} y={860 - b.h * 0.8} width={b.w} height={400} fill="#1d1734" />)}
+      {BLD.map((b, i) => { const y = 920 - b.h; return <g key={i}>{b.k === 1 ? <path d={`M${b.x} 1000V${y}L${b.x + b.w / 2} ${y - 40}L${b.x + b.w} ${y}V1000Z`} fill="#08060f" /> : <rect x={b.x} y={y} width={b.w} height={400} fill="#08060f" />}{b.k === 2 && <path d={`M${b.x + b.w / 2} ${y}v-60`} stroke="#08060f" strokeWidth={6} />}<path d={`M${b.x + 1.5} ${y}V960`} stroke="#c9bcff" strokeWidth={3} opacity={F * 0.8} />{b.l.map((v, k) => v > 0.74 && k * 22 < b.h - 30 ? <rect key={k} x={b.x + 10 + (k % 2) * 20} y={y + 16 + k * 20} width={9} height={9} fill="#ffca6b" opacity={0.75 * (1 - F * 0.5)} /> : null)}</g>; })}
+      <path d="M0 930H1920V1080H0Z" fill="#0a0813" /><rect y={930} width={W} height={150} fill="url(#f362)" opacity={F * 0.2} />{Array.from({length: 26}, (_, i) => { const x = (i * 193) % W, w = 40 + ((i * 71) % 150); return <rect key={i} x={x + 8 * wave(t, 2, i * 0.13)} y={950 + ((i * 37) % 120)} width={w} height={3.5} rx={2} fill={i % 4 ? '#8f7bff' : '#ffca6b'} opacity={0.12 + F * 0.5} />; })}
+      {RAIN.map((d, i) => { const q = (t * d.k * 2 + d.p) % 1, y = -140 + q * 1300; return <path key={i} d={`M${d.x - q * 230} ${y}l${-d.l * 0.177} ${d.l}`} stroke="#d9d0ff" strokeWidth={2.2} opacity={d.o + F * 0.25} strokeLinecap="round" />; })}
+    </svg></AbsoluteFill>
+  );
+};
