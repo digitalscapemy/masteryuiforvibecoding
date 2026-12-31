@@ -15,8 +15,8 @@
 - Y464-HashMachine: mesin cincang: pelbagai bentuk masuk, kubus seragam keluar | bentuk jatuh, gear, kubus keluar | kilang mainan | sisi | claymation | merah jambu, biru, kuning | atas
 - Y465-AvalancheCells: satu sel terbalik merebak ke seluruh grid | gelombang sel | skrin | depan | pixel art | hitam, hijau limau | tengah tenang
 - Y466-EntangledOrbs: dua orb terjerat dihubung reben | orb berputar songsang, reben beralun | ruang lembut | depan | render gradient 3D | pic, ungu, perak | atas
-- Y467-PrivacyChameleon: sesumpah bertukar corak piksel | kulit berubah, mata berputar, ekor bergulung | dahan | sisi | ilustrasi hutan | hijau, ungu, jingga | kiri
-- Y468-OnionRouting: bawang keratan berlapis cahaya | cahaya bergerak lapis ke lapis | papan dapur | makro | makro | ungu bawang, putih | kiri
+- Y467-MimicOctopus: sotong kurita menyamar dengan kulit piksel | kulit bertukar corak ikut karang, lengan beralun | dasar laut | sisi | gouache | koral, ungu, turquoise | kiri atas
+- Y468-TesseractVault: teserak kaca berputar dengan teras data | kiub dalam kiub bertukar tempat | ruang gelap | depan | wireframe 3D canvas | hijau mint, violet | kiri
 - Y469-MerkleTree: pokok hash simetri | cahaya naik dari daun ke puncak | latar mewah | depan | art deco | hitam, emas, zamrud | bawah
 - Y470-FederatedIslands: pulau terapung berkongsi cahaya | denyut ke matahari kecil di tengah | langit | isometrik | isometrik | pic, turquoise | atas
 - Y471-SerpentDuel: dua naga litar berpusing mengejar | badan beralun dalam bulatan | latar cetak | depan | ukiran kayu | hitam, merah, krim | sudut
@@ -25,7 +25,7 @@
 - Y474-TruchetCipher: jubin truchet berputar membentuk laluan baru | jubin berpusing suku pusingan | permukaan | depan | corak geometri | merah bata, krim, biru | corak penuh, tenang kanan
 - Y475-VoronoiShards: sel voronoi bernafas | titik bergerak, sel berubah | permukaan | depan | stained glass | ungu, biru, ambar | kanan gelap
 - Y476-Harmonograph: lukisan harmonograf | lengkung berubah fasa | kertas | depan | line art | biru dakwat, krim | kiri
-- Y477-LavaLampEntropy: rak lampu lava sebagai sumber rawak | gumpalan naik turun | dinding | depan | retro 70-an | merah jambu, jingga, ungu | atas
+- Y477-VinylHiddenGroove: piring hitam dengan alur mesej tersembunyi | piring berputar, alur rahsia menyala | pemain piring hitam | atas | retro 70-an | jingga, coklat, krim | kanan
 - Y478-GaltonEntropy: papan Galton dengan bebola | bebola jatuh melantun membentuk loceng | bingkai kayu | depan | ukiran kayu | kayu, keluli, hijau | kiri
 - Y479-MoireField: medan moire bulatan | pusat bergerak, corak gangguan | permukaan | depan | op art | hitam, putih, biru | tengah kiri
 - Y480-KnitGlitch: kain kait dengan jalur glitch | baris jahitan tergelincir | kain | dekat | tekstil kait | navy, merah, krim | kiri
@@ -39,13 +39,13 @@
 - Y488-ChipMetropolis: cip sebagai bandar malam | cahaya lalu lintas ikut litar | papan litar | isometrik | isometrik | biru malam, ambar | atas
 - Y489-TrackingCookie: biskut dengan serpih penderia dan remah | biskut berpusing, serpih berkelip, remah mengikut | meja | atas | claymation | coklat, merah jambu | kanan
 - Y490-PixelVeil: blok piksel menutup taman bunga | tingkap piksel bergerak, bunga bergoyang | taman | depan | pixel art | hijau, merah jambu, biru | kiri
-- Y491-UniqueSnowflakes: emping salji, setiap satu identiti unik | berputar, satu diimbas | langit malam | depan | papercut | biru, putih | kiri
+- Y491-UniqueButterflies: papan spesimen rama-rama berlitar, setiap satu unik | sayap berkibar bergilir, satu diimbas | kotak pameran | depan | papercut | krim, biru, jingga | kiri
 - Y492-BarcodeZebra: zebra berjalur kod | jalur mengalir, ekor dan telinga bergerak | savana grafik | sisi | linocut | hitam, krim, jingga | kiri
 - Y493-BitAurora: aurora daripada bit | langsir cahaya beralun | gunung salji | jauh | cat air | hijau, ungu, nila | bawah
-- Y494-InkNoise: titisan dakwat mengaburkan data | awan dakwat mengembang dan memudar | air | depan | cat air | dakwat biru, magenta | kiri
+- Y494-ReededGlass: panel kaca beralur melindungi bentuk berwarna | bentuk bergerak di belakang kaca, terpecah jadi jalur | ruang studio | depan | render gradient 3D | pic, biru, lilac | kiri
 - Y495-OrigamiCipher: jalur kertas berlipat jadi bintang dan kembali | lipatan bergerak | meja | atas | origami | kertas merah, krim | kanan
-- Y496-CircuitKaleidoscope: kaleidoskop litar | segmen berpusing dan berubah | ruang | depan | corak geometri | turquoise, emas, ungu | sudut
+- Y496-HilbertCurve: lengkung Hilbert memenuhi ruang | denyut cahaya mengikut satu garis panjang | permukaan | depan | corak geometri | nila, turquoise, emas | kiri
 - Y497-GlyphRain: hujan petak dan titik tanpa huruf | jalur jatuh, sfera terdedah | ruang gelap | depan | canvas 2D | hijau, hitam | kiri
 - Y498-WormholeGrid: terowong grid berpusar | kamera maju, grid berpintal | ruang | dalam | wireframe 3D canvas | ungu, cyan | tengah
-- Y499-ConsensusFireflies: kelip-kelip menyegerak | kelip rawak menjadi serentak | padang malam | rendah | ilustrasi hutan | hijau tua, kuning | atas
+- Y499-ConsensusMetronomes: deretan metronom menyegerak | bandul rawak menjadi serentak | rak kayu | depan | ilustrasi vintaj | walnut, krim, hijau tua | atas
 - Y500-InfinityRibbon: reben infiniti membawa paket | reben berpintal, paket mengalir | ruang cerah | depan | render gradient 3D | putih, koral, biru | atas
