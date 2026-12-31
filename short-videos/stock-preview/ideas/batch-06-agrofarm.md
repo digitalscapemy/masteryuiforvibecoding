@@ -17,7 +17,7 @@ Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F265-BarnDoors: pintu bangsal gelongsor | pintu buka tutup, cahaya masuk | dalam bangsal | dari dalam | siluet | hitam + emas | tengah
 - F266-FarmPickup: trak pikap muat bakul | memandu, latar bergerak | jalan desa | sisi | poster retro | teal + oren | atas
 - F267-CartWheel: roda pedati kayu | roda berpusing di atas gandar | dinding tanah liat | dekat | gouache kayu | terracotta | kiri
-- F268-CupolaVane: penunjuk angin ayam atas kubah bumbung | berpusing ikut angin, awan | bumbung | dari bawah | cat minyak langit | ungu + merah jambu | kiri
+- F268-CoveredBridge: jambatan kayu berbumbung | sungai mengalir, pantulan beriak, daun gugur | sungai desa musim luruh | sisi simetri air | lukisan sapuan berus | merah tua + emas + biru | atas (ganti CupolaVane)
 - F269-SawmillBlade: gergaji bulat + balak | bilah pusing, balak bergerak, habuk | kilang papan | 3/4 | low-poly | hijau hutan + kuning | atas
 - F270-PixelLoader: jengkaut memunggah kompos | bucket angkat tuang | ladang | sisi | pixel art | 16 warna | atas
 - F271-BenchVise: ragum bangku + kikir | rahang mengapit, kikir mengasah mata pemotong, serbuk besi | bengkel | sisi | risograph halftone | teal + merah jambu | kiri (ganti SeedDrill)
@@ -32,7 +32,7 @@ Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F280-SpannerMandala: sepana tersusun radial | cincin berlawanan pusingan | abstrak | atas | mandala | krom + merah | tengah
 - F281-BoltsFall: nat dan bolt | jatuh berpusing 3D | ruang kosong | depan | render 3D canvas | keluli + oren | keliling
 - F282-ToolPattern: ikon alat ladang | corak bergerak pepenjuru, ikon berayun | tiada | flat | corak vektor | mustard + navy | seluruh
-- F283-StiltGranary: rangkiang padi bertiang | lampu dan angin, tangga | kampung | depan 3/4 | bordir/tenunan | merah + emas + hitam | kiri
+- F283-AxeWoodpile: kapak membelah kayu api | kapak hayun, belahan terpelanting ke timbunan | belakang kabin | sisi | seni rakyat Nordik | merah jambu senja + hijau pain + karat | kiri (ganti StiltGranary)
 - F284-GlasshouseVents: rumah kaca Victoria | tingkap bumbung buka tutup | taman | depan | stained glass | permata | sisi
 - F285-RootCellar: stor bawah tanah bukit | lampu berayun, akar | bukit | keratan | buku cerita gouache | oker + hijau | langit
 - F286-Snowblower: peniup salji traktor | semburan salji melengkung | ladang musim sejuk | sisi | kertas putih bertingkat | putih + biru + merah | atas

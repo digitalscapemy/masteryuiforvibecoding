@@ -15,7 +15,6 @@ F264-LoftPulley
 F265-BarnDoors
 F266-FarmPickup
 F267-CartWheel
-F268-CupolaVane
 F269-SawmillBlade
 F270-PixelLoader
 F272-BoomFold
@@ -29,7 +28,6 @@ F279-WeldSeam
 F280-SpannerMandala
 F281-BoltsFall
 F282-ToolPattern
-F283-StiltGranary
 F284-GlasshouseVents
 F285-RootCellar
 F286-Snowblower
@@ -48,3 +46,5 @@ F300-HologramTractor
 F271-BenchVise
 F294-ExcavatorDitch
 F298-FarmGate
+F268-CoveredBridge
+F283-AxeWoodpile
