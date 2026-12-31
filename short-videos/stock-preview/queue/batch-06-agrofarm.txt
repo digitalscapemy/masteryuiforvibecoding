@@ -13,3 +13,8 @@ F262-SteamEngine
 F263-DieselCutaway
 F264-LoftPulley
 F265-BarnDoors
+F266-FarmPickup
+F267-CartWheel
+F268-CupolaVane
+F269-SawmillBlade
+F270-PixelLoader
