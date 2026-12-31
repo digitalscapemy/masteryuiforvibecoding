@@ -30,12 +30,12 @@ export const M342MonsoonLeaf: React.FC = () => {
           <linearGradient id="lf" gradientUnits="userSpaceOnUse" x1="900" y1="60" x2="1300" y2="1000"><stop offset="0" stopColor="#a5e06a" /><stop offset="0.35" stopColor="#4fae52" /><stop offset="0.75" stopColor="#1f7a46" /><stop offset="1" stopColor="#0c4a33" /></linearGradient>
           <radialGradient id="dr" cx="0.4" cy="0.34" r="0.75"><stop offset="0" stopColor="#dff7e0" stopOpacity="0.55" /><stop offset="0.5" stopColor="#4fae6a" stopOpacity="0.5" /><stop offset="0.86" stopColor="#0c5a3a" stopOpacity="0.82" /><stop offset="1" stopColor="#d9ffd0" stopOpacity="0.95" /></radialGradient>
           <linearGradient id="wt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1f6b52" stopOpacity="0" /><stop offset="0.5" stopColor="#1f6b52" stopOpacity="0.8" /><stop offset="1" stopColor="#0c3b30" /></linearGradient>
-          <clipPath id="lc"><path d={outline} /></clipPath><filter id="bl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9" /></filter>
+          <clipPath id="lc"><path d={outline} /></clipPath>
         </defs>
         <rect width={W} height={H} fill="url(#bg)" />
         {Array.from({length: 26}, (_, i) => <circle key={i} cx={r() * W + wave(t, 1, r()) * 26} cy={r() * 860 + wave(t, 1, r()) * 18} r={30 + r() * 95} fill="url(#bk)" opacity={0.26 + 0.16 * wave(t, 1 + (i % 2), r())} />)}
         {/* daun kabur belakang */}
-        <g filter="url(#bl)" opacity={0.8}>{[[210, 1010, -36, 1.2], [420, 1130, -8, 1], [1800, 1080, 24, 1.35], [120, 90, 128, 0.9]].map(([x, y, a, s], i) => <path key={i} transform={`translate(${x} ${y}) rotate(${a + wave(t, 1, i * 0.24) * 4}) scale(${s})`} d="M0 0C-120 -90 -150 -260 0 -440C150 -260 120 -90 0 0Z" fill={i % 2 ? '#2f8a56' : '#1c6a45'} />)}</g>
+        <g>{[[210, 1010, -36, 1.2], [420, 1130, -8, 1], [1800, 1080, 24, 1.35], [120, 90, 128, 0.9]].map(([x, y, a, s], i) => [0, 1, 2, 3, 4, 5, 6].map((j) => { const c = i % 2 ? '#2f8a56' : '#1c6a45'; return <path key={`${i}-${j}`} transform={`translate(${x} ${y}) rotate(${a + wave(t, 1, i * 0.24) * 4}) scale(${s})`} d="M0 0C-120 -90 -150 -260 0 -440C150 -260 120 -90 0 0Z" fill={c} fillOpacity={j ? 0 : 0.72} stroke={c} strokeWidth={4 + j * 6} strokeOpacity={j ? 0.13 : 0} strokeLinejoin="round" />; }))}</g>
         {/* hujan jauh */}
         {Array.from({length: 90}, (_, i) => { const k = 6 + (i % 4), u = (r() + t * k) % 1, x = r() * (W + 200) - 50, l = 60 + r() * 90; return <path key={i} d={`M${x - u * 70} ${-140 + u * (H + 240)}l-7 ${l}`} stroke="#dffbe8" strokeWidth={1.4 + r() * 2} opacity={0.32} strokeLinecap="round" />; })}
         {/* tangkai */}
