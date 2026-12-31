@@ -21,3 +21,16 @@ K170-CanyonMosque
 K171-SurauSawah
 K172-JettyMosque
 K173-FeltYurt
+K174-KineticFacade
+K175-GlassTowers
+K176-TakbirTruck
+K177-Kompang
+K178-TakbirMic
+K179-SolarRoof
+K180-CourtyardFlock
+K181-SakuraMosque
+K182-FogDomes
+K183-PoppyMosque
+K184-ChinarMosque
+K185-VolcanoMosque
+K186-ShoeboxDiorama
