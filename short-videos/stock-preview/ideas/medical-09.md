@@ -1,0 +1,51 @@
+# medical-09: bangunan dan suasana (D401–D450)
+- D401-HospitalDusk: fasad hospital moden | tingkap menyala bergilir, awan lalu, pintu kaca buka tutup | bulatan depan hospital | depan simetri | vektor rata gradient | biru petang + kuning | langit atas
+- D402-StiltClinic: klinik kampung atas tiang | kincir angin berputar, air sungai mengalir, pelepah bergoyang | tebing sungai tropika | isometrik | isometrik | hijau teal + krim | kiri
+- D403-WardMorning: barisan katil wad kosong | langsir tingkap kembang, jalur cahaya bergerak | wad terbuka | perspektif satu titik | ilustrasi perspektif | mint + putih hangat | siling tengah
+- D404-NurseryMobile: katil bayi akrilik + mobile bintang dan awan | mobile berputar, selimut bernafas | bilik bersalin | sisi rapat | pastel lembut 3D-look | pic + biru susu | kiri
+- D405-JungleMural: dinding pediatrik haiwan hutan memakai stetoskop | daun berlapis bergoyang, singa kelip mata | sudut wad kanak-kanak | depan | papercut | hijau + mustard + coral | tengah atas
+- D406-VetDog: anjing atas meja periksa veterinar | ekor mengibas, telinga gerak, lampu periksa | klinik haiwan | sisi | gouache | teal + coklat karamel | kiri
+- D407-ClinicBus: bas klinik bergerak | roda berputar, bukit parallax | jalan luar bandar | sisi | poster retro | oren bata + krim + hijau | langit
+- D408-WheelchairLine: kerusi roda | roda berputar, garis tunggal jadi jalan dan bunga | latar kertas | sisi | line art satu garisan | krim + navy + coral | kanan
+- D409-CrutchShadow: sepasang tongkat ketiak bersandar | bayang tingkap menyapu dinding | rumah pemulihan | depan | still life cahaya bayang | terakota + kayu | kiri
+- D410-StepTrainer: tangga latihan fisio + bar pemegang | bebola melompat naik turun tangga | gim rehabilitasi | tiga suku | low-poly | biru + kuning | kanan
+- D411-SpiralRamp: ramp aksesibiliti berpilin | troli kecil turun pilin, bayang berputar | atrium | top-down | geometri minimal | putih + koral | kanan
+- D412-CorridorGlide: koridor hospital | kamera maju, lampu siling dan pintu lalu | dalam bangunan | perspektif terowong | canvas unjuran 3D | teal gelap + putih | tengah
+- D413-LiftDoors: lif hospital dengan katil di dalam | pintu buka tutup, penunjuk anak panah | lobi | depan | grafik rata tebal | kuning + kelabu + navy | sisi kiri kanan
+- D414-WaitingAquarium: akuarium di ruang menunggu, kerusi berderet | ikan berenang, buih, rumpai | ruang menunggu | depan | vektor rata gradient | biru laut + koral | atas
+- D415-ReceptionOrchid: loceng kaunter dan orkid | loceng ditekan berbunyi gelombang, orkid mengangguk | kaunter resepsi | makro rendah | 3D-look studio | marmar + tembaga + ungu | kiri
+- D416-RainyWindowWard: tingkap hospital malam dari luar dalam hujan | titis air mengalir pada kaca, bokeh | jalan malam | rapat | bokeh canvas | navy + amber | kanan
+- D417-HealingGarden: taman terapi dengan wakaf dan kolam batu | air mengalir, buluh shishi-odoshi berjungkit | halaman hospital | depan | cat air | hijau lumut + merah jambu | langit kiri
+- D418-ConeCat: kucing tidur memakai kon pelindung | dada bernafas, telinga kedut, ekor gerak | bantal klinik vet | tiga suku | claymation-look | lavender + oren | atas
+- D419-BirdSplint: burung kecil bersayap dibalut atas dahan | kepala toleh, daun jatuh | bilik pemulihan hidupan liar | sisi | ukiran kayu linocut | hitam + merah bata + krim | kanan
+- D420-RiverClinicBoat: klinik terapung rumah bot | bot beroleng, lampu berpantul | sungai besar waktu senja | sisi | batik wax-resist | indigo + soga | atas
+- D421-BirthPool: kolam bersalin air dengan lilin dan bola | riak, wap, cahaya lilin | bilik bersalin tenang | tinggi condong | 3D-look studio | biru hangat + amber | kiri
+- D422-RunningBlade: kaki palsu bilah larian | bilah mampat dan melantun, komponen terpisah bercantum | studio | sisi | exploded view | karbon + oren | kanan
+- D423-HydroPool: kolam hidroterapi | dumbel busa dan mi terapung, kaustik air | pusat rehab | top-down | canvas kaustik | turquoise + kuning | tengah
+- D424-GymBalls: bebola terapi | melantun berselang, bayang sentuh | studio warna | depan | 3D-look sfera | gelatik pastel | atas
+- D425-BandStretch: gelang rintangan | jalur meregang jadi gelombang | latar rata | abstrak depan | kinetik abstrak | ungu + limau | tengah
+- D426-WalkerRiso: walker beroda dengan bakul bunga | berjalan di laluan, bunga goyang | taman rumah jagaan | sisi | risograph halftone | pink + biru | langit
+- D427-FloorPlan: pelan lantai hospital | garis dilukis dan dipadam, laluan bergerak | kertas pelan | top-down | blueprint | biru cetak + putih | tepi kanan
+- D428-DollhouseHospital: keratan rentas hospital | lif naik turun, kipas, skrin, lampu | bangunan dibelah | depan | keratan rentas | krim + warna bilik | langit atas
+- D429-PrivacyCurtain: langsir pemisah katil | kain beralun, cincin menggelongsor pada rel | petak wad | depan rapat | simulasi kain gradient | hijau mint | kanan
+- D430-MealTray: dulang makanan pesakit | sup berwap, jeli bergoyang, sudu | atas meja katil | top-down | knolling | biru muda + oren | kanan
+- D431-BedsideBouquet: bunga dan epal di meja tepi katil | kelopak bergerak, cahaya sapuan | tepi tingkap | depan | lukisan minyak impresionis | kuning + ungu | kiri
+- D432-LinenLaundry: dobi hospital | dram mesin basuh berputar, buih | bilik dobi | depan corak | grafik rata tebal | putih + hijau + oren | bawah
+- D433-PneumaticTubes: tiub pneumatik hospital | kapsul meluncur dalam rangkaian paip | dinding servis | depan | grafik paip isometrik | biru + merah jambu | sudut kanan atas
+- D434-GuideDog: anjing pemandu dengan abah-abah | berjalan setempat, garisan lintasan lalu | bandar | sisi | ukiran kayu linocut | hijau tua + emas | kiri
+- D435-TactilePath: jubin taktil kuning | cahaya rendah menyapu bonjol, daun meluncur | kaki lima | makro condong | tekstur timbul | kuning + kelabu | tepi
+- D436-HorseBandage: kuda dengan balutan kaki | angguk, ekor, jerami, habuk cahaya | kandang hospital veterinar | sisi | lakaran arang | sepia | kiri
+- D437-TeddyCast: beruang teddy berkaki simen | lambai, hati jahitan berdenyut | katil kanak-kanak | depan | bulu felt jahitan | coklat + biru + merah | kanan
+- D438-BabyScale: penimbang bayi antik dengan selimut dan but rajut | jarum dail berayun, pan turun naik | klinik ibu dan anak | depan | ilustrasi vintaj | krim + hijau pudar | kanan
+- D439-GiraffeHeight: carta tinggi zirafah | leher memanjang memendek, penanda gelongsor | bilik pediatrik | depan | kartun kanak-kanak rata | biru langit + kuning | kiri
+- D440-AlpineClinic: klinik gunung bersalji | kereta kabel naik turun, salji turun | puncak alp | lebar | low-poly | putih biru + merah kayu | langit
+- D441-PixelHospital: bandar kecil hospital | tingkap berkelip, awan, air pancut, kereta lalu | jalan pekan | sisi | pixel art | 16 warna terang | langit
+- D442-ChapelGlass: tingkap surau senyap hospital, motif merpati dan hati | cahaya warna bergerak ke lantai | bilik renungan | depan | stained glass | permata | bawah kiri
+- D443-HealingTreeMosaic: pokok tangan daun di lobi klinik | jubin daun terbalik beralun warna | dinding lobi | depan | mozek | hijau + emas + biru | kanan
+- D444-NightClinicNeon: papan palang hijau klinik 24 jam, kucing di kaki lima | tiub berkelip, pantulan lopak | lorong malam | sudut rendah | neon | hijau + ungu | kiri
+- D445-RabbitCarrier: arnab dalam bakul pembawa haiwan | hidung gerak, telinga, pintu berayun | ruang menunggu vet | depan | vektor garis tebal comic | merah jambu + navy | kanan
+- D446-StairLift: kerusi lif tangga di rumah | naik turun rel tangga, jam bandul | rumah dua tingkat | sisi | isometrik | hangat bata + hijau | kiri atas
+- D447-ScooterPark: skuter mobiliti di bawah pokok | daun gugur, skuter bergerak setempat | laluan taman luruh | sisi | papercut | oren + merah + teal | kiri
+- D448-WoodBlockHospital: blok kayu membina hospital | blok melompat menyusun dan berpisah | meja bilik mainan | tiga suku | mainan kayu 3D-look | kayu + warna asas | kanan
+- D449-PedalExerciser: pengayuh mini rehab | engkol berputar, gear dalam, gelang tenaga | lantai rumah | sisi | garis teknikal dua warna | biru + putih + oren | kanan
+- D450-WindowLightRoom: bilik pesakit kosong dengan kerusi dan tingkap besar | jalur matahari melintasi lantai, awan | bilik tunggal | sudut bilik | minimal cahaya | krim + biru | dinding kiri
