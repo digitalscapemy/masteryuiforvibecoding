@@ -23,3 +23,8 @@ F072-CamelChew
 F073-YakBlizzard
 F074-BarnOwlBox
 F075-SwiftletHouse
+F076-KidBounce
+F077-CalfBottle
+F078-LambSleep
+F079-TackRoom
+F080-GravityFeeder
