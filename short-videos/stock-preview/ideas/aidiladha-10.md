@@ -3,7 +3,7 @@
 Format: `- id: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
 
 - K451-TerengganuStiltHouse: rumah kayu bertiang dengan ayam jantan di tangga | asap dapur naik, pelepah berayun, ayam berkokok | Terengganu, Malaysia | sisi | SVG 2D berlapis | hijau embun, kayu | langit kiri
-- K452-BruneiWaterVillage: kampung air dengan jambatan kayu | bot laju melintas, pantulan pecah | Brunei | condong udara | isometrik | teal, merah bumbung | kanan atas
+- K452-FiveFootWay: kaki lima rumah kedai berjubin | kamera berjalan tanpa henti di bawah gerbang, cahaya berselang | Pulau Pinang, Malaysia | perspektif satu titik | canvas 3D | hijau pudina, merah jubin | dinding kiri
 - K453-JukungBeach: perahu jukung bercadik di pantai | ombak menjilat, perahu terangguk | Jawa Timur | depan rendah | risograph dua warna | biru, oren neon | atas
 - K454-DhakaLaunchGhat: feri sungai bertingkat rapat di jeti | feri keluar masuk, asap, teratai kiambang hanyut | Dhaka, Bangladesh | top-down | gouache rata | hijau sungai, putih, merah | tengah sungai
 - K455-HunzaTerraces: teres aprikot dan gunung salji | awan melintas puncak, daun gugur | Hunza, Pakistan | luas | low-poly | oren, ungu, putih | langit
@@ -14,7 +14,7 @@ Format: `- id: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
 - K460-BosniaHaystacks: rumah bumbung curam dan busut jerami | kabus lembah hanyut, asap cerobong | gunung Bosnia | luas | lukisan minyak rata | hijau, coklat, kelabu | kiri atas
 - K461-AlgiersPort: rumah putih bertingkat atas pelabuhan | kren berpusing, kapal masuk | Algiers | luas sisi | vektor rata geometri | putih, biru laut, kuning | langit
 - K462-NileFelucca: felucca layar putih antara pulau granit | layar mengembang, perahu meluncur melintas | Aswan, Mesir | sisi | poster perjalanan retro | jingga, biru Nil | langit
-- K463-NubianVillage: rumah Nubia berwarna dengan corak dinding | pintu terbuka bergilir, bendera kertas beralun | tebing Nil | depan | seni naif | biru, pink, kuning | atas
+- K463-SiwaShali: kubu lumpur garam Siwa dan kebun kurma | air tasik beriak, pelepah berayun | oasis Siwa, Mesir | luas | seni naif | pic, hijau, biru | langit
 - K464-DjenneMorning: masjid tanah liat dengan kayu toron | bayang toron berpusing ikut matahari | Djenne, Mali | depan | relief bayang | oker, coklat | langit
 - K465-SaintLouisPirogues: perahu pirogue bercorak berderet | perahu bergoyang ikut ombak dalam giliran | Senegal | condong depan | corak geometri Afrika | merah, kuning, hijau, biru | atas
 - K466-LamuWaterfront: rumah batu karang, dhow kecil dan keldai diikat | dhow terangguk, ekor keldai bergerak | Lamu, Kenya | sisi | etsa tinta + wash | sepia, turquoise | kanan atas
@@ -30,7 +30,7 @@ Format: `- id: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
 - K476-BasraShanasheel: rumah shanasheel sepanjang terusan | perahu mashoof hanyut, pantulan beralun | Basra, Iraq | sisi | tekat kayu (woodcut warna) | coklat, zaitun, jingga | langit
 - K477-DagestanRidge: kampung batu di rabung | lautan awan bergulung bawah kampung | Dagestan | luas | gurisan dakwat | kelabu, putih, oren lampu | langit
 - K478-BukharaPond: kolam berteres dan pokok mulberi | pantulan beriak, daun gugur ke air | Bukhara, Uzbekistan | depan | mozek smalti | turquoise, bata | atas
-- K479-KazakhYurts: khemah yurt dan kawah atas api | asap, bendera wul, awan felt bergerak | padang rumput Kazakhstan | luas | felt wool | putih, merah, hijau | langit
+- K479-KazakhYurts: khemah yurt dan kawah atas api | asap naik, reben wul berkibar, awan bergerak | padang rumput Kazakhstan | luas | lukisan gouache tebal | putih, merah, hijau | langit
 - K480-XianSteamStreet: jalan makanan dengan pengukus buluh | wap naik dari timbunan pengukus, tanglung berkelip | kawasan Muslim Xi'an | sisi | pixel art | merah, coklat, kuning | atas
 - K481-HdbLaundry: blok flat pastel dengan galah jemuran | kain beralun bergilir, lif bergerak | Singapura | depan | grid fasad minimal | pastel, putih | bawah
 - K482-BangkokKhlong: terusan dengan rumah kayu dan masjid kecil | bot ekor panjang melintas, biawak air riak | Bangkok | sudut air rendah | komik garis tebal | hijau, merah jambu, kuning | langit
@@ -39,7 +39,7 @@ Format: `- id: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
 - K485-PaotereTimber: haluan pinisi dan guni beras di jeti | kapal naik turun, takal mengangkat guni | Makassar, Indonesia | bawah ke atas | cukil kayu | hitam, putih, merah | kiri
 - K486-LokBaintanBoats: pasar terapung bot buah | bot hanyut perlahan dan berpusing | sungai Martapura | top-down | top-down vektor | air coklat, warna buah | lorong air
 - K487-SasakLumbung: jelapang lumbung bumbung topi | padi beralun, kabus Rinjani bergerak | Lombok | depan | anyaman jerami tekstur | jerami, hijau | kiri
-- K488-KenduriKitchen: dapur khemah luar dengan kawah besar | senduk mengacau sendiri, api dan wap | halaman kampung Malaysia | isometrik | isometrik 3D canvas | merah, biru, logam | kiri
+- K488-LemangRow: barisan buluh lemang di atas bara | api menari, buluh diputar bergilir, asap | halaman kampung Malaysia | tiga suku rendah | ilustrasi cahaya api | jingga, hijau | atas
 - K489-LondonTerrace: rumah teres bata dan bas dua tingkat merah | bas melintas, bunting berkibar | timur London | elevasi sisi | line and wash | bata, merah, kelabu | langit
 - K490-BerlinViaduct: kereta kuning atas viaduk besi | kereta melintas, bayang di jalan | Kreuzberg, Berlin | sisi bawah | poster Bauhaus | kuning, hitam, merah | bawah
 - K491-BrooklynStoops: rumah brownstone dan menara air bumbung | matahari naik di celah, daun gugur, stim jalan | Brooklyn | depan | gradien sinematik siluet | coklat, emas | langit
@@ -47,10 +47,10 @@ Format: `- id: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
 - K493-CaribbeanFretwork: rumah kayu warna dengan kerawang | bidai terbuka tutup, hujan panas lalu | Trinidad | depan | gula-gula pastel gradient | koral, mint, limau | atas
 - K494-RuralStation: stesen kereta api kampung | kereta masuk, berhenti, keluar; isyarat naik | Semenanjung Malaysia | sisi | diorama kotak | hijau tua, krim | atas
 - K495-BusTerminal: terminal bas ekspres | bas masuk dan keluar petak ikut giliran | bandar Indonesia | top-down isometrik | diagram jadual berwarna rata | biru, jingga, asfalt | kanan
-- K496-CairoPigeonLoft: reban merpati kayu atas bumbung | kawanan merpati berpusing | Kaherah | atas bumbung | siluet grafit | debu emas, coklat | langit
+- K496-SuezShips: kapal kontena gergasi melintas di belakang rumah pekan | kapal meluncur, burung, daun palma | terusan, Mesir | sisi | siluet berlapis berdebu | emas, coklat | langit
 - K497-NashtifanWindmills: kincir angin menegak tanah liat | bilah kayu berpusing | Nashtifan, Iran | dekat condong | canvas 3D unjuran | tanah, biru langit | kanan
 - K498-KualaLumpurDawn: pencakar langit generik dan tren atas landasan | lampu bertukar dari malam ke pagi, tren melintas | Kuala Lumpur | luas | lapisan kaca kabur gradient | nila, pic | langit
 - K499-MusgumHuts: pondok tanah liat tinggi berukir | cahaya berputar, bayang ukiran bergerak | Cameroon | depan | permukaan putaran canvas | terracotta, ungu senja | kanan
 - K500-LittlePlanetVillage: planet kecil dengan rumah pelbagai negara | planet berputar, awan mengorbit | angkasa pastel | depan | planet mini | pastel, hijau | kiri
 
-Teknik: isometrik 3, canvas 3D 3, vektor rata 3, papercut 1, risograph 1, gouache 1, low-poly 1, claymation 1, cat air 2, poster retro 1, naif 1, etsa/woodcut 3, monoline 1, mozek 1, felt 1, pixel 1, komik 1, voxel 1, keratan rentas 1, kolaj 1, siluet 3, miniatur 1, diorama 1, Bauhaus 1. Tiada blueprint, neon atau benda bergantung utama.
+Teknik: isometrik 3, canvas 3D 3, vektor rata 3, papercut 1, risograph 1, gouache 2, low-poly 1, claymation 1, cat air 2, poster retro 1, naif 1, etsa/woodcut 3, monoline 1, mozek 1, pixel 1, komik 1, voxel 1, keratan rentas 1, kolaj 1, siluet 3, miniatur 1, diorama 1, Bauhaus 1. Tiada blueprint, neon atau benda bergantung utama.
