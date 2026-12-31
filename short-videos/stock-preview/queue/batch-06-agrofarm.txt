@@ -18,7 +18,6 @@ F267-CartWheel
 F268-CupolaVane
 F269-SawmillBlade
 F270-PixelLoader
-F271-SeedDrill
 F272-BoomFold
 F273-BalerCore
 F274-MachineShed
@@ -41,10 +40,11 @@ F290-PowerTiller
 F291-CabGauges
 F292-MowingStripes
 F293-ScytheSwing
-F294-AugerScrew
 F295-BarnFan
 F296-ChainMaze
 F297-BarnQuilt
-F298-RiceTransplanter
 F299-HandPlane
 F300-HologramTractor
+F271-BenchVise
+F294-ExcavatorDitch
+F298-FarmGate

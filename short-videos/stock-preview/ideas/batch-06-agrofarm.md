@@ -20,7 +20,7 @@ Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F268-CupolaVane: penunjuk angin ayam atas kubah bumbung | berpusing ikut angin, awan | bumbung | dari bawah | cat minyak langit | ungu + merah jambu | kiri
 - F269-SawmillBlade: gergaji bulat + balak | bilah pusing, balak bergerak, habuk | kilang papan | 3/4 | low-poly | hijau hutan + kuning | atas
 - F270-PixelLoader: jengkaut memunggah kompos | bucket angkat tuang | ladang | sisi | pixel art | 16 warna | atas
-- F271-SeedDrill: mesin tabur 8 baris | biji keluar, barisan tanah bergerak | ladang | tepat dari atas | peta grafik | zaitun + merah | kiri
+- F271-BenchVise: ragum bangku + kikir | rahang mengapit, kikir mengasah mata pemotong, serbuk besi | bengkel | sisi | risograph halftone | teal + merah jambu | kiri (ganti SeedDrill)
 - F272-BoomFold: penyembur berlengan | lengan melipat dan membuka seperti sayap | kosong | depan | line art | putih + hijau | atas
 - F273-BalerCore: pembalut jerami bulat | jerami bergulung membesar | dalam mesin | keratan rentas | kolaj kertas tekstur | kuning + hijau | kanan
 - F274-MachineShed: garaj 5 petak | pintu gulung naik bergilir | halaman | isometrik | diorama malam berlampu | biru + ambar | bawah
@@ -43,10 +43,10 @@ Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F291-CabGauges: papan pemuka traktor | jarum menyapu, lampu | kabin | dekat | UI neon | hitam + jingga | tengah
 - F292-MowingStripes: pemotong rumput | mengelilingi padang, jalur rumput | padang | atas | corak minimal | dua hijau | tengah
 - F293-ScytheSwing: sabit panjang | berayun seperti bandul, rumput rebah | padang | depan | art deco | emas + hijau tua | atas
-- F294-AugerScrew: skru penghantar bijirin | lingkaran berputar, bijirin naik | tiub kaca | serong | 3D gradient | perak + jagung | sudut
+- F294-ExcavatorDitch: jengkaut mengorek parit | lengan korek, angkat, tuang ke longgokan | tepi ladang | keratan sisi | flat lapisan tanah | kuning + pudina + coklat | atas (ganti AugerScrew)
 - F295-BarnFan: kipas gergasi | bilah memotong cahaya | dinding bangsal | depan | sinematik god-ray | teal + putih | kiri
 - F296-ChainMaze: rantai + gegancu | rantai mengalir | abstrak | depan | minimal Bauhaus | merah + krim | kanan
 - F297-BarnQuilt: quilt pada fasad bangsal | petak membalik | fasad | depan | perca fabrik | merah + biru + krim | kiri
-- F298-RiceTransplanter: jentera tanam padi | jari menanam anak benih | sawah cermin | belakang isometrik | gradient lembut | pirus + hijau | atas
+- F298-FarmGate: pagar besi lima palang | berayun buka dan tutup | lorong ladang berkabus | perspektif lorong | sapuan dakwat berlapis | hijau kelabu + jingga pucat | atas (ganti RiceTransplanter)
 - F299-HandPlane: ketam kayu | ketam meluncur, tatal bergulung | bangku tukang | sisi dekat | realistik hangat | walnut + madu | atas
 - F300-HologramTractor: traktor titik cahaya | berputar 3D | ruang digital | orbit | point cloud | hitam + hijau | keliling
