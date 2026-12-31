@@ -1,0 +1,52 @@
+# Batch 06 Agrofarm: jentera, alat tangan, bengkel, kenderaan, bangunan ladang (F251–F300)
+Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- F251-TractorExploded: traktor terurai | bahagian terpisah dan bercantum | ruang studio | sisi | exploded view | biru gelap + merah | atas
+- F252-IronGears: gear besi pengirik lama | gear bertaut berpusing | dalam mesin | makro | metalik gelap | gangsa + arang | kiri
+- F253-PowerHammer: tukul tempa mekanikal + mata bajak membara | tukul hentak, percikan | bengkel besi | sisi | chiaroscuro | hitam + oren | kanan
+- F254-GrindstoneSickle: batu canai mengasah sabit | roda pusing, bunga api | beranda bengkel | sisi | ukiran kayu | krim + hitam + merah | kiri
+- F255-ToolWall: alat kebun pada papan | alat berayun bergilir | dinding stor | depan | papercut | pastel hijau | tengah
+- F256-HoeFurrow: cangkul menggaris batas | cangkul tarik tanah jadi alur | bedengan | top-down | flat grafik | coklat + turquoise | kanan
+- F257-WheelbarrowTip: kereta sorong | mengungkit menuang tanah | halaman | 3/4 | claymation | merah + hijau pudina | kiri
+- F258-BarnRaising: bangsal kayu dibina | rangka dan papan terpasang ikut urutan | tapak rumput | isometrik | mainan isometrik | merah bangsal + pasir | keliling
+- F259-SiloBucket: silo + lif timba | timba naik, bijirin turun | loji bijirin | keratan rentas | blueprint | biru + putih | kanan
+- F260-NightHeadlights: traktor lampu hadapan malam | sinar menyapu kabus | jalan ladang | depan | siluet kabus | indigo + kuning | atas
+- F261-TyreMud: tayar traktor | bergolek, lumpur melekat | lumpur | makro rendah | tekstur realistik | coklat + hitam | kanan
+- F262-SteamEngine: enjin wap antik | roda tenaga + omboh + asap | dataran pameran | sisi | ukiran sepia | sepia | kanan atas
+- F263-DieselCutaway: enjin diesel 4 silinder | omboh naik turun, aci engkol | ruang gelap | keratan rentas | x-ray neon | hitam + sian + magenta | kiri
+- F264-LoftPulley: takal loteng jerami | bale naik turun | dalam loteng | perspektif satu titik | lukisan cahaya | ambar | kiri
+- F265-BarnDoors: pintu bangsal gelongsor | pintu buka tutup, cahaya masuk | dalam bangsal | dari dalam | siluet | hitam + emas | tengah
+- F266-FarmPickup: trak pikap muat bakul | memandu, latar bergerak | jalan desa | sisi | poster retro | teal + oren | atas
+- F267-CartWheel: roda pedati kayu | roda berpusing di atas gandar | dinding tanah liat | dekat | gouache kayu | terracotta | kiri
+- F268-CupolaVane: penunjuk angin ayam atas kubah bumbung | berpusing ikut angin, awan | bumbung | dari bawah | cat minyak langit | ungu + merah jambu | kiri
+- F269-SawmillBlade: gergaji bulat + balak | bilah pusing, balak bergerak, habuk | kilang papan | 3/4 | low-poly | hijau hutan + kuning | atas
+- F270-PixelLoader: jengkaut memunggah kompos | bucket angkat tuang | ladang | sisi | pixel art | 16 warna | atas
+- F271-SeedDrill: mesin tabur 8 baris | biji keluar, barisan tanah bergerak | ladang | tepat dari atas | peta grafik | zaitun + merah | kiri
+- F272-BoomFold: penyembur berlengan | lengan melipat dan membuka seperti sayap | kosong | depan | line art | putih + hijau | atas
+- F273-BalerCore: pembalut jerami bulat | jerami bergulung membesar | dalam mesin | keratan rentas | kolaj kertas tekstur | kuning + hijau | kanan
+- F274-MachineShed: garaj 5 petak | pintu gulung naik bergilir | halaman | isometrik | diorama malam berlampu | biru + ambar | bawah
+- F275-PruningShears: secateurs | buka tutup, spring, daun gugur | latar warna | makro | grafik Swiss | merah + pic | kanan
+- F276-WateringCan: tin penyiram | menyenget menuang ke anak benih | bangku kebun | sisi | cat air | hijau lembut | kanan atas
+- F277-OilCan: tin minyak antik | titis minyak ke gear | bangku bengkel | still life | noir | hitam + kuning | kiri
+- F278-ToolboxOpen: kotak alat bertingkat | dulang terbuka tertutup | meja | depan | clay toy | merah + kuning | atas
+- F279-WeldSeam: muncung kimpal atas rel | arka bergerak ulang-alik, percik | rangka bajak | dekat | glow biru | biru elektrik | atas
+- F280-SpannerMandala: sepana tersusun radial | cincin berlawanan pusingan | abstrak | atas | mandala | krom + merah | tengah
+- F281-BoltsFall: nat dan bolt | jatuh berpusing 3D | ruang kosong | depan | render 3D canvas | keluli + oren | keliling
+- F282-ToolPattern: ikon alat ladang | corak bergerak pepenjuru, ikon berayun | tiada | flat | corak vektor | mustard + navy | seluruh
+- F283-StiltGranary: rangkiang padi bertiang | lampu dan angin, tangga | kampung | depan 3/4 | bordir/tenunan | merah + emas + hitam | kiri
+- F284-GlasshouseVents: rumah kaca Victoria | tingkap bumbung buka tutup | taman | depan | stained glass | permata | sisi
+- F285-RootCellar: stor bawah tanah bukit | lampu berayun, akar | bukit | keratan | buku cerita gouache | oker + hijau | langit
+- F286-Snowblower: peniup salji traktor | semburan salji melengkung | ladang musim sejuk | sisi | kertas putih bertingkat | putih + biru + merah | atas
+- F287-Telehandler: jentolak teleskop menyusun bale | lengan panjang naik turun | halaman | sisi | low-poly | kuning + ungu senja | kiri
+- F288-CropDuster: kapal terbang dwisayap | terbang rendah, petak ladang bergerak | udara | atas serong | kolaj perca | patchwork | kanan
+- F289-PotatoDigger: penggali ubi kentang | rantai pengangkut bergetar, tanah jatuh | ladang | keratan sisi | kartun grafik | coklat + ungu | atas
+- F290-PowerTiller: bilah pembajak dua roda | bilah pusing, percikan lumpur | bendang | dekat | blok kayu Jepun | nila + krim | kanan
+- F291-CabGauges: papan pemuka traktor | jarum menyapu, lampu | kabin | dekat | UI neon | hitam + jingga | tengah
+- F292-MowingStripes: pemotong rumput | mengelilingi padang, jalur rumput | padang | atas | corak minimal | dua hijau | tengah
+- F293-ScytheSwing: sabit panjang | berayun seperti bandul, rumput rebah | padang | depan | art deco | emas + hijau tua | atas
+- F294-AugerScrew: skru penghantar bijirin | lingkaran berputar, bijirin naik | tiub kaca | serong | 3D gradient | perak + jagung | sudut
+- F295-BarnFan: kipas gergasi | bilah memotong cahaya | dinding bangsal | depan | sinematik god-ray | teal + putih | kiri
+- F296-ChainMaze: rantai + gegancu | rantai mengalir | abstrak | depan | minimal Bauhaus | merah + krim | kanan
+- F297-BarnQuilt: quilt pada fasad bangsal | petak membalik | fasad | depan | perca fabrik | merah + biru + krim | kiri
+- F298-RiceTransplanter: jentera tanam padi | jari menanam anak benih | sawah cermin | belakang isometrik | gradient lembut | pirus + hijau | atas
+- F299-HandPlane: ketam kayu | ketam meluncur, tatal bergulung | bangku tukang | sisi dekat | realistik hangat | walnut + madu | atas
+- F300-HologramTractor: traktor titik cahaya | berputar 3D | ruang digital | orbit | point cloud | hitam + hijau | keliling
