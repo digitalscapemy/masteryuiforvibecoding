@@ -1,0 +1,52 @@
+# medical-04: otak, saraf, mata, telinga, deria, tidur, kesihatan mental (D151–D200)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- D151-BrainLobes: otak lima lobus | lobus menyala dan terangkat bergilir | latar bersih | sisi | ilustrasi rata | pastel pelbagai | kiri
+- D152-NeuronSpark: satu neuron besar | isyarat berlari dari soma ke hujung akson | cecair gelap | makro | makro bercahaya | biru, jingga | kanan bawah
+- D153-SynapseCleft: celah sinaps | vesikel bercantum, neurotransmiter menyeberang | hujung saraf | keratan | clay lembut | ungu, kuning | kiri
+- D154-IrisMacro: iris manusia | anak mata membesar dan mengecil, serat bergerak | bola mata | makro depan | canvas gentian | hazel, teal | sudut
+- D155-LightToRetina: keratan bola mata dan sinar | kanta menukar bentuk, sinar fokus | latar optik | sisi | rajah optik | kuning, navy, pic | kanan
+- D156-CochleaWave: koklea siput | gelombang merambat dalam lingkaran | gelap ungu | dekat | lingkaran 3D kiraan sendiri | ungu, emas | kiri
+- D157-EarBones: gegendang dan tiga tulang telinga | bergetar berantai seperti tuil | telinga tengah | keratan | ukiran kayu | hitam, krim, merah | kanan
+- D158-BrainMaze: labirin bentuk otak | cahaya menelusuri laluan | alas putih | atas | labirin timbul | putih, jingga | kiri
+- D159-YarnUntangle: benang kusut jadi gulungan | benang ditarik keluar dari kusut ke gulungan | kertas | sisi | lukisan krayon | arang, merah, kertas | atas
+- D160-JarStorm: ribut dalam balang | awan berpusar, kilat, hujan | ambang tingkap | depan | still life atmosfera | kelabu biru, ambar | kanan
+- D161-CloudBed: katil atas awan | terapung, selimut bernafas, bintang | langit malam | jauh | buku cerita gouache | nila, krim | kiri
+- D162-SleepStages: gelombang otak dari laju ke perlahan | lapisan gelombang bergerak seperti laut | abstrak | depan | lapisan grafik | malam ke biru muda | atas
+- D163-CircadianDial: dail siang malam badan | matahari dan bulan mengelilingi rumah kecil | dail | depan | radial datar | jingga, nila | sudut
+- D164-TopiaryMind: pokok hias bentuk otak disiram | tin penyiram mencurah, daun tumbuh | taman | isometrik | isometrik mainan | hijau, terakota | atas
+- D165-FallingMemories: pokok bermahkota otak luruh | daun gugur dan tumbuh semula | padang | jauh | cat air | jingga ke kelabu | kiri
+- D166-JigsawBrain: otak puzzle | kepingan terangkat dan masuk bergilir | meja | atas | puzzle timbul | biru, kuning | keliling
+- D167-MyelinPlan: akson sebagai kabel bersalut | impuls melompat antara nodus | pelan | potongan memanjang | blueprint | biru, putih, kuning | atas
+- D168-SpineSignal: ruas tulang belakang dan saraf tunjang | isyarat naik turun, cawangan menyala | filem X-ray | belakang | X-ray | hitam, biru ais, jingga | kiri
+- D169-GlassesFocus: cermin mata atas pemandangan kabur | cermin mata bergerak, dalam kanta tajam | tasik gunung | pandangan pengguna | optik parallax bokeh | biru, jingga | atas
+- D170-SymbolChart: carta penglihatan simbol | simbol menyala baris demi baris, penunjuk bergerak | bilik mata | depan | poster retro | krim, hijau, hitam | kanan
+- D171-LensOnDew: kanta sentuh atas permukaan air | riak, titisan jatuh, kilau | makro air | rendah | makro air 3D | aqua, putih | atas
+- D172-ColourDots: plat titik warna dengan simbol hati | titik berubah warna mendedahkan bentuk | plat bulat | depan | pointilisme | jingga, hijau | tepi
+- D173-ConeForest: sel rod dan kon retina seperti hutan | foton jatuh, sel menyala dan melentur | lapisan retina | rendah | botani bawah laut | merah hijau biru | atas
+- D174-HearingAid: alat bantu dengar | gelang bunyi masuk, lampu berdenyut | alas batu | 3/4 | render produk | pic, perak | kiri
+- D175-TuningFork: garpu tala bergetar | dua dahan bergetar, gelombang merebak | meja hitam | depan | logam minimal | perak, hitam, emas | kanan
+- D176-ShellListening: cangkerang laut sebagai telinga | gelombang laut keluar masuk cangkerang | pantai | dekat | cyanotype | biru prussia, putih | kiri
+- D177-TasteBuds: papila lidah dan kristal rasa | kristal jatuh, papila menyambut | permukaan lidah | rendah makro | gula-gula 3D | merah jambu, lima warna | atas
+- D178-ScentLocks: molekul bau masuk reseptor | bentuk padan masuk soket dan menyala | dinding membran | isometrik | isometrik geometri | ungu, hijau, kuning | atas
+- D179-FeatherTouch: bulu pelepah menyapu kulit | bulu menyapu, reseptor saraf menyala | kulit berlapis | keratan | infografik lembut | pic, biru | atas
+- D180-MigraineAura: aura migrain zigzag | lengkung zigzag berkelip mengembang | medan penglihatan | depan | op art | hitam putih, warna | tengah
+- D181-CalmNetwork: rangkaian nod saraf ribut jadi tenang | isyarat kucar-kacir jadi segerak | ruang | depan | graf rangkaian | kelabu, koral, teal | kiri
+- D182-FibreTracts: gentian putih otak berwarna | aliran cahaya sepanjang gentian | hitam | sisi | gentian canvas | pelangi | kanan
+- D183-DopaminePinball: mesin pinball otak | bola melantun, penampan menyala | mesin | atas | arked retro | ungu, kuning | bawah
+- D184-SerotoninModel: model molekul serotonin bola dan batang | berputar penuh | meja makmal lembut | dekat | bola batang 3D | pastel | kiri
+- D185-BurnoutMatches: barisan mancis, satu menyala | api marak dan reda, asap di hujung | latar pastel | depan | minimal fotografik | pic, hitam | atas
+- D186-ZenRake: batu seimbang dan pasir digaris | garis pasir mengalir keliling batu | taman zen | atas condong | sumi-e tekstur | pasir, kelabu | kanan
+- D187-CurtainDawn: langsir bilik gelap membuka | langsir berayun, cahaya merebak di lantai | bilik kosong | depan | cahaya dalaman | biru gelap, emas | kiri
+- D188-HopeLighthouse: rumah api dalam kabus fikiran | alur cahaya berputar, ombak | pantai berbatu | jauh | cukilan linoleum | navy, kuning | kiri
+- D189-BreathPetals: kelopak panduan nafas | kembang dan kuncup perlahan | gradien | depan | gradien minimal | lilac, pic | keliling
+- D190-KintsugiMind: otak seramik bercantum emas | emas mengalir dalam retak | kain gelap | 3/4 | seramik kintsugi | putih, emas, hitam | kiri
+- D191-ButterflyRelease: rama-rama keluar dari dada sangkar terbuka | terbang berpusar keluar masuk cahaya | taman | sisi | plat naturalis | sage, jingga | kanan
+- D192-BrainGears: otak daripada gear loyang | gear saling berputar | plat gelap | sisi | etsa tembaga | tembaga, hitam | kanan
+- D193-DendriteWinter: hutan pokok neuron di salji | cahaya memanjat dahan, salji turun | hutan | jauh | lukisan dakwat | putih, dakwat, merah | atas
+- D194-NeonEye: papan neon mata | tiub berkelip, kelopak buka tutup | lorong basah | depan | neon | sian, magenta | bawah
+- D195-LavenderSleep: penutup mata tidur dan lavender | lavender bergoyang, kabus diffuser | cadar linen | atas | flat lay pastel | lavender, krim | kanan
+- D196-ThoughtBubbles: buih sabun berisi cuaca perasaan | buih naik dan berpusar | langit lembut | depan | buih iridesen | pastel pelangi | tepi
+- D197-PurkinjeInk: sel Purkinje seperti kipas laut | dakwat merebak ke dahan, denyut | kertas saintis | depan | lukisan pena saintifik | dakwat, krem, biru | kanan
+- D198-BalanceCanals: tiga salur separuh bulat telinga dalam | cecair berputar, kristal bergerak | ruang gelap | 3/4 berputar | cincin 3D | teal, tembaga | kiri
+- D199-MindKaleidoscope: kaleidoskop perasaan | corak berubah simetri | tiub cermin | depan | kaleidoskop | pelangi matang | tiada pusat, tepi gelap
+- D200-BrainNebula: otak daripada bintang | bintang mengorbit bentuk otak | angkasa | sisi | zarah bintang | nila, merah jambu | kiri bawah

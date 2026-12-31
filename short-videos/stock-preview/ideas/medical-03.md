@@ -1,0 +1,52 @@
+# medical-03: jantung, darah dan salur (D101–D150)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- D101-HeartChambers: jantung belah empat ruang | injap buka tutup, sel mengalir ikut arah | latar krim bersih | keratan depan | ilustrasi rata keratan rentas | merah, biru, krim | kiri
+- D102-VesselTunnel: terowong salur darah | sel merah berguling menghala kamera | dalam arteri | satu titik lenyap | canvas 3D | merah tua, jingga | tengah terang
+- D103-EcgRidges: rabung denyut ECG | denyut merambat dari garis ke garis | ruang gelap | condong depan | garis rabung (ridgeline) | nila, koral | atas
+- D104-PaperHeart: jantung anatomi kertas berlapis | lapisan berdegup berperingkat | meja kertas | atas | papercut | koral, pic, teal | kiri
+- D105-BloodBagFill: beg darah pada penimbang goyang | beg mengisi dan surut, dulang mengocak | pusat derma | depan | still life studio | merah, putih, hijau pudar | kanan
+- D106-AneroidGauge: tolok tekanan darah aneroid | jarum naik, turun berdenyut, pam dimampat | meja klinik | dekat 3/4 | logam realistik | navy, krom | kiri
+- D107-StentBloom: stent jejaring dalam salur | mengembang dan mengecut membuka salur | dalam arteri belah | sisi panjang | wireframe 3D | perak, merah jambu | atas
+- D108-CapillaryBed: jambatan kapilari arteri ke vena | sel bertukar warna semasa merentas | tisu | sisi | garis bercabang (line art) | merah ke biru, putih | atas bawah
+- D109-VoxelHeart: jantung kiub | kiub naik turun ikut denyut | alas isometrik | isometrik | voxel | merah, pastel ungu | kiri
+- D110-FacetHeart: jantung segi permata | cahaya beralih antara muka segi, degup | ruang gradien | depan | low-poly | magenta, jingga | kanan
+- D111-OximeterClip: oksimeter klip | skrin bar dan gelombang, cahaya merah berdenyut | meja licin | 3/4 | render produk | putih, sian | kanan
+- D112-StethoscopeLoop: stetoskop melingkar bentuk hati | denyut cahaya melalui tiub | meja kayu pudar | atas | flat lay | teal, kayu | tengah hati
+- D113-PlateletPatch: platelet menampal celah dinding salur | platelet datang, melekat, jejaring fibrin terbentuk | dinding salur | makro sisi | claymation | merah, kuning | atas
+- D114-RollingLeukocyte: sel putih bergolek atas dinding salur | berguling, tali selektin melekat dan lepas | endotelium | makro rendah | mikroskop elektron berwarna | ungu, kelabu | atas
+- D115-ValveBloom: injap aorta tiga daun | membuka dan menutup | bulatan | atas tepat | mandala radial | delima, emas | keliling
+- D116-KnitHeart: hati kait | jahitan beralun degup, benang ditarik | kain wool | dekat | kait | merah, oat | kiri kanan
+- D117-EcgEmbroidery: gelung sulaman garis ECG | jarum menjahit denyut sepanjang kain | meja linen | atas | sulaman | linen, merah, hijau zaitun | bawah
+- D118-PixelLives: bar nyawa hati piksel | hati terisi satu demi satu, melantun | dunia permainan | sisi | pixel art | biru malam, merah | atas
+- D119-HemeCarousel: hemoglobin empat subunit | oksigen hinggap dan lepas, molekul berpusing | plasma | dekat | molekul sfera | merah, sian | kiri
+- D120-TubeRoller: tiub sampel atas penggelek | tiub berguling dan condong, darah mengalir | makmal | 3/4 rendah | flat separa isometrik | putih, ungu, merah | atas
+- D121-PacemakerPlan: perentak jantung dan wayar | isyarat bergerak ke hujung elektrod | kertas pelan | ortografik | blueprint | biru, putih | kanan
+- D122-PlaqueRings: arteri bersih lawan sempit | plak menebal dan menipis | tiga keratan bulat | hadapan | cat air | merah jambu, kuning mustard | atas
+- D123-GlassHeartWindow: tingkap kaca hati dan urat | cahaya menyapu panel | dinding batu gelap | depan | stained glass | delima, kobalt, ambar | tepi
+- D124-NeonPulse: papan neon garis denyut dan hati | lampu mengejar sepanjang tiub | dinding bata malam | depan | neon | merah jambu, sian | kanan
+- D125-HeartFlora: jantung anatomi berbunga dari salur | bunga mekar dan kuncup | kertas lama | depan | ukiran botani lama | sepia, merah pudar | kiri kanan
+- D126-DropCrownRipple: titik merah jatuh ke kolam | jatuh, percik, riak | ruang putih | rendah | minimal 3D | putih, merah | kiri atas
+- D127-TesseraHeart: lantai mozek hati memancar | gelombang warna dari pusat | lantai | atas | mozek | terakota, turquoise | sudut
+- D128-ArteryInterchange: lebuh raya salur dengan kenderaan sel | kenderaan sel bergerak dua hala | bandar organ | isometrik | diorama isometrik | merah, biru, krim | atas
+- D129-HeartPantry: makanan sihat disusun bentuk hati | setiap bahan berputar bergilir | meja | atas | knolling | hijau, merah, krim | tepi
+- D130-SaltPressure: garam menaikkan turus tekanan | garam jatuh, salur mengetat, turus naik | latar poster | depan | infografik geometri | kuning, merah, navy | kanan
+- D131-MercuryBox: manometer raksa antik | raksa naik turun berdenyut | meja pejabat lama | depan | still life vintaj | mahogani, perak | kiri
+- D132-TransplantCooler: kotak sejuk jantung derma | kabus, cahaya berdegup, penutup terapung | hangar gelap | 3/4 | sinematik gradien | biru sejuk, merah | kiri
+- D133-ClockworkHeart: jantung mekanikal | gear, omboh, injap wap | bengkel | depan | steampunk | loyang, tembaga | kanan
+- D134-CentrifugeSpin: pemisah darah berputar | rotor berpusing, lapisan plasma terpisah | mesin | atas tepat | grafik radial teknikal | kelabu, merah, kuning | sudut
+- D135-MarrowFactory: tulang sebagai kilang sel darah | sel keluar atas tali sawat | dalam tulang | keratan sisi | kartun keratan | gading, merah, teal | atas
+- D136-VeinLeaf: daun dengan urat salur darah | nadi mengalir sepanjang urat | gelap | makro | makro botani | hijau tua, merah | kanan
+- D137-ContourHeart: peta kontur gunung bentuk hati | kontur merebak keluar | peta | atas | kontur topografi | hijau pudar, merah bata | tepi
+- D138-StringCardioid: kardioid seni tali | benang berputar mengikut pendaraban | papan kayu | depan | seni tali | navy, emas, koral | tepi
+- D139-VectorLoop: gelung vektor jantung | titik cahaya melukis gelung | skrin osiloskop bulat | depan | fosfor osiloskop | hijau, hitam | kiri
+- D140-CrimsonDelta: delta sungai merah seperti salur | air berkilau mengalir ke laut | dari udara | satelit | landskap udara | merah, pasir, teal | laut kanan
+- D141-HeartLungMachine: mesin jantung paru | pam roller berputar, darah biru jadi merah | bilik bedah | depan | ilustrasi teknikal garis tebal | putih, merah, biru | atas
+- D142-HeartBalloon: belon udara panas bentuk hati | terapung, api berdenyut, awan | lembah pagi | jauh | buku cerita | pic, merah, biru | kiri
+- D143-HeartMetronome: metronom berbandul hati | bandul berayun tetap | atas piano | depan | poster retro | mustard, merah, coklat | kanan
+- D144-SickleRiso: sel sabit antara sel bulat | hanyut dan berputar | plasma | atas | risograph | merah jambu, biru, kertas | tengah
+- D145-GlassHeartFill: hati kaca berisi cecair | cecair berombak, naik turun | studio | depan | kaca lutsinar | rose, kelabu lembut | kiri
+- D146-GivingTree: pokok berdaun titisan darah | titisan jatuh ke botol, daun tumbuh | bukit | depan | kolaj kertas | merah, krim, navy | kiri
+- D147-ChalkHeart: jantung pada papan hijau | garis kapur terlukis dan terpadam | bilik kuliah | depan | kapur | hijau papan, putih, merah | kanan
+- D148-CardiacField: medan magnet jantung | zarah menyusuri garis medan | ruang hitam | depan | zarah canvas | jingga, ungu | tepi
+- D149-NanoCleaners: robot nano membersih arteri | robot menyedut plak, lampu menyala | dalam arteri | sisi | fiksyen sains | merah, sian | atas
+- D150-HeartPlanet: planet bentuk hati bergelang sel | gelang sel mengorbit | angkasa | condong | canvas 3D zarah | ungu, merah, emas | kanan
