@@ -1,0 +1,32 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Flatlay: pensel warna di atas buku kotak-kotak tersusun sebagai carta bar menaik; meluncur naik satu demi satu. */
+const r = mulberry32(43), COL = [['#f25c4d', '#c23a30'], ['#f7913d', '#cb6a1c'], ['#ffd23f', '#d6a512'], ['#6cc551', '#46942f'], ['#3fb8c9', '#23899a'], ['#4a7df0', '#2c57bd'], ['#8a5ce0', '#6338b3']];
+const TOP = [610, 540, 486, 400, 330, 236, 130], WOOD = Array.from({length: 50}, () => ({x: r() * W, y: r() * H, l: 200 + r() * 700, a: (r() - 0.5) * 14, o: r()}));
+const SHV = Array.from({length: 7}, () => ({x: 90 + r() * 260, y: 860 + r() * 170, a: r() * 360, s: 0.7 + r() * 0.6, c: Math.floor(r() * 7)}));
+
+export const W181PencilBars: React.FC = () => {
+  const t = useT(), G = 1000;
+  return (
+    <AbsoluteFill style={{background: '#ffcf4a'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+        <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#ffdf7a" /><stop offset="1" stopColor="#f6b72c" /></linearGradient><pattern id="gd" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" stroke="#a9cdea" strokeWidth="2.6" /></pattern>{COL.map((c, i) => <linearGradient key={i} id={`p${i}`} x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor={c[1]} /><stop offset=".22" stopColor={c[0]} /><stop offset=".34" stopColor={c[0]} /><stop offset=".35" stopColor="#fff" stopOpacity="1" /><stop offset=".4" stopColor={c[0]} /><stop offset=".68" stopColor={c[0]} /><stop offset=".69" stopColor={c[1]} /><stop offset="1" stopColor={c[1]} /></linearGradient>)}<linearGradient id="wd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#d9a86c" /><stop offset=".4" stopColor="#ffe3b8" /><stop offset="1" stopColor="#c08a4c" /></linearGradient><linearGradient id="mt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#8d96a3" /><stop offset=".35" stopColor="#fff" /><stop offset="1" stopColor="#79828f" /></linearGradient><clipPath id="nb"><rect x={520} y={-40} width={1330} height={1180} rx={20} /></clipPath></defs>
+        <rect width={W} height={H} fill="url(#bg)" />{WOOD.map((w, i) => <path key={i} d={`M${w.x} ${w.y}q${w.l / 2} ${w.a} ${w.l} 0`} stroke={w.o > 0.5 ? '#fff' : '#c98a12'} strokeWidth={3 + w.o * 4} fill="none" opacity={0.13} strokeLinecap="round" />)}
+        {/* buku */}
+        <rect x={520} y={-40} width={1330} height={1180} rx={20} fill="#6b4408" opacity={0.34} transform="translate(-20 26)" /><rect x={520} y={-40} width={1330} height={1180} rx={20} fill="#fffdf6" /><rect x={520} y={-40} width={1330} height={1180} fill="url(#gd)" clipPath="url(#nb)" /><path d="M640 -20V1100" stroke="#f08a80" strokeWidth={5} />
+        {Array.from({length: 13}, (_, i) => <g key={i} transform={`translate(566 ${40 + i * 84})`}><circle r={17} fill="#d8a01c" /><circle r={17} fill="none" stroke="#c9c2b0" strokeWidth={4} /><path d="M-60 -14C-40 -30 -10 -26 0 -4" stroke="#5a6472" strokeWidth={10} fill="none" strokeLinecap="round" /><path d="M-56 -17C-40 -28 -14 -24 -4 -9" stroke="#d3dae3" strokeWidth={4} fill="none" strokeLinecap="round" /></g>)}
+        <path d={`M690 ${G + 12}H1800M690 ${G + 12}V70`} stroke="#4a5568" strokeWidth={8} strokeLinecap="round" fill="none" /><path d="M672 96L690 62L708 96M1776 994L1808 1012L1776 1030" stroke="#4a5568" strokeWidth={8} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        {/* pensel */}
+        {TOP.map((y0, i) => { const x = 780 + i * 146, k = 0.5 - 0.5 * Math.cos(TAU * (t - i * 0.055)), y = y0 + 150 * (1 - k) * (0.55 + i * 0.08), w = 44, tip = Math.max(0, wave(t, 1, 0.25 - i * 0.055)); return <g key={i}><path d={`M${x} ${y}L${x - w} ${y + 116}V${G + 6}H${x + w}V${y + 116}Z`} fill="#3a4a66" opacity={0.24} transform="translate(-16 14)" /><clipPath id={`k${i}`}><rect x={x - 80} y={-60} width={160} height={G + 66} /></clipPath><g clipPath={`url(#k${i})`}><rect x={x - w} y={y + 104} width={w * 2} height={1200} fill={`url(#p${i})`} /><path d={`M${x} ${y}L${x - w} ${y + 116}Q${x - w * 0.66} ${y + 134} ${x - w * 0.33} ${y + 114}T${x + w * 0.33} ${y + 114}T${x + w} ${y + 116}Z`} fill="url(#wd)" /><path d={`M${x} ${y}L${x - 15} ${y + 40}Q${x} ${y + 50} ${x + 15} ${y + 40}Z`} fill={COL[i][0]} /><path d={`M${x - 2} ${y + 8}l-7 26`} stroke="#fff" strokeWidth={4} opacity={0.6} strokeLinecap="round" /></g><path d={`M${x - 30} ${y - 26}l-12 -20M${x} ${y - 34}v-24M${x + 30} ${y - 26}l12 -20`} stroke={COL[i][0]} strokeWidth={8} strokeLinecap="round" opacity={tip ** 3 * k} /></g>; })}
+        <path d={`M690 ${G + 12}H1800`} stroke="#4a5568" strokeWidth={8} strokeLinecap="round" />
+        {/* pemadam, pengasah, serutan, klip */}
+        <g transform={`translate(230 560) rotate(${-24 + wave(t, 1) * 1.4})`}><rect x={-110} y={-52} width={220} height={104} rx={18} fill="#6b4408" opacity={0.3} transform="translate(-10 14)" /><rect x={-110} y={-52} width={220} height={104} rx={18} fill="#ff8fa3" /><rect x={-20} y={-52} width={130} height={104} rx={8} fill="#3f6fd6" /><rect x={-20} y={-30} width={130} height={16} fill="#fff" /><path d="M-96 -36H-34" stroke="#ffd0d8" strokeWidth={10} strokeLinecap="round" /></g>
+        <g transform="translate(200 800) rotate(14)"><path d="M-70 -46H70L54 46H-54Z" fill="#6b4408" opacity={0.3} transform="translate(-9 12)" /><path d="M-70 -46H70L54 46H-54Z" fill="url(#mt)" /><path d="M-44 -30L46 -14L40 18L-38 26Z" fill="#dfe6ee" stroke="#6a7380" strokeWidth={3} /><circle cx={0} cy={2} r={9} fill="#6a7380" /></g>
+        {SHV.map((s, i) => <g key={i} transform={`translate(${s.x + wave(t, 1, i * 0.14) * 5} ${s.y}) rotate(${s.a + wave(t, 1, i * 0.2) * 9}) scale(${s.s})`}><path d="M-44 10C-40 -34 40 -38 46 8C30 -12 -24 -12 -44 10Z" fill="#6b4408" opacity={0.25} transform="translate(-6 9)" /><path d="M-44 10C-40 -34 40 -38 46 8C30 -12 -24 -12 -44 10Z" fill="#f3d2a0" /><path d="M-44 10C-40 -34 40 -38 46 8" stroke={COL[s.c][0]} strokeWidth={9} fill="none" strokeLinecap="round" /></g>)}
+        <g transform="translate(370 300) rotate(38)" fill="none" strokeLinecap="round"><path d="M-22 60V-50A24 24 0 0 1 26 -50V54A34 34 0 0 1 -42 54V-30" stroke="#6b4408" strokeWidth={10} opacity={0.3} transform="translate(-6 9)" /><path d="M-22 60V-50A24 24 0 0 1 26 -50V54A34 34 0 0 1 -42 54V-30" stroke="#e8453f" strokeWidth={9} /></g>
+      </svg>
+    </AbsoluteFill>
+  );
+};

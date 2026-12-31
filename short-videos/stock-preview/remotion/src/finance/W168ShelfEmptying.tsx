@@ -21,7 +21,7 @@ export const W168ShelfEmptying: React.FC = () => {
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
         <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#f8fbff" /><stop offset=".6" stopColor="#e1e9f5" /><stop offset="1" stopColor="#c3cfe3" /></linearGradient></defs>
         <rect width={W} height={H} fill="url(#bg)" />{Array.from({length: 24}, (_, i) => <polygon key={i} points={pg([-1500, -1000 + i * 150, 0], [1700, -1000 + i * 150, 0], [1700, -996 + i * 150, 0], [-1500, -996 + i * 150, 0])} fill="#b5c3da" opacity={0.4} />)}{Array.from({length: 24}, (_, i) => <polygon key={i} points={pg([-1500 + i * 150, -1000, 0], [-1496 + i * 150, -1000, 0], [-1496 + i * 150, 2000, 0], [-1500 + i * 150, 2000, 0])} fill="#b5c3da" opacity={0.4} />)}
-        <g transform="translate(150 250)">
+        <g transform="translate(1180 560) scale(.8) translate(-890 -275)">
           <polygon points={pg([X0 - 20, 40, 0], [X0 + WD + 20, 40, 0], [X0 + WD + 120, DP + 200, 0], [X0 + 60, DP + 200, 0])} fill="#8fa3c4" opacity={0.35} />
           <Box x={X0} y={-20} z={0} w={WD} d={20} h={660} c={WHT} /><polygon points={pg([X0, 0.5, 60], [X0 + WD, 0.5, 60], [X0 + WD, 0.5, 640], [X0, 0.5, 640])} fill="#d3dcea" />{Array.from({length: 34}, (_, i) => <polygon key={i} points={pg([X0 + 16 + i * 31, 1, 74], [X0 + 20 + i * 31, 1, 74], [X0 + 20 + i * 31, 1, 636], [X0 + 16 + i * 31, 1, 636])} fill="#bcc8db" opacity={0.6} />)}
           <Box x={X0} y={0} z={0} w={WD} d={DP + 16} h={40} c={MET} /><Box x={X0} y={0} z={40} w={26} d={DP} h={600} c={MET} />

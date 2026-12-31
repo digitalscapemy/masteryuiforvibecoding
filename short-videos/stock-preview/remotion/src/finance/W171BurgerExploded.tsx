@@ -13,7 +13,7 @@ export const W171BurgerExploded: React.FC = () => {
   const t = (useT() + 0.42) % 1, e = ss(cl((t - 0.06) / 0.26)) * (1 - ss(cl((t - 0.72) / 0.14))), hit = t > 0.84 ? Math.exp(-(t - 0.84) * 34) * Math.cos((t - 0.84) * 150) : 0;
   // z rehat dan z kembang dari bawah
   const L = [{r: 0, x: 0}, {r: 62, x: 104}, {r: 88, x: 196}, {r: 128, x: 306}, {r: 154, x: 408}, {r: 172, x: 502}, {r: 204, x: 610}];
-  const y = (i: number) => 812 - (L[i].r + (L[i].x * 1.02 - L[i].r) * ss(cl(e * 1.35 - (6 - i) * 0.05))) + wave(t, 2, i * 0.13) * 7 * e;
+  const y = (i: number) => 812 - (L[i].r + (L[i].x * 0.88 - L[i].r) * ss(cl(e * 1.35 - (6 - i) * 0.05))) + wave(t, 2, i * 0.13) * 7 * e;
   const S: React.FC<{i: number; children: React.ReactNode}> = ({i, children}) => <g transform={`translate(${X} ${y(i)}) scale(${1 + hit * 0.05} ${1 - hit * 0.09}) rotate(${wave(t, 1, i * 0.2) * 1.6 * e})`}>{children}</g>;
   return (
     <AbsoluteFill style={{background: '#ffc629'}}>

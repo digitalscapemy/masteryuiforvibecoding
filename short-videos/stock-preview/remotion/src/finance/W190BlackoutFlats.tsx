@@ -1,0 +1,33 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, useT, W} from '../lib';
+
+/** Pixel art resolusi rendah: blok pangsapuri malam; tingkap padam satu demi satu sehingga tinggal lilin, kemudian hidup semula. */
+const CW = 320, CH = 180, r = mulberry32(99);
+const BD = [{x: 22, w: 66, h: 118, c: ['#3a2f63', '#2a2150', '#4d3f7d']}, {x: 96, w: 82, h: 92, c: ['#46305f', '#33214b', '#5c4279']}, {x: 186, w: 58, h: 128, c: ['#2f3468', '#222652', '#424885']}, {x: 252, w: 52, h: 84, c: ['#402a58', '#2e1c44', '#573c74']}];
+const WN = BD.flatMap((b, k) => { const nx = Math.floor((b.w - 8) / 12), ny = Math.floor((b.h - 18) / 13), gx = Math.floor((b.w - nx * 12 + 4) / 2); return Array.from({length: nx * ny}, (_, i) => ({k, x: b.x + gx + (i % nx) * 12, y: 156 - b.h + 9 + Math.floor(i / nx) * 13, o: r(), c: Math.floor(r() * 4), it: Math.floor(r() * 7), can: r() > 0.86, tv: r() > 0.88})); });
+const LIT = [['#ffd873', '#fff2b0'], ['#ffc25c', '#ffe6a0'], ['#ffe49a', '#fff8d8'], ['#ffb36b', '#ffdfae']], ST = Array.from({length: 90}, () => ({x: Math.floor(r() * CW), y: Math.floor(r() * 90), p: r(), c: r()})), BG = Array.from({length: 26}, (_, i) => ({x: i * 13 - 4, h: 30 + Math.floor(r() * 40)}));
+
+export const W190BlackoutFlats: React.FC = () => {
+  const t = (useT() + 0.27) % 1, ref = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => {
+    const f = Math.floor(t * 300) / 300, off = document.createElement('canvas'); off.width = CW; off.height = CH; const g = off.getContext('2d', {willReadFrequently: true})!;
+    const px = (x: number, y: number, w: number, h: number, c: string) => { g.fillStyle = c; g.fillRect(Math.round(x), Math.round(y), w, h); };
+    ['#0d0b2b', '#120f36', '#181342', '#20184f', '#2a1f5c', '#352768', '#42306f'].forEach((c, i) => px(0, i * 24, CW, 26, c)); for (let i = 1; i < 7; i++) for (let x = i % 2; x < CW; x += 2) px(x, i * 24 - 1, 1, 1, ['#120f36', '#181342', '#20184f', '#2a1f5c', '#352768', '#42306f'][i - 1]);
+    const dark = Math.min(1, Math.max(0, (f - 0.08) / 0.46)) * (f < 0.72 ? 1 : 1 - Math.min(1, (f - 0.72) / 0.2));
+    ST.forEach((s) => { const tw = Math.sin(6.2832 * (f * 3 + s.p)); if (s.c < 0.35 + dark * 0.65 && tw > -0.6) { px(s.x, s.y, 1, 1, tw > 0.5 ? '#ffffff' : '#9f94d6'); if (tw > 0.85 && s.c < 0.2) { px(s.x - 1, s.y, 3, 1, '#c9c0f5'); px(s.x, s.y - 1, 1, 3, '#c9c0f5'); } } });
+    // bulan
+    [[6, 14], [3, 20], [1, 24], [0, 26]].forEach(([a, w], i) => { const rows = [[0, 1], [2, 2], [4, 3], [7, 12]][i]; px(262 + a + 0, 16 + rows[0], w, rows[1], '#fff1c4'); px(262 + a, 16 + 26 - rows[0] - rows[1], w, rows[1], '#fff1c4'); }); px(270, 22, 5, 4, '#e2cf98'); px(278, 32, 6, 4, '#e2cf98'); px(268, 34, 3, 3, '#e2cf98');
+    // awan berjalan
+    [[0, 30, 40, 0.0], [160, 52, 54, 0.5]].forEach(([x0, y, w, p]) => { const x = ((f + (p as number)) % 1) * (CW + 80) - 70 + x0 * 0; px(x, y, w, 4, '#4a3a80'); px(x + 6, y - 3, w - 18, 3, '#4a3a80'); px(x + 14, y - 5, w - 34, 2, '#4a3a80'); px(x, y + 3, w, 1, '#33276a'); });
+    BG.forEach((b, i) => { px(b.x, 156 - b.h, 12, b.h, '#1d1745'); for (let j = 0; j < 5; j++) if ((i * 5 + j * 3) % 4 === 0 && (i * 7 + j) / 190 > dark - 0.02) px(b.x + 3 + (j % 2) * 4, 160 - b.h + j * 7, 2, 2, '#8a6a4a'); });
+    BD.forEach((b, k) => { const y = 156 - b.h; px(b.x, y, b.w, b.h, b.c[0]); px(b.x + b.w - 6, y, 6, b.h, b.c[1]); px(b.x, y, 2, b.h, b.c[2]); px(b.x - 1, y - 2, b.w + 2, 3, b.c[2]); for (let j = 0; j < b.h / 13; j++) px(b.x + 2, y + 6 + j * 13, b.w - 8, 1, b.c[1]); if (k === 0) { px(b.x + 14, y - 14, 1, 12, '#0d0b2b'); px(b.x + 10, y - 12, 9, 1, '#0d0b2b'); px(b.x + 14, y - 16, 1, 2, Math.floor(f * 10) % 2 ? '#ff4a5e' : '#5a1f35'); px(b.x + 38, y - 9, 14, 7, '#1d1745'); px(b.x + 40, y - 11, 10, 2, '#1d1745'); } if (k === 2) { px(b.x + 20, y - 8, 12, 6, '#1d1745'); px(b.x + 36, y - 5, 12, 3, '#1d1745'); } if (k === 1) for (let i = 0; i < 5; i++) px(b.x + 12 + i * 11, y - 5, 8, 3, i % 2 ? '#33214b' : '#1d1745'); });
+    WN.forEach((w) => { const a = w.o * 0.96, on = dark < a || dark <= 0.001, ed = Math.abs(dark - a), c = LIT[w.c]; px(w.x - 1, w.y - 1, 10, 10, '#1a1440'); if (on) { const fl = ed < 0.02 && dark > 0.01 && Math.floor(f * 120) % 2 === 0; px(w.x, w.y, 8, 8, fl ? '#6b5470' : w.tv ? ['#7fb8ff', '#a8d4ff', '#5f98e8'][Math.floor(f * 60 + w.o * 9) % 3] : c[0]); if (!fl) { px(w.x, w.y, 8, 2, w.tv ? '#d4ebff' : c[1]); if (w.it === 0) { px(w.x, w.y, 2, 8, '#c9604a'); px(w.x + 6, w.y, 2, 8, '#c9604a'); } else if (w.it === 1) { px(w.x + 2, w.y + 5, 4, 3, '#8a4a3a'); px(w.x + 3, w.y + 2, 2, 3, '#4f8a54'); } else if (w.it === 2) { px(w.x + 3, w.y, 1, 3, '#8a4a3a'); px(w.x + 2, w.y + 3, 3, 1, '#8a4a3a'); } else if (w.it === 3) { px(w.x + 1, w.y + 6, 5, 2, '#5a3a5a'); px(w.x + 1, w.y + 4, 2, 2, '#5a3a5a'); } else if (w.it === 4) for (let i = 0; i < 4; i++) px(w.x, w.y + i * 2 + 1, 8, 1, '#d99a4a'); } px(w.x - 1, w.y + 9, 10, 1, fl ? '#1a1440' : '#ffdf90'); } else { px(w.x, w.y, 8, 8, '#120e33'); px(w.x, w.y, 3, 1, '#3a3070'); if (w.can) { const k = Math.floor(f * 50 + w.o * 20) % 3; px(w.x + 3, w.y + 5, 2, 3, '#f3e0c0'); px(w.x + 3 + (k === 2 ? 1 : 0), w.y + 3, 1, 2, '#ffb03a'); px(w.x + 2, w.y + 4, 4, 1, 'rgba(255,180,80,.5)'); } } px(w.x + 4, w.y, 1, 8, on ? 'rgba(80,40,60,.45)' : '#1a1440'); });
+    // jalan
+    px(0, 156, CW, 24, '#17123a'); px(0, 156, CW, 1, '#4a3a80'); px(0, 164, CW, 16, '#100c2b'); for (let i = 0; i < 17; i++) px(((i * 20 + 0) % 340) - 6, 171, 10, 1, '#5a4a90');
+    [10, 92, 182, 248, 310].forEach((x) => { px(x, 132, 1, 25, '#0d0b2b'); px(x - 3, 131, 5, 1, '#0d0b2b'); const o = dark < 0.93; px(x - 3, 132, 3, 2, o ? '#ffe9a8' : '#3a3070'); if (o) for (let y = 0; y < 22; y++) { g.fillStyle = 'rgba(255,225,150,.09)'; g.fillRect(x - 3 - Math.floor(y * 0.35), 134 + y, 3 + Math.floor(y * 0.7), 1); } });
+    { const x = f * 2 % 1 * (CW + 60) - 40, y = 163; px(x, y + 2, 24, 5, '#d8506a'); px(x + 5, y - 1, 12, 3, '#d8506a'); px(x + 6, y, 4, 2, '#a8d4ff'); px(x + 12, y, 4, 2, '#a8d4ff'); px(x + 3, y + 6, 4, 3, '#0a0820'); px(x + 17, y + 6, 4, 3, '#0a0820'); px(x + 23, y + 3, 1, 2, '#fff6c8'); px(x, y + 3, 1, 2, '#ff4a5e'); for (let i = 0; i < 22; i++) { g.fillStyle = `rgba(255,240,180,${0.34 * (1 - i / 22)})`; g.fillRect(Math.round(x) + 24 + i, y + 3 - Math.floor(i / 6), 1, 3 + Math.floor(i / 4)); } }
+    const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.imageSmoothingEnabled = false; c.drawImage(off, 0, 0, W * 2, H * 2);
+  }, [t]);
+  return <AbsoluteFill><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
+};
