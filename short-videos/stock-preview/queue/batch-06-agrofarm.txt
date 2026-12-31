@@ -38,3 +38,8 @@ F287-Telehandler
 F288-CropDuster
 F289-PotatoDigger
 F290-PowerTiller
+F291-CabGauges
+F292-MowingStripes
+F293-ScytheSwing
+F294-AugerScrew
+F295-BarnFan

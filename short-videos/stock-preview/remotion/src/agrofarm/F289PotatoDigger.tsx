@@ -30,7 +30,7 @@ export const F289PotatoDigger: React.FC = () => {
         {[0, 1, 2, 3].map((k) => <path key={k} transform={`translate(${k * 900 - 900 + ((t * 1) % 1) * 900} 0)`} d="M0 700C150 620 300 610 450 660S750 720 900 700V900H0Z" fill="#a487c9" />)}
         {/* tanah: kanan permatang belum digali, kiri rata */}
         <clipPath id="r289"><path d="M1345 560H1960V1090H1200V938H1500L1345 800Z" /></clipPath>
-        <path d="M0 920H1300L1420 960H1920V1090H0Z" fill="#6b3d2a" />
+        <path d="M0 920H1240L1300 896H1500L1560 930H1920V1090H0Z" fill="#7d4a31" />
         <g clipPath="url(#r289)">{[-1, 0, 1, 2, 3].map((k) => { const x = k * PER + (dx % PER) - 200; return <g key={k} transform={`translate(${x} 0)`}><path d={`M0 ${1100}V760Q${PER / 2} 744 ${PER} 760V1100Z`} fill="#7d4a31" />{CR.map((c, i) => <ellipse key={i} cx={c.x} cy={c.y} rx={c.r} ry={c.r * 0.7} fill={['#96603f', '#643824', '#a9724c'][c.c]} />)}<path d={`M0 760Q${PER / 2} 744 ${PER} 760`} stroke={K} strokeWidth={7} fill="none" />
           {UND.map((u, i) => <g key={i} transform={`translate(${u.x} ${u.y}) rotate(${u.a})`}>{potato(u.rx, u.ry, u.c)}</g>)}
           {[90, 240, 390, 540, 690, 840].map((q, i) => <g key={i} transform={`translate(${q} 758)`}><path d="M0 60C-4 20 4 0 0 -30" stroke="#3f7a45" strokeWidth={9} fill="none" />{[-58, -28, 0, 28, 58].map((a, j) => <path key={j} transform={`translate(0 -22) rotate(${a + wave(t, 3, i / 6) * 5})`} d="M0 0C-20 -22 -18 -58 0 -76C18 -58 20 -22 0 0Z" fill={j % 2 ? '#5fa84f' : '#7cc25c'} stroke={K} strokeWidth={5} />)}</g>)}</g>; })}</g>
