@@ -1,0 +1,54 @@
+# Batch 10 Ramadan: raya dan eksperimen
+
+`- <id>: subjek | gerakan | tempat | sudut | teknik | palet | copy space`
+
+- [ ] M451-PeonyFireworks: bunga api berbentuk peoni | mekar, gugur, pantulan | tasik gurun malam | jauh, simetri air | zarah SVG | biru tua + emas + magenta | tengah atas antara letupan
+- [ ] M452-GiftBoxBurst: kotak hadiah | tudung terangkat, bintang terbit | pentas studio | isometrik | isometrik 3D | hijau zamrud + krim + emas | kanan
+- [ ] M453-SpinningTops: gasing kayu | berputar dan melilit orbit | lantai kayu | atas (top-down) | top-down tekstur | kayu maple + warna cat | kiri
+- [ ] M454-WauKites: wau bulan | berlegar, ekor beralun | pantai petang | dari bawah | ilustrasi tegas | turquoise + merah + kuning | tengah bawah
+- [ ] M455-CamelCarousel: karusel unta | pusingan, turun naik | funfair raya | sisi | buku cerita | krim + marun + teal | langit kiri kanan
+- [ ] M456-NeonFerris: roda Ferris | berputar, lampu berlari | malam bandar | depan | neon tiub | ungu + sian + merah jambu | kiri
+- [ ] M457-MarbleRun: guli dalam trek kinetik | bergolek, jatuh, naik lif | dinding pastel | depan | flat kinetik | peach + sage + biru | kanan atas
+- [ ] M458-LanternCradle: buaian Newton loyang | ayunan momentum | meja gelap | sisi rapat | studio 3D-look | hitam + tembaga | atas
+- [ ] M459-MaamoulMold: acuan maamoul | acuan berpusing dan menekan doh | meja tepung | atas | top-down masakan | tepung + kayu + pistachio | kiri
+- [ ] M460-IcingCookies: biskut bintang | muncung piping melukis aising | dulang biru | makro condong | makro 3D-look | biru telur + putih | atas
+- [ ] M461-FoilBalloons: belon foil sabit dan bintang | terapung, berpusing | studio lapang | depan | render lembut 3D-look | merah jambu + rose gold | tengah
+- [ ] M462-PinwheelField: kincir kertas | berputar | padang bukit | rendah | risograph dua warna | oren + biru riso | langit
+- [ ] M463-MusicBox: kotak muzik | silinder pin berputar, sikat bergetar | meja antik | tiga suku | ukiran vintaj | mahogani + loyang | kanan
+- [ ] M464-SnowGlobe: bebola kaca | glitter berpusar | ambang tingkap | depan | kaca realistik | biru senja + emas | kiri kanan
+- [ ] M465-PopUpBook: buku pop-up | muka membuka, bangunan terbit | meja kanak-kanak | depan atas | CSS 3D transform | kertas pastel | atas
+- [ ] M466-DominoCircle: domino bulat | gelombang jatuh dan bangun | lantai putih | isometrik | isometrik minimal | putih + spektrum | tengah bulatan
+- [ ] M467-GumballMachine: mesin gula-gula | bola bergolek ikut pilin | kedai manis | depan | pop retro | merah + kuning + mint | kanan
+- [ ] M468-RibbonBow: reben satin | kain mengalir melalui simpulan | permukaan hadiah | makro atas | gradient satin | zamrud + champagne | bawah
+- [ ] M469-FlowerSwing: buaian berbunga | berayun, kelopak luruh | bawah pokok besar | sisi | cat air | hijau lembut + merah jambu | kanan
+- [ ] M470-CongkakSeeds: congkak | biji melompat rumah ke rumah | tikar mengkuang | atas | top-down ukiran | kayu gelap + kulit siput | atas bawah
+- [ ] M471-ClaySheep: biri-biri plastisin | melompat pagar bintang | bukit clay | sisi | claymation 12 fps-look | hijau + ungu + putih | atas
+- [ ] M472-PixelCamelRun: unta pixel | permainan sisi menatal, kutip bintang | gurun 8-bit | sisi | pixel art | 16 warna | atas
+- [ ] M473-ToyTrain: kereta api kayu | mengelilingi trek | permaidani bilik | isometrik | mainan isometrik | kayu + warna primer | tengah
+- [ ] M474-BlockStack: blok kayu | bertindih menjadi masjid dan terurai | rak bilik | depan | Bauhaus blok | krim + primer lembut | kiri kanan
+- [ ] M475-NeonTeapot: papan neon teko | aliran teh menyala berlari | dinding bata | depan | papan neon | jingga + turquoise | kanan
+- [ ] M476-SandPendulum: bandul pasir | melukis roset atas dulang | studio | atas | zen kinetik | pasir + arang | sudut
+- [ ] M477-StarProjector: lampu projektor | bintang cahaya menyapu dinding | bilik kanak-kanak | depan | cahaya volumetrik | indigo + kuning | atas
+- [ ] M478-SparklerJar: percik bunga api tangan dalam balang | percikan berterusan | malam beranda | makro | bokeh foto-look | hitam + emas | kiri
+- [ ] M479-PopArtCannon: meriam buluh | letusan cincin komik | halaman | sisi | pop art halftone | kuning + merah + sian | kiri atas
+- [ ] M480-ConfettiMemphis: kon parti | konfeti memancut | ruang grafik | sudut bawah | Memphis 80-an | warna terang | tengah
+- [ ] M481-FeltMobile: mobile bayi felt | berputar, bayang | bilik bayi | bawah sedikit | felt berjahit | oat + mustard + sage | bawah
+- [ ] M482-CandyKaleidoscope: gula-gula raya dalam kaleidoskop | cermin berputar | abstrak | radial | kaleidoskop | gula-gula | tengah
+- [ ] M483-PaperPlanes: kapal terbang kertas | gelung melalui awan kertas | langit kertas | sisi | papercut berlapis | putih + biru langit | bawah
+- [ ] M484-ClawMachine: mesin cakar | cakar turun mengangkat bintang | arked | depan | kawaii vektor | ungu + merah jambu | kiri kanan
+- [ ] M485-ClothesRail: baju raya pada penyangkut | berayun bergilir | butik | depan | fesyen flat | pasir + hijau + biru | atas
+- [ ] M486-SteamIron: seterika | meluncur, kedut hilang, wap | papan seterika | atas | corak tekstil grafik | teal + karang | atas
+- [ ] M487-CottonCandy: mesin gula kapas | benang gula berputar jadi awan | gerai | depan atas | pastel lembut | merah jambu + biru | atas
+- [ ] M488-BahuluMould: acuan bahulu tembaga | adunan naik jadi keemasan | dapur bara | condong | chiaroscuro | tembaga + kuning | atas
+- [ ] M489-JackInBox: kotak spring | sabit melantun, engkol berputar | sarkas | depan | poster sarkas vintaj | merah + krim + biru | sinar kosong
+- [ ] M490-YoyoPoster: yoyo | naik turun berputar | latar poster | depan | Swiss minimal | merah + putih gading | kanan
+- [ ] M491-WindUpCamel: unta tin berkunci | berjalan, kunci berpusing | meja makan | sisi | mainan tin litograf | biru + emas + merah | atas
+- [ ] M492-ParachuteGifts: hadiah berpayung terjun | turun berayun | atas pergunungan | depan | low-poly | ungu + fajar | tengah
+- [ ] M493-TreatDrawers: kabinet laci | pintu kecil membuka bergilir | dinding | depan rapat | kolaj petak | zamrud + terakota | kanan
+- [ ] M494-LavaLamp: lampu lava | gumpalan lilin naik turun | ruang 70-an | depan | metaball 70-an | oren + coklat | kiri kanan
+- [ ] M495-SoapBubbles: buih sabun | terapung, iridesen, dari gelung | taman pagi | makro | iridesen | mint + pelangi | kanan
+- [ ] M496-SlinkyStairs: spring pelangi | menuruni tangga tanpa henti | tangga | sisi | op-art 3D | pelangi + ungu | kanan atas
+- [ ] M497-FlipDotWall: dinding cakera selak | gelombang membentuk sabit dan bintang | pemasangan seni | depan | flip-dot | hitam + kuning | tepi
+- [ ] M498-VoxelMosque: masjid voxel | kubus naik gelombang | pulau terapung | isometrik | voxel | pasir + turquoise | sekeliling
+- [ ] M499-SynthwaveDome: kubah retro | grid meluncur | gurun digital | perspektif | synthwave | magenta + sian | atas
+- [ ] M500-JellyWobble: agar-agar kubah | bergoyang kenyal | pinggan kaca | depan | jeli lut sinar | delima + pandan | kiri kanan
