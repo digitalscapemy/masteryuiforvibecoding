@@ -25,7 +25,7 @@ export const F463NoodleCurtain: React.FC = () => {
           <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff" stopOpacity="1" /><stop offset="1" stopColor="#fff" stopOpacity="0" /></linearGradient><mask id="mf"><rect width={W} height={520} fill="url(#fade)" /></mask>
         </defs>
         <rect width={W} height={560} fill="url(#d2)" mask="url(#mf)" />
-        <g style={{mixBlendMode: 'multiply'}}>
+        <g opacity={0.9}>
           {/* bukit + bumbung kilang */}
           <path d="M0 640C160 520 330 470 480 560C620 640 760 520 940 470C1140 416 1290 560 1450 520C1620 476 1760 420 1920 500V800H0Z" fill="#9db4e6" /><path d="M0 700C260 610 520 650 800 640C1120 628 1500 600 1920 660V820H0Z" fill="url(#d3)" />
           <g fill={BL}><path d="M150 560L330 470L510 560V580H150Z" /><path d="M190 580H470V730H190Z" fill="#6f8bd6" /><path d="M220 610h60v50h-60zM310 610h40v120h-40zM384 610h60v50h-60z" /><path d="M430 470V400h40v88z" /></g>
@@ -33,7 +33,7 @@ export const F463NoodleCurtain: React.FC = () => {
           <path d="M0 800C400 770 1100 780 1920 790V1080H0Z" fill={OR} opacity={0.85} /><path d="M0 800C400 770 1100 780 1920 790V1080H0Z" fill="url(#d1)" opacity={0.16} />
         </g>
         {/* bayang tirai di tanah */}
-        <g style={{mixBlendMode: 'multiply'}}>{RACKS.map((r, k) => { const by = [880, 930, 985][k]; return <g key={k} opacity={0.8}>{r.S.filter((_, i) => i % 2 === 0).map((s, i) => { const o = r.a * wave(t, 2, -s.x / 1400); return <path key={i} d={`M${s.x - 40 + o * 0.6} ${by}l${-46 * r.s} ${46 * r.s}`} stroke={BL} strokeWidth={8 * r.s} opacity={0.55} />; })}</g>; })}</g>
+        <g opacity={0.9}>{RACKS.map((r, k) => { const by = [880, 930, 985][k]; return <g key={k} opacity={0.8}>{r.S.filter((_, i) => i % 2 === 0).map((s, i) => { const o = r.a * wave(t, 2, -s.x / 1400); return <path key={i} d={`M${s.x - 40 + o * 0.6} ${by}l${-46 * r.s} ${46 * r.s}`} stroke={BL} strokeWidth={8 * r.s} opacity={0.55} />; })}</g>; })}</g>
         {RACKS.map((r, k) => (
           <g key={k}>
             {/* tiang */}
@@ -51,7 +51,7 @@ export const F463NoodleCurtain: React.FC = () => {
           </g>
         ))}
         {/* daun ditiup */}
-        {Array.from({length: 9}, (_, i) => { const p = (i / 9 + t) % 1, x = p * 2100 - 90, y = 160 + ((i * 131) % 640) + 40 * wave(t, 3, i * 0.21); return <path key={i} transform={`translate(${x} ${y}) rotate(${360 * p * 2 + i * 40})`} d="M-18 0C-8 -14 10 -12 20 0C10 10 -8 12 -18 0Z" fill={i % 2 ? BL : OR} style={{mixBlendMode: 'multiply'}} />; })}
+        {Array.from({length: 9}, (_, i) => { const p = (i / 9 + t) % 1, x = p * 2100 - 90, y = 160 + ((i * 131) % 640) + 40 * wave(t, 3, i * 0.21); return <path opacity={0.9} key={i} transform={`translate(${x} ${y}) rotate(${360 * p * 2 + i * 40})`} d="M-18 0C-8 -14 10 -12 20 0C10 10 -8 12 -18 0Z" fill={i % 2 ? BL : OR} />; })}
         <rect width={W} height={H} fill="url(#gr)" />
       </svg>
     </AbsoluteFill>
