@@ -35,7 +35,6 @@ M084-DodolVortex
 M089-MantiSteamer
 M090-SuzaniBread
 M085-LassiChurn
-M086-PinkTeaSamovar
 M088-LanzhouNoodles
 M091-KahkSugar
 M092-BasbousaGrid
@@ -48,3 +47,4 @@ M097-BayramCandy
 M098-CrescentIcing
 M099-DateShake
 M100-DolmaRoll
+M086-TehTarik

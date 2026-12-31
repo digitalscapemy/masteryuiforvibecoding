@@ -36,7 +36,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - M083-NastarJar: tart nanas | jatuh memenuhi balang dan balang berputar | rak raya | sisi | kaca vektor | merah, emas | kiri
 - M084-DodolVortex: dodol | pengayuh kayu mengelilingi kawah besar, pusaran berkilat | dapur kayu luar rumah | tiga suku | gradient realistik | coklat gelap, api | kanan
 - M085-LassiChurn: pengacau lassi madhani | tali menarik, kayu berputar, buih naik | tempayan tanah liat | depan | miniatur Mughal | hijau zamrud, merah jambu | kiri
-- M086-PinkTeaSamovar: samovar teh merah jambu Kashmir | wap, cawan terisi | permaidani bunga | depan | folk art | merah jambu, tembaga | kanan
+- M086-TehTarik: teh tarik | teh mengalir panjang antara dua koleh yang naik turun, buih membuak | bunga raya dan awan larat | depan | batik canting | biru nila, teh jingga | kanan
 - M087-NaanTandoor: naan | mengembang pada dinding dalam, api menari, cangkuk menarik roti | tandoor tanah liat dibelah | sisi | pixel art | jingga, ungu malam | kiri
 - M088-LanzhouNoodles: mi tarik Lanzhou | helai berayun dan berganda | ruang gelap | depan | ink wash garis kinetik | hitam, kertas | bawah
 - M089-MantiSteamer: kukusan manti | tingkat terbuka dan tertutup, wap | dapur Asia Tengah | isometrik | isometrik | kelabu biru, kuning | kanan
