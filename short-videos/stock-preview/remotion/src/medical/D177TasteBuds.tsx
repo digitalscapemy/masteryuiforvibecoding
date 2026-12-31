@@ -1,0 +1,31 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+/** Permukaan lidah makro gaya gula-gula: papila lembut menyambut lima kristal rasa berwarna, menyala bila tersentuh. */
+const R = mulberry32(177);
+type P = {x: number; y: number; r: number; k: number; p: number}; const PA: P[] = [];
+for (let row = 0; row < 7; row++) { const f = row / 6, y = 560 + 520 * f ** 1.35, r = 40 + 74 * f, n = Math.ceil((W + 200) / (r * 1.95)); for (let i = 0; i < n; i++) PA.push({x: (i + 0.5 + (row % 2) * 0.5) * ((W + 200) / n) - 100 + (R() - 0.5) * r * 0.3, y: y + (R() - 0.5) * 14, r: r * (0.88 + R() * 0.2), k: R() < 0.2 ? 1 : 0, p: R()}); }
+const RAS = [['#fff7ee', '#f7b8cf', '#e86f9c'], ['#fffbd8', '#ffe04f', '#e0a80f'], ['#ffffff', '#cfe9f7', '#7fb6d6'], ['#eafbd6', '#8fd05a', '#4d8f2c'], ['#f6dcc4', '#c07a48', '#7a4424']];
+const DR = Array.from({length: 15}, (_, i) => { const c = PA.filter((q) => q.y > 600 && q.y < 960 && q.x > 120 && q.x < 1800); return {q: c[Math.floor(R() * c.length)], o: i / 15, s: 24 + R() * 14, c: i % 5, dx: (R() - 0.5) * 260, r: R() * TAU}; });
+export const D177TasteBuds: React.FC = () => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => {
+    const g = ref.current!.getContext('2d', {willReadFrequently: true})!; g.setTransform(2, 0, 0, 2, 0, 0); g.lineJoin = 'round';
+    let q: CanvasGradient = g.createLinearGradient(0, 0, 0, 620); q.addColorStop(0, '#fff0ea'); q.addColorStop(0.55, '#ffd3cf'); q.addColorStop(1, '#f79fae'); g.fillStyle = q; g.fillRect(0, 0, W, H);
+    for (let i = 0; i < 12; i++) { const x = (i * 311) % W, y = 80 + ((i * 173) % 400) + 14 * Math.sin(TAU * (t + i * 0.13)), r = 36 + (i % 4) * 30, c = RAS[i % 5][1]; g.globalAlpha = 0.28; q = g.createRadialGradient(x, y, r * 0.3, x, y, r); q.addColorStop(0, c); q.addColorStop(0.85, c); q.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = q; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill(); g.globalAlpha = 1; }
+    q = g.createLinearGradient(0, 500, 0, H); q.addColorStop(0, '#e8788f'); q.addColorStop(1, '#b83e62'); g.fillStyle = q; g.beginPath(); g.moveTo(0, H); g.lineTo(0, 560); g.quadraticCurveTo(W / 2, 470, W, 560); g.lineTo(W, H); g.fill();
+    const hit = (p: P) => { let m = 0, c = 0; for (const d of DR) if (d.q === p) { const u = (((t * 2 + d.o) % 1) - 0.55 + 1) % 1, v = u < 0.45 ? Math.sin(Math.min(1, u / 0.07) * Math.PI * 0.5) * Math.exp(-u * 7) : 0; if (v > m) { m = v; c = d.c; } } return [m, c]; };
+    const crystal = (x: number, y: number, s: number, c: string[], a: number, al: number) => { g.save(); g.globalAlpha = al; g.translate(x, y); g.rotate(a); const pts = [[0, -1.2], [0.86, -0.5], [0.8, 0.56], [0, 1.15], [-0.84, 0.5], [-0.78, -0.56]].map(([a2, b]) => [a2 * s, b * s]), m = [0.08 * s, -0.12 * s]; pts.forEach((p, i) => { const n = pts[(i + 1) % 6]; g.fillStyle = [c[0], c[1], c[2], c[2], c[1], c[0]][i]; g.beginPath(); g.moveTo(m[0], m[1]); g.lineTo(p[0], p[1]); g.lineTo(n[0], n[1]); g.closePath(); g.fill(); }); g.strokeStyle = 'rgba(255,255,255,0.85)'; g.lineWidth = 2.4; g.beginPath(); pts.forEach((p) => { g.moveTo(m[0], m[1]); g.lineTo(p[0], p[1]); }); g.stroke(); g.restore(); };
+    const items: {y: number; f: () => void}[] = [];
+    for (const p of PA) { const [h, hc] = hit(p), wv = Math.sin(TAU * (2 * t) - p.x / 260 + p.y / 200), hh = p.r * (p.k ? 1.05 : 0.8) * (1 + 0.05 * wv - 0.24 * h), r = p.r * (1 + 0.09 * h); items.push({y: p.y, f: () => {
+      const x = p.x + 4 * Math.sin(TAU * (t + p.p)), b = p.k ? [250, 120, 138] : [255, 160, 172], G = RAS[hc][1]; g.fillStyle = 'rgba(120,24,58,0.32)'; g.beginPath(); g.ellipse(x + r * 0.1, p.y + r * 0.2, r * 1.06, r * 0.46, 0, 0, TAU); g.fill();
+      const w = p.k ? r * 0.62 : r * 0.84; q = g.createLinearGradient(x - w, 0, x + w, 0); q.addColorStop(0, `rgb(${b.map((v) => Math.round(v * 0.94)).join()})`); q.addColorStop(0.3, `rgb(${b.map((v) => Math.min(255, v + 34)).join()})`); q.addColorStop(1, `rgb(${b.map((v) => Math.round(v * 0.68)).join()})`); g.fillStyle = q; g.beginPath(); g.moveTo(x - w, p.y); g.quadraticCurveTo(x - w * 1.02, p.y - hh * 0.7, x - w * 0.9, p.y - hh); g.lineTo(x + w * 0.9, p.y - hh); g.quadraticCurveTo(x + w * 1.02, p.y - hh * 0.7, x + w, p.y); g.ellipse(x, p.y, w, w * 0.36, 0, 0, Math.PI); g.fill();
+      const cw = p.k ? r * 0.96 : r * 0.88; q = g.createRadialGradient(x - cw * 0.36, p.y - hh - cw * 0.42, cw * 0.08, x, p.y - hh, cw * 1.15); q.addColorStop(0, '#fff2ee'); q.addColorStop(0.4, `rgb(${b.map((v) => Math.min(255, v + 26)).join()})`); q.addColorStop(1, `rgb(${b.map((v) => Math.round(v * 0.76)).join()})`); g.fillStyle = q; g.beginPath(); g.ellipse(x, p.y - hh, cw, cw * 0.56, 0, 0, TAU); g.fill(); g.beginPath(); g.ellipse(x, p.y - hh - cw * 0.1, cw * 0.94, cw * 0.6, 0, Math.PI, TAU); g.fill();
+      if (h > 0.02) { g.globalAlpha = Math.min(1, h * 1.15); q = g.createRadialGradient(x, p.y - hh, 0, x, p.y - hh, cw * 1.9); q.addColorStop(0, '#fffdf2'); q.addColorStop(0.3, G); q.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = q; g.beginPath(); g.arc(x, p.y - hh, cw * 1.9, 0, TAU); g.fill(); g.globalAlpha = 1; }
+      g.fillStyle = 'rgba(255,255,255,0.75)'; g.beginPath(); g.ellipse(x - cw * 0.4, p.y - hh - cw * 0.3, cw * 0.17, cw * 0.09, -0.4, 0, TAU); g.fill(); if (p.k) { g.fillStyle = 'rgba(176,44,84,0.6)'; g.beginPath(); g.ellipse(x, p.y - hh - cw * 0.04, cw * 0.14, cw * 0.07, 0, 0, TAU); g.fill(); } }}); }
+    for (const d of DR) { const u = (t * 2 + d.o) % 1, tx = d.q.x, ty = d.q.y - d.q.r * 0.9; items.push({y: d.q.y + 1, f: () => { if (u < 0.55) { const f = u / 0.55; crystal(tx + d.dx * (1 - f), -70 + (ty + 50) * f ** 1.7, d.s, RAS[d.c], d.r + f * 5, 1); } else { const v = (u - 0.55) / 0.3; if (v < 1) { for (let i = 0; i < 7; i++) { const a = -Math.PI * (0.12 + (i / 6) * 0.76), rr = 30 + 110 * v; crystal(tx + Math.cos(a) * rr, ty + Math.sin(a) * rr * 0.9 + 90 * v * v, d.s * 0.34 * (1 - v * 0.6), RAS[d.c], v * 5 + i, 1 - v); } crystal(tx, ty + 12 * v, d.s * (1 - v), RAS[d.c], d.r + 5, 1 - v); } } }}); }
+    items.sort((a, b) => a.y - b.y).forEach((i) => i.f());
+  }, [t]);
+  return <AbsoluteFill style={{background: '#ffd3cf'}}><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
+};
