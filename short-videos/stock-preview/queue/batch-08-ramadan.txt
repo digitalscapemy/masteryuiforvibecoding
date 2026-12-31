@@ -18,3 +18,8 @@ M367-NoriaWheel
 M368-WindcatcherAlley
 M369-BlueStairs
 M370-LaundrySky
+M371-SahurWindows
+M372-TailorMachine
+M373-CapShop
+M374-PestleMortar
+M375-WoodStove
