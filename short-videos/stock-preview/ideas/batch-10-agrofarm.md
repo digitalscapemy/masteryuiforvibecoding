@@ -1,0 +1,54 @@
+# Batch 10 Agrofarm: hiliran, logistik, pasar, dapur ladang, perayaan, abstrak
+
+- F451-JamFilling: balang jem diisi muncung | sawat bergerak setapak, jem naik, penutup ditekan | kilang jem | isometrik atas | isometrik | merah jambu, krim, pirus | kiri atas
+- F452-ChladniGrain: bijirin di atas plat gendang | bijirin menyusun corak getaran | meja makmal pesta tuai | tegak atas | generatif canvas | hitam, emas | kanan
+- F453-ProcessBlueprint: tangki dan paip loji susu | aras cecair naik turun, aliran dalam paip | pelan loji | hadapan | blueprint | biru, putih | bawah kanan
+- F454-ForkliftAisle: forklift bawa palet kotak sayur | rak bergerak lalu, garpu naik turun | gudang | sisi | vektor rata | kuning, kelabu biru | atas
+- F455-ReeferTruck: lori sejuk beku membawa hasil | roda, jalan, bukit parallax | lebuh raya senja | sisi | poster retro | jingga, biru tua | langit
+- F456-PortCrane: kren pelabuhan dan kontena | kontena diturunkan ke kapal | pelabuhan | sisi jauh | siluet | merah senja | kiri atas
+- F457-CargoPlane: pesawat kargo buah dan awan | awan berlapis melintas | atas awan | 3/4 atas | papercut | biru, putih, koral | kanan bawah
+- F458-TradeGlobe: glob titik dengan laluan dagangan | glob berputar, lengkok bergerak | angkasa data | ekuator | titik 3D | hijau gelap, limau | kiri
+- F459-BoxUnfold: kotak kadbod sayur | penutup membuka, sayur timbul | studio | 3/4 | CSS 3D | kraf, hijau | kanan
+- F460-BreadOven: roti dalam ketuhar bata | roti mengembang, api menari | dapur ladang | hadapan | still life | bara, coklat | atas
+- F461-ClayDough: doh dipusing cangkuk | doh berputar dan berombak | kilang roti | atas serong | claymation | pastel krim, biru | kiri
+- F462-PastaDie: pasta keluar dari acuan gangsa | helaian memanjang | kilang pasta | makro bawah | makro | emas, hitam | kiri
+- F463-NoodleCurtain: mi dijemur pada buluh | tirai mi beralun | halaman kilang mi | hadapan | risograph | jingga, biru | bawah
+- F464-CitrusGears: gear daripada hirisan buah dan sayur | gear berputar saling mengunci | mesin khayalan | atas | kolaj | kuning, hijau, merah | kanan atas
+- F465-ChocolateRibbon: coklat cair dilipat | reben coklat jatuh berlipat | meja granit | makro sisi | makro likat | coklat gelap | kanan
+- F466-FactoryDollhouse: kilang sos tomato tiga tingkat | tomato gelongsor, periuk, botol keluar | kilang | keratan rentas hadapan | keratan rentas | merah, pirus | langit
+- F467-CaneRollers: tebu diperah penggelek | penggelek berputar, jus mengalir | gerai jus | sisi | line art tebal berwarna | limau, dakwat | kanan
+- F468-OilPressExploded: mesin perah minyak kelapa | bahagian terpisah dan bercantum, skru berputar | studio | sisi | exploded view | putih, tembaga, hijau | atas
+- F469-OnggiJars: tempayan kicap dan taucu | penutup terangkat, wap keluar | halaman rumah bukit | tinggi serong | cat air | coklat, indigo | atas
+- F470-CanHelix: tin makanan bergolek pada lingkaran | tin turun gelungsur pilin | kilang tin | hadapan | 3D berlorek | perak, merah | kiri
+- F471-PepperMill: pengisar lada kayu | engkol berpusing, serbuk jatuh | meja dapur gelap | sisi rendah | still life | hitam, walnut | kiri
+- F472-StewPotClay: sayur terjun ke periuk sup | sayur melompat berturutan, buih | dapur ladang | hadapan | claymation | biru teal, jingga | kiri
+- F473-SlicingBoard: pisau hiris timun dan lobak | pisau turun naik, hirisan rebah | papan pemotong | tegak atas | top-down | hijau, kayu | atas
+- F474-SaladOrbit: bahan salad mengorbit mangkuk | ramuan berputar 3D elips | latar warna | hadapan | kolaj kertas | kuning, hijau | kiri kanan
+- F475-BlenderVortex: pusaran smoothie dalam pengisar | pusaran dan buah berpusing | kaunter dapur | hadapan | kaca lutsinar | magenta, ungu | kanan
+- F476-SoftServe: aiskrim susu lingkaran | gulungan naik tanpa henti | pam aiskrim | hadapan | 3D pastel | merah jambu, vanila | kanan
+- F477-ButterChurn: tong pengocok mentega | galah naik turun, krim terpercik | rumah tenusu lama | hadapan | ukiran kayu | hitam, krim, kuning | kiri kanan
+- F478-QuiltFields: petak ladang sebagai kain perca | petak berpusing tukar tanaman | udara | tegak atas | kain perca jahitan | hijau, mustard, terakota | tengah tenang
+- F479-DeltaRobot: robot delta susun epal dalam dulang | lengan angkat dan letak | bilik pembungkusan | isometrik | isometrik | putih, merah, mint | kanan atas
+- F480-OpticalSorter: beri jatuh melalui satah laser | beri rosak ditolak jet udara | mesin pengisih | sisi | neon | hitam, magenta, sian | kiri
+- F481-PackagingWeb: filem pembungkus bercorak daun melalui penggelek | filem mengalir | kilang cetak | sisi | risograph | hijau, merah jambu | atas
+- F482-CratePixel: krat disusun atas palet oleh cangkuk | krat turun satu demi satu | dok pemuatan | sisi | pixel art | malam ungu, lampu kuning | atas
+- F483-FrozenPeas: kacang pea beku melantun | pea melompat, hablur ais berkilau | terowong beku | makro | makro sejuk | hijau, biru ais | atas
+- F484-VeggieVending: mesin layan diri sayur | gegelung berputar, sayur jatuh | lorong bandar | hadapan | pixel art | neon hijau, biru | kiri
+- F485-CargoBike: basikal kargo bakul sayur | roda, pedal, bandar parallax | jalan bandar | sisi | vektor rata | koral, krim, hijau | langit
+- F486-FloatingMarket: sampan pasar terapung | sampan melintas, riak | sungai | tegak atas | papercut | teal, warna buah | sungai kiri
+- F487-DialScale: penimbang gantung dengan kentang | jarum berayun, kuali naik turun | kedai runcit lama | hadapan | still life | hijau botol, loyang | kanan
+- F488-GrainTrain: kereta api gerabak bijirin | kereta api melintasi jambatan | lembah | serong | low-poly | hijau, oren | langit
+- F489-CheckoutBelt: barang runcit atas sawat kaunter | barangan bergerak, cahaya pengimbas | pasar raya | sisi | vektor rata | ungu muda, hijau | atas
+- F490-TeaInfusion: uncang teh dalam gelas | warna meresap berpusar | meja tingkap | sisi | cat air | amber, sage | kiri
+- F491-CoffeeDrum: dram pemanggang kopi | dram berputar, biji lambung, api | bilik panggang | keratan hadapan | keratan rentas | hitam, tembaga | kanan
+- F492-LavenderStill: alat penyulingan minyak lavender | wap melalui gegelung, titisan | bengkel | hadapan | line art emas | ungu tua, emas | kanan atas
+- F493-PumpkinWheel: roda ferris labu | roda berputar, bendera kecil | karnival tuaian | hadapan | poster retro | oren, teal, krim | kiri
+- F494-HarvestWreath: kalungan hasil tuai dan reben | reben beralun, kalungan berputar | fabrik | hadapan | bordir | linen, marun, emas | tengah
+- F495-Cornucopia: tanduk kemewahan | cahaya bergerak melalui kaca, buah berdenyut | tingkap | hadapan | stained glass | pelbagai permata | kiri atas
+- F496-StrawStar: hiasan bintang jerami bergantung | bintang berputar 3D pada benang | tingkap rumah ladang | hadapan | anyaman jerami | emas, merah | kiri kanan
+- F497-FeltKites: layang-layang musim menuai | terbang dan ekor beralun | padang bukit | rendah | felt aplik | biru, koral, mustard | bawah
+- F498-CornMaze: sesat dalam ladang jagung | cahaya menyusuri laluan | taman pesta | tegak atas | permainan garis cahaya | hijau malam, kuning | kanan
+- F499-LeafTessellation: tesselasi daun | gelombang warna dan putaran urat | abstrak | rata | mozek seramik | hijau, turquoise, emas | seluruh
+- F500-CoinSprout: timbunan syiling tumbuh anak pokok | pokok membesar dan mengecut, syiling berkilau | meja | 3/4 | low-poly | hijau, emas, ungu muda | kiri
+
+Gantian dan kelemahan dicatat di bawah semasa kerja berjalan.
