@@ -28,14 +28,14 @@ Format: id: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - F325-HatcheryJars: balang penetasan | telur bergolak ikut arus naik | makmal hatceri | depan ortografik | line art + warna aksen | putih, biru, oren | atas
 - F326-AlgaeRaceway: kolam spirulina bujur | kayuh memutar aliran hijau keliling | kemudahan alga | serong 3/4 | render plastik lembut | hijau, putih | penjuru
 - F327-BubbleReactor: tiub fotobioreaktor | buih naik, kultur bersinar | malam | depan dekat | neon | hijau asid, violet | kiri
-- F328-LotusDroplet: daun teratai | titisan air bergolek dan bercantum | kolam teratai | atas serong makro | botani lembut | hijau mint, pink | kanan
+- F328-OctopusPot: gurita dalam periuk tanah liat | timbul dan tenggelam, lengan beralun | dasar laut | sisi dekat | ilustrasi seramik garis tebal | biru, terakota | kiri
 - F329-RiceFish: ikan dalam sawah | berenang antara batang padi | bawah air sawah | keratan sisi air | sulaman benang | nila, hijau, emas | tengah
 - F330-FrogPad: katak | pundi suara mengembang, riak | kolam ternakan katak | depan dekat | low-poly facet | hijau, limau | kiri
 - F331-CatfishFront: ikan keli | misai beralun, mulut buka tutup | kolam lumpur | tepat dari depan | poster cutout berani | arang, kuning | atas
 - F332-BambooTrap: bubu buluh | arus mengalir melalui anyaman | dasar sungai | sisi | anyaman/tenunan | jerami, hijau sungai | atas
 - F333-DryingFish: ikan masin pada ampaian | berayun ditiup angin | pantai kampung | depan mendatar | flat pertengahan abad | pasir, terakota, teal | langit bawah
 - F334-ScaleShimmer: sisik ikan | gelombang kilau pelangi menyapu | - | makro abstrak | corak tessellation | perak, pelangi | penuh lembut
-- F335-QanatSection: terowong air bawah gurun | air mengalir antara telaga ke kebun kurma | gurun | keratan rentas panjang | kolaj lapisan pasir | oker, biru | langit
+- F335-WaterTower: menara tangki air | paras naik turun, pelampung berayun, pam berputar | ladang | sisi dibelah | geometri Bauhaus | merah, kuning, biru | kiri
 - F336-StepWell: telaga bertangga | paras air naik turun mendedah anak tangga | telaga batu | atas simetri | geometri orthographic | batu madu, teal | bawah tengah air
 - F337-FogNet: jaring kabus | kabus lalu, titisan bergerak turun ke palung | bukit kering | serong minimal | minimal pastel | kelabu mutiara, hijau | kanan
 - F338-ReservoirContour: tasik takungan | kontur terisi dan surut | peta | atas | peta topografi garis | krim, biru, zaitun | daratan kiri
