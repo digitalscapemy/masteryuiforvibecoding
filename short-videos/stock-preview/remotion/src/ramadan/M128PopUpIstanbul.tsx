@@ -10,7 +10,7 @@ const e = (x: number) => { const k = Math.min(1, Math.max(0, x)); return k; };
 const spring = (x: number) => { const k = e(x); return k >= 1 ? 1 : 1 - Math.exp(-5.2 * k) * Math.cos(k * 9.2) * (1 - k); };
 const ease = (x: number) => { const k = e(x); return k * k * (3 - 2 * k); };
 const dome = (x: number, y: number, a: number, h: number) => `M${x - a} ${y}C${x - a} ${y - h * 0.62} ${x - a * 0.55} ${y - h} ${x} ${y - h}S${x + a} ${y - h * 0.62} ${x + a} ${y}Z`;
-const fin = (x: number, y: number, s: number) => `M${x - 2 * s} ${y}V${y - 22 * s}H${x + 2 * s}V${y}ZM${x + 12 * s} ${y - 52 * s}A${15 * s} ${15 * s} 0 1 1 ${x - 12 * s} ${y - 52 * s}A${13 * s} ${12 * s} 0 0 0 ${x + 12 * s} ${y - 52 * s}Z`;
+const fin = (x: number, y: number, s: number) => `M${x - 2 * s} ${y}V${y - 40 * s}H${x + 2 * s}V${y}ZM${x + 12 * s} ${y - 52 * s}A${15 * s} ${15 * s} 0 1 1 ${x - 12 * s} ${y - 52 * s}A${13 * s} ${12 * s} 0 0 0 ${x + 12 * s} ${y - 52 * s}Z`;
 const win = (x: number, y: number, w: number, h: number) => `M${x - w} ${y}V${y - h * 0.6}Q${x} ${y - h * 1.25} ${x + w} ${y - h * 0.6}V${y}Z`;
 const Min: React.FC<{x: number; h: number; c: string; s?: number}> = ({x, h, c, s = 1}) => <g><path d={`M${x - 13 * s} 0V${-h}H${x + 13 * s}V0Z`} fill={c} /><path d={`M${x + 3 * s} 0V${-h}H${x + 13 * s}V0Z`} fill={INK} opacity={0.12} />{[0.45, 0.68, 0.9].map((q) => <path key={q} d={`M${x - 21 * s} ${-h * q}H${x + 21 * s}L${x + 15 * s} ${-h * q + 13 * s}H${x - 15 * s}Z`} fill={CR} stroke={INK} strokeWidth={1.6} />)}<path d={`M${x - 15 * s} ${-h}L${x} ${-h - 92 * s}L${x + 15 * s} ${-h}Z`} fill={TD} /><path d={`M${x} ${-h - 92 * s}v${-14 * s}`} stroke={YL} strokeWidth={4} /></g>;
 

@@ -28,3 +28,8 @@ M127-QanatSection
 M128-PopUpIstanbul
 M129-GoldenOctagon
 M130-BaradaMosaic
+M131-AblaqArch
+M132-MzabCubes
+M133-GhorfaClay
+M134-OualataWall
+M135-HausaRelief
