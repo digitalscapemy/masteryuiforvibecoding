@@ -9,7 +9,7 @@ const COLS = 7, GX = 104, GY = 92;
 const JIT = Array.from({length: 60}, () => [(r() - 0.5) * 12, (r() - 0.5) * 12, r() * 180]);
 const PILE = Array.from({length: 34}, () => ({x: r(), y: r(), a: r() * 180}));
 const BR = Array.from({length: 70}, () => ({x: r() * W, y: r() * H, l: 80 + r() * 260, a: -14 + r() * 10, w: 8 + r() * 20, o: 0.03 + r() * 0.06, d: r() > 0.5}));
-const Tab: React.FC<{x: number; y: number; a: number; o?: number}> = ({x, y, a, o = 1}) => <g transform={`translate(${x} ${y}) rotate(${a})`} opacity={o}><circle cx={7} cy={10} r={35} fill="#33402a" opacity={0.28} transform={`rotate(${-a})`} /><circle r={35} fill="#e9c1a4" /><circle r={33} cx={-1} cy={-2} fill="#fbe6d3" /><circle r={25} fill="none" stroke="#efcdb1" strokeWidth={4} /><path d="M-19 0H19" stroke="#dba98a" strokeWidth={6} strokeLinecap="round" /></g>;
+const Tab: React.FC<{x: number; y: number; a: number; o?: number}> = ({x, y, a, o = 1}) => <g transform={`translate(${x} ${y}) rotate(${a})`} opacity={o}><circle cx={7} cy={10} r={35} fill="#33402a" opacity={0.28} transform={`rotate(${-a})`} /><circle r={35} fill="#e9c1a4" /><circle r={33} cx={-1} cy={-2} fill="#fbe6d3" transform={`rotate(${-a})`} /><circle r={25} fill="none" stroke="#efcdb1" strokeWidth={4} /><path d="M-19 0H19" stroke="#dba98a" strokeWidth={6} strokeLinecap="round" /></g>;
 export const D270CountingTray: React.FC = () => {
   const t = useT(), cyc = t * 5, k = Math.floor(cyc + 1e-9), f = cyc - k;
   const push = sm(0.18, 0.6, f), lift = sm(0.6, 0.7, f) * (1 - sm(0.88, 0.99, f)), back = sm(0.7, 0.92, f), shift = sm(0.66, 0.98, f);
@@ -30,7 +30,7 @@ export const D270CountingTray: React.FC = () => {
         {[0, 1, 2, 3, 4].map((j) => <path key={j} d={`M600 ${Y0 + j * GY + 46}H1550`} stroke="#8fcac5" strokeWidth={3} opacity={0.5} strokeDasharray="14 12" />)}
         {/* tablet: lajur 0 ditolak */}
         {Array.from({length: COLS + 1}, (_, c) => Array.from({length: 5}, (_, j) => {
-          const id = ((c + k) % 5) * 5 + j + 10, [jx, jy, ja] = JIT[id], roll = c === 0 ? push : shift, x = c === 0 ? X0 - push * (X0 - gutX + 30) + jx : X0 + (c - shift) * GX + jx, y = Y0 + j * GY + jy * 0.8 + (c === 0 ? Math.sin(push * 9 + j) * 6 * (1 - push) : 0);
+          const id = ((c + k) % 5) * 5 + j + 10, [jx, jy, ja] = JIT[id], roll = c === 0 ? push : shift, x = c === 0 ? X0 - push * (X0 - gutX + 30) + jx : X0 + (c - shift) * GX + jx, y = Y0 + j * GY + jy * 0.8 + (c === 0 ? Math.sin(push * 9 + j) * 22 * push * (1 - push) : 0);
           const o = c === 0 ? 1 - sm(0.92, 1, push) : c === COLS ? sm(0.1, 0.6, shift) : 1;
           return o > 0.01 ? <Tab key={`${c}${j}`} x={x} y={y} a={ja - roll * 180} o={o} /> : null;
         }))}

@@ -23,3 +23,15 @@ D272-DecoctionPot
 D273-PatchRelease
 D274-LozengeTwist
 D275-PillPlanets
+D276-CapsuleFlowers
+D277-IsoPharmacy
+D278-MedParcel
+D279-RobotPicker
+D280-DosingCup
+D281-SachetPowder
+D282-InsulinPen
+D283-PillFerris
+D284-CapsuleSubmarine
+D285-SoftgelGold
+D286-AloeDrip
+D287-CapsuleFiller
