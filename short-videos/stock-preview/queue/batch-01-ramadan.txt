@@ -18,3 +18,6 @@ M017-IlluminatedMargin
 M018-TileKiln
 M019-GlassblowLamp
 M020-CopperHammer
+M021-BazaarSpices
+M022-BazaarCanopy
+M025-LemangFire
