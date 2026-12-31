@@ -12,6 +12,7 @@ M261-MilkyWaySalt
 M262-ObservatoryDome
 M263-MeridianArc
 M264-EyepieceHilal
+M265-BrassTelescope
 M266-OrreryTable
 M267-PaperGears
 M268-LongcaseClock
@@ -30,8 +31,10 @@ M280-EmbroideredConstellation
 M281-PlanisphereCyanotype
 M282-LunarHalo
 M283-EclipseArc
+M284-FlowerClock
 M285-CameraObscura
 M286-WaterSphereSpectrum
+M287-TidePredictor
 M288-PortolanChart
 M289-QuadrantPlumb
 M290-RingDialBlueprint
@@ -45,6 +48,3 @@ M297-PocketWatch
 M298-AbacusDays
 M299-TusiCouple
 M300-BeaconChain
-M284-FlowerClock
-M287-TidePredictor
-M265-BrassTelescope
