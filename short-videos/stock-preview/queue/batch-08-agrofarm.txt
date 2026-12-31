@@ -28,3 +28,8 @@ F377-BiocharReactor
 F378-RoofVents
 F379-RobotBee
 F380-ServerSprouts
+F381-CircuitLeaf
+F382-CarbonTree
+F383-HoloWheat
+F384-SoilCores
+F385-Centrifuge
