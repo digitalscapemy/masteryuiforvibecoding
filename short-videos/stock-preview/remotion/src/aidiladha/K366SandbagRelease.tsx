@@ -1,0 +1,29 @@
+import {H, TAU, useT, W, wave} from '../lib';
+
+const S = (x: number) => { const v = Math.max(0, Math.min(1, x)); return v * v * (3 - 2 * v); };
+export const K366SandbagRelease: React.FC = () => {
+  const t = useT(), N = 4, X = 700;
+  // setiap guni terputus pada masa berbeza; belon melonjak sedikit setiap kali, kemudian turun apabila guni kembali
+  const drop = (i: number) => (t - 0.06 - i * 0.17 + 1) % 1, rel = [0, 1, 2, 3].reduce((a, i) => a + S(drop(i) / 0.12) * (1 - S((drop(i) - 0.72) / 0.2)), 0), Y = 470 - (rel - 2) * 44 + wave(t, 2) * 8, sw = wave(t, 1) * 2.2;
+  const gore = (k: number) => { const a = (-0.5 + k / 10) * Math.PI, b = (-0.5 + (k + 1) / 10) * Math.PI, f = (q: number) => Math.sin(q); return `M0 -330C${f(a) * 340} -330 ${f(a) * 340} 40 ${f(a) * 78} 210H${f(b) * 78}C${f(b) * 340} 40 ${f(b) * 340} -330 0 -330Z`; };
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs><linearGradient id="k366s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#f6a13a" /><stop offset="0.5" stopColor="#fcd27a" /><stop offset="1" stopColor="#fff0c9" /></linearGradient><linearGradient id="k366d" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#fff" stopOpacity="0.28" /><stop offset="0.45" stopColor="#fff" stopOpacity="0" /><stop offset="1" stopColor="#5a1410" stopOpacity="0.42" /></linearGradient></defs>
+      <rect width={W} height={H} fill="url(#k366s)" /><circle cx={1500} cy={330} r={150} fill="#fff4cf" />{[210, 270, 330].map((R, i) => <circle key={R} cx={1500} cy={330} r={R + wave(t, 1, i * 0.15) * 8} fill="none" stroke="#fff4cf" strokeWidth={10} opacity={0.45 - i * 0.12} />)}
+      {[[0, 250, 1.1, 1], [900, 160, 0.8, 1], [1500, 560, 1, 1], [420, 640, 0.7, 1]].map(([x, y, s, k], i) => <g key={i} transform={`translate(${((x + t * 2300 * k) % 2300) - 200} ${y}) scale(${s})`} fill="#fffaf0" opacity={0.85}><path d="M-150 0H160a30 30 0 0 0 0 -60H110a46 46 0 0 0 -88 -26a40 40 0 0 0 -70 26H-150a30 30 0 0 0 0 60Z" /><rect x={-60} y={14} width={260} height={18} rx={9} opacity={0.6} /></g>)}
+      <path d="M0 860L190 700L330 800L470 740L640 880ZM1240 880L1420 730L1560 830L1720 690L1920 830V880Z" fill="#d9763f" /><path d="M190 700L250 800L330 800ZM1420 730L1480 830L1560 830ZM1720 690L1800 830L1920 830Z" fill="#b8562c" />
+      <path d="M0 870Q400 800 900 870T1920 840V1080H0Z" fill="#e8a24e" /><path d="M0 940Q500 860 1050 940T1920 920V1080H0Z" fill="#c9742e" /><path d="M560 1080Q900 900 1050 940Q1300 1000 1500 1080Z" fill="#a4531f" /><path d="M0 1020Q700 960 1920 1030V1080H0Z" fill="#8a3f1a" />
+      {[0, 1, 2, 3, 4].map((i) => <g key={i} transform={`translate(${1180 + i * 74} ${926 + (i % 2) * 5}) scale(0.62)`}><path d="M-34 -28C-34 -50 -22 -50 -14 -50C-10 -76 12 -76 16 -50C30 -48 38 -50 42 -66C44 -82 58 -86 68 -80L64 -70L54 -66C52 -44 50 -24 34 -20L32 12H24L20 -18H-18L-22 12H-30Z" fill="#6a2c14" /></g>)}
+      <ellipse cx={X} cy={1000} rx={170 - rel * 14} ry={14} fill="#5a240e" opacity={0.4} />
+      {/* guni jatuh */}
+      {Array.from({length: N}, (_, i) => { const d = drop(i), p = Math.max(0, d - 0.02) / 0.26, x = X + [-116, -58, 58, 116][i]; if (p >= 1 || d > 0.5) return null; const y = Y + 420 + p * p * 760; return p > 0 && <g key={i}><g transform={`translate(${x} ${y}) rotate(${p * 60 * (i % 2 ? 1 : -1)})`}><path d="M-22 -20C-40 10 -34 44 0 46C34 44 40 10 22 -20Z" fill="#8a4a24" /><path d="M-24 -26H24L16 -14H-16Z" fill="#5a240e" /><path d="M-18 4C-22 20 -16 34 -4 38" stroke="#c98a5c" strokeWidth={6} fill="none" strokeLinecap="round" /></g>{Array.from({length: 7}, (_, j) => <circle key={j} cx={x + Math.sin(j * 5) * 14} cy={y - 40 - j * 26 * p} r={5 - j * 0.5} fill="#fff0c9" opacity={0.8 * (1 - p)} />)}</g>; })}
+      {/* belon */}
+      <g transform={`translate(${X} ${Y}) rotate(${sw} 0 -100)`}>
+        {Array.from({length: 10}, (_, k) => <path key={k} d={gore(k)} fill={k % 2 ? '#c9302a' : '#ffe6a8'} />)}<path d="M0 -330C-340 -330 -340 40 -78 210H78C340 40 340 -330 0 -330Z" fill="url(#k366d)" /><path d="M-252 -120Q0 -40 252 -120L250 -60Q0 24 -250 -60Z" fill="#1f5f6a" />{Array.from({length: 7}, (_, i) => { const x = -204 + i * 68; return <path key={i} transform={`translate(${x} ${-60 - (x * x) / 1300 + 20})`} d="M0 -24L6 -6L24 0L6 6L0 24L-6 6L-24 0L-6 -6Z" fill="#ffe6a8" />; })}<path d="M-190 -190C-160 -260 -110 -296 -60 -306" stroke="#fff" strokeOpacity={0.6} strokeWidth={18} fill="none" strokeLinecap="round" />
+        <path d="M-78 210L-62 330M78 210L62 330M-30 214L-24 330M30 214L24 330" stroke="#5a240e" strokeWidth={5} /><path d={`M-16 ${268}Q0 ${190 + wave(t, 9) * 16} 16 268Z`} fill="#fff4cf" opacity={0.6 + 0.4 * wave(t, 5)} /><rect x={-20} y={262} width={40} height={18} rx={5} fill="#6a6a70" />
+        <path d="M-72 330H72L58 424Q0 436 -58 424Z" fill="#b8702e" />{[0, 1, 2, 3].map((k) => <path key={k} d={`M${-70 + k * 3} ${348 + k * 20}H${70 - k * 3}`} stroke="#7a431a" strokeWidth={5} />)}{[-40, -14, 14, 40].map((x) => <path key={x} d={`M${x} 332L${x * 0.84} 426`} stroke="#7a431a" strokeWidth={4} opacity={0.6} />)}<rect x={-80} y={320} width={160} height={22} rx={10} fill="#5a240e" />
+        {Array.from({length: N}, (_, i) => { const x = [-116, -58, 58, 116][i], d = drop(i), back = S((d - 0.72) / 0.2), on = d < 0.02 ? 1 : back; return <g key={i}><path d={`M${Math.sign(x) * 74} 332Q${x} 336 ${x} ${360 + (on > 0.5 ? 14 : 0)}${on > 0 ? '' : `q${6 * wave(t, 6, i)} 12 0 26`}`} stroke="#5a240e" strokeWidth={5} fill="none" strokeLinecap="round" />{on > 0 && <g transform={`translate(${x} ${400}) scale(${on}) rotate(${wave(t, 3, i * 0.2) * 4})`}><path d="M-22 -20C-40 10 -34 44 0 46C34 44 40 10 22 -20Z" fill="#8a4a24" /><path d="M-24 -26H24L16 -14H-16Z" fill="#5a240e" /><path d="M-18 4C-22 20 -16 34 -4 38" stroke="#c98a5c" strokeWidth={6} fill="none" strokeLinecap="round" /></g>}</g>; })}
+      </g><circle r={TAU} cx={-20} cy={-20} />
+    </svg>
+  );
+};

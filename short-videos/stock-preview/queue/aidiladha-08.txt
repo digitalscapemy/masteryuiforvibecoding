@@ -13,3 +13,12 @@ K362-RamConstellation
 K363-DecoSunGate
 K364-ReedsBow
 K365-CageOpen
+K366-SandbagRelease
+K367-ChainToVine
+K368-CairnPath
+K369-BottleDesertTree
+K370-ForkedRoad
+K371-LadderStar
+K372-DoorInDesert
+K373-TreeMirrorRoots
+K374-PalmFromRock
