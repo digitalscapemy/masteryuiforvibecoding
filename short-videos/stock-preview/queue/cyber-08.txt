@@ -38,3 +38,13 @@ Y387-AutomatonTown
 Y388-PlasmaSphere
 Y389-ReactorCore
 Y390-SteelRolling
+Y391-PixelPlatform
+Y392-ParcelSorter
+Y393-MineVentilation
+Y394-TurbineBlueprint
+Y395-ScadaMimic
+Y396-RunnerRosette
+Y397-MosaicTrain
+Y398-DrawbridgeStitch
+Y399-TramRainWires
+Y400-InfrastructureRings
