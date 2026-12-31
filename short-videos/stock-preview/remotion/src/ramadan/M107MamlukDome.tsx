@@ -30,7 +30,7 @@ const SKY = Array.from({length: 46}, (_, i) => { const y = 40 + i * 15, a = r() 
 const DRUM = Array.from({length: 11}, (_, i) => { const a = ((i + 0.5) / 11) * Math.PI, x = CX - Math.cos(a) * RX * 0.985, w = Math.sin(a) * 34 + 5; return {x, w, dy: Math.sin(a) * 58}; });
 
 export const M107MamlukDome: React.FC = () => {
-  const t = useT();
+  const t = (useT() + 0.56) % 1;
   const ss = (x: number) => { const k = Math.min(1, Math.max(0, x)); return k * k * (3 - 2 * k); };
   const grow = ss((t - 0.02) / 0.5), fade = 1 - ss((t - 0.8) / 0.17), top = BY + 80 - (HT + 120) * grow;
   const sh = -300 + ss((t - 0.5) / 0.3) * 1300;

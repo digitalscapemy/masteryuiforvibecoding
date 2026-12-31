@@ -13,3 +13,8 @@ M112-HammamStars
 M113-ReedMudhif
 M114-SnowGlobeKazan
 M115-WoodenTatarMosque
+M116-DemakExploded
+M117-GonjongLine
+M118-WoodVineCarving
+M119-ToroganOkir
+M120-SixtyDomes

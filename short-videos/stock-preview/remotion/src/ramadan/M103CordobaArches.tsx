@@ -8,37 +8,37 @@ const sector = (cx: number, cy: number, r0: number, r1: number, a: number, b: nu
   const p = (r: number, q: number) => `${(cx + Math.cos(q) * r).toFixed(1)} ${(cy - Math.sin(q) * r).toFixed(1)}`;
   return `M${p(r0, a)}L${p(r1, a)}A${r1} ${r1} 0 0 0 ${p(r1, b)}L${p(r0, b)}A${r0} ${r0} 0 0 1 ${p(r0, a)}Z`;
 };
-const arcs = (cy: number, r0: number, r1: number, from: number, k: number, odd: number) => {
+const arcs = (n: number, cy: number, r0: number, r1: number, from: number, k: number, odd: number) => {
   let d = '';
-  for (let i = -N; i <= N; i++) for (let j = 0; j < k; j++) if (j % 2 === odd) {
+  for (let i = -n; i <= n; i++) for (let j = 0; j < k; j++) if (j % 2 === odd) {
     const a = from + ((Math.PI - 2 * from) * j) / k, b = from + ((Math.PI - 2 * from) * (j + 1)) / k;
     d += sector(i * SP, cy, r0, r1, a, b);
   }
   return d;
 };
-// koordinat: y=0 paras mata, lantai +230, siling -560
-const LOW = [arcs(-120, 158, 214, -0.2, 13, 0), arcs(-120, 158, 214, -0.2, 13, 1)];
-const UP = [arcs(-318, 166, 226, 0.02, 13, 1), arcs(-318, 166, 226, 0.02, 13, 0)];
-const xs = Array.from({length: 2 * N + 2}, (_, i) => (i - N - 0.5) * SP);
-const SHAFT = xs.map((x) => `M${x - 17} -30L${x - 20} 205H${x + 20}L${x + 17} -30Z`).join('');
-const SHL = xs.map((x) => `M${x - 12} -30L${x - 14} 205H${x - 5}L${x - 4} -30Z`).join('');
-const CAP = xs.map((x) => `M${x - 19} -28L${x - 40} -78H${x + 40}L${x + 19} -28ZM${x - 46} -96H${x + 46}V-76H${x - 46}ZM${x - 34} 230L${x - 26} 204H${x + 26}L${x + 34} 230Z`).join('');
-const PIER = xs.map((x) => `M${x - 36} -96H${x + 36}V-330H${x - 36}Z`).join('');
-const WALL = 'M' + -N * SP + ' -600H' + N * SP + 'V-318' + Array.from({length: 2 * N}, (_, i) => { const x = (N - i) * SP - SP / 2; return `H${x + 196}A196 196 0 0 0 ${x - 196} -318`; }).join('') + 'Z';
+// koordinat: y=0 paras mata, lantai +230, siling -560. Laluan dibina ikut bilangan gerbang yang nampak sahaja.
+const make = (n: number) => {
+  const xs = Array.from({length: 2 * n + 2}, (_, i) => (i - n - 0.5) * SP), j = (f: (x: number) => string) => xs.map(f).join('');
+  const low = [arcs(n, -120, 158, 214, -0.2, 13, 0), arcs(n, -120, 158, 214, -0.2, 13, 1)], up = [arcs(n, -318, 166, 226, 0.02, 13, 1), arcs(n, -318, 166, 226, 0.02, 13, 0)];
+  const shaft = j((x) => `M${x - 17} -30L${x - 20} 205H${x + 20}L${x + 17} -30Z`), cap = j((x) => `M${x - 19} -28L${x - 40} -78H${x + 40}L${x + 19} -28ZM${x - 46} -96H${x + 46}V-76H${x - 46}ZM${x - 34} 230L${x - 26} 204H${x + 26}L${x + 34} 230Z`);
+  const pier = j((x) => `M${x - 36} -96H${x + 36}V-330H${x - 36}Z`);
+  const wall = 'M' + -(n + 0.5) * SP + ' -600H' + (n + 0.5) * SP + 'V-318' + Array.from({length: 2 * n + 1}, (_, i) => { const x = (n - i) * SP; return `H${x + 196}A196 196 0 0 0 ${x - 196} -318`; }).join('') + 'Z';
+  return {n, xs, low, up, shaft, cap, pier, wall, hl: j((x) => `M${x - 12} -30L${x - 14} 205H${x - 5}L${x - 4} -30Z`)};
+};
+const SETS = Array.from({length: N + 1}, (_, n) => make(n));
 
-const ALL = WALL + PIER + UP[0] + UP[1] + LOW[0] + LOW[1] + SHAFT + CAP;
+const mx = (h: string, k: number) => { const v = parseInt(h.slice(1), 16), c = [v >> 16, (v >> 8) & 255, v & 255], d = [42, 15, 16]; return `rgb(${c.map((q, i) => Math.round(q + (d[i] - q) * k)).join(' ')})`; };
 
-const Row: React.FC<{dark: number}> = ({dark}) => (
-  <g>
-    <path d={WALL} fill="#d8b48a" /><path d={`M${-N * SP} -560H${N * SP}`} stroke="#7a4a2a" strokeWidth={26} /><path d={`M${-N * SP} -540H${N * SP}`} stroke="#e8c79a" strokeWidth={5} />
-    <path d={PIER} fill="url(#pier)" />
-    <path d={UP[0]} fill="#f3e3c4" /><path d={UP[1]} fill="#b2432c" />
-    <path d={LOW[0]} fill="#b83f28" /><path d={LOW[1]} fill="#f7e8cb" />
-    <path d={LOW[0] + UP[1]} fill="none" stroke="#6d2415" strokeWidth={1.6} opacity={0.5} />
-    <path d={SHAFT} fill="url(#shaft)" /><path d={SHL} fill="#fff" opacity={0.28} /><path d={CAP} fill="#c9a77c" stroke="#6b4a30" strokeWidth={2} />
-    {dark > 0 && <path d={ALL} fill="#2a0f10" opacity={dark} />}
-  </g>
-);
+const Row: React.FC<{dark: number; s: number; back?: boolean}> = ({dark, s, back}) => {
+  const p = SETS[Math.min(N, Math.max(1, Math.ceil(960 / (s * SP) + 0.1)))], e = (p.n + 0.5) * SP;
+  return (
+    <g>
+      <path d={p.wall} fill={mx('#d8b48a', dark)} /><path d={`M${-e} -560H${e}`} stroke={mx('#7a4a2a', dark)} strokeWidth={26} />
+      <path d={p.pier} fill={mx('#d3ab7e', dark)} /><path d={p.up[0]} fill={mx('#f3e3c4', dark)} /><path d={p.up[1]} fill={mx('#b2432c', dark)} /><path d={p.low[0]} fill={mx('#b83f28', dark)} /><path d={p.low[1]} fill={mx('#f7e8cb', dark)} />
+      <path d={p.shaft} fill={back ? mx('#8d6f78', dark) : 'url(#shaft)'} />{!back && <path d={p.hl} fill="#fff" opacity={0.28} />}<path d={p.cap} fill={mx('#c9a77c', dark)} stroke={mx('#6b4a30', dark)} strokeWidth={2} />
+    </g>
+  );
+};
 
 export const M103CordobaArches: React.FC = () => {
   const t = useT(), f = (t * 2) % 1, VX = 960, VY = 610;
@@ -48,7 +48,6 @@ export const M103CordobaArches: React.FC = () => {
     <AbsoluteFill style={{background: '#1a0c0c'}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
         <defs>
-          <linearGradient id="pier" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#e9cda1" /><stop offset="1" stopColor="#b98d62" /></linearGradient>
           <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8d6f78" /><stop offset="0.5" stopColor="#a98892" /><stop offset="1" stopColor="#5d434c" /></linearGradient>
           <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#f3c98c" /><stop offset="0.25" stopColor="#a8683f" /><stop offset="1" stopColor="#3b1c18" /></linearGradient>
           <linearGradient id="ce" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#200d0a" /><stop offset="1" stopColor="#c98b54" /></linearGradient>
@@ -66,11 +65,11 @@ export const M103CordobaArches: React.FC = () => {
         {rows.map((z, i) => {
           const s = pj(z), near = Math.min(1, Math.max(0, (z - 0.16) / 0.3)), fog = Math.max(0, Math.min(1, (z - 1.2) / (ROWS - 1.6)));
           return (
-            <g key={i} opacity={near * Math.min(1, (ROWS + 0.12 - z) / 0.9)}>
-              <g transform={`translate(${VX} ${VY}) scale(${pj(z + 0.13)})`}><Row dark={0.62} /></g>
+            <g key={i} opacity={near * Math.min(1, (ROWS + 0.12 - z) / 0.9) < 0.999 ? near * Math.min(1, (ROWS + 0.12 - z) / 0.9) : undefined}>
+              <g transform={`translate(${VX} ${VY}) scale(${pj(z + 0.13)})`}><Row dark={0.62} s={pj(z + 0.13)} back /></g>
               <g transform={`translate(${VX} ${VY}) scale(${s})`}>
-                {xs.map((x) => <ellipse key={x} cx={x + 40} cy={232} rx={92} ry={11} fill="#1a0a0a" opacity={0.42} />)}
-                <Row dark={Math.max(0, 0.3 - fog)} />
+                {SETS[Math.min(N, Math.max(1, Math.ceil(960 / (s * SP))))].xs.map((x) => <ellipse key={x} cx={x + 40} cy={232} rx={92} ry={11} fill="#1a0a0a" opacity={0.42} />)}
+                <Row dark={Math.max(0, 0.3 - fog)} s={s} />
                 {[-2, -1, 0, 1, 2].map((q) => <g key={q} transform={`translate(${q * SP} -170)`}><path d="M0 -150V0" stroke="#3a2210" strokeWidth={3} /><circle r={78} fill="url(#lp)" opacity={0.75} /><path d="M-16 -8H16L11 18H-11Z" fill="#ffe7ac" stroke="#7a4d1c" strokeWidth={3} /></g>)}
               </g>
               <rect width={W} height={H} fill="#f1b979" opacity={0.07 + fog * 0.1} />
