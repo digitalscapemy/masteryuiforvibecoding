@@ -37,7 +37,7 @@ export const F344CastNet: React.FC = () => {
       {/* bayang jaring di air */}
       {mesh('#12332f', 3, 0.34 * (0.25 + 0.75 * open), `translate(${-70 * alt - 8} ${110 * alt + 10})`)}
       {/* gelang percikan ketika mencecah */}
-      {hit >= 0 && [0, 0.12, 0.24].map((o, k) => { const v = Math.max(0, hit - o) / (1 - o); return v > 0 ? <circle key={k} cx={C.x} cy={C.y} r={450 + v * 330} fill="none" stroke="#f1ffe6" strokeWidth={13 * (1 - v)} opacity={1 - v} /> : null; })}
+      {hit >= 0 && [0, 0.12, 0.24].map((o, k) => { const v = Math.max(0, hit - o) / (1 - o); return v > 0 ? <circle key={k} cx={C.x} cy={C.y} r={450 + v * 330} fill="none" stroke="#f1ffe6" strokeWidth={13 * (1 - v)} opacity={(1 - v) * Math.min(1, v * 7)} /> : null; })}
       {hit >= 0 && hit < 0.5 && Array.from({length: SP * 2}, (_, i) => { const v = hit / 0.5, a = (i / (SP * 2)) * TAU, d = 460 + v * (70 + (i % 5) * 16); return <circle key={i} cx={C.x + Math.cos(a) * d} cy={C.y + Math.sin(a) * d} r={(9 + (i % 3) * 4) * Math.sin(Math.PI * v)} fill="#f1ffe6" />; })}
       <path d={`M${Array.from({length: SP + 1}, (_, i) => f(P(i, RG))).join('L')}Z`} fill="url(#nt)" />
       {/* tali tarik */}
