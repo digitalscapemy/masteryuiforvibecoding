@@ -44,3 +44,7 @@ F043-MushroomLogs
 F044-GrapeTrellis
 F045-AppleCrate
 F046-MarketStall
+F047-VeggieKnolling
+F048-HayBales
+F049-SmartCollar
+F050-BiogasLoop
