@@ -19,7 +19,7 @@ const lit = (k: number, R: number) => {
 };
 
 const Tile: React.FC<{a: number; k: number; n: number}> = ({a, k, n}) => {
-  const q = (a * Math.PI) / 180, c = Math.cos(q), s = Math.sin(q), f = c >= 0, cx = Math.max(0.02, Math.abs(c)), sg = f ? 1 : -1, z = 1 + 0.1 * Math.abs(s), sk = -s * sg * 0.13, off = s * sg * 13;
+  const q = (a * Math.PI) / 180, c = Math.cos(q), s = Math.sin(q), f = c >= 0, cx = Math.max(0.045, Math.abs(c)), sg = f ? 1 : -1, z = 1 + 0.1 * Math.abs(s), sk = -s * sg * 0.13, off = s * sg * 13;
   const m = (o: number) => `matrix(${cx * z} ${sk * z} 0 ${z} ${o * z} 0)`;
   return (
     <g>
