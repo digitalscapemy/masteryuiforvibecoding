@@ -15,8 +15,8 @@ const Riso: React.FC<{d: string; c: string; sh?: string; clip: string}> = ({d, c
 export const F271BenchVise: React.FC = () => {
   const t0 = useT(), t = (t0 + 0.36) % 1;
   const shut = ss((t - 0.04) / 0.17) * (1 - ss((t - 0.8) / 0.17)), gap = 58 + (1 - shut) * 118;
-  const on = ss((t - 0.23) / 0.05) * (1 - ss((t - 0.75) / 0.05)), ph = (t - 0.27) * 4 / 0.48, stroke = t > 0.27 && t < 0.75 ? Math.sin(ph * TAU) : 0, cutting = on * (Math.cos(ph * TAU) > 0 && t > 0.27 && t < 0.75 ? 1 : 0);
-  const fx = X0 + 30 + stroke * 150, fy = 262 - (1 - on) * 150 - (cutting ? 0 : 9 * on), hang = shut * 1080;
+  const on = ss((t - 0.23) / 0.05) * (1 - ss((t - 0.75) / 0.05)), ph = (t - 0.27) * 4 / 0.48, stroke = t > 0.27 && t < 0.75 ? Math.sin(ph * TAU) : 0, act = ss((t - 0.27) / 0.025) * (1 - ss((t - 0.725) / 0.025)), cutting = act * ss(Math.cos(ph * TAU) * 1.6 + 0.5);
+  const fx = X0 + 30 + stroke * 150, fy = 262 - (1 - on) * 150 - 9 * on * (1 - cutting), hang = shut * 1080;
   const mx = X0 + gap; // muka rahang bergerak
   const hl = Math.cos((hang * Math.PI) / 180), hz = Math.sin((hang * Math.PI) / 180);
   return (
@@ -41,7 +41,7 @@ export const F271BenchVise: React.FC = () => {
         <Riso clip="f271" d={`M740 520C740 480 780 470 820 468L900 420H${X0}V690H790C752 690 740 660 740 620Z`} c={T1} sh={`M740 620H${X0}V700H740ZM${X0 - 60} 420H${X0}V700H${X0 - 60}Z`} /><path d="M770 540C770 510 800 500 830 496L904 452" stroke={CR} strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.75} />
         <rect x={X0 - 22} y={JY - 6} width={26} height={96} fill={CR} /><path d={Array.from({length: 7}, (_, i) => `M${X0 - 20} ${JY + 4 + i * 13}h22`).join('')} stroke={T2} strokeWidth={4} />
         {/* bilah kerja berdiri atas rel */}
-        <g><path d={`M${X0 + 8} 594V300L${X0 + 30} 268L${X0 + 52} 300V594Z`} fill="#8fd0cf" /><path d={`M${X0 + 8} 594V300L${X0 + 30} 268V594Z`} fill="#c8ebe4" /><path d={`M${X0 + 8} 300L${X0 + 30} 268L${X0 + 52} 300`} stroke={cutting ? PK : CR} strokeWidth={7} fill="none" strokeLinejoin="round" /><circle cx={X0 + 30} cy={372} r={11} fill={T2} /></g>
+        <g><path d={`M${X0 + 8} 594V300L${X0 + 30} 268L${X0 + 52} 300V594Z`} fill="#8fd0cf" /><path d={`M${X0 + 8} 594V300L${X0 + 30} 268V594Z`} fill="#c8ebe4" /><path d={`M${X0 + 8} 300L${X0 + 30} 268L${X0 + 52} 300`} stroke={cutting > 0.5 ? PK : CR} strokeWidth={7} fill="none" strokeLinejoin="round" /><circle cx={X0 + 30} cy={372} r={11} fill={T2} /></g>
         {/* rahang bergerak */}
         <Riso clip="m271" d={`M${mx} 420H${mx + 86}L${mx + 150} 500V640C${mx + 150} 676 ${mx + 130} 690 ${mx + 100} 690H${mx}Z`} c={T1} sh={`M${mx + 84} 420H${mx + 160}V700H${mx + 84}ZM${mx} 648H${mx + 150}V700H${mx}Z`} /><rect x={mx - 4} y={JY - 6} width={26} height={96} fill={CR} /><path d={Array.from({length: 7}, (_, i) => `M${mx - 2} ${JY + 4 + i * 13}h22`).join('')} stroke={T2} strokeWidth={4} />
         {/* kepala skru dan batang pemegang berputar */}
@@ -49,7 +49,7 @@ export const F271BenchVise: React.FC = () => {
         {/* kikir */}
         <g transform={`translate(${fx} ${fy}) rotate(${(1 - on) * -9})`}><path d="M-290 -17H250L292 -4V5L250 13H-290Z" fill={T2} /><path d="M-284 -17H250L292 -4H-284Z" fill={T1} /><path d={Array.from({length: 40}, (_, i) => `M${-270 + i * 13} 12l13 -27`).join('')} stroke={CR} strokeWidth={2.6} opacity={0.7} /><path d="M-290 -11L-352 -7V5L-290 9Z" fill={T2} /><path d="M-344 -20C-400 -40 -490 -32 -520 -18C-540 -6 -540 8 -520 18C-490 32 -400 36 -344 18Z" fill={PK} /><path d="M-370 -16C-420 -28 -480 -22 -508 -10" stroke={CR} strokeWidth={8} fill="none" strokeLinecap="round" /><rect x={-356} y={-21} width={20} height={41} rx={4} fill={YL} /></g>
         {/* serbuk besi */}
-        {FIL.map((f, i) => { const q = (t0 * f.k + f.p) % 1, a = Math.min(1, q * 9, (1 - q) * 5) * on * (t > 0.27 && t < 0.75 ? 1 : 0), x = X0 + 30 + f.vx * 150 * q, y = 276 - (60 + f.v * 90) * q + 620 * q * q; return a > 0.02 && y < 836 && <path key={i} transform={`translate(${x} ${y}) rotate(${q * 500 + i * 40})`} d={`M${-f.r} 0L0 ${-f.r * 1.4}L${f.r} 0L0 ${f.r * 1.4}Z`} fill={i % 3 ? PK : T2} opacity={a} />; })}
+        {FIL.map((f, i) => { const q = (t0 * f.k + f.p) % 1, a = Math.min(1, q * 9, (1 - q) * 5) * act, x = X0 + 30 + f.vx * 150 * q, y = 276 - (60 + f.v * 90) * q + 620 * q * q; return a > 0.02 && y < 836 && <path key={i} transform={`translate(${x} ${y}) rotate(${q * 500 + i * 40})`} d={`M${-f.r} 0L0 ${-f.r * 1.4}L${f.r} 0L0 ${f.r * 1.4}Z`} fill={i % 3 ? PK : T2} opacity={a} />; })}
         <path d={`M${X0 - 90} 836C${X0 - 60} ${820 - 8 * on} ${X0 + 110} ${818 - 8 * on} ${X0 + 150} 836Z`} fill={T2} />
         {/* nat dan sepana kecil atas bangku */}
         <g transform="translate(1610 806)"><path d={Array.from({length: 6}, (_, i) => `${i ? 'L' : 'M'}${Math.cos((i * TAU) / 6) * 40} ${Math.sin((i * TAU) / 6) * 26}`).join('') + 'Z'} fill={T1} /><ellipse rx={17} ry={10} fill={CR} /></g><g transform="translate(1740 814)"><rect x={-50} y={-10} width={130} height={22} rx={8} fill={YL} /><rect x={60} y={-24} width={34} height={50} rx={8} fill={T1} /></g>

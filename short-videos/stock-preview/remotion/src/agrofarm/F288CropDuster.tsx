@@ -49,7 +49,7 @@ export const F288CropDuster: React.FC = () => {
           <linearGradient id="v288" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff3c9" stopOpacity=".26" /><stop offset=".5" stopColor="#fff3c9" stopOpacity="0" /><stop offset="1" stopColor="#1f3320" stopOpacity=".34" /></linearGradient></defs>
         <g transform="rotate(-9 960 540) translate(-90 -60)">
           <rect x={-200} y={-200} width={2600} height={1700} fill="#f1e6c4" />
-          {Array.from({length: NR * 2}, (_, r) => { const y = (r - NR) * GY + dy; return y < 1340 && y > -430 && <g key={r}>{Array.from({length: NC}, (_, c) => <g key={c} transform={`translate(${c * GX - 40} ${y})`}><Patch k={CELL[r % NR][c]} id={(r % NR) * 10 + c} /></g>)}</g>; })}
+          {Array.from({length: NR * 2 + 3}, (_, n) => { const r = n - 3, y = (r - NR) * GY + dy, R = ((r % NR) + NR) % NR; return y < 1340 && y > -430 && <g key={r}>{Array.from({length: NC}, (_, c) => <g key={c} transform={`translate(${c * GX - 40} ${y})`}><Patch k={CELL[R][c]} id={R * 10 + c} /></g>)}</g>; })}
           {/* sungai/jalan fabrik biru melintang dua kali setiap loop */}
           {[-1, 0, 1].map((k) => <g key={k} transform={`translate(0 ${dy + k * PER})`}><path d="M-100 560C300 500 600 660 1000 600S1700 520 2300 610" stroke="#fff8e4" strokeWidth={66} fill="none" /><path d="M-100 560C300 500 600 660 1000 600S1700 520 2300 610" stroke="#5fb0cf" strokeWidth={50} fill="none" /><path d="M-100 560C300 500 600 660 1000 600S1700 520 2300 610" stroke="#c9ecf5" strokeWidth={4} fill="none" strokeDasharray="16 10" /></g>)}
         </g>
