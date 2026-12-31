@@ -1,0 +1,42 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Plat botani antik: bunga berpasu membuka kelopak mendedahkan kanta kamera tersembunyi yang mengimbas. */
+const INK = '#2d2a1c';
+const FOX = (() => { const r = mulberry32(5); return Array.from({length: 46}, () => [r() * W, r() * H, 3 + r() * 26, r()]); })();
+const petal = (l: number, w: number) => `M0 0C${-w * 0.5} ${-l * 0.2} ${-w} ${-l * 0.62} ${-w * 0.34} ${-l * 0.94}Q0 ${-l * 1.06} ${w * 0.34} ${-l * 0.94}C${w} ${-l * 0.62} ${w * 0.5} ${-l * 0.2} 0 0Z`;
+const veins = (l: number, w: number) => [-0.55, -0.28, 0, 0.28, 0.55].map((k) => `M0 ${-l * 0.12}Q${k * w * 1.1} ${-l * 0.5} ${k * w * 0.62} ${-l * (0.9 - Math.abs(k) * 0.16)}`).join('');
+const hat = (l: number, w: number) => Array.from({length: 9}, (_, i) => `M${w * 0.18} ${-l * (0.25 + i * 0.07)}l${w * 0.34} ${-l * 0.05}`).join('');
+const Leaf: React.FC<{x: number; y: number; a: number; l: number; c: string; f?: number}> = ({x, y, a, l, c, f = 1}) => <g transform={`translate(${x} ${y}) rotate(${a}) scale(${f} 1)`}><path d={`M0 0C-${l * 0.3} -${l * 0.24} -${l * 0.26} -${l * 0.74} 0 -${l}C${l * 0.26} -${l * 0.74} ${l * 0.3} -${l * 0.24} 0 0Z`} fill={c} stroke={INK} strokeWidth={3} /><path d={`M0 0C${l * 0.3} -${l * 0.24} ${l * 0.26} -${l * 0.74} 0 -${l}Z`} fill={INK} opacity={0.2} /><path d={`M0 0V-${l * 0.94}${Array.from({length: 7}, (_, i) => `M0 -${l * (0.14 + i * 0.11)}q-${l * 0.1} -${l * 0.06} -${l * 0.15} -${l * 0.13}M0 -${l * (0.14 + i * 0.11)}q${l * 0.1} -${l * 0.06} ${l * 0.15} -${l * 0.13}`).join('')}`} stroke={INK} strokeWidth={2} fill="none" opacity={0.75} /></g>;
+
+export const Y343HiddenCamBloom: React.FC = () => {
+  const t = useT(), o0 = 0.5 - 0.5 * Math.cos(TAU * t), open = o0 * o0 * (3 - 2 * o0), sway = 1.8 * wave(t, 1, 0.2), X = 640, Y = 370, look = wave(t, 2) * open;
+  const ring = (n: number, l: number, w: number, c: string, off: number, lag: number) => Array.from({length: n}, (_, i) => { const a = (i / n) * 360 + off, k = Math.min(1, Math.max(0, open * 1.3 - lag)), sy = 0.34 + 0.66 * k; return <g key={`${off}${i}`} transform={`rotate(${a}) translate(0 ${-26 * k}) scale(${0.62 + 0.38 * k} ${sy})`}><path d={petal(l, w)} fill={c} stroke={INK} strokeWidth={3} /><path d={veins(l, w)} stroke="#7d1f1b" strokeWidth={2} fill="none" opacity={0.6} /><path d={hat(l, w)} stroke={INK} strokeWidth={1.8} opacity={0.4} /></g>; });
+  return (
+    <AbsoluteFill style={{background: '#efe3c6'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+        <defs><radialGradient id="p" cx="0.45" cy="0.45" r="0.8"><stop offset="0" stopColor="#f8f0da" /><stop offset="0.75" stopColor="#ecdcb6" /><stop offset="1" stopColor="#cfb583" /></radialGradient><radialGradient id="ln" cx="0.38" cy="0.34" r="0.8"><stop offset="0" stopColor="#6f86c9" /><stop offset="0.35" stopColor="#27305f" /><stop offset="1" stopColor="#0a0b16" /></radialGradient><linearGradient id="bm" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1150" y2="0"><stop offset="0" stopColor="#d3382c" stopOpacity="0.5" /><stop offset="1" stopColor="#d3382c" stopOpacity="0" /></linearGradient><linearGradient id="pt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#d98d5b" /><stop offset="0.35" stopColor="#c87545" /><stop offset="1" stopColor="#7f4022" /></linearGradient></defs>
+        <rect width={W} height={H} fill="url(#p)" />{FOX.map(([x, y, r, k], i) => <circle key={i} cx={x} cy={y} r={r} fill="#a8803f" opacity={0.05 + k * 0.06} />)}
+        <path d="M44 44H1876V1036H44ZM60 60H1860V1020H60Z" fill="none" stroke={INK} strokeWidth={3} opacity={0.7} />
+        {/* lakaran bahagian di kanan: benih, putik, kanta keratan */}
+        <g opacity={0.8}>{[[1610, 830, 0], [1735, 850, 1]].map(([x, y, k]) => <g key={k} transform={`translate(${x} ${y}) rotate(${3 * wave(t, 1, k * 0.3)})`}>{k ? <><path d="M0 60C-40 40 -46 -20 0 -70C46 -20 40 40 0 60Z" fill="#8fa05a" stroke={INK} strokeWidth={3} /><path d="M0 60V-60M-16 44C-28 10 -20 -30 0 -60M16 44C28 10 20 -30 0 -60" stroke={INK} strokeWidth={2} fill="none" /><path d="M0 -70Q12 -100 0 -120" stroke="#b8392c" strokeWidth={7} fill="none" strokeLinecap="round" /></> : <><circle r={46} fill="#d9cba4" stroke={INK} strokeWidth={3} /><circle r={30} fill="none" stroke={INK} strokeWidth={2.5} /><circle r={16} fill="#27305f" stroke={INK} strokeWidth={2.5} /><path d="M-60 0H-46M46 0H60M0 -60V-46M0 46V60" stroke={INK} strokeWidth={2.5} /></>}</g>)}<path d="M1540 930H1800" stroke={INK} strokeWidth={2.5} /><path d="M1540 922V938M1800 922V938M1670 924V936" stroke={INK} strokeWidth={2.5} /></g>
+        {/* pasu */}
+        <ellipse cx={X + 20} cy={962} rx={230} ry={22} fill={INK} opacity={0.3} /><path d="M480 748H800L760 958H520Z" fill="url(#pt)" stroke={INK} strokeWidth={4} /><path d="M464 706H816V756H464Z" fill="url(#pt)" stroke={INK} strokeWidth={4} />{Array.from({length: 17}, (_, i) => <path key={i} d={`M${690 + i * 6.3} ${762 + i * 1.4}L${672 + i * 5.6} 952`} stroke={INK} strokeWidth={1.8} opacity={0.5} />)}{Array.from({length: 26}, (_, i) => <path key={i} d={`M${474 + i * 13.2} 712v38`} stroke={INK} strokeWidth={1.8} opacity={0.35} />)}<path d="M470 706Q640 676 810 706Z" fill="#4a3322" stroke={INK} strokeWidth={4} />
+        <circle cx={560} cy={862} r={9} fill={wave(t, 4) > 0 ? '#d3382c' : '#5d1a14'} stroke={INK} strokeWidth={3} />
+        {/* batang + daun */}
+        <g transform={`rotate(${sway} ${X} 700)`}>
+          <path d={`M${X} 700C${X - 40} 600 ${X + 36} 500 ${X} ${Y}`} fill="none" stroke={INK} strokeWidth={26} /><path d={`M${X} 700C${X - 40} 600 ${X + 36} 500 ${X} ${Y}`} fill="none" stroke="#6b8a45" strokeWidth={19} /><path d={`M${X + 5} 700C${X - 34} 600 ${X + 42} 500 ${X + 5} ${Y}`} fill="none" stroke={INK} strokeWidth={4} opacity={0.4} strokeDasharray="8 7" />
+          <Leaf x={X - 14} y={640} a={-66 + 3 * wave(t, 2)} l={270} c="#557a3c" /><Leaf x={X + 4} y={600} a={62 + 3 * wave(t, 2, 0.3)} l={250} c="#6b8a45" /><Leaf x={X - 4} y={690} a={-104 + 2 * wave(t, 2, 0.5)} l={210} c="#44683a" /><Leaf x={X + 4} y={690} a={102 + 2 * wave(t, 2, 0.7)} l={220} c="#557a3c" />
+          {/* pancaran */}
+          <g transform={`translate(${X} ${Y}) rotate(${look * 17 + 3})`} opacity={open}><path d="M40 -16L1150 -190V190L40 16Z" fill="url(#bm)" /><path d="M60 0H1060" stroke="#d3382c" strokeWidth={3.5} strokeDasharray="20 14" strokeDashoffset={-t * 34 * 18} opacity={0.8} />{[300, 520, 740].map((q) => <path key={q} d={`M${q} ${-q * 0.155}A${q} ${q} 0 0 1 ${q} ${q * 0.155}`} fill="none" stroke="#d3382c" strokeWidth={2.5} opacity={0.6} />)}</g>
+          <g transform={`translate(${X} ${Y})`}>{ring(8, 268, 92, '#b9433a', 0, 0)}{ring(8, 214, 78, '#d3675a', 22.5, 0.1)}{ring(7, 152, 60, '#e59a86', 10, 0.2)}
+            <circle r={40 + 34 * open} fill="#d6b45a" stroke={INK} strokeWidth={3.5} />{Array.from({length: 24}, (_, i) => { const a = (i / 24) * TAU, r1 = 38 + 26 * open; return <g key={i}><path d={`M${Math.cos(a) * r1} ${Math.sin(a) * r1}L${Math.cos(a) * (r1 + 26 * open)} ${Math.sin(a) * (r1 + 26 * open)}`} stroke={INK} strokeWidth={3} /><circle cx={Math.cos(a) * (r1 + 28 * open)} cy={Math.sin(a) * (r1 + 28 * open)} r={5.5} fill="#e8c553" stroke={INK} strokeWidth={2} /></g>; })}
+            <circle r={57 * open + 8} fill="#3a3a44" stroke={INK} strokeWidth={4} /><circle r={46 * open + 5} fill="url(#ln)" stroke="#8a8a98" strokeWidth={3} /><g transform={`translate(${look * -2 + 6 * open} ${look * 8})`}><circle r={22 * open + 2} fill="#0a0b16" /><circle r={(9 + 3 * wave(t, 6)) * open} fill="#e8463a" /></g><ellipse cx={-17} cy={-19} rx={12 * open} ry={8 * open} fill="#fff" opacity={0.8} transform="rotate(-35 -17 -19)" /></g>
+        </g>
+        {/* rama-rama kertas kecil */}
+        {[0, 1].map((i) => { const a = TAU * (t + i * 0.5), x = 1180 + Math.cos(a) * 190 + i * 160, y = 330 + Math.sin(a * 2) * 90 + i * 130, w = 0.25 + 0.75 * Math.abs(wave(t, 14, i * 0.3)); return <g key={i} transform={`translate(${x} ${y}) rotate(${20 * Math.cos(a)})`}>{[-1, 1].map((s) => <g key={s} transform={`scale(${s * w} 1)`}><path d="M2 0C10 -50 66 -60 62 -20C60 4 30 8 2 2C36 8 46 42 24 44C10 44 4 20 2 4Z" fill={i ? '#7f9bb0' : '#d6a24a'} stroke={INK} strokeWidth={2.5} /><path d="M6 -4Q30 -30 50 -32M6 8Q20 20 26 34" stroke={INK} strokeWidth={1.8} fill="none" /></g>)}<path d="M0 -14V20M0 -14L-9 -30M0 -14L9 -30" stroke={INK} strokeWidth={4} strokeLinecap="round" /></g>; })}
+      </svg>
+    </AbsoluteFill>
+  );
+};

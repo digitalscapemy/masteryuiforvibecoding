@@ -35,3 +35,11 @@ Y334-MemoryCardMelt
 Y335-BatteryDrain
 Y336-ChipWormApple
 Y337-CoffeeMachineRansom
+Y338-PetFeederSpill
+Y339-MowerCropGlitch
+Y340-DashcamGlitchRoad
+Y341-HoloProjector
+Y342-PatchConveyor
+Y343-HiddenCamBloom
+Y344-FaradayPouch
+Y345-LostPhoneBeach
