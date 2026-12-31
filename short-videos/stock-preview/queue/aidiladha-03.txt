@@ -3,3 +3,16 @@ K102-TawafLights
 K103-GoldenDoor
 K104-KiswahStitch
 K105-MaqamCrystal
+K106-MizabRain
+K107-PorticoFans
+K108-MakkahTerraces
+K109-SaiCorridor
+K110-ZamzamSection
+K111-ZamzamDispensers
+K112-ZamzamConveyor
+K113-MinaTents
+K114-TentInterior
+K115-TentBlueprint
+K116-ArafahHill
+K117-MistTrees
+K118-UmbrellaStream
