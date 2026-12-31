@@ -1,0 +1,10 @@
+W301-ShutFactory
+W302-ShopShutter
+W303-EmptyBoardroom
+W304-DeskBox
+W305-ConveyorHalt
+W306-ContainerWall
+W307-AnchoredShips
+W308-SupplyRoute
+W309-RobotArmIdle
+W310-NightOffice
