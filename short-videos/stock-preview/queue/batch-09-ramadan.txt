@@ -19,3 +19,14 @@ M418-AttarVialWheel
 M419-FloatingPetalsBowl
 M420-FrankincenseEmber
 M421-ReedDiffuser
+M422-GulabSprinkler
+M423-MosaicGlobeLamp
+M424-ClayOilLamps
+M425-ShadowCarousel
+M426-GourdLampDots
+M427-MamlukLamp
+M428-PetromaxMoths
+M430-RattanPendant
+M431-SnowGlobe
+M432-MusallaCorner
+M433-MushafSpinesWave
