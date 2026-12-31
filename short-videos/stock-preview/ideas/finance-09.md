@@ -1,23 +1,23 @@
 # finance-09: risiko, dasar dan pemulihan (W401–W450)
 - W401-BrassBalance: neraca loyang syiling lawan batu retak | palang condong bergilir, syiling mendarat | meja studio gelap | depan | glossy realis gradient | loyang, hijau gelap | kiri
-- W402-StormBarometer: barometer loyang | jarum lonjak ribut ke cerah, ikon cuaca bertukar | dinding kayu kapal | makro depan | instrumen vintaj | loyang, biru laut | kanan
+- W402-PeriscopeScan: periskop muncul dari laut merah | naik, menoleh kiri kanan, garis ombak carta | lautan carta | paras air | ilustrasi vintaj hidraulik | loyang, merah, krim | kiri
 - W403-UmbrellaArrows: payung melindungi timbunan syiling | hujan anak panah merah melantun | lembah kertas | depan rendah | papercut berlapis | merah, krim, teal | kiri
 - W404-ConcreteSprout: tunas memecah konkrit | tumbuh, daun buka, serpihan terangkat | lantai bandar | dekat paras tanah | claymation-look | kelabu, hijau terang | kanan
 - W405-LifebuoyGreatWave: pelampung menyelamatkan syiling dalam ombak | naik turun ombak bergulung | laut lepas | sisi | cetak kayu Jepun | indigo, krim, jingga | langit kanan
 - W406-SafetyNetBounce: jaring keselamatan menangkap syiling | jaring melendut dan melantun | antara dua tiang | sisi | line art satu warna | putih, hitam, emas | atas
 - W407-ChessKingGuard: raja catur dikawal bidak | bidak bergerak menutup garis serangan benteng merah | papan catur | isometrik tinggi | low-poly | navy, gading, merah | atas kiri
 - W408-BridgeRepair: jambatan putus dibaiki | papan demi papan dipasang kren | gaung sungai | isometrik | isometrik mainan | pasir, teal, oren | atas kiri
-- W409-CliffCarabiner: karabiner dan tali di tebing | tali menegang, karabiner berayun, batu kecil jatuh | tebing granit | makro sisi | lakaran pensel crosshatch | grafit, merah | kanan
-- W410-KintsugiPiggy: tabung khinzir seramik retak | jahitan emas mengalir menutup retak | rak seramik | tiga suku | seramik kintsugi | putih seladon, emas | kiri
-- W411-BeaconBuoy: boya suar atas terumbu | lampu berputar, boya terangguk | malam berombak | paras air | linocut dua warna | hitam, kuning | kiri
+- W409-KeystoneArch: batu kunci melengkapkan gerbang batu | batu kunci turun masuk, sela merapat | tapak binaan bukit | depan | lakaran pensel crosshatch | grafit, merah | kanan
+- W410-NestEggStorm: telur emas dalam sarang burung | dahan melentur, daun terbang, sarang bertahan | pokok ribut | sisi | pastel minyak | biru kelabu, emas | kiri
+- W411-OwlLookout: burung hantu berjaga | kepala menoleh, mata berkelip, bulan awan lalu | dahan malam | depan | linocut dua warna | hitam, kuning | kiri
 - W412-SoftLanding: kapal terbang mendarat lembut | landasan bergulung, kapal turun dan mencecah | lapangan terbang senja | sisi belakang | risograph | pink, biru, krim | atas
 - W413-ShockSpring: penyerap hentak | spring mampat dan kembali, garis daya | lukisan teknikal | keratan depan | blueprint | biru, putih | kanan
 - W414-SeawallShapes: benteng laut menahan ombak merah | ombak separuh bulatan menghempas dan surut | pantai abstrak | sisi | Bauhaus geometri | merah, biru, kuning, krim | atas kanan
-- W415-PolicyLever: tuil dasar pada panel kawalan | tuil turun naik, meter dan lampu ikut | bilik kawalan 1960-an | depan | retro mid-century | mint, krim, oren | kanan
+- W415-ToasterRebound: pembakar roti melontar bar carta | bar melompat naik turun, tuil ikut | dapur 1960-an | depan | retro mid-century | mint, krim, oren | kanan
 - W416-GoldValve: injap membuka aliran emas cair | roda injap berputar, paip terisi | bawah kota | keratan rentas | keratan rentas grafik | arang, emas | atas kiri
 - W417-BandagedChart: garis carta berplaster | carta terluka bertampal, sembuh dan naik | kad notis | depan | pelekat vektor die-cut | ungu muda, hijau, kulit | bawah kiri
 - W418-PhoenixGlass: burung phoenix bangkit | sayap bernyala jalur demi jalur | tingkap katedral abstrak | depan | stained glass | merah delima, amber, kobalt | tepi kiri
-- W419-RiskSeesaw: jongkang-jongkit risiko dan ganjaran | bola merah dan kiub biru bertukar berat | pentas kosong | sisi | Memphis 80-an | pink, kuning, turquoise | atas
+- W419-RiskJuggle: bentuk geometri dilambung antara dua tanjakan | lengkung lontaran berterusan | pentas kosong | sisi | Memphis 80-an | pink, kuning, turquoise | atas
 - W420-TightropeCoin: syiling berjalan atas tali tegang | berguling dengan palang imbang | antara dua puncak menara | jauh sisi | siluet senja | jingga, ungu | atas
 - W421-FirebreakAerial: jalur pemisah api | muka api menjilat dan berhenti di jalur | hutan pain | atas menegak | udara ilustrasi | hijau tua, arang, api | kanan hijau
 - W422-EggBaskets: telur dibahagi ke banyak bakul | telur melompat antara bakul satu demi satu | meja linen | top-down | gouache | biru telur, jerami, linen | atas kiri
@@ -27,25 +27,25 @@
 - W426-SandbagVault: beg pasir mengelilingi peti besi | air naik, beg tambah satu demi satu | halaman banjir | tiga suku depan | tekstur gouache | kaki, biru lumpur | atas
 - W427-CrashTestPiggy: tabung uji langgar dengan beg udara | kereta sorong melanggar, beg udara kembang | makmal uji | sisi | flat grafik amaran | kuning, hitam, pink | atas kanan
 - W428-SignalRoad: lampu isyarat dan jalan anak panah | merah, kuning, hijau; anak panah bergerak ikut | simpang malam | depan | neon | merah, hijau, hitam | kiri
-- W429-MarketBreaker: suis pemutus litar | suis terpelanting, blok gelap, reset, blok menyala | papan elektrik | isometrik | isometrik glossy | kelabu, lime | kanan
-- W430-AntStorehouse: semut menyimpan syiling dalam sarang | barisan semut turun ke bilik stor | bawah tanah | keratan rentas | kartun keratan tanah | terakota, emas | atas langit
+- W429-FoamRescue: pemadam api menyembur buih ke carta terbakar | api mengecil, buih menutup | platform | isometrik | isometrik glossy | merah, putih, teal | kanan
+- W430-MountainReserve: stor simpanan dalam gunung salji | lif membawa balang syiling ke rak | gunung kutub | keratan rentas | kartun keratan tanah | ais, terakota, emas | atas langit
 - W431-SquirrelReserve: tupai menyimpan biji oak emas | tupai memasukkan biji ke lubang pokok | hutan luruh | sisi dekat | cat air | karat, zaitun | kiri
 - W432-BatteryBuffer: bateri kaca berisi syiling | paras syiling dicas dan dinyahcas | lantai bercermin | depan rendah | kaca glossy | biru elektrik, emas | kiri
-- W433-SnailClimb: siput mendaki garis carta | siput bergerak perlahan, jejak bersinar | carta tangga | sisi | mozek | teal, pasir, emas | atas kiri
+- W433-BeaverDam: memerang membina empangan | dahan disusun, air beralun, ekor menepuk | sungai hutan | sisi | mozek | teal, coklat, emas | atas kiri
 - W434-PangolinCurl: tenggiling menggulung jadi bola perisai | gulung, buka, anak panah melantun | tanah merah | sisi | bordir benang | coklat, hijau lumut | kanan
 - W435-MendedChart: jarum menjahit carta koyak | jahitan bergerak merentas koyakan | kain denim | makro top-down | tekstil denim | indigo, benang jingga | bawah
 - W436-TrampolineRebound: bola melantun atas trampolin | jatuh, regang, naik lebih tinggi | latar pejal | sisi | motion grafik minimal | koral, navy | kanan
-- W437-BallastBalloon: belon udara membuang pemberat | beg pasir jatuh, belon naik | atas awan | sisi | kolaj majalah | krim, merah, biru | kiri
+- W437-PolicyMultitool: pisau serbaguna membuka alat | bilah, pemutar, kunci, gunting terbuka bergilir | latar kertas | depan | kolaj majalah | krim, merah, biru | kiri
 - W438-BurntFieldShoots: pucuk hijau di ladang hangus | pucuk naik berbaris, abu melayang | ladang hangus | perspektif rendah | tinta dan basuhan | arang, hijau limau | langit
 - W439-HermitCrabMove: umang-umang tukar cengkerang | keluar cengkerang lama, masuk baru lebih besar | pantai | sisi | vektor kartun pantai | koral, aqua | atas
 - W440-PortfolioDonut: carta donut 3D diimbang semula | hirisan mengembang mengecut dan terangkat | studio putih | tiga suku | 3D canvas matte | pastel, navy | kanan
 - W441-GlassDomeHail: kubah kaca melindungi rumah kecil | hujan batu melantun, kilat jauh | padang gelap | depan | kaca realis | biru ribut, hangat | kiri
 - W442-TugboatRescue: bot tunda menarik kapal kontena kandas | tali tegang, kapal bergerak sedikit, baling air | muara | sisi | poster retro kapal | merah bata, teal, krim | atas
-- W443-ScaffoldColumn: tiang klasik retak dalam perancah | lif naik turun, batu retak terisi | dataran institusi | elevasi depan | line art seni bina | krim, dakwat biru | kiri kanan
+- W443-SurgeBarrier: pintu banjir berputar menutup muara | sektor pintu naik, ombak tertahan | muara sungai | elevasi depan | line art seni bina | krim, dakwat biru | atas
 - W444-JumpStartGear: kabel penghidup menghidupkan enjin gear | percikan, gear mula berputar | bengkel | depan | pop art halftone | kuning, cyan, merah | atas kiri
 - W445-ForgeBellows: belos meniup bara | belos kembang kempis, bara menyala, percik naik | relau tukang besi | sisi | chiaroscuro lukisan | hitam, jingga | atas kanan
 - W446-RiskHeatmap: matriks risiko | sel naik turun merah ke hijau, penanda bergerak | satah data | isometrik | infografik isometrik | merah, amber, hijau, slate | atas kiri
 - W447-ForecastFan: kipas laluan kebarangkalian | garisan bercabang dari satu titik | skrin data | depan | canvas garis data | biru malam, cyan, jingga | bawah kiri
-- W448-GaltonBoard: papan Galton | manik jatuh membentuk lengkung loceng, ekor merah | papan kayu | depan | instrumen kayu | walnut, keluli, merah | kiri
+- W448-GyroStable: giroskop berputar kekal tegak | roda berpusing, precession perlahan | meja walnut | depan | instrumen kayu dan loyang | walnut, keluli, merah | kiri
 - W449-ForkSignpost: simpang jalan dan papan arah kosong | papan berputar, awan bergerak | padang bukit | belakang rendah | low-poly | hijau, jingga, langit | langit
-- W450-StressPress: penekan hidraulik menguji kiub | menekan, kiub memipih, kembali | kilang uji | depan | industri glossy | kelabu keluli, kuning amaran, emas | kanan
+- W450-WeldRepair: obor kimpalan menutup retak plat keluli | kepala robot bergerak, percikan, jahitan menyejuk | kilang | dekat | industri glossy | kelabu keluli, kuning amaran | kanan
