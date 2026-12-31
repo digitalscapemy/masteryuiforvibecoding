@@ -7,7 +7,7 @@ const r = mulberry32(76), EM = '#0f5a46', BRS = 'url(#br)', X = 1160, CY = 560;
 const TL = Array.from({length: 11}, (_, j) => Array.from({length: 17}, (_, i) => ({x: i * 118, y: j * 104, v: r()}))).flat(), ZT = Array.from({length: 40}, () => ({a: Math.PI * (1.04 + r() * 0.92), q: 0.965, s: 2 + r() * 3}));
 
 export const W185CitrusPress: React.FC = () => {
-  const t = useT(), k = (0.5 - 0.5 * Math.cos(TAU * t * 2)) ** 1.2, sq = k * 0.5, py = 316 + k * 118, tr = k > 0.9 ? wave(t, 40) * 1.4 : 0, h = 190 * (1 - sq), w = 200 + k * 34, base = 636, lev = -34 + k * 62, lvl = 0.16 + 0.035 * wave(t, 2, -0.3);
+  const t = useT(), k = (0.5 - 0.5 * Math.cos(TAU * t * 2)) ** 1.2, sq = k * 0.5, py = 316 + k * 118, tr = k > 0.9 ? wave(t, 40) * 1.4 : 0, h = 190 * (1 - sq), w = 200 + k * 34, base = 636, lev = 15 - k * 22, lvl = 0.16 + 0.035 * wave(t, 2, -0.3);
   const seg = Array.from({length: 7}, (_, i) => { const a0 = Math.PI + (i / 7) * Math.PI + 0.05, a1 = Math.PI + ((i + 1) / 7) * Math.PI - 0.05, am = (a0 + a1) / 2, f = (a: number, q: number) => `${X + Math.cos(a) * w * q} ${base - 6 + Math.sin(a) * h * q}`; return `M${f(am, 0.1)}L${f(a0, 0.78)}Q${f(am, 0.92)} ${f(a1, 0.78)}Z`; });
   return (
     <AbsoluteFill style={{background: '#f3a14a'}}>

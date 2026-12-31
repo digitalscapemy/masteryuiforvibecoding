@@ -1,0 +1,28 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Mozek bulat (kerikil kaca): lobak, brokoli, tomato, cili dan jagung bersusun membentuk anak panah naik; jubin bergelombang. */
+const S = 19, NX = Math.ceil(W / S) + 1, NY = Math.ceil(H / (S * 0.88)) + 1, r = mulberry32(35), J = Array.from({length: NX * NY}, () => [(r() - 0.5) * 24, r() * TAU, 0.86 + r() * 0.2]);
+const ICO: [number, number, number, number, number][] = [[880, 900, 1.05, -30, 0], [1010, 790, 1, 20, 1], [1100, 670, 1.02, -10, 2], [1200, 560, 1, 35, 3], [1300, 450, 1.05, -20, 4], [1130, 400, 0.92, 60, 0], [1270, 300, 0.95, 10, 2], [1420, 270, 1.05, -30, 1], [1560, 200, 1.02, 42, 3], [1510, 380, 0.98, 12, 4], [1540, 540, 0.95, -20, 2], [1400, 370, 0.75, 0, 2]];
+
+export const W195VeggieArrow: React.FC = () => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => {
+    const K = 4, off = document.createElement('canvas'); off.width = W / K; off.height = H / K; const o = off.getContext('2d', {willReadFrequently: true})!; o.scale(1 / K, 1 / K); o.lineCap = 'round'; o.lineJoin = 'round';
+    const bg = o.createLinearGradient(0, 0, W, H); bg.addColorStop(0, '#fdf8ec'); bg.addColorStop(1, '#f0e2c6'); o.fillStyle = bg; o.fillRect(0, 0, W, H);
+    for (let i = 0; i < 9; i++) { o.strokeStyle = i % 2 ? '#f3d9a8' : '#dfe6c4'; o.lineWidth = 20; o.beginPath(); o.arc(1450, 330, 330 + i * 150, 0, TAU); o.stroke(); }
+    o.strokeStyle = '#cfd9b4'; o.lineWidth = 26; o.beginPath(); o.moveTo(330, 1010); o.lineTo(1800, 1010); o.stroke();
+    // anak panah latar
+    o.save(); o.translate(14, 14); o.fillStyle = '#d9c39a'; const ar = () => { o.beginPath(); o.moveTo(740, 890); o.lineTo(1150, 480); o.lineTo(1010, 340); o.lineTo(1690, 100); o.lineTo(1450, 780); o.lineTo(1310, 640); o.lineTo(900, 1040); o.closePath(); }; ar(); o.fill(); o.restore(); o.fillStyle = '#2f7a4a'; ar(); o.fill(); o.strokeStyle = '#1f5a36'; o.lineWidth = 22; o.stroke();
+    const V = [() => { o.fillStyle = '#ff8a2a'; o.beginPath(); o.moveTo(-38, -44); o.quadraticCurveTo(0, -66, 38, -44); o.quadraticCurveTo(26, 40, 0, 92); o.quadraticCurveTo(-26, 40, -38, -44); o.fill(); o.strokeStyle = '#d9641a'; o.lineWidth = 9; [[-26, -14, 6], [4, 14, 24], [-14, 38, 6]].forEach((q) => { o.beginPath(); o.moveTo(q[0], q[1]); o.lineTo(q[2], q[1]); o.stroke(); }); o.strokeStyle = '#8fdc5a'; o.lineWidth = 17; [-26, 0, 26].forEach((d) => { o.beginPath(); o.moveTo(0, -54); o.lineTo(d * 1.4, -108); o.stroke(); }); },
+      () => { o.strokeStyle = '#c4e89a'; o.lineWidth = 34; o.beginPath(); o.moveTo(0, 74); o.lineTo(0, 6); o.moveTo(0, 26); o.lineTo(-34, -10); o.moveTo(0, 26); o.lineTo(34, -10); o.stroke(); [[-44, -26, 36], [44, -26, 36], [0, -56, 42], [0, -14, 34]].forEach((q, i) => { o.fillStyle = i % 2 ? '#6cc04a' : '#8ad75f'; o.beginPath(); o.arc(q[0], q[1], q[2], 0, TAU); o.fill(); }); },
+      () => { o.fillStyle = '#f04434'; o.beginPath(); o.ellipse(0, 6, 66, 58, 0, 0, TAU); o.fill(); o.fillStyle = '#ff9a86'; o.beginPath(); o.ellipse(-24, -14, 17, 11, -0.6, 0, TAU); o.fill(); o.strokeStyle = '#a6e070'; o.lineWidth = 13; for (let i = 0; i < 5; i++) { const a = -1.57 + (i - 2) * 0.72; o.beginPath(); o.moveTo(0, -46); o.lineTo(Math.cos(a) * 34, -46 + Math.sin(a) * 24); o.stroke(); } },
+      () => { o.strokeStyle = '#e02a38'; o.lineWidth = 36; o.beginPath(); o.moveTo(-40, -54); o.quadraticCurveTo(-34, 30, 44, 66); o.stroke(); o.strokeStyle = '#ff8f86'; o.lineWidth = 9; o.beginPath(); o.moveTo(-44, -40); o.quadraticCurveTo(-36, 14, 8, 44); o.stroke(); o.strokeStyle = '#a6e070'; o.lineWidth = 17; o.beginPath(); o.moveTo(-42, -70); o.lineTo(-54, -100); o.stroke(); },
+      () => { o.fillStyle = '#ffd23a'; o.beginPath(); o.ellipse(0, -14, 36, 74, 0, 0, TAU); o.fill(); o.fillStyle = '#e8a51c'; for (let j = 0; j < 6; j++) for (let i = -1; i <= 1; i++) o.fillRect(i * 21 - 4, -68 + j * 22, 8, 8); o.fillStyle = '#a6e070'; o.beginPath(); o.moveTo(0, 84); o.quadraticCurveTo(-76, 34, -44, -30); o.quadraticCurveTo(-20, 30, 0, 84); o.quadraticCurveTo(76, 34, 44, -30); o.quadraticCurveTo(20, 30, 0, 84); o.fill(); }];
+    ICO.forEach(([x, y, s, a, k], i) => { const p = Math.max(0, wave(t, 2, -i / ICO.length)) ** 4; o.save(); o.translate(x, y - p * 10); o.rotate((a / 360) * TAU + wave(t, 1, i * 0.13) * 0.12); o.scale(s * (0.98 + p * 0.2), s * (0.98 + p * 0.2)); V[k](); o.restore(); });
+    const D = o.getImageData(0, 0, W / K, H / K).data, DW = W / K, DH = H / K, g = ref.current!.getContext('2d', {willReadFrequently: true})!; g.setTransform(2, 0, 0, 2, 0, 0); g.fillStyle = '#b9ab8d'; g.fillRect(0, 0, W, H);
+    for (let j = 0; j < NY; j++) for (let i = 0; i < NX; i++) { const q = J[j * NX + i], x = i * S + (j % 2 ? S / 2 : 0), y = j * S * 0.88 + 4, sx = Math.min(DW - 1, Math.max(0, Math.round(x / K))), sy = Math.min(DH - 1, Math.max(0, Math.round(y / K))), m = (sy * DW + sx) * 4, wv = Math.max(0, Math.sin(TAU * (t * 2 - (x - y) / 1500))) ** 8, sh = q[0] + wv * 46, R = (S / 2 - 0.9) * q[2] * (1 + wv * 0.07), f = (v: number, d = 0) => Math.max(0, Math.min(255, v + sh + d)) | 0; g.fillStyle = 'rgba(70,50,20,.4)'; g.beginPath(); g.ellipse(x + 1.6, y + 2.6, R, R * 0.92, q[1], 0, TAU); g.fill(); g.fillStyle = `rgb(${f(D[m])},${f(D[m + 1])},${f(D[m + 2])})`; g.beginPath(); g.ellipse(x, y, R, R * 0.92, q[1], 0, TAU); g.fill(); g.fillStyle = `rgba(255,255,255,${0.3 + wv * 0.3})`; g.beginPath(); g.ellipse(x - R * 0.3, y - R * 0.36, R * 0.36, R * 0.2, -0.6, 0, TAU); g.fill(); }
+  }, [t]);
+  return <AbsoluteFill><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
+};
