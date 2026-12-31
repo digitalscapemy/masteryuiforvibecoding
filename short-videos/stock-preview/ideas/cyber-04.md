@@ -1,0 +1,52 @@
+# cyber-04: rangkaian dan pelayan (Y151–Y200)
+
+- Y151-ServerAisle: lorong pusat data | kamera mara, LED berkelip | pusat data | perspektif satu titik | unjuran 3D canvas | biru gelap, sian | tengah
+- Y152-BladeSlide: pelayan bilah ditarik keluar dari rak | bilah meluncur, kipas dalam berputar | bilik pelayan putih | isometrik | isometrik | putih, limau, kelabu | kiri
+- Y153-FiberTips: hujung berkas gentian optik menyala | cahaya mengalir dalam helaian | gelap | makro | canvas cahaya | hitam, pelangi sejuk | kiri
+- Y154-PlugClick: plag rangkaian masuk ke port | plag masuk keluar, lampu port menyala | panel logam | makro sisi | makro produk | kelabu, kuning | atas
+- Y155-SandbagRouter: router dikepung banjir paket di balik beg pasir | air paket naik turun, kiub terapung | halaman | hadapan | claymation | coklat, biru, putih | atas
+- Y156-PacketDam: empangan menahan lautan data, retak memancut | pancutan, retak berdenyut | lembah | tiga suku | low-poly | konkrit, biru elektrik | kanan atas
+- Y157-SeabedCable: kabel dasar laut dengan denyut cahaya | denyut bergerak, rumpai dan ikan | dasar laut | sisi | gradient SVG | teal gelap, emas | atas
+- Y158-CableShip: kapal peletak kabel dari buritan ke dasar | kabel dihulur, ombak | lautan | keratan rentas | infografik flat | biru, merah kapal | kanan
+- Y159-AnchorDrag: sauh diseret menghampiri kabel | sauh melantun, lumpur naik | dasar laut | aras dasar | ukiran garis | hijau gelap, krim | kiri
+- Y160-CableLayers: kabel berlapis dikupas berperingkat | lapisan meluncur keluar masuk | studio | tiga suku | exploded view | hitam, tembaga, pirus | kanan
+- Y161-JammedSatellite: satelit terkena gangguan isyarat atas Bumi | panel bergerak, isyarat pecah jadi hingar | orbit | sisi | gradient SVG | hitam, biru, merah | kiri
+- Y162-MeshGlobe: mesh satelit mengelilingi glob dawai | glob berputar, pautan bertukar | angkasa | hadapan | unjuran 3D canvas | navy, putih | kanan
+- Y163-DishArray: barisan piring antena menjejak langit | piring berpaling serentak, bintang beredar | gurun malam | sisi rendah | low-poly | ungu, pic | atas
+- Y164-HilltopTower: menara sel atas bukit dengan riak isyarat | lengkung mengembang, awan lalu | bukit | hadapan | papercut | koral, krim, hijau | kiri
+- Y165-FakeTreeMast: menara palsu menyamar pokok pain | dahan plastik bergoyang, isyarat merah menyelinap | hutan pain kabus | hadapan | ilustrasi storybook | hijau, merah | kanan
+- Y166-PatchPanel: panel tampal dengan kabel warna bersilang | satu kabel berpindah port, LED berlari | rak | hadapan | flat vektor | arang, warna pelangi | bawah
+- Y167-CableKnot: simpulan kabel terurai jadi garis lurus | denyut bergerak sepanjang simpulan, simpulan longgar ketat | latar kertas | hadapan | line art | krim, biru | kanan
+- Y168-PacketGridlock: persimpangan lebuh raya sesak dengan paket | kiub bergerak perlahan berhenti, lorong kecemasan bebas | persimpangan | atas | flat top-down | kelabu, merah, putih | kiri atas
+- Y169-MarbleBalancer: guli dibahagi sama ke tiga pelayan melalui pemisah | guli bergolek, pemisah berayun | dinding mainan kayu | hadapan | mainan kayu | kayu, pastel | kiri
+- Y170-BotnetConverge: ribuan titik peranti menyerang satu nod | aliran zarah menumpu, perisai berdenyut | ruang gelap | hadapan | zarah canvas | hitam, merah, sian | kanan
+- Y171-LocustTraffic: kawanan belalang digital meratah ladang pelayan | kawanan melintas, menara berkelip | padang petang | sisi | siluet | jingga, hitam | atas
+- Y172-RackFire: rak pelayan terlalu panas berapi | api menjilat, asap naik, semburan gas | bilik | hadapan | risograph | merah, kuning, biru dakwat | kiri
+- Y173-ImmersionTank: pelayan direndam cecair penyejuk | buih naik, arus panas | tangki kaca | hadapan | realistik kaca SVG | hijau muda, biru | kanan
+- Y174-FanWall: dinding kipas penyejuk, satu rosak | kipas berputar, satu tersekat merah | bumbung | hadapan grid | geometri corak | kelabu biru, merah | tengah lembut
+- Y175-SunkenServers: bilik pelayan tenggelam seperti Atlantis | cahaya air, ikan melintas antara rak | bawah air | tiga suku | cat air | teal, hijau | kanan atas
+- Y176-CableRat: tikus menggigit kabel rangkaian | rahang mengunyah, percikan | belakang dinding | sisi | ilustrasi storybook | coklat, biru | kiri
+- Y177-ScissorLine: gunting besar mengancam kabel data | bilah buka tutup, denyut berhenti | latar titik | hadapan | pop art halftone | kuning, magenta, hitam | bawah
+- Y178-TapInTheLine: paip data antara dua komputer dengan pili pencuri | paket mengalir, sebahagian menitis dari pili | pelan | hadapan | blueprint | biru, putih, merah | atas
+- Y179-ToyRing: kereta api mainan bawa paket mengelilingi pelayan | kereta api berpusing, lampu isyarat | permaidani | isometrik | isometrik | merah, biru, kuning | sudut
+- Y180-MeshHeals: nod mesh rosak, laluan membaiki diri | pautan pudar, laluan baru menyala | panel kaca | hadapan | neumorphic | putih, hijau, merah | kiri
+- Y181-SignpostHijack: papan arah simpang dipusing (DNS) | anak panah berputar ke jalan gelap | simpang desa | hadapan | cat air | hijau, ungu | kiri
+- Y182-MetroReroute: peta metro dengan laluan dilencong | tren titik bergerak, laluan merah melencong | peta | atas | peta transit | putih, warna utama | kanan bawah
+- Y183-StreetConduit: keratan jalan dengan saluran gentian | denyut dalam paip, kereta lalu | bandar | keratan rentas | keratan rentas flat | asfalt, tanah, neon lembut | atas
+- Y184-StormPole: tiang dan talian dalam ribut | talian berayun, kilat, hujan | kampung | sisi | dakwat hitam putih | hitam, putih, kuning | kiri
+- Y185-UpsNight: bateri sandaran menyalakan satu rak dalam bandar gelap | aras bateri turun naik, bandar padam | bilik bertingkap | hadapan | cahaya dan bayang | biru malam, hijau | kanan atas
+- Y186-StratoBalloon: belon internet di stratosfera | belon hanyut, pautan ke tanah | tepi angkasa | aras belon | atmosfera gradient | biru gelap, perak | kiri
+- Y187-LaserRooftops: pautan laser antara dua bumbung dalam kabus | rasuk berdenyut, kabus melintas | kota kabus | telefoto | siluet | hijau kebiruan, kelabu | atas
+- Y188-BeadBuffer: cincin memuat dari manik tanah liat | manik kembang bergilir | studio | hadapan | 3D glossy | krim, kobalt | kiri
+- Y189-RackSkyline: kaki langit kota dari rak pelayan | tingkap LED, kereta cahaya di jalan | bandar | hadapan | neon retrowave | ungu, magenta, sian | atas
+- Y190-TrafficChord: rajah chord trafik bulat | lengkok mengalir, cincin berputar | ruang data | hadapan | generatif canvas | gading, multiwarna | kanan
+- Y191-PneumaticMail: sistem tiub pneumatik menghantar kapsul data | kapsul meluncur, tolok bergerak | bilik mesin lama | hadapan | steampunk | loyang, merah wain | tengah
+- Y192-MegaphoneAmp: corong berperingkat membesarkan isyarat kecil | gelombang membesar melalui corong | latar grafik | sisi | bauhaus | jingga, biru, krim | kiri atas
+- Y193-HalfOpenDoors: lorong pintu separuh terbuka (SYN) | pintu buka tutup tak pernah habis | koridor surreal | perspektif | unjuran 3D SVG | pic, teal | tengah
+- Y194-RouterLayers: router rumah terlerai lapisan demi lapisan | lapisan naik turun, antena | meja teknikal | isometrik exploded | exploded view | putih, ungu | kanan
+- Y195-SegmentIslands: segmen rangkaian sebagai pulau dengan jambatan angkat | jambatan naik, satu pulau merah diasing | laut kecil | isometrik | isometrik | pirus, hijau, merah | atas kiri
+- Y196-TrafficVolcano: gunung berapi memuntahkan paket | letusan kiub, lava cahaya | pulau | sisi | voxel | merah, ungu | kiri
+- Y197-Sinkhole: lubang benam menyedot trafik jahat | paket merah berpusar masuk, biru melencong | satah grid | serong atas | unjuran 3D canvas | hitam, merah, biru | atas
+- Y198-CableLoom: mesin tenun menenun kabel jadi fabrik | benang naik turun, torak melintas | bengkel | hadapan | tekstil | nila, kunyit, krim | bawah
+- Y199-FrozenRack: rak pelayan dibekukan ais | fros merebak, salji turun, LED malap | gua ais | tiga suku | kristal low-poly | biru ais, putih | kiri
+- Y200-PacketRain: payung melindungi pelayan dari hujan paket | jalur hujan, percikan atas payung | bumbung | sisi | grafik minimal | kuning, navy | kanan
