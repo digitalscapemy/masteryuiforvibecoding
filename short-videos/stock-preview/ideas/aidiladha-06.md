@@ -1,0 +1,54 @@
+# aidiladha-06: masakan (K251–K300)
+
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- K251-MangalSkewers: kebab pipih Adana atas mangal arang | lidi berputar, percik api, asap | gerai Anatolia malam | dekat tiga suku | lukisan digital | jingga, arang | atas
+- K252-RendangWok: rendang dalam kuali besi | sudip mengelilingi, minyak menggelegak | dapur kampung | top-down | gouache pekat | coklat, merah, hijau daun | kanan
+- K253-BrothCutaway: periuk kaca sup tulang dengan arus perolakan | sayur dan tulang beredar, buih naik | dapur studio | keratan sisi | keratan rentas | emas jernih, hijau | kiri
+- K254-DumHandi: periuk tanah bertutup doh, bara di atas penutup | wap keluar dari meterai, bara bernafas | taman istana | sisi | miniatur Mughal | zamrud, merah, emas | kiri atas
+- K255-KoftaRoll: bebola kofta bergolek dalam talam bijan | bergolek berbaris, bijan melekat | meja dapur | sisi rendah | plastisin | coklat, krim, tosca | atas
+- K256-MechouiKiln: ketuhar lumpur kon Maghribi menyala | api di mulut, asap dari puncak | bukit Atlas malam | jauh | low-poly | jingga, ungu malam | kiri
+- K257-RibGlaze: rusuk panggang disapu madu | madu mengalir dan berkilat | papan gelap | makro | 3D berkilat gradient | amber, mahogani | kiri
+- K258-HerbOilSwirl: sos herba hijau berpusar dalam mangkuk putih | aliran cecair berpusar | meja marmar | top-down | cecair canvas | hijau, putih | kiri
+- K259-TahiniFold: reben tahini jatuh berlipat | lipatan likat berayun | ruang krim | sisi makro | minimal monokrom | krim, pasir | kanan
+- K260-MasalaDabba: kotak rempah bulat tujuh cawan | cawan berputar, sudu mengorbit | kain sari | top-down | logam berkilat | kunyit, merah, keluli | kiri
+- K261-CobekSambal: batu lesung rata menggiling cili | ulekan bergerak bulat, sambal merebak | alas daun | top-down serong | linocut | merah, hitam, krim | kanan
+- K262-TadkaPop: senduk tumis dengan biji sawi melompat | biji meletup, daun kari berputar, desis | ruang komik | sisi | pop art halftone | kuning, merah, biru | kiri
+- K263-NihariRow: barisan deg tembaga atas dapur bata | api setiap lubang, wap bergilir | jalan lama malam | satu titik lenyap | noir hangat | tembaga, biru malam | atas
+- K264-HareesPaddles: dua pendayung kayu mengacau harees | kayuhan bertentangan, gelombang bubur | dapur komuniti | keratan sisi | papercut | gandum, coklat, nila | atas
+- K265-PlovKazan: kazan plov dengan nasi, lobak, bawang putih | nasi melompat dan jatuh, api | halaman Bukhara | isometrik | isometrik | biru jubin, jingga | kiri
+- K266-MaqlubaFlip: periuk maqluba terbalik mendedahkan menara nasi | putar 180, periuk diangkat | meja makan | depan | rata berlangkah | terung ungu, kuning | kiri
+- K267-SkewerMandala: lidi kebab dan sayur membentuk mandala | putaran berlawanan arah | latar gelap | rata | kaleidoskop | merah, hijau, kuning | tengah
+- K268-PressureWhistle: periuk tekanan dengan injap menari | injap bergoyang, wap memancut berirama | dapur 1950-an | depan | iklan retro 50-an | pudina, merah, krim | kanan
+- K269-OffsetSmoker: tong salai dengan aliran asap | asap mengalir dari kotak api ke cerobong | pelan teknikal | keratan sisi | blueprint | biru, putih | atas
+- K270-ClockJack: pemutar panggang bergear dengan pemberat | gear berputar, gulungan panggang berputar | dapur batu lama | sisi | ukiran garis | sepia | kiri atas
+- K271-OvenWindow: tingkap ketuhar dengan panggang keemasan | kipas berputar, warna masak, wap | dapur moden | depan | rata bersih | kelabu, jingga | kiri
+- K272-DumplingInk: ladu kambing terapung dalam sup | mengorbit, daun bawang hanyut | mangkuk hitam | top-down | dakwat (ink wash) | hitam, putih, merah | kiri
+- K273-RedMarrowRiso: sup tulang merah dengan straw | sup beriak, wap jalur | medan selera | tiga suku | risograph | merah, kuning, hitam | kanan
+- K274-SatayCartPixel: gerobak satay-tongseng berasap | bara berkelip, tanglung, asap | jalan hujan Jawa | sisi | pixel art | biru hujan, jingga | atas
+- K275-CoconutMarble: santan dituang ke dalam gulai kunyit | marmar putih-kuning berpusar | permukaan kari | makro top-down | marbling canvas | kunyit, putih, merah | tepi
+- K276-ChimneyStarter: silinder penyala arang | bara naik dari bawah, api di atas | laman malam | sisi | realisme gelap canvas | jingga, keluli | kiri
+- K277-GrateFlip: gril dari atas dengan sayur dan patti | item terbalik bergilir, tanda bakar | halaman rumput | top-down | knolling rata | arang, hijau, jagung | kiri
+- K278-CopperHotpot: periuk panas tembaga bercerobong | kuah menggelegak, hirisan mengorbit, salji di luar | rumah teh utara | tiga suku | gouache musim sejuk | tembaga, biru salji | kiri
+- K279-KarahiToss: karahi melambung isi di atas api tinggi | lambungan berputar, lidah api | gerai jalan | sisi | vektor tegas | merah, hitam, kuning | kiri
+- K280-FeltShakshuka: kofta dan telur dalam sos tomato versi felt | gelembung felt naik turun | kain felt | top-down | felt jahit | merah, kuning, putih | kanan
+- K281-GarnishRain: pomegranate, badam, pudina jatuh ke atas talam | jatuh perlahan parallax | latar biru tua | depan | gerak perlahan parallax | biru, merah, hijau | tengah atas
+- K282-SerundingThreads: serunding, benang emas berpusar dalam kuali | medan aliran serat | abstrak kuali | top-down | medan aliran garis | emas, coklat | tengah
+- K283-PastirmaTerrace: daging berempah kering bergantung di teres | berayun angin, awan bergerak | teres Cappadocia | depan | cat air (bergantung) | bata, biru pucat | bawah
+- K284-MerguezCoil: gelung merguez atas gril | gelung berputar hipnotik | latar biru elektrik | top-down | pop hipnotik | merah, biru | tepi
+- K285-BurekSheets: helaian filo jatuh berlapis jadi burek | helaian melayang, berlapis, loyang | ruang tepung | sisi | kertas nipis lut cahaya | krim, emas | kiri
+- K286-OuziStar: bungkusan filo membuka jadi bintang nasi | lapan kelopak membuka | pinggan biru | top-down | lipatan geometri | emas, biru kobalt | kanan
+- K287-SmokeCloche: loceng kaca berisi asap di atas hidangan | terangkat, asap berpusar | restoran gelap | depan | mewah gelap | hitam, emas | kiri
+- K288-TakaTak: dua sudip besi berentak atas tava | ketukan bergilir, gelang bunyi, serpihan melompat | gerai Lahore | sisi | Bauhaus ritma | kuning, hitam, merah | atas
+- K289-LadleWall: senduk dan penapis tembaga pada rel dinding | berayun berantai, bayang bergerak | dapur Provence | depan | cahaya tingkap (bergantung) | tembaga, putih | kiri
+- K290-SaltCrust: kubah garam merekah mendedahkan panggangan rosmeri | rekah terbuka dan tertutup, wap | dulang batu | depan | tanah liat matte | putih, hijau | kanan
+- K291-LazySusan: meja putar penuh hidangan raya haji | meja berputar, wap | bilik makan | isometrik | isometrik lembut | hijau, terakota | kiri
+- K292-KitchenQuilt: selimut tampal ikon periuk, sudu, cili | petak beralun seperti kain | kain | rata | quilt jahit | denim, merah, krim | seluruh
+- K293-MidCenturyPots: corak periuk gaya 60-an | periuk membuka penutup bergilir | kertas dinding | rata | corak mid-century | oren, zaitun, mustard | seluruh
+- K294-NeonGrill: papan neon gril dan api | lidah api neon berselang | dinding jubin | depan | neon | jingga, magenta | kanan
+- K295-BurnerExploded: dapur gas besar dan kawah dipisah komponen | komponen mengembang dan bercantum | pelan putih | exploded | exploded view | putih, biru, jingga | kanan
+- K296-CauldronGlass: kawah dan wap dalam kaca warna | cahaya mengalir dalam wap | tingkap | depan | stained glass | kobalt, amber | tepi
+- K297-SteamPoster: periuk dengan wap menjadi bukit dan domba | wap berubah bentuk | ruang poster | depan | art deco | emas, hijau botol | atas
+- K298-DesertTripod: periuk besi atas tripod api unggun | api, bintang berputar | gurun malam | jauh rendah | siluet Bima Sakti | nila, jingga | kiri
+- K299-PeanutLava: sos kacang menggelegak seperti lava | gelembung naik dan pecah | permukaan sos | makro | metaball canvas | karamel, merah minyak | tengah
+- K300-EmberBreath: hamparan bara bernafas | cahaya merambat, abu terbang | makro bara | makro | abstrak voronoi | merah, hitam | tengah
