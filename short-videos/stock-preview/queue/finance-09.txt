@@ -36,9 +36,7 @@ W435-MendedChart
 W436-TrampolineRebound
 W437-PolicyMultitool
 W438-BurntFieldShoots
-W439-HermitCrabMove
 W440-PortfolioDonut
-W441-GlassDomeHail
 W442-TugboatRescue
 W443-SurgeBarrier
 W444-JumpStartGear
@@ -48,3 +46,5 @@ W447-ForecastFan
 W448-GyroStable
 W449-ForkSignpost
 W450-WeldRepair
+W439-BonsaiPrune
+W441-TelescopeOutlook

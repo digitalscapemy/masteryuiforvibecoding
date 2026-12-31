@@ -37,9 +37,9 @@
 - W436-TrampolineRebound: bola melantun atas trampolin | jatuh, regang, naik lebih tinggi | latar pejal | sisi | motion grafik minimal | koral, navy | kanan
 - W437-PolicyMultitool: pisau serbaguna membuka alat | bilah, pemutar, kunci, gunting terbuka bergilir | latar kertas | depan | kolaj majalah | krim, merah, biru | kiri
 - W438-BurntFieldShoots: pucuk hijau di ladang hangus | pucuk naik berbaris, abu melayang | ladang hangus | perspektif rendah | tinta dan basuhan | arang, hijau limau | langit
-- W439-HermitCrabMove: umang-umang tukar cengkerang | keluar cengkerang lama, masuk baru lebih besar | pantai | sisi | vektor kartun pantai | koral, aqua | atas
+- W439-BonsaiPrune: bonsai dipangkas supaya sihat | gunting terapung memotong tunas liar, tunas tumbuh semula | ceruk Jepun dengan tingkap bulat | depan | cetakan kayu Jepun | hijau lumut, terakota | kiri
 - W440-PortfolioDonut: carta donut 3D diimbang semula | hirisan mengembang mengecut dan terangkat | studio putih | tiga suku | 3D canvas matte | pastel, navy | kanan
-- W441-GlassDomeHail: kubah kaca melindungi rumah kecil | hujan batu melantun, kilat jauh | padang gelap | depan | kaca realis | biru ribut, hangat | kiri
+- W441-TelescopeOutlook: teleskop tembaga mencari arah pemulihan | teleskop mengimbas, buruj garis menaik menyala | bukit senja | sisi | gouache malam | biru hijau, ambar | kiri atas
 - W442-TugboatRescue: bot tunda menarik kapal kontena kandas | tali tegang, kapal bergerak sedikit, baling air | muara | sisi | poster retro kapal | merah bata, teal, krim | atas
 - W443-SurgeBarrier: pintu banjir berputar menutup muara | sektor pintu naik, ombak tertahan | muara sungai | elevasi depan | line art seni bina | krim, dakwat biru | atas
 - W444-JumpStartGear: kabel penghidup menghidupkan enjin gear | percikan, gear mula berputar | bengkel | depan | pop art halftone | kuning, cyan, merah | atas kiri

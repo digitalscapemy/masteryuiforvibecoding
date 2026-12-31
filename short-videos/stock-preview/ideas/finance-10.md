@@ -34,7 +34,7 @@
 - W483-OuroborosDebt: ular memakan ekor | sisik mengalir dalam bulatan tanpa henti | lantai mozek | atas | mozek | biru tua, emas | tengah kiri
 - W484-MagnifierBurn: kanta membakar kertas graf | cahaya menumpu, asap, lubang berpinggir api | meja kertas | top-down serong | realis kertas | krim, amber | kiri
 - W485-RouletteRisk: roda rolet tanpa nombor | roda dan bola berputar berlawanan | meja hijau | top-down | glossy kasino | hijau, merah, mahogani | kiri
-- W486-SpinningPlates: pinggan berputar atas tiang | pinggan bergoyang hampir jatuh lalu stabil | khemah sarkas | depan | poster sarkas vintaj | merah, krim, navy | atas
+- W486-BoomerangReturn: bumerang emas terbang dan kembali | bumerang berpusing melengkung jauh lalu pulang | gurun batu merah | sisi | cat poster flat | merah bata, toska | atas
 - W487-SquareWheel: kereta beroda petak | terhentak atas jalan bonggol | jalan kosong | sisi | flat warna pejal | biru, kuning, krim | atas
 - W488-PleatedSaddle: kertas lipat hiperbola | melentur dan memulas | meja | tiga suku | origami | merah, putih kertas | kiri
 - W489-CairnGlobe: susunan batu dengan glob di puncak | batu berayun mencari imbang | tasik tenang | sisi | cat air zen | kelabu, biru lembut | kanan
