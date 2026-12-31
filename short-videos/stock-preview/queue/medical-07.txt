@@ -42,3 +42,9 @@ D341-CuttingBoards
 D342-ClayFilter
 D343-BoilGerms
 D344-TissueBox
+D345-ImmuneCastle
+D346-PenicilliumHead
+D347-ZoneDiscs
+D348-VirusKaleido
+D349-NasalMist
+D350-SugarCube
