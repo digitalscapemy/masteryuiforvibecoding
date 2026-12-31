@@ -38,3 +38,8 @@ M337-BulbulRose
 M338-DragonflyLotus
 M339-JellyfishLanterns
 M340-SnowflakeGrowth
+M341-SnowyOwl
+M342-MonsoonLeaf
+M343-RiverLights
+M344-VolcanoSea
+M345-Switchback
