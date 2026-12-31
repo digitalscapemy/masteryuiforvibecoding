@@ -38,3 +38,13 @@ K337-CrayonColouring
 K338-StickerPeel
 K339-BubbleWand
 K340-PinArtRam
+K341-CowWindsock
+K342-ParadeLamb
+K343-FoggyWindow
+K344-NapkinRam
+K345-WaxSealRam
+K346-StampSheet
+K347-LinoRoller
+K348-PlushExploded
+K349-VirtualPetLamb
+K350-SurpriseCake
