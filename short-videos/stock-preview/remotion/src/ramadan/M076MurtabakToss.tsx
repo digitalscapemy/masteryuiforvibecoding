@@ -7,7 +7,7 @@ const CX = 1270, GY = 868, K = 2;
 const HALF = (() => { const o: React.ReactElement[] = []; for (let j = 0; j < 40; j++) for (let i = 0; i < 70; i++) { const x = i * 28 + (j % 2) * 14, y = j * 28, d = Math.hypot(x - CX, y - 430); const r = Math.min(13, Math.max(0, (d - 420) / 60)); if (r > 1) o.push(<circle key={`${i}-${j}`} cx={x} cy={y} r={r} fill="#1a7fd0" />); } return o; })();
 const EDGE = (() => { const r = mulberry32(5); return Array.from({length: 7}, (_, k) => [(r() - 0.5) * 0.13 / (1 + k * 0.3), r() * TAU]); })();
 const FLOUR = (() => { const r = mulberry32(8); return Array.from({length: 44}, () => ({a: -Math.PI * r(), v: 220 + r() * 420, s: 5 + r() * 15, sp: r()})); })();
-const burst = (n: number, r0: number, r1: number) => { let d = ''; for (let i = 0; i < n * 2; i++) { const a = (i / (n * 2)) * TAU, r = i % 2 ? r0 : r1 * (1 + 0.12 * Math.sin(i * 2.7)); d += `${i ? 'L' : 'M'}${(Math.cos(a) * r).toFixed(1)} ${(Math.sin(a) * r * 0.9).toFixed(1)}`; } return d + 'Z'; };
+const burst = (n: number, r0: number, r1: number) => { let d = ''; for (let i = 0; i < n * 2; i++) { const a = (i / (n * 2)) * TAU, r = i % 2 ? r0 : r1 * (i % 4 < 2 ? 1.1 : 0.94); d += `${i ? 'L' : 'M'}${(Math.cos(a) * r).toFixed(1)} ${(Math.sin(a) * r).toFixed(1)}`; } return d + 'Z'; };
 const B1 = burst(18, 430, 600), B2 = burst(18, 350, 500);
 
 export const M076MurtabakToss: React.FC = () => {
@@ -21,7 +21,7 @@ export const M076MurtabakToss: React.FC = () => {
     <AbsoluteFill style={{background: '#3fb0f2'}}>
       <svg viewBox={`0 0 ${W} ${H}`}>
         <rect width={W} height={H} fill="#46b8f5" />{HALF}
-        <g transform={`translate(${CX} 440) scale(${br}) rotate(${20 * t})`}><path d={B1} fill="#111" transform="translate(12 14)" /><path d={B1} fill="#ff4a3d" stroke="#111" strokeWidth={9} strokeLinejoin="round" /><path d={B2} fill="#ffe23a" stroke="#111" strokeWidth={8} strokeLinejoin="round" /></g>
+        <g transform={`translate(${CX} 440) scale(${br} ${br * 0.9}) rotate(${40 * t})`}><path d={B1} fill="#111" transform="translate(12 14)" /><path d={B1} fill="#ff4a3d" stroke="#111" strokeWidth={9} strokeLinejoin="round" /><path d={B2} fill="#ffe23a" stroke="#111" strokeWidth={8} strokeLinejoin="round" /></g>
         {/* garis laju */}
         {air > 0 && [-230, -120, 0, 120, 230].map((x, i) => { const up = air < 0.5, l = Math.abs(1 - 2 * air) * 230; return <path key={i} d={`M${CX + x} ${y + (up ? 90 : -90)}V${y + (up ? 90 + l : -90 - l)}`} stroke="#111" strokeWidth={9 - Math.abs(i - 2) * 1.5} strokeLinecap="round" opacity={l > 14 ? 1 : 0} />; })}
         {/* kuali leper */}

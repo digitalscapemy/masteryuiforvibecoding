@@ -20,3 +20,17 @@ M069-MandiPit
 M070-KabsaMosaic
 M071-LuqaimatDrizzle
 M072-ApricotLeather
+M073-HibiscusSteep
+M074-SugarcanePress
+M075-SahurWindow
+M076-MurtabakToss
+M077-SatayFan
+M078-CendolStrata
+M079-IceShaver
+M080-LapisPeel
+M081-OndeOnde
+M082-BahuluMold
+M083-NastarJar
+M084-DodolVortex
+M089-MantiSteamer
+M090-SuzaniBread

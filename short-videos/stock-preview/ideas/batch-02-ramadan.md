@@ -34,10 +34,10 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - M081-OndeOnde: onde-onde | bergolek dalam kelapa, gula melaka memancut | dulang | sisi | claymation | hijau pandan | kanan
 - M082-BahuluMold: acuan bahulu tembaga | kek mengembang bergilir, tudung bergerak | dapur kampung | top-down | logam timbul | tembaga, kuning | kiri
 - M083-NastarJar: tart nanas | jatuh memenuhi balang dan balang berputar | rak raya | sisi | kaca vektor | merah, emas | kiri
-- M084-DodolVortex: dodol | pengayuh mengelilingi kawah besar | kawah luar rumah | top-down | gradient realistik | coklat gelap | kanan
+- M084-DodolVortex: dodol | pengayuh kayu mengelilingi kawah besar, pusaran berkilat | dapur kayu luar rumah | tiga suku | gradient realistik | coklat gelap, api | kanan
 - M085-LassiChurn: pengacau lassi madhani | tali menarik, kayu berputar, buih naik | tempayan tanah liat | depan | miniatur Mughal | hijau zamrud, merah jambu | kiri
 - M086-PinkTeaSamovar: samovar teh merah jambu Kashmir | wap, cawan terisi | permaidani bunga | depan | folk art | merah jambu, tembaga | kanan
-- M087-NaanTandoor: naan | mengembang keliling dinding tandoor | mulut tandoor | terus ke bawah | gradient api | jingga, hitam | tengah kiri
+- M087-NaanTandoor: naan | mengembang pada dinding dalam, api menari, cangkuk menarik roti | tandoor tanah liat dibelah | sisi | pixel art | jingga, ungu malam | kiri
 - M088-LanzhouNoodles: mi tarik Lanzhou | helai berayun dan berganda | ruang gelap | depan | ink wash garis kinetik | hitam, kertas | bawah
 - M089-MantiSteamer: kukusan manti | tingkat terbuka dan tertutup, wap | dapur Asia Tengah | isometrik | isometrik | kelabu biru, kuning | kanan
 - M090-SuzaniBread: roti non Uzbek | jahitan benang mengisi corak roti | kain suzani | top-down | bordir | merah, krim | kiri
