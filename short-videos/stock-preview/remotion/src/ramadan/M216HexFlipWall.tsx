@@ -11,7 +11,7 @@ for (let j = -5; j <= 5; j++) for (let i = -8; i <= 4; i++) { const x = (i + (j 
 CELLS.sort((a, b) => a.x - b.x);
 const FR = ['#1f4a3a', '#efe6d2', '#2f6b52'].map(rgb), CU = rgb('#c8743c');
 const hexP = (k: number): P3[] => Array.from({length: 6}, (_, i) => [k * R * Math.sin((i * TAU) / 6), k * R * Math.cos((i * TAU) / 6), 0]);
-const star = (k: number, n = 6, q = 0.58): P3[] => Array.from({length: 2 * n}, (_, i) => { const r = k * R * (i % 2 ? q : 1); return [r * Math.sin((i * Math.PI) / n), r * Math.cos((i * Math.PI) / n), 0]; });
+const star = (k: number, n = 12, q = 0.72): P3[] => Array.from({length: 2 * n}, (_, i) => { const r = k * R * (i % 2 ? q : 1); return [r * Math.sin((i * Math.PI) / n), r * Math.cos((i * Math.PI) / n), 0]; });
 const shadow = (g: Ctx, t: number) => {
   g.save();
   for (const c of CELLS) { const p = mod1(t - c.ph), a = Math.PI * (smooth(p / 0.17) + smooth((p - 0.5) / 0.17)), w = 0.3 + 0.7 * Math.abs(Math.cos(a)); poly(g, hexP(0.97).map(([x, y]) => proj([c.x + x * w + 24, c.y + y + 26, -30])), '#2b2a22'); }
@@ -27,8 +27,8 @@ const draw = (g: Ctx, t: number) => {
     poly(g, hexP(0.96).map((v) => T(v, -sg)), css(mixc(col, [20, 14, 10], 0.55)));
     const f = hexP(0.96).map((v) => T(v, sg)), gr = g.createLinearGradient(...f[3], ...f[0]); gr.addColorStop(0, css(mixc(col, [255, 250, 235], 0.16))); gr.addColorStop(1, css(mixc(col, [10, 16, 14], 0.16)));
     poly(g, f, gr, css(mixc(col, [255, 250, 235], 0.45)), 2);
-    if (back) { poly(g, star(0.74).map((v) => T(v, sg)), css(mixc(col, [255, 236, 200], 0.42)), css(mixc(col, [60, 20, 0], 0.4)), 1.5); poly(g, star(0.34, 6, 0.6).map((v) => T(v, sg)), css(mixc(col, [60, 22, 6], 0.5))); }
-    else { poly(g, hexP(0.72).map((v) => T(v, sg)), undefined, css(mixc(col, c.m === 1 ? rgb('#b98a52') : [230, 214, 176], 0.5)), 2.4); poly(g, star(0.36, 6, 0.56).map((v) => T(v, sg)), css(mixc(col, c.m === 1 ? rgb('#2f6b52') : [236, 220, 184], 0.62))); }
+    if (back) { poly(g, star(0.74).map((v) => T(v, sg)), css(mixc(col, [255, 236, 200], 0.42)), css(mixc(col, [60, 20, 0], 0.4)), 1.5); poly(g, star(0.36, 12, 0.72).map((v) => T(v, sg)), css(mixc(col, [60, 22, 6], 0.5))); }
+    else { poly(g, hexP(0.72).map((v) => T(v, sg)), undefined, css(mixc(col, c.m === 1 ? rgb('#b98a52') : [230, 214, 176], 0.5)), 2.4); poly(g, star(0.38, 12, 0.7).map((v) => T(v, sg)), css(mixc(col, c.m === 1 ? rgb('#2f6b52') : [236, 220, 184], 0.62))); }
   }
 };
 export const M216HexFlipWall: React.FC = () => (
