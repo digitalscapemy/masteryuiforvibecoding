@@ -34,7 +34,7 @@
 - F482-CratePixel: krat disusun atas palet oleh cangkuk | krat turun satu demi satu | dok pemuatan | sisi | pixel art | malam ungu, lampu kuning | atas
 - F483-FrozenPeas: kacang pea beku melantun | pea melompat, hablur ais berkilau | terowong beku | makro | makro sejuk | hijau, biru ais | atas
 - F484-VeggieVending: mesin layan diri sayur | gegelung berputar, sayur jatuh | lorong bandar | hadapan | pixel art | neon hijau, biru | kiri
-- F485-CargoBike: basikal kargo bakul sayur | roda, pedal, bandar parallax | jalan bandar | sisi | vektor rata | koral, krim, hijau | langit
+- F485-SidewalkRover: robot penghantar enam roda membawa sayur | roda, antena, bandar parallax | kaki lima bandar | sisi | vektor rata | koral, krim, hijau | langit (ganti basikal kargo: tanpa penunggang nampak janggal)
 - F486-FloatingMarket: sampan pasar terapung | sampan melintas, riak | sungai | tegak atas | papercut | teal, warna buah | sungai kiri
 - F487-DialScale: penimbang gantung dengan kentang | jarum berayun, kuali naik turun | kedai runcit lama | hadapan | still life | hijau botol, loyang | kanan
 - F488-GrainTrain: kereta api gerabak bijirin | kereta api melintasi jambatan | lembah | serong | low-poly | hijau, oren | langit
