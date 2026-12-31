@@ -1,0 +1,34 @@
+import React from 'react';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Top-down grafik: empat papan potong berkod warna dengan makanan; gelombang air sabun menyapu dan memadam kuman. */
+const r = mulberry32(341);
+const BD = [{x: 235, y: 280, c: '#e8453c', d: '#b12a26'}, {x: 725, y: 280, c: '#3fae5a', d: '#237a3b'}, {x: 235, y: 790, c: '#2f8fe0', d: '#1c62a6'}, {x: 725, y: 790, c: '#ffc52e', d: '#c98f0c'}];
+const BW = 420, BH = 430;
+const GM = BD.flatMap((b, i) => Array.from({length: 12}, () => ({x: b.x + (r() - 0.5) * 330, y: b.y + 20 + (r() - 0.5) * 320, i, s: 11 + r() * 11, a: r() * 360, k: Math.floor(r() * 3), p: r()})));
+const FM = Array.from({length: 64}, () => ({y: r() * H, dx: r() * 210, s: 12 + r() * 34, p: r()}));
+const SM = (u: number) => { const c = Math.max(0, Math.min(1, u)); return c * c * (3 - 2 * c); };
+
+export const D341CuttingBoards: React.FC = () => {
+  const t = useT(), X = -360 + ((t + 0.18) % 1) * (W + 900) * 1.0; // muka gelombang
+  const alive = (x: number, n: number) => { const tc = (((x + 360) / (W + 900) - 0.18) % 1 + 1) % 1, u = ((t - tc) % 1 + 1) % 1; return SM((u - 0.38 - n * 0.2) / 0.2) * 1; };
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+      <defs><linearGradient id="w"><stop offset="0" stopColor="#aee6f7" stopOpacity="0" /><stop offset="0.7" stopColor="#8fdaf2" stopOpacity="0.55" /><stop offset="1" stopColor="#d6f6ff" stopOpacity="0.9" /></linearGradient><pattern id="tl" width="180" height="180" patternUnits="userSpaceOnUse"><rect width="180" height="180" fill="#eef1ee" /><rect x="5" y="5" width="170" height="170" rx="8" fill="#f9fbf9" /></pattern></defs>
+      <rect width={W} height={H} fill="url(#tl)" />
+      {BD.map((b, i) => <g key={i} transform={`translate(${b.x} ${b.y})`}><rect x={-BW / 2} y={-BH / 2} width={BW} height={BH} rx={46} fill="#8a9a94" opacity={0.35} transform="translate(14 20)" /><rect x={-BW / 2} y={-BH / 2} width={BW} height={BH} rx={46} fill={b.d} /><rect x={-BW / 2} y={-BH / 2} width={BW} height={BH - 12} rx={46} fill={b.c} /><rect x={-BW / 2 + 24} y={-BH / 2 + 24} width={BW - 48} height={BH - 60} rx={30} fill="none" stroke="#fff" strokeWidth={5} opacity={0.45} /><rect x={-54} y={-BH / 2 + 20} width={108} height={30} rx={15} fill="#f9fbf9" stroke={b.d} strokeWidth={5} />
+        {Array.from({length: 7}, (_, k) => <path key={k} d={`M${-140 + k * 42} ${130 - (k % 3) * 20}l46 -22`} stroke="#fff" strokeWidth={4} opacity={0.3} strokeLinecap="round" />)}</g>)}
+      {/* makanan */}
+      <g transform={`translate(${BD[0].x} ${BD[0].y + 20}) rotate(${-8 + 2 * wave(t, 1)})`}><path d="M-120 20C-130 -60 -50 -92 30 -80C110 -70 140 -10 110 40C80 90 -100 90 -120 20Z" fill="#fff" opacity={0.95} /><path d="M-104 18C-110 -46 -42 -74 28 -64C94 -56 118 -8 94 32C66 72 -88 74 -104 18Z" fill="#ff8f86" /><path d="M-70 10C-40 -30 20 -40 60 -20M-50 40C-10 10 40 6 76 16" stroke="#fff" strokeWidth={9} strokeLinecap="round" fill="none" opacity={0.8} /><circle cx={-52} cy={-14} r={20} fill="#fff" /><circle cx={-52} cy={-14} r={10} fill="#ffd9c9" /></g>
+      <g transform={`translate(${BD[1].x} ${BD[1].y + 20}) rotate(${6 - 2 * wave(t, 1)})`}><path d="M-130 50C-60 60 60 40 130 -30L142 -10C70 80 -60 100 -130 76Z" fill="#ff9d3c" /><path d="M-60 62l12 22M0 50l14 20M56 22l16 18" stroke="#d9741c" strokeWidth={6} strokeLinecap="round" /><path d="M126 -28C130 -70 160 -76 170 -90M130 -24C150 -44 176 -40 190 -52" stroke="#1f6b34" strokeWidth={13} strokeLinecap="round" fill="none" />{[[-70, -50], [0, -74], [50, -40]].map(([x, y], k) => <g key={k} transform={`translate(${x} ${y})`}><circle r={40} fill="#f5fff0" /><circle r={40} fill="none" stroke="#2f8a48" strokeWidth={8} /><circle r={18} fill="#cfeebf" />{[0, 60, 120, 180, 240, 300].map((a) => <ellipse key={a} cy={-22} rx={4} ry={7} transform={`rotate(${a})`} fill="#8fcf83" />)}</g>)}</g>
+      <g transform={`translate(${BD[2].x} ${BD[2].y + 20}) rotate(${4 + 2 * wave(t, 1, 0.3)})`}><path d="M-140 0C-90 -78 50 -84 110 -6L160 -52C172 -20 172 22 160 54L110 8C50 84 -90 78 -140 0Z" fill="#e3f4ff" /><path d="M-60 -58C-34 -20 -34 20 -60 58" stroke="#8fbfe0" strokeWidth={7} fill="none" /><circle cx={-96} cy={-14} r={12} fill="#1c3f66" />{Array.from({length: 12}, (_, k) => <path key={k} d={`M${-20 + (k % 4) * 30} ${-30 + Math.floor(k / 4) * 28}q14 8 0 20`} stroke="#8fbfe0" strokeWidth={5} fill="none" strokeLinecap="round" />)}</g>
+      <g transform={`translate(${BD[3].x} ${BD[3].y + 20}) rotate(${-5 - 2 * wave(t, 1, 0.3)})`}><path d="M-60 -30C-20 -96 90 -80 106 -10C118 50 50 92 -10 74C-60 62 -86 14 -60 -30Z" fill="#fff0d9" /><path d="M-60 -30C-20 -96 90 -80 106 -10" stroke="#e7b98a" strokeWidth={12} fill="none" strokeLinecap="round" /><path d="M-60 40L-128 88" stroke="#fff" strokeWidth={26} strokeLinecap="round" /><circle cx={-136} cy={82} r={18} fill="#fff" /><circle cx={-124} cy={102} r={18} fill="#fff" /><path d="M-10 10Q30 40 70 10" stroke="#e7b98a" strokeWidth={8} fill="none" strokeLinecap="round" /></g>
+      {GM.map((g, i) => { const v = alive(g.x, g.p); return v > 0.01 ? <g key={i} transform={`translate(${g.x} ${g.y}) rotate(${g.a + 30 * wave(t, 1, g.p)}) scale(${v * (1 + 0.1 * wave(t, 4, g.p))})`}>{g.k === 1 ? <><rect x={-g.s * 1.5} y={-g.s * 0.7} width={g.s * 3} height={g.s * 1.4} rx={g.s * 0.7} fill="#6b2f8f" /><circle cx={-g.s * 0.5} r={g.s * 0.25} fill="#d9a8f2" /><circle cx={g.s * 0.5} r={g.s * 0.25} fill="#d9a8f2" /></> : <>{Array.from({length: 7}, (_, k) => <path key={k} d={`M0 0V${-g.s * 1.45}`} transform={`rotate(${k * 51.4})`} stroke={g.k ? '#2a3f3a' : '#6b2f8f'} strokeWidth={g.s * 0.28} strokeLinecap="round" />)}<circle r={g.s} fill={g.k ? '#2a3f3a' : '#6b2f8f'} /><circle cx={-g.s * 0.3} cy={-g.s * 0.2} r={g.s * 0.26} fill="#fff" opacity={0.6} /></>}</g> : null; })}
+      {/* gelombang air bersabun */}
+      <path d={`M${X - 520} -10H${X}${Array.from({length: 28}, (_, i) => { const y = i * 40; return `L${(X + 34 * Math.sin(y / 90 + TAU * t * 3) + 18 * Math.sin(y / 37 - TAU * t * 5)).toFixed(1)} ${y}`; }).join('')}L${X} 1090H${X - 520}Z`} fill="url(#w)" />
+      {FM.map((f, i) => { const x = X + 34 * Math.sin(f.y / 90 + TAU * t * 3) - f.dx + 16, s = f.s * (0.85 + 0.15 * wave(t, 4, f.p)) * (1 - f.dx / 330); return <g key={i} transform={`translate(${x} ${f.y})`}><circle r={s} fill="#fff" opacity={0.85} /><circle r={s} fill="none" stroke="#7cc9e6" strokeWidth={3} opacity={0.7} /><circle cx={-s * 0.3} cy={-s * 0.3} r={s * 0.2} fill="#d6f6ff" /></g>; })}
+      {/* kilauan selepas sapuan */}
+      {BD.map((b, i) => { const u = (X - b.x - 200) / 500, v = u > 0 && u < 1 ? Math.sin(Math.PI * u) : 0; return <g key={i}>{[[-150, -110], [140, -60], [120, 150]].map(([x, y], k) => <path key={k} d="M0 -26L6 -6L26 0L6 6L0 26L-6 6L-26 0L-6 -6Z" transform={`translate(${b.x + x} ${b.y + y}) scale(${v * (1 + 0.3 * k * 0.5)})`} fill="#fff" />)}</g>; })}
+    </svg>
+  );
+};
