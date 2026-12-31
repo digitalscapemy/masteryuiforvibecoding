@@ -33,3 +33,8 @@ F382-CarbonTree
 F383-HoloWheat
 F384-SoilCores
 F385-Centrifuge
+F386-WellPlate
+F387-AlgaeReactor
+F388-ThermalField
+F389-CropBars
+F390-WeatherRadar
