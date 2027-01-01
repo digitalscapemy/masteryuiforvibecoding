@@ -38,3 +38,13 @@ G0687-PeatBogPools
 G0688-PermafrostWedge
 G0689-MarramDune
 G0690-VolcanoSoil
+G0691-CaveRoots
+G0692-LivingRootBridge
+G0693-RootOverRock
+G0694-DaikonHardpan
+G0695-NitrogenRing
+G0696-CarbonSponge
+G0697-SodRoll
+G0698-AppleEarth
+G0699-MyceliumMetro
+G0700-HumusStrata
