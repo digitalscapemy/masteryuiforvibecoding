@@ -38,3 +38,13 @@ Z0887-JellyCube
 Z0888-GlassHelixRun
 Z0889-GoldDripOrb
 Z0890-RainPaneOrb
+Z0891-BrilliantGem
+Z0892-PoolCaustics
+Z0893-CircuitSnowdome
+Z0894-IceCaveOrb
+Z0895-GlassChimes
+Z0896-PowerCapsule
+Z0897-ViscousCoil
+Z0898-GlassTorus
+Z0899-GelatinBlocks
+Z0900-CrystalRange
