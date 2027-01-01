@@ -8,3 +8,13 @@ C0707-BocceRoll
 C0708-HammockPalms
 C0709-GardenPingPong
 C0710-SurfVan
+C0711-GardenChess
+C0712-WaterBalloons
+C0713-DuckWaterSlide
+C0714-TreehouseParty
+C0715-SwanPedalBoats
+C0716-OutdoorCinema
+C0717-FestoonTram
+C0718-CroquetHoops
+C0719-IceTub
+C0720-SandcastleCandles
