@@ -1,0 +1,26 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const R = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const ss = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+const mix = (a: number, b: number, k: number) => a + (b - a) * k;
+const Cv: React.FC<{d: (c: CanvasRenderingContext2D) => void}> = ({d}) => { const ref = useRef<HTMLCanvasElement>(null); useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.globalAlpha = 1; d(c); }); return <canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H, display: 'block'}} />; };
+/** Udara minimal: bot mengelilingi sekali seloop, pukat terurai di belakang kemudian mengecut dan dilepaskan. */
+const r = mulberry32(17), CX = 1250, CY = 540, FS = R(420, () => ({a: r() * TAU, q: Math.sqrt(r()), p: r(), s: 0.7 + r() * 0.7})), WV = R(150, () => [r() * W, r() * H, 20 + r() * 50, r()]);
+export const G0717PurseSeine: React.FC = () => {
+  const t = useT();
+  const RR = 350, hd = -Math.PI / 2 + TAU * t, len = ss(0, 0.06, t) * (t < 0.72 ? Math.min(1, t / 0.72 * 1.0) : 1) * TAU * 0.985, cl = ss(0.74, 0.97, t), fade = 1 - ss(0.93, 1, t);
+  return <Cv d={(c) => {
+    const g = c.createRadialGradient(CX, CY, 60, CX, CY, 1300); g.addColorStop(0, '#2a93cf'); g.addColorStop(0.55, '#1a6fae'); g.addColorStop(1, '#0e4a82'); c.fillStyle = g; c.fillRect(0, 0, W, H); c.lineCap = 'round';
+    for (const w of WV) { const k = wave(t, 2, w[3]); c.strokeStyle = `rgba(200,236,255,${0.16 + 0.13 * k})`; c.lineWidth = 4; c.beginPath(); c.moveTo(w[0] + 14 * wave(t, 1, w[3]), w[1]); c.quadraticCurveTo(w[0] + w[2] * 0.5 + 14 * wave(t, 1, w[3]), w[1] - 9, w[0] + w[2] + 14 * wave(t, 1, w[3]), w[1]); c.stroke(); }
+    // kawanan ikan
+    c.fillStyle = 'rgba(6,34,70,.34)'; c.beginPath(); for (let i = 0; i <= 60; i++) { const a = (i / 60) * TAU, q = 190 * (1 + 0.12 * Math.sin(3 * a + TAU * t) + 0.08 * Math.sin(5 * a - TAU * 2 * t)); i ? c.lineTo(CX + Math.cos(a) * q, CY + Math.sin(a) * q) : c.moveTo(CX + q, CY); } c.fill();
+    for (const f of FS) { const a = f.a + TAU * t * (f.q > 0.5 ? 2 : 3), q = f.q * 178 * (1 + 0.12 * Math.sin(3 * a + TAU * t)) + 6 * wave(t, 3, f.p), x = CX + Math.cos(a) * q, y = CY + Math.sin(a) * q; c.save(); c.translate(x, y); c.rotate(a + Math.PI / 2 + 0.2 * Math.sin(TAU * (t * 14 + f.p))); c.scale(f.s, f.s); c.fillStyle = Math.sin(TAU * (t * 3 + f.p * 2)) > 0.55 ? '#f4fbff' : '#9fd0ea'; c.beginPath(); c.moveTo(13, 0); c.quadraticCurveTo(0, -6, -10, 0); c.lineTo(-17, -5); c.lineTo(-17, 5); c.lineTo(-10, 0); c.quadraticCurveTo(0, 6, 13, 0); c.fill(); c.restore(); }
+    // pukat
+    const a0 = -Math.PI / 2 + TAU * 0.0, rr = (a: number) => RR * (1 - 0.26 * cl) + 6 * Math.sin(a * 9 + TAU * 2 * t), a1 = a0 + len; c.globalAlpha = fade; if (len > 0.02) { for (const [o, w, col, d] of [[-14, 30, 'rgba(8,40,80,.28)', 0], [0, 6, '#ffffff', 0], [-16, 3, 'rgba(255,255,255,.6)', 0]] as [number, number, string, number][]) { c.strokeStyle = col; c.lineWidth = w; c.beginPath(); for (let i = 0; i <= 140; i++) { const a = a0 + ((a1 - a0) * i) / 140, q = rr(a) + o; i ? c.lineTo(CX + Math.cos(a) * q, CY + Math.sin(a) * q) : c.moveTo(CX + Math.cos(a) * q, CY + Math.sin(a) * q); } c.stroke(); } const n = Math.floor((len / TAU) * 72); for (let i = 0; i <= n; i++) { const a = a0 + (i / 72) * TAU, q = rr(a); c.fillStyle = i % 6 === 0 ? '#ffd23c' : '#ff7a3c'; c.beginPath(); c.arc(CX + Math.cos(a) * q, CY + Math.sin(a) * q, i % 6 === 0 ? 10 : 7, 0, TAU); c.fill(); } for (let i = 0; i < 24; i++) { const a = a0 + (i / 24) * TAU; if (a > a1) break; c.strokeStyle = `rgba(255,255,255,${0.16 + 0.34 * cl})`; c.lineWidth = 2.4; c.beginPath(); c.moveTo(CX + Math.cos(a) * rr(a), CY + Math.sin(a) * rr(a)); c.lineTo(CX + Math.cos(a) * mix(rr(a) - 46, 60, cl), CY + Math.sin(a) * mix(rr(a) - 46, 60, cl)); c.stroke(); } } c.globalAlpha = 1;
+    // jejak air
+    const q = RR + 60; for (let i = 0; i < 46; i++) { const a = hd - i * 0.032 - 0.16, k = i / 46; for (const s of [-1, 1]) { c.fillStyle = `rgba(255,255,255,${0.6 * (1 - k) ** 1.5})`; c.beginPath(); c.arc(CX + Math.cos(a) * (q + s * (8 + 44 * k)), CY + Math.sin(a) * (q + s * (8 + 44 * k)), 8 * (1 - k) + 2, 0, TAU); c.fill(); } }
+    // bot
+    c.save(); c.translate(CX + Math.cos(hd) * q, CY + Math.sin(hd) * q); c.rotate(hd + Math.PI / 2); c.fillStyle = 'rgba(4,26,54,.4)'; c.beginPath(); c.ellipse(4, 14, 92, 32, 0, 0, TAU); c.fill(); c.fillStyle = '#e8442f'; c.beginPath(); c.moveTo(100, 0); c.quadraticCurveTo(66, -31, 10, -31); c.lineTo(-74, -27); c.lineTo(-74, 27); c.lineTo(10, 31); c.quadraticCurveTo(66, 31, 100, 0); c.fill(); c.fillStyle = '#ffffff'; c.beginPath(); c.moveTo(84, 0); c.quadraticCurveTo(56, -22, 10, -22); c.lineTo(-66, -19); c.lineTo(-66, 19); c.lineTo(10, 22); c.quadraticCurveTo(56, 22, 84, 0); c.fill(); c.fillStyle = '#2c4a66'; c.fillRect(14, -16, 32, 32); c.fillStyle = '#8fd0ea'; c.fillRect(40, -13, 7, 26); c.fillStyle = '#ffb03c'; c.beginPath(); c.arc(-40, 0, 14, 0, TAU); c.fill(); c.strokeStyle = '#2c4a66'; c.lineWidth = 6; c.beginPath(); c.moveTo(4, 0); c.lineTo(-58, 0); c.stroke(); c.restore();
+  }} />;
+};

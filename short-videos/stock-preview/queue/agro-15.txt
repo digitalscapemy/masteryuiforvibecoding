@@ -8,3 +8,13 @@ G0707-GiantClamMantle
 G0708-LobsterPot
 G0709-CrayfishBurrow
 G0710-EelPipes
+G0711-GrouperCleaner
+G0712-TunaStreamlines
+G0713-TroutRaceway
+G0714-CarpPolyculture
+G0715-FloatingHousePens
+G0716-FykeNetWire
+G0717-PurseSeine
+G0718-EchoSounder
+G0719-FishingFloats
+G0720-OutriggerShadows
