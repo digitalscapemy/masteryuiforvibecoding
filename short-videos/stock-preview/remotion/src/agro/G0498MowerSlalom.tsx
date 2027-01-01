@@ -63,7 +63,7 @@ const Scene = ({bg, d, fg}) => {
 };
 /* ---- scene ---- */
 const TRX = [240, 720, 1200, 1680], TRY = [200, 880], MID = 540;
-const yOf = (x) => MID + 236 * sin((x / 960) * TAU * 1 + PI * 0.5 * 0 - 0.0);
+const yOf = (x) => MID - 236 * sin((x / 960) * TAU * 1 + PI * 0.5 * 0 - 0.0);
 const curl = (c, x, y, r, a, k, w, turns = 2.4, s = 1) => { c.beginPath(); const n = floor(turns * 15); for (let i = 0; i <= n; i++) { const u = i / n, q = a + s * u * turns * TAU, d = r * (1 - u * 0.86); c[i ? 'lineTo' : 'moveTo'](x + cos(q) * d, y + sin(q) * d); } pt(c, null, k, w); };
 const BG = (c) => { c.fillStyle = '#7fb86a'; c.fillRect(0, 0, W, H); const r = mulberry32(4); for (let j = 0; j < 15; j++) for (let i = 0; i < 26; i++) { const x = i * 78 + (j % 2) * 39, y = j * 78, k = ['#8fc878', '#6fa85c', '#9fd486', '#79b466'][floor(r() * 4)], a = r() * 6, R0 = 30 + r() * 8; c.save(); c.translate(3, 5); curl(c, x, y, R0, a, al('#2f5f2c', 0.35), 5); c.restore(); curl(c, x, y, R0, a, k, 5, 2.2, r() > 0.5 ? 1 : -1); } };
 const DRAW = (c, t) => {

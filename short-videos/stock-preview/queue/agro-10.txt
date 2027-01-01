@@ -39,3 +39,9 @@ G0484-MushroomPickerCup
 G0493-CabWindscreenOverlay
 G0494-SkycraneCrates
 G0495-SeedPodDrone
+G0489-PeanutInverter
+G0490-StonePicker
+G0491-GrainBagFiller
+G0492-FarmControlRoom
+G0499-SeedCoatingDrum
+G0500-ImplementCarousel
