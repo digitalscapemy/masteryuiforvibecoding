@@ -38,3 +38,13 @@ X0837-SkywellRain
 X0838-PalaceMarbleSteps
 X0839-NeonPagodaStreet
 X0840-PavilionDraft
+X0841-PixelTempleHill
+X0842-GlassPagodaWindow
+X0843-WaterMillHamlet
+X0844-BalustradeClouds
+X0845-RedStairAscent
+X0846-BrickPagodaGinkgo
+X0847-CornerTowerMoat
+X0848-PorcelainRidge
+X0849-TwinTowersLake
+X0850-PaperWindowStudy
