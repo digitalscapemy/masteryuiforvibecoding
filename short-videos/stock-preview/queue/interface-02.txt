@@ -18,3 +18,13 @@ U0067-CaliperSpacing
 U0068-CookieCutterLayout
 U0069-CardCascade
 U0070-GoldenSpiralGrid
+U0071-HedgeGardenLayout
+U0072-GlassLayoutWindow
+U0073-PrimaryLineGrid
+U0074-ElevationSteps
+U0075-CornerRadiusRow
+U0076-PegboardLayout
+U0077-SeesawColumns
+U0078-ComponentTree
+U0079-SitemapAntNest
+U0080-SnapGuides
