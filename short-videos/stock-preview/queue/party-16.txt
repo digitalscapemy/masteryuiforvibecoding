@@ -18,3 +18,13 @@ C0767-PacifierClouds
 C0768-DiaperCake
 C0769-MilkGalaxy
 C0770-TeddySwing
+C0771-BathtubSuds
+C0772-ShapeBlocks
+C0773-ElephantWatering
+C0774-HippoLily
+C0775-FoxCubSleep
+C0776-PenguinEgg
+C0777-RevealCakeSlice
+C0778-RevealScale
+C0779-InkReveal
+C0780-RevealHydrangea
