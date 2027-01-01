@@ -41,3 +41,10 @@ G0290-BorlottiSpeckle
 G0291-LimaCrescent
 G0292-BlackTurtleBean
 G0293-HorseGramSieve
+G0294-GrassPeaField
+G0295-VelvetBean
+G0296-CarobScale
+G0297-GuarGum
+G0298-SachaInchi
+G0299-SheaNutButter
+G0300-SorrelMilletDuo
