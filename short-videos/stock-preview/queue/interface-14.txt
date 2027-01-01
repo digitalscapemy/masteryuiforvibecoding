@@ -8,3 +8,13 @@ U0657-BlueGreenRails
 U0658-CanaryFirst
 U0659-RobotWeldFrame
 U0660-FoundryAppPour
+U0661-OrigamiRocketFlight
+U0662-PixelLauncherLevel
+U0663-ContainerFreightLino
+U0664-HeliliftModule
+U0665-CargoPlaneRamp
+U0666-RollbackYoyo
+U0667-VersionBlockTower
+U0668-InfinityRibbonRun
+U0669-QualityTrommel
+U0670-CheckpointGates
