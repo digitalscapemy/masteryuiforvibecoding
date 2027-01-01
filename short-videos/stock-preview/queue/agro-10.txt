@@ -29,3 +29,8 @@ G0481-HydrogenTractor
 G0472-PatrolRobotDog
 G0482-RubberTrackBelt
 G0483-SatelliteFix
+G0468-CottonRoundModule
+G0485-UvNightStrawberry
+G0486-BirdLaserSweep
+G0487-VinePruningArms
+G0488-LaserLandLevelling
