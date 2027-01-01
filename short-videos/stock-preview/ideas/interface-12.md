@@ -1,0 +1,52 @@
+# interface-12 pusat data: bangunan, penyejukan, tenaga, pulau, kutub, angkasa
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- U0551-CampusTrucks: kampus dewan data dari udara | lori lalu, kipas bumbung berputar | kampus | isometrik | isometrik | hijau, putih | atas
+- U0552-PalmIsland: pulau kecil dengan dewan data dan nyiur | pulau berputar, ombak | laut tropika | tiga suku | low-poly | turquoise, pasir | kiri
+- U0553-AuroraDomes: kubah data di tundra kutub | aurora beralun, lampu kubah | Artik | depan | gradien cahaya | hijau, nila | atas
+- U0554-OrbitHall: stesen data modular di orbit | modul berputar, panel suria, Bumi bergerak | orbit | tiga suku | render licin | putih, biru | kiri
+- U0555-CraterVault: bunker data dalam kawah bulan | rover lalu, pintu terbuka | bulan | depan | halftone kelabu | kelabu, kuning | atas
+- U0556-SteamTowers: menara penyejuk pada subuh | wap mengembang perlahan | loji | depan | cat air gradien | pic, biru | atas
+- U0557-RoofFanArray: susunan kipas bumbung dari atas | kipas berputar, bayang bergerak | bumbung | atas | corak bayang | putih, kelabu, kuning | penuh
+- U0558-ChilledLoop: litar air sejuk bangunan | air sejuk dan hangat mengalir, pam berputar | rajah loji | depan | infografik | biru, merah | tengah
+- U0559-DryCoolerV: penyejuk kering bentuk V dengan kipas | kipas berputar, kabut halus turun | bumbung loji | tiga suku | render licin | perak, hijau limau | kiri
+- U0560-DuneHall: dewan data gurun dengan sel suria | panel condong ikut matahari, pasir bertiup | gurun | sisi | flat vektor | pasir, terakota | atas
+- U0561-PineHall: dewan kayu di hutan pain Nordik | kabus bergerak, burung, lampu tingkap | hutan | depan | cetakan blok | hijau tua, krim | atas
+- U0562-LavaHall: dewan data tepi medan lava geoterma | stim naik dari paip, lava menyala | Iceland | tiga suku | gouache | hitam, merah, kelabu | atas
+- U0563-HarborBarge: tongkang data di pelabuhan | tongkang beralun, camar, air | pelabuhan | sisi | ukiyo-e | indigo, krim | atas
+- U0564-QuarryContours: dewan data dalam kuari bertingkat | garis kontur berdenyut, lori bergerak | kuari | atas | peta topografi | krim, hijau | sudut
+- U0565-LighthouseNode: rumah api dengan tingkap pelayan | pancaran berputar, ombak | tebing laut | sisi | papercut | navy, kuning | kanan
+- U0566-GeneratorRow: barisan penjana sandaran hidup | omboh dan roda berputar, paip bergetar | dewan kuasa | sisi | mekanikal flat | kuning, hitam | atas
+- U0567-InsulatorYard: halaman penebat pencawang | denyut lari antara penebat seramik | pencawang | sisi | line art | putih, biru elektrik | atas
+- U0568-CraneFloors: bangunan pusat data dibina kren | tingkat bertambah, kren berputar | tapak bina | depan | pixel | langit, jingga | kiri
+- U0569-PodConvoy: konvoi lori membawa modul data | lori bergerak ikut jalan pantai, roda berputar | jalan tebing | sisi | flat tekstur | koral, teal | atas
+- U0570-LouverWall: dinding bilah membuka menyedut udara luar | bilah condong, reben udara masuk | dinding bangunan | keratan rentas | keratan rentas | putih, biru, jingga | atas
+- U0571-ExchangerWheel: roda penukar haba berputar | roda sarang berputar, udara panas dan sejuk | saluran udara | depan | mekanikal 3D | tembaga, biru | kiri
+- U0572-PipeGallery: lorong paip warna loji | denyut dalam paip, kamera maju | lorong | perspektif | poster grafik | merah, biru, kuning, hijau | tengah
+- U0573-ColdAisle: lorong rak menuju cahaya | kamera maju antara rak, lampu kelip | dewan data | perspektif | canvas perspektif | biru, putih | tengah
+- U0574-RingCampus: pusat data bulat dengan taman tengah | cahaya berkeliling gelang, pokok | padang | atas | papercut | hijau, putih | sudut
+- U0575-HeatedPool: kolam awam dipanaskan dewan data | haba mengalir bawah tanah, wap dan pelampung | pekan | keratan rentas | flat vektor | turquoise, jingga | atas
+- U0576-NeonFacade: fasad dewan data papan neon | tiub neon menyala berperingkat | jalan malam | depan | neon | sian, merah jambu | atas
+- U0577-PuzzleCampus: kampus data daripada kepingan jigsaw | kepingan terakhir masuk tempat | meja | atas | papercut timbul | krim, biru, merah | kanan
+- U0578-CuckooHall: jam kukuk berbentuk dewan data | burung keluar masuk, bandul pelayan | dinding kayu | depan | ukiran kayu warna | merah, putih, kayu | kiri
+- U0579-BottledCampus: pusat data kecil dalam botol | ombak kecil, botol bergoyang | rak kayu | sisi | ukiran tembaga | sepia, hijau | atas
+- U0580-TetherElevator: lif angkasa membawa modul data | pod naik kabel, awan dan bintang | atmosfera | sisi | poster retro | jingga, teal, navy | kanan
+- U0581-MarsHabitat: habitat data di dataran merah | debu berpusar, antena berputar | Marikh | depan | flat tekstur | karat, pic | atas
+- U0582-AsteroidNode: modul data berlabuh pada asteroid | asteroid berputar, pendorong menyala | tali pinggang asteroid | tiga suku | low-poly | kelabu, ungu | kanan
+- U0583-StormHall: dewan data tenang dalam ribut | hujan, kilat, lampu kekal | padang | depan | canvas hujan | biru kelabu, kuning | atas
+- U0584-RainRecycle: air hujan bumbung masuk tangki penyejuk | hujan jatuh, paras tangki, pam | bangunan | keratan rentas | infografik | biru, hijau | kanan
+- U0585-RoundhouseHall: depoh kereta api bulat jadi dewan data | meja putar berpusing, rel menyala | depoh lama | atas | garis tebal retro | kuning, navy | sudut
+- U0586-TulipHall: dewan data di ladang tulip | kincir berputar, tulip beralun | Belanda | depan | riso | merah, kuning, hijau | atas
+- U0587-TerracedRoof: bangunan data berteres hijau | pokok bergoyang, air terjun kecil | bandar | tiga suku | gouache | hijau, putih | langit
+- U0588-DeepShaft: silo data silinder bawah tanah | lif bergerak, tingkat menyala | silo | atas ke bawah | perspektif 3D | biru, hitam | tengah
+- U0589-MeterWall: dinding meter kuasa analog | jarum berayun, mentol petunjuk | bilik kuasa lama | depan | skeumorf gelap | navy, hijau | bawah
+- U0590-SmokeStreams: ujian asap aliran udara antara rak | garis asap mengelilingi blok | terowong ujian | atas | simulasi canvas | putih, hitam | tepi
+- U0591-HallContours: kontur suhu lantai dewan | isoterma beralun sekitar blok rak | pelan lantai | atas | peta kontur | ungu, kuning | kanan
+- U0592-ToyBlockHall: pusat data blok kayu mainan | lori mainan berkeliling, cerobong bergoyang | permaidani | tiga suku | kayu mainan | kayu, merah, biru | atas
+- U0593-ConcreteHall: fasad konkrit brutalis | bayang matahari menyapu relung | plaza | depan | minimal bayang | kelabu, langit | kiri
+- U0594-RosetteCampus: dewan data dalam tingkap kaca warna | cahaya matahari bergerak merentas kaca | dinding | depan | kaca warna | biru, hijau, jingga | tepi
+- U0595-InkValleyHall: dewan data rendah dalam lembah kabus | kabus mengalir, burung bangau terbang | lembah | depan | dakwat cair | hitam, merah | kiri
+- U0596-CoolingPlantPixel: loji penyejuk piksel dengan tangki | air terjun, stim, kipas | loji | sisi | pixel | teal, jingga | atas
+- U0597-MillHall: kincir air menjana kuasa dewan data | roda air berputar, sungai mengalir | sungai | sisi | krayon | hijau, biru | kiri
+- U0598-SwanReflection: dewan data putih terpantul pada tasik | angsa berenang, pantulan beralun | tasik | depan | minimal gradien | putih, lavender | atas
+- U0599-HexModules: kampus modul heksagon berkembang | modul naik satu demi satu dari tengah | dataran | isometrik | geometri cahaya | sian, navy | kiri
+- U0600-DayDisc: diorama dewan data atas cakera siang malam | cakera berputar, matahari dan bulan bertukar | ruang | sisi | wood engraving warna | emas, nila | atas

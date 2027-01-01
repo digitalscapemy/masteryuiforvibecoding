@@ -1,0 +1,52 @@
+# interface-09 UI ruang: VR, jam, kereta, rumah, TV, kiosk
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- U0401-WatchDials: jam pintar berganti muka dial | jarum, bar dan gelombang bertukar rupa | studio | depan | render licin | koral, hitam | kiri
+- U0402-HeadsetPanels: set kepala VR dengan panel melengkung mengelilingi | panel mengorbit perlahan | ruang kosong | tiga suku | gradien 3D | ungu, pic | kiri
+- U0403-PillarDisplay: papan pemuka kereta selebar kabin | tolok menyapu, peta jalan bergerak | kabin malam | pemandu | render licin | biru ais, ambar | atas
+- U0404-WindshieldArrows: anak panah terunjur pada cermin depan kereta | anak panah meluncur atas jalan | lebuh raya senja | POV | flat vektor | jingga, nila | atas
+- U0405-CeilingFanRing: kipas siling dengan cincin laju | bilah berputar, cincin laju bertambah | siling bilik | bawah ke atas | minimal bayang | krim, terakota | kanan
+- U0406-TreehouseControls: rumah pokok pintar | lampu menyala bergilir, bakul tali naik turun | pokok besar | depan | keratan rentas | kuning, biru tua | kiri
+- U0407-SofaTelevision: TV ruang tamu dengan jalur poster menatal | poster meluncur, fokus membesar | ruang tamu | depan | flat vektor | teal, mustard | dinding atas
+- U0408-BurgerKiosk: kiosk pesan burger sendiri | lapisan burger jatuh bertindan pada skrin | restoran | tiga suku | pop art titik | merah, kuning | kanan
+- U0409-SeatbackRoute: skrin belakang kerusi kapal terbang | pesawat kecil ikut lengkung laluan, awan di tingkap | kabin | depan | flat vektor | biru, kelabu | atas
+- U0410-FlapBoard: papan kepak stesen berbentuk ikon warna | kepingan berselak bergelombang | dewan stesen | depan | retro mekanikal | hitam, kuning | penuh
+- U0411-PoolRobotMap: robot pembersih dasar kolam | robot zigzag, jubin jadi bersih, kaustik | kolam rumah | atas | pelan infografik | aqua, putih | kanan
+- U0412-FridgeDoor: peti sejuk pintar dengan skrin bahan | pintu terbuka tertutup, ikon bahan menyala | dapur | depan | gouache | pudina, merah jambu | kiri
+- U0413-EscalatorArrows: eskalator dengan panel arah | anak tangga bergerak, anak panah mengalir | stesen mewah | sisi | art deco | emas, hijau tua | atas
+- U0414-SteamMirror: cermin bilik air pintar dengan widget | wap mengembang dan jernih | bilik air | depan | cat air gradien | biru, putih | kiri
+- U0415-CatSwipe: kucing bermain tablet ikan | kaki kucing mengejar ikan skrin | lantai rumah | atas | claymation | jingga, biru | kanan
+- U0416-ForestWindows: tetingkap aplikasi terapung dalam hutan | tetingkap beralun, daun gugur | hutan berkabus | paralaks | kaca | hijau, putih | tengah
+- U0417-HumidifierTouch: pelembap udara pintar | wap berpusar keluar, cincin sentuh berputar | meja | depan | titik halftone | ungu, kelabu | kanan
+- U0418-ParkingArcs: sensor parkir mengelilingi kereta | lengkung jarak berubah warna bila undur | petak parkir | atas | minimal bayang | asfalt, hijau, merah | kiri
+- U0419-BridgeConsole: konsol kapal dengan sonar bulat | sapuan sonar, ombak di tingkap | anjungan kapal | depan | garis tebal retro | hijau, navy | atas
+- U0420-SofaPlacement: perabot maya diletak dalam bilik jaring | sofa turun, jaring jadi pejal | bilik kosong | isometrik | isometrik | pic, teal | kanan
+- U0421-TicketGate: pagar tiket stesen dengan lampu anak panah | kepak buka tutup, anak panah mengalir | stesen metro | depan | flat isometrik | hijau, kelabu | atas
+- U0422-ParcelLocker: loker bungkusan pintar | pintu loker terbuka bergilir, bungkusan muncul | koridor malam | depan | komik garis | merah, teal | kiri
+- U0423-RippleTable: meja makan interaktif | riak cahaya dari pinggan dan cawan | restoran | atas | canvas riak | navy, emas | sudut
+- U0424-LensOverlay: cermin mata pintar dengan grafik kecil dalam kanta | grafik berlari dalam kanta, bokeh bandar | malam kota | makro | bokeh | magenta, biru | atas
+- U0425-PadGrid: pengawal muzik dengan pad cahaya | pad menyala ikut corak irama | studio muzik | condong | neon | merah jambu, sian | atas
+- U0426-WasherKnob: mesin basuh dengan tombol antara muka | pakaian berpusar, cincin masa berjalan | bilik dobi | depan | kartun rata | biru muda, kuning | kiri
+- U0427-EspressoTouch: mesin kopi bertouchscreen | kopi menuang, cawan naik isi | kafe | sisi | gouache | coklat, krim | kanan
+- U0428-OvenTimer: ketuhar pintar dengan roti naik | roti mengembang, cincin masa berkurang | dapur | depan | krayon | jingga, biru tua | kiri
+- U0429-BlindsSlider: bidai pintar mengawal cahaya bilik | bilah condong, jalur cahaya bergerak | bilik tidur | depan | gradien cahaya | kuning, lavender | kanan
+- U0430-DroneRemote: alat kawal dron dengan skrin rupa bumi | rupa bumi menatal, batang kawal bergerak | tebing | atas | low-poly | hijau, jingga | kiri
+- U0431-LedStairs: tangga dengan skrin pada setiap anak | air terjun titik mengalir turun tangga | lobi gelap | depan | matriks titik | biru, hitam | atas
+- U0432-CarConfigurator: kereta jaring berputar di bilik pamer | kereta berputar, warna panel bertukar | pentas pamer | tiga suku | jaring 3D | sian, hitam | atas
+- U0433-AttitudeIndicator: ufuk tiruan kokpit kaca | ufuk berguling dan angguk | kokpit | depan | instrumen skeumorf | biru, coklat | sisi
+- U0434-WallIntercom: panel interkom dinding berbentuk geometri | bar suara berdenyut, butang menyala | dinding | depan | bauhaus | merah, kuning, biru | kiri
+- U0435-TransparencyStack: projektor atas kepala dengan lapisan lutsinar | lapisan rekaan bergelongsor bertindih pada dinding | bilik | sisi | poster 70an | jingga, coklat | kanan
+- U0436-FoldingPhone: telefon lipat terbuka jadi tablet | engsel membuka, kad merentas lipatan | studio | tiga suku | gradien 3D | biru, pic | kiri
+- U0437-InkReader: pembaca e-ink di atas tuala pantai | gambar titik dakwat bertukar halaman | pantai | atas | dither hitam putih | pasir, hitam | kiri
+- U0438-SewingPanel: mesin jahit digital dengan skrin corak | jarum naik turun, jahitan bergerak | meja jahit | sisi | flat vektor | limau, navy | kiri
+- U0439-AquariumPanel: akuarium dengan panel cahaya | spektrum lampu berubah, ikan berenang | rumah | depan | papercut | turquoise, koral | kiri
+- U0440-HamsterStats: roda hamster dengan skrin statistik | hamster berlari, graf naik | sangkar | sisi | kartun rata | kuning, kelabu | kiri
+- U0441-DiveComputer: komputer selam di dasar laut | tolok berubah, buih naik, ikan lalu | terumbu | makro | komik garis | ungu, kuning | kiri
+- U0442-DomeProjection: kubah planetarium dengan antara muka bintang | langit berputar, garis buruj dilukis | kubah | bawah ke atas | ukiran garis | navy, emas | bawah
+- U0443-BulbColorWheel: mentol pintar dengan roda warna | penunjuk roda mengubah warna cahaya | dinding | depan | gradien cahaya | pelangi, hitam | kiri
+- U0444-WeatherClock: jam cuaca meja piksel | matahari, awan, hujan, salji bertukar | meja | depan | pixel | langit, kuning | kanan
+- U0445-GoggleSlope: gogal ski dengan paparan cerun | cerun bergerak dalam pantulan kanta | salji | makro | render licin | jingga, biru ais | atas
+- U0446-RoomScan: bilik diimbas jadi titik | garis imbas menyapu titik | bilik kerja | orbit | titik awan | hijau, hitam | atas
+- U0447-BaggageLoop: karusel bagasi dengan skrin anak panah | bagasi beredar, anak panah mengalir | lapangan terbang | tiga suku | riso | merah jambu, hijau | atas
+- U0448-SeatZones: kerusi kereta dengan zon haba | zon haba menyala berurutan | studio | sisi | line art | jingga, hitam | kanan
+- U0449-CoveStrips: jalur lampu siling mengubah suasana bilik | warna mengalir sepanjang jalur | bilik tamu kosong | perspektif | geometri cahaya | ungu, teal | tengah
+- U0450-StylusLayers: pen digital terurai berlapis | lapisan renggang rapat, hujung berdenyut | studio | isometrik | exploded view | putih, ungu | atas

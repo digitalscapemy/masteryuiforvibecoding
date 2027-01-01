@@ -1,0 +1,34 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, W, mulberry32, useT, wave} from '../lib';
+
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ss = (a: number, b: number, x: number) => { const k = cl((x - a) / (b - a)); return k * k * (3 - 2 * k); };
+/** Naik a..b, turun c..d. */
+const hump = (t: number, a: number, b: number, c: number, d: number) => ss(a, b, t) - ss(c, d, t);
+const A = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const LG: any = ({id, c, h, d}: any) => <linearGradient id={id} x1="0" y1="0" x2={h || d ? 1 : 0} y2={h ? 0 : 1}>{c.split(',').map((s: string, i: number, a: string[]) => <stop key={i} offset={i / (a.length - 1)} stopColor={s} />)}</linearGradient>;
+
+/** kotak bento berisi pelayan kecil dan makanan | penutup bergerak, petak terisi | meja kayu | atas | gouache | merah lacquer, hijau | kanan */
+export const U0516BentoHosting: React.FC = () => {
+  const t = useT();
+  const k = hump(t, 0.08, 0.34, 0.72, 0.96), X = 150, Y = 170, w = 1060, h = 740, pop = (i) => { const q = ss(0.2 + i * 0.035, 0.3 + i * 0.035, t) * (1 - ss(0.74, 0.8, t)); return 1 + 0.12 * Math.sin(Math.PI * cl((t - 0.2 - i * 0.035) / 0.12)) - 0.0 * q; };
+  const srv = (x, y, r, i, c) => <g key={i} transform={`translate(${x} ${y}) rotate(${r}) scale(${pop(i)})`}><rect x={-76} y={-48} width={152} height={96} rx={16} fill="#1c0c08" opacity={0.3} transform="translate(7 10)" /><rect x={-76} y={-48} width={152} height={96} rx={16} fill={c} /><rect x={-76} y={-48} width={152} height={16} rx={8} fill="#fff" opacity={0.25} />{[0, 1].map((j) => <g key={j}><rect x={-62} y={-26 + j * 32} width={124} height={24} rx={7} fill="#26303c" />{A(4, (q) => <rect key={q} x={-54 + q * 13} y={-20 + j * 32} width={7} height={12} rx={2} fill="#5b6b7d" />)}<circle cx={34} cy={-14 + j * 32} r={5} fill="#7dffb0" opacity={0.5 + 0.5 * wave(t, 4, j * 0.4 + i * 0.2)} /><circle cx={50} cy={-14 + j * 32} r={5} fill="#ffcf5c" opacity={0.5 + 0.5 * wave(t, 5, j * 0.3 + i * 0.3)} /></g>)}</g>;
+  const broc = (x, y, s, i) => <g key={`b${i}`} transform={`translate(${x} ${y}) scale(${s * pop(i)})`}><rect x={-13} y={10} width={26} height={46} rx={10} fill="#a9cf6f" />{[[-28, 0, 26], [26, 2, 26], [0, -22, 32], [-10, 8, 24], [14, 12, 22]].map(([a, b, r], j) => <circle key={j} cx={a} cy={b} r={r} fill={['#3f8f3a', '#357f33', '#4fa347', '#45983f', '#3a8736'][j]} />)}{A(9, (j) => <circle key={`d${j}`} cx={-34 + (j * 17) % 66} cy={-32 + (j * 23) % 44} r={4} fill="#8fd07a" opacity={0.7} />)}</g>;
+  return (
+    <AbsoluteFill style={{background: '#b9794a'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        <defs><pattern id="wd" width="900" height="150" patternUnits="userSpaceOnUse"><rect width="900" height="150" fill="#c0804e" /><path d="M0 30Q220 14 450 34T900 30M0 70Q220 86 450 66T900 70M0 112Q220 100 450 116T900 112" stroke="#9a5f33" strokeWidth="4" fill="none" opacity=".4" /><path d="M0 148H900" stroke="#8a5229" strokeWidth="5" opacity=".7" /></pattern><pattern id="br" width="230" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(-9)"><path d="M0 9Q115 2 230 11" stroke="#fff" strokeWidth="6" opacity=".09" fill="none" /></pattern><LG id="ld" d c="#d23a2c,#a81f1a,#8a1613" /></defs>
+        <rect width={W} height={H} fill="url(#wd)" /><rect x={X} y={Y} width={w} height={h} rx={60} fill="#3a1c0a" opacity={0.4} transform="translate(22 30)" /><rect x={X} y={Y} width={w} height={h} rx={60} fill="#a81f1a" /><rect x={X + 24} y={Y + 24} width={w - 48} height={h - 48} rx={42} fill="#1d1210" />
+        <path d={`M${X + 540} ${Y + 24}V${Y + h - 24}M${X + 540} ${Y + 380}H${X + w - 24}M${X + 24} ${Y + 460}H${X + 540}`} stroke="#a81f1a" strokeWidth={22} />
+        <g>{srv(X + 150, Y + 120, -4, 0, '#8fb6cf')}{srv(X + 360, Y + 130, 5, 1, '#f0b29a')}{srv(X + 160, Y + 320, 3, 2, '#b9d7a8')}{srv(X + 380, Y + 330, -5, 3, '#c9b6e6')}</g>
+        <g transform={`translate(${X + 790} ${Y + 205})`}><path d="M-212 -150Q-220 -164 -190 -166H190Q216 -164 212 -140V130Q214 158 180 158H-180Q-214 158 -212 130Z" fill="#fffaf0" />{A(80, (i) => { const r = mulberry32(i + 3); return <ellipse key={i} cx={-196 + r() * 392} cy={-150 + r() * 294} rx={11} ry={5.5} fill={i % 2 ? '#ece2cf' : '#fff'} transform={`rotate(${r() * 180} ${-196} 0)`} opacity={0} />; })}{A(90, (i) => { const r = mulberry32(i + 3), x = -194 + r() * 388, y = -148 + r() * 290; return <path key={i} d={`M${x} ${y}l${10 - r() * 20} ${6 - r() * 12}`} stroke={i % 3 ? '#e6dac3' : '#fff'} strokeWidth={9} strokeLinecap="round" />; })}<circle r={42} fill="#d9304a" /><circle cx={-12} cy={-14} r={11} fill="#fff" opacity={0.5} /></g>
+        <g>{[[640, 470, -8], [650, 560, -4]].map(([x, y, r], i) => <g key={i} transform={`translate(${X + x + 20} ${Y + y}) rotate(${r})`}><path d="M-86 -26Q0 -52 96 -22Q104 20 84 34Q0 44 -84 30Q-102 4 -86 -26Z" fill="#ff8f5e" />{[-50, -14, 22, 58].map((d) => <path key={d} d={`M${d} -32Q${d + 20} 0 ${d - 2} 34`} stroke="#ffd0b2" strokeWidth={7} fill="none" />)}</g>)}{broc(X + 880, Y + 480, 1.15, 4)}{broc(X + 970, Y + 590, 1, 5)}{broc(X + 850, Y + 620, 0.9, 6)}</g>
+        <g>{[[90, 560], [210, 610], [330, 550], [440, 620]].map(([x, y], i) => <g key={i} transform={`translate(${X + x} ${Y + y}) scale(${pop(7 + i)})`}><circle r={54} fill="#f4c23d" /><circle r={54} fill="none" stroke="#e09f1f" strokeWidth={6} /><path d={'M' + A(22, (j) => `${(4 + j * 1.9) * Math.cos(j * 0.7)} ${(4 + j * 1.9) * Math.sin(j * 0.7)}`).join('L')} stroke="#e09f1f" strokeWidth={7} fill="none" strokeLinecap="round" /></g>)}</g>
+        <g transform={`translate(${-60 * k} ${-(h + 210) * k}) rotate(${-4 * k} ${X + w / 2} ${Y})`}><rect x={X - 8} y={Y - 8} width={w + 16} height={h + 16} rx={66} fill="#3a1c0a" opacity={0.35 * (1 - k * 0.5)} transform={`translate(${14 + 20 * k} ${18 + 30 * k})`} /><rect x={X - 8} y={Y - 8} width={w + 16} height={h + 16} rx={66} fill="url(#ld)" /><rect x={X + 16} y={Y + 16} width={w - 32} height={h - 32} rx={48} fill="none" stroke="#e8b84a" strokeWidth={6} opacity={0.8} />{[0, 1, 2].map((i) => <g key={i}>{[130, 98, 66, 34].map((r) => <path key={r} d={`M${X + 260 + i * 260 - r} ${Y + 470}A${r} ${r} 0 0 1 ${X + 260 + i * 260 + r} ${Y + 470}`} stroke="#e8b84a" strokeWidth={9} fill="none" />)}</g>)}</g>
+        <g transform="rotate(5 1500 540)">{[0, 46].map((d) => <g key={d}><path d={`M${1440 + d} 190L${1462 + d} 190L${1458 + d} 920H${1446 + d}Z`} fill="#3a1c0a" opacity={0.3} transform="translate(10 14)" /><path d={`M${1440 + d} 190L${1462 + d} 190L${1458 + d} 920H${1446 + d}Z`} fill="#5b1f18" /><path d={`M${1440 + d} 190h22l-1 90h-20Z`} fill="#e8b84a" /></g>)}</g><rect width={W} height={H} fill="url(#br)" />
+      </svg>
+    </AbsoluteFill>
+  );
+};
