@@ -1,0 +1,45 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, pulse, TAU, useT, W, wave} from '../lib';
+
+/** Kapal lanun (tanpa tengkorak) berayun, meriam menembak bola ke lubang di pulau harta; ombak berlapis. */
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lp = (a: number, b: number, k: number) => a + (b - a) * k;
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const A = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+const LG: React.FC<{id: string; c: string[]; o?: number[]; x?: number; y?: number; u?: number[]}> = ({id, c, o, x = 0, y = 1, u}) => <linearGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', x1: u[0], y1: u[1], x2: u[2], y2: u[3]} : {x1: 0, y1: 0, x2: x, y2: y})}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+/** Lekuk bola golf: titik Fibonacci pada sfera, diputar `a` (radian) ikut arah gerak `dir`, sebagai satu path. */
+const dimples = (r: number, a: number, dir = 0, n = 0, tilt = 0.4) => {
+  const N = n || (r > 150 ? 300 : r > 45 ? 190 : 90), s = r * (1.72 / Math.sqrt(N)), ca = Math.cos(a), sa = Math.sin(a), cd = Math.cos(dir), sd = Math.sin(dir), f = (v: number) => v.toFixed(r > 60 ? 1 : 2);
+  let d = '';
+  for (let i = 0; i < N; i++) {
+    const y0 = 1 - (2 * (i + 0.5)) / N, q = Math.sqrt(1 - y0 * y0), g = i * 2.399963 + tilt, x0 = q * Math.cos(g), z0 = q * Math.sin(g);
+    const u = x0 * ca + z0 * sa, z = -x0 * sa + z0 * ca; if (z < 0.12) continue;
+    const x = (u * cd - y0 * sd) * r * 0.985, y = (u * sd + y0 * cd) * r * 0.985, R = s * 0.94, e = R * z, h = Math.hypot(x, y) || 1, ux = x / h, uy = y / h;
+    d += `M${f(x - uy * R)} ${f(y + ux * R)}A${f(e)} ${f(R)} ${((Math.atan2(uy, ux) * 180) / Math.PI).toFixed(0)} 1 0 ${f(x + uy * R)} ${f(y - ux * R)}A${f(e)} ${f(R)} ${((Math.atan2(uy, ux) * 180) / Math.PI).toFixed(0)} 1 0 ${f(x - uy * R)} ${f(y + ux * R)}Z`;
+  }
+  return d;
+};
+const Ball: React.FC<{x: number; y: number; r: number; a?: number; dir?: number; id?: string; c?: string[]; dk?: string; lt?: string; n?: number; op?: number}> = ({x, y, r, a = 0, dir = 0, id = 'gb', c = ['#ffffff', '#eef2f4', '#b9c4cc', '#7e8c98'], dk = '#5d6d7c', lt = '#ffffff', n, op = 0.34}) => { const d = dimples(r, a, dir, n), o = r * 0.018; return <g transform={`translate(${x.toFixed(2)} ${y.toFixed(2)})`}><radialGradient id={id} cx={0.36} cy={0.3} r={0.78}>{c.map((k, i) => <stop key={i} offset={[0, 0.42, 0.8, 1][i] ?? 1} stopColor={k} />)}</radialGradient><circle r={r} fill={`url(#${id})`} /><path d={d} fill={lt} opacity={op * 1.7} transform={`translate(${o} ${o * 1.2})`} /><path d={d} fill={dk} opacity={op} /></g>; };
+/** Kain bendera berkibar: tiang di x=0, lebar w (negatif = kiri), tinggi h; tri = panji segi tiga. */
+const flagD = (w: number, h: number, t: number, k = 2, am = 10, tri = false, ph = 0) => { const P: string[] = [], Q: string[] = []; for (let i = 0; i <= 14; i++) { const u = i / 14, y = am * Math.pow(u, 0.8) * Math.sin(TAU * (k * t - u * 1.15 + ph)), x = w * (u - 0.03 * u * Math.cos(TAU * (k * t - u + ph))); P.push(`${x.toFixed(1)} ${(y + (tri ? u * h * 0.5 : 0)).toFixed(1)}`); Q.unshift(`${x.toFixed(1)} ${(y * 0.9 + h - (tri ? u * h * 0.5 : 0)).toFixed(1)}`); } return `M${P.join('L')}L${Q.join('L')}Z`; };
+
+export const P0122PirateMini: React.FC = () => {
+  const t = useT();
+  const rk = 3 * wave(t, 2), bob = 12 * wave(t, 2, 0.2), u = fr(t * 2 + 0.25), k = cl((u - 0.08) / 0.42), rc = pulse(u, 0.08, 0.03), bx = lp(1010, 1600, k), by = lp(640, 720, k) - 4 * 330 * k * (1 - k);
+  return (
+    <AbsoluteFill style={{background: '#8fdcf0'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        <defs><LG id="s" c={['#63c4e8', '#c9eff4', '#fff3d4']} /><LG id="h" c={['#b9743c', '#8a4f26', '#5f3316']} /><LG id="sl" c={['#fffaf0', '#f0dfc0']} /><LG id="sd" c={['#ffe9ae', '#e9c377']} /></defs><rect width={W} height={H} fill="url(#s)" /><circle cx={1560} cy={200} r={82} fill="#fff6c9" /><circle cx={1560} cy={200} r={122 + 6 * wave(t, 1)} fill="#fff6c9" opacity={0.35} />{[[0.15, 160, 1], [0.6, 300, 0.7]].map(([p, y, s], i) => <path key={i} transform={`translate(${fr(p + t) * 2500 - 290} ${y}) scale(${s})`} d="M-150 30Q-170 -16 -116 -22Q-96 -76 -30 -56Q20 -96 70 -46Q132 -50 142 0Q160 30 130 30Z" fill="#fff" />)}
+        {[[760, '#5fc4d8', 0], [800, '#3fa9c9', 0.3]].map(([y, c, p], i) => <path key={i} d={`M-120 ${y}${A(12, () => 'q50 -34 100 0t100 0').join('')}V1100H-120Z`} transform={`translate(${-fr(t + Number(p)) * 200 + 100 * 0} 0)`} fill={String(c)} />)}
+        <path d="M1330 850Q1420 740 1620 738Q1840 740 1960 860V1100H1330Z" fill="url(#sd)" /><ellipse cx={1620} cy={752} rx={150} ry={22} fill="#7fd07a" /><ellipse cx={1605} cy={748} rx={34} ry={10} fill="#1f4a3c" /><rect x={1660} y={500} width={9} height={250} fill="#fff" /><path d={flagD(120, 70, t, 2, 11, true)} transform="translate(1669 504)" fill="#f0553f" /><path d="M1800 770Q1790 640 1830 540" stroke="#a8713f" strokeWidth={24} fill="none" /><g>{A(7, (i) => { const g = -Math.PI * 1.05 + (i / 6) * Math.PI * 1.1; return <path key={i} d={`M1832 536Q${1832 + Math.cos(g) * 70} ${536 + Math.sin(g) * 90 - 20} ${1832 + Math.cos(g) * 140 + 8 * wave(t, 2, i * 0.1)} ${560 + Math.sin(g) * 50 + 40 * Math.abs(Math.cos(g))}`} stroke={i % 2 ? '#3f9f5c' : '#5fbf6c'} strokeWidth={21} fill="none" strokeLinecap="round" />; })}</g>
+        <g transform="translate(1480 800)"><path d="M-64 0V-50H64V0Z" fill="#a8622e" /><path d="M-64 -50Q-60 -96 0 -96Q60 -96 64 -50Z" fill="#c97f3f" transform={`rotate(${-16 - 5 * wave(t, 2)} -64 -50)`} />{A(8, (i) => <circle key={i} cx={-50 + i * 14} cy={-54 - (i % 3) * 7} r={11} fill={i % 2 ? '#ffd23f' : '#fff'} />)}<path d="M-64 -50H64V-38H-64ZM-9 -50H9V-20H-9Z" fill="#ffd23f" /></g>
+        <g transform={`translate(0 ${bob}) rotate(${rk} 680 860)`}><path d="M560 700V130H578V700ZM850 700V210H866V700Z" fill="#7a4522" /><path d={`M440 190Q${500 + 24 * wave(t, 2, 0.1)} 330 430 470H710Q${770 + 24 * wave(t, 2, 0.1)} 330 700 190Z`} fill="url(#sl)" /><path d={`M${468 + 12 * wave(t, 2, 0.1)} 290H${735 + 12 * wave(t, 2, 0.1)}L${738 + 12 * wave(t, 2, 0.1)} 370H${470 + 12 * wave(t, 2, 0.1)}Z`} fill="#f0553f" /><path d={`M760 270Q${810 + 20 * wave(t, 2, 0.2)} 380 756 500H960Q${1010 + 20 * wave(t, 2, 0.2)} 380 950 270Z`} fill="url(#sl)" /><circle cx={868 + 12 * wave(t, 2, 0.2)} cy={385} r={48} fill="#fff" stroke="#f0553f" strokeWidth={9} /><path d={dimples(40, 0.3, 0, 80)} transform={`translate(${868 + 12 * wave(t, 2, 0.2)} 385)`} fill="#d9b9a0" /><path d="M430 184H712V198H430ZM424 466H716V480H424ZM750 264H962V278H750Z" fill="#7a4522" /><path d="M530 130H608L598 90H540Z" fill="#8a4f26" /><path d={flagD(110, 56, t, 3, 11, true)} transform="translate(572 30)" fill="#2f6f9c" /><path d="M566 90V26H574V90Z" fill="#7a4522" /><path d="M570 120L330 660M570 120L1060 650" stroke="#6b4a30" strokeWidth={4} />
+          <path d="M250 560H400V650H1000L1130 600L1090 760Q1040 880 900 890H440Q320 880 290 760Z" fill="url(#h)" /><path d="M250 560H400V650H1000L1130 600L1124 628L1000 680H376V590H256Z" fill="#ffc94a" />{[720, 770, 820].map((y, i) => <path key={y} d={`M${296 + i * 14} ${y}H${1086 - i * 22}`} stroke="#4a2710" strokeWidth={5} opacity={0.5} />)}<path d="M276 606h40v44h-40ZM336 606h40v44h-40Z" fill="#fff3b8" />{[500, 640, 780].map((x) => <g key={x}><circle cx={x} cy={744} r={28} fill="#ffc94a" /><circle cx={x} cy={744} r={19} fill="#2b1608" /></g>)}<path d="M1130 600L1230 540L1120 640Z" fill="#8a4f26" />
+          <g transform={`translate(${940 - 20 * rc} 640) rotate(-16)`}><path d="M-60 -30H70Q84 -30 84 -12V12Q84 30 70 30H-60Q-84 26 -84 0Q-84 -26 -60 -30Z" fill="#2c3646" /><path d="M58 -36H84V36H58ZM-40 -32H-24V32H-40Z" fill="#ffc94a" /><circle cx={-20} cy={34} r={26} fill="#8a4f26" stroke="#4a2710" strokeWidth={7} /></g>{rc > 0.03 && A(7, (i) => <circle key={i} cx={1040 + i * 15} cy={616 - i * 7} r={(18 + (i % 3) * 13) * (1.4 - rc)} fill="#fff" opacity={rc * 0.9} />)}</g>
+        {k > 0 && k < 1 && <g>{A(6, (i) => { const q = k - i * 0.03; return q > 0 && <circle key={i} cx={lp(1010, 1600, q)} cy={lp(640, 720, q) - 1320 * q * (1 - q)} r={22 - i * 3} fill="#fff" opacity={0.5 - i * 0.07} />; })}<Ball x={bx} y={by} r={25} a={k * 20} /></g>}{A(9, (i) => { const q = (u - 0.5) / 0.22, g = -Math.PI * ((i + 0.5) / 9); return q > 0 && q < 1 && <circle key={i} cx={1605 + Math.cos(g) * 140 * q} cy={744 + Math.sin(g) * 170 * q + 60 * q * q} r={12 * (1 - q)} fill={i % 2 ? '#ffd23f' : '#fff'} />; })}
+        {[[880, '#2f93bb', 0.1, 1], [950, '#217aa4', 0.5, -1], [1010, '#17618a', 0.8, 1]].map(([y, c, p, d], i) => <g key={i} transform={`translate(${Number(d) > 0 ? -fr(t + Number(p)) * 200 : fr(t + Number(p)) * 200 - 200} 0)`}><path d={`M-60 ${y}${A(12, () => 'q50 -40 100 0t100 0').join('')}V1100H-60Z`} fill={String(c)} /><path d={`M-60 ${y}${A(12, () => 'q50 -40 100 0t100 0').join('')}`} stroke="#d3f4fb" strokeWidth={6} fill="none" opacity={0.65} /></g>)}
+      </svg>
+    </AbsoluteFill>
+  );
+};
