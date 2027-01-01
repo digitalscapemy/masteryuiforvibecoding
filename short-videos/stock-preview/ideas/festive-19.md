@@ -27,7 +27,7 @@
 - X0926-WillowCatkinSpin: kapas dedalu terapung | gumpalan bulu berpusar dalam cahaya | taman musim bunga | dekat | bokeh lembut | kuning hijau | full
 - X0927-MandarinDuckWake: sepasang itik mandarin | berenang seiring, jejak V bersilang | tasik tenang | sisi atas | kolaj kertas bercorak | oren, ungu, teal | atas
 - X0928-MagpiesBareBranch: burung murai tiba di dahan | melompat, ekor terangkat, salji jatuh dari dahan | halaman sejuk | sisi dekat | linocut | hitam, putih, merah | kanan
-- X0929-CranePineSunDisc: cakera matahari merah besar di atas ombak awan | matahari timbul tenggelam antara awan berlingkar | laut timur | depan | jubah tekstil bersulam emas | merah, nila, emas | atas
+- X0929-RobeSunWaves: cakera matahari merah besar di atas ombak awan | matahari timbul tenggelam antara awan berlingkar | laut timur | depan | jubah tekstil bersulam emas | merah, nila, emas | atas
 - X0930-FirebirdFeathers: burung api mitos | ekor berapi panjang beralun dalam gelung | langit gelap | sisi terbang | garis cahaya | jingga, emas, merah tua | kiri
 - X0931-QilinCloudWalk: qilin mitos bersisik | berjalan di atas awan, surai berapi | awan keemasan | sisi | porselin lima warna | hijau, kuning, aubergine | atas
 - X0932-TravertinePools: kolam kapur bertingkat turquoise | air melimpah dari kolam ke kolam | lembah Huanglong | udara serong | agat cat air tepi emas | turquoise, emas, putih | atas
