@@ -6,7 +6,7 @@
 - N0305-SnowDriftYear: digit 2028 besar di padang salji, salji menimbun atasnya | salji turun | hutan pain | depan | 3D salji | putih, biru | atas
 - N0306-BlazeYear: 2028 dijilat api | lidah api naik dari digit | latar malam | depan | api zarah | jingga, hitam | atas
 - N0307-FoundryPourYear: logam lebur dituang ke acuan pasir 2028 | aliran jatuh, alur menyala | foundri | serong atas | 3D lilin gelap | jingga, arang | atas
-- N0308-FountainJetYear: pancutan air plaza membentuk 2028 | jet naik turun | plaza senja | depan | air zarah | biru, emas | atas
+- N0308-WaterCurtainYear: tirai air digital, titisan jatuh membentuk 2028 | titisan jatuh bercorak | pusat pameran | depan | air zarah | biru, emas | atas
 - N0309-IceBlockYear: 2028 beku dalam bongkah ais, air menitis | cahaya bergerak dalam ais, titisan | meja gelap | depan | lut sinar berlapis | biru ais | atas
 - N0310-LavaCrackYear: rekahan batu lava bercahaya berbentuk 2028 | lava berdenyut, bara naik | dataran gunung berapi | atas | tekstur prosedural | merah, hitam | tepi
 - N0311-FerrofluidYear: bendalir magnet hitam berduri membentuk 2028 | duri tumbuh dan surut | pinggan putih | dekat | 3D cecair | hitam, putih, merah | tepi
@@ -33,14 +33,14 @@
 - N0332-SmokeRingTrio: tiga gelung asap terapung naik | gelung mengembang dan berpusing | latar nila | sisi | asap zarah | putih, nila | kanan
 - N0333-IcicleThaw: tirusan ais menitis di bumbung ketika matahari terbit | titisan jatuh, kilau | cucur bumbung | dekat | fotoreal lembut | biru, emas | bawah
 - N0334-SplashCrownGold: mahkota percikan cecair emas | titis jatuh, mahkota naik | permukaan emas | dekat | 3D cecair | emas, putih | atas
-- N0335-GoldVeinMarble: marmar cecair hitam berurat emas mengalir | urat bergerak | penuh | atas | tekstur prosedural | hitam, emas | tiada
+- N0335-IceFloeDrift: kepingan ais pecah terapung atas laut gelap | kepingan hanyut dan berputar | laut kutub | atas | tekstur prosedural | putih, biru hitam | tepi
 - N0336-GeyserDawn: geiser meletus waktu subuh di dataran mineral | air memancut dan wap | kawasan geoterma | jauh | matte painting | pic, biru | tepi
 - N0337-CampfireSnowNight: unggun api di tengah salji dengan kayu | api, bara, salji cair | hutan | depan | low-poly | jingga, biru | atas
 - N0338-LavaMeetsSea: lava mengalir masuk laut, wap naik | lava menitis, ombak | tebing | sisi | woodblock | merah, biru tua | atas
 - N0339-GoldWhirlpool: pusaran cecair emas dan biru berputar | lengan pusaran berputar | penuh | atas | fluid abstrak | emas, biru diraja | tengah
 - N0340-InkDropTrio: tiga titis dakwat warna jatuh dalam air | cincin dan lentera dakwat turun | tangki putih | sisi | dakwat minimal | sian, magenta, kuning | atas
-- N0341-SandLayerJar: pasir warna dituang membentuk gunung dalam balang | pasir jatuh, lapisan beralun | ambang tingkap | depan | vektor rata | terracotta, pudina | kanan
-- N0342-FrostFernGrow: kristal paku-pakis fros tumbuh dari sudut | cabang memanjang | kaca biru | makro | fraktal | putih, biru | tengah
+- N0341-GlitterTubeCalm: tiub sensori berisi kerlipan logam turun perlahan dalam cecair | kerlipan berpusar turun | ambang tingkap | depan | vektor rata | ungu, perak | kanan
+- N0342-CaveDripPool: stalaktit menitis ke kolam gua turquoise | titisan dan riak cahaya | gua kapur | depan | ilustrasi lembut | turquoise, ungu | tengah
 - N0343-CloudSeaPeaks: lautan awan mengalir antara puncak subuh | awan bergerak berlapis | gunung | jauh | papercut | lavender, pic | atas
 - N0344-FireBowlTerrace: mangkuk api besi atas teres menghadap laut | api menari, bara | teres | depan | gouache | jingga, teal | kiri
 - N0345-PaintDropRipple: titisan cat warna jatuh dan riak bertindih | titisan dan riak konsentrik | permukaan cat | atas | op art | koral, biru, kuning | tiada
@@ -48,4 +48,4 @@
 - N0347-SnowPlumeRidge: angin menerbangkan salji dari rabung puncak | bulu salji bertiup | puncak gunung | jauh | minimal grafik | biru, putih, merah | atas
 - N0348-SparklingSeltzer: gelembung naik dalam cecair champagne makro | gelembung naik melengkung | dalam gelas | makro | makro bokeh | emas, krim | tengah
 - N0349-OilFilmRainbow: lapisan minyak pelangi berputar atas air gelap | warna interferens mengalir | penuh | atas | psychedelic 70an | pelangi, hitam | tiada
-- N0350-WaxSealPour: lilin cair merah dituang atas sampul dan dicop bintang | lilin mengalir, cop turun naik | meja tulis | serong atas | 3D serong | merah wain, krim | kiri
+- N0350-BathBombFizz: bebola mandi berbuih larut mengeluarkan jalur warna | buih dan warna merebak | air putih | atas | 3D serong | merah jambu, biru, kuning | kiri

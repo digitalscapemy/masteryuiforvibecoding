@@ -15,7 +15,7 @@
 - N0364-LaneBillboardYear: papan iklan 2028 di jalan lengang bawah bintang | awan dan bintang berkelip, lampu kereta lalu | lebuh raya gurun | rendah | retro Americana | merah bata, biru malam | langit
 - N0365-HarborBridgeYear: jambatan gantung, 2028 sebagai cahaya pada kabel | lampu kabel mengalir, kapal lalu | selat malam | jauh | art deco | biru, emas | atas
 - N0366-SnowRoofVillage: kampung bumbung bersalji, jalan bercahaya berbentuk 2028 | asap cerobong, salji | lembah | udara | ilustrasi dongeng | biru, ambar | tepi
-- N0367-TransitMapYear: peta laluan transit membentuk 2028 | titik kereta bergerak ikut laluan | peta | depan | peta grafik | merah, biru, hijau, putih | tepi
+- N0367-RunwayYear: landasan dan laluan teksi lapangan terbang membentuk 2028 | pesawat bergerak ikut laluan | padang rumput | udara | peta grafik | kelabu, hijau, putih | tepi
 - N0368-BlueprintTowerYear: pelan biru bangunan berbentuk 2028 dengan garis ukur | garis dilukis, garisan imbas | kertas pelan | depan | blueprint | biru, putih | tepi
 - N0369-PixelTownYear: pekan piksel dengan tanda 2028 dan bulan | tingkap berkelip, kucing jalan, salji | pekan | sisi | pixel art | ungu, kuning | atas
 - N0370-CanyonCarveYear: 2028 terpahat pada dinding canyon merah | matahari menggerakkan bayang, sungai mengalir | canyon | depan | poster taman negara | merah bata, biru | atas
@@ -44,7 +44,7 @@
 - N0393-MonorailCity: monorel melalui bandar masa depan hijau | monorel gerak, kincir berputar | bandar | sisi | ilustrasi lembut | pudina, putih | langit
 - N0394-TreehouseVillage: rumah pokok bersambung jambatan tali berlampu | lampu berkelip, jambatan beralun | hutan | depan | cat air | hijau, ambar | atas
 - N0395-FjordCabins: kabin merah tepi fjord dengan cermin air | asap cerobong, riak | fjord | depan | minimal grafik | merah, biru kelabu | atas
-- N0396-HillFunicular: dua gerabak funikular berselisih di lereng bandar | gerabak naik dan turun | bukit bandar | sisi | kartun tebal | kuning, biru | langit
+- N0396-AqueductTown: akueduk batu bertingkat mengalirkan air melintasi lembah | air mengalir dan jatuh, awan | lembah | sisi | kartun tebal | kuning, biru | langit
 - N0397-PlazaCarousel: dataran bulat dengan kiosk dan pokok berputar perlahan | diorama berputar | dataran | diorama | 3D diorama | pic, hijau | tepi
 - N0398-HorizonCityGrid: grid bandar dari udara malam sampai ufuk | lampu mengalir ke ufuk | bandar luas | udara | zarah cahaya | jingga, hitam | atas
 - N0399-WindmillPolder: kincir angin dan terusan waktu subuh bersalji | bilah berputar, itik berenang | polder | jauh | woodblock | biru, pic | langit

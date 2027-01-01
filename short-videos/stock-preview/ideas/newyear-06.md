@@ -12,7 +12,7 @@
 - N0261-LighthouseYear: sinar rumah api dedahkan 2028 pada awan | sinar menyapu | pantai berbatu | jauh | gouache | biru teal, kuning | tepi
 - N0262-TowerWindowYear: tingkap menara menyala membentuk 2028 | tingkap hidup baris demi baris | bandar malam | depan | grid grafik | navy, kuning | tepi
 - N0263-ConstellationYear: bintang disambung garis jadi buruj 2028 | garis tersambung, bintang berkelip | langit gunung | depan | line art | biru malam, perak | bawah
-- N0264-FiberTipYear: hujung gentian optik menyala membentuk 2028 | denyut warna bergerak sepanjang gentian | ruang gelap | dekat | makro bokeh | sian, ungu | atas
+- N0264-GlowPegYear: pasak lut sinar bercahaya dicucuk pada papan jadi 2028 | pasak bertukar warna bergilir | papan hitam | dekat | makro bokeh | sian, ungu, jingga | tepi
 - N0265-PrismYear: sinar putih masuk prisma keluar spektrum mewarna 2028 | spektrum bergeser | meja optik hitam | sisi | diagram optik | pelangi, hitam | atas
 - N0266-EdgeLitAcrylic: kepingan akrilik terukir 2028 menyala dari tapak | lapis demi lapis berganti warna | meja kayu gelap | serong | lut sinar berlapis | biru, magenta | kiri
 - N0267-ShadowStickYear: tiang bertaburan, bayangnya membentuk 2028 | lampu bergerak, bayang bertemu | lantai putih | serong atas | permainan bayang | krim, hitam | atas
@@ -31,9 +31,9 @@
 - N0280-DeskLampYear: empat lampu meja sorot satu digit setiap satu | lampu menunduk dan hidup bergilir | dinding pastel | depan | vektor rata | pudina, kuning | atas
 - N0281-SearchlightCity: lampu sorot menyapu langit atas siluet bandar | empat sinar bersilang | bandar | jauh | art deco | biru tua, krim | atas
 - N0282-HarborBuoys: pelampung berlampu timbul di laluan pelabuhan | berkelip bergilir, air beralun | pelabuhan subuh | rendah | gouache | merah, hijau, ungu | atas
-- N0283-FlamePassRow: barisan lilin tinggi nyala berpindah dari satu ke satu | nyalaan merebak | meja panjang | sisi | minimal gelap | krim, arang | atas
+- N0283-SunbeamHall: cahaya matahari dari tingkap tinggi menyapu dewan kosong | jalur cahaya bergerak, debu | dewan lama | perspektif | minimal gelap | krim, arang | tengah
 - N0284-LaserHarp: gelung laser menegak berwarna berdenyut macam tali harpa | sinar hidup ikut irama | pentas berasap | depan | laser volumetrik | pelangi, hitam | tepi
-- N0285-LedDanceFloor: lantai jubin LED berombak warna | gelombang warna | dewan tarian | perspektif rendah | 3D serong | ungu, sian, merah jambu | atas
+- N0285-RunwayEdgeLights: lampu landasan berkelip berturutan sampai ufuk subuh | kilat berlari, kabus | lapangan terbang kosong | perspektif rendah | 3D serong | biru, ambar | atas
 - N0286-TealightRiver: lilin teh dalam mangkuk hanyut di sungai | hanyut, pantulan | sungai berbukit | rendah | woodblock | nila, jingga | atas
 - N0287-StreetlampSnow: lampu jalan menyala satu demi satu di jalan bersalji | lampu hidup, salji turun | jalan taman | perspektif | cat minyak lembut | biru, kuning | atas
 - N0288-ArenaLightWave: ribuan titik cahaya di tempat duduk arena kosong | gelombang cahaya mengelilingi | arena | tengah | zarah cahaya | ungu, biru, putih | tengah
@@ -44,8 +44,8 @@
 - N0293-TunnelDriveLights: lampu terowong jalan meluncur ke kamera | lampu berulang mendekat | terowong | perspektif | terowong infiniti | sodium, teal | tengah
 - N0294-LightBarChorus: tiang cahaya tegak naik turun seperti korus | tiang berdenyut, pantulan lantai | pentas hitam | depan | minimal gelap | pic, lavender | atas
 - N0295-StarProjectorRoom: lampu projektor bintang penuhi siling bilik tidur | corak bintang berputar | bilik tidur kosong | dalam bilik | vektor rata | ungu lembut, kuning | dinding
-- N0296-StormInJar: kilat kecil dalam balang kaca atas rak | kilat menyambar, awan beralun | rak kayu | dekat | surreal | ungu, kelabu | kanan
-- N0297-FiberWillowLamp: pokok willow gentian optik memancar titik warna | dahan beralun, titik mengalir | taman bersalji | depan | ilustrasi lembut | putih, merah jambu | tepi
+- N0296-TeslaCoilPair: dua gegelung tesla melontar arka elektrik | arka menyambar antara toroid | makmal gelap | depan | surreal | ungu, kuprum | atas
+- N0297-FresnelLens: kanta Fresnel rumah api berputar melempar sinar | kanta berputar, sinar menyapu | bilik lampu | dekat | ilustrasi lembut | hijau kaca, emas | tepi
 - N0298-SwitchPanelGlow: panel suis togol dan lampu penunjuk kokpit lama | suis beralih, lampu bertukar | panel | dekat | retro elektronik | krim, hijau tentera | bawah
 - N0299-SparkFountainPair: dua air pancut percikan pada bingkai pentas | percikan jatuh dan melantun | pentas kosong | depan | zarah percik | emas putih, biru hitam | tengah
 - N0300-SpinningShadeLamp: tudung lampu berputar melempar bayang bintang dan kuda | tudung berputar, bayang keliling dinding | bilik | depan | permainan bayang | jingga, coklat | tepi
