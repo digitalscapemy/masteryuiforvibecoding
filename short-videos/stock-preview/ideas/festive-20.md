@@ -1,12 +1,12 @@
 # festive-20: corak, geometri, abstrak, moden CNY (X0951–X1000)
 - X0951-MeanderGoldTrace: jalur meander bersambung | cahaya emas berlari sepanjang liku | latar merah | depan | garis cahaya | merah, emas | tengah
 - X0952-RuyiCloudDrift: corak awan ruyi penuh | baris awan hanyut bertentangan | permukaan kertas | rata | papercut timbul | merah atas merah | full frame
-- X0953-SeigaihaBreath: sisik ombak separuh bulat | cincin setiap sisik mengembang bergelombang | rata | depan | vektor corak | nila, merah, krim | full frame
+- X0953-RhombusChainFlow: rantai rombus bertaut fangsheng | rantai mengalir pepenjuru, pautan berganti emas | rata | depan | vektor anyaman | nila, merah, krim | full frame
 - X0954-CoinLatticeTurn: kekisi bulatan bertindih empat kelopak | setiap bulatan berputar, lubang berubah bentuk | rata | depan | timbulan emas | emas, zamrud | full frame
 - X0955-IceRayLattice: kekisi ais retak kayu | rangka menyala dari belakang, bayang bergerak | tingkap besar | depan | kayu dan cahaya | coklat, biru ais | bahagian tengah bulat
 - X0956-TortoiseHexFlip: jubin heksagon cangkang kura-kura | jubin terbalik berombak merah ke emas | dinding | depan | jubin 3D terbalik | merah, emas | full frame
 - X0957-GoldDustWave: serbuk emas membentuk gelombang | gelombang partikel beralun | ruang merah gelap | sisi rendah | partikel kanvas | emas, merah | atas
-- X0958-SatinFoldFlow: lipatan satin merah | lipatan mengalir dengan kilau | latar kain | dekat | kain prosedur kanvas | merah darah, jingga | full frame
+- X0958-BrushedGoldDiscs: cakera emas berus bertindih | kilau berputar pada setiap cakera | dinding merah | depan dekat | logam berus kanvas | emas, merah | full frame
 - X0959-ArchRingTunnel: terowong gelang merah | gelang mengalir ke arah kamera | abstrak | tengah | 3D minimal | merah bertingkat, pic | tengah
 - X0960-ProductStageClouds: pentas produk bulat dengan awan 3D | pentas berpusing, awan naik turun | studio | depan | 3D lembut pempamer | merah, emas, pic | atas pentas
 - X0961-CornerFretFrame: bingkai sudut kekisi | garis bingkai terlukis dari empat penjuru | kertas gading | depan | garis halus kad undangan | merah, gading | tengah besar
@@ -16,7 +16,7 @@
 - X0965-NeonOctagonTunnel: terowong lapan segi bercahaya | gelang lapan segi meluncur ke depan | lantai berkilat | tengah | neon | merah, cyan | tengah
 - X0966-NeonCloudGlow: awan berlingkar daripada tiub cahaya | tiub menyala berperingkat dan berkelip | dinding bata gelap | depan | neon | merah jambu, emas | bawah
 - X0967-HalftoneSunburst: sinar dan titik halftone | sinar berputar, titik membesar mengecil | poster | depan | risograph | merah, oren, krim | tengah
-- X0968-ShanghaiDecoFanlight: panel deco kipas bertingkat | segmen kipas menyala berturutan ke atas | lobi gaya 1930 | depan | art deco | hitam, emas, jed | tengah atas
+- X0968-SteppedJadeTowers: blok bertingkat deco jed | menara naik turun berirama dengan garis emas | latar hitam | depan | art deco | hitam, emas, jed | tengah atas
 - X0969-PlayfulShapesCNY: bentuk bulat, separuh bulat, zigzag, kipas | bentuk melantun dan berpusing ceria | latar rata | depan | memphis | merah, pink, kuning, biru | tengah
 - X0970-QuarterCircleTiles: jubin suku bulatan moden | jubin berpusing 90 darjah bergilir menyusun corak bunga | grid | depan | bauhaus | merah, oren, krim, hitam | full frame
 - X0971-CubeFieldWave: padang kiub merah | kiub naik turun membentuk ombak bulat | abstrak | isometrik | 3D isometrik | merah, emas | atas
@@ -24,28 +24,28 @@
 - X0973-JadeCellGlow: sel batu jed bersempadan emas | sel bernafas dan sempadan berkilau | dinding batu | depan | terrazzo bersel | jed, emas | full frame
 - X0974-CloudTrailWeave: jalur awan selari bergaris lima | jalur memanjang bersilang hanyut | latar krim | rata | garis selari retro | merah, biru, krim | kiri
 - X0975-DrapedStripeBands: jalur optik merah putih membentuk bonjolan sfera | bonjolan bergerak di bawah jalur | rata | depan | op-art | merah, putih | sudut
-- X0976-GuillocheMedallion: medali garis halus guilloche | garis berputar membentuk bunga berubah | latar merah | depan | garis matematik | emas, merah | kiri kanan
+- X0976-PuzzleBallSpheres: bola teka-teki berukir sfera dalam sfera | setiap cangkerang berputar arah berbeza | latar merah | depan | sfera berlubang 3D | gading, merah | kiri kanan
 - X0977-MoltenGoldPool: kolam emas cair | permukaan emas berombak memantul merah | makro | serong | bendalir logam kanvas | emas, merah | full frame
-- X0978-FestiveLightOrbs: bulatan cahaya kabur merah emas | orb naik dan pudar berbeza kedalaman | ruang gelap | depan | bokeh | merah, emas | tengah
+- X0978-PinArtCloudWall: dinding pin emas | pin ditolak keluar membentuk awan bergerak | panel merah | depan serong | pin timbul kinetik | emas, merah | full frame
 - X0979-GoldThreadRain: benang cahaya emas jatuh | garis menegak turun dengan hujung berkilat | ruang merah | depan | garis menegak | emas, maroon | tengah
 - X0980-RollingSphereTracks: bola emas bergolek di landasan merah | bola mengikut landasan berliku tanpa henti | diorama | isometrik | 3D mainan | merah, emas | atas
-- X0981-BeadCurtainSway: tirai manik merah | untaian manik berayun bergelombang seperti disapu angin | ambang pintu | depan | manik berkilat | merah, ambar | jurang tengah
-- X0982-SwirlingPaperStrips: jalur kertas merah bergulung | jalur menggulung dan membuka di tepi bingkai | latar putih | atas | quilling jalur | merah, pic | tengah
-- X0983-PetalMandalaBloom: mandala kelopak geometri | lapisan kelopak membuka dari pusat berterusan | depan | simetri radial | vektor lut sinar | merah jambu, merah, emas | sisi
+- X0981-RedBowlSpiral: mangkuk merah bertepi emas dalam pilin | mangkuk mengorbit menaiki pilin | ruang krim | depan serong | 3D profil putaran | merah, emas, krim | tengah kiri
+- X0982-DiamondPaperFlurry: kertas berlian merah berterbangan | helaian besar terbalik 3D ditiup angin | langit putih hangat | depan | 3D helaian berlorek | merah, pic | tengah
+- X0983-NestedSquareTurn: dulang lacquer segi empat bersarang | setiap segi empat berputar berperingkat menjadi bintang | rata | depan | geometri bersarang | merah, hitam, emas | sisi
 - X0984-SpinningCoinField: cakera emas polos berpusing | grid cakera berputar membentuk gelombang cahaya | dinding merah | depan | logam kinetik | emas, merah | full frame
 - X0985-GoldDripBorder: lelehan emas di bahagian atas | emas menitis dan ditarik balik | latar merah matte | depan | cecair vektor | emas, merah | bawah besar
 - X0986-FrostedPanelStack: panel kaca buram bertindih | panel meluncur bersilang di depan bulatan merah | latar gradient | depan | glassmorphism | merah, jingga, putih | panel depan
 - X0987-SilkTasselRow: barisan jumbai sutera | jumbai berayun berturutan seperti ayunan pendulum | bar lacquer | depan | benang halus kanvas | merah, emas | bawah
-- X0988-FoldedPaperRelief: relief lipatan kertas berlian | lipatan mengembang dan mengempis seperti nafas | dinding kertas | depan | lipatan miura | merah | full frame
+- X0988-SlitMeshStretch: helaian kertas berbelah halus | celah meregang membuka jadi jaring berlian | latar emas | depan | kirigami regang | merah, emas | full frame
 - X0989-PixelCloudScroll: awan dan ombak piksel | jalur piksel menatal berlainan laju | skrin retro | depan | pixel art | merah, teal, kuning | tengah atas
-- X0990-GoldContourLines: garis kontur emas | kontur berubah bentuk seperti gunung bernafas | latar merah tua | atas | topografi | emas, maroon | penjuru
+- X0990-AgateSliceBands: hirisan batu akik berjalur | jalur mengalir dari luar ke hablur tengah | makro | depan | mineral prosedur | merah, oren, emas | penjuru
 - X0991-WireMountainFlight: gunung dawai emas | kamera terbang atas rangka gunung tanpa henti | grid digital | rendah | wireframe 3D | emas, hitam merah | langit
 - X0992-MahjongDotTiles: jubin mahjong corak bulatan | jubin terbalik berturutan di atas meja hijau | meja permainan | isometrik | 3D mainan | gading, hijau, merah | atas
 - X0993-ChopstickRhythm: penyepit lacquer bercorak | pasangan berputar dan menyusun corak kipas | latar mustard | atas | grafik pop | merah, hitam, mustard | tengah
 - X0994-SoftBlobMerge: gumpalan lembut 3D | gumpalan bercantum dan berpisah | ruang pastel | depan | metaball tanah liat | merah, pic, emas | kanan
 - X0995-DiagonalRibbonReveal: jalur pepenjuru berlapis | jalur meluncur bergilir membuka ruang | poster | depan | grafik swiss | merah, putih, emas | tengah
 - X0996-RibbonBasketGrid: reben merah emas bersilang | reben mengalir dua arah atas bawah | bungkusan | atas | anyaman satin | merah, emas | full frame
-- X0997-PaperScalloppedRosettes: roset kertas lipat berbagai saiz | roset berputar seperti gear | dinding pesta | depan | kertas akordion | merah, pic, emas | tengah
+- X0997-CloudCollarMedallion: medalion kolar awan empat lobus berlapis | lapisan berpusing bertentangan seperti kunci | latar merah | depan | aplikasi felt | merah, pic, emas | kiri kanan
 - X0998-DrumskinGrains: butir emas atas gegendang | butir menyusun corak getaran berubah | permukaan merah | tegak atas | corak cymatics partikel | emas, merah | penjuru
 - X0999-GoldInkOrbit: percikan dakwat emas mengelilingi gelang | titisan mengorbit meninggalkan jejak cair | ruang hitam | depan | cecair emas | emas, hitam | tengah
 - X1000-InfiniteFlowerZoom: bunga geometri dalam bunga | zum masuk tanpa henti, lapisan berputar | abstrak | tengah | fraktal zum | merah, emas, krim | sudut

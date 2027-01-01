@@ -39,10 +39,10 @@
 - X0888-LuteSoundWaves: kecapi pir berdiri | bulatan bunyi menjadi bukit dan awan di belakang | pentas grafik | depan | art deco | hitam, emas, teal | kanan
 - X0889-SugarRooster: ayam jantan daripada gula cair | sudu titis melukis garis ambar di atas marmar | gerai jalanan | atas | garis sirap berkilat | ambar, putih marmar | kanan
 - X0890-ClayFolkTigers: mainan harimau tanah liat rakyat | kepala bersendi mengangguk ikut irama | rak pasar | depan | tanah liat bercat | kuning, merah jambu, hijau | atas
-- X0891-OilPaperUmbrella: payung kertas minyak | rangka buluh mengembang, kertas merah menutup rusuk | bengkel payung | tegak dari atas | mekanik radial | merah, buluh | penjuru
-- X0892-SwallowKites: layang-layang burung layang | tiga layang membuat gelung, ekor beralun | langit musim bunga | rendah | grafik rakyat rata | biru langit, merah, hitam | langit
+- X0891-BurntGourdArt: labu kering dihias pena panas | garis bakar melukis lanskap mengelilingi labu, asap halus | meja kraf | depan | pirografi tekstur kayu | madu, coklat | kanan
+- X0892-DiaboloString: yoyo cina diabolo di atas tali | berputar melambung dan jatuh semula ke tali | latar terang | depan | grafik gerakan pegun | merah, kuning, biru | atas kiri
 - X0893-SancaiHorse: kuda seramik tiga warna | sepuh ambar hijau krim mengalir turun | pelantar muzium | sisi | sepuh cair | ambar, hijau, krim | kanan
-- X0894-BambooBasketWeave: bakul buluh dianyam | jalur buluh menyelit atas bawah membina corak | lantai bengkel | atas dekat | anyaman grid | hijau ke kuning buluh | tepi
+- X0894-StrawInlayPheasant: burung kuang emas daripada jerami gandum | jalur jerami berkilau ikut arah, ekor beralun | panel hitam | sisi | tatahan jerami | emas jerami, hitam | kanan
 - X0895-StoneRubbingTap: gosokan batu berelief | pad dakwat mengetuk, relief rusa dan pokok muncul | dinding muzium | depan | gosokan arang bertekstur | hitam, kertas | kanan
 - X0896-HundredPatchQuilt: selimut seratus cantuman | tampalan berkibar dan bertukar corak seperti ombak | katil kang | atas | kain tampal | merah, biru, hijau bunga | full frame
 - X0897-NestedClayJars: tempayan wain berpita kain merah | tutup kain terangkat, aroma bunga berpusar | gudang wain | depan berbaris | pastel kapur atas kertas gelap | terakota, merah | atas

@@ -30,12 +30,12 @@
 - X0929-CranePineSunDisc: cakera matahari merah besar di atas ombak awan | matahari timbul tenggelam antara awan berlingkar | laut timur | depan | jubah tekstil bersulam emas | merah, nila, emas | atas
 - X0930-FirebirdFeathers: burung api mitos | ekor berapi panjang beralun dalam gelung | langit gelap | sisi terbang | garis cahaya | jingga, emas, merah tua | kiri
 - X0931-QilinCloudWalk: qilin mitos bersisik | berjalan di atas awan, surai berapi | awan keemasan | sisi | porselin lima warna | hijau, kuning, aubergine | atas
-- X0932-IslandTurtle: kura-kura membawa gunung di belakang | berenang, hutan di belakangnya bergoyang | laut mitos | sisi | isometrik miniatur | jed, biru | atas
+- X0932-TravertinePools: kolam kapur bertingkat turquoise | air melimpah dari kolam ke kolam | lembah Huanglong | udara serong | agat cat air tepi emas | turquoise, emas, putih | atas
 - X0933-PandaSnowBranch: panda duduk mengunyah | rahang bergerak, salji turun lembut | hutan sejuk | depan | watak 2D bulat comel | hitam putih, hijau | kanan
 - X0934-RedPandaTail: panda merah tidur di dahan | ekor berbelang berayun, badan bernafas | hutan rhododendron | sisi | kain flanel | karat, hijau | kiri
 - X0935-SikaDeerPines: rusa totol antara batang pain | mengangkat kepala, telinga bergerak, kabus | hutan subuh | sisi | siluet berlapis | emas pudar, hijau | atas
 - X0936-FiveRedBats: lima kelawar bertuah | terbang dalam bulatan mengelilingi bunga awan | langit krim | depan | motif porselin merah | merah besi, krim | penjuru
-- X0937-ButterflySpiralMeadow: rama-rama keluar dari rumput | pusaran rama-rama berwarna naik | padang bunga liar | sisi rendah | vektor botani | pelbagai warna atas krim | kanan
+- X0937-SnowLeopardRidge: harimau bintang salji di rabung | berjalan perlahan, ekor tebal beralun | pergunungan tinggi | sisi | gouache sejuk | kelabu biru, putih | atas
 - X0938-LingzhiForest: cendawan lingzhi besar | topi berlapis memancarkan spora emas | lantai hutan mitos | rendah | gradient bercahaya | merah kayu, emas | atas
 - X0939-InkWaterfall: air terjun dakwat tinggi | jaluran air jatuh, kabus naik di kaki | ngarai sunyi | depan menegak | dakwat sapuan kanvas | hitam, kelabu | kanan
 - X0940-ScrollWaveOcean: ombak bergulung bergaya lama | puncak ombak bergulung bergilir | laut simbolik | sisi berlapis | garis emas atas nila | nila, emas | atas
