@@ -38,3 +38,13 @@ Z0537-EggParachutes
 Z0538-KiteLearning
 Z0539-ArrowCluster
 Z0540-TopiaryShears
+Z0541-GlassMetamorphosis
+Z0542-NeonHoops
+Z0543-CrossStitchProgress
+Z0544-MosaicRace
+Z0545-ShapeSorter
+Z0546-SoftSwimmers
+Z0547-PlateLifter
+Z0548-PatternBlocks
+Z0549-LassoLoop
+Z0550-TowerDiscs
