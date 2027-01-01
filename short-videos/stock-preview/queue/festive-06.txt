@@ -38,3 +38,13 @@ X0287-WoodenYoyo
 X0288-ToySnowplow
 X0289-JackBoxBlueprint
 X0290-ShadowGifts
+X0291-InfiniteGiftBoxes
+X0292-PopupToyBook
+X0293-SpringStairs
+X0294-MagnetFishing
+X0295-SingingBirdBox
+X0296-PinArtGift
+X0297-TinRocketRide
+X0298-ToyTheatreStage
+X0299-ToyExcavatorSnow
+X0300-PixelToyParade
