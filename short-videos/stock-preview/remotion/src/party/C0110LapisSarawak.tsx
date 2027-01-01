@@ -1,0 +1,16 @@
+import React from 'react';
+import {H, TAU, W} from '../lib';
+import {Cv, fillAll, grain, lg, mod, poly, put, sh, sm, X} from './C0001TissueSquares';
+
+/** Kek lapis geometri: empat segi tiga berlapis meluncur dan berputar membentuk motif baru. */
+const C = ['#1f7a3d', '#f2c230', '#c3272b', '#fbe6b0', '#6b2a8c', '#2d9a8f'], S = 250;
+const tri = (k: X, pal: number[]) => { k.save(); k.beginPath(); k.moveTo(0, 0); k.lineTo(S, -S); k.lineTo(S, S); k.closePath(); k.clip(); const n = pal.length * 2; for (let i = 0; i < n; i++) { k.fillStyle = C[pal[i % pal.length]]; k.fillRect((i * S) / n, -S, S / n + 1, S * 2); k.fillStyle = 'rgba(80,40,10,.3)'; k.fillRect((i * S) / n, -S, 2, S * 2); } for (let i = 0; i < 1500; i++) { const x = ((i * 0.618034) % 1) * S, y = (((i * 0.7548777) % 1) - 0.5) * 2 * S; k.fillStyle = i % 2 ? 'rgba(70,30,0,.14)' : 'rgba(255,255,230,.14)'; k.fillRect(x, y, 2.4, 2); } k.restore(); };
+const PL = [[0, 1, 2, 3], [2, 1, 4, 3], [5, 3, 0, 1], [4, 1, 5, 3]];
+export const C0110LapisSarawak: React.FC = () => <Cv d={(c, t) => {
+  put(c, 'b', (k) => { fillAll(k, '#3b0d1c'); for (let j = 0; j < 20; j++) for (let i = 0; i < 34; i++) { const x = i * 60, y = j * 60, g = 'rgba(214,166,72,'; k.strokeStyle = g + '.3)'; k.lineWidth = 1.6; poly(k, [[x + 30, y + 6], [x + 54, y + 30], [x + 30, y + 54], [x + 6, y + 30]]); k.stroke(); poly(k, [[x + 30, y + 20], [x + 40, y + 30], [x + 30, y + 40], [x + 20, y + 30]], g + '.34)'); k.fillStyle = g + '.2)'; k.fillRect(x - 3, y - 3, 6, 6); } for (let i = 0; i < W; i += 3) { k.fillStyle = 'rgba(0,0,0,.14)'; k.fillRect(i, 0, 1, H); } for (const y of [0, H - 74]) { k.fillStyle = '#d6a648'; k.fillRect(0, y, W, 74); k.fillStyle = '#3b0d1c'; for (let i = 0; i < 33; i++) poly(k, y ? [[i * 60, y + 74], [i * 60 + 30, y + 14], [i * 60 + 60, y + 74]] : [[i * 60, 0], [i * 60 + 30, 60], [i * 60 + 60, 0]], '#3b0d1c'); } grain(k, 0.05); });
+  // 8 langkah 1/8 kitaran: kembang, putar 90°, cantum
+  const draw = (cx: number, cy: number, ph: number, sc: number, d: number) => { const v = mod(t + ph) * 4, n = Math.floor(v), f = v - n, ex = sm(0.06, 0.3, f) * (1 - sm(0.66, 0.92, f)), ro = (n + sm(0.26, 0.7, f)) * (TAU / 4) * d, g = 46 * ex; for (const sh0 of [1, 0]) for (let m = 0; m < 4; m++) { const a = (m * TAU) / 4; c.save(); c.translate(cx + g * Math.cos(a) + sh0 * (14 + 14 * ex), cy + g * Math.sin(a) + sh0 * (20 + 20 * ex)); c.scale(sc, sc); c.rotate(a); // putaran setiap kepingan di sekitar pusatnya sendiri: dua kepingan bertentangan bertukar orientasi
+      const px = S * 0.62; c.translate(px, 0); c.rotate(m % 2 ? 0 : 0); c.translate(-px, 0); c.restore(); }
+    c.save(); c.translate(cx, cy); c.rotate(ro); c.scale(sc, sc); for (const sd of [1, 0]) for (let m = 0; m < 4; m++) { const a = (m * TAU) / 4; c.save(); if (sd) { c.rotate(-ro); c.translate(16 + 14 * ex, 22 + 20 * ex); c.rotate(ro); } c.translate((g / sc) * Math.cos(a), (g / sc) * Math.sin(a)); c.rotate(a); if (sd) { poly(c, [[0, 0], [S, -S], [S, S]], 'rgba(15,0,5,.42)'); } else { put(c, 'tr' + m, (k) => { k.translate(0, S); tri(k, PL[m]); }, 0, -S, S, S * 2); c.lineWidth = 3; c.strokeStyle = 'rgba(60,20,5,.6)'; poly(c, [[0, 0], [S, -S], [S, S]]); c.stroke(); } c.restore(); } c.restore(); };
+  draw(560, 540, 0, 1.25, 1); draw(1360, 540, 0.125, 1.25, -1); void lg; void sh;
+}} />;

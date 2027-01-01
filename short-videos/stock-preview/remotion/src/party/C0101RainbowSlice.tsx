@@ -1,0 +1,20 @@
+import React from 'react';
+import {H, TAU, W} from '../lib';
+import {bit, Cv, el, fillAll, lerp, lg, mk, poly, put, rg, sh, sm} from './C0001TissueSquares';
+
+/** Kek enam lapisan pelangi; sepotong ditarik keluar dan masuk semula. */
+const CX = 1130, CY = 420, R = 330, E = 0.36, HT = 330, L = ['#7a4fd0', '#3d8be0', '#3fb878', '#ffd23f', '#ff9138', '#f2455c'], A0 = 1.02, A1 = 1.92, P = (a: number, r: number, h: number, ox = 0, oy = 0) => [CX + ox + r * Math.cos(a), CY + oy + r * E * Math.sin(a) + h];
+const SPK = mk(120, 1011, (r) => ({a: r() * TAU, d: Math.sqrt(r()) * 0.93, c: L[Math.floor(r() * 6)], r: r() * 3}));
+export const C0101RainbowSlice: React.FC = () => <Cv d={(c, tt) => {
+  const t = (tt + 0.45) % 1;
+  put(c, 'b', (k) => { fillAll(k, lg(k, 0, 0, 0, H, '#e7f3fb', '#f8fbfd')); el(k, 300, 260, 800, 800, rg(k, 300, 260, 800, '#ffffff', 'rgba(255,255,255,0)')); k.fillStyle = lg(k, 0, 800, 0, H, '#ffffff', '#dfe8ef'); k.fillRect(0, 800, W, 280); k.save(); k.translate(CX + 10, 815); k.scale(1, 0.3); el(k, 0, 0, 620, 620, rg(k, 0, 0, 620, 'rgba(70,90,120,.45)', 'rgba(70,90,120,.15)', 'rgba(70,90,120,0)')); k.restore(); el(k, CX, 796, 480, 150, '#d9e3ec'); el(k, CX, 782, 480, 150, lg(k, CX - 480, 0, CX + 480, 0, '#ffffff', '#f1f6fa', '#d4dfe9')); el(k, CX, 782, 400, 122, '#eef4f8'); });
+  const e = sm(0.08, 0.38, t) * (1 - sm(0.62, 0.92, t)), am = (A0 + A1) / 2; let ox = 0, oy = 0;
+  const side = (a0: number, a1: number, dx = 0, dy = 0) => { const n = Math.ceil((a1 - a0) / 0.06); for (let i = 0; i < n; i++) { const a = a0 + ((a1 - a0) * i) / n, b = a0 + ((a1 - a0) * (i + 1.06)) / n, l = Math.cos(a - 2.1); if (Math.sin((a + b) / 2) < -0.02) continue; poly(c, [P(a, R, 0, dx, dy), P(b, R, 0, dx, dy), P(b, R, HT, dx, dy), P(a, R, HT, dx, dy)], sh('#fbf6f2', l * 0.5 - 0.1)); } };
+  const cut = (a: number, dx: number, dy: number, dk: number) => { const hh = (HT - 26) / 6; poly(c, [P(a, 0, 0, dx, dy), P(a, R, 0, dx, dy), P(a, R, HT, dx, dy), P(a, 0, HT, dx, dy)], sh('#fffaf5', dk)); L.slice().reverse().forEach((f, i) => { const y0 = 22 + i * hh, y1 = y0 + hh - 9; poly(c, [P(a, 0, y0, dx, dy), P(a, R * 0.955, y0, dx, dy), P(a, R * 0.955, y1, dx, dy), P(a, 0, y1, dx, dy)], sh(f, dk + 0.04)); for (let m = 0; m < 16; m++) { const u = ((m * 0.618 + i * 0.3) % 1) * 0.92, v = lerp(y0 + 4, y1 - 4, (m * 0.7548) % 1), q = P(a, R * u, v, dx, dy); el(c, q[0], q[1], 3.2, 2.2, sh(f, dk - 0.16)); } }); };
+  const top = (a0: number, a1: number, dx = 0, dy = 0) => { const Q = [[CX + dx, CY + dy]]; for (let i = 0; i <= 60; i++) Q.push(P(a0 + ((a1 - a0) * i) / 60, R, 0, dx, dy)); poly(c, Q, lg(c, CX - R + dx, 0, CX + R + dx, 0, '#ffffff', '#fdf8f4', '#efe4de')); };
+  const dec = (a0: number, a1: number, dx = 0, dy = 0) => { for (const s of SPK) { const a = ((s.a - a0) % TAU + TAU) % TAU; if (a > a1 - a0) continue; const q = P(a0 + a, R * s.d, 0, dx, dy); bit(c, q[0], q[1], s.r, 1.1, 8, s.c, 2); } for (let i = 0; i < 12; i++) { const a = (i / 12) * TAU + 0.16, b = ((a - a0) % TAU + TAU) % TAU; if (b < 0.06 || b > a1 - a0 - 0.06) continue; const q = P(a, R * 0.86, 0, dx, dy); for (let m = 0; m < 4; m++) el(c, q[0], q[1] - m * 11, 33 - m * 8, 17 - m * 3.5, sh('#fff3f0', 0.3 - m * 0.06 + (m % 2 ? 0.1 : -0.08))); el(c, q[0], q[1] - 46, 11, 11, rg(c, q[0] - 4, q[1] - 50, 14, '#ffc2c9', L[i % 6], sh(L[i % 6], -0.3))); } };
+  // badan tanpa potongan, kemudian muka belahan, kemudian hirisan
+  side(A1, A0 + TAU); if (e > 0.003) { cut(A0, 0, 0, -0.12); cut(A1, 0, 0, 0); } top(A1, A0 + TAU); dec(A1, A0 + TAU);
+  const ps = 1.25 * e, mA = am + ps, ca = [0.6 * R * Math.cos(am), 0.6 * R * E * Math.sin(am)], ce = [-415, 232], qx = lerp(ca[0], ce[0], e), qy = lerp(ca[1], ce[1], e); ox = qx - 0.6 * R * Math.cos(mA); oy = qy - 0.6 * R * E * Math.sin(mA);
+  if (e > 0.01) { c.save(); c.translate(CX + qx + 20, CY + qy + HT - 20); c.scale(1, 0.25); el(c, 0, 30, 260, 260, rg(c, 0, 30, 260, `rgba(60,80,110,${0.35 * e})`, 'rgba(60,80,110,0)')); c.restore(); } side(A0 + ps, A1 + ps, ox, oy); cut(A0 + ps, ox, oy, 0.02); top(A0 + ps, A1 + ps, ox, oy); dec(A0 + ps, A1 + ps, ox, oy);
+}} />;
