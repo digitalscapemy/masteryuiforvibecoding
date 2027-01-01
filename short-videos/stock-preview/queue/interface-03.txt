@@ -28,3 +28,13 @@ U0127-SoftArcGauge
 U0128-ThermometerBars
 U0129-NeonRadialBars
 U0130-SurfaceMesh
+U0131-ContourLines
+U0132-PeriscopeBars
+U0133-HarpCoordinates
+U0134-StudioWallScreens
+U0135-GraphPaperPlot
+U0136-ChalkboardChart
+U0137-MarimekkoTiles
+U0138-IsotypeBoats
+U0139-LollipopChart
+U0140-SoapFilmVenn
