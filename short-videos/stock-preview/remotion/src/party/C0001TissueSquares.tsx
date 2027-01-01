@@ -53,6 +53,15 @@ export const ball = (c: X, x: number, y: number, r: number, col: string) => { co
 /** Nilai rawak berat ke tepi: 0..1, tengah lengang. */
 export const edge = (u: number, k = 0.5) => (u < 0.5 ? 0.5 - 0.5 * (1 - u * 2) ** k : 0.5 + 0.5 * (u * 2 - 1) ** k);
 
+/** Cebisan asas berguling: 0 segi empat, 1 bulat, 2 jalur, 3 tiga segi. */
+export const bit = (c: X, x: number, y: number, rz: number, a: number, s: number, col: string, k = 0, al = 1) => { if (al <= 0.01 || s <= 0.05) return; c.globalAlpha = al; flip(c, x, y, rz, a, 0, s, () => { c.fillStyle = sh(col, Math.abs(Math.cos(a)) * 0.34 - 0.2); if (k === 1) { c.beginPath(); c.arc(0, 0, 0.85, 0, TAU); c.fill(); } else if (k === 2) c.fillRect(-1.5, -0.34, 3, 0.68); else if (k === 3) { c.beginPath(); c.moveTo(0, -1.1); c.lineTo(1, 0.7); c.lineTo(-1, 0.7); c.fill(); } else c.fillRect(-1, -0.64, 2, 1.28); }); c.globalAlpha = 1; };
+export const mk = <T,>(n: number, seed: number, f: (r: () => number, i: number) => T): T[] => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => f(r, i)); };
+/** Unjuran isometrik dan kotak berlorek. */
+export const iso = (ox: number, oy: number, u: number) => (x: number, y: number, z = 0): number[] => [ox + (x - y) * u * 0.866, oy + (x + y) * u * 0.5 - z * u];
+export const ibox = (c: X, I: ReturnType<typeof iso>, x: number, y: number, z: number, a: number, b: number, h: number, col: string, top = sh(col, 0.2)) => { poly(c, [I(x, y, z + h), I(x + a, y, z + h), I(x + a, y + b, z + h), I(x, y + b, z + h)], top); poly(c, [I(x, y + b, z + h), I(x + a, y + b, z + h), I(x + a, y + b, z), I(x, y + b, z)], sh(col, -0.05)); poly(c, [I(x + a, y, z + h), I(x + a, y + b, z + h), I(x + a, y + b, z), I(x + a, y, z)], sh(col, -0.22)); };
+/** Badan silinder tegak: sisi sahaja (tambah muka atas dengan el). */
+export const cyl = (c: X, x: number, y: number, rx: number, h: number, k: number, f: string | CanvasGradient, rb = rx) => { c.beginPath(); c.moveTo(x - rx, y); c.lineTo(x - rb, y + h); c.ellipse(x, y + h, rb, rb * k, 0, Math.PI, 0, true); c.lineTo(x + rx, y); c.ellipse(x, y, rx, rx * k, 0, 0, Math.PI, false); c.closePath(); c.fillStyle = f; c.fill(); };
+
 /** Kertas tisu lutsinar bertindih, warna bercampur secara multiply. */
 const C = ['#ff6f61', '#ffc93c', '#7cc8f2', '#ff9fb2', '#9ad7c2'];
 const r = mulberry32(11), A = Array.from({length: 74}, (_, i) => ({x: edge(r(), 0.34), y: r(), k: 1, s: 70 + r() * 130, h: 0.75 + r() * 0.5, p: r(), q: r(), d: r() < 0.5 ? 1 : -1, c: C[i % 5], a: r() * TAU, f: Array.from({length: 4}, () => r())}));
