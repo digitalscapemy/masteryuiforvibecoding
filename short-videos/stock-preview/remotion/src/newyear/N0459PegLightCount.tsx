@@ -1,10 +1,10 @@
 import React from 'react';
 import {useT} from '../lib';
-import {BM, cl, Cv, ez, fr, glow} from './N0401Kit';
+import {along, cl, Cv, ez, fr, glow, row} from './N0401Kit';
 
 /** Papan pin bercahaya 48x27: bentuk 3, 2, 1, 2028 dengan warna bergelombang; pin lain jadi bingkai reben. */
 const NX = 46, NY = 25, S = 40, OX = (1920 - (NX - 1) * S) / 2, OY = (1080 - (NY - 1) * S) / 2, HUE = ['#ff3a5c', '#ff8a2a', '#ffe03a', '#3ae07a', '#2ac4ff', '#9a6aff'];
-const mask = (s: string) => { const m = new Set<number>(), k = s.length > 1 ? 2 : 3, w = s.length * 5 * k + (s.length - 1) * 1, h = 7 * k, x0 = Math.round((NX - w) / 2), y0 = Math.round((NY - h) / 2); [...s].forEach((c, n) => BM[c].forEach((r, j) => [...r].forEach((b, i) => { if (b === '1') for (let a = 0; a < k; a++) for (let e = 0; e < k; e++) m.add((y0 + j * k + e) * NX + x0 + n * (5 * k + 1) + i * k + a); }))); return m; };
+const mask = (s: string) => { const m = new Set<number>(), L = s.length > 1 ? row('R', s, (NX - 1) / 2, 5, 7.2, 14, 2.9) : row('R', s, (NX - 1) / 2, 4, 10.5, 16, 0); L.forEach((g) => along(g.d, 160).forEach(([x, y]) => { for (let j = Math.floor(y - 2); j <= y + 2; j++) for (let i = Math.floor(x - 2); i <= x + 2; i++) if (Math.hypot(i - x, j - y) < (s.length > 1 ? 0.95 : 1.5)) m.add(j * NX + i); })); return m; };
 const MS = ['3', '2', '1', '2028'].map(mask);
 export const N0459PegLightCount: React.FC = () => {
   const t = fr(useT() + 0.7);

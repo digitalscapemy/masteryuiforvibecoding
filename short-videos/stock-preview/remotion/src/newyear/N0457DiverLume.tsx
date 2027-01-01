@@ -5,7 +5,7 @@ import {Cv, fr, glow, LG, RG, Svg} from './N0401Kit';
 /** Muka jam selam berpendar; jarum sapu satu pusingan, lampu suluh menyapu dan "mengecas" pendar di belakangnya; buih naik. */
 const BU = (() => { const r = mulberry32(18); return Array.from({length: 36}, () => [r() * 1920, r(), 3 + r() * 13, 1 + Math.floor(r() * 2), r()]); })();
 export const N0457DiverLume: React.FC = () => {
-  const t = useT(), CX = 1180, CY = 560, sw = 360 * t, ch = (a: number) => { const d = fr((sw - a) / 360); return 0.38 + 0.62 * Math.exp(-d * 3.2); };
+  const t = useT(), CX = 1180, CY = 560, sw = 360 * t, ch = (a: number) => { const d = fr((sw - a) / 360); return 0.38 + 0.62 * Math.max(Math.exp(-d * 3.2), (d - 0.965) / 0.035); };
   const P = (a: number, r: number) => [CX + r * Math.sin((a * Math.PI) / 180), CY - r * Math.cos((a * Math.PI) / 180)];
   return (<>
     <Svg bg="#020a10" abs>
