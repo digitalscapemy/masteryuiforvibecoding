@@ -40,3 +40,5 @@ N0589-TuxedoPin
 N0590-WishStarJar
 N0591-SilkCanopy
 N0592-OrbitingTrays
+N0594-PixelPartyRoom
+N0596-BrassFanfare
