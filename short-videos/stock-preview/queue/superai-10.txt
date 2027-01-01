@@ -38,3 +38,13 @@ Z0487-PhotonWells
 Z0488-ChladniSand
 Z0489-CanyonEcho
 Z0490-WebListener
+Z0491-ReefScanner
+Z0492-GlassIris
+Z0493-NeonTuner
+Z0494-PeacockSensors
+Z0495-KnittedSound
+Z0496-FruitSlices
+Z0497-IllusionRings
+Z0498-NormalMapElephant
+Z0499-GlassHarp
+Z0500-MimosaTouch
