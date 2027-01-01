@@ -38,3 +38,13 @@ C0937-CrocodileBlower
 C0938-HamsterTubes
 C0939-PandaHula
 C0940-ZebraRibbons
+C0941-FoxMarshmallow
+C0942-JellyfishRave
+C0943-SquirrelSeesaw
+C0944-FuzzyMonsters
+C0945-GhostPals
+C0946-ChickHatch
+C0947-IceCubePals
+C0948-BurgerBand
+C0949-BunnyTrampoline
+C0950-TurtleTower
