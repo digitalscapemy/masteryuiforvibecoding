@@ -62,7 +62,7 @@ const Scene = ({bg, d, fg}) => {
   return <canvas ref={ref} width={W * Q} height={H * Q} style={{width: W, height: H, display: 'block'}} />;
 };
 /* ---- scene ---- */
-const SKY = [['#1f3a5f', '#4a6a8f'], ['#f2a86a', '#fbe0b0'], ['#5fb0dc', '#d9f0f4'], ['#f2a86a', '#fbe0b0'], ['#1f3a5f', '#4a6a8f']];
+const SKY = [['#14264f', '#2f4f86'], ['#3a3f86', '#e08a8a'], ['#7f9fd0', '#fbd0a0'], ['#4fa8dc', '#d9f0f4'], ['#4fa8dc', '#e6f3ee'], ['#7f8fd0', '#fbc090'], ['#3a3f86', '#d97f86'], ['#14264f', '#2f4f86']];
 const DRAW = (c, t0) => {
   const t = fr(t0 + 0.42), day = ss(0.1, 0.24, t) * (1 - ss(0.76, 0.9, t)), u = cl((t - 0.1) / 0.8), sx = lp(1900, 160, u), sy = 640 - 420 * sin(PI * u); // matahari rendah bergerak kanan -> kiri
   const sk = (i) => pal(SKY.map((s) => s[i]), t); c.fillStyle = LG(c, 0, 0, 0, 640, sk(0), sk(1)); c.fillRect(0, 0, W, H); N(50, (i) => C(c, fr(i * 0.618) * W, fr(i * 0.377) * 420, 1.6 + (i % 3) * 0.8, al('#fff', (1 - day) * (0.5 + 0.4 * wave(t0, 3, i * 0.2)))));

@@ -62,7 +62,7 @@ const Scene = ({bg, d, fg}) => {
   return <canvas ref={ref} width={W * Q} height={H * Q} style={{width: W, height: H, display: 'block'}} />;
 };
 /* ---- scene ---- */
-const I = iso(830, 400, 60), pq = (c, a, k, w) => { const p = a.map((q) => I(...q)); P(c, p, null, sh(k, -0.3), w, true); P(c, p.map(([x, y]) => [x - w * 0.08, y - w * 0.16]), null, k, w * 0.66, true); P(c, p.map(([x, y]) => [x - w * 0.12, y - w * 0.27]), null, sh(k, 0.6), w * 0.15, true); };
+const I = iso(790, 510, 56), pq = (c, a, k, w) => { const p = a.map((q) => I(...q)); P(c, p, null, sh(k, -0.3), w, true); P(c, p.map(([x, y]) => [x - w * 0.08, y - w * 0.16]), null, k, w * 0.66, true); P(c, p.map(([x, y]) => [x - w * 0.12, y - w * 0.27]), null, sh(k, 0.6), w * 0.15, true); };
 const BG = (c) => { c.fillStyle = LG(c, 0, 0, W, H, '#fdeee6', '#f6d5cb'); c.fillRect(0, 0, W, H); P(c, [I(-5.6, -3.2), I(9.4, -3.2), I(9.4, 6.4), I(-5.6, 6.4)], '#fff8f2', '#eab9aa', 4); for (let i = -5; i < 9; i++) L(c, ...I(i, -3.2), ...I(i, 6.4), '#f6e0d6', 2); for (let j = -3; j < 6; j++) L(c, ...I(-5.6, j), ...I(9.4, j), '#f6e0d6', 2); };
 const DRAW = (c, t) => {
   const NB = 5, ys = [-1.3, 2.7], pw = (r) => { const q = fr(t * 2 + r * 0.5); return win(q, 0.03, 0.1, 0.5, 0.58); };
