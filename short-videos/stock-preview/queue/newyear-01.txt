@@ -28,3 +28,13 @@ N0027-PopsicleRow
 N0028-CerealMilk
 N0029-CottonCandy
 N0030-SugarCubes
+N0031-TwelveGrapes
+N0032-LentilPot
+N0033-SobaBowl
+N0034-ToastPopper
+N0035-CutleryClock
+N0036-PastaSoup
+N0037-CoinPie
+N0038-SugarDoughnutBalls
+N0039-ChiliDigits
+N0040-EggTray

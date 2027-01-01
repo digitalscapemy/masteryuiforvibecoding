@@ -1,5 +1,5 @@
 import React, {useLayoutEffect, useRef} from 'react';
-import {H, useT, W} from '../lib';
+import {H, mulberry32, useT, W} from '../lib';
 
 /** Alat kongsi unit newyear-01..04: rangka digit sendiri (bukan font), titik sepanjang garisan, medan jarak, canvas dan WebGL2. */
 export type Pt = {x: number; y: number; a: number; u: number};
@@ -175,3 +175,15 @@ const PXB: Record<string, string[]> = {'2': ['11111', '00001', '00001', '11111',
 export const pix = (big: boolean | 'sq' = true, gap = 1, txt = '2028') => { const F = big === 'sq' ? PXB : big ? PX5 : PX3, w = big ? 5 : 3, h = big ? 7 : 5; return {cols: txt.length * (w + gap) - gap, rows: h, on: (c: number, r: number) => { if (c < 0 || r < 0 || r >= h) return false; const i = Math.floor(c / (w + gap)), k = c - i * (w + gap); return i < txt.length && k < w && F[txt[i]][r][k] === '1'; }}; };
 /** Kabur warna heks ke rgba. */
 export const rgba = (h: string, a: number) => `rgba(${parseInt(h.slice(1, 3), 16)},${parseInt(h.slice(3, 5), 16)},${parseInt(h.slice(5, 7), 16)},${a})`;
+/** Lukisan sapuan berus: scene(c,t) dilukis kecil (480x270), warnanya disampel oleh n sapuan. ang = arah sapuan. */
+const low: {c?: HTMLCanvasElement} = {};
+export const paint = (c: CanvasRenderingContext2D, t: number, o: {scene: (x: CanvasRenderingContext2D, t: number) => void; ang: (x: number, y: number, t: number) => number; n?: number; len?: number; w?: number; seed?: number; jit?: number; alpha?: number}) => {
+  const {scene, ang, n = 3400, len = 46, w = 15, seed = 1, jit = 26, alpha = 0.95} = o; if (!low.c) { low.c = document.createElement('canvas'); low.c.width = 480; low.c.height = 270; }
+  const x = low.c.getContext('2d', {willReadFrequently: true})!; x.setTransform(0.25, 0, 0, 0.25, 0, 0); scene(x, t); const D = x.getImageData(0, 0, 480, 270).data, r = mulberry32(seed); c.drawImage(low.c, 0, 0, W, H); c.lineCap = 'round';
+  const nx = Math.round(Math.sqrt((n * W) / H)), ny = Math.ceil(n / nx);
+  for (let k = 0; k < nx * ny; k++) { const i = (k * 7919) % (nx * ny), X = ((i % nx) + r() * 1.4 - 0.2) * (W / nx), Y = (Math.floor(i / nx) + r() * 1.4 - 0.2) * (H / ny), p = (clamp(Math.floor(Y / 4), 0, 269) * 480 + clamp(Math.floor(X / 4), 0, 479)) * 4, a = ang(X, Y, t) + (r() - 0.5) * 0.5, L = len * (0.5 + r() * 0.7), q = (r() - 0.5) * jit * 2, dx = (Math.cos(a) * L) / 2, dy = (Math.sin(a) * L) / 2, ww = w * (0.55 + r() * 0.7);
+    c.strokeStyle = `rgba(${D[p] + q},${D[p + 1] + q},${D[p + 2] + q * 0.8},${alpha})`; c.lineWidth = ww; c.beginPath(); c.moveTo(X - dx, Y - dy); c.quadraticCurveTo(X + dy * 0.2, Y - dx * 0.2, X + dx, Y + dy); c.stroke();
+    if (k % 3 === 0) { c.strokeStyle = `rgba(${D[p] + q + 42},${D[p + 1] + q + 40},${D[p + 2] + q + 34},.5)`; c.lineWidth = ww * 0.24; c.beginPath(); c.moveTo(X - dx + dy * 0.16, Y - dy - dx * 0.16); c.lineTo(X + dx * 0.7 + dy * 0.16, Y + dy * 0.7 - dx * 0.16); c.stroke(); } }
+};
+/** Jalur lebar berubah sepanjang titik: w(u) = separuh lebar. */
+export const ribbon = (p: {x: number; y: number}[], w: (u: number) => number) => { const n = p.length - 1, L: string[] = [], Rr: string[] = []; p.forEach((q, i) => { const A = p[Math.max(0, i - 1)], B = p[Math.min(n, i + 1)], l = Math.hypot(B.x - A.x, B.y - A.y) || 1, k = w(i / n), dx = (-(B.y - A.y) / l) * k, dy = ((B.x - A.x) / l) * k; L.push(`${(q.x + dx).toFixed(1)} ${(q.y + dy).toFixed(1)}`); Rr.push(`${(q.x - dx).toFixed(1)} ${(q.y - dy).toFixed(1)}`); }); return `M${L.join('L')}L${Rr.reverse().join('L')}Z`; };
