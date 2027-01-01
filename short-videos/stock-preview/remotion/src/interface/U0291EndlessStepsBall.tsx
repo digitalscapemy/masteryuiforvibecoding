@@ -1,0 +1,26 @@
+import {H, pulse, TAU, useT, W} from '../lib';
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mod = (a: number, n = 1) => ((a % n) + n) % n;
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const hx = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const mix = (a: string, b: string, k: number) => { const A = hx(a), C = hx(b); return '#' + A.map((v, i) => Math.round(lerp(v, C[i], cl(k))).toString(16).padStart(2, '0')).join(''); };
+const sh = (h: string, k: number) => mix(h, k > 0 ? '#ffffff' : '#000000', Math.abs(k));
+const pts = (a: number[][]) => a.map((p) => `${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(' ');
+const LG = ({id, c, x1 = 0, y1 = 0, x2 = 0, y2 = 1, u}: any) => <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const RG = ({id, c, x = 0.5, y = 0.5, r = 0.5}: any) => <radialGradient id={id} cx={x} cy={y} r={r}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+const Sh = ({x, y, rx, ry, o = 0.3, c = '#000000'}: any) => <g fill={c} fillOpacity={o / 13}>{[1, 0.94, 0.88, 0.82, 0.76, 0.7, 0.64, 0.57, 0.5, 0.42, 0.34, 0.25, 0.15].map((k) => <ellipse key={k} cx={x} cy={y} rx={rx * k} ry={ry * k} />)}</g>;
+const iso = (o: number[], s: number, x: number, y: number, z = 0): [number, number] => [o[0] + (x - y) * 0.866 * s, o[1] + (x + y) * 0.5 * s - z * s];
+const mt = (o: number[], s: number, x: number, y: number, z = 0) => { const p = iso(o, s, x, y, z); return `matrix(${0.866 * s} ${0.5 * s} ${-0.866 * s} ${0.5 * s} ${p[0]} ${p[1]})`; };
+const mr = (o: number[], s: number, x: number, y: number, z = 0) => { const p = iso(o, s, x, y, z); return `matrix(${0.866 * s} ${-0.5 * s} 0 ${s} ${p[0]} ${p[1]})`; };
+const Bx = ({o, s = 1, x, y, z = 0, w, d, h, f, l, r, ...p}: any) => { const q = (a: number, b: number, c: number) => iso(o, s, a, b, c); return <g {...p}><polygon points={pts([q(x, y + d, z + h), q(x + w, y + d, z + h), q(x + w, y + d, z), q(x, y + d, z)])} fill={l ?? sh(f, -0.16)} /><polygon points={pts([q(x + w, y + d, z + h), q(x + w, y, z + h), q(x + w, y, z), q(x + w, y + d, z)])} fill={r ?? sh(f, -0.34)} /><polygon points={pts([q(x, y, z + h), q(x + w, y, z + h), q(x + w, y + d, z + h), q(x, y + d, z + h)])} fill={f} /></g>; };
+
+const art = (t: number) => {
+const o = [960, 615], s = 1.22, N = 16, sd = 5, U = 84, St = Array.from({length: N}, (_, i) => { const e = Math.floor(i / 4), k = i % 4; const p = [[k, 0], [4, k], [4 - k, 4], [0, 4 - k]][e]; return [p[0] * U - 2 * U, p[1] * U - 2 * U]; }), hs = St.map((_, i) => 60 + 130 * (0.5 - 0.5 * Math.cos(TAU * i / N))), u = mod(t) * N * 2, j = Math.floor(u) % N, f = u - Math.floor(u), A = St[j], C = St[(j + 1) % N], bx = lerp(A[0], C[0], f), by = lerp(A[1], C[1], f), h0 = lerp(hs[j], hs[(j + 1) % N], f), bz = h0 + 90 * Math.sin(Math.PI * f) + 22, sq = 1 - 0.28 * pulse(f, 0, 0.1);
+const ord = St.map((p, i) => ({p, i})).sort((a, b) => a.p[0] + a.p[1] - b.p[0] - b.p[1]), P = (n: any) => { const {p, i} = n, lit = pulse(u / N, i / N, 0.035), c = mix('#ffcfae', '#fff3e2', lit); return <g key={i}><Bx o={o} s={s} x={p[0] - U / 2} y={p[1] - U / 2} z={-90} w={U} d={U} h={hs[i] + 90} f={c} l={mix('#f0875f', '#ffb48a', lit * 0.6)} r="#1c2b5a" /><g transform={mt(o, s, p[0] - U / 2, p[1] - U / 2, hs[i] + 0.5)}><B x={9} y={9} w={U - 18} h={U - 18} stroke="#1c2b5a" strokeOpacity={0.25} strokeWidth={4} /></g><g transform={mr(o, s, p[0] + U / 2, p[1] + U / 2, hs[i] - 30)}><path d={`M26 78V34A16 16 0 0 1 58 34V78Z`} fill="#ffcf8a" opacity={0.35 + 0.65 * lit} /></g></g>; };
+const bs = bx + by, q = iso(o, s, bx, by, bz), g = iso(o, s, bx, by, h0);
+return <><defs><LG id="bg" c={['#ffe9d9', '#ffc6a6']} /><RG id="ba" x={0.35} y={0.28} r={0.8} c={['#7f9bff', '#2c46b8', '#121d52']} /></defs><B x={0} y={0} w={W} h={H} f="url(#bg)" /><circle cx={960} cy={500} r={430} fill="#fff" opacity={0.3} />{Array.from({length: 9}, (_, i) => <path key={i} d={`M0 ${860 + i * i * 4}H${W}`} stroke="#f0a582" strokeWidth={3} opacity={0.4} />)}<Sh x={960} y={830} rx={560} ry={200} o={0.3} c="#8a3c1c" /><Bx o={o} s={s} x={-U * 2.9} y={-U * 2.9} z={-116} w={U * 5.8} d={U * 5.8} h={26} f="#ffdcc4" l="#e88f68" r="#1c2b5a" /><g transform={mt(o, s, -U * 1.5, -U * 1.5, -89)}><B x={0} y={0} w={U * 3} h={U * 3} f="#1c2b5a" /><circle cx={U * 1.5} cy={U * 1.5} r={U * 0.9} fill="#f0875f" /></g>
+{ord.filter((n) => n.p[0] + n.p[1] <= bs + 20).map(P)}<ellipse cx={g[0]} cy={g[1]} rx={30 - 10 * Math.sin(Math.PI * f)} ry={15 - 5 * Math.sin(Math.PI * f)} fill="#1c2b5a" opacity={0.4} /><g transform={`translate(${q[0]} ${q[1] + (1 - sq) * 26}) scale(${2 - sq} ${sq})`}><circle r={36} fill="url(#ba)" /><ellipse cx={-12} cy={-16} rx={10} ry={6} fill="#fff" opacity={0.85} /></g>{ord.filter((n) => n.p[0] + n.p[1] > bs + 20).map(P)}</>;
+};
+
+export const U0291EndlessStepsBall = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;

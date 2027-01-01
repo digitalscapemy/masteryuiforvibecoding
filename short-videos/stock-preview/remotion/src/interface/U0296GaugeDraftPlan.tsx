@@ -1,0 +1,24 @@
+import {H, TAU, wave, useT, W} from '../lib';
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mod = (a: number, n = 1) => ((a % n) + n) % n;
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const es = (x: number) => { x = cl(x); return x * x * (3 - 2 * x); };
+const seg = (t: number, a: number, b: number) => es((t - a) / (b - a));
+const hold = (t: number, a: number, b: number, c: number, d: number) => { const m = mod(t); return seg(m, a, b) * (1 - seg(m, c, d)); };
+const pol = (x: number, y: number, r: number, a: number): [number, number] => [x + r * Math.cos(TAU * a), y + r * Math.sin(TAU * a)];
+const arc = (x: number, y: number, r: number, a: number, b: number) => { const n = Math.max(2, Math.ceil(Math.abs(b - a) * 90)); return 'M' + Array.from({length: n + 1}, (_, i) => pol(x, y, r, lerp(a, b, i / n)).map((v) => v.toFixed(1)).join(' ')).join('L'); };
+const wedge = (x: number, y: number, r0: number, r1: number, a: number, b: number) => arc(x, y, r1, a, b) + 'L' + arc(x, y, r0, b, a).slice(1) + 'Z';
+const RG = ({id, c, x = 0.5, y = 0.5, r = 0.5}: any) => <radialGradient id={id} cx={x} cy={y} r={r}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+
+const art = (t: number) => {
+const k = 0.5 + 0.44 * Math.sin(TAU * t) * (0.86 + 0.14 * wave(t, 3)), cx = 1230, cy = 620, a0 = 0.42, sp = 0.66, an = a0 + sp * k, L = '#e6f1ff', Y = '#ffd35c', ln = (d: string, w = 4, o = 1, p: any = {}) => <path d={d} fill="none" stroke={L} strokeWidth={w} opacity={o} {...p} />, sc = (q: number) => hold(t, q, q + 0.12, 0.9, 0.98);
+return <><defs><RG id="bg" x={0.6} y={0.5} r={0.85} c={['#1f66b5', '#17508f', '#0e3766']} /></defs><B x={0} y={0} w={W} h={H} f="url(#bg)" /><g stroke="#fff">{Array.from({length: 65}, (_, i) => <path key={i} d={`M${i * 30} 0V${H}`} strokeOpacity={i % 5 ? 0.05 : 0.13} strokeWidth={2} />)}{Array.from({length: 37}, (_, i) => <path key={i} d={`M0 ${i * 30}H${W}`} strokeOpacity={i % 5 ? 0.05 : 0.13} strokeWidth={2} />)}</g>
+{ln(`M${cx - 600} ${cy}H${cx + 600}M${cx} ${cy - 560}V${cy + 330}`, 2, 0.5, {strokeDasharray: '40 10 8 10'})}<path d={wedge(cx, cy, 300, 400, a0, an)} fill={L} opacity={0.18} /><path d={wedge(cx, cy, 300, 400, a0, an)} fill="none" stroke={Y} strokeWidth={4} />{ln(wedge(cx, cy, 300, 400, a0, a0 + sp), 6)}{ln(arc(cx, cy, 440, a0 - 0.02, a0 + sp + 0.02), 3, 0.8)}{ln(arc(cx, cy, 262, 0, 1), 2, 0.5, {strokeDasharray: '14 10'})}
+{Array.from({length: 45}, (_, i) => { const q = a0 + sp * i / 44, on = i / 44 < k; return <path key={i} d={`M${pol(cx, cy, 412, q)}L${pol(cx, cy, i % 4 ? 428 : 440, q)}`} stroke={on ? Y : L} strokeWidth={i % 4 ? 3 : 5} />; })}{Array.from({length: 22}, (_, i) => { const q = a0 + sp * (i + 0.5) / 22; return i / 22 < k ? <path key={i} d={`M${pol(cx, cy, 306, q)}L${pol(cx, cy, 394, q + 0.014)}`} stroke={L} strokeWidth={2} opacity={0.5} /> : null; })}
+<g transform={`rotate(${an * 360} ${cx} ${cy})`}><path d={`M${cx - 70} ${cy - 15}L${cx + 290} ${cy}L${cx - 70} ${cy + 15}Z`} fill="#17508f" stroke={Y} strokeWidth={5} strokeLinejoin="round" /><path d={`M${cx - 110} ${cy}H${cx + 470}`} stroke={Y} strokeWidth={2} strokeDasharray="20 8" /></g><circle cx={cx} cy={cy} r={58} fill="#17508f" stroke={L} strokeWidth={6} />{ln(arc(cx, cy, 34, 0, 1), 3)}<circle cx={cx} cy={cy} r={9} fill={Y} />{ln(`M${cx - 380} ${cy + 250}H${cx + 380}V${cy + 300}H${cx - 380}Z`, 4)}<B x={cx - 372} y={cy + 258} w={744 * k} h={34} f={L} opacity={0.35} />
+{[[cx - 400, cy - 500, cx + 400, cy - 500, 0.05], [cx - 380, cy + 350, cx + 380, cy + 350, 0.16], [cx + 540, cy - 400, cx + 540, cy, 0.27]].map(([x1, y1, x2, y2, q]: any, i) => { const z = sc(q), mx = (x1 + x2) / 2, my = (y1 + y2) / 2; return <g key={i} stroke={Y} strokeWidth={3} fill="none"><path d={`M${lerp(mx, x1, z)} ${lerp(my, y1, z)}L${lerp(mx, x2, z)} ${lerp(my, y2, z)}`} /><path d={i === 2 ? `M${x1 - 18} ${lerp(my, y1, z)}h36M${x1 - 18} ${lerp(my, y2, z)}h36` : `M${lerp(mx, x1, z)} ${y1 - 18}v36M${lerp(mx, x2, z)} ${y1 - 18}v36`} /><B x={mx - 36} y={my - 12} w={72} h={24} f="#17508f" stroke={Y} strokeWidth={2} /><B x={mx - 24} y={my - 4} w={48} h={8} r={4} f={Y} stroke="none" /></g>; })}
+{ln(`M${cx + 120} ${cy - 230}L${cx + 470} ${cy - 470}H${cx + 590}`, 3, sc(0.35))}<g opacity={0.9}>{ln('M120 760H480V980H120Z', 4)}{ln('M120 810H480M240 810V980M120 895H480', 2.5, 0.8)}{[[140, 780, 180], [140, 845, 70], [262, 845, 150], [140, 930, 80], [262, 930, 190]].map(([x, y, w]) => <B key={x + '' + y} x={x} y={y} w={w} h={11} r={5} f={L} opacity={0.6} />)}</g></>;
+};
+
+export const U0296GaugeDraftPlan = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;

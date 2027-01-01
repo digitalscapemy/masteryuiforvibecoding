@@ -1,0 +1,19 @@
+import {H, pulse, TAU, wave, useT, W} from '../lib';
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mod = (a: number, n = 1) => ((a % n) + n) % n;
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const hx = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const mix = (a: string, b: string, k: number) => { const A = hx(a), C = hx(b); return '#' + A.map((v, i) => Math.round(lerp(v, C[i], cl(k))).toString(16).padStart(2, '0')).join(''); };
+const LG = ({id, c, x1 = 0, y1 = 0, x2 = 0, y2 = 1, u}: any) => <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const RG = ({id, c, x = 0.5, y = 0.5, r = 0.5}: any) => <radialGradient id={id} cx={x} cy={y} r={r}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+
+const art = (t: number) => {
+const wy = (x: number, j: number) => Math.sin(x / (150 + j * 30) + TAU * t * (j % 2 ? -2 : 2) + j * 1.3) * (16 + j * 5) + Math.sin(x / 70 - TAU * t * 3 + j) * 5, X = 960, Y = 690 + wy(X, 2), rt = (wy(X + 60, 2) - wy(X - 60, 2)) * 0.34 + 4 * wave(t, 2, 0.2), fl = pulse(t * 5, 0.1, 0.12), WV = ({j, y, c}: any) => <path d={'M-20 1100L-20 ' + (y + wy(-20, j)) + Array.from({length: 50}, (_, i) => `L${i * 40} ${(y + wy(i * 40, j)).toFixed(1)}`).join('') + 'V1100Z'} fill={c} />;
+return <><defs><LG id="bg" c={['#ffd9a8', '#ffeed6', '#bfe4ea']} /><RG id="fl" c={['rgba(255,245,190,.95)', 'rgba(255,200,90,.35)', 'rgba(255,170,60,0)']} /><LG id="bu" x2={1} y2={0} c={['#ff8a3a', '#f0581f', '#b83a10']} /></defs><B x={0} y={0} w={W} h={H} f="url(#bg)" /><circle cx={1500} cy={330} r={110} fill="#fff6dc" />{[0, 1, 2].map((i) => <g key={i} transform={`translate(${mod(i * 760 + t * 2280, 2280) - 200} ${170 + i * 90})`} fill="#fff" opacity={0.8}><B x={-140} y={0} w={280} h={40} r={20} f="#fff" /><circle cx={-30} cy={-6} r={46} /><circle cx={44} cy={2} r={34} /></g>)}
+<WV j={0} y={600} c="#7fc4d2" /><WV j={1} y={660} c="#45a3bd" /><g transform={`translate(${X} ${Y}) rotate(${rt})`}><circle cy={-470} r={260 + 60 * fl} fill="url(#fl)" opacity={0.25 + 0.75 * fl} /><path d="M-74 -40L-26 -380H26L74 -40Z" fill="none" stroke="#7a2a10" strokeWidth={15} strokeLinejoin="round" /><path d="M-64 -110L42 -260M64 -110L-42 -260M-36 -300H36" stroke="#7a2a10" strokeWidth={9} /><B x={-40} y={-404} w={80} h={26} r={8} f="#7a2a10" /><B x={-26} y={-474} w={52} h={74} r={20} f={mix('#d9a23a', '#fff6c9', fl)} /><path d="M-38 -470Q0 -512 38 -470Z" fill="#7a2a10" />
+<path d="M0 -336L150 -84Q158 -66 138 -66H-138Q-158 -66 -150 -84Z" fill="#ffb52e" stroke="#fff6e2" strokeWidth={15} strokeLinejoin="round" /><path d="M0 -258V-156" stroke="#7a2a10" strokeWidth={30} strokeLinecap="round" /><circle cy={-106} r={17} fill="#7a2a10" /><path d="M-190 -40H190Q214 -40 206 -12L170 110H-170L-206 -12Q-214 -40 -190 -40Z" fill="url(#bu)" /><path d="M-199 10H199L186 54H-186Z" fill="#fff6e2" />{[-120, -40, 40, 120].map((q) => <circle key={q} cx={q} cy={-14} r={7} fill="#ffc59a" />)}</g>
+<WV j={2} y={700} c="#2a7fa3" /><WV j={3} y={790} c="#1d6089" /><WV j={4} y={890} c="#12456b" />{Array.from({length: 9}, (_, i) => { const x = (i * 233) % 1900, j = 2 + i % 3; return <path key={i} d={`M${x} ${[724, 820, 926][i % 3] + wy(x + 50, j)}q26 -12 52 0t52 0`} stroke="#fff" strokeWidth={6} strokeLinecap="round" fill="none" opacity={0.45} />; })}</>;
+};
+
+export const U0298AlertBuoy = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;

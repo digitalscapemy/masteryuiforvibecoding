@@ -38,3 +38,13 @@ U0287-CobwebTrolley
 U0288-LoneLemonFridge
 U0289-EmptyNestBranch
 U0290-TinCanOffline
+U0291-EndlessStepsBall
+U0292-TippingCupsLoader
+U0293-KnitProgressBar
+U0294-TesseraeSpinner
+U0295-NeonArcLoader
+U0296-GaugeDraftPlan
+U0297-RosetteLoader
+U0298-AlertBuoy
+U0299-FoldedAlert
+U0300-DuckQueue
