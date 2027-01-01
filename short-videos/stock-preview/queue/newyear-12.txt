@@ -21,3 +21,7 @@ N0563-IceBucketLabel
 N0569-FeatherBoaYear
 N0570-PartyBus
 N0574-DrinkToppers
+N0573-CocktailShaker
+N0576-HarpSelfPlay
+N0577-MugsCheersCircle
+N0578-JellyMouldYear

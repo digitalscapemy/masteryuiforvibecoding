@@ -6,7 +6,7 @@ import {bounce, cl, ez, fr, mix, Svg} from './N0401Kit';
 const K: [string, string, string, number, number][] = [['#e8f2f4', '#f0b23a', '#fff6dc', 62, 0], ['#c8483a', '#4a2818', '#c89a6a', 72, 1], ['#f4ead6', '#8fb83a', '#d8e88a', 66, 1], ['#e8f2f4', '#a82a48', '#e0708a', 58, 0], ['#3f6f8a', '#f2d9b0', '#fff6e4', 74, 1], ['#e8f2f4', '#ff8a4a', '#ffd0a0', 62, 2], ['#e2a03a', '#6a3418', '#d9a878', 70, 1], ['#e8f2f4', '#f6dc7a', '#fffbe0', 56, 0]];
 const R = mulberry32(30), G = Array.from({length: 150}, () => [R(), R(), R(), R()]);
 export const N0577MugsCheersCircle: React.FC = () => {
-  const t = fr(useT() + 0.36), c2 = fr(t * 2), inn = ez(c2, 0.1, 0.4) * (1 - ez(c2, 0.62, 0.95)), hit = cl((c2 - 0.38) / 0.24), rd = 455 - 279 * inn + (hit > 0 && hit < 1 ? 9 * Math.sin(hit * 26) * (1 - hit) : 0);
+  const t = fr(useT() + 0.24), c2 = fr(t * 2), inn = ez(c2, 0.1, 0.4) * (1 - ez(c2, 0.62, 0.95)), hit = cl((c2 - 0.38) / 0.24), rd = 455 - 279 * inn + (hit > 0 && hit < 1 ? 9 * Math.sin(hit * 26) * (1 - hit) : 0);
   return (
     <Svg bg="#b87a46">
       {[0, 1, 2, 3, 4].map((i) => <g key={i}><rect y={i * 216} width={1920} height={214} fill={['#c08450', '#b57a45', '#c68b56', '#b07440', '#bd814c'][i]} />{G.slice(i * 30, i * 30 + 30).map(([a, b, d, e], k) => <path key={k} d={`M${a * 1900 - 100} ${i * 216 + b * 206 + 4}q${120 + 120 * d} ${9 * (e - 0.5)} ${240 + 300 * d} 0`} stroke={e > 0.5 ? '#96602f' : '#d9a06a'} strokeWidth={2 + 5 * d} fill="none" strokeLinecap="round" opacity={0.5} />)}<rect y={i * 216 + 210} width={1920} height={6} fill="#6f4420" /></g>)}
