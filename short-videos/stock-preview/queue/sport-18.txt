@@ -22,3 +22,9 @@ P0871-RockGarden
 P0872-ForkDamper
 P0873-GravelDust
 P0874-PineSingletrack
+P0875-TreadImprint
+P0876-SealantPuncture
+P0877-PumpInflate
+P0878-CleatPedal
+P0879-PowerCrank
+P0880-SaddleKnolling
