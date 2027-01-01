@@ -38,3 +38,13 @@ X0487-StringArtFlake
 X0488-FrostFern
 X0489-FuseBeads
 X0490-SequinWave
+X0491-NeedleDew
+X0492-JigsawWinter
+X0493-ButtonField
+X0494-MarquetryTiles
+X0495-BlueprintFlake
+X0496-MarbledInk
+X0497-VoxelHolly
+X0498-IcicleFrame
+X0499-PompomField
+X0500-MarbleTray
