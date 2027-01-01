@@ -1,0 +1,51 @@
+# agro-17: pasca tuai, pemprosesan, kilang, pembungkusan
+- G0801-CaneRollers: sugar cane stalks fed through three ribbed steel rollers | rollers turn, cane crushes flat, juice streams down | sugar mill | close side | shaded 3D canvas | green, steel, amber | top left
+- G0802-SugarCentrifuge: sugar centrifugal basket seen from above | basket spins, syrup flung out, crystals turn from brown to white | refinery | top down | glossy radial 3D | brown, white, steel | corners
+- G0803-TomatoSunDry: halved tomatoes on mesh drying racks | tomatoes shrivel and darken in a wave, shadows sweep | sunny rooftop | top down tilted | gouache | red, cream, terracotta | left
+- G0804-RaisinTrays: grape bunches on paper trays between vineyard rows becoming raisins | trays change color from green to purple brown, tractor shadow passes | dry vineyard | isometric | isometric | green, dusty tan, violet | top
+- G0805-FreezeDryer: strawberries inside a vacuum freeze drying chamber | frost creeps, vapor leaves to cold coil, shelves glow | food laboratory | front cutaway | neon glow | cyan, magenta, black | left
+- G0806-SprayDryer: tall cone tower turning milk mist into powder | nozzle mist falls, hot air swirls, powder collects | dairy plant | front cutaway | flat infographic | sky blue, white, orange | right
+- G0807-PlateExchanger: stack of corrugated plates with hot and cold milk channels | plates slide apart and close, red and blue flows alternate | dairy | 3/4 exploded | exploded view | red, blue, silver | top right
+- G0808-CurdHarp: wire harp cutting curd in a round copper vat | harp circles, curd splits into cubes, whey swirls | cheese dairy | high 3/4 | clay look | cream, copper, teal | left
+- G0809-MozzarellaStretch: mozzarella dough stretched between two wooden paddles over hot water | paddles part, strands pull long and fold back | cheese kitchen | front | soft 3D pastel | ivory, blush, wood | bottom
+- G0810-CheesePressWood: old lever cheese press dripping whey | lever sinks, whey drips to pail, screw turns | stone dairy | side | woodcut | black, ivory, mustard | right
+- G0811-YogurtSwirls: glass yogurt pots filled by nozzle with berry ribbon swirl | pots index, white and berry twist rises, lids land | dairy line | front | kawaii pastel flat | lilac, white, berry | top
+- G0812-TofuPress: soybean curd pressed in slotted cedar box | lid sinks, water escapes, block is revealed and cut | japanese kitchen | front | japanese minimal print | indigo, cream, cedar | left
+- G0813-MisoStones: cedar miso barrel weighted by a cone of river stones | stones settle and breathe, steam threads pass, light moves | brewery warehouse | low front | ukiyo-e | ochre, prussian blue, cream | right
+- G0814-KimchiLayers: napa cabbage leaves brushed with red chilli paste | brush sweeps leaf after leaf, red spreads, head folds | kitchen table | top down | risograph | red, green, cream | corner
+- G0815-KrautCrock: fermenting sauerkraut crock with water seal | bubbles rise through shredded cabbage, lid burps | pantry | front cutaway | cutaway storybook | slate blue, cream, lime | left
+- G0816-BalsamicBarrels: descending row of vinegar barrels from large to small | dark vinegar transfers barrel to barrel, levels shift | attic loft | side | amber x-ray | oak, aubergine, gold | top right
+- G0817-RiddlingRack: sparkling wine bottles neck down in riddling rack | bottles rotate by eighth turns in waves, sediment slides | chalk cellar | front | backlit glass | bottle green, gold, charcoal | bottom
+- G0818-BladderPress: pneumatic grape press with swelling bladder | membrane inflates, grapes squeeze, juice drains, releases | winery | cross section | fluid cutaway diagram | violet, white, lime | left
+- G0819-MaltFloor: germinating barley spread on a malting floor | wooden rake draws furrow patterns, grains sprout | malt house | top down | zen line relief | honey, umber | center top
+- G0820-BrewKettles: copper brew kettles with hops falling in | steam rolls, gauge ticks, hop cones fall | brewhouse | front symmetrical | art deco | copper, emerald, black | top
+- G0821-OastCowls: oast houses with white cowls drying hops | cowls swing with wind, warm vapor leaves, clouds drift | kent countryside | low side | cut paper | brick red, white, sage | right sky
+- G0822-WoolCarding: carding drums with fine wire teeth drawing wool | drums counter rotate, fleece web forms a rope sliver | woollen mill | side | mechanical line art | cream, navy | top left
+- G0823-PlansifterStack: grain passing roller pairs and stacked swinging sieves | sieves gyrate, grain breaks to semolina then flour | flour mill | front cutaway | isometric | wheat gold, white, slate | left
+- G0824-RicePolisher: brown rice grains losing bran inside a screen cylinder | grains tumble along, bran dust falls, white rice emerges | rice mill | macro cutaway | macro realism | tan, pearl, charcoal | top
+- G0825-ColorSorterJets: curtain of falling rice scanned by light and air jets | grains fall, dark ones are blown aside | sorting machine | front | dark scanner ui | black, white, electric green | left
+- G0826-GrainDryerHeat: zigzag grain drying tower with heat map | grain cascades over baffles, hot air colors shift to cool | grain depot | section front | thermal gradient | violet, orange, yellow | right
+- G0827-SiloSweep: inside of a round silo with sweep auger circling | auger arm circles, grain surface spirals to center well | grain silo | overhead wide | concentric graphic | gold, teal, charcoal | edges
+- G0828-PelletDie: ring die extruding animal feed pellets | rollers press, strings emerge, knife chops, pellets fall | feed mill | front | lowpoly 3D | moss green, steel, orange | right
+- G0829-SoyExtractor: rotary carousel of soybean flakes washed by solvent | cells rotate, golden oil drains, meal drops | oilseed plant | top down | circular infographic | yellow, olive, white | corners
+- G0830-PeanutButterSwirl: peanut butter flowing from grinder into jar swirl | thick ribbon folds into coil, peanuts drop into hopper | nut shop | side close | glossy pop 3D | caramel, sky blue, cream | left
+- G0831-TahiniStones: granite stones grinding sesame to tahini | upper stone rotates, pale paste sheets over the edge | levant mill | 3/4 | stipple engraving | sepia, cream | top
+- G0832-CashewShell: cashew nuts cracked from curved shells | shells split, pale kernel slides out, apples hang | processing table | macro | lacquered 3D | red, ivory, dark green | right
+- G0833-PistachioPop: roasted pistachios dancing on a vibrating tray | nuts bounce, shells open and click | roastery | low side | pop art halftone | pistachio green, pink, cream | top
+- G0834-WalnutCrack: walnut between threaded wooden nutcracker jaws | screw turns, shell cracks along seam, halves part showing kernel | studio | front | engraved hatch | walnut brown, parchment | left
+- G0835-TomatoFlume: ripe tomatoes floating down a water flume | tomatoes bob and roll with current, leaves drift | cannery intake | high diagonal | water caustics painting | tomato red, aqua | top right
+- G0836-FryCutter: potatoes shot through a water knife grid into fries | potato passes blade grid, bundle of sticks fans out | potato plant | side | speedline comic | yellow, blue, white | bottom
+- G0837-ChipBubbles: potato slices sizzling in golden oil | chips curl and drift, bubbles stream | fryer vat | top down macro | macro glossy | golden, amber | center
+- G0838-BlackGarlic: garlic bulbs aging to black in warm cabinet | cloves darken bulb by bulb, warm coil pulses | aging cabinet | front | charcoal drawing | charcoal, ember orange | right
+- G0839-AppleBrushes: apples rolling over rotating brush rollers | apples spin and gain shine, mist falls | packhouse | front perspective | vector gradient | apple red, teal, white | top
+- G0840-AtmosphereStore: apple crates in sealed low oxygen cold room | door slides, fog rolls, gas molecules thin out | cold store | one point perspective | cool volumetric | ice blue, green | center
+- G0841-SaladBagSeal: clear salad bag inflated with gas and sealed | film tube fills, leaves tumble, jaws close, bag drops | packing machine | front | transparent vector | lime, white, coral | left
+- G0842-OrangeNetting: oranges dropping into stretchy net tube | net bulges, oranges stack, clip closes | fruit packer | front | knitted mesh vector | orange, navy | right
+- G0843-PulpTrays: paper pulp egg trays formed on rotating mould | mould dips in pulp, trays peel off, stack grows | recycling plant | 3/4 | matte paper 3D | grey, sage, peach | top
+- G0844-BananaCableway: banana bunches riding a plantation cableway | bunches glide on pulleys, leaves sway, mist | tropical packing shed | side | screenprint poster | banana yellow, deep green, pink | top
+- G0845-TapiocaDrum: tapioca pearls growing in a tilted granulating drum | drum rotates, pearls roll and grow, spill out | starch factory | 3/4 | candy 3D | white, mint, caramel | left
+- G0846-PalletWrap: pallet of crates wrapped in stretch film on turntable | turntable spins, film climbs in bands | dispatch bay | 3/4 | isometric | cobalt, crate orange, white | top left
+- G0847-FruitLeather: sheets of fruit puree peeled and rolled | translucent sheet rolls up, light glows through | drying table | side close | translucent backlight | mango, raspberry, plum | top
+- G0848-SackStitcher: grain sack mouth stitched on moving belt | needle bobs, thread loops along, sacks advance | bagging line | front | embroidery | jute, red thread, teal | top
+- G0849-MochiMallet: rice dough pounded in a wooden mortar | mallet falls, dough squashes and springs, steam puffs | winter courtyard | side | sumi ink | ink black, rice white, red accent | right
+- G0850-VacuumCooler: lettuce pallets in vacuum cooling tube | door closes, pressure rings pulse, water vapor leaves, temperature drops | field packing station | x-ray side | x-ray | deep blue, white, mint | left

@@ -1,0 +1,51 @@
+# agro-19: landskap ladang negara berlainan
+- G0901-TuscanCypress: cypress lined road winding over wheat hills to villa | road light travels, wheat ripples, clouds shade hills | tuscany italy | wide | gouache | ochre, olive, apricot | sky
+- G0902-PalouseWaves: silky wheat dunes crossed by cloud shadow | contours flow, shadow bands glide, tiny harvester crawls | palouse usa | high telephoto | smooth gradient relief | lime, gold, umber | top
+- G0903-TulipPolder: tulip ribbons between straight canals | color bands scroll to horizon, canal glints, barge moves | netherlands | low perspective | hard edge flat | magenta, red, yellow, canal blue | sky
+- G0904-DouroSteps: terraced vineyards falling to river bend | river glides, boat passes, terrace lines shimmer | douro portugal | high wide | contour line illustration | wine, moss, river teal | top left
+- G0905-LanzaroteAsh: vines in crescent walled pits on black ash | shadows rotate in pits, leaves flutter, volcano haze | lanzarote spain | high oblique | minimal dark | black ash, lime, rust | top
+- G0906-AndesPatchwork: patchwork potato fields under snowy peaks | cloud sea rolls, patches brighten, llama grazes | peru highlands | wide | woven textile | magenta, moss, ochre, white | sky
+- G0907-MorayRings: concentric circular inca terraces | light ring descends step by step, grass waves, shadow turns | moray peru | high oblique | 3D contour render | grass green, clay, gold | corners
+- G0908-KarstCanola: cone karst hills rising from yellow rapeseed | mist slides between cones, flower sea waves | luoping china | wide | misty ink color | acid yellow, blue grey | top
+- G0909-MekongCanals: delta plots with canals and sampans from above | sampans travel, water glints, plots change | mekong delta vietnam | straight top down | papercut | jade, brown water, coconut | center canal
+- G0910-KuttanadBelowSea: paddy below sea level beside lagoon houseboat | boat drifts higher than paddies, palms lean, pump flows | kerala india | cutaway wide | section illustration | coconut green, lagoon blue, laterite | sky
+- G0911-PunjabTubewell: mustard field with tubewell basin gushing | water arcs into tank, mustard sways, channels shine | punjab | low front | truck art folk | mustard, turquoise, pink | top
+- G0912-TeaTrain: blue train curving through tea estate over arches | train loops, steam mist, pickers baskets none, leaves ripple | sri lanka hills | high wide | travel poster | train blue, tea green, peach | sky
+- G0913-BieiPatchwork: striped flower and crop hills with lone tree | stripes slide like ribbons, tree sways, clouds puff | hokkaido japan | wide | color field minimal | lavender, red, white, green | top
+- G0914-GasshoPaddies: steep thatched farmhouses mirrored in paddies | reflection ripples, smoke climbs, frogs ring ripples | shirakawa japan | front | shin hanga print | dusk blue, straw, lamp gold | top
+- G0915-TenggerSlopes: steep onion and cabbage plots on volcano flanks | volcano puffs, mist pours over ridge, plots sway | east java | telephoto diagonal | hatched poster | emerald, violet, ash | top right
+- G0916-SekinchanMill: flat paddies with rice mill and egrets | egrets land, paddy waves, sky mirrors | sekinchan malaysia | wide low | clean vector | fresh green, sky, zinc | sky
+- G0917-NileRibbon: green farmland ribbon along river in desert | river sparkles flow, felucca wake, sand drifts | egypt | satellite oblique | satellite texture | sand, emerald, nile blue | sides
+- G0918-SiwaPalms: oasis date gardens between salt lakes | palms sway, salt pools shimmer, heat waver | siwa egypt | high wide | sun bleached risograph | turquoise, salt white, clay | top
+- G0919-TukulHighlands: round thatched huts amid teff terraces | teff shimmers silver, smoke seeps from roofs, eagles circle | ethiopian highlands | wide | earthy block print | umber, teff gold, sage | sky
+- G0920-KiliShamba: banana coffee shamba below kilimanjaro | cloud collar rotates, banana leaves sway | tanzania | front wide | bold african graphic | leaf green, snow, magenta dusk | sky
+- G0921-BaobabPaddies: baobab trunks above flooded rice fields | reflections ripple, zebu cart silhouette passes, sun sinks | madagascar | low wide | silhouette gradient | orange, plum | sky
+- G0922-AtlasKasbah: almond blossoms and kasbah in red gorge | petals fly, stream runs, shadows slide on walls | morocco atlas | wide | layered paper | terracotta, blush pink, turquoise | top
+- G0923-CapeVineyards: white gabled homestead and vines under table mountain | cloth of cloud pours over mountain, vines ripple | cape south africa | front symmetrical | elegant engraving color | white, vine green, slate | top
+- G0924-CroftLoch: white croft, oat strips and highland loch | rain veil passes, rainbow fades, loch ripples | scotland | wide | soft wash | heather, peat, silver | top
+- G0925-AranWalls: maze of stone walls over green atlantic fields | waves break on cliff, wall shadows turn, gulls | ireland | high oblique | cracked line mosaic | emerald, limestone, ocean | ocean
+- G0926-BocageOrchard: hedged apple orchards with cider farm | mist in hedges, blossoms drift, cows dot | normandy france | aerial oblique | pointillist | apple green, white, slate | top
+- G0927-AlpineHaymaking: steep hay meadow with chalets and drying racks | hay rolls downhill, flags of grass, cable, cowbell glint | swiss alps | diagonal | toy diorama | alpine green, timber, snow | sky
+- G0928-TransylvaniaHaystacks: cone haystacks on poles over misty hills | mist layers slide, shadows lengthen, crows | romania | wide | charcoal and pastel | sage, hay, fog | top
+- G0929-SteppeStorm: sunflower steppe under rotating storm | flowers bend, lightning inside cloud, rain shaft | ukraine steppe | low wide | dramatic painting | navy, sunflower, slate | storm sky
+- G0930-OliveAegean: olive terraces above blue sea with windmill | leaves flash silver, sailboat slides, waves | greek island | high wide | cubist flat | white, aegean blue, silver green | sky
+- G0931-JaenGrid: endless olive dot grid over hills | grid flows over hills in perspective, dust car | andalusia spain | high perspective | dot grid abstract | chalk, olive, rust | top
+- G0932-TurfFarm: turf roofed farmhouses under midnight sun | grass roofs wave, steam vents, ponies breathe | iceland | front | nordic flat | moss, black, pink sky | sky
+- G0933-FjordOrchard: apple orchard on fjord shore with waterfall | waterfall streams, petals fall on water, ferry passes | hardanger norway | wide | glass like gradient | fjord blue, blossom white, granite | top
+- G0934-SectionGrid: square mile farm grid sliding below | grid scrolls, roads with cars, colors change by field | iowa usa | straight top down | abstract color grid | corn green, soy, tan | none, full frame
+- G0935-VermontBarn: red barn and maple hills in autumn | leaves fall, pond reflections shiver, smoke | vermont usa | front | stitched quilt | barn red, maple orange, denim | sky
+- G0936-ElevatorPrairie: wooden grain elevator beside rails under big sky | cloud towers roll, wheat waves, train lamp far | saskatchewan canada | low wide | big sky poster | oxide red, wheat, cerulean | sky
+- G0937-AlmondTunnel: almond orchard rows in white pink bloom | camera glides through row, petals snow, bees | california usa | one point perspective | dreamy bokeh | blush, white, grass | center sky
+- G0938-TequilaVolcano: blue agave rows with volcano backdrop | rows glide, heat shimmer, cloud cap | jalisco mexico | low perspective | mexican poster | agave blue, rose, brick | sky
+- G0939-CocoraPalms: tall wax palms above coffee and dairy pasture | fog flows between trunks, crowns sway | colombia | low tall | vertical mist minimal | mist green, white | top
+- G0940-PatagoniaStation: sheep station with poplars and glacier range | poplars bend, sheep stream to gate, clouds race | patagonia argentina | wide | brush gouache | steppe gold, glacier blue | sky
+- G0941-ElquiStars: desert valley vineyards below milky way | stars wheel, observatory dome turns, vines glow | elqui chile | low wide night | starry neon minimal | indigo, teal, violet | sky
+- G0942-WheatbeltSalt: wheat around pink salt lakes with gum trees | pink water shimmers, header crawls, shadows | western australia | straight top down | organic abstract aerial | pink, wheat, teal | center lake
+- G0943-ShelterbeltKiwi: tall clipped hedges around kiwifruit blocks | hedge shadows sweep, tractor mower, green changes | bay of plenty new zealand | isometric | isometric | deep green, lime, coast blue | corner
+- G0944-HanaleiTaro: taro ponds below ridged green cliffs with waterfalls | waterfalls drop, rain cloud drips, pond leaves nod | kauai hawaii | wide | batik wax | taro green, lagoon, hibiscus | top
+- G0945-VinalesMogotes: red soil tobacco valley as food plots with mogotes and ox plough lines | furrows appear, palms sway, morning mist | cuba | wide | vintage travel screenprint | red soil, royal palm, mint | sky
+- G0946-ChilliRoofs: red chillies drying on white farmhouse roofs | chillies glow as sun passes, flags flutter, river | paro bhutan | high 3/4 | ornate tempera | chilli red, white, pine | top
+- G0947-LadakhBarley: green barley oasis in bare mountains with stupas | barley flows, clouds cross bare slopes, stream sparkles | ladakh india | wide | facet planes | dust rose, barley green, turquoise | sky
+- G0948-KakhetiVines: vineyard plain and hill monastery under caucasus wall | clouds unroll along range, vine rows turn, birds | georgia caucasus | wide | icon gold leaf | gold, maroon, blue | top
+- G0949-AzoresHedges: crater lake pastures framed by blue hydrangea hedges | cloud shadow rides, lake colors swap, hedges nod | azores portugal | high oblique | lush digital paint | hydrangea blue, pasture, lake teal | top
+- G0950-PapuaMounds: circular sweet potato mounds in highland gardens | mounds breathe with vines, smoke from round house | papua highlands | high oblique | pattern relief | dark loam, vine green, straw | corner
