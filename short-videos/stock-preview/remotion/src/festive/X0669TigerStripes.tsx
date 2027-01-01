@@ -1,0 +1,19 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, W} from '../lib';
+import {Cv, hold, ring, TAU} from './k13';
+const g = (x: number, y: number, cx: number, cy: number, a: number, b: number) => Math.exp(-(((x - cx) / a) ** 2) - ((y - cy) / b) ** 2);
+/** gelap muka harimau 0..1 pada koordinat separuh (ax = |x|) */
+const face = (X: number, y: number) => { const x = Math.abs(X), e = (v: number, lo: number, hi: number) => Math.min(1, Math.max(0, (v - lo) / (hi - lo))); let d = 0; const R = Math.hypot(x / 1.1, y * 0.98); const arc = (cx: number, cy: number, r: number, w: number, a0: number, a1: number) => { const a = Math.atan2(y - cy, x - cx), q = Math.abs(Math.hypot(x - cx, y - cy) - r); return a > a0 && a < a1 ? 1 - e(q, w * 0.6, w) : 0; };
+  d = Math.max(d, 1 - e(Math.hypot((x - 150) / 1.35, y + 60) , 26, 34)); d = Math.max(d, 1.2 * (arc(150, -30, 78, 12, -2.9, -0.2))); d = Math.max(d, 1 - e(Math.hypot(x / 1.5, (y - 92) * (y > 92 ? 1 : 1.3)), 34, 42)); d = Math.max(d, x < 8 && y > 120 && y < 190 ? 1 : 0); d = Math.max(d, arc(58, 168, 58, 9, 0.2, 3.0));
+  for (const [x0, y0, x1, y1, w] of [[40, -210, 130, -250, 13], [30, -160, 150, -196, 13], [0, -290, 0, -130, 14], [300, -60, 400, -100, 17], [290, 20, 400, 10, 17], [270, 100, 372, 130, 16], [230, 180, 312, 236, 14], [60, 250, 130, 300, 11]]) { const dx = x1 - x0, dy = y1 - y0, q = Math.min(1, Math.max(0, ((x - x0) * dx + (y - y0) * dy) / (dx * dx + dy * dy))), D = Math.hypot(x - x0 - dx * q, y - y0 - dy * q), ww = w * (0.35 + 0.65 * (x1 > 200 ? q : 1 - q * 0.6)); d = Math.max(d, 1 - e(D, ww * 0.75, ww * 1.15)); }
+  const er = Math.hypot(x - 268, y + 268), inE = Math.hypot(x / 1.06, y) > 330; if (inE) d = Math.max(d, (1 - e(Math.abs(er - 92), 10, 15)) * (er < 130 ? 1 : 0), 1 - e(er, 44, 52)); d = Math.max(d, R > 352 && R < 372 && !(er < 84) && y > -300 ? 0.9 : 0); return Math.min(1, d); };
+export const X0669TigerStripes: React.FC = () => (
+  <AbsoluteFill style={{background: '#f58a1c'}}><Cv draw={(c, t) => {
+    const gr = c.createRadialGradient(960, 520, 60, 960, 540, 1150); gr.addColorStop(0, '#ffb23a'); gr.addColorStop(0.5, '#f78a1e'); gr.addColorStop(1, '#d8541a'); c.fillStyle = gr; c.fillRect(0, 0, W, H); const k = hold(t, 0.12, 0.44, 0.66, 0.96), n = 54, st = H / (n - 6);
+    // bahagian putih muka
+    for (const s of [-1, 1]) { const w = c.createRadialGradient(960 + s * 75, 715, 10, 960 + s * 75, 715, 130); w.addColorStop(0, `rgba(255,246,226,${0.95 * k})`); w.addColorStop(0.7, `rgba(255,246,226,${0.8 * k})`); w.addColorStop(1, 'rgba(255,246,226,0)'); c.fillStyle = w; c.fillRect(960 + s * 75 - 130, 585, 260, 260); const e = c.createRadialGradient(960 + s * 150, 470, 10, 960 + s * 150, 470, 96); e.addColorStop(0, `rgba(190,240,120,${k})`); e.addColorStop(0.5, `rgba(255,246,226,${0.85 * k})`); e.addColorStop(1, 'rgba(255,246,226,0)'); c.fillStyle = e; c.fillRect(960 + s * 150 - 96, 374, 192, 192); }
+    c.fillStyle = '#170d0c'; for (let j = -4; j < n; j++) { const y0 = (j + 3) * st - st * 0.5, up: [number, number][] = [], dn: [number, number][] = []; for (let x = -10; x <= W + 10; x += 8) { const fx = x - 960, fy = y0 - 560, near = g(x, y0, 960, 540, 560, 520); const wv = 26 * Math.sin(x / 170 + j * 0.5 + TAU * t) + 15 * Math.sin(x / 71 - j * 0.9 - TAU * t) + 10 * Math.sin(x / 300 + j * 0.2 + TAU * 2 * t); const y = y0 + wv * (1 - 0.94 * k * Math.min(1, near * 1.7)); const D = face(fx, fy); const nat = 0.34 + 0.5 * Math.sin(x / 210 + j * 1.7 - TAU * t) * Math.sin(x / 97 + j * 0.6 + TAU * t); const q = Math.min(1, near * 1.8) * k; const w = Math.max(0.02, nat * (1 - q) + (0.1 + 0.98 * D) * q) * st * 0.54; up.push([x, y - w]); dn.push([x, y + w]); } c.beginPath(); up.forEach((p, i) => (i ? c.lineTo(...p) : c.moveTo(...p))); dn.reverse().forEach((p) => c.lineTo(...p)); c.fill(); }
+    void ring;
+  }} /></AbsoluteFill>
+);
