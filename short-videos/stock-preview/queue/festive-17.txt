@@ -18,3 +18,13 @@ X0817-LakeTeahouseNight
 X0818-DrumTowerFlags
 X0819-IncenseCoils
 X0820-BronzeTripodCourt
+X0821-RidgeBeasts
+X0822-ShophouseShutters
+X0823-ClanJetty
+X0824-WindRainBridge
+X0825-CaveHouseArches
+X0826-HorseheadWalls
+X0827-HexPavilionWillow
+X0828-PaintedCorridor
+X0829-PagodaStairwell
+X0830-CaissonCeiling
