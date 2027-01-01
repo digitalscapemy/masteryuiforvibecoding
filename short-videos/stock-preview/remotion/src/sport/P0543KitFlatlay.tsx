@@ -1,0 +1,23 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W} from '../lib';
+import {mod, hold, rnd, arr, Shuttle, Racket, Grain, Svg, RG} from './bm';
+
+export const P0543KitFlatlay: React.FC = () => {
+  const t = useT(), e = (i: number) => { const d = i * 0.022; return hold(mod(t + 0.5), 0.05 + d, 0.24 + d, 0.66 + d, 0.86 + d); };
+  const It: React.FC<{i: number; x: number; y: number; r?: number; children: React.ReactNode; sh: string}> = ({i, x, y, r = 0, children, sh}) => { const k = 1 - e(i), q = rnd(i + 4), dx = (q() - 0.5) * 500 * k, dy = (q() - 0.5) * 360 * k, rr = r + (q() - 0.5) * 300 * k; return <g><g transform={`translate(${x + dx + 12 + 14 * k} ${y + dy + 16 + 18 * k}) rotate(${rr})`}><path d={sh} fill="#7a4a06" opacity={0.3} stroke="#7a4a06" strokeWidth={4} /></g><g transform={`translate(${x + dx} ${y + dy}) rotate(${rr})`}>{children}</g></g>; };
+  const rk = 'M0 -124C70 -124 98 -60 92 0C86 60 50 110 6 124V370H13V550H-13V370H-6V124C-50 110 -86 60 -92 0C-98 -60 -70 -124 0 -124Z', rr = (w: number, h: number, r: number) => `M${-w / 2 + r} ${-h / 2}H${w / 2 - r}Q${w / 2} ${-h / 2} ${w / 2} ${-h / 2 + r}V${h / 2 - r}Q${w / 2} ${h / 2} ${w / 2 - r} ${h / 2}H${-w / 2 + r}Q${-w / 2} ${h / 2} ${-w / 2} ${h / 2 - r}V${-h / 2 + r}Q${-w / 2} ${-h / 2} ${-w / 2 + r} ${-h / 2}Z`;
+  const shoe = 'M-60 -130C-50 -170 40 -174 54 -126C64 -60 40 -10 48 50C56 120 40 160 0 162C-44 160 -60 120 -54 50C-48 -10 -74 -60 -60 -130Z';
+  return (
+    <AbsoluteFill><Svg bg="#eab02c">
+      <defs><RG id="g" cx={0.35} cy={0.3} r={0.95} s={[[0, '#f7c54a'], [1, '#d9981a']]} /></defs><rect width={W} height={H} fill="url(#g)" />
+      <It i={0} x={190} y={360} sh={rk}><Racket x={0} y={0} s={1} n={18} pal={{fr: '#e2453a', gr: '#fff', gr2: '#d5dbe2'}} /></It><It i={1} x={400} y={720} r={180} sh={rk}><Racket x={0} y={0} s={1} n={18} pal={{fr: '#2f4a7a', fr2: '#ffd25c', gr: '#23324f', gr2: '#46587c'}} /></It>
+      <It i={2} x={640} y={330} sh={shoe}><path d={shoe} fill="#ffffff" stroke="#c9d1da" strokeWidth={5} /><path d="M-30 -110C-20 -130 20 -130 28 -106L20 20H-22Z" fill="#2f4a7a" /><path d={arr(5, (i) => `M-28 ${-70 + i * 22}L26 ${-58 + i * 22}M26 ${-70 + i * 22}L-28 ${-58 + i * 22}`).join('')} stroke="#fff" strokeWidth={6} /><path d="M-46 90Q0 64 42 90" stroke="#e2453a" strokeWidth={13} fill="none" /></It><It i={3} x={800} y={330} sh={shoe}><g transform="scale(-1 1)"><path d={shoe} fill="#ffffff" stroke="#c9d1da" strokeWidth={5} /><path d="M-30 -110C-20 -130 20 -130 28 -106L20 20H-22Z" fill="#2f4a7a" /><path d={arr(5, (i) => `M-28 ${-70 + i * 22}L26 ${-58 + i * 22}M26 ${-70 + i * 22}L-28 ${-58 + i * 22}`).join('')} stroke="#fff" strokeWidth={6} /><path d="M-46 90Q0 64 42 90" stroke="#e2453a" strokeWidth={13} fill="none" /></g></It>
+      <It i={4} x={720} y={760} sh={rr(330, 270, 16)}><path d={rr(330, 270, 16)} fill="#fff" /><path d="M-165 -60H165M-165 60H165" stroke="#3f9f8a" strokeWidth={22} /><path d="M-165 0H165" stroke="#d5dbe2" strokeWidth={5} /><path d={arr(28, (i) => `M${-160 + i * 12} 135v10M${-160 + i * 12} -135v-10`).join('')} stroke="#fff" strokeWidth={5} /></It>
+      <It i={5} x={1020} y={330} sh={rr(96, 400, 20)}><path d={rr(96, 400, 20)} fill="#3f9f8a" /><path d="M-48 -160H48V-180Q48 -200 28 -200H-28Q-48 -200 -48 -180Z" fill="#fff" /><path d="M-48 -40H48V80H-48Z" fill="#fff" /><circle cy={20} r={34} fill="#eab02c" /><rect x={-36} y={-150} width={11} height={320} rx={5} fill="#fff" opacity={0.35} /></It>
+      <It i={6} x={1020} y={720} r={90} sh="M0 -30H26A30 30 0 0 1 26 30H0L-130 78Q-146 0 -130 -78Z"><Shuttle x={0} y={0} s={2.1} tilt={0.14} spin={0.2} /></It><It i={7} x={1180} y={720} r={90} sh="M0 -30H26A30 30 0 0 1 26 30H0L-130 78Q-146 0 -130 -78Z"><Shuttle x={0} y={0} s={2.1} tilt={0.14} spin={0.5} /></It>
+      <It i={8} x={1200} y={250} sh="M0 -78a78 78 0 1 0 1 0Z"><circle r={78} fill="#e2453a" /><circle r={34} fill="#d9981a" /><circle r={56} fill="none" stroke="#fff" strokeWidth={4} strokeDasharray="16 7" /><path d="M76 10C110 20 130 50 128 84" stroke="#e2453a" strokeWidth={17} fill="none" /></It><It i={9} x={1200} y={450} sh={rr(190, 84, 36)}><path d={rr(190, 84, 36)} fill="#2f4a7a" /><path d={rr(190, 84, 36)} fill="none" stroke="#fff" strokeWidth={6} strokeDasharray="12 8" transform="scale(.88 .74)" /></It>
+      <It i={10} x={1110} y={940} sh={rr(330, 62, 30)}><path d={rr(330, 62, 30)} fill="#fff" /><path d={arr(26, (i) => `M${-150 + i * 12} -28V28`).join('')} stroke="#d5dbe2" strokeWidth={3} /><path d="M-60 -31H60V31H-60Z" fill="#e2453a" /></It>
+    </Svg><Grain a={0.06} /></AbsoluteFill>
+  );
+};

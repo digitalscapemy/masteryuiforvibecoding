@@ -1,0 +1,15 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W, wave} from '../lib';
+import {mod, lerp, clamp, ss, rgba, rnd, arr, shuttleCv, Cv} from './bm';
+
+const DR = arr(120, (i) => { const q = rnd(i + 3); return {a: q() * TAU, r: q() ** 0.6, s: 5 + q() ** 3 * 40, c: i % 3, d: q() * 0.06}; });
+export const P0486PaintSplashSmash: React.FC = () => {
+  const draw = (c: CanvasRenderingContext2D, t: number) => {
+    c.fillStyle = '#fdfdfd'; c.fillRect(0, 0, W, H); const X = 1230, Y = 560, C = ['#ff1f7d', '#00b4e6', '#ffd400'], n = 1, u = mod(t * n + 0.3), g = (k: number) => 1 - (1 - clamp(k / 0.26)) ** 3, back = ss(0.66, 0.95, u), E = g(u) * (1 - back);
+    for (let L = 0; L < 3; L++) { const q = rnd(L * 9 + 4), N = 13, tips = arr(N, (i) => ({a: ((i + q() * 0.5) / N) * TAU, l: 0.55 + q() * 0.75, w: 0.3 + q() * 0.4})); c.fillStyle = C[L]; c.beginPath(); const R0 = (150 - L * 26) * E, cx = X + (L - 1) * 40 * E, cy = Y + (L % 2 ? 26 : -26) * E; tips.forEach((p, i) => { const nx = tips[(i + 1) % N], R = R0 + p.l * (430 - L * 90) * E * (1 + 0.04 * wave(t, 2, p.l)), an = nx.a + (i === N - 1 ? TAU : 0), md = (p.a + an) / 2, b = 0.05 + 0.06 * p.w; const P = (a: number, r: number) => [cx + Math.cos(a) * r * 1.12, cy + Math.sin(a) * r * 0.94]; const a1 = P(p.a - b * 2, R0 * 1.05), a2 = P(p.a - b * 0.8, R), a3 = P(p.a + b * 0.8, R), a4 = P(p.a + b * 2, R0 * 1.05), m = P(md, R0 * 0.94); if (!i) c.moveTo(a1[0], a1[1]); else c.lineTo(a1[0], a1[1]); c.quadraticCurveTo(...(P(p.a - b * 0.4, R * 0.62) as [number, number]), a2[0], a2[1]); const tp = P(p.a, R + 30 * p.w * E); c.quadraticCurveTo(tp[0], tp[1], a3[0], a3[1]); c.quadraticCurveTo(...(P(p.a + b * 0.4, R * 0.62) as [number, number]), a4[0], a4[1]); c.quadraticCurveTo(m[0], m[1], ...(P(an - 0.06, R0 * 1.02) as [number, number])); }); c.closePath(); c.fill(); for (const p of tips) { const R = R0 + p.l * (430 - L * 90) * E * (1 + 0.04 * wave(t, 2, p.l)); c.beginPath(); c.ellipse(cx + Math.cos(p.a) * R * 1.12, cy + Math.sin(p.a) * R * 0.94, (22 + p.w * 50) * E, (18 + p.w * 36) * E, p.a, 0, TAU); c.fill(); } }
+    for (const d of DR) { const k = g(clamp(u - d.d)) * (1 - back), r = d.r * 980 * k, x = X + Math.cos(d.a) * r * 1.1, y = Y + Math.sin(d.a) * r * 0.9 + 60 * clamp(u) ** 2 * (1 - back), s = d.s * Math.min(1, k * 1.6) * (k > 0.02 ? 1 : 0); c.fillStyle = C[d.c]; c.save(); c.translate(x, y); c.rotate(d.a); c.beginPath(); c.ellipse(0, 0, s * (1 + 0.6 * (1 - k)), s * 0.8, 0, 0, TAU); c.fill(); c.fillStyle = 'rgba(255,255,255,.55)'; c.beginPath(); c.ellipse(-s * 0.25, -s * 0.25, s * 0.2, s * 0.13, 0, 0, TAU); c.fill(); c.restore(); }
+    const ap = back > 0 ? 0 : 0; void ap; const inA = ss(0.9, 1, u), sx = u > 0.9 ? lerp(-200, X - 90, inA) : X - 90 + 22 * Math.exp(-u * 9) * Math.sin(u * 60), sy = u > 0.9 ? lerp(60, Y - 66, inA) : Y - 66, sg = 3.2; shuttleCv(c, sx, sy, sg, 32, 0.25, TAU * t * 2, {band: '#111', v: '#ffffff', v2: '#d5dbe6', ln: '#8a93a5', cork: '#ffffff', cork2: '#c9ced9'}, u > 0.66 && u < 0.9 ? 1 - ss(0.66, 0.78, u) : 1); 
+  };
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};

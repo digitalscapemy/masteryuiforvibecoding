@@ -1,0 +1,15 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W, wave} from '../lib';
+import {mod, mix, rgba, rnd, arr, pts, shuttleGeo, Cv, glow, vig, vgrad, fillP, strokeP} from './bm';
+
+export const P0519GlowNylonShuttle: React.FC = () => {
+  const draw = (c: CanvasRenderingContext2D, t: number) => {
+    c.fillStyle = vgrad(c, [[0, '#070416'], [0.7, '#160a34'], [1, '#05030f']]); c.fillRect(0, 0, W, H); const col = mix('#ff2fa8', '#25e6ff', 0.5 + 0.5 * wave(t, 1)), c2 = mix('#25e6ff', '#ff2fa8', 0.5 + 0.5 * wave(t, 1)); for (let i = 0; i < 46; i++) { const q = rnd(i + 2), x = q() * W, y = 520 + q() * 330; c.fillStyle = rgba(i % 2 ? '#ff2fa8' : '#25e6ff', 0.1 + 0.09 * wave(t, 1 + (i % 3), q())); c.beginPath(); c.arc(x, y, 10 + q() * 44, 0, TAU); c.fill(); } for (let i = 0; i < 9; i++) { const q = rnd(i + 70), x = i * 240 + q() * 90, h = 260 + q() * 240; for (let j = 0; j < 4; j++) fillP(c, pts([[x - 110 + j * 16, 900 - h * j * 0.24], [x + 20, 900 - h * (j * 0.24 + 0.42)], [x + 150 - j * 16, 900 - h * j * 0.24]]), '#0a0620'); } c.fillStyle = '#070416'; c.fillRect(0, 880, W, 200); glow(c, 1180, 960, 620, col, 0.5, 0.18);
+    const X = 1210, Y = 520 + 16 * wave(t, 1), S = 6, sp = t * TAU / 2, T = 0.34, cs = Math.cos(T), sn = Math.sin(T), R = (a: number) => 12 + (-a / 66) ** 0.9 * 22, P = (a: number, th: number): [number, number, number] => [a * cs + R(a) * Math.sin(th) * sn, R(a) * Math.cos(th), R(a) * Math.sin(th) * cs - a * sn]; c.save(); c.translate(X, Y); c.rotate(0.62); c.scale(S, S); c.globalCompositeOperation = 'lighter'; glow(c, -20, 0, 78, col, 0.7); glow(c, 8, 0, 36, '#ffffff', 0.25); const n = 24, rows = [-4, -10, -17, -25, -34, -43, -52, -60, -66];
+    for (const back of [true, false]) { const k = back ? 0.35 : 1; for (let i = 0; i < n; i++) { const th = sp + (i / n) * TAU; if (Math.sin(th) < 0 !== back) continue; for (const [w, a] of [[3.6, 0.13], [0.85, 0.95]]) strokeP(c, pts(rows.map((a2) => P(a2, th)), false), rgba(mix(i % 2 ? col : c2, '#ffffff', a > 0.5 ? 0.12 : 0), a * k), w * (i % 3 ? 0.7 : 1.3)); } for (const a2 of rows.slice(1)) { const A = arr(61, (i) => ({p: P(a2, (i / 60) * TAU), s: Math.sin((i / 60) * TAU)})); for (let i = 0; i < 60; i++) if (A[i].s < 0 === back) { const m = mod((-a2 / 66) - t * 3), e = Math.exp(-m * 4); strokeP(c, pts([A[i].p, A[i + 1].p], false), rgba(mix(col, '#ffffff', 0.05 + 0.6 * e), (0.35 + 0.65 * e) * k), 0.9 + e * 0.9); } } }
+    c.globalCompositeOperation = 'source-over'; const g = shuttleGeo(T, 0), kg = c.createRadialGradient(8, -3, 1, 10, 0, 20); kg.addColorStop(0, '#ffffff'); kg.addColorStop(0.5, mix(col, '#ffffff', 0.55)); kg.addColorStop(1, col); c.fillStyle = kg; c.fill(new Path2D(g.cork)); c.fillStyle = 'rgba(255,255,255,.85)'; c.fill(new Path2D(g.band)); c.restore();
+    for (let i = 0; i < 40; i++) { const q = rnd(i + 30), u = mod(q() - t * (1 + (i % 2))); c.fillStyle = rgba(i % 2 ? col : c2, 0.8 * Math.sin(Math.PI * u)); c.beginPath(); c.arc(700 + q() * 1100, u * 950, 1 + q() * 3, 0, TAU); c.fill(); } vig(c, 0.5);
+  };
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};

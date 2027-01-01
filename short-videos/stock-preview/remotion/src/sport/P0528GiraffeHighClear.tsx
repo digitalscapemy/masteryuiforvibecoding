@@ -1,0 +1,22 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {mod, lerp, clamp, ss, arr, F, pts, Shuttle, Racket, Svg, netFront} from './bm';
+
+export const P0528GiraffeHighClear: React.FC = () => {
+  const t = useT(), n = 2, u = mod(t * n + 0.28), sw = u < 0.1 ? lerp(-1, 1, ss(0, 0.1, u)) : lerp(1, -1, ss(0.3, 0.85, u)), a = 10 * sw, hx = 820, hy = 250, k = clamp((u - 0.06) / 0.94), far = k < 0.5, P = (v: number) => (v < 0.5 ? [lerp(930, 2050, v * 2), 210 - 420 * (v * 2)] : [lerp(2050, 930, (v - 0.5) * 2), lerp(-210, 210, (v - 0.5) * 2)]), p = P(k), q = P(Math.min(1, k + 0.01));
+  const sp = (x: number, y: number, s: number, i: number) => <path key={i} d={pts(arr(6, (j) => { const b = (j / 6) * TAU + i, r = s * (0.8 + 0.3 * Math.sin(i * 7 + j * 3)); return [x + Math.cos(b) * r, y + Math.sin(b) * r]; }))} fill="#a5622c" />;
+  return (
+    <AbsoluteFill><Svg bg="#ffcf5c">
+      <rect width={W} height={H} fill="#ffd66b" /><circle cx={1380} cy={640} r={300} fill="#ff9a3c" /><circle cx={1380} cy={640} r={300 + 40} fill="none" stroke="#ff9a3c" strokeWidth={9} strokeDasharray="4 30" strokeLinecap="round" transform={`rotate(${t * 360 / 18} 1380 640)`} /><path d="M0 790L380 700L760 780L1200 710L1920 800V1080H0Z" fill="#d98a2c" /><path d="M0 850H1920V1080H0Z" fill="#b5651e" />
+      <g>{[[1680, 820, 1], [180, 830, 0.8]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><path d="M-12 0L-6 -190L-90 -270M-6 -190L70 -280" stroke="#6b3a14" strokeWidth={18} fill="none" /><path d="M-230 -270C-180 -340 140 -350 200 -280C140 -250 -160 -240 -230 -270Z" fill="#4f8f3c" transform={`rotate(${1.5 * wave(t, 1, i / 2)})`} /><path d="M-120 -330C-80 -380 80 -384 120 -336Z" fill="#63a84c" /></g>)}</g>
+      <path d="M1180 850V640H1200V850Z" fill="#6b3a14" /><path d={netFront(1120, 1260, 640, 110, t, 3, 10, 7, 2).mesh} stroke="#6b3a14" strokeWidth={4} fill="none" /><rect x={1114} y={628} width={152} height={24} rx={6} fill="#fff6dc" />
+      {[300, 380, 560, 640].map((x, i) => <g key={i}><path d={`M${x} 620V880`} stroke={i % 2 ? '#f2b23c' : '#d9952a'} strokeWidth={42} /><rect x={x - 23} y={864} width={46} height={30} fill="#5a2f10" /></g>)}<path d={`M282 560Q220 ${620 + 10 * wave(t, 2)} ${220 + 26 * wave(t, 2)} 690`} stroke="#d9952a" strokeWidth={13} fill="none" /><ellipse cx={220 + 26 * wave(t, 2)} cy={706} rx={15} ry={25} fill="#5a2f10" />
+      <path d="M270 520C280 450 400 430 560 440C660 440 700 480 700 560C690 660 600 690 460 690C330 690 260 640 270 520Z" fill="#f2b23c" />{[[350, 540, 38], [440, 500, 34], [450, 600, 42], [550, 560, 38], [360, 630, 28], [620, 620, 32], [560, 480, 22]].map(([x, y, s], i) => sp(x, y, s, i))}
+      <g transform={`rotate(${F(a)} 620 540)`}><path d="M560 560L640 200H730L700 560Z" fill="#f2b23c" />{[[640, 470, 27], [690, 400, 24], [660, 330, 25], [700, 270, 20], [620, 530, 22]].map(([x, y, s], i) => sp(x, y, s, i + 9))}<path d="M566 540L636 200L620 196L540 520Z" fill="#a5622c" /><path d="M640 210C640 150 690 126 740 130L850 170C880 184 876 226 846 232L720 240C670 244 640 240 640 210Z" fill="#f2b23c" /><path d="M790 152L850 170C880 184 876 226 846 232L780 236Z" fill="#fbe0a5" /><circle cx={850} cy={190} r={6} fill="#5a2f10" /><path d="M668 140L656 84M704 132L704 76" stroke="#d9952a" strokeWidth={13} strokeLinecap="round" /><circle cx={655} cy={78} r={13} fill="#5a2f10" /><circle cx={704} cy={70} r={13} fill="#5a2f10" /><path d="M640 168L584 150L612 196Z" fill="#d9952a" /><circle cx={736} cy={176} r={13} fill="#2b140a" /><circle cx={740} cy={172} r={4.5} fill="#fff" />
+        <g transform="translate(852 216) rotate(20)"><g transform="translate(-8 -176)"><Racket x={0} y={0} s={0.36} n={10} sw={4} fw={19} pal={{fr: '#d9402f', fr2: '#fff6dc', sh: '#5a2f10', gr: '#5a2f10', gr2: '#3a1c08', st: '#fff6dc'}} /></g></g></g>{void hx}{void hy}{void far}
+      <Shuttle x={p[0]} y={p[1]} s={1.9} rot={(Math.atan2(q[1] - p[1], q[0] - p[0]) * 360) / TAU} tilt={0.3} spin={TAU * t * 2} pal={{v: '#fffaf0', v2: '#f2d6a0', ln: '#b57a3c', band: '#d9402f'}} />{k < 0.3 && arr(3, (i) => <path key={i} d={`M${p[0] - 150 - i * 20} ${p[1] + 20 + i * 34}l-90 34`} stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={1 - k * 3.3} />)}
+      <path d={arr(11, (i) => `M${i * 190 + 40} 940l14 -46l14 46M${i * 190 + 66} 940l16 -30l10 30`).join('')} stroke="#e8a83c" strokeWidth={9} fill="none" strokeLinecap="round" />
+    </Svg></AbsoluteFill>
+  );
+};

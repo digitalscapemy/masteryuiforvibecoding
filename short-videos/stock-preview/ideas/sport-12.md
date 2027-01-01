@@ -1,0 +1,51 @@
+# sport-12: badminton poster event, seni, corak (P0551–P0600)
+- P0551-BatikShuttleBloom: motif canting bola dan sulur pada kain batik | garis lilin mengalir, kain beralun lembut | kain hiasan kejohanan | atas | batik | nila, coklat soga | bingkai tengah
+- P0552-WoodblockStormSmash: bola menembusi ombak awan cetakan blok kayu | awan berputar, hujan garis | poster final | sisi | cetakan blok kayu | prussian, krim, merah | atas
+- P0553-InkWashBamboo: bola melayang antara rumpun buluh dakwat | daun bergetar, kabus bergerak, titik dakwat | tinta di kertas beras | sisi | dakwat cair | hitam, merah | kiri
+- P0554-PaperLayerStadium: stadium kertas berlapis lubang bulat | lapisan berputar berlawanan, cahaya dalam | poster | depan | papercut | koral, navy | tengah
+- P0555-PixelCourtRally: gelanggang piksel dengan raket kotak bermain | gerakan berlangkah, bar mata berkelip | skrin retro | sisi | pixel art | hijau, hitam, kuning | atas
+- P0556-HalftoneShuttlePoster: bola besar daripada titik halftone | titik membesar mengecil bergelombang | poster kempen | dekat | halftone | merah, krim | kiri
+- P0557-BauhausCourtShapes: garisan gelanggang dan bentuk asas berputar | separuh bulatan berputar, blok bergeser | poster moden | atas | Bauhaus | merah, biru, kuning | penuh
+- P0558-DecoShuttleFan: kipas art deco daripada skirt bulu | sinar emas berdenyut keluar | poster gala | depan | art deco | hitam, emas | bawah
+- P0559-RisoRacketOverlap: raket bertindih dua dakwat riso | raket berputar perlahan, daftar tersasar | poster zine | depan | risograph | pink pendar, biru | tepi
+- P0560-MemphisSquiggles: corak memphis bola, zigzag dan titik | bentuk berputar dan bergeser | latar pesta sukan | penuh | memphis | pastel terang, hitam | penuh
+- P0561-LinocutRacketCrest: lambang raket silang ukiran lino | garis cungkil berdenyut, daun berputar | cetakan tangan | depan | linocut | hijau tua, krim | sisi
+- P0562-LeadedGlassShuttle: tingkap kaca warna berbentuk bola | cahaya matahari bergerak melalui kaca | dewan kelab | depan | kaca warna | permata | sisi
+- P0563-MosaicCourtPlaza: lantai mozek kepingan kecil gelanggang | gelombang kilau melintas kepingan | plaza | atas | mozek | turquoise, emas | penuh
+- P0564-HoopStitchedShuttle: gelung sulaman bola dijahit | jahitan bertambah, jarum masuk keluar | meja kraf | atas | sulaman | linen, merah | kanan
+- P0565-SongketCourtWeave: tenunan songket motif bola emas | benang emas berkilau menyapu, corak meluncur | kain majlis penyampaian | penuh | tenunan | maroon, emas | penuh
+- P0566-WristbandRoll: gulungan gelang tangan acara tanpa tulisan | gelang tercabut satu demi satu, gulungan berputar | kaunter masuk | depan | vektor rata | limau, navy | atas
+- P0567-MatchboxLabelDrawer: kotak mancis antik bergambar raket dengan laci bola mini | laci meluncur buka tutup | meja pengumpul | atas | label vintaj | krim, hijau, merah | sisi
+- P0568-BlankClothBanner: sepanduk kain kosong di antara dua tiang raket | kain beralun ditiup angin | padang acara | depan | 3D kain | putih, langit | tengah sepanduk
+- P0569-PastedPosterWall: dinding bata penuh poster sukan abstrak | sudut kertas terkelepet angin, bayang awan | jalan bandar | depan | kolaj jalanan | bata, pelbagai | poster kosong tengah
+- P0570-TornPaperCollage: raket dan bola daripada kertas koyak | kepingan bergeser stop-motion | meja kolaj | atas | kolaj | mustard, teal | kanan
+- P0571-CrayonCourtDoodle: lukisan krayon kanak-kanak tentang gelanggang dan matahari | garis bergetar tiga bingkai | kertas lukisan pertandingan | depan | krayon | pelbagai warna | langit
+- P0572-SandMandalaCourt: mandala pasir berwarna bertema bola | butir pasir jatuh membina lingkaran, berputar | lantai majlis pembukaan | atas | mandala pasir | saffron, nila | penuh
+- P0573-TapeArtWall: seni pita pelekat warna membentuk raket di dinding | jalur pita terbentang satu demi satu | ruang acara | depan | tape art | putih, warna terang | kanan
+- P0574-OrigamiShuttleFold: bola daripada lipatan kertas | lipatan kembang kuncup, berputar | latar kertas | tiga suku | origami | putih, koral | kiri
+- P0575-QuilledFeatherCoil: bola daripada gulungan jalur kertas | gulungan membuka menutup | bingkai hiasan | depan | quilling | pastel pelangi | kanan
+- P0576-KnittedScarfPattern: selendang peminat bermotif bola berkait | baris kait bergerak, jumbai bergoyang | tribun sejuk | penuh | kait | merah, putih | penuh
+- P0577-GlazedTilePattern: jubin berlicau motif raket silang | jubin berputar berpasangan, kilau | dinding rumah kelab lama | penuh | jubin seramik | hijau pudina, pink | penuh
+- P0578-WauKiteRally: wau berhias motif bola di langit | wau mengibas, ekor beralun | pesta pantai timur | bawah | batik moden | langit, merah | kiri
+- P0579-ShadowPuppetRackets: raket dan bola sebagai wayang kulit berlubang | bayang bergerak atas batang, pelita berkelip | layar kain | depan | siluet | ambar, hitam | atas
+- P0580-NailStringArt: bola daripada benang merentang antara paku | benang dipasang satu demi satu, warna mengalir | papan kayu | depan | string art | kayu gelap, putih | kanan
+- P0581-ContourReliefCourt: peta kontur berbentuk bola | garis kontur mengalir ke luar | poster minimal | atas | kontur topografi | krim, zaitun | sisi
+- P0582-OpArtFeatherPulse: garis op-art membonjol jadi bola | garis mengalir, bonjolan berdenyut | poster | depan | op-art | hitam, putih | penuh
+- P0583-FlowerPowerRackets: raket silang dikelilingi bunga psikedelik | bunga mekar berputar, gelung warna mengalir | poster retro | depan | retro 70-an | coklat, oren, krim | atas
+- P0584-SwissGridPoster: blok grid asimetri dengan bola berputar | blok bergeser mengikut grid | poster antarabangsa | depan | Swiss minimal | merah, putih | kiri
+- P0585-IsoCourtTiles: corak ulang gelanggang isometrik mini | bola melantun di setiap jubin, corak meluncur | latar | isometrik | isometrik | tiga warna | penuh
+- P0586-VersusDiagonalSplit: latar dua pihak terbelah serong | kilat di garisan belah, raket kedua-dua sisi bergetar | grafik pertembungan | depan | grafik esport | merah, biru | tengah
+- P0587-GroupStageDials: empat cakera kumpulan dengan titik peserta bertukar tempat | cakera berputar, titik mara ke tengah | papan undian | depan | infografik | navy, hijau limau | atas
+- P0588-EventCalendarPage: kalendar dinding tanpa nombor dengan tarikh ditanda bola | helaian terangkat, tanda berdenyut | dinding pejabat | depan | pastel rata | pudina, koral | kiri
+- P0589-BroadcastFrameOverlay: bingkai grafik siaran dengan bar kosong | garis berlari keliling bingkai, bar masuk keluar | siaran | depan | grafik siaran | navy, cyan | tengah
+- P0590-TeamPennantRow: panji segi tiga generik di dinding kelab | panji berkibar bergilir | dinding kelab | depan | felt | pelbagai tanah | bawah
+- P0591-FeatherWreathFrame: bingkai bulat daripada bulu putih | bulu beralun melingkar | kad jemputan | depan | ilustrasi botanikal | krim, sage | tengah
+- P0592-MarqueeBulbSign: papan tanda teater berbentuk raket dengan mentol mengejar dan panel kosong | mentol menyala berturutan | pintu masuk acara | depan | lampu marquee | merah, krim | tengah panel
+- P0593-ScratchboardShuttle: bola digores atas papan hitam | goresan bertambah, pelangi di bawah | papan gores | dekat | scratchboard | hitam, pelangi | kiri
+- P0594-StippledRacketHead: kepala raket daripada titik pen | titik berkumpul menebal menipis | kertas | dekat | pointillisme | dakwat biru, krim | kanan
+- P0595-GoldSeamCourt: gelanggang seramik retak dicantum emas | emas cair mengalir dalam retakan | galeri | atas | kintsugi | putih, emas | sudut
+- P0596-MarbledPaperFeathers: kertas marbling corak bulu | warna tersisir mengalir | kertas buku | penuh | marbling | teal, maroon, krim | penuh
+- P0597-KilimRugCourt: permaidani kilim bercorak gelanggang | tenunan bertambah baris demi baris, rumbai | alat tenun | atas | tenunan | karat, biru | penuh
+- P0598-LiquidGradientLines: gelanggang garis halus atas gradien cecair | warna beralir, garis berkilat | latar persembahan | condong | gradien mesh | pudina ke ungu | penuh
+- P0599-WaxSealCrest: cap lilin merah berlambang bola atas kertas jemputan | lilin menitis, cap menekan dan terangkat | meja urus setia | atas | ukiran vintaj | merah bata, krim | kanan
+- P0600-FireworkShuttleFinale: bunga api berbentuk bola atas stadium | letupan membentuk skirt bulu, pantulan air | malam penutup | lebar | cahaya zarah | emas, biru malam | tengah bawah

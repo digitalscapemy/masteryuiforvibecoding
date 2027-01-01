@@ -1,0 +1,18 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, pulse, TAU, W, wave} from '../lib';
+import {mod, lerp, clamp, mix, rgba, rnd, shuttleGeo, headPath, stringsD, Cv, glow, vig, vgrad, fillP, strokeP} from './bm';
+
+const RL = (() => { const g = shuttleGeo(0.3, 0.2), o: string[] = g.fe.filter((f) => f.z > -4).map((f) => f.d); return {o, cork: g.cork, band: g.band, r: g.r1.front + g.r2.front}; })();
+export const P0545TossCoinSpin: React.FC = () => {
+  const draw = (c: CanvasRenderingContext2D, t: number) => {
+    c.fillStyle = vgrad(c, [[0, '#0f3a30'], [0.55, '#1f6a54'], [1, '#08241d']]); c.fillRect(0, 0, W, H); for (let i = 0; i < 34; i++) { const q = rnd(i + 2); c.fillStyle = rgba(i % 2 ? '#bff5dc' : '#fff1c9', 0.07 + 0.05 * wave(t, 1, q())); c.beginPath(); c.arc(q() * W, q() * 700, 16 + q() * 74, 0, TAU); c.fill(); } fillP(c, `M0 900H${W}V${H}H0Z`, '#12503f'); strokeP(c, `M0 955H${W}`, 'rgba(255,255,255,.85)', 15);
+    const n = 2, u = mod(t * n + 0.3), h = 1 - (2 * u - 1) ** 2, X = 720, Y = 760 - 400 * h, turns = 3, a = TAU * turns * u + 0.35, R = 205, cs = Math.cos(a), th = 24, sn = Math.sin(a), front = cs > 0, ry = Math.abs(cs) * R; glow(c, X, 950, 330 - 120 * h, '#021a12', 0.7 - 0.4 * h, 0.12);
+    // tepi
+    const e = th * sn; c.fillStyle = '#6f7d8a'; for (let k = 0; k <= 12; k++) { const y = Y + lerp(-e, e, k / 12); c.fillStyle = mix('#56636f', '#dbe4ea', 0.5 + 0.5 * Math.sin(k * 0.9 + a)); c.beginPath(); c.ellipse(X, y, R, Math.max(1, ry), 0, 0, TAU); c.fill(); } for (let i = 0; i < 60; i++) { const b = (i / 60) * TAU, x = X + Math.cos(b) * R, y = Y + Math.sin(b) * ry; if (Math.sin(b) * Math.sign(e || 1) * 1 > -0.1) strokeP(c, `M${x} ${y - e}V${y + e}`, 'rgba(40,52,62,.45)', 2.4); }
+    const fy = Y + (front ? -e : e) * Math.sign(1) * (front ? 1 : 1) * -1 * (sn * cs > 0 ? 1 : 1); void fy; const yf = Y - Math.sign(cs * sn || 1) * Math.abs(e) * (1); c.save(); c.translate(X, yf); c.scale(1, Math.max(0.006, Math.abs(cs))); const g = c.createLinearGradient(-R, -R, R, R), ph = 0.5 + 0.5 * Math.sin(a * 1.0 + 0.8); g.addColorStop(0, '#f7fafc'); g.addColorStop(clamp(0.2 + ph * 0.4), '#aab7c2'); g.addColorStop(clamp(0.45 + ph * 0.4), '#ffffff'); g.addColorStop(1, '#6f7d8a'); c.fillStyle = g; c.beginPath(); c.arc(0, 0, R, 0, TAU); c.fill(); c.strokeStyle = '#7f8d99'; c.lineWidth = 5; c.beginPath(); c.arc(0, 0, R - 20, 0, TAU); c.stroke(); for (let i = 0; i < 48; i++) { c.fillStyle = '#8b99a5'; c.beginPath(); c.arc(Math.cos((i / 48) * TAU) * (R - 10), Math.sin((i / 48) * TAU) * (R - 10), 3.4, 0, TAU); c.fill(); }
+    if (front) { c.rotate(-0.9); c.scale(2.7, 2.7); c.translate(20, 0); for (const d of RL.o) { const P = new Path2D(d); c.fillStyle = 'rgba(255,255,255,.65)'; c.fill(P); c.strokeStyle = '#64727e'; c.lineWidth = 1.3; c.stroke(P); } c.strokeStyle = '#64727e'; c.lineWidth = 1.6; c.stroke(new Path2D(RL.r)); c.fillStyle = '#dfe7ec'; c.fill(new Path2D(RL.cork)); c.stroke(new Path2D(RL.cork)); c.fillStyle = '#7f8d99'; c.fill(new Path2D(RL.band)); } else for (const s of [-1, 1]) { c.save(); c.rotate(s * 0.62); c.translate(0, -52); c.scale(0.58, 0.58); strokeP(c, headPath(), '#64727e', 15); strokeP(c, headPath(), '#eef3f6', 6); strokeP(c, stringsD(9), '#7f8d99', 3); strokeP(c, 'M0 124V330', '#64727e', 12); c.restore(); } c.restore();
+    const gk = pulse(mod(a / TAU * 2), 0.1, 0.06); if (gk > 0.03) { glow(c, X - 90, yf - 40, 260 * gk, '#ffffff', gk); } for (let i = 0; i < 3; i++) strokeP(c, `M${X - 130 + i * 130} ${Y + (u < 0.5 ? 1 : -1) * (ry + 70)}v${(u < 0.5 ? 1 : -1) * 90 * Math.abs(1 - 2 * u)}`, `rgba(255,255,255,${0.55 * Math.abs(1 - 2 * u)})`, 7); vig(c, 0.45, '#02140e');
+  };
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};

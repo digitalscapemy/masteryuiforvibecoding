@@ -1,0 +1,16 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W, wave} from '../lib';
+import {mod, lerp, ss, mix, rgba, rnd, arr, pts, shuttleCv, Cv, vgrad, fillP, strokeP, netFront} from './bm';
+
+export const P0495HallDraftRibbons: React.FC = () => {
+  const draw = (c: CanvasRenderingContext2D, t: number) => {
+    c.fillStyle = vgrad(c, [[0, '#dcefe6'], [0.62, '#b2d8c8'], [1, '#6fa893']]); c.fillRect(0, 0, W, H); for (let i = 0; i < 7; i++) { const x = 60 + i * 300; c.fillStyle = 'rgba(255,255,255,.3)'; c.fillRect(x, 150, 150, 560); } c.fillStyle = vgrad(c, [[0, '#7fb8a2'], [1, '#4f8f79']], 770, H); c.fillRect(0, 770, W, 310); fillP(c, `M400 800H1600L1960 ${H}H-40Z`, '#3f9a7a'); strokeP(c, `M452 812H1548M428 850H1572M960 812V850M960 960V${H}M300 960H1640M452 812L90 ${H}M1548 812L1830 ${H}`, 'rgba(255,255,255,.92)', 9);
+    // saluran udara berlubang
+    const g = c.createLinearGradient(0, 60, 0, 190); g.addColorStop(0, '#f4f8f7'); g.addColorStop(0.5, '#cfdcd8'); g.addColorStop(1, '#8fa8a0'); c.fillStyle = g; c.fillRect(0, 60, W, 124); for (let i = 0; i < 17; i++) { c.fillStyle = 'rgba(90,120,110,.35)'; c.fillRect(i * 120, 60, 4, 124); } for (let i = 0; i < 6; i++) { const x = 190 + i * 310; c.fillStyle = '#5f8378'; c.beginPath(); c.roundRect(x - 74, 168, 148, 26, 6); c.fill(); c.strokeStyle = '#cfdcd8'; c.lineWidth = 4; for (let k = 0; k < 6; k++) { c.beginPath(); c.moveTo(x - 60 + k * 24, 172); c.lineTo(x - 54 + k * 24, 190); c.stroke(); }
+      for (let r = 0; r < 5; r++) { const L = 15, st = 0.75 + 0.25 * wave(t, 1, i / 6), P = arr(L, (k) => { const s = k / (L - 1); return [x - 56 + r * 28 + s * s * 170 * st + 24 * s * wave(t, 4, -s * 0.9 + r * 0.13 + i * 0.21), 194 + s * (250 - 46 * s * st) + 9 * s * wave(t, 4, -s * 1.1 + r * 0.2)]; }), w = 7; for (let k = 0; k < L - 1; k++) { const a = P[k], b = P[k + 1], sh = 0.5 + 0.5 * wave(t, 4, -k / L * 0.9 + r * 0.13 + i * 0.21 + 0.25); strokeP(c, pts([a, b], false), mix(['#f0603f', '#ffffff', '#f2b53a', '#ffffff', '#2f8fa0'][r], '#3a5a50', 0.3 * sh), w * 2); } } }
+    for (let i = 0; i < 16; i++) { const q = rnd(i + 3), u = mod(q() + t * 2), x = q() * W, L = 200; strokeP(c, pts(arr(12, (k) => { const s = u + k * 0.018; return [x + s * s * 330, 210 + s * 620]; }), false), `rgba(255,255,255,${0.5 * Math.sin(Math.PI * u)})`, 5); void L; }
+    const nt = netFront(360, 1560, 620, 150, t, 20, 64, 8, 10); strokeP(c, nt.mesh, 'rgba(40,80,68,.5)', 1.6); fillP(c, nt.tape, '#fff'); strokeP(c, 'M360 606V866M1560 606V866', '#2f6f62', 15); const u = mod(t + 0.5), f = (k: number, o: number) => [lerp(-120, 2040, k), 640 - 300 * Math.sin(Math.PI * k) + o * 190 * ss(0.35, 1, k)]; strokeP(c, pts(arr(50, (i) => f(i / 49, 0)), false), 'rgba(255,255,255,0)', 1); c.setLineDash([5, 24]); strokeP(c, pts(arr(60, (i) => f(i / 59, 0)), false), 'rgba(255,255,255,.85)', 6); c.setLineDash([]); const a = f(u, 1), b = f(u + 0.01, 1), z = f(u - 0.01, 1); for (let i = 1; i < 18; i++) { const e = f(u - i * 0.009, 1); c.fillStyle = `rgba(240,96,63,${0.4 * (1 - i / 18)})`; c.beginPath(); c.arc(e[0], e[1], 8 * (1 - i / 18) + 2, 0, TAU); c.fill(); } shuttleCv(c, a[0], a[1], 2.5, (Math.atan2(b[1] - z[1], b[0] - z[0]) * 360) / TAU, 0.3, TAU * t * 3, {band: '#f0603f', v2: '#b2cfc4', ln: '#86a99b'});
+  };
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};

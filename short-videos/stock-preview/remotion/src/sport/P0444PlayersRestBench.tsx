@@ -1,0 +1,23 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W, wave} from '../lib';
+import {mod, mix, rgba, rnd, F, shuttleCv, headPath, stringsD, Cv, Grain, glow, strokeP} from './bm';
+
+export const P0444PlayersRestBench: React.FC = () => {
+  const draw = (c: CanvasRenderingContext2D, t: number) => {
+    const st = (x0: number, y0: number, x1: number, y1: number, col: string, w: number, s: number, a = 0.85) => { const q = rnd(s); for (let i = 0; i < 6; i++) strokeP(c, `M${F(x0 + (q() - 0.5) * 12)} ${F(y0 + (i / 5 - 0.5) * w)}Q${F((x0 + x1) / 2)} ${F((y0 + y1) / 2 + (i / 5 - 0.5) * w + (q() - 0.5) * 8)} ${F(x1 + (q() - 0.5) * 12)} ${F(y1 + (i / 5 - 0.5) * w)}`, rgba(mix(col, q() > 0.5 ? '#ffffff' : '#3a1d10', q() * 0.13), a), w / 4.2); };
+    c.fillStyle = '#e9b48c'; c.fillRect(0, 0, W, H); for (let i = 0; i < 26; i++) st(-40, 16 + i * 29, W + 40, 10 + i * 29, mix('#e7a87c', '#f0c6a0', i / 26), 40, i + 1); for (let i = 0; i < 12; i++) st(-40, 800 + i * 27, W + 40, 804 + i * 27, mix('#2f7a62', '#1f5a4a', i / 12), 38, i + 60); st(-40, 790, W + 40, 786, '#f6e3c8', 22, 99, 1); st(-40, 960, W + 40, 968, '#f6efdc', 16, 98, 0.9);
+    glow(c, 480, 200, 620, '#fff0cf', 0.5); c.fillStyle = 'rgba(30,50,40,.35)'; c.beginPath(); c.ellipse(1010, 950, 760, 26, 0, 0, TAU); c.fill();
+    for (const x of [420, 1600]) { st(x, 690, x - 24, 940, '#4a2f24', 34, x); } for (let i = 0; i < 4; i++) st(300, 640 + i * 24, 1720, 640 + i * 24, ['#c9703c', '#b85f30', '#d88148', '#a5522a'][i], 26, 120 + i, 1); for (let i = 0; i < 2; i++) st(310, 430 + i * 62, 1710, 430 + i * 62, ['#d88148', '#b85f30'][i], 44, 130 + i, 1); for (const x of [420, 1600]) st(x + 8, 400, x, 650, '#4a2f24', 24, x + 3, 1);
+    // tuala
+    const f = (k: number) => 14 * wave(t, 3, -k * 0.5) * k; c.beginPath(); c.moveTo(560, 400); c.lineTo(860, 400); for (let i = 0; i <= 8; i++) c.lineTo(860 + f(i / 8) * 1.3, 400 + i * 42); for (let i = 8; i >= 0; i--) c.lineTo(560 + f(i / 8) * 1.3, 400 + i * 42 + (i === 8 ? 8 * wave(t, 3, 0.2) : 0)); c.closePath(); c.fillStyle = '#f7efe0'; c.fill(); c.save(); c.clip(); for (let i = 0; i < 10; i++) { const y = 420 + i * 36; strokeP(c, `M${550 + f(i / 10)} ${y}Q700 ${y + 10} ${870 + f(i / 10)} ${y}`, i > 6 && i < 9 ? '#2f8a78' : rgba('#d9c6a6', 0.6), i > 6 && i < 9 ? 22 : 9); } c.restore();
+    // botol
+    const bot = (x: number, col: string, s: number) => { c.fillStyle = col; c.beginPath(); c.roundRect(x, 500, 84, 140, 20); c.fill(); c.fillStyle = mix(col, '#ffffff', 0.4); c.beginPath(); c.roundRect(x + 12, 514, 16, 110, 8); c.fill(); c.fillStyle = '#fff7e8'; c.beginPath(); c.roundRect(x + 16, 462, 52, 40, 8); c.fill(); c.fillStyle = '#e0503a'; c.beginPath(); c.roundRect(x + 30, 436, 24, 30, 8); c.fill(); for (let i = 0; i < 6; i++) { const q = rnd(s + i), u = mod(q() + t), X = x + 14 + q() * 56, Y = 510 + u * 116; c.fillStyle = `rgba(255,255,255,${0.75 * Math.sin(Math.PI * u)})`; c.beginPath(); c.ellipse(X, Y, 4, 6, 0, 0, TAU); c.fill(); } }; bot(980, '#3f8fa8', 3); bot(1090, '#7fb05a', 9);
+    // kipas
+    c.save(); c.translate(1420, 440); c.rotate(0.12 * wave(t, 1)); strokeP(c, 'M0 20V200', '#33524a', 24); c.restore(); c.fillStyle = '#33524a'; c.beginPath(); c.ellipse(1420, 636, 92, 18, 0, 0, TAU); c.fill(); c.save(); c.translate(1420, 420); c.rotate(0.1 * wave(t, 1)); c.fillStyle = 'rgba(247,239,224,.55)'; c.beginPath(); c.arc(0, 0, 138, 0, TAU); c.fill(); for (let b = 0; b < 4; b++) { c.save(); c.rotate((b / 4) * TAU + t * TAU * 9); c.fillStyle = b % 2 ? '#e2a63a' : '#eab95a'; c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(20, -60, 90, -120, 110, -60); c.bezierCurveTo(116, -20, 50, 10, 0, 0); c.fill(); c.restore(); } for (let i = 0; i < 20; i++) strokeP(c, `M0 0L${Math.cos((i / 20) * TAU) * 136} ${Math.sin((i / 20) * TAU) * 136}`, 'rgba(51,82,74,.55)', 3); for (const r of [50, 94, 138]) { c.strokeStyle = '#33524a'; c.lineWidth = r === 138 ? 12 : 4; c.beginPath(); c.arc(0, 0, r, 0, TAU); c.stroke(); } c.fillStyle = '#e0503a'; c.beginPath(); c.arc(0, 0, 22, 0, TAU); c.fill(); c.restore();
+    for (let i = 0; i < 4; i++) { const u = mod(t * 2 + i / 4); strokeP(c, `M${1240 - u * 240} ${370 + i * 34}q-40 -14 -80 0t-80 0`, `rgba(255,250,235,${0.6 * Math.sin(Math.PI * u)})`, 6); }
+    // raket bersandar + bola
+    c.save(); c.translate(1690, 560); c.rotate(0.2); strokeP(c, headPath(), '#c8402e', 15); strokeP(c, stringsD(11), 'rgba(255,248,232,.85)', 2.4); strokeP(c, 'M0 124V352', '#2b2320', 10); strokeP(c, 'M0 372V500', '#2f6f62', 28); c.restore(); shuttleCv(c, 300, 918, 1.9, 160, 0.3, 0.4, {v: '#fff8ea', v2: '#d9bf9a', ln: '#b08a5f', band: '#c8402e'});
+  };
+  return <AbsoluteFill><Cv draw={draw} /><Grain a={0.12} k={0.5} fib={500} dark="#4a2a18" /></AbsoluteFill>;
+};

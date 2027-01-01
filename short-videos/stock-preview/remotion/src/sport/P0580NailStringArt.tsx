@@ -1,0 +1,16 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W} from '../lib';
+import {mod, lerp, ss, mix, rgba, rnd, arr, Cv, strokeP} from './bm';
+
+export const P0580NailStringArt: React.FC = () => {
+  const draw = (c: CanvasRenderingContext2D, t: number) => {
+    for (let i = 0; i < 6; i++) { const q = rnd(i + 31), y = i * 182; c.fillStyle = mix('#4a2f1f', '#38221a', q()); c.fillRect(0, y, W, 178); for (let k = 0; k < 15; k++) { const a = y + 6 + k * 12, d = q() * 14 - 7; strokeP(c, `M0 ${a}C480 ${a + d} 900 ${a - d} 1300 ${a + d * 0.5}S1800 ${a} 1920 ${a + d}`, `rgba(${q() > 0.6 ? '130,84,54' : '18,9,5'},.3)`, 1.5 + q() * 2); } c.fillStyle = 'rgba(0,0,0,.5)'; c.fillRect(0, y + 177, W, 5); }
+    const X = 840, Y = 760, B = -Math.PI / 2 - 0.42, th: {a: number[]; b: number[]; h: number}[] = [], nails: number[][] = []; const pol = (r: number, a: number) => [X + Math.cos(a) * r, Y + Math.sin(a) * r]; for (let i = 0; i < 9; i++) { const a = B + (i - 4) * 0.155, n = 13, sd = (k: number) => arr(n, (j) => { const u = j / (n - 1), w = 0.068 * Math.sin(Math.PI * (0.08 + u * 0.86)) ** 0.6; return pol(225 + u * 425, a + k * w); }), l = sd(-1), r = sd(1), m = pol(672, a); nails.push(...l, ...r, m, pol(110, B + (i - 4) * 0.11)); for (let j = 0; j < n - 3; j++) { th.push({a: l[j], b: r[j + 3], h: i / 9}, {a: r[j], b: l[j + 3], h: i / 9 + 0.05}); } th.push({a: l[n - 1], b: m, h: i / 9}, {a: m, b: r[n - 1], h: i / 9}); for (let j = 0; j < 3; j++) th.push({a: pol(110, B + (i - 4) * 0.11), b: [l, r, l][j][j], h: i / 9 + 0.1}); }
+    for (const R of [150, 190]) { const p = arr(15, (i) => pol(R, B + (i / 14 - 0.5) * 1.06)); nails.push(...p); for (let i = 0; i < 13; i++) th.push({a: p[i], b: p[i + 2], h: 0.9}); } const cy = pol(28, B), N = 30, ck = arr(N, (i) => { const a = (i / N) * TAU; return [cy[0] + Math.cos(a) * 88, cy[1] + Math.sin(a) * 88]; }); nails.push(...ck); for (let i = 0; i < N; i++) th.push({a: ck[i], b: ck[(i + 11) % N], h: 0.55 + i / 90}, {a: ck[i], b: ck[(i + 8) % N], h: 0.6 + i / 90});
+    const d = mod(t + 0.55), pr = ss(0.02, 0.5, d) * 1.02 * th.length, out = ss(0.86, 0.98, d) * th.length; for (const [x, y] of nails) { c.fillStyle = 'rgba(0,0,0,.4)'; c.beginPath(); c.ellipse(x + 6, y + 8, 7, 4.5, 0.8, 0, TAU); c.fill(); } const pal = (h: number) => { const C = ['#ffffff', '#ffd76a', '#ff8f6a', '#ff6fa4', '#9a8cff', '#6fd8ff'], u = mod(h) * 6, k = Math.floor(u); return mix(C[k % 6], C[(k + 1) % 6], u - k); }; th.forEach((s, i) => { if (i > pr || i < out) return; const k = Math.min(1, pr - i), b = [lerp(s.a[0], s.b[0], k), lerp(s.a[1], s.b[1], k)]; strokeP(c, `M${s.a[0] + 4} ${s.a[1] + 7}L${b[0] + 4} ${b[1] + 7}`, 'rgba(0,0,0,.28)', 3); strokeP(c, `M${s.a[0]} ${s.a[1]}L${b[0]} ${b[1]}`, pal(s.h * 0.8 - t), 2.8); });
+    for (const [x, y] of nails) { const g = c.createRadialGradient(x - 2, y - 2, 0, x, y, 6.5); g.addColorStop(0, '#ffffff'); g.addColorStop(0.5, '#d8c08a'); g.addColorStop(1, '#6a5228'); c.fillStyle = g; c.beginPath(); c.arc(x, y, 6.5, 0, TAU); c.fill(); }
+    const g = c.createRadialGradient(600, 220, 100, 800, 500, 1400); g.addColorStop(0, 'rgba(255,214,160,.22)'); g.addColorStop(0.5, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.5)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  };
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};
