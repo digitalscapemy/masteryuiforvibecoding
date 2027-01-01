@@ -28,3 +28,13 @@ X0877-FanWheelFormation
 X0878-OperaMaskCarousel
 X0879-MaskColorFill
 X0880-PhoenixCrownPearls
+X0881-WaterSleevesRack
+X0882-GiltWoodCarving
+X0883-CarpPrintBlocks
+X0884-CloisonneWires
+X0885-InkStickMolds
+X0886-BronzeBellRack
+X0887-ZitherStrings
+X0888-LuteSoundWaves
+X0889-SugarRooster
+X0890-ClayWhistleBirds
