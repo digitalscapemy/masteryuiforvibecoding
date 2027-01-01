@@ -28,3 +28,8 @@ N0627-DucklingPuddle
 N0628-LemurTails
 N0629-BearDen
 N0630-SquirrelAcorns
+N0631-PeacockGlass
+N0632-WhaleSpout
+N0633-FlamingoNeon
+N0634-OtterRaft
+N0635-WindupMouse
