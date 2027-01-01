@@ -8,3 +8,13 @@ P0257-SpinAirflow
 P0258-AroundPost
 P0259-LineDust
 P0260-CoachChalkboard
+P0261-SmashBurst
+P0262-SpiralFunnel
+P0263-PracticeWall
+P0264-BallSquash
+P0265-LandingHeatmap
+P0266-RobotRally
+P0267-BallCradle
+P0268-EndlessStairs
+P0269-DominoPaddles
+P0270-LaserCrosscourt
