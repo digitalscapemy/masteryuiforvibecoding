@@ -1,0 +1,52 @@
+# party-02 (C0051–C0100)
+
+- C0051-StageCannons: meriam CO2 di tepi pentas kosong | menembak lajur asap dan kertas bergilir | pentas konsert | dari barisan depan | vektor bercahaya | biru, magenta, emas | tengah
+- C0052-PopperExploded: popper tarik tali terlerai | tiub, spring, cakera dan isi berpisah lalu bercantum | latar mustard | aksonometrik | exploded view | mustard, teal, putih | kanan
+- C0053-BroomSweep: penyapu berdiri sendiri | menyapu jalur bersih, cebisan berkumpul | lantai kayu selepas pesta | dari atas | vektor bertekstur | kayu, pelangi | kanan
+- C0054-BlowerDrum: mesin peniup dengan dram berputar | kipas berputar, cebisan keluar dari corong | belakang pentas | sisi | keratan rentas | kelabu, jingga, kuning | kanan atas
+- C0055-HolePunch: penebuk kertas meja | tuas menekan, bulatan kecil gugur dan berkumpul | meja pejabat | sisi dekat | grafik editorial | merah, putih, biru | kanan
+- C0056-ShredderStrips: mesin perincih | helaian warna masuk, jalur beralun keluar | sudut pejabat | depan | pop art | sian, kuning, hitam | kiri
+- C0057-MarbleBallroom: lantai marmar berkilat | bulatan cahaya melintas, cebisan bersinar dan pantulan | dewan tarian kosong | perspektif rendah | render lembut 3D | krim, emas, biru malam | atas
+- C0058-PaperKaleidoscope: cebisan kertas dalam tiub cermin | enam sektor berputar dan bertukar corak | abstrak | radial | kaleidoskop | pelangi atas hitam | penuh
+- C0059-FiberMacro: tepi kertas koyak dibesarkan | fokus bergerak antara gentian, habuk terapung | permukaan | makro | makro DOF | merah, jingga, putih | kiri
+- C0060-JarShake: balang kaca bertutup gabus | balang digoncang, isi berpusar dan mendap | ambang tingkap | sisi | render lembut 3D | kaca, pelangi, biru | kiri
+- C0061-ClearUmbrella: payung lutsinar terbuka | cebisan mendarat dan menggelongsor dari kanopi | latar hujan kertas | sisi | kartun garis bersih | lilac, kuning | atas
+- C0062-ParadeStreet: jalan bandar selepas perarakan | angin menggulung cebisan, tiang lampu dan bunting bergerak | bandar lama pagi | satu titik lenyap | ilustrasi gouache | pic, biru debu | atas
+- C0063-RobotVacuum: robot vakum bulat | menjejak laluan spiral, meninggalkan jalur bersih | permaidani ruang tamu | dari atas | isometrik rata | teal, putih, pelangi | kanan
+- C0064-TheaterSeats: barisan kerusi baldu kosong | cebisan turun melalui pancaran projektor | panggung lama | dari belakang | lukisan minyak | merah, emas, gelap | atas
+- C0065-CeilingNet: jaring siling terbuka | dua kelepak jaring melepaskan muatan berulang | dewan sukan berkubah | mendongak | line art | hitam, putih, merah | tengah
+- C0066-DeliveryDrone: dron berkotak corong | terbang perlahan menabur jalur warna | atas kampung bumbung | serong atas | low-poly | hijau, putih, jingga | kiri
+- C0067-LeafBlower: peniup daun terapung | semburan udara menolak timbunan jadi gelombang | laman belakang | sisi | komik | hijau, jingga, hitam | atas
+- C0068-PoolFloaters: kolam renang | cebisan terapung ikut riak dan garis kaustik | kolam musim panas | dari atas | cat air | turquoise, putih, koral | tengah
+- C0069-WindshieldWipers: cermin depan kereta retro | wiper menyapu cebisan yang mendarat | dalam kereta, jalan senja | POV dalam | poster retro | jingga, coklat, teal | tengah
+- C0070-ElevatorDoors: pintu lif loyang | terbuka, banjir cebisan melimpah, tertutup | lobi hotel | depan simetri | art deco | loyang, hitam, zamrud | kiri kanan
+- C0071-TypewriterPop: mesin taip lama tanpa huruf | kekunci menekan, gerabak bergerak, cebisan terbang dari penggelek | meja kayu | tiga suku | retro grafik | hijau pudina, merah, krim | atas
+- C0072-WindChimneys: dua cerobong kilang | menghembus kepulan kertas warna ganti asap | bandar industri riang | jauh | papercut | pic, teal, pelangi | atas
+- C0073-ToasterLaunch: pembakar roti krom | tuas turun, dua letusan kertas melompat keluar | dapur retro | depan | pop art | krom, turquoise, merah | atas
+- C0074-WasherDrum: mesin basuh tingkap bulat | dram berputar, cebisan jatuh bergolek | dobi | depan | vektor rata tebal | putih, biru, pelangi | kanan
+- C0075-HourglassStream: jam kaca besar | cebisan mengalir melalui leher ke timbunan, aliran berterusan | meja marmar | depan | render lembut 3D | kaca, koral, emas | kanan
+- C0076-OpenBookRise: buku kosong terbuka | muka surat berkibar, cebisan naik membentuk spiral | meja perpustakaan malam | tiga suku | buku cerita | nila, kuning, putih | atas
+- C0077-TickerTapeCanyon: jalan antara pencakar langit | pita kertas panjang turun berpilin dari tingkap | bandar lama 30-an | mendongak | woodcut | hitam, krim, merah | tengah
+- C0078-TapStream: paip air loyang | memulas dan mengalir kertas ganti air ke besen | dinding jubin | sisi | grafik editorial | biru, loyang, pelangi | kanan
+- C0079-SlingshotLaunch: lastik kayu berdiri | getah menegang dan melontar segenggam warna | padang minimal | sisi | vektor bertekstur | pasir, merah, biru | kanan
+- C0080-ToyCatapult: lastik meja kayu mainan | lengan dilepas, muatan terbang, lengan kembali | meja hijau | isometrik | isometrik | kayu, hijau, merah | kanan
+- C0081-DieCutLine: penekan acuan kilang kertas | acuan naik turun memotong bintang dari gulungan bergerak | kilang | sisi | blueprint | biru, putih, emas | atas
+- C0082-PaintRollerTrail: penggelek cat | bergolek melukis jalur yang berisi corak cebisan | dinding putih | depan | vektor rata tebal | putih, pelangi, kelabu | bawah
+- C0083-MagnifierPass: kaca pembesar | bergerak atas cebisan, yang di dalam kanta membesar | meja putih | dari atas | top-down realistik | putih, pelangi, loyang | sudut
+- C0084-BulletTimePop: popper beku di udara | kamera mengorbit letusan beku bersudut | ruang putih | orbit | 3D unjuran canvas | putih, magenta, kuning | tepi
+- C0085-ZenRake: penggaruk kayu taman zen | menarik alur gelombang atas pasir warna, batu bulat | taman kering | dari atas | minimal Jepun | kelabu, hijau lumut, pelangi | kiri
+- C0086-PaperVolcano: gunung berapi | meletus cebisan, lava reben beralun | pulau dalam laut kertas | sisi | papercut | merah, jingga, teal | atas
+- C0087-WhaleSpout: paus gembira | menyembur pancutan kertas, ekor mengibas | laut malam | sisi | buku cerita | biru tua, putih, pelangi | kiri
+- C0088-RainCloudPuff: awan gebu tersenyum tanpa muka | menurunkan hujan bentuk ke payung cendawan | padang | depan | claymation | putih, hijau, pelangi | tepi
+- C0089-ConfettiOak: pokok berdaun cebisan | daun gugur dan tumbuh semula, buaian berayun | bukit | sisi | impasto titik (pointillism) | pelangi, hijau | kiri
+- C0090-LighthouseBeam: rumah api | dua alur cahaya berputar menyalakan cebisan dalam kabus | tebing malam | jauh | art deco | biru tua, kuning | atas
+- C0091-SeesawLaunch: papan jongkang | pemberat jatuh, cebisan terlontar sebelah lagi, berulang selang-seli | ruang putih | sisi | Bauhaus | merah, biru, kuning, hitam | atas
+- C0092-CeilingFanFling: kipas siling kayu | berputar melontar cebisan dari bilah | bilik tropika | mendongak | kolaj fabrik | rotan, hijau, koral | sudut
+- C0093-PinballBumper: meja pinball tanpa tulisan | bola melantun, bumper menyala dan meletus | dalam mesin | serong atas | neon | ungu, sian, jingga | atas
+- C0094-PaperRocket: roket kertas | naik dengan ekor cebisan, awan melintas ke bawah | langit | sisi | kolaj majalah | krim, merah, biru | kiri
+- C0095-PneumaticTubes: rangkaian tiub lutsinar | kapsul berisi cebisan meluncur melalui selekoh | dinding mesin | depan | keratan rentas | kaca, loyang, teal | tengah
+- C0096-OpenSuitcase: beg pakaian kulit | tudung terbuka tertutup, cebisan dan pita melonjak | lantai stesen | tiga suku | retro grafik | coklat, turquoise, kuning | atas
+- C0097-WateringCan: bekas penyiram | menyiram cebisan, bunga kertas tumbuh | kebun tingkap | sisi | kertas lipat (origami) | hijau, kuning, putih | atas kanan
+- C0098-PepperMill: pengisar lada kayu | kepala berputar, serbuk warna jatuh atas pinggan putih | meja makan | sisi dekat | render lembut 3D | kayu, putih, pelangi | kanan
+- C0099-PhotoBoothCurtain: pondok foto lama | tirai beralun, kilat menyala, jalur gambar kosong keluar | pusat hiburan | depan | pixel art | merah, kuning, teal | kiri
+- C0100-PuddleReflection: lopak hujan di jalan | riak memecahkan pantulan lampu rentang dan cebisan basah | jalan batu malam | paras tanah | lukisan minyak | biru malam, emas | atas

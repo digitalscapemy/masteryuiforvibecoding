@@ -1,0 +1,52 @@
+# party-03 (C0101–C0150)
+
+- C0101-RainbowSlice: kek enam lapisan pelangi | sepotong ditarik keluar dan masuk semula | meja putih | tiga suku | render lembut 3D | pelangi, putih | kiri
+- C0102-GanacheDrip: kek tinggi krim merah jambu | ganache gelap mengalir menuruni sisi berulang | latar merah jambu | dekat sisi | vektor berkilat | merah jambu, coklat | atas
+- C0103-NakedBerryCake: kek telanjang dengan beri dan daun | gula aising jatuh seperti salji, beri bergoyang | meja kayu desa | sisi | cat air | krim, beri, hijau | kanan
+- C0104-BundtGlaze: kek bundt beralur | glaze putih mengalir dari tengah ke alur | rak penyejuk | serong atas | render gradient | karamel, putih, lemon | kiri
+- C0105-GeodeCake: kek berongga kristal | kristal berkilau bergilir, tepi emas | studio lilac | depan | low-poly | ametis, putih, emas | kanan
+- C0106-GalaxyMirrorGlaze: kek cermin galaksi bulat | glaze berpusar, kilat bergerak, titisan di tepi | pentas gelap | serong atas | glossy gradient | biru tua, magenta, putih | kiri
+- C0107-MilleCrepeStack: kek krep seribu lapis | krep nipis jatuh satu demi satu, timbunan turun | kafe | sisi | kartun garis bersih | krim, matcha | kiri
+- C0108-CheesecakeRing: kek keju dalam acuan spring | gelang acuan terbuka, terangkat, kembali | dapur | tiga suku | retro grafik | krim, biru, strawberi | kanan
+- C0109-SwissRollSpin: kek gulung | kepingan span bergulung dan terbuka semula | papan kayu | sisi | vektor rata tebal | koko, krim, merah | atas
+- C0110-LapisSarawak: kek lapis geometri | empat kepingan corak bergerak bertukar tempat membentuk motif | latar songket | rata depan | geometri tradisional | hijau, merah, kuning | tepi
+- C0111-PandanChiffon: kek chiffon pandan tinggi | memantul lembut, wap, kelapa jatuh | meja daun pisang | depan | claymation | hijau pandan, krim | kanan
+- C0112-BlackForestCherry: kek hutan hitam | ceri jatuh ke rosette krim, serpihan coklat berguling | latar merah gelap | sisi | lukisan minyak | coklat, merah, putih | kiri atas
+- C0113-MeringueTorch: kek bersalut meringue | obor dapur menyapu, puncak jadi perang dan pudar | dapur gelap | dekat | realistik gradient | putih, karamel, biru api | kiri
+- C0114-Croquembouche: menara profiterol | benang gula karamel berpusar mengelilingi | pentas krim | depan | art deco | emas, krim, coklat | kiri kanan
+- C0115-MarzipanDome: kek kubah hijau dengan ros merah jambu | dipotong, hirisan terkeluar tunjuk lapisan | tingkap Nordic | sisi | keratan rentas | hijau, merah jambu, krim | kanan
+- C0116-OvenRise: adunan dalam ketuhar | kek naik dan merekah lembut, elemen merah berdenyut | tingkap ketuhar | depan | vektor bercahaya | jingga, gelap, kuning | atas
+- C0117-MixerWhisk: mesin pengadun berdiri | pemukul berputar planet, adunan berpusar | kaunter dapur | sisi | pop art | merah, pudina, krim | kanan
+- C0118-PipingNozzle: muncung paip | memaip sempadan kerang sepanjang tepi kek | sisi kek biru | makro sisi | render lembut 3D | biru pastel, putih | bawah
+- C0119-CakeAssemblyLine: kilang kek kecil | lengan mesin meletak lapisan, krim dan ceri atas sawat | kilang riang | sisi | isometrik | pic, teal, putih | atas
+- C0120-CakeLayersExploded: kek terlerai | lapisan span, krim, jem dan buah terapung berpisah dan bercantum | studio | aksonometrik | exploded view | kuning, merah, putih | kanan
+- C0121-CakeDraft: pelan kek tiga tingkat | garis ukur, kompas dan kontur dilukis | kertas pelan | rata | blueprint | biru, putih | kanan
+- C0122-CandleEighteen: lilin nombor 18 | api bergoyang, lilin menitis, cahaya bergerak | kek nila malam | depan | render lembut 3D | nila, emas | kanan
+- C0123-CandleFifty: lilin nombor 50 emas | api dan percikan kecil | kek marmar hitam | depan | art deco | hitam, emas | kiri
+- C0124-SmashCakeOne: kek kecil lilin nombor 1 | krim melambung, belon haiwan kecil bergoyang | kerusi bayi tinggi | depan | felt tekstil | kuning, biru, putih | kiri
+- C0125-CandleCarousel: kek bulat dari atas dengan gelung lilin | api menyala berturut mengikut pusingan | meja merah | dari atas | top-down realistik | merah, krim, api | sudut
+- C0126-FountainCandle: lilin air pancut percikan | percikan emas menyembur, kelopak teratai lilin terbuka | kek putih | depan | zarah canvas | hitam, emas, putih | tepi
+- C0127-WaxDripMacro: sebatang lilin berpilin | api menari, titisan lilin mengalir ke krim | kek dekat | makro | makro DOF | merah putih, kuning | kiri
+- C0128-SmokeWishes: lilin baru padam | asap naik membentuk ikal lalu lilin menyala semula bergilir | latar biru malam | sisi | line art | putih, biru malam, jingga | atas
+- C0129-CakeKnife: pisau kek perak | memotong kek bulat, garis potong bertambah jadi lapan dan kembali | meja kain | dari atas | vektor rata tebal | koral, putih, perak | kanan
+- C0130-FondantDrape: kepingan fondan | melayang turun menutup kek, lipatan jadi licin | bengkel kek | sisi | simulasi kain | lilac, putih | atas
+- C0131-SprinkleSides: kek berputar | sisi bertukar penuh butir gula jatuh | meja putar | sisi | pointillism | putih, pelangi | kiri
+- C0132-CastleCake: istana kek | bendera kecil berkibar, tingkap menyala, jambatan turun | bukit krim | depan | buku cerita | merah jambu, biru, emas | atas
+- C0133-TopsyTurvyCake: kek condong bercorak | tingkat bergoyang melawan arah seperti tarian | latar belang | depan | kartun whimsical | ungu, hijau limau, hitam | kiri
+- C0134-LevitatingTiers: tiga tingkat kek terapung | berputar dan naik turun dengan jarak, kelopak mengorbit | langit senja | depan | surreal gradient | pic, lilac | kiri kanan
+- C0135-PixelCake: kek 8-bit | api berkelip, sebutir ceri melompat | bilik piksel | sisi | pixel art | coklat, merah jambu, biru | atas
+- C0136-NeonCakeSign: papan neon bentuk kek | tiub menyala dari bawah ke atas, api berkelip | dinding jubin hitam | depan | neon | merah jambu, biru, kuning | kanan
+- C0137-StainedGlassCake: tingkap kaca bertema kek | cahaya matahari bergerak di belakang kaca | tingkap melengkung | depan | kaca warna | ros, kobalt, ambar | tepi
+- C0138-CrossStitchCake: kek jahitan silang | jahitan muncul baris demi baris dan hilang | kain aida | rata | sulaman | merah, hijau, krim | tepi
+- C0139-ContinuousLineCake: kek satu garisan | garis emas mengalir melukis kek berulang | kertas krim | rata | line art | emas, krim, hitam | kanan
+- C0140-IsoBakeryKitchen: dapur bakeri kecil | ketuhar, pengadun, rak dan kek bergerak | potongan bilik | isometrik | isometrik | pic, kelabu, kayu | tepi
+- C0141-VictoriaSponge: kek span Victoria di taman | jem dan krim, daun teduh bergerak, rama-rama | meja taman | sisi | cat air | strawberi, hijau, krim | atas
+- C0142-WoodenPlayCake: kek mainan kayu | potongan kayu terpisah dengan klik dan bercantum | bilik mainan | dari atas serong | tekstur kayu realistik | kayu, pastel | kiri
+- C0143-MosaicCake: kek daripada jubin | jubin api dan krim berkilau bergelombang | dinding hamam biru | rata | mozek | biru, putih, emas | tepi
+- C0144-SlicePattern: corak hirisan kek strawberi | barisan bergerak berlawanan, hirisan berputar | corak penuh | rata | pop corak | kuning, merah jambu, merah | penuh
+- C0145-WaferRuffles: kek beralun kertas wafer | ratusan ruffle beralun seperti angin di laut | latar putih | sisi | papercut monokrom | putih, blush | kiri
+- C0146-MonarchCake: kek ditumbuhi bunga dan rama-rama | rama-rama hinggap dan terbang keliling | taman pagi | sisi | botani lukisan tangan | jingga, hijau, krim | kanan
+- C0147-TiramisuDusting: tiramisu dalam bekas | penapis mengayak serbuk koko, permukaan gelap | meja kafe | keratan sisi | grafik editorial | koko, krim | atas
+- C0148-OmeletteCake: kek kapas Jepun | bergetar dan bergoyang lembut, wap | papan hinoki | depan | minimal Jepun | kuning, kayu, putih | kanan
+- C0149-CakeVitrine: peti kaca pameran kek | tiga aras berputar, lampu dalaman | kedai kek malam | depan | poster retro | hijau tua, krem, merah | atas
+- C0150-CakeMountain: gunung berbentuk kek | kereta kabel kecil naik, awan krim hanyut | banjaran | jauh | papercut | biru, putih, coklat | atas
