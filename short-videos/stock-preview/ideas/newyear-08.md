@@ -1,0 +1,51 @@
+# newyear-08: 2028 isometrik, bandar, seni bina, landskap (N0351–N0400)
+- N0351-IsoBlockCity: blok bangunan isometrik, bangunan tinggi membentuk 2028 | tingkap menyala, kereta lalu | bandar | isometrik | isometrik | biru malam, kuning | tepi
+- N0352-DigitSkyscrapers: empat pencakar langit berbentuk 2 0 2 8 | tingkap berkelip, awan lalu | pusat bandar senja | depan | vektor rata | koral, ungu | atas
+- N0353-RooftopSignYear: papan tanda 2028 berangka besi atas bumbung lama | lampu sorot, burung melintas | bumbung subuh | belakang rendah | siluet lapis | jingga, biru | atas
+- N0354-HedgeMazeYear: pagar hijau labirin membentuk 2028 | bayang awan bergerak, pancutan | taman istana | udara | 3D serong | hijau, pasir | tepi
+- N0355-ArchipelagoYear: empat pulau berbentuk 2028 di laut cetek | ombak tepi pantai, bot lalu | laut tropika | udara | top-down | turquoise, krim | atas
+- N0356-CanalTownYear: terusan berbentuk 2028 antara rumah bumbung merah | bot bergerak di terusan | pekan lama | udara isometrik | isometrik | terracotta, biru | tepi
+- N0357-InterchangeYear: persimpangan lebuh raya melingkar jadi 2028 | kereta mengalir | ladang hijau | udara | peta grafik | kelabu, hijau, kuning | tepi
+- N0358-TerraceContourYear: teres bukit berkontur membentuk 2028 | air sawah berkilau, kabus | bukit | udara | peta kontur | hijau, emas | atas
+- N0359-AlpineRidgeYear: rabung salji membentuk 2028 di lereng gunung | bayang awan, salji tiup | gunung | jauh | matte painting | biru, putih | atas
+- N0360-StairDigitYear: digit isometrik bertangga dengan bola turun naik | bola melompat tangga | ruang pastel | isometrik | seni ilusi isometrik | pic, pudina, biru | tepi
+- N0361-MudbrickFortYear: kota bata lumpur berbentuk 2028 di gurun | bayang bergerak, bendera kosong berkibar | gurun | udara serong | 3D serong | pasir, biru | atas
+- N0362-ContainerStackYear: kontena berwarna disusun jadi 2028 di pelabuhan | kren gantri bergerak | pelabuhan | depan | knolling | merah, biru, hijau, kuning | atas
+- N0363-ForestClearingYear: kawasan lapang berbentuk 2028 dalam hutan pain | pokok beralun, kabus | hutan | udara | top-down | hijau tua, emas | tepi
+- N0364-LaneBillboardYear: papan iklan 2028 di jalan lengang bawah bintang | awan dan bintang berkelip, lampu kereta lalu | lebuh raya gurun | rendah | retro Americana | merah bata, biru malam | langit
+- N0365-HarborBridgeYear: jambatan gantung, 2028 sebagai cahaya pada kabel | lampu kabel mengalir, kapal lalu | selat malam | jauh | art deco | biru, emas | atas
+- N0366-SnowRoofVillage: kampung bumbung bersalji, jalan bercahaya berbentuk 2028 | asap cerobong, salji | lembah | udara | ilustrasi dongeng | biru, ambar | tepi
+- N0367-TransitMapYear: peta laluan transit membentuk 2028 | titik kereta bergerak ikut laluan | peta | depan | peta grafik | merah, biru, hijau, putih | tepi
+- N0368-BlueprintTowerYear: pelan biru bangunan berbentuk 2028 dengan garis ukur | garis dilukis, garisan imbas | kertas pelan | depan | blueprint | biru, putih | tepi
+- N0369-PixelTownYear: pekan piksel dengan tanda 2028 dan bulan | tingkap berkelip, kucing jalan, salji | pekan | sisi | pixel art | ungu, kuning | atas
+- N0370-CanyonCarveYear: 2028 terpahat pada dinding canyon merah | matahari menggerakkan bayang, sungai mengalir | canyon | depan | poster taman negara | merah bata, biru | atas
+- N0371-ParterreYear: taman bunga formal, hamparan bunga membentuk 2028 | bunga beralun, pancutan air | istana | udara | mozek bunga | merah jambu, hijau | tepi
+- N0372-GlowTentYear: khemah berlampu disusun jadi 2028 di padang | khemah menyala bergilir | padang tinggi malam | udara serong | ilustrasi lembut | jingga, biru | atas
+- N0373-PatchworkFieldYear: petak ladang musim berbeza membentuk 2028 | angin beralun, traktor bergerak | dataran | udara | kuilt grafik | kuning, hijau, coklat | tepi
+- N0374-StadiumSeatYear: kerusi stadium berwarna membentuk 2028 | gelombang kerusi berkelip | stadium kosong | dalam stadium | grid grafik | biru, putih, merah | atas
+- N0375-MonolithYear: empat monolit batu berbentuk digit sejajar matahari terbit | bayang memanjang bergerak, kabus | padang tinggi | rendah | 3D dramatik | kelabu, emas | atas
+- N0376-SkyIslandYear: pulau terapung berbentuk 2 0 2 8 dengan air terjun | pulau terapung naik turun | langit | serong | low-poly | hijau, ungu muda | atas
+- N0377-PoolYear: kolam renang berbentuk 2028 dengan payung | kaustik air, pelampung hanyut | resort | atas | vektor retro 60an | aqua, merah jambu | tepi
+- N0378-SolarParkYear: panel suria membentuk 2028 di padang | panel mengikut matahari, kilau | padang | udara serong | isometrik | biru tua, hijau | atas
+- N0379-ArchGateYear: digit sebagai gerbang seni bina dengan jalan melaluinya | cahaya lantai bergerak, kabus | dataran pastel | depan | minimal arkitek | krim, terracotta | atas
+- N0380-ScaffoldYear: 2028 dalam pembinaan, perancah dan lif | lif naik turun, kren kecil | tapak bina siang | depan | line art | putih, oren | atas
+- N0381-TownSquareIso: dataran pekan isometrik berhias lampu dan pentas kosong | lampu berkelip, trem mengelilingi | pekan | isometrik | isometrik | ungu, kuning | tepi
+- N0382-TerraceRooftop: teres bumbung dengan kerusi, pokok pasu dan lampu rentang | lampu berayun, bandar berkelip | bumbung | depan | gouache | biru senja, ambar | atas
+- N0383-RowHouseLights: rumah teres berwarna, tingkap menyala bergilir | tingkap hidup, salji | jalan | depan | papercut | merah, biru, kuning | atas
+- N0384-FerryHarborNight: feri berlampu masuk pelabuhan bandar bukit | feri bergerak, pantulan | pelabuhan | jauh | cat minyak lembut | biru, emas | atas
+- N0385-SnowTram: trem merah melintas jalan bersalji | trem gerak, salji, tiang lalu | bandar lama | sisi | vektor rata | merah, kelabu biru | atas
+- N0386-BayWheel: roda pemerhati besar di teluk | roda berputar, lampu kejar | teluk malam | depan | neon | sian, magenta | tepi
+- N0387-PeakCableway: kereta kabel naik ke stesen puncak | kabin naik turun, awan | gunung | sisi | poster taman negara | biru, oren | langit
+- N0388-BellTowerRoofs: menara loceng dan bumbung bandar lama, loceng berayun | loceng berayun, burung terbang | bandar lama | jauh | cat air | terracotta, biru muda | langit
+- N0389-SkybridgeTowers: menara berkembar jambatan langit, lif kaca naik | lif dan awan bergerak | bandar | rendah | vektor garis tebal | teal, pic | langit
+- N0390-GlasshouseNight: rumah kaca Victoria bercahaya di taman malam | cahaya dalam berdenyut, kunang | taman | depan | ilustrasi dongeng | hijau, emas | atas
+- N0391-CliffVillageSea: kampung tebing berwarna menghadap laut | ombak, tingkap menyala | tebing | jauh | low-poly | pastel, biru | langit
+- N0392-MetroPlatform: platform metro kosong, kereta api masuk dan keluar | kereta meluncur lalu | stesen bawah tanah | perspektif | minimal arkitek | putih, hijau | atas
+- N0393-MonorailCity: monorel melalui bandar masa depan hijau | monorel gerak, kincir berputar | bandar | sisi | ilustrasi lembut | pudina, putih | langit
+- N0394-TreehouseVillage: rumah pokok bersambung jambatan tali berlampu | lampu berkelip, jambatan beralun | hutan | depan | cat air | hijau, ambar | atas
+- N0395-FjordCabins: kabin merah tepi fjord dengan cermin air | asap cerobong, riak | fjord | depan | minimal grafik | merah, biru kelabu | atas
+- N0396-HillFunicular: dua gerabak funikular berselisih di lereng bandar | gerabak naik dan turun | bukit bandar | sisi | kartun tebal | kuning, biru | langit
+- N0397-PlazaCarousel: dataran bulat dengan kiosk dan pokok berputar perlahan | diorama berputar | dataran | diorama | 3D diorama | pic, hijau | tepi
+- N0398-HorizonCityGrid: grid bandar dari udara malam sampai ufuk | lampu mengalir ke ufuk | bandar luas | udara | zarah cahaya | jingga, hitam | atas
+- N0399-WindmillPolder: kincir angin dan terusan waktu subuh bersalji | bilah berputar, itik berenang | polder | jauh | woodblock | biru, pic | langit
+- N0400-SteppedPyramidDawn: piramid bertangga kuno dengan cahaya naik tangga | cahaya memanjat, awan | dataran hutan | depan simetri | art deco | zamrud, emas | atas

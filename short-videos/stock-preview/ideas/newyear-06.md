@@ -1,0 +1,51 @@
+# newyear-06: 2028 cahaya (N0251–N0300)
+- N0251-NeonTubeYear: tiub neon 2028 pada dinding bata basah | kelip hidup, bayang cahaya | lorong | depan | neon | merah jambu, sian | atas
+- N0252-DroneSwarmYear: ratusan dron cahaya membentuk 2028 atas teluk | dron berpecah dan berkumpul | teluk bukit malam | jauh | zarah cahaya | biru, putih | tepi
+- N0253-LaserFanYear: pancaran laser dari satu titik lukis 2028 dalam kabus | kipas laser menyapu | dewan gelap | depan | laser volumetrik | hijau, hitam | tepi
+- N0254-MarqueeBulbYear: huruf papan mentol 2028 gaya teater | mentol kejar-mengejar | dinding tirai | depan serong | 3D vintaj | merah, ambar | bawah
+- N0255-CandleFieldYear: lilin kecil di lantai membentuk 2028 | nyalaan berkelip | lantai batu gereja lama | serong atas | 3D lilin gelap | ambar, arang | atas
+- N0256-LightPaintYear: jejak cahaya dedahan panjang menulis 2028 | hujung cahaya menulis dan pudar | pantai senja | depan | light painting | putih hangat, biru senja | atas
+- N0257-LedMatrixYear: panel LED RGB besar tunjuk 2028 bergerak warna | gelombang warna merentas piksel | pentas | dekat serong | matriks piksel | RGB | tepi
+- N0258-SkyLanternYear: tanglung kertas terapung membentuk 2028 | tanglung naik perlahan | langit tasik | depan | cat air | jingga, nila | bawah
+- N0259-NailStringYear: wayar lampu dawai dililit paku jadi 2028 | mentol berkelip berturutan | dinding plywood | depan | fotoreal lembut | kayu, putih hangat | atas
+- N0260-ProjectorYear: projektor filem pancar 2028 atas dinding | gelendong berputar, habuk dalam sinar | bilik gelap | sisi | noir | kelabu, kuning pucat | bawah
+- N0261-LighthouseYear: sinar rumah api dedahkan 2028 pada awan | sinar menyapu | pantai berbatu | jauh | gouache | biru teal, kuning | tepi
+- N0262-TowerWindowYear: tingkap menara menyala membentuk 2028 | tingkap hidup baris demi baris | bandar malam | depan | grid grafik | navy, kuning | tepi
+- N0263-ConstellationYear: bintang disambung garis jadi buruj 2028 | garis tersambung, bintang berkelip | langit gunung | depan | line art | biru malam, perak | bawah
+- N0264-FiberTipYear: hujung gentian optik menyala membentuk 2028 | denyut warna bergerak sepanjang gentian | ruang gelap | dekat | makro bokeh | sian, ungu | atas
+- N0265-PrismYear: sinar putih masuk prisma keluar spektrum mewarna 2028 | spektrum bergeser | meja optik hitam | sisi | diagram optik | pelangi, hitam | atas
+- N0266-EdgeLitAcrylic: kepingan akrilik terukir 2028 menyala dari tapak | lapis demi lapis berganti warna | meja kayu gelap | serong | lut sinar berlapis | biru, magenta | kiri
+- N0267-ShadowStickYear: tiang bertaburan, bayangnya membentuk 2028 | lampu bergerak, bayang bertemu | lantai putih | serong atas | permainan bayang | krim, hitam | atas
+- N0268-SparklerTraceYear: hujung kembang api tangan dijejak ikut 2028 dengan percik | percikan bergerak | latar malam | depan | zarah percik | emas, hitam | bawah
+- N0269-FireflyYear: kelip-kelip berkumpul atas padang membentuk 2028 | kelip-kelip terbang | padang rumput malam | depan | ilustrasi dongeng | hijau kuning, biru tua | atas
+- N0270-TrafficTrailYear: jalan raya berbentuk 2028 dengan jejak lampu kereta | jejak merah putih mengalir | pinggir bandar malam | udara | dedahan panjang | merah, putih, hitam | tepi
+- N0271-AuroraYear: aurora melentur jadi 2028 atas tundra | tirai cahaya beralun | tundra bersalji | rendah | lukisan langit | hijau, ungu | bawah
+- N0272-PlasmaGlobeYear: bola plasma, kilat menyambung ke 2028 di tengah | arka elektrik menari | meja makmal | depan | elektrik | ungu, biru | tepi
+- N0273-GlowStickYear: batang glow stick disusun jadi 2028 | warna bertukar satu demi satu | lantai rumput gelap | atas | knolling | hijau, oren, biru terang | tepi
+- N0274-SeaGlowYear: 2028 bercahaya biru dalam air pantai | ombak lalu mencerahkan | pantai malam | udara | top-down | biru elektrik, hitam | atas
+- N0275-FilamentYear: mentol besar, filamen membentuk 2028 | filamen menyala dan malap | latar gelap | dekat | makro 3D | ambar, coklat | tepi
+- N0276-StageTrussYear: digit kotak lampu atas pentas dengan lampu sorot bergerak | sinar menyapu, kotak berdenyut | pentas konsert | depan | volumetrik | ungu, putih | atas
+- N0277-LightTunnelYear: bingkai 2028 bercahaya berlapis menjadi terowong | zum masuk tanpa henti | ruang hitam | depan | terowong infiniti | magenta, jingga | bingkai
+- N0278-CathodeTubeYear: empat tiub kaca katod menyala 2 0 2 8 | cahaya berdenyut, dawai jaring | papan kayu | depan | retro elektronik | jingga, hitam | atas
+- N0279-SpinLedYear: bilah LED berputar lukis 2028 di udara | bilah berputar, imej stabil | pameran | depan | persistence of vision | sian, merah | tepi
+- N0280-DeskLampYear: empat lampu meja sorot satu digit setiap satu | lampu menunduk dan hidup bergilir | dinding pastel | depan | vektor rata | pudina, kuning | atas
+- N0281-SearchlightCity: lampu sorot menyapu langit atas siluet bandar | empat sinar bersilang | bandar | jauh | art deco | biru tua, krim | atas
+- N0282-HarborBuoys: pelampung berlampu timbul di laluan pelabuhan | berkelip bergilir, air beralun | pelabuhan subuh | rendah | gouache | merah, hijau, ungu | atas
+- N0283-FlamePassRow: barisan lilin tinggi nyala berpindah dari satu ke satu | nyalaan merebak | meja panjang | sisi | minimal gelap | krim, arang | atas
+- N0284-LaserHarp: gelung laser menegak berwarna berdenyut macam tali harpa | sinar hidup ikut irama | pentas berasap | depan | laser volumetrik | pelangi, hitam | tepi
+- N0285-LedDanceFloor: lantai jubin LED berombak warna | gelombang warna | dewan tarian | perspektif rendah | 3D serong | ungu, sian, merah jambu | atas
+- N0286-TealightRiver: lilin teh dalam mangkuk hanyut di sungai | hanyut, pantulan | sungai berbukit | rendah | woodblock | nila, jingga | atas
+- N0287-StreetlampSnow: lampu jalan menyala satu demi satu di jalan bersalji | lampu hidup, salji turun | jalan taman | perspektif | cat minyak lembut | biru, kuning | atas
+- N0288-ArenaLightWave: ribuan titik cahaya di tempat duduk arena kosong | gelombang cahaya mengelilingi | arena | tengah | zarah cahaya | ungu, biru, putih | tengah
+- N0289-GlowwormCave: siling gua bertitik cacing cahaya dan tasik | titik berkelip, air memantul | gua | dalam gua | ilustrasi dongeng | biru, hijau | tengah
+- N0290-NeonPopper: popper parti neon menembak bintang dan reben | animasi berperingkat neon | dinding gelap | depan | neon | kuning, merah jambu | kanan
+- N0291-MatchFlare: sebatang mancis menyala dan membakar terang | nyalaan naik, asap | latar hitam | makro | makro 3D | jingga, biru | kiri
+- N0292-EclipseRing: gerhana cincin berlian atas lautan awan | korona berputar, kilauan berlian | atas awan | jauh | lukisan langit | emas, biru hitam | bawah
+- N0293-TunnelDriveLights: lampu terowong jalan meluncur ke kamera | lampu berulang mendekat | terowong | perspektif | terowong infiniti | sodium, teal | tengah
+- N0294-LightBarChorus: tiang cahaya tegak naik turun seperti korus | tiang berdenyut, pantulan lantai | pentas hitam | depan | minimal gelap | pic, lavender | atas
+- N0295-StarProjectorRoom: lampu projektor bintang penuhi siling bilik tidur | corak bintang berputar | bilik tidur kosong | dalam bilik | vektor rata | ungu lembut, kuning | dinding
+- N0296-StormInJar: kilat kecil dalam balang kaca atas rak | kilat menyambar, awan beralun | rak kayu | dekat | surreal | ungu, kelabu | kanan
+- N0297-FiberWillowLamp: pokok willow gentian optik memancar titik warna | dahan beralun, titik mengalir | taman bersalji | depan | ilustrasi lembut | putih, merah jambu | tepi
+- N0298-SwitchPanelGlow: panel suis togol dan lampu penunjuk kokpit lama | suis beralih, lampu bertukar | panel | dekat | retro elektronik | krim, hijau tentera | bawah
+- N0299-SparkFountainPair: dua air pancut percikan pada bingkai pentas | percikan jatuh dan melantun | pentas kosong | depan | zarah percik | emas putih, biru hitam | tengah
+- N0300-SpinningShadeLamp: tudung lampu berputar melempar bayang bintang dan kuda | tudung berputar, bayang keliling dinding | bilik | depan | permainan bayang | jingga, coklat | tepi
