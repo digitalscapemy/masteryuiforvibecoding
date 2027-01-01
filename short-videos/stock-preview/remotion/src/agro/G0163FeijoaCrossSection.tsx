@@ -1,0 +1,15 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** Corak ulang penuh bingkai: irisan feijoa beranjak berbaris, separuh bertukar saiz, bayang lembut. */
+export const G0163FeijoaCrossSection: React.FC = () => {
+  const t = useT(), D = 300, G = '#0f4a3a';
+  const sl = (r: number, k: number) => <g>{k === 0 ? <><path d={sm(Array.from({length: 16}, (_, i) => [Math.cos(i / 16 * TAU) * 118 * (i % 2 ? 1.02 : 0.98), Math.sin(i / 16 * TAU) * 104 * (i % 2 ? 1.02 : 0.98)]).flat())} fill="#3f7a45" /><ellipse rx={106} ry={92} fill="#f4efcf" /><path d={sm(Array.from({length: 16}, (_, i) => { const a = i / 16 * TAU, m = i % 4 === 0 ? 0.52 : i % 2 ? 0.66 : 0.82; return [Math.cos(a) * 92 * m, Math.sin(a) * 80 * m]; }).flat())} fill="#c9dc9a" />{[45, 135, 225, 315].map((a) => <g key={a} transform={`rotate(${a})`}>{[[36, -9], [50, 0], [37, 10], [58, 12], [58, -12]].map(([x, y], j) => <ellipse key={j} cx={x} cy={y} rx={5.5} ry={3.6} fill="#fffbe6" stroke="#9ab56a" strokeWidth={1.6} />)}</g>)}<path d="M-20 0H20M0 -18V18" stroke="#f4efcf" strokeWidth={14} strokeLinecap="round" /></> : k === 1 ? <><path d={sm([-130, 0, -90, -72, 0, -88, 90, -72, 130, 0, 90, 72, 0, 88, -90, 72])} fill="#5f9a55" /><path d={sm([-112, -10, -76, -58, 0, -70, 60, -60, 20, -40, -60, -24])} fill="#8fc27a" /><path d="M120 -14l34 -22l-6 26l24 10l-26 10l8 24l-34 -20z" fill="#3f7a45" />{[[-60, 30], [-20, 46], [30, 40], [70, 20], [10, 10]].map(([x, y]) => <circle key={x} cx={x} cy={y} r={4} fill="#2f5f38" />)}</> : <>{[0, 90, 180, 270].map((a) => <path key={a} transform={`rotate(${a})`} d="M0 -10C-46 -34 -50 -92 0 -112C50 -92 46 -34 0 -10Z" fill="#fff6ea" />)}{[0, 90, 180, 270].map((a) => <path key={a} transform={`rotate(${a})`} d="M0 -14C-22 -36 -24 -66 0 -80C24 -66 22 -36 0 -14Z" fill="#f2c5c9" />)}{Array.from({length: 18}, (_, i) => <g key={i} transform={`rotate(${i * 20})`}><path d="M0 0V-58" stroke="#d9304f" strokeWidth={5} strokeLinecap="round" /><circle cy={-62} r={6} fill="#f9d06a" /></g>)}</>}<g opacity={0}>{r}</g></g>;
+  const items: React.ReactNode[] = [];
+  for (let j = -1; j < 6; j++) for (let i = -2; i < 10; i++) { const dir = j % 2 ? 1 : -1, sft = dir * t * 3 * D, ii = ((i % 3) + 3) % 3, x0 = i * D + (Math.abs(j) % 2) * (D / 2), span = 12 * D, x = (((x0 + sft + 2 * D) % span) + span) % span - 2 * D, y = j * 236 + 60, k = ii, a = (j * 37 + ii * 60) + dir * t * 120 * (k === 0 ? 3 : 0) + (k ? wave(t, 1, ii * 0.3 + j * 0.2) * 12 : 0), s = 1 + 0.07 * wave(t, 2, (x + y) / 1200); items.push(<g key={j + '-' + i} transform={`translate(${x.toFixed(1)} ${y})`}><ellipse cx={14} cy={20} rx={116 * s} ry={100 * s} fill="#062a20" opacity={0.4} /><g transform={`rotate(${a}) scale(${s})`}>{sl(0, k)}</g></g>); }
+  return (
+    <AbsoluteFill style={{background: G}}><Svg><rect width={W} height={H} fill={G} />{[0, 1, 2, 3, 4, 5].map((j) => <rect key={j} y={j * 236 - 58} width={W} height={236} fill={j % 2 ? '#145a46' : '#0f4a3a'} />)}{items}</Svg></AbsoluteFill>
+  );
+};

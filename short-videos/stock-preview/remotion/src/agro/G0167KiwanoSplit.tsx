@@ -1,0 +1,20 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** 3D-look: kiwano bertanduk; irisan membuka, jeli hijau neon berdenyut keluar dengan biji. */
+export const G0167KiwanoSplit: React.FC = () => {
+  const t = useT(), pu = 0.5 + 0.5 * wave(t, 2), horns = (rx: number, ry: number, n: number, id: string, s0 = 0) => R(40 + s0, n, (r, i) => { const a = (i / n) * TAU + 0.1, x = Math.cos(a) * rx, y = Math.sin(a) * ry, l = 44 + r() * 20, d = Math.atan2(y / ry, x / rx); return <path key={id + i} d={`M${x + Math.cos(d + 1.57) * 26} ${y + Math.sin(d + 1.57) * 26}Q${x + Math.cos(d) * l * 0.4} ${y + Math.sin(d) * l * 0.4} ${x + Math.cos(d) * l} ${y + Math.sin(d) * l}Q${x + Math.cos(d) * l * 0.3} ${y + Math.sin(d) * l * 0.3} ${x + Math.cos(d - 1.57) * 26} ${y + Math.sin(d - 1.57) * 26}Z`} fill="url(#sk)" stroke="#d9760f" strokeWidth={3} strokeLinejoin="round" />; });
+  const JL = R(6, 60, (r, i) => { const a = i * 2.39996, q = Math.sqrt((i + 0.5) / 60); return [Math.cos(a) * q, Math.sin(a) * q, r(), r()]; });
+  return (
+    <AbsoluteFill style={{background: '#f2f7e6'}}><Svg>
+      <defs>{rg('b', [[0, '#ffffff'], [0.6, '#eef6d9'], [1, '#c9dfa5']], 0.35, 0.4, 0.9)}{rg('sk', [[0, '#ffd25a'], [0.5, '#f79a1f'], [1, '#c95a0a']], 0.36, 0.28, 0.85)}{rg('fl', [[0, '#d9ff6a'], [0.6, '#7fd92a'], [1, '#3f9a1a']], 0.4, 0.4, 0.7)}{rg('jl', [[0, '#f4ffc0', 0.95], [0.5, '#b5f24a', 0.85], [1, '#5fb51f', 0.9]], 0.36, 0.3, 0.8)}{rg('sh', [[0, '#3a5a1a', 0.5], [1, '#3a5a1a', 0]])}</defs><rect width={W} height={H} fill="url(#b)" />
+      <ellipse cx={740} cy={960} rx={640} ry={70} fill="url(#sh)" />
+      <g transform={`translate(420 500) rotate(${-64 + wave(t, 1) * 3}) scale(.84)`}>{horns(420, 250, 18, 'a')}<ellipse rx={426} ry={256} fill="url(#sk)" />{R(7, 26, (r, i) => { const a = r() * TAU, q = Math.sqrt(r()) * 0.8, x = Math.cos(a) * 426 * q, y = Math.sin(a) * 256 * q; return <g key={i} transform={`translate(${x} ${y})`}><ellipse cx={4} cy={9} rx={28} ry={21} fill="#b55208" opacity={0.5} /><path d={`M-24 6Q-8 -12 ${x * 0.08} ${y * 0.16 - 46}Q10 -12 24 6Q0 20 -24 6Z`} fill="#ffb53a" /><path d={`M-12 0Q-5 -14 ${x * 0.08} ${y * 0.16 - 38}`} stroke="#fff0b5" strokeWidth={5} fill="none" strokeLinecap="round" /></g>; })}<path d="M-330 -60Q-240 -180 -60 -206" stroke="#fff" strokeWidth={22} opacity={0.5} fill="none" strokeLinecap="round" /></g>
+      <g transform={`translate(840 610) rotate(${wave(t, 1, 0.3) * 4}) scale(${1 + pu * 0.02})`}>{horns(330, 312, 20, 'b', 3)}<circle r={334} fill="url(#sk)" /><circle r={300} fill="#f9e59a" /><circle r={284} fill="url(#fl)" />{[30, 150, 270].map((a) => <path key={a} transform={`rotate(${a})`} d="M-9 0L-4 -276H4L9 0Z" fill="#e9ffc0" opacity={0.75} />)}
+        {JL.map(([x, y, r, p], i) => { const g = 1 + 0.1 * wave(t, 2, Math.hypot(x, y) * 0.5), X = x * 256 * (1 + pu * 0.03), Y = y * 256 * (1 + pu * 0.03), a = (Math.atan2(y, x) * 180) / Math.PI; return <g key={i} transform={`translate(${X.toFixed(1)} ${Y.toFixed(1)}) rotate(${a.toFixed(1)}) scale(${g.toFixed(3)})`}><ellipse rx={31 + r * 6} ry={20 + p * 4} fill="url(#jl)" stroke="#4fa51f" strokeWidth={2} /><ellipse cx={2} rx={17} ry={8} fill="#fffde0" stroke="#8fae4a" strokeWidth={2.4} /><ellipse cx={-10} cy={-9} rx={8} ry={4} fill="#fff" opacity={0.9} /></g>; })}</g>
+      {R(9, 9, (r, i) => { const u = (t * 2 + i / 9) % 1, a = -0.9 + r() * 1.3, d = 320 + u * (190 + r() * 260), x = 840 + Math.cos(a) * d, y = 610 + Math.sin(a) * d + u * u * 260, s = Math.min(1, u * 5) * Math.min(1, (1 - u) * 5) * (0.9 + r() * 0.5); return <g key={i} transform={`translate(${x} ${y}) rotate(${u * 200 + r() * 200}) scale(${s})`}><path d={sm([-40, 0, -24, -24, 10, -26, 40, -6, 34, 18, 0, 26, -30, 18])} fill="url(#jl)" stroke="#4fa51f" strokeWidth={2} /><ellipse cx={4} rx={18} ry={9} fill="#fffde0" stroke="#8fae4a" strokeWidth={2.4} /><ellipse cx={-12} cy={-12} rx={9} ry={5} fill="#fff" /></g>; })}
+    </Svg></AbsoluteFill>
+  );
+};
