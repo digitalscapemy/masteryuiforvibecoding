@@ -1,11 +1,11 @@
 # superai-11: latihan dan pembelajaran (Z0501–Z0550)
-- Z0501-CircleLabyrinth: bola mencari jalan dalam labirin bulat | cincin berputar, bola masuk ke pusat | meja | atas | papercut | krim, pirus, emas | kanan
+- Z0501-BeadMaze: permainan manik di dawai berliku | manik meluncur mengikut dawai | bilik | depan | mainan kayu | merah, biru, kuning, kayu | kanan
 - Z0502-LossValley: bola menuruni landskap kehilangan | bola bergolek, permukaan berputar perlahan | ruang | perspektif | wireframe 3D canvas | gelap, teal ke pink | atas
 - Z0503-CheckerGarden: papan dam dengan buah batu bermain sendiri | buah melompat | taman | isometrik | isometrik | hijau, gading, hitam | kiri atas
 - Z0504-InfluenceStones: batu hitam putih menyebar pengaruh di grid | batu muncul berselang, wilayah berubah | papan kayu | atas | fotorealistik gradient | kayu kuning, hitam, putih | kanan
 - Z0505-FinToWheel: evolusi ikan ke makhluk berkaki ke kenderaan | barisan berjalan, bentuk bertukar | latar kertas | sisi | ukiran kayu | hitam, krim, merah | atas
 - Z0506-LadderClouds: bola cahaya mendaki tangga antara awan, tergelincir dan naik lagi | bola naik turun | langit | sisi | buku cerita | biru muda, pink, kuning | kanan
-- Z0507-MarbleRun: larian guli dengan ganjaran loceng | guli bergolek, loceng berayun | bilik mainan | depan | claymation | merah, biru, kuning, krim | kiri atas
+- Z0507-WindupDuck: itik mainan belajar berjalan melepasi bonggol | itik bergoyang, kunci berputar | bilik mainan | sisi | claymation | kuning, biru, krim | atas
 - Z0508-BalanceStack: magnet menyusun blok tidak sekata hingga seimbang | blok turun, menara condong dan stabil | latar | depan | bauhaus | koral, navy, mustard | kanan
 - Z0509-TrussTrials: jambatan kekuda bertambah baik setiap generasi | batang muncul, beban melintas | lembah | sisi | blueprint | biru, putih, jingga | atas
 - Z0510-HopperStrobe: robot roda melompat halangan dengan bayang strobo | lompatan berulang, jejak lengkung | studio | sisi | strobo | hitam, putih, hijau | atas
@@ -25,8 +25,8 @@
 - Z0524-CurveFitting: lengkung kapur menyesuaikan titik | lengkung bergerak ke padanan | papan hitam | depan | papan kapur | hitam, putih, pink | atas
 - Z0525-BatchBakery: dulang biskut bentuk melalui ketuhar | dulang bergerak, biskut menguning | dapur kilang | isometrik | isometrik | krim, teal, perang | atas
 - Z0526-CheckpointRegatta: kapal layar melepasi boya berbendera kosong | kapal belayar, ombak | laut | sisi | poster retro | navy, merah, krim | langit
-- Z0527-DistillFlasks: penyulingan dari kelalang besar ke kecil | cecair mendidih, titisan | makmal | depan | kaca gradient | hijau, ungu, kelabu | kanan
-- Z0528-StudentCranes: bangau kertas besar ditiru bangau kecil | sayap besar mengepak, kecil mengikut lewat | langit | sisi | origami | merah, putih, biru pudar | kiri atas
+- Z0527-NestingOwls: burung hantu bersusun dari besar ke kecil berkongsi cahaya | bahagian atas terangkat bergilir | rak | depan | kilat lakuer | merah, hijau, emas | atas
+- Z0528-OrigamiFrogs: katak kertas besar melompat ditiru katak kecil | lompatan berturut | kolam kertas | sisi | origami | hijau, putih, pink | atas
 - Z0529-RadialPhylogeny: pokok evolusi radial bercabang | cabang tumbuh, cahaya mengalir | latar hitam | depan | ilustrasi saintifik | hitam, spektrum lembut | sudut
 - Z0530-CratePusher: robot kecil menolak peti ke petak | robot bergerak berlangkah | gudang | atas | pixel art | biru, jingga, kelabu | kanan
 - Z0531-UnicycleBot: robot roda satu belajar imbang di atas tali | badan condong, tali melentur | bandar senja | sisi | pop art | kuning, pink, biru | atas
@@ -46,6 +46,6 @@
 - Z0545-ShapeSorter: kotak mainan pengisih bentuk | bentuk jatuh ke lubang yang betul | bilik | serong | mainan kayu | kayu, merah, kuning, biru | kanan atas
 - Z0546-SoftSwimmers: makhluk lembut berevolusi berenang lebih laju | badan mengembang, tentakel | laut dalam | sisi | gradient fantasi | biru gelap, koral, limau | atas
 - Z0547-PlateLifter: mesin mengangkat cakera pemberat | bar naik turun, hidraulik | gim industri | depan | industri realistik | arang, kuning, krom | atas
-- Z0548-TangramSolver: kepingan tangram membentuk haiwan | kepingan bergerak antara bentuk | latar | atas | flat geometri | tujuh warna, krim | kanan
-- Z0549-KnotUntangle: simpulan tali terurai sendiri | tali bergerak dari simpul ke bulatan | latar | depan | tali gradient | nila, ambar, krim | sudut
+- Z0548-PatternBlocks: blok corak geometri membina bunga heksagon | blok bergerak ke tempatnya | latar | atas | flat geometri | enam warna, krim | kanan
+- Z0549-YarnPathfinder: bebola benang bergolek melukis laluan | bebola berputar, benang membentuk gelung | lantai | serong | tali gradient | nila, ambar, krim | atas
 - Z0550-TowerDiscs: cakera berpindah antara tiga tiang | cakera diangkat dan diletak | meja | depan | mainan kayu | walnut, pelangi lembut | atas

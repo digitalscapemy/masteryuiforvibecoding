@@ -2,22 +2,22 @@
 - Z0551-AntBridge: semut robot membina jambatan dengan badan | semut berjalan, jambatan melentur | jurang daun | sisi | papercut | hijau, hitam, jingga | atas
 - Z0552-FireflySync: kelip-kelip menyegerakkan kelipan | kelipan dari rawak ke serentak | padang malam | sisi | gradient fantasi | hijau gelap, kuning | langit
 - Z0553-LampCouncil: lampu meja bermesyuarat mengelilingi meja | lampu menunduk dan menyala bergilir | bilik | isometrik | isometrik | ungu, kuning, putih | atas kanan
-- Z0554-DuskMurmuration: kawanan burung membentuk bentuk di senja | kawanan berpusar | paya | sisi | simulasi zarah | jingga, ungu, hitam | bawah
-- Z0555-PneumaticPost: kapsul mesej dalam rangkaian tiub udara | kapsul meluncur, injap berputar | bangunan | keratan | steampunk | loyang, hijau, maroon | atas
+- Z0554-MicrobotTools: mikrobot berkumpul jadi gear, kunci dan roda | zarah bertukar bentuk | ruang | depan | simulasi zarah | jingga, ungu gelap | kiri
+- Z0555-SignalTowers: menara semafor menghantar isyarat lengan | lengan berayun berantai, wap | bukit | sisi | steampunk | loyang, hijau, maroon | atas
 - Z0556-SelfOrchestra: alat muzik bermain sendiri dipandu cahaya | busur bergerak, gelombang emas | pentas | depan | art deco | hitam, emas, hijau | atas
-- Z0557-TugFleet: kapal tunda menarik orb gergasi | kapal bergoyang, tali tegang | pelabuhan | serong | gouache | biru, merah, kuning | langit
+- Z0557-ElephantHaul: gajah mekanikal menarik orb gergasi bersama | kaki melangkah, orb bergolek | padang | sisi | gouache | biru, merah, kuning | langit
 - Z0558-KitchenBrigade: robot dapur bekerjasama memasak | kuali melambung, tangan mekanikal mengacau | dapur | depan | flat vektor | putih, merah, pudina | atas
 - Z0559-ModularCubes: kiub modular berpindah membina bentuk baru | kiub meluncur dan naik | ruang putih | isometrik | isometrik | putih, oren | kiri atas
-- Z0560-SlimeNetwork: kulat lendir menghubung titik makanan | urat mengembang, denyut aliran | piring | atas | organik makro | kuning, hitam | tepi
+- Z0560-OilDroplets: titisan minyak bertukar warna sesama jiran | titisan bergerak dan berdenyut | cecair | atas | organik makro | pirus, emas, magenta | tepi
 - Z0561-RowingShells: bot dayung tanpa pendayung, dayung serentak | dayung mengayun, bot maju | tasik | atas | minimal atas | teal, putih, merah | kanan
 - Z0562-PlanetaryGears: gear pelbagai bahan berputar bersama | set gear planet berputar | latar | depan | fotorealistik gradient | loyang, keluli, biru | kiri
 - Z0563-MaypoleRibbons: reben dianyam mengelilingi tiang oleh bola penari | bola berselang-seli, anyaman | padang | serong | 3D canvas | pelangi pastel, hijau | atas
 - Z0564-DroneMosaic: dron memasang jubin membentuk matahari | dron turun naik, jubin dipasang | dinding | depan | mozek | biru, kuning, putih | kanan
 - Z0565-CraneShipyard: kren bekerjasama membina kapal | kren berayun, plat diangkat | limbungan | sisi | poster retro | merah, teal, krim | langit
-- Z0566-ParcelSorters: pengisih memindahkan bungkusan antara tali sawat | bungkusan bercabang | hab | isometrik | isometrik | kelabu, kuning, biru | kiri atas
+- Z0566-CanalLocks: pintu air berperingkat bekerjasama menaikkan bot | air naik turun, pintu terbuka | terusan | isometrik | isometrik | batu, biru, merah | kiri atas
 - Z0567-SchoolAsOne: ikan kecil membentuk ikan besar | kawanan berenang, bentuk beralun | laut | sisi | linocut | biru, putih, merah | atas
 - Z0568-SatelliteRelay: satelit menyerah baton cahaya mengelilingi planet | satelit mengorbit, cahaya melompat | angkasa | serong | fotorealistik gradient | hitam, biru, ambar | atas kiri
-- Z0569-TermiteSpire: anai-anai robot membina menara | pekerja bergerak dalam terowong | savana | keratan | keratan rentas | merah tanah, biru langit | langit
+- Z0569-BeaverBots: memerang robot membina empangan | kayu dihantar, air mengalir | sungai | keratan | keratan rentas | biru, perang, hijau | langit
 - Z0570-SphereBallet: sfera menari dalam formasi | formasi bertukar | lantai | atas | minimal 3D | pink, putih, burgundy | tepi
 - Z0571-HexReconfigure: jubin heksagon bertukar susunan | heksagon berpusing mengelilingi jiran | lantai | atas | geometri hex | hijau tua, pudina, emas | kanan
 - Z0572-BarterStalls: gerai robot bertukar barang di pasar | barang melompat antara gerai | pasar | depan | kertas kraf | kraft, merah, teal | atas
@@ -36,14 +36,14 @@
 - Z0585-TelescopeAssembly: dron memasang teleskop | bahagian bercantum | pelan | sisi | blueprint | biru, putih | kiri
 - Z0586-NeonCouriers: kurier cahaya di grid bandar | jejak cahaya berbelok | bandar | isometrik | neon | hitam, pink, teal | atas
 - Z0587-GlassToolRosette: roset alat kerja dalam kaca warna | roset berputar perlahan, cahaya beralih | dinding | depan | kaca warna | merah, hijau, biru, emas | sisi
-- Z0588-QuiltPatches: tampalan kain bercantum menjadi selimut | tampalan datang dan dijahit | meja | atas | sulaman | pastel, denim, merah | kanan
+- Z0588-LaceBobbins: gelendong bekerjasama menganyam renda | gelendong berselang-seli, renda turun | bantal renda | atas | sulaman | putih, biru denim, kayu | kanan
 - Z0589-PixelAssembly: bot piksel memasang roket di kilang | tali sawat, lengan bergerak | kilang | sisi | pixel art | navy, cyan, merah | atas
 - Z0590-ChalkPlaybook: pelan gerakan bulatan dan segi tiga di papan | anak panah dilukis, penanda bergerak | papan | depan | papan kapur | hijau, putih, oren | kiri
 - Z0591-HeliostatField: cermin memfokus cahaya ke menara | cermin menoleh, sinar bergerak | gurun | serong | poster gradient | jingga, biru, putih | langit
-- Z0592-PinwheelChorus: kincir kertas menghantar gelombang angin | kincir berputar beralun | dinding | depan | kertas berlapis | pastel enam warna | bar bawah
+- Z0592-WeathervaneChorus: penunjuk angin di bumbung bergerak beralun | anak panah menoleh berantai | bandar lama | depan | kertas berlapis | pastel senja | langit
 - Z0593-SnakeKnotters: robot ular mengikat simpulan bersama | badan meluncur dalam jalinan | latar | atas | claymation | hijau, pink, kuning | sudut
 - Z0594-ClockMice: tikus membaiki jam bersama | gear berputar, tikus menolak dan berlari | dalam jam | keratan depan | ukiran tembaga | krim, sepia, merah | kanan
-- Z0595-VoxelTree: dron kecil membina pokok voksel | voksel turun, pokok lengkap | pulau | isometrik | voxel | hijau, pink, biru | langit
+- Z0595-VoxelWhale: dron kecil membina paus voksel | voksel turun, paus lengkap | laut | isometrik | voxel | biru, putih, pink | langit
 - Z0596-TinCanNetwork: tin telefon tali berkongsi getaran | tali bergetar, denyut berpindah | latar | depan | risograph | oren, biru, krim | atas
 - Z0597-ConsensusTubes: bola undi mengisi tiub kaca hingga sepakat | bola jatuh, tiub terisi | makmal | depan | kaca gradient | putih, hijau, ungu | atas
 - Z0598-FerroDroplets: titisan ferrofluid bekerjasama bercantum | duri naik, titisan bergabung | piring | serong | organik makro | hitam, emas, putih | atas

@@ -1,7 +1,7 @@
 # superai-10: penglihatan, pendengaran, deria mesin (Z0451–Z0500)
 - Z0451-CompoundEye: mata majmuk mesin, setiap faset melihat bunga berlainan | faset menyala beralun | makro | dekat | makro gradient | hijau zamrud, magenta | kanan
-- Z0452-CochleaWave: koklea mesin logam dengan gelombang berjalan | sel bergetar sepanjang lingkaran | ruang gelap | serong | 3D canvas | tembaga, biru | kiri
-- Z0453-LidarForest: hutan sebagai awan titik lidar | satah imbasan menyapu, kamera melayang | hutan | dari udara rendah | awan titik | hitam, hijau ke ungu | langit
+- Z0452-HairCellMeadow: padang bulu deria yang melentur oleh bunyi | gelombang melentur bulu, hujung menyala | mikroskopik | serong | 3D canvas | tembaga, biru | langit
+- Z0453-LidarCavern: gua stalaktit sebagai awan titik | satah imbasan menyapu, kamera beralun | gua | dalam | awan titik | hitam, hijau ke ungu | tengah
 - Z0454-EdgeWiper: bekas buah dan jag ditukar jadi garis tepi | bar menyapu, sebelah lukisan sebelah garis | meja | depan | lukisan lawan garis | oker, zaitun, putih | atas
 - Z0455-FruitFrames: kotak pengesanan mengikuti buah atas tali sawat | buah bergerak, kotak mengunci | kilang | sisi | flat vektor | pudina, jingga, merah | atas
 - Z0456-SonarManta: pari robot memancar gelombang sonar | sayap mengepak, gelang gema | laut dalam | atas serong | gradient fantasi | biru dalam, cyan | kiri atas
@@ -39,7 +39,7 @@
 - Z0488-ChladniSand: corak pasir getaran pada plat logam | pasir berpindah antara corak | makmal gelap | atas serong | simulasi zarah | tembaga hitam, pasir | kiri
 - Z0489-CanyonEcho: gelang bunyi memantul di ngarai berlapis | lapisan kertas bergema warna | ngarai | depan | papercut | jingga, merah, ungu | tengah atas
 - Z0490-WebListener: labah-labah robot merasa getaran jaring berembun | getaran merambat, embun berkilau | subuh | depan | dakwat ink wash | kelabu biru, perak | kanan
-- Z0491-SatelliteSwath: satelit mengimbas jalur ladang dan sungai | jalur bergerak, warna analisis muncul | bumi dari atas | atas | fotogrametri atas | hijau, coklat, magenta | kanan bawah
+- Z0491-ReefScanner: kapal selam kecil memetakan terumbu karang | jalur imbasan bergerak, warna analisis muncul | terumbu | atas | pemetaan atas | turquoise, koral, magenta | kanan bawah
 - Z0492-GlassIris: iris mata kaca warna berputar | panel iris berputar, pupil mengembang | dinding | depan | kaca warna | nilam, hijau, emas | sisi
 - Z0493-NeonTuner: penala isyarat dengan tiub neon gelombang | gelombang neon bertukar frekuensi | dinding konkrit | depan | neon | oren, biru, kelabu | atas
 - Z0494-PeacockSensors: bulu merak bersulam dengan mata sensor | mata bulu berkelip, bulu beralun | kain satin | depan | sulaman | biru merak, emas, hijau | bawah
@@ -47,5 +47,5 @@
 - Z0496-FruitSlices: delima diimbas hirisan demi hirisan | satah imbasan turun, hirisan terpapar | latar gelap | serong | volumetrik | delima, cyan, hitam | kanan
 - Z0497-IllusionRings: cincin ilusi optik menguji mata mesin | jubin cincin berputar berlawanan | latar | depan | op art | hitam, putih, kuning | sudut
 - Z0498-NormalMapElephant: gajah poligon diwarna ikut arah permukaan | gajah berputar | ruang kosong | depan | low-poly | lilac, hijau, pink | kiri
-- Z0499-TuningForks: barisan tala bunyi bergetar bersama | garpu bergetar, gelombang udara | meja | depan | fotorealistik gradient | loyang, maroon | atas
-- Z0500-MothLens: rama-rama malam mengelilingi kanta lampu | rama-rama mengorbit, sayap mengepak | malam | depan | cat air | nila, ambar, debu pink | kiri
+- Z0499-GlassHarp: gelas air beresonans dan dibaca sensor | permukaan air beriak, gelombang udara | meja | depan | fotorealistik gradient | kaca, maroon, emas | atas
+- Z0500-MimosaTouch: daun semalu menguncup bila disentuh titisan | daun lipat buka berantai | latar lembut | depan | cat air | hijau, ros, krim | kiri
