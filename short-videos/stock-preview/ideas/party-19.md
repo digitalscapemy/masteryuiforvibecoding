@@ -1,0 +1,53 @@
+# party-19: watak haiwan dan objek meraikan (C0901–C0950)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- C0901-PuffinTapDance: burung puffin menari tap di tebing | kaki mengetuk bergilir, kepala berpusing | tebing laut | sisi | vektor rata dingin | biru, putih, oren | atas
+- C0902-BadgerBanjo: luak memetik banjo | petikan, kaki mengetuk | padang cendawan | depan | cat air | coklat, kuning, hijau | kiri
+- C0903-CactusMaracas: kaktus berpasu menari dengan marakas | goyang pinggul | tingkap gurun | depan | clay 3D | hijau, terakota | kanan
+- C0904-OctopusJuggler: sotong kurita melambung bola parti | bola berputar antara lengan | dasar laut | depan | gouache laut | ungu, teal | atas
+- C0905-OstrichSkipRope: burung unta bermain lompat tali | tali berputar, kaki panjang melompat | pantai petang | sisi | rata tropika | pink, turquoise | atas
+- C0906-LlamaShades: llama berkaca mata dengan topi kon | mengunyah, kepala bergoyang | studio | potret | low-poly | krim, ungu, kuning | kiri
+- C0907-SlothBunting: sloth di dahan memegang tali bendera | berayun perlahan, berkelip | hutan | depan | papercut hutan | hijau, coklat, pink | bawah
+- C0908-CatGiftBox: kucing muncul dari kotak hadiah | melompat keluar, menjeling | bilik | depan | kartun garis tebal | oren, biru | kanan
+- C0909-CorgiStroll: corgi bertopi berjalan dengan belon | berjalan di tempat, latar bergerak | taman | sisi | pixel art | hijau, oren | atas
+- C0910-FrogChoir: koir katak atas daun teratai | kantung suara mengembang bergilir | kolam malam | depan | kaca warna | hijau, biru, kuning | atas
+- C0911-ArmadilloRoll: armadilo bergolek jadi bola menarik pita | bergolek melintas, pita berkibar | latar cetak | sisi | risograph | biru, pink, kuning | atas kanan
+- C0912-BearHoneyToast: dua beruang melaga balang madu | toast, madu terpercik | hutan | depan | felt | coklat, kuning | atas
+- C0913-GiraffeGarland: zirafah berleher panjang berlilit lampu | leher beralun, lampu kejar | savana senja | depan | gradien senja | jingga, ungu | tengah
+- C0914-AntPicnicParade: semut berarak membawa strawberi dan keju | berarak berbaris, kaki melangkah | daun dan rumput | sisi makro | gouache makro | hijau, merah, kuning | atas
+- C0915-OwlTambourine: burung hantu menggoncang rebana kecil | goncang ikut rentak, bulu mengembang | dahan malam | depan | ukiran kayu | hitam, krim, kuning | atas
+- C0916-AxolotlBubbles: axolotl bertopi parti meniup gelembung | insang beralun, gelembung naik | akuarium | depan | bergradien bawah air | pink, biru | kanan
+- C0917-StarfishJumps: tapak sulaiman bersenam lompat bintang | membuka menutup lengan, melompat | pantai | depan | cetakan skrin | merah, pasir, aqua | atas
+- C0918-RadioBop: radio retro berkaki menari | pembesar berdenyut, kaki melompat | rak dapur | depan | retro 50-an | mint, merah, krim | kiri
+- C0919-TeapotWaltz: teko dan cawan berdansa waltz | berputar mengelilingi satu sama lain | meja bilik teh | 3/4 | porselin biru putih | biru kobalt, putih | tepi
+- C0920-CheeseMice: tikus mengelilingi roda keju berlilin | melompat ikut giliran | bawah lantai | sisi | buku cerita | kuning, kelabu | atas
+- C0921-DancingSocks: stoking berjalan menari tap | melompat berpasangan | lantai kayu | sisi | tekstil kait | merah, hijau, navy | atas
+- C0922-AvocadoHighFive: dua belah avokado berlaga | melompat dan berlaga, biji berpusing | latar polos | depan | kawaii rata | hijau, pink | atas
+- C0923-PineappleHeadphones: nanas berfon kepala | mengangguk, gelombang bunyi | latar halftone | depan | pop art | kuning, magenta, sian | kanan
+- C0924-CloudConfetti: awan tersenyum menurunkan pita kecil | terapung, menurunkan pita warna | langit pastel | depan | kawaii 3D lembut | pastel | bawah
+- C0925-TrafficLightDisco: lampu isyarat menari | membengkok, lampu bertukar ikut rentak | simpang malam | depan | vektor malam bercahaya | merah, kuning, hijau, navy | kanan
+- C0926-PaintRollerPals: dua roller cat berwajah melukis jalur pelangi | bergolek naik turun meninggalkan jalur | dinding | depan | ilustrasi 70-an | pink, kuning, teal | tengah
+- C0927-UmbrellaBallet: payung berkaki berputar balet | berputar dan melompat | pentas hujan | depan | art nouveau | biru, emas, merah | tengah
+- C0928-PencilBand: pensel warna berarak dengan dram | berbaris, hentak dram | buku nota | sisi | krayon | pelangi, kertas | atas
+- C0929-LaundryJive: mesin basuh bergoyang penuh stoking | dram berputar, badan melompat | dobi | depan | 3D rata berkilat | putih, aqua, kuning | kiri
+- C0930-BeeFlowerDance: lebah menari keliling bunga matahari | terbang corak lapan | padang | depan | line art berwarna | kuning, hitam, krim | kanan
+- C0931-DucklingBoots: anak itik berbut hujan melompat lopak | melompat, percikan | jalan hujan | sisi | ilustrasi lembut hujan | kuning, biru kelabu | atas
+- C0932-OtterFloat: memerang terapung berpaut membawa kek cawan | terapung lembut beralun | teluk malam | atas | noir bercahaya | biru malam, kuning | kiri
+- C0933-KoalaHugGift: koala memeluk hadiah di pokok | memeluk, telinga bergerak | eucalyptus | depan | pastel kapur | kelabu, hijau, merah | kiri
+- C0934-MantaRibbons: pari manta berenang membawa pita di ekor | sayap mengepak, pita beralun | laut | atas | quilling kertas | biru, putih, pelbagai | kanan
+- C0935-StreamerLion: singa dengan surai reben | surai beralun, mata berkelip | latar rata | depan | papercraft jejari | jingga, kuning, merah | kiri
+- C0936-ParrotRow: burung kakak tua mengangguk berbaris di dahan | mengangguk gelombang | hutan tropika | depan | blok warna geometri | merah, biru, kuning, hijau | atas
+- C0937-CrocodileBlower: buaya meniup peniup parti | peniup membuka dan menggulung | paya | sisi | buku bergambar linocut | hijau, kuning | atas
+- C0938-HamsterTubes: hamster melalui tiub warna ke bilik pesta | berlari dalam tiub berliku | sangkar mewah | keratan sisi | keratan rentas | kuning, biru, kayu | kanan
+- C0939-PandaHula: panda bermain gelung hula | gelung berputar di pinggang | buluh | depan | dakwat sumi | hitam, putih, merah | kanan
+- C0940-ZebraRibbons: zebra berjalur yang jalurnya jadi pita | jalur mengalir keluar jadi pita | latar op art | sisi | op art | hitam, putih, pink | kanan
+- C0941-FoxMarshmallow: musang membakar marshmallow di unggun | memutar batang, percik api naik | hutan musim luruh | sisi | buku cerita senja | oren, ungu | atas
+- C0942-JellyfishRave: obor-obor bercahaya menari ikut rentak | mengembang, cahaya bertukar | laut dalam | depan | bioluminesen | ungu, sian, hitam | tiada
+- C0943-SquirrelSeesaw: tupai bermain jongkang-jongkit cendawan dan buah oak | naik turun bergilir | hutan | sisi | musim luruh bertekstur | coklat, oren | atas
+- C0944-FuzzyMonsters: raksasa bulu kecil melompat | melompat, mata berkelip | latar polos | depan | bulu canvas | turquoise, ungu, oren | atas
+- C0945-GhostPals: hantu kecil comel berpesta dengan topi | terapung, berpegang bendera | malam ungu | depan | lutsinar pastel | ungu, putih | bawah
+- C0946-ChickHatch: anak ayam menetas dengan topi kon | telur retak, kepala keluar | jerami | depan | clay pastel | kuning, putih, krim | atas
+- C0947-IceCubePals: kiub ais menari dalam gelas | melanggar, buih naik | bar | dekat | kaca sejuk | biru, lemon | kiri
+- C0948-BurgerBand: burger, kentang dan soda bermain gitar dan dram | bermain ikut rentak | pentas | depan | poster makanan retro | merah, mustard | atas
+- C0949-BunnyTrampoline: arnab melompat atas trampolin | lompat bergilir, kain melendut | taman | sisi | squash kartun | hijau, putih, ungu | atas
+- C0950-TurtleTower: kura-kura bertindan menimbang bola | mengimbang condong | pantai | depan | ilustrasi corak cangkerang | hijau, pasir | kanan

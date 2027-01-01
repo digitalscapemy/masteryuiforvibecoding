@@ -1,0 +1,44 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+type C2 = CanvasRenderingContext2D;
+/** Canvas deterministik, unit lukisan 1920x1080. */
+const Cv: React.FC<{draw: (c: C2) => void}> = ({draw}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null), q = typeof window === 'undefined' ? 1 : Math.min(2, window.devicePixelRatio);
+  React.useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(q, 0, 0, q, 0, 0); c.clearRect(0, 0, W, H); c.save(); c.lineCap = c.lineJoin = 'round'; draw(c); c.restore(); });
+  return <canvas ref={ref} width={W * q} height={H * q} style={{position: 'absolute', width: W, height: H}} />;
+};
+type V3 = [number, number, number];
+const mod = (a: number, b = 1) => ((a % b) + b) % b;
+const lerp = (a: number, b: number, u: number) => a + (b - a) * u;
+const clamp = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const rgb = (h: string) => { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; };
+const al = (h: string, a: number) => { const p = rgb(h); return `rgba(${p[0]},${p[1]},${p[2]},${clamp(a).toFixed(3)})`; };
+const stops = (g: CanvasGradient, s: string) => { s.split(',').forEach((q) => { const [o, k, a] = q.trim().split(' '); g.addColorStop(+o, a ? al(k, +a) : k); }); return g; };
+const lg = (c: C2, x0: number, y0: number, x1: number, y1: number, s: string) => stops(c.createLinearGradient(x0, y0, x1, y1), s);
+/** Lukis laluan SVG. */
+const P = (c: C2, d: string, f?: string | CanvasGradient | CanvasPattern | null, s?: string | CanvasGradient, w = 2) => { const p = new Path2D(d); if (f) { c.fillStyle = f; c.fill(p); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(p); } };
+const E = (c: C2, x: number, y: number, rx: number, ry: number, f?: string | CanvasGradient | null, s?: string | CanvasGradient, w = 2, rot = 0) => { c.beginPath(); c.ellipse(x, y, Math.abs(rx), Math.abs(ry), rot, 0, TAU); if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const B = (c: C2, x: number, y: number, w: number, h: number, r: number, f?: string | CanvasGradient | CanvasPattern | null, s?: string, lw = 2) => { c.beginPath(); c.roundRect(x, y, w, h, r); if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = lw; c.stroke(); } };
+const L = (c: C2, p: number[][], s: string | CanvasGradient, w: number, close = false, f?: string | CanvasGradient) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); if (close) c.closePath(); if (f) { c.fillStyle = f; c.fill(); } if (w) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const at = (c: C2, x: number, y: number, rot: number, sx: number, sy: number, f: () => void) => { c.save(); c.translate(x, y); c.rotate(rot); c.scale(sx, sy); f(); c.restore(); };
+const full = (c: C2, f: string | CanvasGradient | CanvasPattern) => { c.fillStyle = f; c.fillRect(0, 0, W, H); };
+/** Tekstur bintik halus yang pegun. */
+const grain = (() => { let o: HTMLCanvasElement | null = null; return (c: C2, a: number, s = 1) => { if (!o) { o = document.createElement('canvas'); o.width = o.height = 256; const g = o.getContext('2d')!, d = g.createImageData(256, 256), r = mulberry32(99); for (let i = 0; i < d.data.length; i += 4) { const v = r() > 0.5 ? 255 : 0; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = r() * 255; } g.putImageData(d, 0, 0); } c.save(); c.globalAlpha = a; const p = c.createPattern(o, 'repeat')!; c.scale(s, s); c.fillStyle = p; c.fillRect(0, 0, W / s, H / s); c.restore(); }; })();
+const rx = (a: number) => (p: V3): V3 => { const s = Math.sin(a), k = Math.cos(a); return [p[0], p[1] * k - p[2] * s, p[1] * s + p[2] * k]; };
+const ry = (a: number) => (p: V3): V3 => { const s = Math.sin(a), k = Math.cos(a); return [p[0] * k + p[2] * s, p[1], -p[0] * s + p[2] * k]; };
+
+/** kereta roller coaster melalui gelung; tren meluncur tanpa henti */
+const TR = (() => { const o: number[][] = [], add = (f: (u: number) => number[], n: number) => { for (let i = 0; i < n; i++) o.push(f(i / n)); }; const A: [number, number] = [-300, 620]; add((u) => [lerp(A[0], 900, u), 620 - 190 * Math.sin(u * Math.PI * 1.5 + 0.0) * (1 - u * 0.1) + (u > 0.66 ? (u - 0.66) * 90 : 0) + u * 40], 200); const e = o[o.length - 1]; add((u) => { const a = u * Math.PI * 0.5; return [lerp(e[0], 1240, Math.sin(a)), lerp(e[1], 880, 1 - Math.cos(a))]; }, 60); add((u) => { const a = TAU * u, R = 265 * (1 - 0.14 * Math.sin(a / 2)); return [1240 + R * Math.sin(a) + u * 70, 880 - R * (1 - Math.cos(a))]; }, 240); add((u) => [lerp(1310, 2250, u), 880 - 330 * Math.sin(u * Math.PI * 0.62) ** 2 * 1.0], 160); return o; })();
+const SL = (() => { const s = [0]; for (let i = 1; i < TR.length; i++) s.push(s[i - 1] + Math.hypot(TR[i][0] - TR[i - 1][0], TR[i][1] - TR[i - 1][1])); return s; })(), TLn = SL[SL.length - 1], pos = (d: number) => { let a = 0, b = SL.length - 1; while (b - a > 1) { const m = (a + b) >> 1; if (SL[m] < d) a = m; else b = m; } const u = (d - SL[a]) / (SL[b] - SL[a] || 1), i0 = Math.max(0, a - 2), i1 = Math.min(TR.length - 1, b + 2); return [lerp(TR[a][0], TR[b][0], u), lerp(TR[a][1], TR[b][1], u), Math.atan2(TR[i1][1] - TR[i0][1], TR[i1][0] - TR[i0][0])]; };
+export const C0857CoasterLoop: React.FC = () => {
+  const t = useT();
+  const draw = (c: C2) => {
+    full(c, lg(c, 0, 0, 0, H, '0 #3fa4e6,0.65 #a8dcf5,1 #e6f6f2')); const r = mulberry32(5); [[330, 200, 1], [980, 130, 0.7], [1650, 230, 1.1]].forEach(([x, y, s], i) => { const X = mod(x - t * 2300 * 1 + 300, 2300) - 300; void i; B(c, X - 130 * s, y, 260 * s, 54 * s, 27 * s, '#ffffffdd'); E(c, X - 30 * s, y, 62 * s, 62 * s, '#ffffffdd'); E(c, X + 48 * s, y + 8 * s, 46 * s, 46 * s, '#ffffffdd'); }); P(c, 'M0 820L260 650L460 790L760 610L1040 800L1330 640L1600 790L1920 660V1080H0Z', '#7fc4d8'); P(c, 'M0 900Q480 800 960 880T1920 860V1080H0Z', '#6fbf86'); for (let i = 0; i < 26; i++) { const x = r() * W, y = 890 + r() * 30, s = 0.7 + r() * 0.8; P(c, `M${x - 26 * s} ${y}L${x} ${y - 84 * s}L${x + 26 * s} ${y}Z`, ['#3f9a68', '#57b07a', '#2f8a5c'][i % 3]); } c.fillStyle = '#57a86f'; c.fillRect(0, 980, W, 100);
+    for (let i = 4; i < TR.length; i += 15) { const [x, y] = TR[i]; if (i > 262 && i < 498 && y < 840) continue; if (x < -40 || x > 1960) continue; L(c, [[x, y + 10], [x, 1000]], '#e6eef5', 9); L(c, [[x + 4, y + 10], [x + 4, 1000]], '#b9c9d8', 3); const j = TR[i + 15]; if (j && Math.abs(j[0] - x) < 130 && i % 30 === 4) for (let y1 = Math.max(y, j[1]) + 40; y1 < 980; y1 += 90) { L(c, [[x, y1], [j[0], Math.min(1000, y1 + 90)]], '#e6eef5', 4); L(c, [[j[0], y1], [x, Math.min(1000, y1 + 90)]], '#e6eef5', 4); } } for (const x of [965, 1520]) { L(c, [[x, 1000], [lerp(x, 1275, 0.55), 480]], '#e6eef5', 13); } L(c, [[1000, 620], [1030, 600]], '#e6eef5', 10); L(c, [[1540, 610], [1500, 600]], '#e6eef5', 10);
+    const line = (o: number, k: string, w: number) => { c.beginPath(); TR.forEach((p, i) => { const a = Math.atan2(TR[Math.min(i + 1, TR.length - 1)][1] - TR[Math.max(0, i - 1)][1], TR[Math.min(i + 1, TR.length - 1)][0] - TR[Math.max(0, i - 1)][0]); c.lineTo(p[0] - Math.sin(a) * o, p[1] + Math.cos(a) * o); }); c.strokeStyle = k; c.lineWidth = w; c.stroke(); }; for (let d = 0; d < TLn; d += 30) { const p = pos(d); L(c, [[p[0], p[1]], [p[0] - Math.sin(p[2]) * 22, p[1] + Math.cos(p[2]) * 22]], '#c92a36', 7); } line(24, '#a81f2c', 9); line(0, '#f2414c', 13); line(-3, '#ff8a8a', 4);
+    const NT = 2, CN = 6, KC = ['#ffc93a', '#2f5fc8', '#ffc93a', '#2f5fc8', '#ffc93a', '#2f5fc8']; for (let n = 0; n < NT; n++) for (let j = CN - 1; j >= 0; j--) { const g = mod(t * 2 + n / NT), sp = g + 0.018 * wave(t, 2, 0.1 + n / NT * 0), d = mod(sp) * (TLn + 700) - j * 92; if (d < 2 || d > TLn - 2) continue; const p = pos(d), k = KC[j]; at(c, p[0], p[1], p[2], 1, 1, () => { if (j < CN - 1) L(c, [[-52, -24], [-40, -24]], '#3a3a4a', 7); P(c, j ? 'M-40 -14H40V-46Q40 -56 30 -56H14L4 -34H-22L-28 -58H-34Q-42 -58 -42 -48Z' : 'M-40 -14H44Q66 -20 62 -34Q44 -58 14 -58L4 -34H-22L-28 -58H-34Q-42 -58 -42 -48Z', k); P(c, 'M-42 -28H52V-18H-41Z', '#ffffff88'); E(c, -22, -9, 10, 10, '#3a3a4a'); E(c, 24, -9, 10, 10, '#3a3a4a'); [-10, 20].forEach((x) => { B(c, x - 9, -78 + (x > 0 ? 4 : 0), 20, 30, 9, '#e6eef5'); }); }); if (j === 0) for (let q = 0; q < 4; q++) { const b = pos(Math.max(2, d - CN * 92 - 10 - q * 40)); if (d - CN * 92 - 10 - q * 40 > 2) L(c, [[b[0], b[1] - 30 - q * 6], [b[0] - 34 * Math.cos(b[2]), b[1] - 30 - q * 6 - 34 * Math.sin(b[2])]], al('#ffffff', 0.7 - q * 0.15), 5); } } for (let i = 0; i < 16; i++) { const x = i * 126 + 20, h = 24 + 16 * Math.sin(i * 2.3); E(c, x, 1010, 60, h + 24, i % 2 ? '#3f9a68' : '#4aa873'); } grain(c, 0.045);
+  };
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};

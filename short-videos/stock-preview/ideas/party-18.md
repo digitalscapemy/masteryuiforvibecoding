@@ -1,0 +1,53 @@
+# party-18: permainan, karnival, silap mata, boneka (C0851–C0900)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- C0851-CactusPinata: pinata kaktus berumbai tergantung | berayun, gula-gula tercicir | halaman warna tanah | depan | umbai kertas | hijau, pink, kuning | kiri
+- C0852-CarouselHorse: kuda karusel berhias pada tiang | naik turun, lampu belakang berputar | karusel | dekat sisi | gouache vintaj | krim, merah, emas | kanan
+- C0853-CarouselNight: karusel penuh bercahaya | berputar penuh | tapak pesta malam | 3/4 rendah | mesh 3D bercahaya | navy, emas, merah | kiri
+- C0854-GondolaClimb: gondola roda ria naik melepasi pandangan | gondola naik berturutan, bandar di bawah | senja | dari dalam roda | ilustrasi perspektif | jingga, ungu | kanan
+- C0855-TeacupRide: cawan teh berputar atas piring gergasi | cawan dan pelantar berputar | taman hiburan | atas 3/4 | mesh 3D pastel | mint, pink, krim | tepi
+- C0856-SwingTower: menara buaian terbang | buaian berpusar mengembang | senja | rendah | siluet | jingga, ungu tua | bawah kiri
+- C0857-CoasterLoop: kereta roller coaster melalui gelung | tren meluncur tanpa henti | langit | sisi jauh | geometri rata | biru, merah, putih | atas kiri
+- C0858-BumperCarsTop: kereta langgar | berlanggar dan berpusing | gelanggang | atas | ilustrasi atas retro | kuning, teal, merah | tengah
+- C0859-RingToss: gelang dilempar ke botol | gelang melayang dan masuk leher botol | gerai | 3/4 | mesh 3D gerai | hijau botol, merah | atas
+- C0860-TinDuckGallery: itik timah sasaran bergerak | barisan itik bergerak, sasaran tumbang | gerai tembak | depan | timah vintaj | kuning, biru, merah | atas
+- C0861-CanPyramid: bola kain menjatuhkan piramid tin | tin terpelanting kemudian tersusun semula | gerai | depan | stop-motion | merah, biru, kayu | kanan
+- C0862-HighStriker: menara ujian kuasa | cakera meluru ke loceng, lampu naik | malam pesta | depan | poster menegak | merah, kuning, navy | kiri
+- C0863-TokenPusher: mesin penolak token bintang | rak menolak, token jatuh | mesin arked | 3/4 | mesh 3D arked | emas, hijau, merah | atas
+- C0864-CottonCandySpin: gula kapas berputar atas mesin | benang gula membelit | gerai pastel | dekat | gumpalan lembut | pink, biru muda | kiri
+- C0865-TicketRoll: gulungan tiket kosong | terburai dan mengalir | merah | 3/4 | 3D kertas | merah, krim | kanan
+- C0866-TicketBoothLino: pondok tiket karnival | bendera berkibar, lampu berkelip | pesta | depan | linocut | merah bata, hitam, krim | kiri
+- C0867-SilkScarves: rantai skarf sutera keluar dari silinder silap mata | ditarik keluar tanpa henti | pentas | sisi | kain bergradien | warna permata, hitam | kanan atas
+- C0868-CardFan: dek kad corak suit | membuka kipas dan menutup | meja hijau | atas | flatlay kad | hijau, merah, putih | atas
+- C0869-ThreeCups: tiga cawan dan sebiji bola | tukar tempat bersilang, bola didedahkan | meja baldu | depan | mesh 3D logam | tembaga, ungu | atas
+- C0870-LinkingRings: gelang krom silap mata | bersambung dan terpisah | pentas | depan | krom 3D | krom, biru tua | bawah
+- C0871-VanishCabinet: kabinet silap mata berbintang | pintu membuka, asap dan bintang, kosong | pentas | depan | teater papercut | ungu, emas | kiri
+- C0872-PuppetBooth: boneka sarung buaya dan arnab dalam panggung | tunduk dan berbalas gerak | panggung kecil | depan | felt applique | merah, hijau, krim | tiada
+- C0873-FoxMarionette: boneka tali musang | menari dengan tali dan palang kawalan | pentas kayu | depan | kayu cat | oren, kayu, teal | kanan
+- C0874-AnimalShadowPlay: wayang bayang gajah dan burung merak | bergerak di sebalik kelir bercahaya | pentas wayang | depan | siluet bercahaya | ambar, hitam | tengah
+- C0875-NestingElephants: gajah kayu susun seni rakyat | membuka satu demi satu | rak | depan | seni rakyat | merah, turquoise, kuning | atas
+- C0876-WindupChicks: anak ayam timah berkunci | kunci berputar, melompat kecil | bilik mainan | sisi | ilustrasi kartun | kuning, hijau, merah | atas
+- C0877-CongkakSeeds: papan congkak kayu dengan biji | biji melompat lubang ke lubang | serambi kayu | 3/4 | mesh 3D kayu | kayu, merah, pasir | atas
+- C0878-MikadoSticks: batang kayu berwarna jatuh bersilang | digenggam, dilepas, bercantum | meja | 3/4 | batang 3D | kayu, merah, biru | atas
+- C0879-EggSpoonRow: telur atas sudu dalam lumba | sudu melintas, telur bergoyang | padang | sisi | cetakan blok mudah | hijau, kuning, putih | atas
+- C0880-TugRope: tali tarik dengan reben tengah | tali ditarik ke kiri ke kanan | rumput | atas | makro tekstur tali | jut, hijau, merah | atas
+- C0881-PassParcel: bungkusan beredar antara patung haiwan dalam bulatan | bungkusan melompat, balutan berkurang | permaidani bilik | isometrik | isometrik rata | koral, teal, kuning | tepi
+- C0882-ChalkMazeBall: labirin kapur dengan bola getah bergolek | bola mengikut laluan labirin | jalan tar | atas | kapur jalan | kelabu, pastel | kanan
+- C0883-TumblerCage: sangkar bola cabutan bertuah | berputar, bola berguling | meja | 3/4 | wireframe 3D | emas, pelbagai | kiri
+- C0884-PrizeWheel: roda hadiah berwarna | berpusing, lidah menampar paku | pentas | depan | vektor berkilat | pelangi, navy | kanan
+- C0885-GachaCapsules: mesin kapsul kejutan | tombol dipusing, kapsul bergolek keluar | arked | depan | arked bercahaya | ungu, sian, pink | tiada
+- C0886-ShuffleboardGlide: cakera meluncur atas meja shuffleboard | cakera meluncur dan berlanggar | arked | atas | retro cetak | hitam, oren, hijau | tiada
+- C0887-SkeeRamp: bola naik landasan ke gelang sasaran | bola bergolek, lompat, masuk lubang | arked | titik lenyap | perspektif rata | maroon, krim | sisi
+- C0888-BowlingStrike: bola boling menjatuhkan pin belang | bola bergolek, pin terpelanting, tersusun semula | lorong boling | depan | komik halftone | merah, kuning, biru | kanan
+- C0889-MagnetFishing: mainan pancing ikan bermagnet berputar | ikan membuka mulut, joran turun | lantai | atas | mainan plastik | biru, pelbagai | tepi
+- C0890-DuckDunkTank: tangki air dengan itik getah di pelantar | sasaran kena, itik jatuh, percikan | pesta | keratan depan | keratan rentas | aqua, kuning, merah | kiri
+- C0891-FishbowlToss: bola ringan melantun ke mangkuk ikan emas | bola melengkung masuk, air beriak | gerai petang | sisi | kaca dan air | oren, aqua, putih | atas
+- C0892-FunhouseMirror: cermin lucu memantul kucing | pantulan meregang dan memendek | rumah cermin | depan | herotan canvas | ungu, kuning | kiri
+- C0893-SwanBoatTunnel: bot angsa masuk terowong hati | bot terapung ke dalam, hati berlapis | tasik | depan | papercut berlapis kedalaman | merah, pink | tiada
+- C0894-OctopusRide: wahana sotong gergasi | lengan naik turun berputar | pesta | 3/4 | poster retro | oren, teal, krim | atas
+- C0895-PirateSwingShip: kapal ayun taman tema | berayun besar | pesta laut | sisi | poster cetak lama | navy, pasir, merah | sisi
+- C0896-WaterRingToy: mainan air tekan butang dengan gelang | gelang berpusar dalam air masuk ke pacak | bilik permainan | depan | kaca berkilat | teal, emas, putih | kiri
+- C0897-HelterSkelter: menara gelongsor spiral | tikar meluncur turun berputar | pantai | 3/4 | low-poly 3D | merah, putih, biru | kanan
+- C0898-FortuneOrb: bola kristal khemah tilik | kabus berpusar, bintang muncul | khemah baldu | depan | cecair bercahaya | ungu, biru | tepi
+- C0899-PaperFortune: mainan lipat kertas tilik | membuka dan menutup dua arah | meja | atas | origami 3D | pastel empat warna | kiri
+- C0900-TangramMorph: kepingan tangram jadi arnab, ikan, rumah | kepingan bergerak menyusun semula | latar polos | atas | geometri minimal | tujuh warna, krim | kanan

@@ -1,0 +1,53 @@
+# party-20: abstrak perayaan, bingkai, corak (C0951–C1000)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- C0951-RibbonWaves: reben cahaya beralun | alunan melintang | abstrak | penuh | gelombang gradien | magenta, jingga, ungu | bawah
+- C0952-GoldBokehDrift: bokeh emas bersaiz rawak | melayang dan berdenyut | abstrak | penuh | bokeh | emas, coklat gelap | tengah
+- C0953-RadialBarsPulse: bar jejari berdenyut macam muzik | panjang bar beralun | abstrak | tengah | grafik jejari | sian, pink, hitam | tengah
+- C0954-DeskToyShapes: blok kayu geometri warna tersusun dan bergoyang seimbang | berayun seimbang | meja | depan | mesh 3D mainan | primer lembut | kiri
+- C0955-LiquidRainbow: cecair gula-gula bergabung dan berpisah | gumpalan naik turun | abstrak | depan | metaball | koral, kuning, ungu | tiada
+- C0956-GlitterVortex: pusaran gliter | berputar masuk ke pusat | angkasa gelap | depan | partikel spiral | emas ros, hitam | tengah
+- C0957-OrbitConfettiRing: gelang kepingan kertas mengorbit | mengorbit dalam 3D | studio putih | condong | orbit 3D | warna terang, putih | tengah
+- C0958-TruchetFlip: jubin lengkung berpusing | jubin berputar suku berperingkat | corak | penuh | truchet | navy, koral, krim | tiada
+- C0959-CausticGlow: jaring cahaya air berwarna | berombak dan berkilau | dasar cerah | atas | optik cahaya | aqua, pink, putih | tiada
+- C0960-HalftoneWave: titik halftone berubah saiz | gelombang melintas | penuh | depan | halftone | pink, kuning | tiada
+- C0961-HexPulse: sel heksagon timbul tenggelam | gelombang tinggi dari pusat | penuh | isometrik | heksagon 3D | ungu, teal | tiada
+- C0962-GoldWireKnot: simpulan dawai emas tiga daun | berputar penuh | gelap | depan | tiub logam 3D | emas, hijau tua | tepi
+- C0963-CandyPoleStripes: tiang berjalur berpusar | jalur naik berputar | penuh | depan | silinder berjalur | merah, putih, mint | tiada
+- C0964-TriMeshGlow: jejaring segi tiga beralun | permukaan berombak, warna bertukar | penuh | 3/4 | low-poly mesh | ungu, pink, oren | atas
+- C0965-ConfettiWreath: bingkai bulat kepingan bercampur | beralun mengelilingi pusat kosong | putih | depan | flatlay bingkai | pelbagai, putih | tengah
+- C0966-DecoCornerFrame: bingkai sudut kipas geometri emas | garis memancar dari sudut | hitam | depan | art deco garis | emas, hitam | tengah
+- C0967-FlowStreaks: garisan aliran warna | mengalir ikut medan vektor | penuh | depan | medan aliran | pelangi, navy | tiada
+- C0968-VoxelEqualizer: lajur kiub naik turun macam muzik | gelombang ketinggian | ruang gelap | isometrik | voxel | sian, ungu, pink | atas
+- C0969-RickrackTrims: renda zigzag dan butang dalam barisan | jalur meluncur berlawanan | penuh | atas | jahitan tekstil | merah, biru, krim | tiada
+- C0970-PaperLayersFlow: lapisan kertas beralun bertingkat | setiap lapisan bergerak berlawanan | penuh | depan | papercut kontur | pic ke ungu | tengah
+- C0971-SpiroBloom: corak spirograf dilukis pen | pen berputar, kelopak garis lengkap | kertas | atas | spirograf | pelangi pen, putih | sudut
+- C0972-MoireSuns: dua set bulatan sepusat bertindih | bergerak menghasilkan moire | penuh | depan | op art | hitam, putih, merah | tiada
+- C0973-IsoCubeFlip: kiub ilusi berubah arah | muka bertukar warna bergelombang | penuh | isometrik | ilusi kiub | oren, pink, maroon | tiada
+- C0974-GlassPearls: sfera kaca warna terapung | naik dan berlegar perlahan | studio lembut | depan | sfera kaca 3D | pic, lilac, biru | kiri
+- C0975-IrisZoom: bilah iris bersarang membuka | bilah berputar dan zum tanpa henti | tengah | titik lenyap | terowong vektor | kuning, ungu, pink | tengah
+- C0976-DotGlobePulse: sfera titik berdenyut | berputar dan pecah halus | gelap | depan | awan titik 3D | emas, biru | tepi
+- C0977-SquiggleDance: garis keriting tebal | menggeliang bergerak | penuh | depan | garis tebal moden | lilac, hijau, oren | tiada
+- C0978-TerrazzoDrift: kepingan terrazzo | hanyut dan berputar perlahan | penuh | atas | terrazzo | putih, terakota, sage | tiada
+- C0979-ScallopScales: sisik separuh bulat | gelombang warna melintas | penuh | depan | corak art deco sisik | teal, emas | tiada
+- C0980-PleatedRainbow: permukaan lipat akordion pelangi | lipatan memampat dan mengembang | penuh | depan | lipatan berlorek | pelangi pastel | tiada
+- C0981-PixelCascade: petak warna jatuh dan menyusun gelombang | petak turun baris demi baris | penuh | depan | petak pixel abstrak | sian, magenta, hitam | atas
+- C0982-NeedleCompassField: ribuan jarum kecil ikut medan | berpusing menghala titik bergerak | penuh | atas | medan jarum | merah, putih, biru tua | tiada
+- C0983-RippleDotGrid: grid titik 3D beriak | riak sepusat merambat | ruang | perspektif | grid titik 3D | oren, pink, navy | atas
+- C0984-FlutedGlassGlow: kaca bergalur memesong cahaya warna | bulatan cahaya bergerak di belakang kaca | penuh | depan | kaca bergalur | jingga, biru, pink | tiada
+- C0985-PinArtBoard: papan ribuan pin logam | bentuk gelombang menolak pin | penuh | 3/4 | pin logam 3D | perak, pic | tiada
+- C0986-UvPaintSplatter: percikan cat pendarfluor bawah lampu UV | percikan berkembang dan menitis bercahaya | malam | depan | cat UV bercahaya | biru, oren, hijau neon | bawah
+- C0987-SunriseChevron: sinar dan chevron bertingkat naik | chevron bergerak ke atas | penuh | depan | geometri 70-an | oren, mustard, coklat | atas
+- C0988-PetalMandala: mandala kelopak berlapis | lapisan berputar berlawanan | tengah | depan | mandala | magenta, teal, emas | tepi
+- C0989-AcrylicStrokes: sapuan berus akrilik tebal | sapuan muncul dan surut | kanvas | depan | cat berus | koral, biru, kuning | tengah
+- C0990-PigmentClouds: gumpalan pigmen berwarna | mengembang lembut bertembung | putih | sisi | awan zarah | pink, ungu, kuning | tengah
+- C0991-RainbowArches: gerbang separuh bulat bersusun | jalur mengalir melalui gerbang | penuh | depan | corak mid-century | terakota, biru, krim | tiada
+- C0992-RhinestoneGrid: grid batu permata berfaset | kilau menyapu serong | penuh | dekat | faset permata | perak, pink | tiada
+- C0993-ColorSandLayers: lapisan pasir warna dalam kaca | pasir mengalir membentuk gelombang lapisan | penuh | sisi | butiran pasir canvas | biru, putih, emas | tengah
+- C0994-LanyardBraid: anyaman tali plastik boondoggle | tali berkilat menyilang dan bergerak naik | penuh | dekat | plastik berkilat canvas | merah, pink, emas | tiada
+- C0995-PendulumWave: barisan bandul berfasa | corak gelombang bandul | studio | depan | fizik minimal | pelangi, kelabu | bawah
+- C0996-ShapeFirecracker: bentuk minimal memancar dari titik | bulatan, garis, segi tiga memancar | polos | depan | grafik gerakan rata | kuning, biru, koral | atas kiri
+- C0997-PearlescentSwirl: lapisan mutiara nipis berpusar | warna filem nipis mengalir | penuh | makro | cecair mutiara | mutiara, pink, hijau muda | tiada
+- C0998-AuroraMesh: gumpalan gradien lembut bertindih | bergerak perlahan | penuh | depan | gradien mesh | mint, lilac, pic | tengah
+- C0999-IconLinePattern: ikon parti garis berselang | baris bergerak berlawanan arah | penuh | depan | corak ikon garis | navy, putih, koral | tiada
+- C1000-StreamerFrame: pita bergulung membentuk bingkai | pita berpintal keluar dari tepi | krim | depan | reben vektor | pelbagai, krim | tengah

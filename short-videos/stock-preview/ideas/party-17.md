@@ -1,0 +1,53 @@
+# party-17: hiasan majlis: bunting, pompom, kipas kertas, garland, topeng, topi, trompet (C0801–C0850)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+
+- C0801-ScreenprintFlags: skuigi mencetak corak atas bendera kain segi tiga | skuigi ditarik, warna muncul | bengkel kraf | atas | vektor rata | mustard, teal, koral | atas kiri
+- C0802-PaperFanWall: kipas kertas lipat jadi roset | membuka dan menutup berperingkat | dinding kertas | depan | papercut | terakota, blush, krim | kiri
+- C0803-CheerPompoms: dua pompom sorak helaian kerajang | digoncang, helai melenting | lantai pastel | depan | helaian kilat | pic, mint, ungu | atas
+- C0804-FeatherMask: topeng separuh masquerade berbulu atas dirian | bulu beralun, kilat menyapu | baldu gelap | depan | ukiran emas ornate | burgundy, emas | kiri
+- C0805-ConeHatStack: topi kon bertindan jadi menara | melompat bertindan dan terpisah | studio | 3/4 | mesh 3D berlampu | kuning, biru, merah jambu | atas
+- C0806-BrassPartyHorns: trompet loyang mainan melontar reben | reben memancar, bunyi berdenyut | panggung deco | simetri depan | art deco | zamrud, emas | tengah atas
+- C0807-PaperPolyhedra: arca kertas berbilang muka | muka terbuka macam kelopak dan bercantum | meja putih | 3/4 | geometri kertas 3D | koral, putih | kanan
+- C0808-StreamerVortex: pusaran pita krep panjang membentuk terowong | berpusing menuju kamera | ruang gelap lembut | titik lenyap | terowong canvas 3D | pelangi, navy | tengah
+- C0809-FoilTasselSpin: jumbai kerajang gergasi tergantung | helai berpusar dan memantul cahaya | latar navy | makro | helaian canvas | emas, navy | kiri
+- C0810-PaperSucculents: sukulen kertas gergasi di dinding | roset berlapis mengembang | dinding sage | depan | kertas bergradien | hijau, lembayung, krim | kiri
+- C0811-CrepeTwist: pita krep berpintal merentang bingkai | pintalan helix bergerak sepanjang pita | siling bilik | bawah condong | reben 3D | merah, kuning, biru | bawah
+- C0812-SpiralWindSpinner: pemutar angin logam lingkaran di taman | ilusi naik lingkaran | taman kabur | dekat | logam 3D | tembaga, hijau | kanan
+- C0813-BearPaperCutout: gunting memotong kertas lipat jadi rantai beruang | gunting membuka, rantai beruang terbentang | tikar potong | atas | papercut kraft | kraft, putih, hijau | atas
+- C0814-PhotoPropSticks: props foto misai, cermin mata, bow atas batang | melompat naik bergilir | latar komik | depan | pop art komik | kuning, magenta, sian | atas
+- C0815-TulleRuffle: skirt meja tulle beralun berlapis | lipatan lutsinar beralun | meja dessert | dekat | kain lutsinar canvas | lilac, putih | atas
+- C0816-OrigamiSwanFleet: angsa kertas lipat belayar atas cermin meja | berlayar, terangguk | meja jamuan | 3/4 | low-poly | putih, biru debu | kiri
+- C0817-HatNetBlueprint: bentangan topi kon jadi kon siap | lipatan garis mengikut langkah | kertas pelan | depan | blueprint | biru, putih | kanan
+- C0818-NeonPennants: barisan bendera tiub neon | nyala berlari | dinding bata | depan | neon | pink, sian, ungu | bawah
+- C0819-CrossStitchPatch: corak rama-rama pesta dijahit silang dalam gelung kayu | petak jahitan muncul baris demi baris, jarum bergerak | meja linen | atas | sulaman silang | merah, hijau, linen | kanan
+- C0820-FanStainedGlass: kipas tangan kaca warna | cahaya menyapu, kipas membuka | tingkap | depan | kaca warna | delima, ambar, biru | tiada
+- C0821-JesterMosaic: topi badut istana daripada jubin | jubin berkilau bergelombang | dinding mozek | depan | mozek | ungu, emas, hijau | kiri
+- C0822-PixelHatShop: kedai topi parti | topi bertukar di rak, lampu berkelip | kedai 8-bit | depan | pixel art | indigo, pink, kuning | atas
+- C0823-FeltBallGarland: rantaian bola felt warna pada tali | bola bergolek dan beratur macam ulat, jarum menarik tali | meja kayu | depan | claymation felt | merah, biru, kuning | atas
+- C0824-WoodcutCornet: hon kertas kon gergasi memancar sinar | sinar berputar, garis bunyi keluar | poster | sisi | ukiran kayu | hitam, krim, merah | kanan
+- C0825-AscotHat: topi lebar berbunga untuk parti taman | tepi beralun, kelopak gugur | latar kertas | 3/4 | cat air | ros, sage, krim | kanan
+- C0826-SombreroTop: topi jerami lebar bersulam dari atas | berputar perlahan, pompom berayun di tepi | lantai tile | atas | ilustrasi jejari | merah, turquoise, jerami | tepi
+- C0827-FeatherWreath: lingkaran bulu halus berputar | bulu bergetar ditiup | latar teater | depan | bulu canvas | fuchsia, hitam | tengah
+- C0828-CrownCutout: mahkota kertas di garis lipatan kilang meja | mahkota melengkung jadi gelang, berbaris | meja kraf isometrik | isometrik | isometrik vektor | emas, lilac | atas
+- C0829-MaypoleRibbons: tiang pesta musim bunga dengan pita beranyam | pita berputar dan menganyam | padang rumput | 3/4 | reben canvas 3D | putih, pink, hijau | kiri
+- C0830-CocktailUmbrellas: payung kertas koktel berputar | payung berpusing bertukar arah macam gear | latar pasir | atas | ilustrasi jejari 3D | koral, aqua, lemon | tepi
+- C0831-GlitterTwigs: ranting perak berkerlip dalam pasu kaca | ranting bergoyang, kristal berkilau | meja malam | dekat | bokeh makro | perak, biru ais | kiri
+- C0832-CraftPunch: penebuk kraf memotong bentuk daun dan bintang dari kertas | menekan, bentuk jatuh | latar ros | atas | potongan kertas | putih, ros | tepi
+- C0833-RubberStamps: cop getah mencetak corak berbaris | cop turun bergilir meninggalkan cetakan | meja putih | atas | flatlay | pastel corak | bawah
+- C0834-GlueGlitterButterfly: gliter dicurah atas bentuk gam kupu-kupu | butiran jatuh melekat, lebihan ditiup | kertas hitam | atas | partikel | hologram, hitam | kanan
+- C0835-CurlingRibbon: reben keriting berspring | spring memanjang dan mengecut | putih bersih | makro | spring 3D | merah ceri, putih | kiri
+- C0836-EucalyptusRunner: kalungan daun eucalyptus dan ara atas meja | daun beralun ditiup, cahaya bergerak | meja linen | atas | botani bergradien | hijau kelabu, ungu ara, krim | bawah
+- C0837-ToyPlaneBanner: kapal terbang mainan menarik rantaian bendera | terbang, baling-baling berputar, awan lalu | langit | sisi | clay 3D lembut | biru langit, merah | atas
+- C0838-TableRunnerRoll: gulungan alas meja corak berbunga digelek atas meja panjang | bergolek membuka corak | dewan jamuan | atas condong | perspektif gouache | indigo, putih, mustard | atas
+- C0839-IsoHatFactory: kilang mini topi parti | kon bergerak atas konveyor, mesin menekan pompom | kilang | isometrik | isometrik mesin | teal, oren | kiri atas
+- C0840-BlowerAnatomy: bahagian peniup parti terurai | terpisah dan bercantum semula | studio | sisi | exploded view | kuning, merah, kelabu | bawah
+- C0841-MaskLineArt: topeng masquerade satu garisan | garisan melukis diri | hitam | depan | line art | emas, hitam | kanan
+- C0842-RisoHats: topi pelbagai bentuk bertindih tinta | corak bergerak serong | penuh | atas | risograph | pink fluoro, biru, kuning | tiada
+- C0843-BatikHandFans: kipas tangan bermotif batik | kipas mengibas bergilir | kain | depan | batik canting | indigo, soga, krim | tepi
+- C0844-KirigamiArch: gerbang kirigami timbul dari kad | kad membuka, lapisan naik | meja | 3/4 | kirigami 3D | putih, biru, jingga | atas
+- C0845-AccordionCaterpillar: ulat hiasan kertas akordion | mengengsot mengembang dan mengecut | meja daun | sisi | papercraft lipat | hijau, kuning, pink | atas
+- C0846-BowTieFlock: kumpulan bow tie terbang macam rama-rama | mengepak dan melayang | dinding wallpaper | depan | retro 50-an | aqua, merah, krim | kiri
+- C0847-SequinWall: dinding sequin berkilat | sequin berkibar ikut gelombang angin | dinding | dekat | cakera logam canvas | ros, emas | tiada
+- C0848-TinselWave: garland tinsel dalam barisan ombak | helai berkilau beralun | penuh | makro | helai kilat | hijau, merah, perak | tiada
+- C0849-ChalkSwag: hiasan tirai kapur, bow dan bintang atas papan hitam | garisan kapur dilukis berulang | papan | depan | kapur | putih, pastel, hitam | tengah
+- C0850-PlumeriaLei: kalungan bunga kemboja bulat | berputar di atas air, riak | kolam | atas | tropika gradien | putih, kuning, turquoise | tengah

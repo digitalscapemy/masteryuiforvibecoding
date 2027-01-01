@@ -1,0 +1,47 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+type C2 = CanvasRenderingContext2D;
+/** Canvas deterministik, unit lukisan 1920x1080. */
+const Cv: React.FC<{draw: (c: C2) => void}> = ({draw}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null), q = typeof window === 'undefined' ? 1 : Math.min(2, window.devicePixelRatio);
+  React.useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(q, 0, 0, q, 0, 0); c.clearRect(0, 0, W, H); c.save(); c.lineCap = c.lineJoin = 'round'; draw(c); c.restore(); });
+  return <canvas ref={ref} width={W * q} height={H * q} style={{position: 'absolute', width: W, height: H}} />;
+};
+type V3 = [number, number, number];
+const lerp = (a: number, b: number, u: number) => a + (b - a) * u;
+const clamp = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+/** Smoothstep dari a ke b. */
+const sm = (a: number, b: number, x: number) => { const u = clamp((x - a) / (b - a)); return u * u * (3 - 2 * u); };
+const arr = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+const rgb = (h: string) => { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; };
+const mix = (a: string, b: string, u: number) => { const p = rgb(a), q = rgb(b), v = clamp(u); return '#' + p.map((x, i) => Math.round(x + (q[i] - x) * v).toString(16).padStart(2, '0')).join(''); };
+const al = (h: string, a: number) => { const p = rgb(h); return `rgba(${p[0]},${p[1]},${p[2]},${clamp(a).toFixed(3)})`; };
+const stops = (g: CanvasGradient, s: string) => { s.split(',').forEach((q) => { const [o, k, a] = q.trim().split(' '); g.addColorStop(+o, a ? al(k, +a) : k); }); return g; };
+const lg = (c: C2, x0: number, y0: number, x1: number, y1: number, s: string) => stops(c.createLinearGradient(x0, y0, x1, y1), s);
+/** Lukis laluan SVG. */
+const P = (c: C2, d: string, f?: string | CanvasGradient | CanvasPattern | null, s?: string | CanvasGradient, w = 2) => { const p = new Path2D(d); if (f) { c.fillStyle = f; c.fill(p); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(p); } };
+const E = (c: C2, x: number, y: number, rx: number, ry: number, f?: string | CanvasGradient | null, s?: string | CanvasGradient, w = 2, rot = 0) => { c.beginPath(); c.ellipse(x, y, Math.abs(rx), Math.abs(ry), rot, 0, TAU); if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const L = (c: C2, p: number[][], s: string | CanvasGradient, w: number, close = false, f?: string | CanvasGradient) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); if (close) c.closePath(); if (f) { c.fillStyle = f; c.fill(); } if (w) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const at = (c: C2, x: number, y: number, rot: number, sx: number, sy: number, f: () => void) => { c.save(); c.translate(x, y); c.rotate(rot); c.scale(sx, sy); f(); c.restore(); };
+const full = (c: C2, f: string | CanvasGradient | CanvasPattern) => { c.fillStyle = f; c.fillRect(0, 0, W, H); };
+/** Tekstur bintik halus yang pegun. */
+const grain = (() => { let o: HTMLCanvasElement | null = null; return (c: C2, a: number, s = 1) => { if (!o) { o = document.createElement('canvas'); o.width = o.height = 256; const g = o.getContext('2d')!, d = g.createImageData(256, 256), r = mulberry32(99); for (let i = 0; i < d.data.length; i += 4) { const v = r() > 0.5 ? 255 : 0; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = r() * 255; } g.putImageData(d, 0, 0); } c.save(); c.globalAlpha = a; const p = c.createPattern(o, 'repeat')!; c.scale(s, s); c.fillStyle = p; c.fillRect(0, 0, W / s, H / s); c.restore(); }; })();
+const rx = (a: number) => (p: V3): V3 => { const s = Math.sin(a), k = Math.cos(a); return [p[0], p[1] * k - p[2] * s, p[1] * s + p[2] * k]; };
+const ry = (a: number) => (p: V3): V3 => { const s = Math.sin(a), k = Math.cos(a); return [p[0] * k + p[2] * s, p[1], -p[0] * s + p[2] * k]; };
+
+/** sloth di dahan memegang tali bendera; berayun perlahan, berkelip */
+const LF = 'M0 0C70 -70 190 -90 300 0C190 90 70 70 0 0Z';
+export const C0907SlothBunting: React.FC = () => {
+  const t = useT();
+  const draw = (c: C2) => {
+    const ps = (d: string, k: string, dx = 6, dy = 11, a = 0.3) => { at(c, dx, dy, 0, 1, 1, () => P(c, d, al('#0c2a1c', a))); P(c, d, k); }; full(c, lg(c, 0, 0, 0, H, '0 #f3f2c9,0.6 #c7e3b4,1 #8fc79a')); E(c, 960, 340, 330, 330, '#fff6cf99'); E(c, 960, 340, 230, 230, '#fffbe6'); const leaf = (x: number, y: number, a: number, s: number, k: string, p: number) => { const an = a + 0.05 * wave(t, 1, p) + 0.02 * wave(t, 3, p); at(c, x + 7, y + 13, an, s, s, () => P(c, LF, '#0c2a1c40')); at(c, x, y, an, s, s, () => { P(c, LF, k); P(c, 'M0 0C70 -70 190 -90 300 0Z', mix(k, '#ffffff', 0.1)); for (let i = 1; i < 6; i++) P(c, `M${i * 46} 0l34 ${-42 + i * 3}M${i * 46} 0l34 ${42 - i * 3}`, null, '#ffffff2e', 4); L(c, [[0, 0], [280, 0]], '#ffffff44', 5); }); };
+    for (let i = 0; i < 12; i++) leaf((i % 2 ? 1 : 0) * W + (i % 2 ? 40 : -40), 90 + i * 86, (i % 2 ? Math.PI : 0) + (i - 6) * 0.08 * (i % 2 ? -1 : 1), 1.35, '#a8d3a0', i * 0.13); ps('M0 960C300 880 520 980 800 940S1400 880 1920 960V1080H0Z', '#7ab784'); for (let i = 0; i < 12; i++) leaf((i % 2 ? 1 : 0) * W + (i % 2 ? 60 : -60), 20 + i * 92, (i % 2 ? Math.PI : 0) + (i - 5) * 0.1 * (i % 2 ? -1 : 1), 1.1, '#5fa46d', i * 0.17 + 0.3); ps('M0 1010C400 960 800 1040 1200 1000S1700 980 1920 1020V1080H0Z', '#4a8f5c');
+    const sw = wave(t, 1), BY = 190; ps('M-40 150C300 120 700 210 1100 186S1700 120 1960 168V226C1700 190 1400 240 1100 246S300 190 -40 214Z', '#8a5a3c', 6, 16); P(c, 'M-40 170C300 142 700 230 1100 206S1700 142 1960 188', null, '#a8744e', 13); for (let i = 0; i < 9; i++) { const x = 90 + i * 220; if (x > 620 && x < 1300) continue; leaf(x, 190, 1.1 + (i % 3) * 0.35, 0.42, ['#5fa46d', '#7ab784', '#3f7f50'][i % 3], i * 0.2); }
+    const X = 960 + 26 * sw, hY = BY + 20, flag = (x0: number, y0: number, x1: number, y1: number, n: number, sg: number, p: number) => { const f = (u: number) => [lerp(x0, x1, u), lerp(y0, y1, u) + sg * 4 * u * (1 - u) + 6 * wave(t, 2, p) * Math.sin(u * 3.14)]; L(c, arr(30, (i) => f(i / 29)), '#fff6e6', 6); for (let i = 0; i < n; i++) { const a = f((i + 0.12) / n), b = f((i + 0.88) / n), m = [(a[0] + b[0]) / 2 + 9 * wave(t, 2, p + i * 0.13), (a[1] + b[1]) / 2 + 96], d = `M${a[0]} ${a[1]}L${b[0]} ${b[1]}L${m[0]} ${m[1]}Z`; ps(d, ['#f2788f', '#ffd166', '#5fb8d0', '#fff6e6'][(i + Math.floor(p * 4)) % 4]); E(c, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + 30, 11, 11, '#ffffff88'); } }; const hl = [X - 250 + 10 * sw, 560 + 12 * wave(t, 2)], hr = [X + 250 + 10 * sw, 560 + 12 * wave(t, 2, 0.5)]; flag(110, 330, hl[0], hl[1], 5, 90, 0); flag(hr[0], hr[1], 1810, 330, 5, 90, 0.25); L(c, [[110, 200], [110, 334]], '#fff6e6', 6); L(c, [[1810, 200], [1810, 334]], '#fff6e6', 6);
+    at(c, 960, BY, 0.03 * sw, 1, 1, () => { c.translate(0, 0); const ps2 = (d: string, k: string) => { at(c, 6, 12, 0, 1, 1, () => P(c, d, '#0c2a1c44')); P(c, d, k); }; for (const s of [-1, 1]) { ps2(`M${s * 60} 300C${s * 150} 250 ${s * 176} 140 ${s * 150} 10C${s * 140} -30 ${s * 200} -30 ${s * 206} 10C${s * 230} 170 ${s * 190} 320 ${s * 90} 380Z`, '#8f6a4c'); for (let i = 0; i < 3; i++) ps2(`M${s * (150 + i * 19)} 30C${s * (146 + i * 19)} -20 ${s * (154 + i * 19)} -52 ${s * (176 + i * 17)} -50C${s * (168 + i * 19)} -30 ${s * (166 + i * 19)} 0 ${s * (166 + i * 19)} 30Z`, '#f3e3c4'); } ps2('M0 230C120 230 170 320 160 430C150 540 90 590 0 590C-90 590 -150 540 -160 430C-170 320 -120 230 0 230Z', '#a47c5a'); ps2('M0 320C66 320 100 380 94 450C88 520 50 552 0 552C-50 552 -88 520 -94 450C-100 380 -66 320 0 320Z', '#c9a883'); for (const s of [-1, 1]) { const h = s < 0 ? hl : hr, dx = h[0] - 960, dy = h[1] - BY; ps2(`M${s * 110} 330C${s * 190} 340 ${dx - s * 30} ${dy - 70} ${dx - s * 4} ${dy - 20}L${dx + s * 20} ${dy + 20}C${dx - s * 50} ${dy + 40} ${s * 150} 440 ${s * 100} 420Z`, '#8f6a4c'); for (let i = 0; i < 3; i++) ps2(`M${dx - s * 8 + i * 13 * s} ${dy - 16}q${s * 26} 10 ${s * 22} 40q${-s * 16} -6 ${-s * 34} -20Z`, '#f3e3c4'); }
+      at(c, 0, 250, 0.07 * wave(t, 1, 0.2), 1, 1, () => { ps2('M0 -140C110 -140 160 -70 152 10C142 90 80 124 0 124C-80 124 -142 90 -152 10C-160 -70 -110 -140 0 -140Z', '#a47c5a'); ps2('M0 -90C80 -96 124 -40 116 16C106 76 60 98 0 98C-60 98 -106 76 -116 16C-124 -40 -80 -96 0 -90Z', '#f3e3c4'); for (const s of [-1, 1]) { P(c, `M${s * 20} -16C${s * 40} -46 ${s * 90} -34 ${s * 124} 30C${s * 90} 40 ${s * 40} 34 ${s * 20} -16Z`, '#7a5638'); const b = 1 - sm(0.3, 0.36, t) * (1 - sm(0.42, 0.5, t)) - sm(0.78, 0.84, t) * (1 - sm(0.9, 0.97, t)); E(c, s * 54, -2, 17, 18 * b + 2, '#1a120c'); if (b > 0.3) E(c, s * 54 + 5, -8, 6, 6, '#fff'); E(c, s * 86, 50, 21, 13, '#f2a08f99'); } P(c, 'M-26 24Q0 8 26 24Q22 48 0 50Q-22 48 -26 24Z', '#4a3222'); P(c, 'M-46 60Q0 98 46 60', null, '#4a3222', 7); at(c, -50, -128, -0.26, 1, 1, () => { ps2('M-58 10L0 -116L58 10Q0 30 -58 10Z', '#f2788f'); P(c, 'M-40 -28L-18 -78L36 -38L48 -12Z', '#ffd166'); E(c, 0, -118, 18, 18, '#fff6e6'); }); }); }); for (let i = 0; i < 9; i++) leaf(i * 230 - 40, 1110, -1.57 + (i % 3 - 1) * 0.35, 0.72, i % 2 ? '#2f6f45' : '#3f8255', i * 0.21); leaf(-60, 1010, -0.5, 1.5, '#2f6f45', 0.1); leaf(W + 60, 1000, Math.PI + 0.55, 1.5, '#2f6f45', 0.6); grain(c, 0.09);
+  };
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};
