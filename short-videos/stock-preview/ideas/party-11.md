@@ -28,7 +28,7 @@
 - C0527-SilkProductReveal: kain sutera terangkat dari kiub misteri | kain melayang beralun di atas kiub | studio | depan | 3D kain | merah jambu, ungu | kanan
 - C0528-OperaBalconies: balkoni teater berhias emas | lampu balkoni malap dan terang bergilir | rumah opera | depan | line art | emas, merah gelap | bawah
 - C0529-PaperProscenium: pentas kertas mini dengan set bertukar | awan, bukit dan ombak kertas bergerak | kotak teater | depan | papercut | biru, kuning, merah | tengah
-- C0530-LaserCanopy: kipas laser hijau membentuk kanopi | pancaran mengimbas dan bersilang | dewan | rendah | wireframe bercahaya | hijau laser, hitam | bawah
+- C0530-ClapperTakes: papan klap filem kosong | mengetuk berulang, percikan memancar, jalur filem bergerak | studio gelap | depan | wireframe bercahaya | ambar, teal | kiri
 - C0531-SatinPleats: lipatan satin langsir penuh bingkai | kilauan beralun merentas lipatan | penuh bingkai | depan | tekstil | champagne, tembaga | penuh
 - C0532-ShellFootlights: lampu kaki pentas bentuk cengkerang | menyala bergilir, bayang tirai | teater lama | rendah | art nouveau | emas tua, hijau, merah | atas
 - C0533-BlankMarquee: papan marquee kosong bermentol | mentol mengejar keliling bingkai | fasad teater | depan rendah | poster retro | merah, krim, kuning | tengah

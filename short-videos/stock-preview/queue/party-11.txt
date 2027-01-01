@@ -24,7 +24,7 @@ C0526-LowFogStage
 C0527-SilkProductReveal
 C0528-OperaBalconies
 C0529-PaperProscenium
-C0530-LaserCanopy
+C0530-ClapperTakes
 C0521-LanyardBadges
 C0522-GuestBookQuill
 C0523-ChairStackers
