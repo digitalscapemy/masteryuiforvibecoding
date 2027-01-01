@@ -33,3 +33,8 @@ X0432-StoneGolem
 X0433-CloudCastle
 X0434-TeapotHouse
 X0435-CrystalGrove
+X0436-MantaNight
+X0437-SpiralWorldTree
+X0438-Firebird
+X0439-YetiKnitter
+X0440-SlothStrand
