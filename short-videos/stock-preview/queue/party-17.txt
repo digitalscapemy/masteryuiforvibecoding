@@ -28,3 +28,13 @@ C0827-FeatherWreath
 C0828-CrownCutout
 C0829-MaypoleRibbons
 C0830-CocktailUmbrellas
+C0831-GlitterTwigs
+C0832-CraftPunch
+C0833-RubberStamps
+C0834-GlueGlitterButterfly
+C0835-CurlingRibbon
+C0836-EucalyptusRunner
+C0837-ToyPlaneBanner
+C0838-TableRunnerRoll
+C0839-IsoHatFactory
+C0840-BlowerAnatomy
