@@ -11,7 +11,7 @@
 - Z0009-GeodeAwake: batu geod terbelah dengan hablur dalam | hablur menyala bergilir | pedestal | depan | low-poly | ungu, arang, pic | kiri
 - Z0010-PixelPlanet: planet kecil ditumbuhi pokok pertama | planet berputar, pokok tumbuh | angkasa piksel | depan | pixel art | biru, hijau limau, merah jambu | kanan
 - Z0011-OrigamiBloom: bunga kertas lipat terbuka dengan kiub cahaya | kelopak melipat keluar masuk | meja pastel | atas | origami | koral, krim, mint | kanan
-- Z0012-StellarNursery: tiang debu nebula melahirkan bintang | bintang menyala, debu hanyut | angkasa | jauh | canvas zarah | karat, teal, emas | kanan
+- Z0012-StellarNursery: tebing debu kosmik melahirkan bintang | bintang menyala, debu hanyut | angkasa | jauh | canvas zarah | karat, teal, emas | atas
 - Z0013-RobotHatchling: anak robot bulat dalam cangkerang telur pecah | menjenguk, kelip mata, antena goyang | jerami | depan | claymation | kuning, turquoise, krim | atas
 - Z0014-AmmoniteCode: fosil amonit dengan ruang bertitik data | ruang menyala berpilin dari pusat | batu kapur | depan | stipple titik | pasir, hitam, biru | kiri
 - Z0015-ClockworkTulip: bunga tulip mekanikal | kelopak loyang membuka, gear berputar | meja gelap | sisi | steampunk loyang | loyang, hijau botol | kiri
