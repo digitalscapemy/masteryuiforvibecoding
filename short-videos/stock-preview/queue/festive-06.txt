@@ -18,3 +18,13 @@ X0267-TinRobotMarch
 X0268-NestingPenguins
 X0269-NoahArkToy
 X0270-TumblerToys
+X0271-JacobsLadder
+X0272-KaleidoscopeToys
+X0273-FeltMouseKnitting
+X0274-WrapPaperRoll
+X0275-MatchboxDiorama
+X0276-GiftMountainRange
+X0277-WaxSealParcel
+X0278-GearDrawingToy
+X0279-ToyFactoryNight
+X0280-ToyPaintBrushes
