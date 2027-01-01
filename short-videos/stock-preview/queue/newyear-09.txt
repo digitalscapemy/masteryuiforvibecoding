@@ -3,3 +3,8 @@ N0402-OdometerDash
 N0403-GiantDoor
 N0404-CliffBridge
 N0405-ScoreboardPlates
+N0406-TapePullReveal
+N0407-CubeCalendar
+N0408-TugboatBarge
+N0409-PlaqueSwivel
+N0410-CardDeal
