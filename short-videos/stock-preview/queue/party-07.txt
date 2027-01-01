@@ -28,3 +28,13 @@ C0327-CircusWagons
 C0328-SafariJeep
 C0329-SlothParty
 C0330-HippoDonut
+C0331-PenguinSlide
+C0332-FoxStumpParty
+C0333-OwlRow
+C0334-AnimalExpress
+C0335-CakeTunnelTrain
+C0336-CandyExcavator
+C0337-CakeCircuit
+C0338-PandaGlider
+C0339-SockPuppets
+C0340-TeddyTea
