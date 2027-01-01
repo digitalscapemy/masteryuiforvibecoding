@@ -28,3 +28,13 @@ P0227-LedGlassFloor
 P0228-PoolsideCourt
 P0229-AutumnCourt
 P0230-AirshipView
+P0231-VelvetCurtain
+P0232-BannerDrop
+P0233-UmpireChair
+P0234-ParasolCrowd
+P0235-TrussRig
+P0236-GrandstandBlocks
+P0237-NetShadow
+P0238-CameraDrone
+P0239-RetractableRoof
+P0240-PixelArena
