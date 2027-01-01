@@ -8,3 +8,13 @@ C0307-CandyVolcano
 C0308-TriceraCart
 C0309-RingStationParty
 C0310-AstroBear
+C0311-UfoCupcake
+C0312-LollyPlanets
+C0313-RoverBanner
+C0314-CometCats
+C0315-OctoJuggler
+C0316-WhaleFountain
+C0317-PartySub
+C0318-SeahorseCarousel
+C0319-CrabBand
+C0320-TurtleIsland
