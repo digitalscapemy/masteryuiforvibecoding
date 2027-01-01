@@ -28,3 +28,13 @@ X0377-DesertWellDawn
 X0378-AncientOliveGrove
 X0379-HilltopCross
 X0380-WaysideShrine
+X0381-SwingingCenser
+X0382-SleepingLamb
+X0383-DonkeyToBethlehem
+X0384-ByzantineStarMosaic
+X0385-GildedManuscript
+X0386-WoodcutNativityBarn
+X0387-OliveWoodCarving
+X0388-IceChapel
+X0389-VotiveGlassRows
+X0390-StarlineConstellation
