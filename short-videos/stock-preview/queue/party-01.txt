@@ -38,3 +38,13 @@ C0037-ClaySprinkles
 C0038-TrajectoryPlan
 C0039-StainedShards
 C0040-WoodVeneerChips
+C0041-PaperLoops
+C0042-FeltCircles
+C0043-MirrorFlakes
+C0044-NoirGoldEdge
+C0045-AlliumGlobe
+C0046-WhiteOnWhite
+C0047-CometTails
+C0048-CrayonScraps
+C0049-MosaicSparks
+C0050-WoodcutBurst
