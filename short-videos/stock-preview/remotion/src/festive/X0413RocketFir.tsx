@@ -6,7 +6,7 @@ const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const mod = (v: number, m = 1) => ((v % m) + m) % m;
 const rng = (seed: number, n: number, fn: (r: () => number, i: number) => any): any[] => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => fn(r, i)); };
 const ar = (n: number, fn: (i: number) => any): any[] => Array.from({length: n}, (_, i) => fn(i));
-const f1 = (n: number) => Math.round(n * 10) / 10;
+const f1 = (n: number) => Math.round(n * 100) / 100;
 const poly = (p: number[][], close = true) => 'M' + p.map((q) => f1(q[0]) + ' ' + f1(q[1])).join('L') + (close ? 'Z' : '');
 /** Lengkung licin (Catmull-Rom) melalui titik. */
 const sm = (p: number[][], close = false) => {

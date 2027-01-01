@@ -5,7 +5,7 @@ import {H, pulse, useT, W, wave} from '../lib';
 const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const ss = (a: number, b: number, v: number) => { const k = clamp((v - a) / (b - a)); return k * k * (3 - 2 * k); };
 const ar = (n: number, fn: (i: number) => any): any[] => Array.from({length: n}, (_, i) => fn(i));
-const f1 = (n: number) => Math.round(n * 10) / 10;
+const f1 = (n: number) => Math.round(n * 100) / 100;
 const leaf = (l: number, w: number) => `M0 0C${f1(l * 0.25)} ${f1(-w)} ${f1(l * 0.75)} ${f1(-w * 0.8)} ${f1(l)} 0C${f1(l * 0.75)} ${f1(w * 0.8)} ${f1(l * 0.25)} ${f1(w)} 0 0Z`;
 const Svg: React.FC<{bg?: string; children?: React.ReactNode}> = ({bg, children}) => (
   <AbsoluteFill style={{background: bg}}>

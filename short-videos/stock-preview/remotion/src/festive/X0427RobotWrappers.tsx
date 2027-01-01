@@ -7,7 +7,7 @@ const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const ss = (a: number, b: number, v: number) => { const k = clamp((v - a) / (b - a)); return k * k * (3 - 2 * k); };
 const mod = (v: number, m = 1) => ((v % m) + m) % m;
 const ar = (n: number, fn: (i: number) => any): any[] => Array.from({length: n}, (_, i) => fn(i));
-const f1 = (n: number) => Math.round(n * 10) / 10;
+const f1 = (n: number) => Math.round(n * 100) / 100;
 const poly = (p: number[][], close = true) => 'M' + p.map((q) => f1(q[0]) + ' ' + f1(q[1])).join('L') + (close ? 'Z' : '');
 const Svg: React.FC<{bg?: string; children?: React.ReactNode}> = ({bg, children}) => (
   <AbsoluteFill style={{background: bg}}>
