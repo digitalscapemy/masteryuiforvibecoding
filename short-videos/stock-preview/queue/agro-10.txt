@@ -12,3 +12,7 @@ G0461-YieldMapPainting
 G0467-CaneBilletHarvester
 G0469-VtolPhotoMosaic
 G0470-SoilCoreRover
+G0463-GraftingCarousel
+G0464-VibroPollinator
+G0465-AlmondTreeShaker
+G0466-GrapeStraddler
