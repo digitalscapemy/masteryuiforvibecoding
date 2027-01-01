@@ -29,3 +29,5 @@ G0528-ToothHarrow
 G0529-DibbleBoard
 G0530-SeedFiddle
 G0531-CornShellerCrank
+G0533-GrainMeasures
+G0534-SteelyardScale
