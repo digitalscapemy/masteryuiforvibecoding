@@ -28,3 +28,13 @@ U0727-PlanetAddressRing
 U0728-DomainSwingTags
 U0729-ParkedWindowsLot
 U0730-PlanetoidMarker
+U0731-PlotSurveyField
+U0732-LaserRedirect
+U0733-TurntableReroute
+U0734-WideningHighway
+U0735-FiberDrawTower
+U0736-BottleIslands
+U0737-ExpiringCards
+U0738-IslandRipples
+U0739-SplitFlapTiles
+U0740-CaveEchoPing
