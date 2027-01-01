@@ -12,3 +12,11 @@ G0515-TwinPestles
 G0510-PersianWheel
 G0511-DragonBonePump
 G0512-LoyLazyBeds
+G0514-TipitiPress
+G0516-CalabashBowls
+G0517-ButterWorkerTable
+G0518-BasketWinePress
+G0519-NashtifanWindmills
+G0520-CretanSailWindmills
+G0521-ChaffCutterWheel
+G0524-SpringShears

@@ -67,7 +67,7 @@ const BG = (c) => { c.fillStyle = LG(c, 0, 0, W, H, '#dcebf2', '#bcd6e4'); c.fil
 // meja condong: z menurun sepanjang x
 const zt = (x) => 0.55 - 0.075 * (x + 1.7);
 const DRAW = (c, t) => {
-  const q = (x, y, z = 0) => I(x, y, zt(x) + z); const plank = (x0, x1, y0, y1, z0, z1, k) => { P(c, [q(x0, y1, z0), q(x1, y1, z0), q(x1, y1, z1), q(x0, y1, z1)], sh(k, -0.14), sh(k, -0.4), 2); P(c, [q(x1, y0, z0), q(x1, y1, z0), q(x1, y1, z1), q(x1, y0, z1)], sh(k, -0.34), sh(k, -0.4), 2); P(c, [q(x0, y0, z1), q(x1, y0, z1), q(x1, y1, z1), q(x0, y1, z1)], sh(k, 0.14), sh(k, -0.4), 2); };
+  t = fr(t + 0.1); const q = (x, y, z = 0) => I(x, y, zt(x) + z); const plank = (x0, x1, y0, y1, z0, z1, k) => { P(c, [q(x0, y1, z0), q(x1, y1, z0), q(x1, y1, z1), q(x0, y1, z1)], sh(k, -0.14), sh(k, -0.4), 2); P(c, [q(x1, y0, z0), q(x1, y1, z0), q(x1, y1, z1), q(x1, y0, z1)], sh(k, -0.34), sh(k, -0.4), 2); P(c, [q(x0, y0, z1), q(x1, y0, z1), q(x1, y1, z1), q(x0, y1, z1)], sh(k, 0.14), sh(k, -0.4), 2); };
   box(c, I, 3.6, 2.3, -1.6, 0.26, 0.26, 1.7, '#b98450', '#8a5a30'); plank(-1.8, 4.0, -0.2, 2.8, -0.24, 0, '#d9a86a'); for (let i = 1; i < 6; i++) L(c, ...q(-1.8, -0.2 + i * 0.5), ...q(4.0, -0.2 + i * 0.5), al('#8a5a30', 0.35), 2.5); plank(-1.8, 4.0, -0.2, 0.0, 0, 0.3, '#c98f52');
   // mentega: bentuk mengalir mengikut kedudukan penggelek
   const s = -cos(TAU * 2 * t), rx = 1.1 + 1.45 * s, hgt = (x) => { const d = (x - rx) / 0.52, e = cl((x + 1.0) / 0.5) * cl((3.35 - x) / 0.5); return (0.34 + 0.05 * sin(x * 9)) * pow(e, 0.5) * (1 - 0.72 * Math.exp(-d * d)) + 0.13 * e * (Math.exp(-(((x - rx - 0.75) / 0.26) ** 2)) + Math.exp(-(((x - rx + 0.75) / 0.26) ** 2))); };
