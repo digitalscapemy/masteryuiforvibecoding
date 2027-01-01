@@ -28,3 +28,13 @@ X0827-HexPavilionWillow
 X0828-PaintedCorridor
 X0829-PagodaStairwell
 X0830-CaissonCeiling
+X0831-WaveScreenWall
+X0832-SpiritWayElephants
+X0833-LeakWindowWall
+X0834-WokEarGables
+X0835-BambooOperaShed
+X0836-SnowRooftopsCat
+X0837-SkywellRain
+X0838-PalaceMarbleSteps
+X0839-NeonPagodaStreet
+X0840-PavilionDraft
