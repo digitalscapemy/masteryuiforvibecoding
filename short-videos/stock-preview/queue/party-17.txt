@@ -38,3 +38,13 @@ C0837-ToyPlaneBanner
 C0838-TableRunnerRoll
 C0839-IsoHatFactory
 C0840-BlowerAnatomy
+C0841-MaskLineArt
+C0842-RisoHats
+C0843-BatikHandFans
+C0844-KirigamiArch
+C0845-AccordionCaterpillar
+C0846-BowTieFlock
+C0847-SequinWall
+C0848-TinselWave
+C0849-ChalkSwag
+C0850-PlumeriaLei
