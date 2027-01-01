@@ -38,3 +38,13 @@ C0087-ElephantSpray
 C0088-RainCloudPuff
 C0089-ConfettiOak
 C0090-ScooterTrail
+C0091-CoilSpring
+C0092-CeilingFanFling
+C0093-PegCascade
+C0094-BiplaneTrail
+C0095-MarbleRun
+C0096-OpenSuitcase
+C0097-WateringCan
+C0098-FireplaceBellows
+C0099-PhotoBoothCurtain
+C0100-GutterBoat
