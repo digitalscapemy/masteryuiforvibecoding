@@ -43,3 +43,8 @@ U0892-SemaphoreArms
 U0893-FunctionMachine
 U0894-TurtlePlot
 U0895-SnapBlocks
+U0896-DroppedStitch
+U0897-TorchHunt
+U0898-TypeMoulds
+U0899-ParallelThreads
+U0900-PickPlaceHead
