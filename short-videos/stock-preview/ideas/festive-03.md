@@ -1,0 +1,52 @@
+# festive-03: salji dan alam musim sejuk: hutan, tasik beku, aurora, haiwan (X0101–X0150)
+
+- X0101-LakeIceCracks: retakan tasik beku | retak bercabang, gelembung metana berdenyut | tasik | atas tegak | top-down | biru, putih | penjuru
+- X0102-ArcticFoxPounce: musang Artik melompat | melompat dan menyelam ke salji | tundra | sisi | flat | putih, biru | kiri
+- X0103-StagMist: rusa merah di hutan berkabus | kabus bergerak, kepala berpaling | hutan pain | jauh | papercut | biru kelabu | atas
+- X0104-AuroraPeaks: aurora atas puncak | tirai cahaya beralun, pantulan tasik | fjord | luas | canvas cahaya | hijau, ungu | tasik
+- X0105-SnowHareRun: arnab salji berlari | kitaran lari, ombak salji | padang | sisi | ukiyo-e | indigo, krim | atas
+- X0106-CardinalBranch: burung kardinal merah | kepala berpaling, salji jatuh dari dahan | dahan | dekat | gouache | merah, kelabu | kanan
+- X0107-PenguinHuddle: penguin berhimpit | teroleng bergilir, ribut lalu | Antartika | hadapan | ilustrasi pastel | biru muda, kuning | atas
+- X0108-PolarBearFloe: beruang kutub atas ais | bongkah hanyut teroleng | laut Artik | 3/4 | low-poly | putih, teal | kanan
+- X0109-TumblingFlakes: pelbagai emping salji | berguling 3D jatuh perlahan | udara | makro | 3D unjuran | biru tua, putih | tengah
+- X0110-FrozenWaterfall: air terjun beku | urat air masih mengalir di celah ais | gaung | hadapan | gradien realistik | biru turquoise | kiri
+- X0111-IceCave: gua ais biru | cahaya menyapu dinding beralun | glasier | dalam | gradien realistik | biru laut dalam | tengah
+- X0112-SpindriftDunes: permukaan salji ditiup angin | garis angin mengalir | dataran | rendah | garis generatif | putih, lavender | atas
+- X0113-SkiTracks: jejak ski antara pokok | dua garis melukis selekoh | lereng | atas tegak | top-down | putih, hijau tua | kanan
+- X0114-WaxwingBerries: burung waxwing dan beri rowan | mematuk beri, dahan bergoyang | dahan | dekat | cat air | jingga, kelabu | kiri
+- X0115-SquirrelCache: tupai merah menggali kacang | menggali, ekor beralun | kaki pokok | sisi | claymation | jingga, putih | kanan
+- X0116-IceHoleFish: lubang ais dan ikan di bawah | ikan berenang, joran bergetar | tasik beku | keratan | keratan rentas | biru, oren | atas
+- X0117-HoarfrostReeds: mensiang berlapis fros | bergoyang, serbuk ais gugur | tebing | rendah | lakaran pensel | kelabu, sepia | atas
+- X0118-GlacierFlow: glasier dari udara | garis moraine mengalir | lembah | atas tegak | kontur mengalir | biru, kelabu | tepi
+- X0119-SnowmanBuild: orang salji dibina | bebola menggelek dan bertindan | halaman | hadapan | stop-motion clay | putih, merah | kiri
+- X0120-SnowballRoll: bebola salji menuruni cerun | berputar membesar, mengutip ranting | cerun | sisi | flat geometri | biru, putih | atas
+- X0121-HuskySled: anjing husky menarik giring kosong | kitaran lari, bukit bergerak | tundra | sisi | siluet | jingga, ungu | atas
+- X0122-MooseRiver: rusa moose menyeberang sungai | melangkah, riak air | sungai bersalji | sisi | risograph | biru, jingga | kiri
+- X0123-WolfHowl: serigala melolong | kepala mendongak, bulan dan awan bergerak | tebing | sisi | linocut | hitam, biru ais | kiri
+- X0124-SealPup: anak anjing laut | berkelip, menepuk sirip | ais | dekat | felt/claymation | putih, biru | atas
+- X0125-OrcaFloes: orka antara bongkah ais | muncul dan bernafas | laut | atas tegak | top-down | hitam, teal | tepi
+- X0126-NarwhalPod: kumpulan narwhal | tanduk muncul menembus air beralun | laut malam | sisi | art deco | biru, perak | atas
+- X0127-SnowLeopardLedge: harimau salji di tebing | ekor beralun, telinga bergerak | gunung | sisi | dakwat cair | kelabu, krim | kanan
+- X0128-RobinTracks: burung robin melompat | meninggalkan jejak pada salji | halaman | sisi | line art | putih, merah | atas
+- X0129-AnimalTracks: jejak pelbagai haiwan | jejak muncul merentas salji | lapang | atas tegak | minimalis | putih, biru lembut | tengah
+- X0130-IcicleDrip: isikel mencair | titisan membesar dan jatuh, pantulan | cucur atap | makro | makro | biru, emas | bawah
+- X0131-SnowPlowTrain: kereta api pembersih salji | bilah berputar menyembur salji | laluan gunung | sisi | mid-century | merah, putih | atas
+- X0132-OnsenMacaques: monyet salji dalam kolam panas | wap naik, riak, berkelip | gunung | hadapan | ukiyo-e | kelabu, merah jambu | atas
+- X0133-BirchGrove: hutan birch | batang bergerak parallax, daun terakhir gugur | senja | hadapan | kolaj kertas | putih, hitam, pic | tengah
+- X0134-FrozenBubble: buih membeku | kristal bulu merebak atas buih | salji | makro | canvas kristal | emas, biru | kanan
+- X0135-SunHalo: halo matahari | sun dog berdenyut, habuk ais berkilau | padang salji | luas | gradien realistik | emas, biru pucat | bawah
+- X0136-IceDisc: cakera ais berputar | berpusing dalam sungai | sungai hutan | atas tegak | top-down | putih, hijau hitam | penjuru
+- X0137-BearDen: beruang tidur dalam sarang | nafas naik turun, salji di atas | bawah tanah | keratan | keratan rentas | coklat hangat, biru | atas kanan
+- X0138-IceSkates: sepasang kasut luncur | melukis angka lapan di ais | gelanggang tasik | 3/4 | line art | biru pucat, merah | tepi
+- X0139-MuskOxRing: lembu musk dalam ribut | bulu beralun, salji melintang | tundra | sisi | scratchboard | hitam, putih | atas
+- X0140-LynxWalk: lynx berjalan | kitaran jalan dalam hutan | hutan | sisi | low-poly | oren pudar, biru | atas
+- X0141-ContourPeaks: kontur gunung salji | garis ketinggian mengembang | peta | atas tegak | topografi | putih, ungu | tepi
+- X0142-PancakeIce: ais lempeng | teroleng berlanggar lembut | laut | atas condong | canvas | biru keluli, pic | penuh
+- X0143-EmbroideredPeaks: gunung sulaman | benang mengisi, matahari bergerak | kain | hadapan | bordir | biru, krim, merah | atas
+- X0144-StainedSwans: angsa putih kaca warna | cahaya beralun pada air | tasik | sisi | kaca warna | biru, putih, emas | penuh
+- X0145-PixelIgloo: iglu piksel | asap, aurora, penguin lalu | kutub | sisi | pixel art | biru, hijau | kanan
+- X0146-ChairliftSlope: lif kerusi dan cerun | kerusi kosong naik turun | resort | isometrik | isometrik | putih, merah | kiri
+- X0147-NeonPeaks: gunung garisan neon | nadi cahaya menyusur puncak, pantulan | grid ais | luas | neon | sian, merah jambu | atas
+- X0148-TitFeeder: burung tit di rumah makanan | hinggap, mematuk, terbang | taman | dekat | ilustrasi rakyat | kuning, biru | kiri
+- X0149-IceLattice: kekisi molekul ais heksagon | molekul bercantum berputar | abstrak sains | 3/4 | wireframe 3D | biru, merah | tepi
+- X0150-SolsticeStones: bulatan batu solstis | bayang panjang menyapu, matahari rendah | dataran bersalji | luas | siluet | jingga, ungu | langit

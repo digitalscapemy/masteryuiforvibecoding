@@ -1,0 +1,52 @@
+# festive-02: hiasan: bebola, lonceng, kalungan, stoking, reben, lilin (X0051–X0100)
+
+- X0051-BlownBauble: bebola kaca ditiup | kaca lebur mengembang di hujung paip, api menderu | bengkel kaca | sisi | gradien realistik | jingga, hitam | kanan
+- X0052-RedBaubleMacro: bebola merah berkilat | pantulan bilik bergerak pada permukaan | meja | makro | makro | merah, emas | kiri
+- X0053-BaubleOrbit: bebola sebagai planet | mengorbit mengelilingi bintang | angkasa grafik | atas condong | art deco | biru tua, emas | tepi
+- X0054-RollingBaubles: bebola menuruni landasan zigzag | bergolek dan jatuh | dinding mainan | hadapan | flat geometri | pastel terang | kanan
+- X0055-SleighBellStrap: tali kulit berloceng | tali beralun, loceng bergegar | latar kayu | dekat | gouache | kulit, loyang | atas
+- X0056-HandbellRow: barisan loceng tangan | berdenting bergilir, gelombang bunyi | pentas baldu | hadapan | art deco | emas, hijau tua | atas
+- X0057-JingleBellParts: bahagian loceng kecil | kulit terbuka, bebola bergetar, cantum semula | ruang kosong | 3/4 | exploded view | emas, krim | kanan
+- X0058-HearthStockings: stoking di perapian | api menari, stoking berayun | ruang tamu | hadapan | flat interior | merah, bata | atas
+- X0059-KnittedStocking: stoking sedang dikait | baris kait bertambah, jarum bergerak | latar bulu | dekat | rajutan | merah, putih | kanan
+- X0060-SatinBow: reben satin jadi simpul | gelung membesar dan mengetat | studio | hadapan | sutera gradien | hijau, krim | tepi
+- X0061-RibbonSpools: gulungan reben | gulungan berputar, reben membuka | meja | atas tegak | top-down | merah jambu, merah, emas | tengah
+- X0062-AdventWreath: lingkaran Advent empat lilin | lilin menyala satu demi satu | meja | atas condong | gradien realistik | hijau, ungu | tepi
+- X0063-CandlePyramid: piramid kayu berkipas | kipas berputar, haiwan kayu mengelilingi | rak | hadapan | ukiran kayu | kayu, merah | kiri
+- X0064-CandleDipping: lilin dicelup | rak naik turun ke dalam lilin cair | bengkel | sisi | flat proses | madu, krim | kanan
+- X0065-IceLantern: tanglung ais | nyalaan berkelip dalam ais | halaman salji | rendah | gradien realistik | biru, jingga | atas kiri
+- X0066-PaperChain: rantai kertas | gelang bercantum berjalan | dinding | hadapan | papercut | pelbagai pastel | bawah
+- X0067-PopcornString: kalungan bertih jagung dan cranberi | jarum menarik butir | meja | makro | claymation | krim, merah | bawah
+- X0068-StarTopper: bintang puncak berfaset | berputar 3D, sinar memancar | latar malam | hadapan | low-poly | emas, biru | tepi
+- X0069-PaperSnowflake: kertas dilipat digunting | membuka jadi emping salji | latar biru | atas | papercut | putih, biru | kanan
+- X0070-HimmeliStraw: himmeli jerami | struktur geometri berputar | tingkap musim sejuk | hadapan | wireframe 3D | jerami, kelabu | tepi
+- X0071-LightStringTangle: tali lampu berbelit | warna mengejar sepanjang wayar | lantai kayu | atas tegak | top-down | kayu gelap, warna | tengah
+- X0072-FilamentBulb: mentol filamen | filamen bernafas, salji melepasi | luar | makro | makro | ambar, biru | kanan
+- X0073-HollySprig: ranting holi | garis melukis, beri muncul | kertas | dekat | line art | hijau, merah, putih | kanan
+- X0074-MistletoeInk: seikat mistletoe | daun bergoyang, beri menitis embun | kertas beras | hadapan | dakwat cair | hijau kelabu, krim | kiri
+- X0075-PoinsettiaPaper: bunga poinsettia | lapisan kelopak kertas mekar | latar gelap | atas | papercut | merah, hijau | penjuru
+- X0076-GrapevineWreath: lingkaran ranting anggur | ranting melilit membentuk bulatan | dinding putih | hadapan | line art | coklat, putih | tengah
+- X0077-OrangeSlices: hirisan oren kering | berputar perlahan, cahaya menembus | meja | atas | cat air | oren, krim | kanan
+- X0078-PaintedBauble: bebola dicat | berputar, berus melukis jalur | bengkel | hadapan | ilustrasi pastel | biru, krim | kiri
+- X0079-FeltOrnaments: hiasan kain felt | menari langkah demi langkah | papan gabus | hadapan | felt/claymation | merah, putih, hijau | tepi
+- X0080-StitchedBauble: bebola sulaman benang | benang satin mengisi bulatan | gelung sulam | dekat | bordir | biru, emas | kanan
+- X0081-BeadedBall: bola manik | corak manik berputar 3D | latar gelap | dekat | canvas zarah 3D | rubi, zamrud, emas | kiri
+- X0082-StainedBell: loceng kaca warna | cahaya menyapu, loceng berayun halus | tingkap | hadapan | kaca warna | kuning, ungu | penuh
+- X0083-NeonBells: loceng neon berkembar | berayun antara dua kedudukan neon | dinding kayu | hadapan | neon | kuning, merah | kiri
+- X0084-MosaicCandle: lilin mozek | nyalaan jubin berubah | dinding | hadapan | mozek | terracotta, kuning | kanan
+- X0085-BlueprintOrnament: pelan bebola hiasan | pandangan sisi dan atas melukis | kertas pelan | hadapan | blueprint | biru, putih | tepi
+- X0086-PixelStocking: stoking piksel | hadiah melompat keluar masuk | bilik piksel | hadapan | pixel art | merah, ungu | kiri
+- X0087-OrnamentBox: kotak simpanan hiasan | bebola melompat dari petak ke petak | meja | isometrik | isometrik | kraf, warna-warni | atas
+- X0088-LinocutBells: loceng dan pain cetakan kayu | berayun, garis bunyi memancar | kosong | hadapan | linocut | merah, krim | tepi
+- X0089-RisoOrnaments: hiasan geometri | separuh bulatan berputar bertukar bentuk | grid | hadapan | risograph | kuning, biru, merah | penuh
+- X0090-FrostedBall: bebola kaca berais | kristal ais tumbuh dan cair | malam | makro | canvas kristal | biru pucat | kanan
+- X0091-TinselStream: helaian tinsel | mengalir beralun berkilau | abstrak | dekat | canvas garis | perak, merah | penuh
+- X0092-FloatingCandles: lilin terapung | terapung atas air dengan cranberi, riak | mangkuk kaca | 3/4 | gradien realistik | merah, teal | atas
+- X0093-AdventCalendar: kalendar Advent rumah | pintu kecil membuka menutup | bilik | hadapan | papercut | hijau tua, pic | kanan
+- X0094-StairGarland: kalungan pain di tangga | lampu mengalir mendaki pagar | dewan rumah | sisi | flat interior | putih, hijau, merah | kiri atas
+- X0095-BouncingBaubles: bebola getah | melantun dengan ubah bentuk | studio | hadapan | claymation | merah, pudina, kuning | atas
+- X0096-WovenHearts: hati kertas anyaman Denmark | jalur menganyam keluar masuk | meja | atas | anyaman kertas | merah, putih | kiri
+- X0097-YuleGoat: kambing jerami Sweden | reben berkibar, jerami bersinar | plaza salji | sisi | ilustrasi rakyat | jerami, merah | kanan
+- X0098-CandleArch: gerbang lilin kayu | lilin menyala bergilir, salji di luar | ambang tingkap | hadapan | siluet | hitam, kuning | atas
+- X0099-ParolStar: tanglung bintang Filipina | corak cahaya berputar dalam kulit capiz | malam | hadapan | geometri berkilau | merah jambu, hijau, kuning | tepi
+- X0100-PomPomWool: pompom bulu | berputar mengembang, benang melilit | meja kraf | dekat | canvas bulu | krim, merah, hijau | atas
