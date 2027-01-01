@@ -38,3 +38,13 @@ U0537-ThermalRack
 U0538-FerrisServers
 U0539-LoadingDock
 U0540-StreetEdgeBox
+U0541-BoardTower
+U0542-RisoRacks
+U0543-JukeboxSites
+U0544-PixelServerRoom
+U0545-StitchedRack
+U0546-CuttingMatRack
+U0547-ChalkTopology
+U0548-CrystalServer
+U0549-NightcapServer
+U0550-DeskDioramaRack
