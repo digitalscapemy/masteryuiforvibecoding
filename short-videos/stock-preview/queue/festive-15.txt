@@ -40,3 +40,11 @@ X0739-NineLayerCake
 X0740-WaxedSausage
 X0741-TortoiseMould
 X0742-WinterMelonTureen
+X0743-PuffedRiceBlast
+X0744-RiceMallet
+X0745-WontonGoldfish
+X0746-BakKwaGrill
+X0747-TeaEggMarble
+X0748-DumplingMoons
+X0749-NightHawkerStall
+X0750-FeastDoodle
