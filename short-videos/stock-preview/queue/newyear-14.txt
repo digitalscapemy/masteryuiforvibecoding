@@ -18,3 +18,8 @@ N0667-EaselCanvas
 N0668-PianoRoll
 N0669-YoyoTrick
 N0670-FishingBobber
+N0671-KiteQuartet
+N0672-PaperPlanePath
+N0673-SubmarinePorts
+N0674-PaddleSteamer
+N0675-TramAzulejo
