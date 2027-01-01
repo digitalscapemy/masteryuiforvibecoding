@@ -38,3 +38,13 @@ G0637-EvaporationPan
 G0638-CloudSeeding
 G0639-DustWall
 G0640-ShrinkingPond
+G0641-FloodedOrchard
+G0642-GuttationBeads
+G0643-IcedBlossom
+G0644-FrostFan
+G0645-ValleyFog
+G0646-VirgaShafts
+G0647-SheepUmbrella
+G0648-HailNet
+G0649-IsobarRelief
+G0650-WaterClockBowl
