@@ -1,0 +1,33 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const rg = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+const LG: React.FC<{id: string; s: any[][]; h?: boolean; u?: number[]}> = ({id, s, h, u}) => <linearGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', x1: u[0], y1: u[1], x2: u[2], y2: u[3]} : {x1: 0, y1: 0, x2: h ? 1 : 0, y2: h ? 0 : 1})}>{s.map((q, i) => <stop key={i} offset={q[0]} stopColor={q[1]} stopOpacity={q[2] ?? 1} />)}</linearGradient>;
+const RG: React.FC<{id: string; s: any[][]; c?: number[]; u?: number[]}> = ({id, s, c = [0.5, 0.5, 0.5], u}) => <radialGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', cx: u[0], cy: u[1], r: u[2]} : {cx: c[0], cy: c[1], r: c[2]})}>{s.map((q, i) => <stop key={i} offset={q[0]} stopColor={q[1]} stopOpacity={q[2] ?? 1} />)}</radialGradient>;
+const hs = (x: number, y: number) => { let h = Math.imul(x | 0, 374761393) + Math.imul(y | 0, 668265263); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+/** Lengkung licin melalui titik (Catmull-Rom). */
+const sm = (P: number[][], z = false) => { const n = P.length, g = (i: number) => (z ? P[(i + n) % n] : P[Math.max(0, Math.min(n - 1, i))]); let d = `M${P[0][0].toFixed(1)} ${P[0][1].toFixed(1)}`; for (let i = 0; i < (z ? n : n - 1); i++) { const a = g(i - 1), b = g(i), c = g(i + 1), e = g(i + 2); d += `C${(b[0] + (c[0] - a[0]) / 6).toFixed(1)} ${(b[1] + (c[1] - a[1]) / 6).toFixed(1)} ${(c[0] - (e[0] - b[0]) / 6).toFixed(1)} ${(c[1] - (e[1] - b[1]) / 6).toFixed(1)} ${c[0].toFixed(1)} ${c[1].toFixed(1)}`; } return d + (z ? 'Z' : ''); };
+const SX = (y, t) => 1290 + 90 * Math.sin(y * 0.0078 + 0.6) + 5 * Math.sin(TAU * t + y * 0.01), LF = rg(10, (i) => [930 - i * 62, i % 2 ? 1 : -1, 0.75 + 0.5 * hs(i, 3)]);
+/** pokok kacang litar memanjat ke istana awan: pucuk tumbuh, awan hanyut. */
+export const Z0956CircuitBeanstalk: React.FC = () => {
+  const t = useT();
+  const sp = (o, am, ph) => sm(rg(33, (i) => { const y = 980 - i * 21; return [SX(y, t) + am * Math.sin(y * 0.03 + ph) + o, y]; }));
+  return (
+    <AbsoluteFill>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+        <defs><LG id="bg" s={[[0, '#4f7fd0'], [0.5, '#a6d3f0'], [1, '#fdf0c9']]} /><LG id="st" h s={[[0, '#1f7a4c'], [0.5, '#4fc07a'], [1, '#1a6640']]} /><RG id="g" s={[[0, '#fff6c0', 0.95], [1, '#ffe07a', 0]]} /></defs>
+        <rect width={W} height={H} fill="url(#bg)" /><circle cx={330} cy={250} r={96} fill="#fff6d8" /><circle cx={330} cy={250} r={170} fill="#fff6d8" opacity={0.35} />
+        {[[0.1, 330, 0.8], [0.5, 470, 1], [0.8, 240, 0.65]].map(([p, y, s], i) => <g key={i} transform={`translate(${fr(p + t) * 2500 - 290} ${y}) scale(${s})`}><path d="M-170 40a46 46 0 0 1 10-90a80 80 0 0 1 146-34a70 70 0 0 1 120 30a48 48 0 0 1 50 94Z" fill="#fff" opacity={0.9} /></g>)}
+        <path d="M0 860Q300 760 640 840T1300 820T1920 850V1080H0Z" fill="#a8d67a" /><path d="M0 930Q500 850 1000 930T1920 910V1080H0Z" fill="#74b95a" />{rg(5, (i) => <path key={i} d={`M${-40 + i * 130} 1080Q${170 + i * 90} 980 ${300 + i * 70} 900`} stroke="#5aa04a" strokeWidth={9} fill="none" opacity={0.6} />)}
+        {/* rumah ladang */}<g transform="translate(700 880)"><rect x={-90} y={-90} width={180} height={110} fill="#fff3dc" /><path d="M-116 -84L0 -176L116 -84Z" fill="#d9553c" /><path d="M0 -176L116 -84H60Z" fill="#b53f2c" /><rect x={-22} y={-50} width={44} height={70} rx={20} fill="#7a4a2c" /><rect x={-72} y={-62} width={32} height={32} fill="#ffd95c" opacity={0.7 + 0.3 * wave(t, 2)} /><rect x={40} y={-62} width={32} height={32} fill="#ffd95c" opacity={0.7 + 0.3 * wave(t, 3)} /><rect x={54} y={-176} width={24} height={50} fill="#9a5a3c" />{rg(3, (i) => { const k = fr(t * 2 + i / 3); return <circle key={i} cx={66 + 26 * k} cy={-186 - 90 * k} r={9 + 17 * k} fill="#fff" opacity={0.75 * Math.sin(Math.PI * k)} />; })}<path d="M-190 20V-20M-160 20V-20M-130 20V-20M-200 -8H-116" stroke="#fff3dc" strokeWidth={8} /></g>
+        {/* istana awan */}<g transform={`translate(1310 ${305 + 8 * wave(t, 1)}) scale(0.88)`}>{[[-150, 90, 60], [-70, 150, 76], [30, 190, 84], [124, 120, 64]].map(([x, h, w], i) => <g key={i}><rect x={x - w / 2} y={-h} width={w} height={h + 40} fill={i % 2 ? '#f4ecff' : '#e3d8fa'} /><path d={`M${x - w / 2 - 8} ${-h}L${x} ${-h - w * 1.05}L${x + w / 2 + 8} ${-h}Z`} fill={['#7a5fd0', '#e0608a', '#7a5fd0', '#e0608a'][i]} /><path d={`M${x} ${-h - w * 1.05}v-26q${16 + 6 * wave(t, 3, i * 0.2)} 2 28 8q-14 6-28 8`} fill="#ffd95c" /><rect x={x - 9} y={-h + 26} width={18} height={30} rx={9} fill="#ffd95c" opacity={0.7 + 0.3 * wave(t, 2, i * 0.25)} /></g>)}<path d="M-360 110a60 60 0 0 1 20-116a96 96 0 0 1 170-34a100 100 0 0 1 170-8a92 92 0 0 1 166 32a70 70 0 0 1 110 44a46 46 0 0 1 10 86Z" fill="#fff" /><path d="M-360 110a60 60 0 0 1-38-64q120 50 260 30t250 0t250-20a46 46 0 0 1-22 58Z" fill="#cfe0f5" /></g>
+        {/* batang */}<path d={sp(6, 0, 0)} stroke="#1a5a3a" strokeWidth={44} fill="none" opacity={0.3} transform="translate(12 6)" /><path d={sp(0, 15, 0)} stroke="#1f7a4c" strokeWidth={25} fill="none" strokeLinecap="round" /><path d={sp(0, 15, Math.PI)} stroke="#46b574" strokeWidth={25} fill="none" strokeLinecap="round" /><path d={sp(-5, 15, Math.PI)} stroke="#9fe8b0" strokeWidth={5} fill="none" opacity={0.8} /><path d={sp(0, 15, 0)} stroke="#ffe07a" strokeWidth={5} fill="none" strokeDasharray="34 120" strokeDashoffset={-t * 154 * 5} strokeLinecap="round" />
+        {LF.map(([y, d, s], i) => { const x = SX(y, t), sw = 5 * wave(t, 2, i * 0.11), e = 0.82 + 0.18 * wave(t, 1, i * 0.08); return <g key={i} transform={`translate(${x} ${y}) scale(${d * s} ${s}) rotate(${-18 + sw})`}><path d="M0 0H44L64 -20H100" stroke="#1f7a4c" strokeWidth={9} fill="none" strokeLinejoin="round" /><g transform={`translate(96 -20) scale(${e})`}><path d="M0 0C20 -74 110 -84 168 -24C126 42 40 50 0 0Z" fill="#3fa86a" /><path d="M0 0C20 -74 110 -84 168 -24Z" fill="#6fd08c" /><path d="M0 0L150 -22M44 -6V-40H62M80 -11V26H98M110 -16V-44" stroke="#eafff0" strokeWidth={4} fill="none" /><circle cx={66} cy={-40} r={6} fill="#ffe07a" /><circle cx={102} cy={26} r={6} fill="#ffe07a" opacity={0.5 + 0.5 * wave(t, 3, i * 0.2)} /></g></g>; })}
+        {rg(7, (i) => { const k = fr(t * 2 + i / 7), y = 960 - 700 * k; return <circle key={i} cx={SX(y, t)} cy={y} r={30} fill="url(#g)" opacity={Math.sin(Math.PI * k)} />; })}<path d="M1180 990Q1290 900 1400 990Z" fill="#8a5a34" /><path d="M1210 990Q1290 930 1370 990Z" fill="#a8703f" />
+      </svg>
+    </AbsoluteFill>
+  );
+};
