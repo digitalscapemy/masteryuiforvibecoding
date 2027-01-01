@@ -4,7 +4,7 @@
 - U0003-ArcadePlunger: butang arked kubah merah dibelah | omboh menekan, spring mampat, plat sentuh bertemu | meja kerja gelap | keratan sisi | keratan rentas | merah, kuning, kelabu arang | kiri
 - U0004-RockerWave: barisan suis jongkang | setiap suis berayun membentuk ombak | lantai pastel | isometrik | isometrik | pic, teal, putih | atas kiri
 - U0005-TromboneSlider: slider sebagai gelongsor trombon | gelongsor keluar masuk, gelembung bunyi | pentas jazz | sisi | poster jazz potongan | loyang, biru tua, merah | atas
-- U0006-AluminiumKnob: tombol bunyi aluminium berus | berputar, titik LED mengikut sudut | panel hitam | atas makro | logam realistik | perak, hitam, oren | kiri
+- U0006-SynthKnobTrio: tiga tombol plastik sintesizer | berputar pada kadar berlainan, garis bentuk gelombang berubah | panel krim | atas | 3D plastik lembut | krim, oren, teal | atas
 - U0007-SubmitMorph: butang hantar jadi bulatan muat lalu tanda semak | melebar, mengecil, tanda dilukis | kanvas kosong | depan | flat vector | putih, ungu, hijau pudina | bawah
 - U0008-HeartPopArt: butang suka berbentuk hati | membesar, letupan garis dan titik | kertas komik | depan | pop art halftone | merah jambu, kuning, biru | kanan
 - U0009-PondPushButton: butang cakera batu di kolam | tenggelam timbul, riak air berganda | kolam cetek | atas | air canvas | turquoise, pasir | penjuru kanan

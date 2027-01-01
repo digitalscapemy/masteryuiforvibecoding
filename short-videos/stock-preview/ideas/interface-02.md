@@ -16,10 +16,10 @@
 - U0065-CardCylinder: karusel kad silinder | silinder berputar, kad hadapan terang | studio gelap | depan | 3D unjuran SVG | ungu, biru, putih | atas
 - U0066-LayerExplode: skrin dipisah kepada lapisan reka bentuk | lapisan naik berasingan lalu bercantum | ruang cerah | isometrik | isometrik | biru, putih, koral | kiri
 - U0067-CaliperSpacing: angkup mengukur jarak antara kad | rahang buka tutup, jarak berubah | meja alat | atas | logam realistik | keluli, kuning, arang | bawah
-- U0068-RubberStampLayout: cap getah mencetak blok layout | cap turun naik, bentuk dakwat muncul lalu pudar | kertas | atas | cap dakwat | merah, biru, krim | kanan
+- U0068-CookieCutterLayout: acuan memotong doh jadi blok layout | acuan turun, kepingan terangkat dan bergeser | meja bertepung | atas | makanan realistik | krim doh, biru, tembaga | kanan
 - U0069-CardCascade: kad meluncur di tebing seperti air terjun | aliran kad tak putus | tebing batu | tiga suku | 3D unjuran canvas | putih, teal, batu | kanan
 - U0070-GoldenSpiralGrid: grid nisbah emas | lingkaran dilukis, petak terisi berturut | kertas gelap | depan | geometri emas | navy, emas | kiri
-- U0071-TuftedRugLayout: permaidani tufted bercorak layout UI | bulu benang tumbuh bahagian demi bahagian | lantai kayu | atas | tekstil realistik | biru, mustard, putih | kiri
+- U0071-HedgeGardenLayout: taman pagar renek dari atas berbentuk layout halaman | air pancut berdenyut, pokok bulat tumbuh, bayang beralih | taman istana | atas | ilustrasi botani top-down | hijau, pasir, merah jambu | kanan
 - U0072-GlassLayoutWindow: tingkap kaca warna bersusun layout halaman | cahaya matahari bergerak melalui panel | dewan gelap | depan | kaca warna | nila, merah, kuning | kanan
 - U0073-PrimaryLineGrid: garis tebal dan petak warna primer | garis beralih, petak membesar mengecil | kanvas | depan | neo-plastik geometri | merah, biru, kuning, putih | petak putih besar
 - U0074-ElevationSteps: kad dengan lima aras bayang | kad naik dan turun bergilir | permukaan putih | serong atas | kertas putih minimal | putih, kelabu, biru | kiri
@@ -27,13 +27,13 @@
 - U0076-PegboardLayout: papan berlubang bengkel dengan kad bercangkuk | kad pindah cangkuk, bergoyang | bengkel | depan | 3D lembut | mint, kayu, putih | kanan
 - U0077-SeesawColumns: jongkang menimbang dua lajur kad | kad ditambah, palang condong lalu seimbang | pentas | depan | seni kinetik minimal | merah, hitam, biru | atas
 - U0078-ComponentTree: pokok dengan komponen UI sebagai daun | dahan bergoyang, daun komponen tumbuh gugur | padang | depan | cat air | hijau, biru, pic | kiri
-- U0079-SitemapIslands: peta laman sebagai pulau bersambung jambatan | bot dan lori kecil bergerak antara pulau | laut | atas | pemandangan udara bertekstur | turquoise, hijau, pasir | kanan
+- U0079-SitemapAntNest: sarang semut keratan rentas sebagai peta laman | semut membawa kad antara bilik halaman | bawah tanah | sisi | ilustrasi buku cerita | tanah, hijau, krim | atas
 - U0080-SnapGuides: bentuk diseret dan garis panduan pintar | bentuk tersnap ke garis tengah, panduan menyala | kanvas editor | depan | UI gelap | arang, magenta, biru | atas
 - U0081-RattanWeaveGrid: anyaman rotan jadi grid layout | bilah menyusup atas bawah | meja | atas | kraf rakyat lukis | rotan, hijau, hitam | tiada
 - U0082-CardSortingLine: tali sawat mengisih kad ikut bentuk | kad sampai, pengais menolak ke laluan | kilang kecil | sisi | pixel art | ungu, oren, cyan | atas
 - U0083-MarinaSlots: bot kecil masuk petak jeti seperti kad dalam grid | bot beralih petak, alur air | marina | atas | flat vector | biru, putih, merah | kanan
 - U0084-NeonFrameTunnel: bingkai skrin neon bersarang | kamera masuk bingkai demi bingkai | terowong gelap | depan | neon | biru, ungu, pic | tengah
-- U0085-ZenLayout: taman pasir zen membentuk layout | penyikat melukis alur keliling batu segi | taman | atas | pasir top-down | pasir, arang, hijau lumut | kanan
+- U0085-PaintPanLayout: palet cat air dengan petak pelbagai saiz seperti layout | berus mencelup dan melintas, warna basah beralih | meja seni | atas | cat air | putih enamel, pelangi | kanan
 - U0086-FoldedCards: kad dilipat origami jadi bangau kad | lipatan buka tutup | meja | depan | origami | putih, merah, biru muda | kanan
 - U0087-HexCardComb: sel sarang heksagon sebagai grid kad | madu mengisi sel bergilir | sarang | makro | cecair dalam bekas | madu, ambar, krim | kanan
 - U0088-PrototypeNoodles: bingkai skrin disambung wayar prototaip | titik mengalir ikut wayar, bingkai aktif berubah | kanvas kelabu | atas | flat vector | biru, putih, kelabu | bawah
@@ -44,7 +44,7 @@
 - U0093-HoloPageFrame: halaman wireframe hologram | berputar atas projektor, imbasan naik | pelantar gelap | depan | hologram | cyan, biru gelap | kanan
 - U0094-OverprintCards: bentuk kad bertindih dakwat | kad bergeser, kawasan tindih bertukar warna | kertas | depan | risograph | biru, merah jambu, kuning | atas
 - U0095-DraftingTable: meja pelukis pelan dengan pembaris T dan jangka | jangka melukis lengkung, pembaris menyusur | studio pagi | atas serong | ilustrasi hangat bertekstur | kayu, hijau, krim | kanan
-- U0096-WashiTapeLayout: pita washi membentuk bingkai layout | pita ditarik dan ditampal satu demi satu | jurnal | atas | kraf pita kertas | mint, pic, krim | kanan
+- U0096-ZipPanelLayout: panel kain berzip membuka layout UI di bawahnya | zip meluncur, kain terselak lalu tertutup | kain beg | atas | tekstil realistik | mint, pic, loyang | kanan
 - U0097-NestedBoxes: kotak bersarang padding demi padding | penutup naik, kotak kecil muncul dari besar | meja | depan | kraf rakyat lukis | merah, hijau, emas | kiri
 - U0098-DiagonalGridPoster: grid pepenjuru berani | palang dan bulatan beralih ikut grid | poster | depan | konstruktivis geometri | merah, hitam, krim | kiri bawah
 - U0099-LightTableSlides: slaid lutsinar atas meja cahaya | slaid bergeser, loupe melintas | studio foto | atas | fotografik lukis | putih hangat, hitam, warna slaid | kanan

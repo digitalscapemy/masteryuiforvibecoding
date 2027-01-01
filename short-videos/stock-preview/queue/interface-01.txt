@@ -1,0 +1,10 @@
+U0001-DayNightToggle
+U0002-LiftButtons
+U0003-ArcadePlunger
+U0004-RockerWave
+U0005-TromboneSlider
+U0006-SynthKnobTrio
+U0007-SubmitMorph
+U0008-HeartPopArt
+U0009-PondPushButton
+U0010-RadioPlanets

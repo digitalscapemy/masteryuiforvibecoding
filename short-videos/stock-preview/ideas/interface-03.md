@@ -30,7 +30,7 @@
 - U0129-NeonRadialBars: bar jejari neon | bar memanjang ikut irama keliling bulatan | gelap | depan | neon | ungu, cyan, kuning | tengah
 - U0130-SurfaceMesh: plot permukaan tiga dimensi | permukaan beralun dan berputar | grid koordinat | tiga suku | 3D unjuran canvas | biru ke kuning | atas
 - U0131-ContourLines: plot kontur topografi | garis kontur mengalir | kertas peta | atas | line art | hijau sage, krim, tembaga | kanan
-- U0132-TapeMeasureBars: pita ukur sebagai bar carta | pita keluar masuk dari bekasnya | bangku tukang | depan | logam realistik | kuning, hitam, kayu | atas
+- U0132-PeriscopeBars: periskop kapal selam sebagai bar carta | periskop naik turun, kanta menoleh, ombak | laut kartun | sisi | kartun garis tebal | kuning, teal, merah | atas
 - U0133-HarpCoordinates: koordinat selari sebagai tali harpa | garis data bergetar antara paksi | pentas | depan | garis gradien halus | emas, nila | atas
 - U0134-StudioWallScreens: dinding skrin dashboard dalam pejabat berpokok | carta setiap skrin bergerak, matahari petang beralih | pejabat kosong | sudut lebar | interior flat | teal, kayu, krim | kiri
 - U0135-GraphPaperPlot: lengkung fungsi atas kertas graf | pensel memplot titik dan lengkung | meja | atas | lakaran pensel | krim, biru, merah | atas
@@ -45,7 +45,7 @@
 - U0144-PinArtChart: papan pin keluli membentuk bar dan lengkung | pin timbul tenggelam | ruang gelap | tiga suku | 3D unjuran canvas | perak, biru | atas
 - U0145-KnittedTrend: carta garis dikait pada baju panas | gelung benang muncul baris demi baris | kain kait | atas makro | sulaman | merah, hijau tua, krim | tiada
 - U0146-GlassColumnBars: lajur kaca berisi cecair berwarna | paras berubah, caustic beralih | pentas putih | depan | kaca frosted | cyan, magenta, kuning | atas
-- U0147-UmbrellaPie: payung berwarna dari atas sebagai carta pai | payung berputar, satu panel beralih, titis hujan | jalan basah | atas | flat vector | merah, kuning, biru, kelabu | kanan
+- U0147-CheeseWheelPie: roda keju sebagai carta pai | sepotong ditarik dan dipulangkan, tikus kecil mengintai | papan kayu | tiga suku | ilustrasi manis berkilat | kuning, merah lilin, kayu | kanan
 - U0148-RidgelineHills: plot ridgeline sebagai banjaran bukit | puncak beralih, kabus lalu | lembah pagi | sisi | flat vector | ungu, pic, krim | atas
 - U0149-NautilusTimeline: garis masa lingkaran cangkerang nautilus | ruang cangkerang terisi, berputar | pasir | atas | ilustrasi sains | pic, krim, teal | kanan
 - U0150-GaugeBlueprint: reka bentuk panel tolok atas pelan | jarum, arka dan dimensi bergerak | pelan | depan | blueprint | biru, putih, kuning | kanan
