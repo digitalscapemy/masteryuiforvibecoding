@@ -24,20 +24,20 @@
 - U0323-GlazedTileUI: jubin seramik licau dengan ikon UI timbul | jubin berputar mendedah ikon | dinding dapur | depan | seramik licau | biru kobalt, putih | tiada
 - U0324-MonolineMorph: satu set skrin garis tunggal berubah jadi peranti | garis berubah telefon ke tablet ke komputer | ruang putih | depan | line art | hitam, ungu | kiri
 - U0325-DuotoneDotsUI: antara muka dibina dari titik cetakan dua warna | titik membesar mengecil membentuk kad | kertas | depan | halftone pop | biru, oren | atas
-- U0326-OverprintPanels: panel UI cetakan bertindih tak sejajar | lapisan warna beranjak dan bertemu | kertas kasar | depan | riso | pink fluoro, biru | kanan
+- U0326-ReceiptRollUI: pencetak terma mengeluarkan resit panjang berisi komponen UI | kertas keluar, lampu berkelip | kaunter | depan | riso | pink fluoro, biru | kanan
 - U0327-BrassConsoleUI: konsol berpaip wap dengan tolok dan tuas | jarum bergerak, tuas, wap | bilik enjin | depan | steampunk | tembaga, hijau | atas
 - U0328-AtomicAgeConsole: konsol televisyen kaki condong zaman atom | dail berputar, bintang atom berkelip | ruang tamu lima puluhan | depan | mid-century | teal, mustard, oren | kanan
-- U0329-ZenGardenUI: kad UI atas pasir bergaris di taman batu | garis penyapu mengelilingi kad, daun jatuh | taman zen | atas | minimal hangat | pasir, lumut | tepi
+- U0329-ShojiScreenUI: panel gelangsar kertas Jepun sebagai kad UI | panel meluncur, bayang dahan bergerak, lampu hangat | bilik tatami | depan | minimal hangat | kayu gelap, kertas | tengah
 - U0330-JellyControls: butang dan suis agar-agar lut sinar | bergetar lepas ditekan, cahaya dalam | pinggan putih | condong | jeli lut sinar | strawberi, limau | kanan
 - U0331-FrostPanelUI: panel ais dengan fros tumbuh mengelilingi carta | fros merebak dan cair, kilau | tasik beku | depan | ais kristal | biru ais, putih | kiri
 - U0332-MarbleReliefUI: antara muka dipahat pada marmar | cahaya menyapu relief, debu halus | dewan batu | depan | pahatan relief | marmar, emas | kanan
 - U0333-ScanlineArcade: kabinet skrin gaya arked dengan UI bercahaya neon | tiub sempadan berlari, skor titik | bilik arked | condong | neon | pink, biru | kiri
-- U0334-WashiTapeKit: komponen UI kertas ditampal pita corak pada buku lakaran | kad kertas berkibar di bawah pita, pita melekat | buku lakaran | atas | buku skrap | pelbagai cerah | tepi
+- U0334-BlisterPackUI: komponen UI mainan dalam pek lepuh plastik | kilau plastik melintas, kawalan bergerak dalam pek | dinding kedai mainan | depan | kemasan mainan | pelbagai cerah | tepi
 - U0335-ComicFrameUI: panel komik dengan komponen UI dan letupan | panel membesar, garis laju | halaman komik | depan | komik | merah, kuning, biru | bawah
 - U0336-LoomedInterface: antara muka ditenun dari benang melintang | anak torak lalu, blok warna muncul | alat tenun | depan | tenunan | indigo, terakota | atas
-- U0337-TerrazzoPanels: panel UI batu terrazzo dengan serpihan berputar | serpihan berputar, panel beranjak | lantai batu | atas | terrazzo | krim, hijau, pic | sudut
-- U0338-MarbledInkUI: kad UI terapung atas dakwat marmar beralun | dakwat berpusar mengelilingi kad | dulang air | atas | gradient mesh | nila, merah, emas | kiri
-- U0339-LollipopControls: kawalan UI dari gula-gula dan lolipop | lolipop berputar, kilat gula | kaunter merah jambu | condong | gula-gula 3D | pink, putih, limau | atas
+- U0337-LinocutControls: kawalan UI ukiran lino bercetak | pisau mengukir alur, cetakan terangkat | meja kraf | depan | cetak lino | hijau tua, krim | kanan
+- U0338-CloisonneUI: panel enamel berdawai loyang membentuk UI | warna enamel beralun, kilau mengikut dawai | dinding gelap | depan | enamel cloisonne | nila, merah, emas | kiri
+- U0339-MacaronControls: makaron sebagai suis dan gelangsar | makaron meluncur, krim memicit | kaunter merah jambu | condong | gula-gula 3D | pink, pistachio, krim | atas
 - U0340-LeafShadowUI: kad UI putih dengan bayang daun palma bergerak | bayang berayun melintas kad | dinding matahari | depan | bayang semula jadi | putih, hijau sage | kiri
 - U0341-EdgeLitAcrylic: lapisan akrilik bercahaya tepi membentuk skrin | tepi menyala bergilir, lapisan naik | pelantar gelap | isometrik | akrilik lampu tepi | hijau limau, pink | atas
 - U0342-QuilledInterface: gulungan kertas halus membentuk ikon dan kad | gulungan berputar membuka | kertas putih | dekat | quilling | pelangi lembut | kanan

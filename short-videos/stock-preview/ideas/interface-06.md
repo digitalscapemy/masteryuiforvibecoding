@@ -10,7 +10,7 @@
 - U0259-UploadPaperCloud: dokumen naik ke awan kertas | helaian naik melalui lapisan, awan berayun | langit kertas | depan | papercut | biru, putih | kiri
 - U0260-DownloadWell: timba turun ke perigi membawa blok data | timba turun naik, tali menggulung | telaga batu | keratan | keratan rentas | batu, biru | kanan
 - U0261-TypingBubbleBalls: tiga bola menaip melompat dalam gelembung sembang getah | bola melompat bergilir, gelembung mengembang | studio | depan | 3D lembut | lilac, kuning | atas
-- U0262-PullSpringRefresh: senarai ditarik oleh spring besar dengan anak panah bulat | spring meregang, senarai kembali | panel | depan | mekanikal flat | oren, navy | kanan
+- U0262-RetryBoomerang: bumerang terbang bulat dan kembali sebagai cuba semula | bumerang berputar mengelilingi pokok, jejak putus | savana | atas | mekanikal flat | oren, navy | tengah
 - U0263-EpicyclicLoader: pemuat gear planet loyang | gear planet beredar mengelilingi pusat | meja gelap | atas | render logam | loyang, hitam | kanan
 - U0264-CheckoutStepper: langkah pesanan sebagai platform bersambung | bola cahaya melompat langkah ke langkah | ruang putih | isometrik | isometrik | ungu, kuning | kiri
 - U0265-PixelCatLoader: kucing piksel berlari atas bar muat berketul | bar bertambah, kucing berlari | bumbung malam piksel | sisi | pixel art | nila, jingga | atas
@@ -32,7 +32,7 @@
 - U0281-SyncArrowsGlass: dua anak panah segerak kaca saling mengejar | anak panah berputar, kilau bergerak | ruang lembut | depan | glassmorphism | sian, pic | kanan
 - U0282-FireflyProgress: balang terisi kelip-kelip sebagai meter | kelip-kelip masuk satu demi satu lalu terbang | padang senja | depan | ilustrasi malam | hijau tua, kuning | kiri
 - U0283-PlaceholderPolaroid: ruang gambar kelabu muncul jadi foto landskap | imej timbul dan pudar, foto bergoyang | meja studio | atas | analog foto | kelabu, teal | kanan
-- U0284-BeaconPings: rumah api menghantar gelang pemberitahuan | sinar berputar, gelang mengembang atas laut | pantai | sisi | papercut berlapis | navy, koral | kiri
+- U0284-SkippingPings: batu melantun atas tasik menghasilkan gelang notifikasi | batu melompat, gelang mengembang | tasik senja | sisi | papercut berlapis | navy, koral | atas
 - U0285-LocationPulse: titik lokasi berdenyut atas grid jalan | gelang denyut, kon arah berputar | peta kosong | atas | minimal | hijau pucat, biru | sudut
 - U0286-SwipeDismissCards: kad pemberitahuan kaca diseret keluar dari timbunan | kad teratas meluncur, yang lain naik | wallpaper kabur | condong | glassmorphism | merah jambu, ungu | kiri
 - U0287-CobwebTrolley: troli beli-belah kosong dengan sarang labah-labah | labah-labah turun naik, sarang bergoyang | lantai kosong | sisi | line art | hitam, kuning | kiri

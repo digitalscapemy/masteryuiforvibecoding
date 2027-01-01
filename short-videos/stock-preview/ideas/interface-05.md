@@ -23,21 +23,21 @@
 - U0222-StoreLocator: peta kertas berlipat dengan pin kedai jatuh | pin mendarat bergilir, laluan putus bergerak | meja | condong | kertas lipat | hijau, pasir | atas
 - U0223-LandingRunway: landing page sebagai landasan kapal terbang | kapal terbang mendarat ikut garis lampu | lapangan malam | isometrik | isometrik malam | navy, kuning | kiri
 - U0224-CorkStickyHeader: halaman bergulir di papan gabus, kepala dipin tetap | halaman bergulir di bawah bar berpin | papan gabus | depan | skeuomorphic | gabus, merah | kanan
-- U0225-PageLayersApart: lapisan halaman web terpisah di ruang | lapisan naik dan rapat, garis penghubung | pelantar | isometrik | exploded view | putih, ungu | kanan
-- U0226-BannerDrum: dram sepanduk laman berputar | panel silinder berpusing satu langkah | pentas | depan | 3D canvas | merah bata, krim | bawah
+- U0225-PageWindTunnel: tetingkap laman dalam terowong angin menguji kelajuan | garis udara mengalir mengelilingi, kipas berputar | makmal | sisi | simulasi sains | putih, ungu | kanan
+- U0226-HighwayBillboardHero: papan iklan lebuh raya memaparkan hero laman web | panel bertukar, lampu kereta lalu, awan senja | lebuh raya senja | sisi | retro poster | merah bata, krim | kiri
 - U0227-RecipeWebsite: laman resipi dengan periuk sup beruap | wap naik, bahan melantun | dapur | depan | cat air | tomato, hijau | kanan
 - U0228-TravelPopup: laman pelancongan sebagai buku timbul dengan glob dan gunung | bahagian timbul naik, kapal terbang mengelilingi | meja | condong | buku timbul | sian, oren | atas
 - U0229-PropertyPixels: laman hartanah dengan rumah piksel | rumah muncul berbaris, lampu tingkap | kampung piksel | depan | pixel art | hijau, biru langit | atas
 - U0230-FestivalLanding: laman festival dengan bentuk muzik | bentuk menari ikut rentak, jalur bar | latar terang | depan | memphis | pink, kuning, hitam | kiri
 - U0231-StitchedHomepage: susun atur halaman dijahit pada kain | jarum bergerak, jahitan muncul | kain biru | dekat | sulaman | denim, krim, merah | atas
-- U0232-LetterpressForme: blok logam susun atur halaman dikunci dalam bingkai cetak | roller dakwat melintas, blok berkilat | bengkel | atas | render logam | plumbum, merah | tepi
+- U0232-FoundryPour: logam lebur dituang ke dalam acuan susun atur laman | logam mengalir mengisi alur, sejuk bertukar warna | faundri gelap | condong | render logam | arang, jingga | atas
 - U0233-TabDrawer: tab pelayar sebagai fail dalam laci tanah liat | tab melompat naik bergilir | meja clay | depan | claymation | koral, teal | atas
 - U0234-NestedBrowsers: tetingkap pelayar dalam tetingkap tanpa henti | zum masuk berterusan | ruang kosong | satu titik | op art | hitam, putih, oren | tiada
 - U0235-TestimonialOrbit: bintang ulasan dan gelembung testimoni mengorbit | gelembung beredar, bintang mengisi | aurora | depan | aurora gradient | ungu, emas | tengah
 - U0236-DropZonePage: kotak lepas fail berbintik dengan fail turun | fail jatuh masuk, garis sempadan berlari | halaman kosong | depan | garis putus teknikal | biru, kelabu | atas
 - U0237-DayNightSlider: peluncur banding sebelum selepas pada gambar pantai | pemegang kiri kanan, siang jadi malam | halaman | depan | ilustrasi pecah dua | jingga, nila | atas
 - U0238-PortfolioMuseum: muzium dengan skrin laman web di dinding | lampu sorot bergilir, kandungan skrin bergulir | dewan galeri | satu titik | visual seni bina | putih, oak | lantai
-- U0239-CraneBuildsPage: kren mengangkat blok membina halaman web | kren berayun, blok diletak | tapak bina | isometrik | low-poly | kuning, biru | kiri
+- U0239-BeaverSiteBuilder: memerang membina halaman web daripada balak | memerang mengetuk, balak dipasang, sungai mengalir | sungai hutan | depan | low-poly | coklat, hijau, biru | kiri
 - U0240-ScrollRollers: halaman panjang digulung antara dua penggelek | kertas bergerak ke atas, penggelek berputar | studio | depan | kinetik mekanikal | kuning air, hitam | kiri
 - U0241-FloristStorefront: laman kedai bunga dengan jambangan mekar | kelopak membuka, daun berayun | jendela web | depan | papercut berlapis | ros, hijau tua | kanan
 - U0242-HamburgerIcon: ikon menu tiga bar menjadi burger bertindih | lapisan jatuh menyusun dan terbuka | latar terang | depan | pop art | kuning, merah | kiri
@@ -46,6 +46,6 @@
 - U0245-DocsScrollspy: laman dokumentasi dengan penanda sisi | kandungan bergulir, penanda bergerak | skrin gelap | depan | dark UI | arang, hijau | kanan
 - U0246-SushiMenuGrid: laman pesanan makanan, grid piring sushi beredar | piring bergerak mengelilingi grid | kaunter | atas | top-down | nasi, salmon, hitam | tengah
 - U0247-SeatPicker: pemilih tempat duduk teater dalam laman tiket | tempat duduk menyala berbaris, tirai beralun | skrin | depan | infografik titik | merah wain, emas | bawah
-- U0248-AquariumWebpage: laman web sebagai akuarium, ikan berenang antara seksyen | ikan melintas kad, rumpai berayun | tangki | depan | ilustrasi laut | turquoise, oren | atas
+- U0248-BalloonScrollSite: belon udara naik melalui seksyen laman dari ladang ke angkasa | latar bergulir, belon berayun | laman tinggi | depan | ilustrasi langit | turquoise, oren | kanan
 - U0249-HomepagePlan: pelan pembinaan laman utama dengan garis ukuran | garis dilukis, blok muncul | kertas biru | depan | blueprint | biru pelan, putih | kanan
 - U0250-NeonBrowserFrame: papan neon bentuk pelayar web di dinding bata | tiub menyala bergilir, kerlip | lorong malam | depan | neon | magenta, sian | bawah
