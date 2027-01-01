@@ -18,3 +18,13 @@ X0367-TowerBellsSwing
 X0368-HymnbookPages
 X0369-WindowCandleCottage
 X0370-StaveChurchAurora
+X0371-OnionDomeChurch
+X0372-RockHewnChurch
+X0373-ShepherdCrookLantern
+X0374-CapizStarLantern
+X0375-PeaceFlameLantern
+X0376-SilentValley
+X0377-DesertWellDawn
+X0378-AncientOliveGrove
+X0379-HilltopCross
+X0380-WaysideShrine
