@@ -41,12 +41,12 @@ const base = (c: C) => {
 };
 const bg = (c: C) => { oil(base, c, 15000, 26, 11, 7, (x, y) => (y > 760 ? 0.05 : Math.hypot(x - OX, y - 770) < 480 ? Math.atan2(y - 770, x - OX) + Math.PI / 2 : Math.sin(x * 0.004) * 0.7 + Math.cos(y * 0.006) * 0.6)); };
 const draw = (c: C, t: number) => {
-  glow(c, OX, 700, 620, '#ff8a2a', 0.34 + 0.05 * wave(t, 7) + 0.04 * wave(t, 11, 0.3)); c.save(); c.beginPath(); c.ellipse(OX, 772, 226, 252, 0, Math.PI, 0); c.ellipse(OX, 772, 226, 26, 0, 0, Math.PI); c.clip();
+  glow(c, OX, 700, 620, '#ff8a2a', 0.34 + 0.05 * wave(t, 5, 0.25)); c.save(); c.beginPath(); c.ellipse(OX, 772, 226, 252, 0, Math.PI, 0); c.ellipse(OX, 772, 226, 26, 0, 0, Math.PI); c.clip();
   for (let i = 0; i < 260; i++) { const u = fr(t * (3 + (i % 3)) + i * 0.618), g = (i * 0.377) % 1, x0 = OX - 200 + g * 260, hgt = 190 * (0.55 + 0.45 * Math.sin(i * 1.7)) * (1 - Math.abs(g - 0.42)), y = 766 - u * hgt, x = x0 + Math.sin(u * 5 + i + TAU * t * 2) * 20 * u + (OX - 60 - x0) * u * 0.5, s = (20 * (1 - u) + 4) * Math.min(1, u * 9) * Math.min(1, (1 - u) * 6), h = u < 0.3 ? '#fff0a8' : u < 0.6 ? '#ffc042' : u < 0.85 ? '#ff7a22' : '#c93a14'; c.globalAlpha = 0.85; ln(c, [[x, y + s * 1.2], [x + Math.sin(i + TAU * t * 3) * 7, y - s * 1.2]], h, s * 0.8); } c.globalAlpha = 1;
   for (const [x, a] of [[-150, 0.2], [-70, -0.15], [-110, 0.5]]) at(c, OX + x, 764, a, 1, () => { rr(c, -60, -14, 120, 26, 10, '#3a1a10'); rr(c, -54, -12, 104, 8, 4, '#ff8a34'); });
   el(c, OX + 92, 768, 112, 20, '#8a4a1c'); el(c, OX + 92, 760, 112, 19, '#e3a052'); el(c, OX + 92, 759, 94, 14, '#ffd05a'); for (let i = 0; i < 6; i++) { const a = TAU * (t + i / 6); el(c, OX + 92 + Math.cos(a) * 60, 759 + Math.sin(a) * 8.5, 15, 5, i % 2 ? '#c9331f' : '#4f8f3a'); } c.restore();
   for (let i = 0; i < 46; i++) { const u = fr(t * (1 + (i % 2)) + i * 0.618), x = OX - 120 + (i % 12) * 20 + Math.sin(u * 8 + i) * 50 + (i % 2 ? -1 : 1) * 90 * u, y = 640 - 620 * u; el(c, x, y, 4.5 * (1 - u) + 1, 4.5 * (1 - u) + 1, ca('#ffc05a', Math.sin(Math.PI * u))); }
   for (let i = 0; i < 22; i++) { const u = fr(t + i / 22), x = OX + 170 - 260 * u * u + Math.sin(u * 7 + i) * 24, y = 150 - 240 * u; c.globalAlpha = 0.16 * Math.sin(Math.PI * u); ln(c, [[x - 40 * u - 14, y + 12], [x + 40 * u + 14, y - 12]], '#aebbd6', 34 * (0.5 + u)); } c.globalAlpha = 1;
-  glow(c, 480, 900, 420, '#ff8a2a', 0.08 + 0.03 * wave(t, 7));
+  glow(c, 480, 900, 420, '#ff8a2a', 0.08 + 0.03 * wave(t, 5, 0.25));
 };
 export const C0413WoodOvenDome: React.FC = () => <Cv draw={draw} bg={bg} />;
