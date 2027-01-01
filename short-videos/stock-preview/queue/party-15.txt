@@ -38,3 +38,13 @@ C0737-WheelbarrowBlooms
 C0738-FlyingDiscs
 C0739-PlayParachute
 C0740-MaypoleWeave
+C0741-PaperBoatCandles
+C0742-FlowerSwing
+C0743-DesertRug
+C0744-TideConfetti
+C0745-HotTubDucks
+C0746-LemonTreeLights
+C0747-IsoParkParty
+C0748-RainClearTent
+C0749-JarLanternTree
+C0750-BicycleBasket
