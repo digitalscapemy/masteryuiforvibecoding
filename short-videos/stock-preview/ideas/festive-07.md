@@ -16,7 +16,7 @@
 - X0314-WoodenClogsCarrot: terompah kayu Belanda berisi lobak merah | lobak terhidu hidung rusa, jerami bergerak | ambang pintu | sisi | jubin lukisan | kuning, biru | atas
 - X0315-VelvetBeltBuckle: kain baldu merah dengan tali pinggang hitam | baldu beralun, gesper berkilat | makro kain | makro | tekstil gradient | merah, hitam, emas | corak penuh
 - X0316-MittensClothesline: sarung tangan bulu berkait pada tali | berayun ditiup angin | halaman salji | sisi | benda bergantung knit | merah, putih, biru | bawah
-- X0317-RunawaySack: guni hadiah melompat sendiri | melompat dan menghasilkan awan salji | padang | sisi | komik lucu | coklat, biru | atas
+- X0317-OverloadedSled: kereta luncur kecil dengan timbunan tinggi | timbunan hadiah meliuk ketika meluncur | cerun | sisi | komik lucu | coklat, biru | atas
 - X0318-SleighCockpit: papan pemuka giring dari tempat duduk | tali kekang, kompas berputar, awan bergerak | atas awan | sudut pertama | dieselpunk | loyang, biru malam | atas
 - X0319-SleighPitStop: bengkel giring | giring diangkat, robot mengganti luncur | garaj | isometrik | isometrik | merah, kelabu | atas
 - X0320-SleighBlueprint: pelan teknikal giring | garis terlukis, ukuran bergerak | kertas pelan | tiga pandangan | blueprint | biru, putih | kanan
@@ -27,7 +27,7 @@
 - X0325-GiftParachutes: hadiah berpayung terjun | turun berayun atas lembah | lembah berkampung | jauh | riso | biru, oren | atas
 - X0326-DroneGiftFleet: dron membawa hadiah | formasi dron, kipas berputar | langit bandar malam | bawah | futuristik glow | sian, ungu | bawah
 - X0327-SnowyDeliveryVan: van penghantaran sarat hadiah | roda berputar, kotak melantun di bumbung | jalan gunung | sisi | flat retro poster | kuning, teal | atas
-- X0328-GiftSubmarine: kapal selam membawa hadiah | kipas berputar, buih, ikan mengiring | bawah laut | sisi | ilustrasi kanak-kanak | teal, kuning | atas
+- X0328-PneumaticGiftTube: tiub pneumatik menghantar hadiah | kapsul hadiah meluncur dalam tiub lutsinar | pusat penghantaran | depan | ilustrasi tiub grafik | teal, kuning | sisi
 - X0329-AirshipParcels: kapal udara penghantar hadiah | terapung, menurunkan bakul | atas awan jingga | sisi | steampunk | tembaga, peach | atas
 - X0330-HearthSnackPlate: pinggan biskut, susu dan lobak di perapian | gigitan berkurang dan penuh semula | tepi perapian | depan dekat | lukisan malam | hangat, biru | atas
 - X0331-TracksInSnow: kesan kuku dan luncur giring | tapak muncul satu demi satu | salji bulan | tepat atas | top-down bertekstur | biru, putih | kanan

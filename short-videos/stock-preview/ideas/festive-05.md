@@ -2,15 +2,15 @@
 
 - X0201-GingerbreadIcing: biskut halia bentuk manusia kecil dihias aising | garis aising terlukis sendiri dari corong | talam marmar hijau | atas | flat vektor | coklat, putih, hijau | kiri
 - X0202-GingerbreadHouse: kepingan rumah biskut halia bercantum | dinding dan bumbung turun memasang diri lalu terbuka | ruang kosong pastel | isometrik | exploded isometrik | karamel, merah jambu | kanan
-- X0203-CocoaMarshmallow: koko panas dengan marshmallow terapung | marshmallow berpusar, wap naik | tingkap salji | sisi dekat | gouache hangat | coklat, krim, biru malam | kanan
+- X0203-MolinilloChocolate: coklat panas dikisar molinillo kayu | pemutar kayu berpusing, buih naik dalam jag tanah liat | dapur Oaxaca | sisi | gouache hangat | coklat, terracotta, biru | kanan
 - X0204-CandyCaneTwist: batang gula-gula bengkok gergasi | jalur berpusing sepanjang batang | studio merah | makro | 3D-look gradient | merah, putih | kiri
 - X0205-YuleLogRoll: kek gulung kayu balak | lembaran span bergolek jadi gulungan krim | papan kayu | sisi | claymation-look | coklat tua, krim | atas
-- X0206-RoastTurkeyOven: ayam belanda panggang keemasan | berkilat, sapuan minyak, api ketuhar menari | dalam ketuhar | depan | cahaya realistik | jingga, emas | atas
+- X0206-RoastTurkeyPlatter: ayam belanda panggang atas pinggan berherba | kilau bergerak, wap, daun rosmari | meja jamuan | depan | cahaya realistik | jingga, emas | atas
 - X0207-PanettoneRise: roti panettone Itali | doh naik dalam acuan kertas hingga berkubah | dapur Milan pagi | keratan sisi | keratan rentas | kuning telur, biru | kanan
 - X0208-StollenSugar: roti stollen Jerman | ayak menabur gula halus seperti salji | meja linen | tiga suku | cat air | krim, kelabu lembut | kiri
 - X0209-PuddingFlame: puding Christmas kukus berhias holly | api biru menjilat kubah puding | bilik makan gelap | sisi | realistik gelap | ungu tua, biru | kiri
 - X0210-MincePieGrid: pai mini berpenutup bintang | pai berputar bergilir dalam grid | kertas pembakar | knolling dari atas | knolling | emas, hijau sage | corak penuh
-- X0211-CookieCutters: acuan logam pemotong doh | acuan turun menekap dan angkat bentuk | meja bertepung | atas | poster mid-century | teal, mustard | kanan
+- X0211-SpritzPress: penekan biskut spritz logam | menekan keluar bunga doh satu demi satu | dulang | sisi | poster mid-century | teal, mustard | atas
 - X0212-EmbossedRollingPin: penggelek kayu berukir corak | bergolek meninggalkan corak timbul pada doh | meja batu | tiga suku | ukiran relief | krim, kayu | atas
 - X0213-EggnogPour: eggnog dituang ke gelas bertangkai | aliran krim, buih naik, pala jatuh | kaunter hijau | sisi | flat grafik tebal | krim, hijau tua | kiri
 - X0214-CinnamonStarGlaze: biskut bintang kayu manis berglasir | glasir cair merebak dan menitis | rak dawai | makro serong | makro lilin | coklat, putih | kanan
@@ -34,12 +34,12 @@
 - X0232-SpeculaasWindmill: biskut spekulaas bentuk kincir | bilah biskut berputar, serbuk rempah bertiup | ladang tepung Belanda | depan | jubin Delft biru | biru, putih, coklat | kanan
 - X0233-SnowflakeCookies: biskut kepingan salji atas rak penyejuk | aising melukis simetri enam | rak dawai | atas | garis putih simetri | biru ais, coklat | corak tepi
 - X0234-AdventChocolate: kotak coklat kalendar berpintu kecil | pintu terbuka bergilir menunjukkan coklat | dinding malam | depan | grid kad retro | hijau botol, emas | kiri
-- X0235-StandMixer: mesin pengadun krim | pemukul planet berputar, puncak krim | kaunter dapur retro | sisi | vektor retro 50-an | merah ceri, aqua | kanan
-- X0236-OvenWindowCookies: biskut mengembang di tingkap ketuhar | doh bulat meleper jadi biskut, lampu menyala | dapur gelap | depan | lampu kontras | jingga, biru tua | kanan
+- X0235-TortelliniBrodo: tortellini dilipat dan dimasak | segi empat doh melipat jadi tortellini, jatuh ke mangkuk | dapur Bologna | sisi | vektor retro 50-an | krim, hijau | atas
+- X0236-PinwheelTarts: tart bintang jem prun Finland | sudut doh melipat jadi kincir, mengembang | dulang | atas | lampu kontras | jingga, ungu prun | kanan
 - X0237-SpiceJarShelf: balang rempah Christmas pada rak | serbuk berlapis beralun dalam balang, bintang lawang berpusing | rak dinding | depan | garis tinta dan warna | rempah, krim | atas
 - X0238-PancakeSnowman: tindanan pancake bentuk orang salji | sirap meleleh, mentega menggelongsor | pinggan sarapan | depan serong | kartun comel | biru muda, karamel | kiri
-- X0239-MarshmallowCampfire: marshmallow pada ranting atas unggun | berputar dan berubah keemasan, bara naik | hutan salji malam | sisi | low-poly | biru, jingga | atas
-- X0240-CranberryPot: kranberi mendidih dalam periuk | beri meletup, buih naik | dapur ladang | keratan sisi | cecair kartun | merah delima | atas
+- X0239-MapleTaffySnow: sirap maple dituang atas salji | reben sirap mengalir membentuk gelung, batang bergolek | hutan maple | atas serong | low-poly | putih, amber | atas
+- X0240-BarszczUszka: sup bit Poland dengan ladu uszka | ladu terapung berpusar, krim berputar | taplak bersulam | atas | cecair kartun | merah bit, putih | sisi
 - X0241-RoastVegetables: dulang sayur panggang | lobak, kentang, kubis bunga kecil bergoyang mendesis | dulang besi | knolling atas | kolaj kertas | oren, hijau, ungu | kanan
 - X0242-GravyVolcano: bukit kentang lecek dengan kuah | kuah mengalir dari puncak seperti lava | pinggan | sisi | diorama landskap | krim, coklat | atas
 - X0243-FeastTablePan: meja jamuan Christmas panjang | kamera meluncur sepanjang hidangan | meja kayu tiada hujung | tepat atas | top-down ilustrasi kaya | merah, hijau, kayu | tengah meja

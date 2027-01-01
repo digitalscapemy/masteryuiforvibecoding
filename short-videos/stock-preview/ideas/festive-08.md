@@ -7,7 +7,7 @@
 - X0355-ThreeKingsGifts: emas, kemenyan dan mur dalam bekas | asap berpusar, kilau bergerak | kain baldu | depan | still life | emas, zamrud, ungu | atas
 - X0356-HillsideFlock: biri-biri berehat di bukit bawah bintang | bernafas, bintang berputar perlahan | bukit | jauh | pastel kapur | biru, krim | atas
 - X0357-LightWings: sepasang sayap cahaya | bulu mengembang dan melipat | ruang gelap | depan | garis cahaya | putih emas, biru | sisi
-- X0358-DoveOliveBranch: merpati putih membawa ranting zaitun | kepakan sayap penuh | langit pagi | sisi | flat elegan | putih, biru, hijau | kanan
+- X0358-DoveBelfryRest: sepasang merpati bertenggek di lengkung menara | mengangguk, mengembang bulu, salji turun | menara loceng | depan | flat elegan | putih, biru, batu | kanan
 - X0359-DoveGlassWindow: merpati dalam tingkap kaca bertingkat | cahaya matahari menyapu panel | gereja | depan | kaca warna | biru, rubi | sisi
 - X0360-SnowChapel: gereja kecil di padang salji | tingkap bercahaya, salji turun | padang | jauh | minimal | putih, kelabu, amber | kiri
 - X0361-CathedralNave: dewan katedral gothik | alur cahaya bergerak, habuk | dalam katedral | satu titik | lukisan perspektif | batu, emas | tengah
@@ -18,7 +18,7 @@
 - X0366-OrganPipesLight: paip organ gereja | gelombang cahaya naik ikut nada | galeri organ | depan | grafik berirama | emas, burgundi | atas
 - X0367-TowerBellsSwing: loceng besar menara | berayun berlawanan, pendakap kayu | menara batu | depan | ukiran etching | gangsa, langit | atas
 - X0368-HymnbookPages: buku nyanyian terbuka dan lilin | halaman kosong menyelak | bangku gereja | depan serong | realistik lembut | krim, kayu | atas
-- X0369-LuminariaPath: beg kertas berlilin sepanjang laluan | api berkelip ke gereja adobe | New Mexico senja | depan perspektif | flat senja | terracotta, ungu | atas
+- X0369-WindowCandleCottage: sebatang lilin di tingkap pondok Ireland | nyalaan berkelip, bayang bingkai di salji | desa senja | depan | flat senja | ungu, amber | kanan
 - X0370-StaveChurchAurora: gereja kayu stave Norway | aurora beralun | gunung salji | bawah | linocut | hijau, hitam | atas
 - X0371-OnionDomeChurch: gereja kayu berkubah bawang | salji jatuh, kubah berkilau | pulau tasik beku | sisi | lacquer folk | hitam, merah, emas | sisi
 - X0372-RockHewnChurch: gereja batu berbentuk salib dalam lubang | bayang bergerak ikut matahari, burung terbang | tanah tinggi Ethiopia | atas isometrik | isometrik batu | terracotta, hijau | sisi
