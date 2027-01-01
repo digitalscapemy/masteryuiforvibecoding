@@ -1,0 +1,51 @@
+# party-13: muzik dan tarian
+- C0601-DjMixer: pengadun bunyi DJ | fader meluncur, tombol berpusing, lampu aras naik turun | meja kelab | atas serong | 3D berkilat | arang + sian + merah jambu | kiri
+- C0602-BoomboxBounce: boombox | melantun, kon mengepam, antena bergoyang | kaki lima retro | depan | flat retro 80-an | pic + teal + kuning | kanan
+- C0603-PianoKeyWave: kekunci piano besar | kekunci turun berombak dengan cahaya | pentas | makro serong | makro still life | hitam + gading + ambar | atas
+- C0604-SpeakerTower: menara pembesar suara | kon mengepam, cincin bunyi berkembang | gudang gelap | rendah depan | lampu studio dramatik | hitam + jingga | kanan
+- C0605-LedDanceFloor: lantai tarian petak menyala | corak warna merebak | dewan kosong | perspektif tinggi | unjuran perspektif | ungu + pelbagai neon | atas
+- C0606-CassetteReels: kaset | gelendong berputar, pita keluar beralun | kertas | depan rata | risograph | merah jambu neon + biru | bawah
+- C0607-SaxBubbles: saksofon emas | buih emas keluar dari corong, asap | kelab jazz | sisi | noir jazz | navy + emas | kiri
+- C0608-DrumKitPowder: set dram | gembreng bergoyang, serbuk warna melompat dari kulit dram | studio putih | depan | percikan serbuk warna | putih + pelangi | atas
+- C0609-LaserFan: kipas laser hijau | alur menyapu dan bersilang dalam kabus | arena kosong | tengah simetri | cahaya volumetrik | hitam + hijau limau | bawah
+- C0610-JukeboxTubes: jukebox | buih naik dalam tiub warna, pelat bertukar | diner | depan | neon | merah ceri + jingga | kanan
+- C0611-VintageMic: mikrofon krom antik | pusing perlahan, pancaran lampu di belakang | pentas kabaret | dekat | potret krom | burgundi + krom | kiri
+- C0612-JellyEqualizer: bar penyama bunyi daripada agar-agar | melambung dan bergetar | dulang pastel | depan | agar-agar lut sinar | pic + pudina | atas
+- C0613-MaracasFolk: sepasang maracas | bergoncang bergilir, biji melompat | latar kain | depan | seni rakyat Mexico | terakota + toska | tengah bawah
+- C0614-AccordionBreath: akordion | belos buka tutup | jalan batu Paris | depan | gouache | merah + krim | atas
+- C0615-TambourineRibbon: tamborin | bergoyang, jingle bergetar, reben beralun | padang bunga | dekat | cat air | hijau sage + koral | kanan
+- C0616-XylophoneMarbles: zilofon pelangi | guli melantun tangga nada | meja plastisin | sisi serong | claymation | latar krim + pelangi | atas
+- C0617-SteelPanRipple: steelpan Caribbean | riak bunyi pada lekuk nada | pasir | top-down | logam pantulan top-down | perak + turquoise | kanan
+- C0618-TangoShoes: kasut tango menari sendiri | langkah berpusing ikut corak | lantai parket | atas serong | poster art deco | hitam + merah + emas | kiri
+- C0619-PointeShoes: kasut balet satin | reben berpusar | studio pagi | sisi | lukisan pastel lembut | merah jambu pudar + kelabu | kanan
+- C0620-HeadphonePulse: fon kepala | gelombang bunyi melingkar antara dua cawan | latar gradien | depan | gradien duotone | lavender + koral | bawah
+- C0621-RecordCrate: kotak piring hitam | sampul diselak satu demi satu | kedai rekod | isometrik | isometrik | mustard + teal | kiri
+- C0622-MovingHeads: lampu kepala bergerak pada kekuda | alur putar dan tukar warna | siling pentas | dari bawah | cahaya volumetrik | biru diraja + magenta | bawah
+- C0623-ModularSynth: synthesizer modular | wayar patch beralun, LED berlari | rak | makro | 3D berkilat | krim + jingga + kelabu | kiri
+- C0624-BrassBandCollage: trombon, trompet dan tuba | gelangsar trombon keluar masuk, not kertas terbang | poster | depan | kolaj kertas | mustard + biru tua | tengah
+- C0625-ViolinBowing: biola dan penggesek | penggesek menggesek, tali bergetar | meja kayu | atas | cat minyak | coklat madu | kanan
+- C0626-HarpLine: harpa | tali dipetik berombak | ruang kosong | depan | line art | putih gading + emas | kiri
+- C0627-BongoSand: sepasang bongo | pasir melompat dari kulit | teres petang | tiga suku | still life hangat | jingga bakar + coklat | kanan
+- C0628-GuitarBolts: gitar elektrik | kilat memancar ikut petikan | panel komik | condong | komik halftone | kuning + merah + biru | kiri
+- C0629-RollerSkates: kasut roda | roda berputar di lantai rink, jejak pelangi | rink 70-an | sisi | poster 70-an | coklat + jingga + krim | atas
+- C0630-StaffRibbon: garis muzik sebagai reben | not mengalir sepanjang reben beralun | langit | depan | 3D satin | biru lembut + putih | bawah
+- C0631-PixelClub: kelab robot kotak menari | robot melompat ikut rentak, petak menyala | kelab | sisi | pixel art | ungu gelap + neon | atas
+- C0632-CatDeejay: kucing DJ | kepala mengangguk, piring berputar | bilik | depan | kartun garis tebal | merah jambu + hijau limau | kiri atas
+- C0633-FlamingoConga: barisan flamingo menari conga | melangkah serentak | laguna | sisi | flat tropika | toska + merah jambu | atas
+- C0634-CastanetFan: kastanet dan kipas Sepanyol | kipas buka tutup, kastanet mengetap | dinding | depan | cetakan linoleum | merah + hitam + krim | kanan
+- C0635-SambaFeathers: mahkota bulu samba | bulu beralun bergilir | pentas malam | simetri | ilustrasi sequin | toska + emas + fuchsia | tepi
+- C0636-DjembePattern: djembe Afrika | lompat bergilir, gelang geometri | corak tanah | depan | geometri Afrika | oker + hitam + merah bata | atas
+- C0637-GamelanBonang: bonang gamelan | periuk gangsa dipukul bergilir, riak | rak kayu ukir | tiga suku | batik | indigo + soga | atas
+- C0638-SitarMandala: sitar | berayun, mandala berputar di belakang | ruang | depan | miniatur India | merah delima + hijau zamrud + emas | kiri
+- C0639-BagpipePuff: bagpipe | beg mengembang kempis, nota gumpal felt | bukit | depan | felt berjahit | hijau tartan + kelabu | kanan
+- C0640-PaperWaveform: gelombang bunyi kertas | jalur kertas naik turun | dinding putih | depan rata | papercut | putih + gradien matahari | atas
+- C0641-MirrorTunnel: terowong cermin kelab | gelang cahaya bergerak ke depan | terowong | satu titik | abstrak geometri | hitam + biru elektrik + putih | tengah
+- C0642-UkuleleHibiscus: ukulele | berayun, kelopak hibiscus berputar | dek pantai | atas | akrilik tropika | kuning air + turquoise | kanan
+- C0643-GramophoneBloom: gramofon | bunga tumbuh dari corong, piring berputar | taman | sisi | ukiran botani vintaj | sepia + merah jambu | atas
+- C0644-SnareDrumline: barisan dram perarakan | batang kayu mengetuk berombak | padang kawad | serong berbaris | low-poly | putih + merah + biru muda | atas
+- C0645-HandbellRow: loceng tangan berwarna | berayun bergilir, cincin bunyi | rak | depan | enamel mengkilat | pelangi pastel + kelabu | atas
+- C0646-GlowstickTrails: jejak batang cahaya | lingkaran lissajous bercahaya | malam | depan | light painting | hitam + hijau + merah jambu + biru | tengah
+- C0647-TurntableBooth: gerai DJ mini | pinggan berputar, lampu berkelip | pulau terapung | isometrik | voxel | nila + kuning | keliling
+- C0648-KaraokeLounge: bilik karaoke | lampu bintang berputar, skrin gelombang | bilik sofa | satu titik | flat malam | magenta + biru malam | dinding
+- C0649-FestivalStage: pentas festival luar | alur lampu, bendera berkibar | padang senja | jauh | ilustrasi gradien senja | jingga + ungu | langit
+- C0650-CymbalSun: gembreng | berayun terhentak, sinar merebak | poster | bawah | woodcut | emas + merah + krim | kiri
