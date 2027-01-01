@@ -10,3 +10,14 @@ U0909-StagingCamp
 U0910-BirdhouseTenants
 U0911-StreetMailboxes
 U0912-DomePods
+U0913-SiteMovers
+U0914-IceCavern
+U0915-HarbourBerths
+U0916-AnemoneHost
+U0917-HollowTreeTenants
+U0918-NightStalls
+U0919-BoatRack
+U0920-WindmillTiles
+U0921-OrbitalHotel
+U0922-TrunkApartment
+U0923-BackpackBear

@@ -1,0 +1,20 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, fr, P} from './U0801LoadSeesaw';
+const AQ = '#38c6c9', OR = '#ff8a3c', DK = '#24324f';
+const draw = (p: P, t: number) => {
+  p.bg('#c9f2ee', '#eefaf2'); p.circ(1500, 220, 110, '#ffe7a8'); const lay = (k: number, n: number, fn: (x: number, i: number) => void, w: number) => { const o = fr(t * k) * 1920; for (let i = -1; i <= n; i++) { const m = ((i % n) + n) % n; [0, 1920].forEach((q) => { const x = i * (1920 / n) - o + q; if (x > -w && x < 1920 + w) fn(x, m); }); } };
+  lay(1, 4, (x, i) => p.at(x + 200, 190 + (i % 2) * 90, 0, 0.9 + (i % 3) * 0.15, () => { [[-60, 8, 38], [0, -16, 54], [62, 6, 40]].forEach(([a, b, q]) => p.circ(a, b, q, '#ffffff')); p.rect(-98, 8, 198, 38, 19, '#fff'); }), 200);
+  lay(2, 5, (x, i) => { p.ell(x + 200, 800, 330, 190 + (i % 3) * 40, 0, i % 2 ? '#a9dfc0' : '#98d5b4'); }, 560);
+  lay(4, 6, (x, i) => { const h = 190 + (i % 3) * 50, c = ['#ffd6c2', '#fff1cc', '#d9e6ff'][i % 3]; p.rect(x + 40, 800 - h, 210, h, 6, c); p.poly([[x + 20, 800 - h], [x + 270, 800 - h], [x + 145, 800 - h - 96]], [OR, '#6f7fd9', AQ][i % 3]); [0, 1].forEach((q) => { p.rect(x + 64 + q * 102, 830 - h, 60, 56, 5, '#ffffff'); p.rect(x + 72 + q * 102, 838 - h, 44, 40, 3, '#8fd6ea'); }); p.rect(x + 118, 800 - 84, 54, 84, [27, 27, 0, 0], DK); p.rect(x + 292, 720, 12, 80, 3, '#a06a48'); p.circ(x + 298, 690, 42, '#67bd83'); }, 340);
+  p.rect(0, 800, 1920, 40, 0, '#8fd19e'); p.rect(0, 840, 1920, 240, 0, '#5e6a86'); p.rect(0, 840, 1920, 14, 0, '#dfe5ee'); lay(8, 12, (x) => p.rect(x, 966, 96, 14, 7, '#ffffff'), 120);
+  // van
+  const b = wave(t, 12) * 4, jolt = Math.abs(wave(t, 6)) * 6; p.shade(930, 932, 480, 24, 0.45, '#1a2238'); p.at(930, 900 + b, wave(t, 6, 0.1) * 0.006, 1, () => {
+    // kotak tetingkap di belakang terbuka
+    const win = (x: number, y: number, w: number, h: number, k: number) => p.at(x, y - Math.abs(wave(t, 6, k * 0.17)) * 22, wave(t, 6, k * 0.17) * 0.05, 1, () => { p.rect(-w / 2, -h, w, h, 12, '#ffffff', DK, 7); p.rect(-w / 2, -h, w, 26, [12, 12, 0, 0], [AQ, OR, '#6f7fd9', '#ffd057'][k], DK, 7); [0, 1, 2].forEach((q) => p.circ(-w / 2 + 18 + q * 15, -h + 13, 4, '#fff')); if (k % 2) { p.rect(-w / 2 + 18, -h + 44, w * 0.38, h - 62, 5, '#cfe9f2'); p.rect(w * 0.0, -h + 46, w * 0.36, 9, 4, DK); p.rect(0, -h + 66, w * 0.28, 8, 4, al(DK, 0.45)); } else { p.rect(-w / 2 + 18, -h + 44, w - 36, h * 0.3, 5, al([AQ, OR, '#6f7fd9', '#ffd057'][k], 0.5)); p.rect(-w / 2 + 18, -h * 0.34, w * 0.6, 8, 4, DK); p.rect(-w / 2 + 18, -h * 0.34 + 18, w * 0.42, 8, 4, al(DK, 0.45)); } });
+    win(-330, -300, 210, 160, 0); win(-110, -306, 190, 140, 1); win(-225, -446, 220, 150, 2); win(40, -300, 130, 110, 3);
+    p.rect(-470, -306, 640, 30, 8, DK); p.rect(-460, -290, 620, 270, 18, AQ, DK, 8); p.rect(-440, -270, 580, 22, 10, al('#ffffff', 0.4)); p.at(-150, -140, 0, 1, () => { p.poly([[-90, 10], [0, -66], [90, 10]], '#fff'); p.rect(-62, 4, 124, 62, 6, '#fff'); p.poly([[-20, 24], [20, 24], [20, 10], [48, 36], [20, 62], [20, 48], [-20, 48]], OR); });
+    p.path('M160 -20 V-226 Q160 -244 180 -244 H300 Q322 -244 334 -222 L392 -126 L450 -112 Q478 -104 478 -76 V-20 Z', OR, DK, 8); p.path('M204 -214 H290 Q302 -214 310 -200 L350 -128 H204 Z', '#dff6fa', DK, 7); p.poly([[224, -206], [262, -206], [236, -134], [210, -134]], al('#ffffff', 0.6)); p.rect(196, -98, 40, 11, 5, DK); p.rect(446, -84, 32, 30, 8, '#fff3b8', DK, 6); p.rect(-480, -40, 970, 28, 10, '#dfe5ee', DK, 7);
+    [-310, 330].forEach((x) => { p.circ(x, 0, 66, DK); p.circ(x, 0, 34, '#dfe5ee'); p.at(x, 0, TAU * t * 16, 1, () => { for (let q = 0; q < 5; q++) p.at(0, 0, (q * TAU) / 5, 1, () => p.circ(0, -20, 6, DK)); }); p.circ(x, 0, 8, OR); }); });
+  for (let k = 0; k < 5; k++) { const u = fr(t * 6 + k / 5); p.circ(440 - u * 260, 900 - u * 46 - (k % 2) * 14, 12 + u * 34, al('#ffffff', 0.75 * (1 - u))); } for (let k = 0; k < 4; k++) { const u = fr(t * 5 + k / 4); p.rect(1900 - u * 2300, 420 + k * 76, 130, 8, 4, al('#ffffff', 0.7)); } void jolt;
+};
+export const U0913SiteMovers = () => <Cv draw={draw} />;
