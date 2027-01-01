@@ -1,0 +1,29 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W, wave} from '../lib';
+
+type A = any;
+const arr = (n: number, f: A) => Array.from({length: n}, (_, i) => f(i));
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const mix = (p: string, q: string, k: number) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(p.slice(i, i + 2), 16) * (1 - cl(k)) + parseInt(q.slice(i, i + 2), 16) * cl(k)).toString(16).padStart(2, '0')).join('');
+const S = ({bg = '#000', children}: A) => <AbsoluteFill style={{background: bg}}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>{children}</svg></AbsoluteFill>;
+const LG = ({id, s, x = 0, y = 1, u, o}: A) => <linearGradient id={id} x1={0} y1={0} x2={x} y2={y} {...(u ? {gradientUnits: 'userSpaceOnUse', x1: u[0], y1: u[1], x2: u[2], y2: u[3]} : {})}>{s.map((c: A, i: number) => <stop key={i} offset={Array.isArray(c) ? c[0] : i / (s.length - 1)} stopColor={Array.isArray(c) ? c[1] : c} stopOpacity={Array.isArray(c) ? c[2] ?? 1 : o ? o[i] : 1} />)}</linearGradient>;
+const RG = ({id, s, o, c = [0.5, 0.5, 0.5]}: A) => <radialGradient id={id} cx={c[0]} cy={c[1]} r={c[2]}>{s.map((k: A, i: number) => <stop key={i} offset={Array.isArray(k) ? k[0] : i / (s.length - 1)} stopColor={Array.isArray(k) ? k[1] : k} stopOpacity={Array.isArray(k) ? k[2] ?? 1 : o ? o[i] : 1} />)}</radialGradient>;
+const R = ({f, o, ...p}: A) => <rect x={0} y={0} width={W} height={H} fill={f} opacity={o} {...p} />;
+const Vig = ({c = '#000', o = 0.5}: A) => <><RG id="vig" s={[[0.45, c, 0], [1, c, 1]]} c={[0.5, 0.5, 0.75]} /><R f="url(#vig)" o={o} /></>;
+const ell = (x: number, y: number, a: number, b: number, r = 0) => { const c = Math.cos(r) * a, s = Math.sin(r) * a, d = (r * 180) / Math.PI; return `M${(x - c).toFixed(1)} ${(y - s).toFixed(1)}A${a.toFixed(1)} ${b.toFixed(1)} ${d.toFixed(0)} 1 1 ${(x + c).toFixed(1)} ${(y + s).toFixed(1)}A${a.toFixed(1)} ${b.toFixed(1)} ${d.toFixed(0)} 1 1 ${(x - c).toFixed(1)} ${(y - s).toFixed(1)}Z`; };
+/** Lubang bola pickleball (n = 40 luar, 26 dalam dewan) pada sfera yang diputar a (menegak) dan b (mendatar). */
+const holesD = (x: number, y: number, r: number, a = 0, b = 0, n = 40, hr = 0.115) => arr(n, (i: number) => {
+  const v = 1 - (2 * (i + 0.5)) / n, q = Math.sqrt(1 - v * v), th = i * 2.399963 + a, X = q * Math.cos(th), Z0 = q * Math.sin(th), Y = v * Math.cos(b) - Z0 * Math.sin(b), Z = v * Math.sin(b) + Z0 * Math.cos(b);
+  return Z < 0.08 ? '' : ell(x + X * r * 0.985, y + Y * r * 0.985, Math.max(0.1, r * hr * Z), r * hr, Math.atan2(Y, X));
+}).join('');
+/** Garis luar muka paddle (unit 1/10 inci, pusat muka = 0,0): standard, panjang, lebar. Pemegang ke bawah. */
+const PADS = ['M-14 118C-20 104 -62 100 -74 78C-82 62 -80 -62 -76 -84C-70 -112 -46 -118 0 -118C46 -118 70 -112 76 -84C80 -62 82 62 74 78C62 100 20 104 14 118Z', 'M-14 128C-18 112 -52 108 -66 84C-74 68 -74 -84 -70 -106C-64 -128 -42 -132 0 -132C42 -132 64 -128 70 -106C74 -84 74 68 66 84C52 108 18 112 14 128Z', 'M-14 112C-22 98 -58 92 -76 62C-88 40 -88 -40 -76 -72C-64 -100 -40 -110 0 -110C40 -110 64 -100 76 -72C88 -40 88 40 76 62C58 92 22 98 14 112Z'];
+
+export const P0302PaddleMedals = () => {
+  const t = useT(), M = [[560, '#dfe6ee', '#8b97a8', '#ffffff', '#2f7fd0', 0.12, 330], [960, '#ffd75e', '#a8700f', '#fff6cc', '#d83a3f', 0, 400], [1360, '#e0955a', '#8a4a20', '#ffd9b8', '#2fa37a', 0.24, 330]];
+  return <S bg="#101c3c"><defs><RG id="bg" s={['#2b4378', '#16264f', '#0b1430']} /></defs><R f="url(#bg)" /><path d={arr(14, (i: number) => `M${i * 150 - 40} 0L${i * 150 + 260} 1080`).join('')} stroke="#22386b" strokeWidth={34} opacity={0.35} /><rect x={260} y={92} width={1400} height={30} rx={15} fill="#7a4f2c" /><rect x={260} y={94} width={1400} height={9} rx={4} fill="#b98550" />{[300, 1620].map((x) => <circle key={x} cx={x} cy={107} r={25} fill="#5b381d" />)}
+    {M.map(([x, c, dk, lt, rb, ph, L]: A, i) => { const a = 7.5 * wave(t, 2, ph) + 2 * wave(t, 3, ph * 2), sx = 0.94 + 0.06 * wave(t, 2, ph + 0.25), k = fr(t * 2 + i * 0.16) * 2.6 - 0.8; return <g key={i}><g transform={`translate(26 30) rotate(${a} ${x} 107)`} opacity={0.3}><path d={`M${x - 30} 107L${x - 6} ${107 + L}H${x + 6}L${x + 30} 107Z`} fill="#050a1c" /><path d={PADS[0]} fill="#050a1c" transform={`translate(${x} ${107 + L + 168}) scale(1.25)`} /></g><g transform={`rotate(${a} ${x} 107)`}><path d={`M${x - 74} 107L${x - 14} ${107 + L}H${x + 14}L${x - 22} 107Z`} fill={rb} /><path d={`M${x + 74} 107L${x + 14} ${107 + L}H${x - 14}L${x + 22} 107Z`} fill={mix(rb, '#000000', 0.18)} /><path d={`M${x - 56} 107L${x - 7} ${107 + L}H${x + 1}L${x - 42} 107ZM${x + 56} 107L${x + 7} ${107 + L}H${x - 1}L${x + 42} 107Z`} fill="#ffffff" opacity={0.85} /><path d={`M${x - 84} 96h168v26h-168Z`} fill={mix(rb, '#000000', 0.3)} /><circle cx={x} cy={107 + L + 4} r={17} fill="none" stroke={c} strokeWidth={9} />
+      <g transform={`translate(${x} ${107 + L + 166}) scale(${1.28 * sx} 1.28)`}><LG id={`m${i}`} s={[lt, c, dk, c, lt]} x={1} /><path d={PADS[0]} fill={dk} transform="translate(5 6)" /><path d={PADS[0]} fill={`url(#m${i})`} stroke={dk} strokeWidth={4} /><path d={PADS[0]} fill="none" stroke={lt} strokeWidth={4} transform="scale(.87)" opacity={0.8} /><path d="M-13 116H13V182H-13Z" fill={`url(#m${i})`} stroke={dk} strokeWidth={3} /><path d={arr(4, (q: number) => `M-13 ${132 + q * 13}L13 ${126 + q * 13}`).join('')} stroke={dk} strokeWidth={3} /><circle cy={-14} r={56} fill={c} stroke={dk} strokeWidth={4} /><path d={holesD(0, -14, 54, 0.6, 0.4, 32, 0.12)} fill={dk} /><clipPath id={`q${i}`}><path d={PADS[0]} /></clipPath><g clipPath={`url(#q${i})`}><path d={`M${k * 190 - 90} -140h46l-90 290h-46Z`} fill="#fff" opacity={0.55} /></g></g></g></g>; })}<Vig c="#050a1c" o={0.45} /></S>;
+};

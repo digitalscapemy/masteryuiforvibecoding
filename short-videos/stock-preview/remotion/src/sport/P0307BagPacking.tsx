@@ -1,0 +1,48 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W} from '../lib';
+
+type A = any;
+const arr = (n: number, f: A) => Array.from({length: n}, (_, i) => f(i));
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const ease = (k: number) => { const c = cl(k); return c * c * (3 - 2 * c); };
+/** Naik licin 0→1 antara fasa a dan b. */
+const win = (t: number, a: number, b: number) => ease((t - a) / (b - a));
+const mix = (p: string, q: string, k: number) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(p.slice(i, i + 2), 16) * (1 - cl(k)) + parseInt(q.slice(i, i + 2), 16) * cl(k)).toString(16).padStart(2, '0')).join('');
+const S = ({bg = '#000', children}: A) => <AbsoluteFill style={{background: bg}}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>{children}</svg></AbsoluteFill>;
+const LG = ({id, s, x = 0, y = 1, u, o}: A) => <linearGradient id={id} x1={0} y1={0} x2={x} y2={y} {...(u ? {gradientUnits: 'userSpaceOnUse', x1: u[0], y1: u[1], x2: u[2], y2: u[3]} : {})}>{s.map((c: A, i: number) => <stop key={i} offset={Array.isArray(c) ? c[0] : i / (s.length - 1)} stopColor={Array.isArray(c) ? c[1] : c} stopOpacity={Array.isArray(c) ? c[2] ?? 1 : o ? o[i] : 1} />)}</linearGradient>;
+const RG = ({id, s, o, c = [0.5, 0.5, 0.5]}: A) => <radialGradient id={id} cx={c[0]} cy={c[1]} r={c[2]}>{s.map((k: A, i: number) => <stop key={i} offset={Array.isArray(k) ? k[0] : i / (s.length - 1)} stopColor={Array.isArray(k) ? k[1] : k} stopOpacity={Array.isArray(k) ? k[2] ?? 1 : o ? o[i] : 1} />)}</radialGradient>;
+const R = ({f, o, ...p}: A) => <rect x={0} y={0} width={W} height={H} fill={f} opacity={o} {...p} />;
+const ell = (x: number, y: number, a: number, b: number, r = 0) => { const c = Math.cos(r) * a, s = Math.sin(r) * a, d = (r * 180) / Math.PI; return `M${(x - c).toFixed(1)} ${(y - s).toFixed(1)}A${a.toFixed(1)} ${b.toFixed(1)} ${d.toFixed(0)} 1 1 ${(x + c).toFixed(1)} ${(y + s).toFixed(1)}A${a.toFixed(1)} ${b.toFixed(1)} ${d.toFixed(0)} 1 1 ${(x - c).toFixed(1)} ${(y - s).toFixed(1)}Z`; };
+/** Lubang bola pickleball (n = 40 luar, 26 dalam dewan) pada sfera yang diputar a (menegak) dan b (mendatar). */
+const holesD = (x: number, y: number, r: number, a = 0, b = 0, n = 40, hr = 0.115) => arr(n, (i: number) => {
+  const v = 1 - (2 * (i + 0.5)) / n, q = Math.sqrt(1 - v * v), th = i * 2.399963 + a, X = q * Math.cos(th), Z0 = q * Math.sin(th), Y = v * Math.cos(b) - Z0 * Math.sin(b), Z = v * Math.sin(b) + Z0 * Math.cos(b);
+  return Z < 0.08 ? '' : ell(x + X * r * 0.985, y + Y * r * 0.985, Math.max(0.1, r * hr * Z), r * hr, Math.atan2(Y, X));
+}).join('');
+const Ball = ({x = 0, y = 0, r = 40, c = '#d9f03a', a = 0, b = 0, n = 40, hole, flat, line, o}: A) => { const id = 'bl' + c.slice(1), d = holesD(x, y, r, a, b, n); return (
+  <g opacity={o}>{!flat && <RG id={id} s={[mix(c, '#ffffff', 0.75), mix(c, '#ffffff', 0.15), c, mix(c, '#1a1408', 0.45)]} c={[0.36, 0.3, 0.75]} />}
+    <circle cx={x} cy={y} r={r} fill={flat ? c : `url(#${id})`} stroke={line} strokeWidth={line ? r * 0.07 : 0} />
+    {!flat && <path d={d} fill={mix(c, '#ffffff', 0.55)} transform={`translate(${r * 0.014} ${r * 0.02})`} />}
+    <path d={d} fill={hole ?? mix(c, '#1c1a08', 0.72)} /></g>); };
+/** Garis luar muka paddle (unit 1/10 inci, pusat muka = 0,0): standard, panjang, lebar. Pemegang ke bawah. */
+const PADS = ['M-14 118C-20 104 -62 100 -74 78C-82 62 -80 -62 -76 -84C-70 -112 -46 -118 0 -118C46 -118 70 -112 76 -84C80 -62 82 62 74 78C62 100 20 104 14 118Z', 'M-14 128C-18 112 -52 108 -66 84C-74 68 -74 -84 -70 -106C-64 -128 -42 -132 0 -132C42 -132 64 -128 70 -106C74 -84 74 68 66 84C52 108 18 112 14 128Z', 'M-14 112C-22 98 -58 92 -76 62C-88 40 -88 -40 -76 -72C-64 -100 -40 -110 0 -110C40 -110 64 -100 76 -72C88 -40 88 40 76 62C58 92 22 98 14 112Z'];
+const Paddle = ({x = 0, y = 0, s = 1, r = 0, sx = 1, c = '#2456d8', c2 = '#ffffff', edge = '#15181f', grip = '#22262e', v = 0, art = 'band', flat, line, children}: A) => { const id = `pd${c.slice(1)}`, k = `pc${v}`; return (
+  <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s * sx} ${s})`}>{!flat && <LG id={id} s={[mix(c, '#ffffff', 0.28), c, mix(c, '#000000', 0.25)]} x={1} />}<clipPath id={k}><path d={PADS[v]} /></clipPath>
+    <rect x={-15} y={104} width={30} height={118} rx={7} fill={grip} stroke={line} strokeWidth={line ? 5 : 0} /><path d={arr(7, (i: number) => `M-15 ${138 + i * 12}L15 ${128 + i * 12}`).join('')} stroke={mix(grip, '#ffffff', 0.22)} strokeWidth={2.5} /><rect x={-18} y={214} width={36} height={11} rx={5} fill={edge} /><rect x={-15} y={118} width={30} height={8} fill={c2} />
+    <path d={PADS[v]} fill={flat ? c : `url(#${id})`} />
+    <g clipPath={`url(#${k})`}>{art === 'band' ? <path d="M-90 30L90 -40V-10L-90 60ZM-90 74L90 4V14L-90 84Z" fill={c2} /> : art === 'ring' ? <><circle r={46} fill="none" stroke={c2} strokeWidth={14} /><circle r={16} fill={c2} /></> : art === 'split' ? <path d="M-90 -130H10L-30 130H-90Z" fill={c2} /> : art === 'chev' ? <path d="M-90 20L0 -50L90 20V50L0 -20L-90 50ZM-90 80L0 10L90 80V96L0 26L-90 96Z" fill={c2} /> : art === 'dots' ? <path d={arr(35, (i: number) => ell(-60 + (i % 5) * 30, -90 + Math.floor(i / 5) * 30, 7 - Math.floor(i / 5) * 0.8, 7 - Math.floor(i / 5) * 0.8)).join('')} fill={c2} /> : art === 'sun' ? <><circle cy={60} r={44} fill={c2} /><path d={arr(9, (i: number) => { const q = Math.PI * (1 + i / 8); return `M${Math.cos(q) * 56} ${60 + Math.sin(q) * 56}L${Math.cos(q) * 200} ${60 + Math.sin(q) * 200}`; }).join('')} stroke={c2} strokeWidth={9} /></> : null}{children}</g>
+    <path d={PADS[v]} fill="none" stroke={edge} strokeWidth={7} /></g>); };
+/** Loceng Gauss: 1 di x = 0, lebar w. */
+const gs = (x: number, w: number) => Math.exp(-((x / w) ** 2));
+
+export const P0307BagPacking = () => {
+  const t = fr(useT() + 0.3), BX = 1240, MY = 560, IT = [[260, 0.05], [420, 0.19], [590, 0.33], [150, 0.47], [380, 0.61]], sq = IT.reduce((a, [, p]) => a + gs(t - p - 0.13, 0.014), 0), back = win(t, 0.84, 0.97);
+  const shp = [(k: A) => <g key={k} transform="rotate(14)"><Paddle s={1.05} y={-40} c="#ff6f4f" flat edge="#b8432a" grip="#33424c" /></g>, (k: A) => <g key={k}>{[[-38, 20], [40, 26], [2, -40]].map(([x, y], i) => <Ball key={i} x={x} y={y} r={44} flat c={['#f6d13c', '#f6d13c', '#ffe98a'][i]} hole="#8a6a12" a={i} b={0.5} />)}</g>, (k: A) => <g key={k}><path d="M-120 50V-20Q-112 -50 -80 -50L-44 -42Q-30 -10 20 2L96 22Q124 32 124 50Z" fill="#ffffff" /><path d="M-124 46H128V66Q128 74 118 74H-112Q-124 74 -124 64Z" fill="#33424c" /><path d="M-60 -36L-20 34M-36 -28L10 40" stroke="#ff6f4f" strokeWidth={11} /><path d="M-40 -14l26 -14M-24 4l26 -14M-4 14l24 -12" stroke="#33424c" strokeWidth={6} strokeLinecap="round" /></g>, (k: A) => <g key={k}><rect x={-70} y={-46} width={140} height={92} rx={18} fill="#8fd3e8" /><path d="M-70 -14H70M-70 16H70" stroke="#ffffff" strokeWidth={11} /><path d="M-70 -28Q-92 0 -70 28" stroke="#5fb2cc" strokeWidth={9} fill="none" /></g>, (k: A) => <g key={k}><rect x={-40} y={-76} width={80} height={170} rx={22} fill="#b38cf0" /><rect x={-28} y={-108} width={56} height={38} rx={9} fill="#33424c" /><rect x={-12} y={-130} width={24} height={26} rx={7} fill="#5b6b76" /><path d="M-40 -6H40V44H-40Z" fill="#ffffff" opacity={0.85} /><path d="M-26 -60V76" stroke="#fff" strokeWidth={9} opacity={0.45} strokeLinecap="round" /></g>];
+  return <S bg="#f4b942"><defs><LG id="bg" s={['#fbd06a', '#f0ab34']} /></defs><R f="url(#bg)" /><circle cx={BX} cy={560} r={470} fill="#fbdc8a" opacity={0.7} /><rect y={880} width={W} height={200} fill="#d98e24" /><path d="M0 880H1920V890H0Z" fill="#b8741a" />
+    {IT.map(([x], i) => <ellipse key={i} cx={x} cy={i > 2 ? 1010 : 905} rx={86} ry={13} fill="#b8741a" opacity={0.5} />)}<ellipse cx={BX} cy={905} rx={420} ry={26} fill="#a8660f" opacity={0.6} />
+    <g transform={`translate(${BX} 890) scale(${1 + 0.035 * sq} ${1 - 0.05 * sq})`}><path d="M-370 -330Q0 -400 370 -330L350 -280H-350Z" fill="#0d4f50" /><path d="M-330 -326Q0 -380 330 -326Q0 -276 -330 -326Z" fill="#08393b" /></g>
+    {IT.map(([x, p], i) => { const u = cl((t - p) / 0.13), y0 = i > 2 ? 920 : 815, ap = back, X = lerp(x, BX + (i - 2) * 34, ease(u)), Y = lerp(y0, 650, u * u) - 4 * 330 * u * (1 - u), s = lerp(1, 0.72, u), an = gs(t - p + 0.012, 0.016); return <g key={i}>{(u < 1) && <g transform={`translate(${X} ${Y + an * 12}) rotate(${u * 40 * (i % 2 ? 1 : -1)}) scale(${s * (1 + an * 0.06)} ${s * (1 - an * 0.1)})`}>{shp[i](i)}</g>}{u >= 1 && ap > 0 && <g transform={`translate(${x} ${y0}) scale(${ap})`}>{shp[i](i)}</g>}</g>; })}
+    <g transform={`translate(${BX} 890) scale(${1 + 0.035 * sq} ${1 - 0.05 * sq})`}><path d="M-370 -330Q0 -262 370 -330Q410 -170 380 -20Q376 0 350 0H-350Q-376 0 -380 -20Q-410 -170 -370 -330Z" fill="#158a88" /><path d="M-370 -330Q0 -262 370 -330L376 -296Q0 -226 -376 -296Z" fill="#0f6d6c" /><path d="M-200 -308V0H-140V-300ZM200 -308V0H140V-300Z" fill="#f6efe0" /><path d="M-170 -306C-170 -520 170 -520 170 -306" stroke="#f6efe0" strokeWidth={26} fill="none" strokeLinecap="round" /><path d="M-54 -470H54" stroke="#33424c" strokeWidth={40} strokeLinecap="round" /><rect x={-104} y={-200} width={208} height={140} rx={18} fill="#1ba6a2" /><path d="M-104 -160H104" stroke="#0f6d6c" strokeWidth={8} /><circle cy={-112} r={30} fill="#f6d13c" /><path d={holesD(0, -112, 29, 0.5, 0.4, 20, 0.15)} fill="#8a6a12" /><path d="M-350 -250Q-376 -130 -356 -30" stroke="#3fc0ba" strokeWidth={11} fill="none" strokeLinecap="round" /></g></S>;
+};
