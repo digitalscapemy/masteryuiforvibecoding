@@ -11,3 +11,15 @@ C0160-MuffinLiners
 C0161-ButtercreamWaves
 C0162-CupcakeRocket
 C0163-ChocolateTempering
+C0164-TruffleRoll
+C0165-RockCandyCrystals
+C0166-SugarNest
+C0167-CaramelFlan
+C0168-MarshmallowCampfire
+C0169-SmoresStack
+C0170-JawbreakerLayers
+C0171-LicoriceCoils
+C0172-CandyNecklace
+C0173-CaramelWrapping
+C0174-DessertTable
+C0175-PetitFours
