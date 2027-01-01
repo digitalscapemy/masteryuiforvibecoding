@@ -18,3 +18,13 @@ G0717-PurseSeine
 G0718-EchoSounder
 G0719-FishingFloats
 G0720-OutriggerShadows
+G0721-TrawlerHarbor
+G0722-GullsTrawler
+G0723-OtterClam
+G0724-PelicanPost
+G0725-CormorantDive
+G0726-NoriFrames
+G0727-KelpSpool
+G0728-AgarCubes
+G0729-TrophicFarm
+G0730-OffshorePlatform
