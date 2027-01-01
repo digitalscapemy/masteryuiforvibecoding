@@ -28,3 +28,13 @@ C0277-KittenRibbon
 C0278-CardGarland
 C0279-CardFan
 C0280-AccordionCard
+C0281-QuilledPresent
+C0282-FuroshikiKnot
+C0283-KraftTwine
+C0284-XrayTeddy
+C0285-BoxNetPlan
+C0286-PixelPresents
+C0287-NeonPresent
+C0288-LeadedGift
+C0289-GiftWaveField
+C0290-SurpriseChest
