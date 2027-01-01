@@ -1,0 +1,25 @@
+import React from 'react';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+import {fr, G, lerp, pl, seq, Sv} from './P0601StartCorral';
+
+const r = mulberry32(1031), ST = seq(110, () => [r() * W, r() * 480, 1 + r() * 2, r()]), MT = (() => { const q = mulberry32(8); return seq(33, (i) => [i * 60, 600 - (i % 2 ? 40 + q() * 110 : q() * 26) * (Math.abs(i - 16) < 4 ? 0.3 : 1)]); })();
+/** Jalan grid synthwave dengan gerbang larian neon mendekat. */
+export const P0766SynthwaveRoad: React.FC = () => {
+  const t = useT(), VX = 960, VY = 606, E = (u: number) => Math.pow(u, 3.1), py = (u: number) => VY + E(u) * 500, sc = (u: number) => 0.012 + E(u) * 1.25;
+  const gate = (k: number) => { const u = fr((k + t * 2) / 6), s = sc(u), y = py(u), o = Math.min(1, u * 4) * Math.min(1, (1 - u) * 5), P = (x: number, h: number) => [VX + x * s, y - h * s], c = k % 2 ? '#3fe8ff' : '#ff4fd0'; return {u, el: <g key={k} opacity={o}><path d={pl([P(-760, 0), P(-760, 620), P(-640, 740), P(640, 740), P(760, 620), P(760, 0)], false)} fill="none" stroke={c} strokeWidth={Math.max(4, 84 * s)} opacity={0.22} strokeLinejoin="round" /><path d={pl([P(-760, 0), P(-760, 620), P(-640, 740), P(640, 740), P(760, 620), P(760, 0)], false)} fill="none" stroke={c} strokeWidth={Math.max(2, 30 * s)} strokeLinejoin="round" /><path d={pl([P(-760, 0), P(-760, 620), P(-640, 740), P(640, 740), P(760, 620), P(760, 0)], false)} fill="none" stroke="#fff" strokeWidth={Math.max(1, 9 * s)} strokeLinejoin="round" />{seq(8, (i) => <path key={i} d={pl([P(-600 + i * 150, 560), P(-525 + i * 150, 560), P(-525 + i * 150, 640), P(-600 + i * 150, 640)])} fill={(i % 2) ? c : '#150526'} />)}{seq(8, (i) => <path key={i} d={pl([P(-600 + i * 150, 640), P(-525 + i * 150, 640), P(-525 + i * 150, 700), P(-600 + i * 150, 700)])} fill={i % 2 ? '#150526' : c} />)}</g>}; };
+  const palm = (x: number, s: number, p: number) => <g transform={`translate(${x} 700) scale(${s})`}><path d="M-10 40C0 -90 20 -210 6 -330L20 -332C40 -210 22 -90 18 40Z" fill="#12041f" /><g transform={`translate(13 -332) rotate(${3 * wave(t, 1, p)})`}>{[-170, -140, -105, -70, -35, -8].map((a) => <path key={a} d="M0 0Q80 -44 176 22Q84 2 0 11Z" fill="#12041f" transform={Math.abs(a) > 90 ? `scale(-1 1) rotate(${-180 - a})` : `rotate(${a + 20})`} />)}</g></g>;
+  return (
+    <Sv>
+      <defs><G id="s" s={[[0, '#0d0626'], [0.45, '#3a0f6a'], [0.8, '#c42a9a'], [1, '#ff8a6a']]} /><G id="su" s={[[0, '#ffe66a'], [0.5, '#ff8a5a'], [1, '#ff2f9a']]} /><G id="gr" s={[[0, '#5a1090'], [0.25, '#22083f'], [1, '#0d0420']]} /><G id="rd" s={[[0, '#3a1260'], [1, '#150526']]} /><G id="hz" s={[[0, '#ff6ac8', 0], [0.5, '#ff9ad8', 0.85], [1, '#ff6ac8', 0]]} /></defs>
+      <rect width={W} height={VY + 2} fill="url(#s)" />{ST.map(([x, y, s, p], i) => <circle key={i} cx={x} cy={y} r={s} fill="#fff" opacity={0.5 + 0.4 * wave(t, 1 + (i % 3), p)} />)}
+      <clipPath id="c">{seq(9, (i) => { const u = fr((i + t * 2) / 9), y = 360 + u * 250; return <rect key={i} x={600} y={i < 9 ? y + 4 + u * 9 : 0} width={720} height={Math.max(0, 27.8 - 4 - u * 18)} />; })}<rect x={600} y={60} width={720} height={305} /></clipPath><circle cx={VX} cy={350} r={262} fill="#ff2f9a" opacity={0.2} /><circle cx={VX} cy={350} r={236} fill="url(#su)" clipPath="url(#c)" />
+      <path d={pl([[0, 612], ...MT, [W, 612]])} fill="#1d0a3f" stroke="#5fd8ff" strokeWidth={3} strokeLinejoin="round" />{MT.map(([x, y], i) => i % 2 ? <path key={i} d={`M${x} ${y}L${x - 24} 612M${x} ${y}L${x + 26} 612`} stroke="#5fd8ff" strokeWidth={1.6} opacity={0.55} /> : null)}
+      <rect y={VY} width={W} height={H - VY} fill="url(#gr)" />
+      {seq(41, (i) => <path key={i} d={`M${VX + (i - 20) * 15} ${VY}L${VX + (i - 20) * 330} ${H + 20}`} stroke="#ff4fd0" strokeWidth={3} opacity={0.75} />)}{seq(16, (i) => { const u = fr((i + t * 8) / 16); return <rect key={i} y={py(u) - (1 + E(u) * 4) / 2} width={W} height={1.5 + E(u) * 5} fill="#ff6ad8" opacity={Math.min(1, 0.25 + u)} />; })}
+      <path d={pl([[VX - 9, VY], [VX + 9, VY], [VX + 790, H + 10], [VX - 790, H + 10]])} fill="url(#rd)" />{[-1, 1].map((d) => <path key={d} d={`M${VX + d * 9} ${VY}L${VX + d * 790} ${H + 10}L${VX + d * 752} ${H + 10}L${VX + d * 8.4} ${VY}Z`} fill="#3fe8ff" />)}{seq(8, (i) => { const u = fr((i + t * 4) / 8), e = fr((i + t * 4) / 8) + 0.05, a = sc(u), b = sc(e); return <path key={i} d={pl([[VX - 15 * a, py(u)], [VX + 15 * a, py(u)], [VX + 15 * b, py(e)], [VX - 15 * b, py(e)]])} fill="#fff" />; })}
+      <rect y={VY - 26} width={W} height={52} fill="url(#hz)" />{palm(150, 1.25, 0)}{palm(360, 0.8, 0.3)}{palm(1780, 1.3, 0.5)}{palm(1560, 0.82, 0.8)}
+      {seq(6, gate).sort((a, b) => a.u - b.u).map((a) => a.el)}
+      {seq(3, (i) => { const u = fr(t * 2 + i * 0.37); return <path key={i} d={`M${300 + i * 620 - u * 260} ${70 + i * 46 + u * 110}l${90} ${-38}`} stroke="#fff" strokeWidth={3} strokeLinecap="round" opacity={u < 0.3 ? Math.sin((u / 0.3) * Math.PI) : 0} />; })}{lerp(0, 0, 0) ? <path d={`M${TAU}`} /> : null}
+    </Sv>
+  );
+};
