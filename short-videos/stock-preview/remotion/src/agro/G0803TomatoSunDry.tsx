@@ -1,0 +1,16 @@
+// @ts-nocheck
+import React from 'react';
+import {W, H, TAU, pulse, wave, mulberry32} from '../lib';
+import {Scene, sin, cos, fr, ss, mix, sh, al, LG, M, C, E, R, L, at, N, shadow, rn, fill} from './G0801CaneRollers';
+
+/* tomato belah mengecut di atas jaring, cahaya bergerak */
+const T = N(5, (r) => N(7, (q) => ({x: 560 + q * 218 + (r % 2) * 90, y: 130 + r * 212, r, q, ...rn(1, r * 9 + q)[0]}))).flat();
+const BG = (c) => { fill(c, LG(c, 0, 0, W, H, '#f3e3c4', '#e0b98a')); const r = mulberry32(3); N(900, () => { const x = r() * W, y = r() * H; L(c, x, y, x + 30 + r() * 90, y + (r() - 0.5) * 6, al(r() > 0.5 ? '#fff6df' : '#b98652', 0.18), 2 + r() * 7); }); at(c, 0, 0, -0.03, 1, () => { shadow(c, al('#6b3c1c', 0.5), 26, 14, 22, () => R(c, 400, -60, 1700, 1290, '#efe2c8', 10)); c.strokeStyle = al('#a88b62', 0.55); c.lineWidth = 2.5; c.beginPath(); for (let x = 420; x < 2100; x += 26) { c.moveTo(x, -60); c.lineTo(x, 1230); } for (let y = -60; y < 1230; y += 26) { c.moveTo(420, y); c.lineTo(2100, y); } c.stroke(); R(c, 392, -60, 34, 1290, LG(c, 392, 0, 426, 0, '#c48a4c', '#8a5526'), 4); N(4, (i) => R(c, 400, 20 + i * 424, 1700, 20, LG(c, 0, 20 + i * 424, 0, 40 + i * 424, '#cf995c', '#94602e'), 3)); }); };
+const tom = (c, s, dry, seed) => { const k = mix('#e8321f', '#7a1710', dry), rim = mix('#ff6a45', '#96281b', dry), R0 = 92 * (1 - 0.3 * dry), wob = (a) => R0 * (1 + dry * (0.09 * sin(a * 7 + seed * 6) + 0.05 * sin(a * 13 + seed * 9)) + 0.02 * sin(a * 3 + seed * 5)); const ring = (q) => N(44, (i) => { const a = (i / 44) * TAU; return [cos(a) * wob(a) * q, sin(a) * wob(a) * 0.93 * q]; });
+  M(c, ring(1).map(([x, y]) => [x + 16, y + 20]), al('#7a4320', 0.35)); M(c, ring(1), LG(c, -R0, -R0, R0, R0, sh(rim, 0.18), rim, sh(k, -0.45))); M(c, ring(0.88), LG(c, -R0, -R0, R0, R0, sh(k, 0.22), k)); N(3, (i) => at(c, 0, 0, (i / 3) * TAU + seed * 5, 1, () => { M(c, [[R0 * 0.2, -R0 * 0.24], [R0 * 0.62, -R0 * 0.34], [R0 * 0.74, 0], [R0 * 0.6, R0 * 0.34], [R0 * 0.2, R0 * 0.22]], LG(c, 0, -30, R0, 30, mix('#b81a10', '#4c0b08', dry), mix('#f2603a', '#7d1a12', dry))); N(5, (j) => E(c, R0 * (0.36 + 0.09 * (j % 3)), R0 * (-0.2 + 0.1 * j), 7, 4, mix('#ffd98a', '#c98a4c', dry), null, 0, j)); })); M(c, N(10, (i) => [cos(i * 0.628) * R0 * 0.16, sin(i * 0.628) * R0 * 0.16]), sh(rim, 0.1)); E(c, -R0 * 0.35, -R0 * 0.55, R0 * 0.26, R0 * 0.09, al('#ffffff', 0.55 * (1 - dry)), null, 0, -0.5); N(5, (i) => C(c, cos(i * 2.4 + seed) * R0 * 0.6, sin(i * 2.4 + seed) * R0 * 0.55, 2.6, al('#ffffff', 0.5 + 0.3 * dry))); };
+const DRAW = (c, t) => { at(c, 0, 0, -0.03, 1, () => T.forEach((o) => { const p = fr(t - (o.q + o.r * 0.6) * 0.055), dry = ss(0.05, 0.5, p) * (1 - ss(0.8, 0.95, p)); at(c, o.x, o.y, o.a * 6 + dry * 0.3, 1 + 0.05 * pulse(p, 0.9, 0.04), () => tom(c, 1, dry, o.b)); }));
+  // bayang daun anggur merentas
+  N(7, (i) => { const x = fr(t + i / 7) * 2700 - 400, y = 120 + ((i * 397) % 900); at(c, x, y, 0.6 + 0.2 * wave(t, 2, i * 0.2), 2.6, () => { M(c, [[0, -60], [26, -26], [64, -30], [44, 6], [52, 44], [14, 34], [0, 62], [-14, 34], [-52, 44], [-44, 6], [-64, -30], [-26, -26]], al('#8a3d1a', 0.13)); }); });
+  C(c, 180, 200, 0, '#fff'); };
+const FG = (c) => { fill(c, LG(c, 0, 0, 900, 700, al('#fff7d6', 0.55), al('#fff7d6', 0))); };
+export const G0803TomatoSunDry = () => <Scene bg={BG} d={DRAW} fg={FG} />;

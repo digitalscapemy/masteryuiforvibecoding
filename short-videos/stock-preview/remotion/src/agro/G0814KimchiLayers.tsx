@@ -1,0 +1,21 @@
+// @ts-nocheck
+import React from 'react';
+import {W, H, wave, mulberry32} from '../lib';
+import {Scene, PI, sin, cos, abs, min, max, floor, fr, lp, ss, al, pt, P, C, E, R, at, clip, grain, N, shadow, Sp, put, fill} from './G0801CaneRollers';
+
+/* risograf: kepala kubis terbuka, pes merah menyapu setiap daun */
+const RD = '#e8402a', GR = '#3f9a5c';
+const halft = (c, path, k, s, f) => clip(c, path, () => { for (let y = 0; y < H; y += s) for (let x = ((y / s) % 2) * s / 2; x < W; x += s) { const r = f(x, y); if (r > 0.6) C(c, x, y, min(r, s * 0.66), k); } });
+const shp = (c, L0, w, wob) => { c.moveTo(0, 0); c.bezierCurveTo(-w * 0.5, -L0 * 0.1, -w * 0.62, -L0 * 0.45, -w * 0.9, -L0 * 0.7); c.bezierCurveTo(-w * (1.05 + wob), -L0 * 0.86, -w * 0.55, -L0 * 0.95, -w * 0.34, -L0 * (0.98 + wob)); c.bezierCurveTo(-w * 0.1, -L0 * 1.05, w * 0.16, -L0 * (1.05 - wob), w * 0.4, -L0 * 0.97); c.bezierCurveTo(w * 0.8, -L0 * 0.95, w * (1.06 - wob), -L0 * 0.8, w * 0.88, -L0 * 0.66); c.bezierCurveTo(w * 0.6, -L0 * 0.42, w * 0.5, -L0 * 0.1, 0, 0); };
+const BG = (c) => { fill(c, '#f6ecd6'); R(c, 0, 0, W, H, null); N(18, (i) => R(c, i * 120, 0, 58, H, '#f9dcc2')); shadow(c, al('#b0452c', 0.35), 0, 16, 16, () => C(c, 1080, 600, 520, '#ffffff')); C(c, 1080, 600, 520, null, GR, 10); C(c, 1080, 600, 484, null, RD, 4); };
+const LV = [[-1.25, 430, 150], [-0.75, 470, 160], [1.25, 430, 150], [0.75, 470, 160], [-0.3, 500, 168], [0.3, 500, 168], [0, 470, 160]];
+const spr = LV.map(([, l, w], i) => Sp(560, 1120, (c) => { c.translate(7, 5); c.beginPath(); shp(c, l, w, 0.03); pt(c, al(GR, 0.25)); c.translate(-7, -5); c.beginPath(); shp(c, l, w, 0.03); pt(c, '#fffbe9'); c.save(); c.beginPath(); shp(c, l, w, 0.03); c.clip(); for (let y = -l * 1.1; y < 0; y += 11) for (let x = -w * 1.2; x < w * 1.2; x += 11) { const d = min(6.6, max(0, (-y / l - 0.42) * 11 + abs(x / w) * 2.4)); if (d > 0.5) C(c, x + ((y / 11) % 2) * 5, y, d, GR); } c.restore(); P(c, [[-26, 0], [-9, -l * 0.8], [9, -l * 0.8], [26, 0]], '#fffbe9'); N(7, (k) => [-1, 1].forEach((s) => { c.beginPath(); c.moveTo(s * 12, -l * (0.16 + k * 0.1)); c.quadraticCurveTo(s * w * 0.3, -l * (0.24 + k * 0.1), s * w * (0.5 + k * 0.05), -l * (0.34 + k * 0.095)); pt(c, null, '#fffbe9', 6); })); c.beginPath(); shp(c, l, w, 0.03); pt(c, null, '#1f5a3a', 5); }));
+const pst = LV.map(([, l, w], i) => Sp(560, 1120, (c) => { c.beginPath(); shp(c, l * 0.93, w * 0.86, -0.02); c.clip(); c.fillStyle = al(RD, 0.9); c.fillRect(-300, -600, 600, 620); const r = mulberry32(i + 4); N(90, () => { const x = (r() - 0.5) * w * 2, y = -r() * l; at(c, x, y, r() * 3, 1, () => E(c, 0, 0, 5 + r() * 7, 2.4, r() > 0.4 ? '#8f1d14' : '#ffd37a')); }); N(16, () => { const x = (r() - 0.5) * w * 1.6, y = -r() * l * 0.9; P(c, [[x, y], [x + 20, y - 36], [x + 26, y - 74]], null, r() > 0.5 ? '#3f9a5c' : '#fff2d8', 8, true); }); }));
+const DRAW = (c, t) => {
+  const n = LV.length; LV.forEach(([a, l, w], i) => { const p = fr(t - i * 0.105), k = ss(0.04, 0.14, p) * (1 - ss(0.9, 0.985, p)); at(c, 1080 + sin(a) * 30, 880, a * (1 - 0) + 0.02 * wave(t, 1, i * 0.2), 1, () => { put(c, spr[i], 0, 0); if (k > 0.002) clip(c, (c) => c.rect(-300, -l * 1.1 * k, 600, l * 1.2 * k + 20), () => put(c, pst[i], 0, 0)); }); });
+  E(c, 1080, 890, 74, 52, '#fffbe9', '#1f5a3a', 6); N(3, (i) => E(c, 1080, 890, 54 - i * 16, 36 - i * 11, null, GR, 4));
+  // berus
+  const q = t / 0.105, i = floor(q), u = q - i, j = i % 7, tt = i < 7; const pos = (m) => { const a = LV[m % 7][0], l = LV[m % 7][1]; return [a, l]; }; const A = pos(tt ? j : 6), Bb = pos(tt ? (j + 1) % 7 : 0), e = tt ? ss(0.72, 1, u) : ss(0, 1, (t - 0.735) / 0.265), rr = tt ? lp(lp(60, A[1], ss(0.35, 1.15, u + 0.25)), 60, e) : 60 + 330 * sin(PI * e), a = lp(A[0], tt && j === 6 ? A[0] : Bb[0], e); const bx = 1080 + sin(a) * rr, by = 880 - cos(a) * rr; at(c, bx, by, 0.9 + 0.3 * sin(u * 12), 1, () => { shadow(c, al('#7a2014', 0.3), 0, 18, 22, () => { R(c, 74, -24, 370, 48, '#f2c14a', 24, '#1f5a3a', 6); R(c, 40, -58, 74, 116, '#1f5a3a', 12); }); N(9, (k) => R(c, -46, -56 + k * 12.5, 92, 10, k % 2 ? RD : '#b92a1a', 4)); });
+};
+const FG = (c) => grain(c, 0.16, 7);
+export const G0814KimchiLayers = () => <Scene bg={BG} d={DRAW} fg={FG} />;
