@@ -28,3 +28,13 @@ Z0877-WatercolorOrbs
 Z0878-BismuthHopper
 Z0879-MirrorCubeDesert
 Z0880-EmulsionCells
+Z0881-LichtenbergBlock
+Z0882-GlassPetals
+Z0883-CloudChamber
+Z0884-EdgeLitSphere
+Z0885-TestTubeTides
+Z0886-NitrogenFlask
+Z0887-JellyCube
+Z0888-GlassHelixRun
+Z0889-GoldDripOrb
+Z0890-RainPaneOrb
