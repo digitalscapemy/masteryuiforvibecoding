@@ -25,3 +25,7 @@ N0573-CocktailShaker
 N0576-HarpSelfPlay
 N0577-MugsCheersCircle
 N0578-JellyMouldYear
+N0575-GlassSlipperStair
+N0579-GiftBagRow
+N0580-SnapCracker
+N0581-AirTubeDancers
