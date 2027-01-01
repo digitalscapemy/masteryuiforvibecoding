@@ -1,15 +1,15 @@
 # superai-06: robot comel dan haiwan robot (Z0251–Z0300)
 - Z0251-TerrariumSnail: siput jam berputar bercangkerang rumah kaca | merayap, tumbuhan bergoyang | laluan taman | sisi | vektor rata | pudina, pic, hijau | kanan atas
-- Z0252-TinFrog: katak timah berkunci melompat antara daun teratai | lompat, riak, kunci berputar | kolam | sisi | papercut | hijau, teal, pink | atas
-- Z0253-LensOwl: burung hantu kayu bermata bukaan lensa | bukaan mengecut, kepala menoleh, bulu gear | dahan | depan | woodcut | hitam, kuning, kertas | kiri
+- Z0252-TinFrog: katak timah berkunci menjulur lidah menangkap titik cahaya | lidah memanjang, titik hinggap, kunci berputar | tepi kolam | sisi | papercut | hijau, teal, pink | atas
+- Z0253-WoodpeckerSmith: belatuk robot mengetuk paku pada batang | kepala mengetuk, serpih terbang, lampu menyala | batang pokok | sisi | woodcut | hitam, kuning, kertas | kiri
 - Z0254-WhaleAirship: paus robot sebagai kapal udara | ekor mengayuh, kipas berputar, awan lalu | langit | sisi | cat air | biru, peach, kelabu | bawah
 - Z0255-PangolinRoller: tenggiling robot bergolek menjadi bola | sisik berkilat, golek berterusan | rabung batu | sisi | logam realistik | gangsa, biru senja | atas
 - Z0256-GiraffeCrane: zirafah robot berleher kren memetik bintang daun | leher memanjang, telinga berpusing | savana | sisi | low-poly | jingga, ungu, kuning | kiri
-- Z0257-HermitCrabCan: umang-umang robot bercangkerang tin | kaki berjalan, ombak | pantai | sisi | vektor rata | karang, aqua, pasir | atas
-- Z0258-OctoHandyman: sotong robot memegang lapan alat | sesungut beralun, alat bergerak | bengkel laut | depan | risograph | biru, oren, pink | tepi
+- Z0257-PelicanCourier: pelikan robot membawa bungkusan dalam paruh | paruh membuka, kepak, laut lalu | pantai | sisi | vektor rata | karang, aqua, pasir | atas
+- Z0258-CrabTailor: ketam robot menggunting kain | sepit buka tutup, kain terbelah, kaki berjalan | meja jahit | depan | risograph | biru, oren, pink | atas
 - Z0259-PenguinSled: penguin robot meluncur atas perut | bukit salji lalu, percik salji | cerun ais | sisi | geometri bauhaus | biru ais, hitam, oren | kanan atas
 - Z0260-CaterpillarCarriages: ulat robot bersegmen seperti gerabak | segmen naik turun | daun gergasi | sisi | felt | hijau, kuning, merah | atas
-- Z0261-HummingbirdGears: burung madu mekanikal menghisap bunga | sayap kabur, gear dada berputar | bunga corong | sisi | logam realistik | zamrud, magenta | kiri
+- Z0261-HornbillTools: enggang robot berparuh pelbagai alat | paruh buka tutup, gear dada berputar | dahan | sisi | logam realistik | hitam, kuning, hijau | kiri
 - Z0262-SoftJelly: obor-obor robot lembut | loceng mengembang kempis, sesungut | laut dalam | depan | canvas zarah | biru gelap, sian, pink | kanan
 - Z0263-FetchHound: anjing robot empat kaki mengejar bola | kaki berlari, bola melantun | taman | sisi | line art | putih, hitam, merah | atas
 - Z0264-WireKitten: anak kucing robot bermain gumpalan wayar | kaki menampar, gumpalan bergolek, ekor | permaidani | sisi | krayon | krim, oren, biru | atas
@@ -21,23 +21,23 @@
 - Z0270-DockNap: robot tidur di dok pengecas berselimut | dada naik turun, lampu bateri mengisi, bulan | bilik malam | sisi | gradient studio | nila, ambar | kiri atas
 - Z0271-DrummerBunny: arnab mainan timah memukul dram | batang dram bergilir, kunci berputar | rak mainan | depan | poster retro | merah, krim, teal | kiri
 - Z0272-DragonflyPlan: pepatung robot | empat sayap berayun, garis ukur | kertas pelan | atas | blueprint | biru pelan, putih | kanan
-- Z0273-ElephantSprinkler: gajah robot menyembur air | belalai mengayun, titik air melengkung | padang | sisi | pop art halftone | pink, biru, kuning | atas
+- Z0273-KangarooSpring: kanggaru robot melompat dengan kaki spring | spring mampat dan lompat, tanah lalu | padang merah | sisi | pop art halftone | pink, biru, kuning | atas
 - Z0274-CircuitButterfly: rama-rama bersayap litar | sayap mengepak, denyut dalam urat | latar cahaya | depan | kaca warna | biru, ambar, ungu | tepi
 - Z0275-ClockworkFish: kumpulan ikan jam | ekor beralun, gear berputar | laut | sisi | etsa garis | tembaga, hijau tua | atas
 - Z0276-TileChameleon: sumpah-sumpah robot menukar warna kulit jubin | gelombang warna, mata berpusing | dahan | sisi | mozek | hijau, ungu, emas | atas
 - Z0277-WebSpinner: labah-labah robot menenun sarang cahaya | berjalan pada bebenang, sarang menyala | ruang gelap | depan | neon | hijau, biru, hitam | kiri
 - Z0278-KoalaAntenna: koala robot memeluk menara antena | telinga bergerak, gelombang isyarat | pucuk pokok | sisi | felt | kelabu, hijau, pink | kanan
 - Z0279-SnowFox: musang robot berjalan atas salji | langkah, ekor, salji turun | hutan birch | sisi | low-poly | putih, jingga, biru | atas
-- Z0280-BeaverEngineer: memerang robot membina empangan | ekor menepuk, kayu disusun, air | sungai | keratan rentas | keratan rentas | coklat, biru, hijau | atas
+- Z0280-MeerkatWarren: meerkat robot keluar masuk liang berhubung | timbul bergilir, lampu lorong | bawah savana | keratan rentas | keratan rentas | coklat, biru, kuning | atas
 - Z0281-SwanFold: angsa robot kertas berlipat | sayap melipat buka, riak | tasik minimal | sisi | origami | putih, pink pucat, biru | kanan
 - Z0282-KiteRider: robot kecil menerbangkan layang-layang | layang menari, ekor reben, awan | bukit | sisi | kapur papan hitam | hijau papan, kapur warna | tengah
 - Z0283-PostTrike: robot posmen beroda tiga | bergerak lalu rumah, surat dilempar | pekan kecil | sisi | pixel art | biru, merah, krim | atas
 - Z0284-HalfpipeBot: robot papan selaju di halfpipe | berayun ulang-alik, berpusing | taman skate | depan | vektor rata | ungu, lime, oren | tengah atas
 - Z0285-WobbleStack: menara robot bertindan | bergoyang seimbang, antena berayun | meja | depan | claymation | pastel pelbagai | kiri
 - Z0286-CapsuleVendor: mesin kapsul mengeluarkan robot mini | tombol berputar, kapsul bergolek, terbuka | kedai | isometrik | isometrik | merah, putih, biru | kiri
-- Z0287-BubbleBlower: robot meniup buih sabun | buih membesar dan terapung | langit pastel | sisi | gradient studio | lavender, aqua, pink | kanan
+- Z0287-StarPolisher: robot atas tangga menggilap bintang gantung | kain menggosok, bintang berkilau | langit malam pastel | sisi | gradient studio | lavender, aqua, kuning | kanan
 - Z0288-FireflyLantern: robot membawa tanglung antara kunang-kunang | berjalan, kunang-kunang mengikut | hutan malam | sisi | papercut | nila, hijau tua, kuning | atas
-- Z0289-PancakeFlip: robot chef melambung lempeng | lempeng berpusing di udara, api | dapur lama | depan | poster retro | oren, teal, krim | kiri
+- Z0289-DinerSkater: robot pelayan berkasut roda membawa susu kocak | meluncur, dulang seimbang, lantai petak | restoran lama | sisi | poster retro | oren, teal, krim | kiri
 - Z0290-BlinkingGrid: grid muka robot geometri berkelip | mata berkelip, antena, mulut berubah | grid | depan | geometri bauhaus | merah, biru, kuning, krim | penuh
 - Z0291-AxolotlTank: axolotl robot terapung | insang beralun, berenang, buih | akuarium | sisi | gradient studio | pink, teal | atas
 - Z0292-SeahorseThread: kuda laut robot bergear | sirip bergetar, naik turun | rumpai | sisi | sulaman | emas, teal, karang | kiri
@@ -45,7 +45,7 @@
 - Z0294-CamelRig: unta robot berkaki engkol melintas bukit pasir | kaki engkol, beban bergoyang | gurun | sisi | siluet berlapis | jingga, merah jambu, maroon | atas
 - Z0295-BatterySquirrel: tupai robot menyimpan bateri menyala dalam pokok | memanjat, bateri menyala satu-satu | batang pokok | keratan rentas | keratan rentas | coklat, hijau lime, biru | kanan
 - Z0296-LadybugOpen: kumbang robot membuka kepak terurai | kelopak, sayap, motor terpisah | studio | 3/4 | exploded view | merah, hitam, kelabu muda | kiri
-- Z0297-SealJuggler: anjing laut robot mengimbang bola | bola berpusing, tirai cahaya | gelanggang sarkas | depan | art deco | emas, biru tua, merah | atas
+- Z0297-FlamingoCrane: flamingo robot berdiri sebelah kaki | leher melentur, kaki bertukar, riak | lagun | depan | art deco | pink, emas, hijau tua | kiri
 - Z0298-SnowBuilder: robot menggolek bola salji | bola membesar, jejak, salji | padang salji | sisi | kolaj kertas | biru, putih, merah | atas
-- Z0299-WireChoir: burung robot berbaris atas kabel | paruh buka bergilir, not cahaya | senja | sisi | risograph | pink, biru, kertas | bawah
+- Z0299-SlothZipline: kongkang robot meluncur pada kabel | takal berputar, pokok lalu | kanopi | sisi | risograph | pink, biru, kertas | bawah
 - Z0300-RidgeParade: perarakan robot pelbagai bentuk di rabung | berjalan lalu, bendera kosong | rabung senja | sisi jauh | siluet berlapis | ungu, jingga | atas

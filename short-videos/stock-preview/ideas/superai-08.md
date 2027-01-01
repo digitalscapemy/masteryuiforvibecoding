@@ -1,14 +1,14 @@
 # superai-08: alam + AI (Z0351–Z0400)
-- Z0351-FairyRing: bulatan cendawan berkomunikasi | topi menyala berturut mengelilingi bulatan | lantai hutan | atas | top-down tekstur | hijau lumut, krim, biru | tengah
+- Z0351-LilypadArray: daun teratai gergasi sebagai tatasusunan pengira | daun menyala berturut, riak | tasik | atas | top-down tekstur | hijau, pink, teal tua | tengah
 - Z0352-BarkCircuit: kulit kayu beralur litar | cahaya mengalir dalam rekahan | batang | makro | makro realistik | coklat, ambar | kanan
 - Z0353-HexHiveProcessor: sel sarang sebagai pemproses | sel naik turun, lebah mesin terbang | sarang | isometrik | isometrik | madu, hitam, putih | atas
-- Z0354-WaggleVector: tarian lebah menjadi peta arah | lebah menari angka lapan, garis vektor berputar | dinding sarang | atas | vektor teknikal | kuning, biru tua | kanan
-- Z0355-CoralCompute: terumbu bercabang mengira | polip membuka, cahaya memanjat cabang | terumbu | sisi | cat air | karang, aqua, ungu | atas
-- Z0356-KelpTransmitter: rumpai kelp menghantar denyut ke permukaan | kelp beralun, denyut naik | laut | sisi | papercut | hijau zaitun, teal | tengah
-- Z0357-LeafVeinRouter: urat daun sebagai penghala | paket cahaya mencari laluan | latar putih | makro rata | line art | hijau, putih, oren | kiri
+- Z0354-ThermalHawk: helang berpusar dalam lajur udara panas terkira | helang membulat naik, anak panah arus | lembah | sisi | vektor teknikal | kuning, biru tua | kanan
+- Z0355-GiantClamGlow: kima gergasi membuka mendedahkan mantel bercahaya | cangkerang buka tutup, bintik menyala | dasar laut cetek | depan | cat air | karang, aqua, ungu | atas
+- Z0356-GardenEels: taman belut kebun berayun sebagai antena | belut naik turun, isyarat merebak | dasar pasir | sisi | papercut | zaitun, teal, krim | atas
+- Z0357-GinkgoRouter: daun ginkgo sebagai penghala bercabang dua | paket cahaya memilih laluan | latar putih | makro rata | line art | kuning emas, putih, hijau | kiri
 - Z0358-RingReader: keratan pokok sebagai cakera rekod data | cakera berputar, lengan pembaca | meja | atas | top-down tekstur kayu | kayu, hijau, loyang | kanan
-- Z0359-DandelionBits: biji dandelion terbang menjadi kiub | biji terlerai dan hanyut | padang | sisi | minimal gradient | biru pucat, putih, kuning | kanan
-- Z0360-FernUnfurl: pucuk paku membuka secara fraktal | gelung membuka tutup | hutan kabus | sisi | fraktal canvas | hijau tua, lime | kiri
+- Z0359-ReedRipples: batang mensiang di tasik pagi dengan riak isyarat | riak merebak dari batang, kabus | tasik | sisi | minimal gradient | biru pucat, putih, kuning | kanan
+- Z0360-TendrilSearch: sulur labu menggulung mencari sokongan | sulur memanjang, menggulung pada palang | kebun | sisi | fraktal canvas | hijau tua, lime, krim | kiri
 - Z0361-PineconeAlgorithm: kon pain dengan pilin pengiraan | sisik terbuka mengikut pilin | latar studio | depan | render 3D canvas | kayu, emas, hijau | kiri
 - Z0362-TidepoolSensors: kolam pasang surut dengan tapak sulaiman penderia | air masuk keluar, lampu sensor | batu pantai | atas | cat air | teal, oren, ungu | tepi
 - Z0363-AcornChip: buah oak dengan cip sebagai embrio | akar dan tunas tumbuh | dalam tanah | keratan rentas | keratan rentas | coklat, emas, hijau | kanan
@@ -20,32 +20,32 @@
 - Z0369-MossMotherboard: lumut menumbuhi papan induk | lumut mengembang, titis embun, LED | papan litar | isometrik | isometrik | hijau, kelabu, tembaga | kanan
 - Z0370-VineRack: pokok menjalar memeluk rak pelayan | sulur tumbuh, bunga membuka, lampu | rumah kaca | depan | risograph | hijau, pink, kertas | kiri
 - Z0371-RaindropWorld: titis hujan di hujung daun dengan hutan terbalik | titisan membesar, jatuh, riak | daun | makro | makro realistik | hijau, putih | kiri
-- Z0372-ContourMountains: garis kontur gunung belajar bentuk | kontur berubah, titik turun mencari lembah | peta | atas | kontur topografi | krim, hijau tua, merah | tepi
+- Z0372-MeanderAtlas: sungai berliku belajar laluan baru | jalur lama berwarna beralih | peta | atas | kontur topografi | krim, hijau tua, merah | tepi
 - Z0373-IceCoreScan: teras ais diimbas lapisan iklim | imbasan naik turun, teras berputar, buih | makmal sejuk | depan | kaca realistik | biru ais, putih | kanan
-- Z0374-VentChimneys: cerobong hidroterma dengan kehidupan bercahaya | asap hitam, cacing tiub bergerak | dasar laut | sisi | woodcut | hitam, merah, sian | kanan
+- Z0374-BasaltOrgan: tiang basalt heksagon dihempas ombak dengan nadi cahaya | ombak pecah, tiang menyala | pantai utara | sisi | woodcut | hitam, merah, sian | atas
 - Z0375-CactusAntenna: kaktus saguaro menerima isyarat | bunga membuka, gelombang, matahari | gurun | sisi | poster retro | hijau, pink, oren | kiri
 - Z0376-StormOracle: awan ribut dengan kon ramalan | kilat, kon berayun, hujan | dataran | sisi | pop art halftone | biru, kuning, putih | bawah
 - Z0377-LotusCore: teratai mekar mendedahkan teras cip | kelopak membuka, cahaya | kolam | depan | art deco | pink, emas, hijau tua | tepi
 - Z0378-RootCity: akar membina bandar bawah tanah | akar memanjang, lampu rumah menyala | bawah pokok | keratan | papercut | coklat, kuning, biru | atas
 - Z0379-SamaraSpinners: buah mapel berpusing dengan sensor | berputar jatuh | langit musim luruh | sisi | arang pensel | sepia, oren | kiri
 - Z0380-AntHighway: semut membawa butir cahaya melalui laluan terbaik | semut bergerak dua arah | tanah | atas | woodcut | tanah liat, hitam, kuning | kanan
-- Z0381-TermiteTower: busut anai-anai sebagai menara penyejukan pintar | udara panas naik, sejuk turun | savana | keratan rentas | keratan rentas | oren, biru, kuning | kanan
+- Z0381-GeyserClock: geiser diramal letusannya | air panas naik, letusan, kolam | taman panas bumi | keratan rentas | keratan rentas | oren, biru, kuning | kanan
 - Z0382-BambooPulse: rumpun buluh membesar ruas demi ruas bercahaya | ruas menyala naik, daun bergoyang | kabus | sisi | dakwat basah | hijau kelabu, emas | kiri
 - Z0383-SalmonStream: ikan salmon mendaki arus maklumat | lompat, ombak | jeram | sisi | ukiyo-e | nila, pink, putih | atas
 - Z0384-MangroveGlass: akar bakau dengan nod penderia | air pasang, ikan, cahaya matahari | pantai | sisi | kaca warna | hijau, biru, kuning | tengah
 - Z0385-DigitalOak: pokok oak daun piksel | daun bertukar warna, gugur dan tumbuh | bukit | sisi | pixel art | hijau, merah, kuning | kiri
-- Z0386-PollenSpheres: debunga berduri gergasi | berputar, hanyut | udara | makro | render 3D canvas | kuning, ungu | kanan
+- Z0386-RadiolarianCages: radiolaria berangka kaca berkekisi | berputar, hanyut | laut mikro | makro | render 3D canvas | putih, ungu, kuning | kanan
 - Z0387-DiatomRosette: diatom bergeometri seperti permata | berputar, berdenyut simetri | bawah mikroskop | atas | etsa garis | biru gelap, emas pucat | penuh
-- Z0388-SlimePathfinder: kulat lendir menyambung makanan dengan laluan terpendek | urat berdenyut | piring | atas | canvas filamen | kuning, gelap | tepi
+- Z0388-LichtenbergGlow: corak kilat bercabang dalam blok akrilik | denyut merebak dari pusat | blok lutsinar | atas | canvas filamen | kuning, gelap | tepi
 - Z0389-WeaverNest: burung tempua menganyam sarang gentian optik | burung mengayun, benang menyala | dahan | sisi | sulaman | kuning, hijau, linen | kanan
-- Z0390-GeodeCore: geod dengan kristal menyala | batu terbelah, kristal berkilau | studio | depan | low-poly | ungu, kelabu, emas | kiri
-- Z0391-NautilusChambers: nautilus berbilik menyala mengikut nisbah | bilik menyala berturut, berenang | laut | sisi | etsa garis | sepia, biru | kanan
+- Z0390-StalactiteSignal: gua stalaktit dengan titisan bercahaya | titisan jatuh, riak menyala | gua | depan | low-poly | ungu, kelabu, emas | tengah
+- Z0391-HorseshoeCrab: belangkas purba merangkak di skala saintifik | kaki berjalan, ekor mengayun, garis ukur | plat sejarah alam | atas | etsa garis | sepia, biru | kanan
 - Z0392-GrassGusts: padang rumput dengan gelombang angin dikira | tiupan angin bergerak | padang | rendah | canvas helaian | hijau, emas, biru | atas
 - Z0393-MothOrbit: rama-rama malam mengelilingi teras cahaya | sayap mengepak, orbit, debu | malam | depan | art deco | kelabu, emas, hitam | tepi
 - Z0394-SnowflakeGrower: kepingan salji tumbuh ikut algoritma | cabang memanjang dan surut | langit sejuk | depan | vektor teknikal | biru, putih | kiri
 - Z0395-AlgaeColumns: tiub bioreaktor alga pintar | buih naik, warna beralun, lampu | dinding makmal | depan | gradient studio | hijau neon, putih | kiri
 - Z0396-LichenGrowth: liken merebak atas batu | tompok bercincin mengembang | batu | atas | risograph | oren, hijau pudar, kelabu | kanan
 - Z0397-SaplingHologram: anak pokok memancar hologram pokok dewasa | hologram berputar, imbasan | tanah | depan | dawai 3D | sian, coklat, hijau | kiri
-- Z0398-PlanktonSwirl: mekar plankton dari orbit | pusaran bergerak | laut | satelit | marbling cecair | turquoise, biru tua, hijau | penuh
-- Z0399-SealedTerrarium: bola kaca ekosistem tertutup terurus sendiri | wap, hujan, pokok kecil | meja kayu | depan | kaca realistik | hijau, kaca, kayu | kanan
+- Z0398-DuneMigration: medan bukit pasir berhijrah dari orbit | rabung mengalir | gurun | satelit | marbling cecair | oker, karat, krim | penuh
+- Z0399-MarimoJar: bola lumut marimo naik turun dalam balang kaca | bola terapung, buih oksigen | meja kayu | depan | kaca realistik | hijau, kaca, kayu | kanan
 - Z0400-LeafGlobe: glob Bumi daripada daun | berputar, daun berkibar | ruang krim | depan | kolaj kertas | hijau, biru, krim | kiri

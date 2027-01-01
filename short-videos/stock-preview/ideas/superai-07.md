@@ -11,23 +11,23 @@
 - Z0310-AsteroidQuarry: asteroid kristal dilombong robot | gerudi, kristal naik, asteroid beroleng | angkasa | isometrik | isometrik | ungu, sian, kelabu | kanan
 - Z0311-CometCourier: komet membawa ekor data | ekor beralun, ombak bintang | langit malam atas laut | sisi | ukiyo-e | nila, putih, merah | kanan atas
 - Z0312-WormholeLoom: lubang cacing dari anyaman garis | garis mengalir masuk tekak | angkasa | depan | dawai 3D | hitam, sian, putih | tepi
-- Z0313-StarNursery: tiang nebula melahirkan bintang | bintang menyala, awan hanyut | nebula | sisi | cat air | ros, teal, ungu | kanan
+- Z0313-ShepherdMoon: bulan gembala mengukir alur dalam gelang planet | bulan mengorbit, gelang beralun | planet bergelang | condong dekat | cat air | ros, teal, ungu | atas
 - Z0314-TetherLift: lif angkasa dari laut ke orbit | kabin naik turun pada kabel | lautan ke angkasa | sisi menegak | art deco | emas, biru laut | kiri
 - Z0315-SailFleet: armada layar suria | layar mengembang, hanyut | angkasa | sisi | papercut | kuning, biru tua, putih | bawah
 - Z0316-NeutronLattice: bintang neutron berkekisi kristal | kekisi berputar, garis medan melengkung | angkasa | depan | dawai 3D | putih biru, hitam | kanan
 - Z0317-BinaryWaltz: dua bintang bertukar jirim | mengorbit, jambatan gas berpusar | angkasa | atas | risograph | oren, biru, kertas | atas
 - Z0318-BrassOrrery: model sistem suria mekanikal dengan komputer gear | lengan planet berputar | meja gelap | 3/4 | logam realistik | loyang, hijau gelap | kanan
 - Z0319-WhaleConstellation: buruj membentuk paus | garis menyambung bintang, paus bergerak | carta langit | depan | line art | nila, emas pucat | bawah
-- Z0320-DishArray: barisan piring radio mendengar langit | piring menoleh serentak, bintang berpusing | padang pasir | rendah | siluet berlapis | biru senja, jingga | atas
+- Z0320-CraterTelescope: teleskop radio dalam kawah gunung | penerima meluncur atas kabel, bintang berpusing | kawah | rendah | siluet berlapis | biru senja, jingga | atas
 - Z0321-StormBands: jalur awan planet gas gergasi | jalur mengalir lawan arah, ribut berpusar | planet | dekat | marbling cecair | karamel, krim, karat | penuh
 - Z0322-ReplicatorProbe: prob angkasa menyalin dirinya | salinan terpisah dan bercantum | kertas pelan | isometrik | blueprint | biru pelan, putih | kanan
 - Z0323-GreeningWorld: planet gersang menjadi hijau | sempadan hijau menyapu, awan pixel | angkasa | depan | pixel art | merah, hijau, biru | kiri
 - Z0324-LaserConstellation: satelit bertukar pancaran laser atas malam Bumi | satelit mengorbit, garis bertukar | orbit rendah | ufuk | neon | biru, hijau, hitam | atas
 - Z0325-StarTable: meja peta bintang holografik | peta berputar, kon cahaya | bilik kawalan | isometrik | isometrik | sian, ungu gelap | atas
-- Z0326-CosmicFilaments: jaring kosmik filamen dan kelompok galaksi | cahaya mengalir, parallax | alam semesta | dalam | zarah canvas 3D | ungu, putih | tengah
+- Z0326-CosmicFilaments: jaring kosmik filamen dan kelompok galaksi | cahaya mengalir, parallax | alam semesta | dalam | canvas filamen | ungu, putih | tengah
 - Z0327-CoreworldCut: planet dipotong menunjukkan mesin pengira di terasnya | roda teras berputar, magma | angkasa | keratan | keratan rentas | merah bata, biru, emas | kiri
 - Z0328-EclipseAlign: cakera planet menjajar | cakera meluncur, gerhana, sinar | latar rata | depan | geometri bauhaus | hitam, oren, krim | tepi
-- Z0329-MarsDomes: kubah kebun di Marikh | rover lalu, pokok bergoyang, debu | Marikh | 3/4 | claymation | karat, hijau, pink | atas
+- Z0329-SaturnBalloons: habitat belon terapung dalam awan planet bergelang | terapung, kipas berputar, gelang di langit | atmosfera | sisi | claymation | karamel, pink, teal | atas
 - Z0330-GravityFunnel: guli mengorbit corong graviti | guli berpusing, grid melentur | ruang putih | atas condong | render 3D canvas | putih, kobalt, koral | kanan atas
 - Z0331-NovaShells: letupan nova berlapis | cangkerang titik mengembang berterusan | angkasa | depan | stipple titik | hitam, krim, merah | tepi
 - Z0332-BottledGalaxy: galaksi kecil dalam balang kaca | galaksi berputar, bintang melayang | ambang tingkap | depan | kaca realistik | biru, ungu, ambar | kanan
@@ -40,12 +40,12 @@
 - Z0339-VoxelWorld: planet kubus voxel | berputar, awan dan bulan kubus | angkasa | isometrik | voxel | hijau, biru, ungu | kanan
 - Z0340-QuasarJet: kuasar memancut jet kembar | jet berdenyut naik turun, cakera berpusing | angkasa | condong | kapur pastel | hitam, biru, pink | kiri
 - Z0341-SolarProminence: gelung magnet di permukaan bintang | gelung benang naik, mengalir | permukaan bintang | sisi | sulaman | merah, oren, emas, hitam | atas
-- Z0342-PlanetTesserae: sistem suria jubin | planet mengorbit atas jubin | lantai | atas | mozek | lapis, emas, putih | tengah
+- Z0342-WorldTurtle: kura-kura kosmik membawa dunia | sirip mendayung, jubin berkilau | angkasa | sisi | mozek | lapis, emas, hijau | atas
 - Z0343-BeaconPlanet: suar planet memancar pusaran isyarat | pusaran titik berputar keluar | angkasa | depan | pop art halftone | biru, pink, kuning | tepi
 - Z0344-StardustManta: pari gergasi daripada debu bintang | sayap mengepak, zarah mengalir | angkasa | 3/4 | zarah canvas 3D | teal, ungu, putih | atas
 - Z0345-LunarMaglev: kereta api maglev di bulan | tren lalu, kawah bergerak, Bumi | bulan | sisi | vektor rata | kelabu, kuning, biru | atas
 - Z0346-PetalSatellite: satelit membuka panel berlipat | panel melipat buka seperti kelopak | angkasa | depan | origami | perak, emas, biru tua | kiri
 - Z0347-WaveInterferometer: pengesan gelombang graviti dua lengan | sinar ulang-alik, grid ruang beralun | dataran | isometrik | line art | putih, merah, biru | atas
-- Z0348-PlanetMarbleRun: landasan guli planet | guli planet bergolek menuruni gelung | bilik mainan | depan | papercut | pastel kayu, biru, merah | kiri
+- Z0348-PlanetKiln: planet seramik dibakar dalam relau robot | planet berpusing, bara, lengan menarik dulang | bengkel | depan | papercut | oren, biru, krim | kiri
 - Z0349-LensingArcs: kanta graviti membentuk lengkok cahaya | lengkok bergerak jadi cincin dan berpecah | angkasa | depan | geometri minimal | putih gading, biru, hitam | tepi
 - Z0350-HelixNebula: nebula gelang seperti iris | jejari gas beralun, pusat berkelip | angkasa | makro | canvas filamen | hijau, oren, merah | kiri

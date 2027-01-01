@@ -2,8 +2,8 @@
 - Z0201-PourOverArm: lengan mekanikal menuang air ke penapis kopi | air bergelung, kopi menitis, wap | bar kopi | sisi | vektor rata | krim, terakota, hijau pudar | kiri
 - Z0202-WatchmakerPincers: penyepit mikro memasang roda imbang jam poket | roda imbang berayun, gear berputar | meja tukang jam | atas makro | logam realistik | loyang, biru malam | kanan
 - Z0203-BonsaiPruner: lengan nipis memangkas bonsai | gunting buka tutup, daun jatuh | tray seramik | sisi | dakwat basah | kelabu, merah cap | kanan
-- Z0204-PotteryGripper: jari getah tiga serampang membentuk pasu atas roda pusing | profil pasu berubah | studio tembikar | sisi | claymation | terakota, sage | kiri
-- Z0205-ViolinArms: dua lengan menggesek biola | penggesek bergerak, tali bergetar | pentas | depan | art deco | emas, hitam, burgundi | kiri
+- Z0204-GlazeDipper: penyepit mencelup pasu ke dalam tong sepuh | pasu turun putih naik berwarna, titisan | studio seramik | sisi | claymation | terakota, sage, biru | kiri
+- Z0205-HarpPluckers: jari mekanikal memetik harpa | tali bergetar bergilir, gelombang emas | pentas | depan | art deco | emas, hitam, burgundi | kiri
 - Z0206-SushiAssembler: lengan meletak topping atas nasi sushi | tali sawat bulat, lengan turun naik | dapur mini | isometrik | isometrik | salmon, hijau laut, krim | kanan atas
 - Z0207-EggJuggler: penggenggam lembut melambung tiga biji telur | telur melengkung di udara | studio | depan | gradient studio | biru langit, putih, kuning | atas
 - Z0208-ArcWelder: lengan mengimpal kelim keluli | percikan api memancut, cahaya berkelip | kilang gelap | rendah | canvas zarah | hitam, biru elektrik, jingga | kiri
@@ -19,7 +19,7 @@
 - Z0218-RivetCrawler: robot magnet merangkak memaku rivet pada badan kapal | langkah roda magnet, rivet menyala | limbungan | sisi | risograph | merah, biru, kertas | atas
 - Z0219-SiliconeTentacle: sesungut pneumatik mengangkat guli kaca | sesungut bergelung dan meluru | studio pastel | sisi | gradient studio | koral, lavender, pudina | kanan
 - Z0220-FacadeWasher: robot bertapak lekat mencuci dinding kaca pencakar langit | bergerak zigzag, sabun hilang, awan terpantul | fasad | depan | vektor rata | biru, aqua, kuning | kanan
-- Z0221-PianoPlungers: barisan pelocok mekanikal menekan kekunci piano | kekunci turun berturut, gelombang | piano | atas condong | noir kontras tinggi | hitam, putih, merah | atas
+- Z0221-MarimbaMallets: pemukul mekanikal bermain marimba | pemukul turun berturut, bar bergetar | pentas | atas condong | noir kontras tinggi | hitam, putih, merah | atas
 - Z0222-PowerlineTrolley: robot berjalan atas kabel voltan tinggi memeriksa penebat | roda berputar, kabel melendut, awan | lembah senja | sisi | cat air | peach, ungu, biru | atas
 - Z0223-PipeCrawler: robot bercincin lampu merayap dalam paip | gelang cahaya menyapu dinding | dalam paip | satu titik lenyap | perspektif canvas | teal gelap, ambar | tengah
 - Z0224-MirrorPolisher: kepala penggilap menyapu cermin teleskop besar | kepala bergerak lisaju, kilau pelangi | bilik bersih | 3/4 | logam realistik | perak, ungu, biru | atas
