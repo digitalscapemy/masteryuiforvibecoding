@@ -1,0 +1,51 @@
+# newyear-12: pesta tahun baru (N0551–N0600)
+- N0551-PhotoBoothStrip: jalur gambar photobooth dengan digit 2028 keluar dari slot | jalur menggelongsor turun, kilat lampu, tirai beralun | sudut photobooth | dekat | retro 3D | merah, krim, teal | kanan
+- N0552-WetRingMarks: kesan gelas basah di bar kayu membentuk 2028 | gelas diangkat letak, cincin berkilau | kaunter bar | top-down | kayu realistik | walnut, ambar | sudut
+- N0553-MirrorTileYear: 2028 bersalut jubin cermin berputar perlahan | pantulan menari di dinding | bilik ungu | depan | kilauan cermin | perak, ungu | atas
+- N0554-ConeHatParade: topi kon berbaris dengan jalur 2028 | topi melompat bergelombang | rak warna | depan | flat ceria | kuning, pink, biru | atas
+- N0555-YearSpectacles: cermin mata pesta berbentuk 2028 | pantulan kembang api melintas kanta | meja konfeti | depan | pop art | pink panas, kuning | bawah
+- N0556-MuseletTwist: sangkar dawai gabus dibuka pusingan demi pusingan | gelung dawai berputar, gabus naik sedikit | leher botol | makro | vektor art nouveau | hijau botol, emas | kanan
+- N0557-FringeBackdrop: tirai rumbai foil dengan 2028 | rumbai beralun angin | dinding pesta | depan | foil berkilau | ros emas | bawah
+- N0558-SupperTopdown: meja makan malam dengan empat pinggan 2028 | kuki jam berputar, lilin berkelip | meja linen | top-down | top-down | putih, hijau tua, emas | tengah
+- N0559-MixtapeYear: pita kaset campuran berlabel 2028 | gelendong berputar, pita bergelombang | meja warna | atas | retro 80-an | pink, sian, kuning | bawah
+- N0560-PartyBlowers: trompet gulung memanjang dan menggulung | gulungan keluar bergilir | latar jalur | sisi | grafik komik | pelangi, putih | tengah
+- N0561-ConfettiSweep: penyapu mendedahkan 2028 bawah konfeti | penyapu tolak konfeti | lantai dewan | top-down | canvas zarah | hitam, warna pesta | atas
+- N0562-BalloonNetDrop: jaring terbuka, belon jatuh di dewan tari | belon jatuh perlahan melantun | dewan tari | rendah | dewan klasik lukisan | gading, emas | tengah
+- N0563-IceBucketLabel: baldi ais dengan botol berlabel 2028 | titisan pemeluwapan, ais berkilau | bar marmar | depan | still life mewah | perak, hijau | kiri
+- N0564-SpoonChime: sudu mengetuk gelas tanda ucapan | sudu mengayun, riak bunyi dan cecair | meja jamuan | depan | gouache terang | merah ceri, krim | kanan
+- N0565-BallroomStairs: tangga besar ke pintu bercahaya 2028 | permaidani mengalir, lampu kristal | istana | depan simetri | arkitektur mewah | merah, emas | sisi
+- N0566-PinataYear: pinata 2028 berumbai | berayun, gula-gula gugur | halaman fiesta | depan | papel folk | pink, turquoise, kuning | bawah
+- N0567-OperaGlassesBox: teropong opera emas di ambang balkoni teater | lampu pentas berkilau dalam kanta, tirai bergerak | balkoni baldu | makro depan | lukisan cahaya | merah tua, emas | kiri
+- N0568-VinylYearLabel: piring hitam berlabel 2028 | piring berputar, lengan jarum | meja DJ | top-down | retro 70-an | hitam, oren, krim | kanan
+- N0569-FeatherBoaYear: selendang bulu pesta membentuk 2028 | bulu beralun ditiup | dinding baldu | depan | bulu canvas | magenta, hitam | bawah
+- N0570-PartyBus: bas pesta bercahaya lalu di bandar | bas melambung, lampu disko tingkap | jalan malam | sisi | kartun | ungu, limau | atas
+- N0571-StreamerLoops: gulungan reben kertas berpintal menjadi 2028 | reben terbuka melingkar | latar polos | depan | reben kertas 3D | merah, kuning, biru | bawah
+- N0572-DomeLounge: kubah lutsinar berlampu di taman salji | lampu berkelip, asap cerobong, salji turun | taman hotel | 3/4 | isometrik hangat | navy, terakota | atas
+- N0573-CocktailShaker: pengocok koktel menggoncang sendiri | goncang, tuang ke gelas kup | bar | depan | art deco | hitam, emas, jed | kiri
+- N0574-DrinkToppers: gelas dengan pengacau bertopi 2028 | cecair berkilau, ais bergoyang | bar pantai | depan | flat tropika | coral, biru | atas
+- N0575-GlassSlipperStair: kasut berkilau dan tali leher kupu-kupu di tangga | kilau bergerak, konfeti turun | tangga marmar | dekat | dongeng | biru perak | kiri
+- N0576-HarpSelfPlay: kecapi besar memetik sendiri | dawai bergetar bergilir, cahaya naik | pentas kabaret | depan | ilustrasi jazz | merah, emas, hitam | kiri
+- N0577-MugsCheersCircle: cawan dan gelas pelbagai bertemu di tengah | gelas masuk berlaga keluar | meja kayu | top-down | tangan-lukis tekstur | kayu, warna campur | sudut
+- N0578-JellyMouldYear: empat agar-agar berbentuk digit 2028 bergoyang | agar jatuh dari acuan, memantul dan menggeletar | dulang parti | depan | lut sinar berkilat | strawberi, limau, anggur | atas
+- N0579-GiftBagRow: empat beg kertas hadiah dengan 2-0-2-8 | beg melompat, kertas tisu mengembang keluar | latar studio | depan | 3D lembut | mint, coral, kuning | atas
+- N0580-SnapCracker: keropok kertas ditarik putus | tarik, letup, hadiah kecil terbang | meja | sisi | kolaj kertas | hijau, merah jambu | atas
+- N0581-AirTubeDancers: tiub kain berangin menari di gerbang 2028 | tiub melentur beralun | tapak pesta | depan | 3D lembut | oren, biru langit | atas
+- N0582-MemphisPartyPoster: bentuk geometri pesta dengan 2028 | bentuk berputar melantun | poster | depan | Memphis | pastel, hitam | tepi
+- N0583-GlowIceCubes: empat kiub ais bercahaya berdigit 2028 jatuh ke gelas | kiub terapung dan bertukar warna, percik | bar gelap | makro | cecair berpendar | biru, magenta | sisi
+- N0584-DanceStepShoes: kasut menari ikut tapak rajah | kasut berpasangan melangkah | lantai parket | top-down | rajah tarian | parket, merah, hitam | sudut
+- N0585-KaraokeWave: mikrofon dengan gelombang bunyi 2028 | bar bunyi membentuk angka | pentas kecil | depan | audio visual | biru, pink | kanan
+- N0586-VelvetRopeEntry: pintu masuk tali baldu dan karpet, 2028 atas pintu | pintu buka, lampu kilat | kelab | depan | vektor mewah | hitam, merah, emas | sisi
+- N0587-InstantPrints: foto segera mendarap dan muncul 2028 | foto jatuh, imej timbul | meja | top-down | kolaj foto | putih, pastel | kanan
+- N0588-GlitterJar: balang glitter berpusar | glitter naik turun dalam cecair | meja putih | depan | zarah dalam kaca | ungu, emas | kiri
+- N0589-TuxedoPin: lapel tuksedo dengan pin 2028 | tali leher kupu dipusing, pin berkilau | kain hitam | makro | tekstil realistik | hitam, satin putih, emas | kanan
+- N0590-WishStarJar: bintang kertas lipat memenuhi balang | bintang jatuh satu demi satu | rak | depan | origami | pastel, kayu | kanan
+- N0591-SilkCanopy: siling kain sutera jejari dari bawah | kain beralun, lampu kecil berkelip | khemah majlis | dari bawah | kain gradient | pic, gading, emas | tengah
+- N0592-OrbitingTrays: dulang kudapan terbang mengorbit meja | dulang mengelilingi, pinggan berganti | ruang | isometrik | isometrik | hijau mint, pic | sudut
+- N0593-BallPitYear: kolam bola dengan 2028 terapung | bola beralun | kolam | atas serong | canvas sfera | warna gula | atas
+- N0594-PixelPartyRoom: bilik pesta piksel dengan 2028 | lampu dan pembesar suara berdegup | bilik | depan | pixel art | ungu, kuning | atas
+- N0595-CupRimYear: mulut cawan kertas tersusun membentuk 2028 | cawan berisi warna bergelombang | meja bufet | top-down | corak bulatan | putih, merah ceri, biru | tepi
+- N0596-BrassFanfare: trompet dan trombon memancut bintang | slaid bergerak, bintang keluar | latar litografi | serong | litografi jazz | mustard, biru, hitam | kanan
+- N0597-CoatCheckRail: kot pesta pada rel bergerak | kot berayun lalu lalang | bilik kot | depan | ilustrasi New York lama | burgundi, unta, hijau | atas
+- N0598-CargoBikeBar: basikal kargo bar bergerak dengan papan 2028 | roda berputar, botol bergoyang, lampu berkelip | tapak pesta malam | sisi | kartun garis | teal, kuning | atas
+- N0599-InvitationPop: sampul terbuka, kad pop-up 2028 | lidah sampul buka, kad naik, lapisan berdiri | meja | depan | kertas pop-up | krim, hijau tua, emas | atas
+- N0600-MorningAfter: pagi selepas pesta, konfeti dan belon kempis dalam cahaya | cahaya tingkap bergerak, belon bergolek | ruang tamu | rendah | lukisan cahaya | emas lembut, biru | atas

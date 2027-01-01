@@ -1,0 +1,19 @@
+import React from 'react';
+import {mulberry32, TAU, useT} from '../lib';
+import {cl, Cv, fr, glow, mix, row} from './N0401Kit';
+
+/** Tirai rumbai foil ros emas: 240 jalur nipis beralun dengan gelombang angin, kilau bergerak; 2028 ialah jalur warna emas pucat/wain yang dipotong ikut mask digit (warna setiap jalur berubah di dalam digit). */
+const R = mulberry32(71), N = 250, W = 1920 / N, Q = Array.from({length: N}, () => [R(), R(), R(), R()]), G = row('R', '2028', 960, 290, 240, 400, 110);
+const RUN: [number, number][][] = (() => { const o: [number, number][][] = []; for (let i = 0; i < N; i++) o.push([]); if (typeof document === 'undefined') return o; const c = document.createElement('canvas'); c.width = 1920; c.height = 1080; const x = c.getContext('2d', {willReadFrequently: true})!; x.lineWidth = 96; x.lineCap = 'round'; x.lineJoin = 'round'; for (const g of G) x.stroke(new Path2D(g.d)); const d = x.getImageData(0, 0, 1920, 1080).data; for (let i = 0; i < N; i++) { const px = Math.floor((i + 0.5) * W); let s = -1; for (let y = 0; y < 1080; y++) { const a = d[(y * 1920 + px) * 4 + 3] > 120; if (a && s < 0) s = y; if (!a && s >= 0) { o[i].push([s, y]); s = -1; } } } return o; })();
+export const N0557FringeBackdrop: React.FC = () => {
+  const t = fr(useT());
+  return <Cv draw={(c) => {
+    c.fillStyle = '#5a2430'; c.fillRect(0, 0, 1920, 1080);
+    const wind = (x: number, y: number) => { const v = Math.max(0, (y - 60) / 1020); return v ** 1.5 * (26 * Math.sin(TAU * (2 * t - x / 900 - v * 0.35)) + 12 * Math.sin(TAU * (3 * t - x / 370 - v * 0.6)) + 30 * Math.exp(-(((fr(x / 2400 - t) - 0.5) / 0.1) ** 2))); };
+    const strip = (i: number, y0: number, y1: number, pal: string[], lay: number) => { const [a, b] = Q[(i + lay * 97) % N], x = (i + 0.5) * W + (lay ? 3 : 0), w = W * (0.92 + 0.3 * a), st = 30; for (let y = y0; y < y1; y += st) { const z = Math.min(y1, y + st), xa = x + wind(x + lay * 200, y) + 3 * Math.sin(y * 0.01 + b * 9), xb = x + wind(x + lay * 200, z) + 3 * Math.sin(z * 0.01 + b * 9), k = 0.5 + 0.5 * Math.sin(TAU * (y / 420 + b * 3 + 2 * t * (a > 0.5 ? 1 : -1)) + (xb - xa) * 0.9), h = k ** 5; c.fillStyle = h > 0.55 ? mix(pal[1], pal[2], (h - 0.55) / 0.45) : mix(pal[0], pal[1], h / 0.55); c.beginPath(); c.moveTo(xa - w / 2, y); c.lineTo(xa + w / 2, y); c.lineTo(xb + w / 2, z + 1); c.lineTo(xb - w / 2, z + 1); c.fill(); } };
+    for (let i = 0; i < N; i += 1) strip(i, 60, 1090, ['#5f2a35', '#9a5257', '#d99a92'], 1); c.globalAlpha = 1;
+    for (let i = 0; i < N; i++) { const L = 1000 + 70 * Q[i][2]; let y = 60; for (const [a, b] of RUN[i]) { strip(i, y, a, ['#a85a5c', '#e0a096', '#fff0e6'], 0); strip(i, a, b, ['#4a0f24', '#7f1f3a', '#e0708a'], 0); y = b; } strip(i, y, L, ['#a85a5c', '#e0a096', '#fff0e6'], 0); }
+    c.globalCompositeOperation = 'lighter'; for (let i = 0; i < 64; i++) { const [a, b, d, e] = Q[i * 3], s = Math.max(0, Math.sin(TAU * ((2 + (i % 3)) * t + e))) ** 8; if (s < 0.05) continue; const x = a * 1920, y = 90 + b * 900; glow(c, x, y, 60 * s, '#ffe0d0', 0.7 * s); c.strokeStyle = `rgba(255,255,255,${s})`; c.lineWidth = 2; const q = (14 + 26 * d) * s; c.beginPath(); c.moveTo(x - q, y); c.lineTo(x + q, y); c.moveTo(x, y - q); c.lineTo(x, y + q); c.stroke(); } c.globalCompositeOperation = 'source-over';
+    c.fillStyle = '#3a141d'; c.fillRect(0, 0, 1920, 62); const g = c.createLinearGradient(0, 20, 0, 66); g.addColorStop(0, '#f6cfc2'); g.addColorStop(0.5, '#c87f78'); g.addColorStop(1, '#7a3a42'); c.fillStyle = g; c.fillRect(0, 22, 1920, 42); for (let i = 0; i < 25; i++) { c.fillStyle = '#fff0e6'; c.beginPath(); c.arc(40 + i * 77, 43, 8, 0, TAU); c.fill(); } const v = c.createRadialGradient(960, 500, 520, 960, 540, 1250); v.addColorStop(0, 'rgba(40,8,18,0)'); v.addColorStop(1, 'rgba(40,8,18,.5)'); c.fillStyle = v; c.fillRect(0, 0, 1920, 1080); void cl;
+  }} />;
+};

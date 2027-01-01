@@ -1,0 +1,30 @@
+import React from 'react';
+import {mulberry32, TAU, useT, wave} from '../lib';
+import {ez, fr, LG, lerp, RG, Svg} from './N0401Kit';
+
+/** Gouache: rakit tali menyeberang sungai berkabus dari tebing luruh (kiri) ke tebing bunga (kanan) dan kembali. Takal meluncur pada tali. */
+const LF = (() => { const r = mulberry32(21); return Array.from({length: 60}, (_, i) => [r(), r(), 0.6 + r() * 0.8, 1 + Math.floor(r() * 2), i % 2]); })();
+const cable = (x: number) => { const u = (x - 250) / 1420; return 300 + 4 * 120 * u * (1 - u); };
+export const N0445CableFerry: React.FC = () => {
+  const t = useT(), u = ez(t, 0.04, 0.46) - ez(t, 0.54, 0.96), fx = lerp(560, 1370, u), fy = 720 + 5 * wave(t, 4), px = fx + 20 * Math.cos(TAU * t) * 0, py = cable(px), dir = t < 0.5 ? 1 : -1;
+  const tree = (x: number, y: number, s: number, c: string[], k: number) => <g key={`${x}${y}`} transform={`translate(${x} ${y}) scale(${s})`}><path d="M-14 0Q-8 -110 -44 -190L-30 -196Q-6 -150 0 -130Q10 -170 44 -206L56 -196Q22 -140 18 0Z" fill="#5b3a2c" />{[[-70, -230, 78], [60, -240, 84], [-6, -300, 92], [10, -210, 70], [-96, -180, 50], [100, -186, 54]].map(([a, b, r], i) => <g key={i}><ellipse cx={a + 3 * wave(t, 2, k + i * 0.15)} cy={b} rx={r} ry={r * 0.8} fill={c[i % 3]} /><ellipse cx={a - r * 0.25 + 3 * wave(t, 2, k + i * 0.15)} cy={b - r * 0.28} rx={r * 0.5} ry={r * 0.28} fill="#fff" opacity={0.16} /></g>)}</g>;
+  return (
+    <Svg bg="#dfe6e2">
+      <defs><LG i="sk" s={['#e9b98a', '#f3e2cf@0.45', '#f6cdd6']} v={[0, 0.3, 1, 0.5]} /><LG i="rv" s={['#b9c9c6', '#7fa3a6@0.5', '#4f7d84']} /><RG i="ms" s={['#fdf6ee/0.9', '#fdf6ee/0.4@0.5', '#fdf6ee/0']} /></defs>
+      <rect width={1920} height={1080} fill="url(#sk)" /><path d="M0 420L220 250L420 380L640 220L900 400L1140 260L1400 390L1640 240L1920 380V640H0Z" fill="#c3b3b6" opacity={0.6} /><path d="M0 500L300 380L620 490L960 400L1300 500L1620 390L1920 480V660H0Z" fill="#a9a3ac" opacity={0.7} />
+      <rect y={560} width={1920} height={520} fill="url(#rv)" />{[0, 1].map((i) => <ellipse key={i} cx={-300 + 2500 * fr(t + i * 0.5)} cy={560 + i * 30} rx={1000} ry={80} fill="url(#ms)" opacity={Math.sin(Math.PI * fr(t + i * 0.5))} />)}
+      {Array.from({length: 46}, (_, i) => { const y = 620 + ((i * 61) % 440), l = 50 + ((i * 37) % 120); return <path key={i} d={`M${((i * 283) % 2000) + 26 * wave(t, 2, i * 0.13) - 60} ${y}q${l / 2} -7 ${l} 0`} stroke={i % 3 ? '#dfeae6' : '#35626b'} strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.5} />; })}
+      {/* tebing */}
+      <path d="M-20 560Q200 540 330 620Q420 690 400 760Q440 860 330 940Q300 1010 340 1090H-20Z" fill="#b8703a" /><path d="M-20 560Q200 540 330 620Q400 680 388 716Q240 650 -20 660Z" fill="#d9964a" /><path d="M1940 540Q1740 530 1610 610Q1510 680 1530 760Q1490 860 1600 930Q1640 1010 1600 1090H1940Z" fill="#6fa05a" /><path d="M1940 540Q1740 530 1610 610Q1530 670 1538 712Q1690 640 1940 650Z" fill="#a3cc7a" />
+      {tree(120, 640, 1.05, ['#d9542a', '#e88a2e', '#b83c1f'], 0)}{tree(290, 690, 0.7, ['#e8a02e', '#d96a2a', '#f0b84a'], 0.3)}{tree(1810, 620, 1.1, ['#f5a8bb', '#fbc6d2', '#ec8aa4'], 0.5)}{tree(1640, 680, 0.72, ['#fbd3dc', '#f5a8bb', '#fff0f2'], 0.7)}
+      {[250, 1670].map((x) => <g key={x}><path d={`M${x - 14} 700L${x - 7} 290H${x + 7}L${x + 14} 700Z`} fill="#4a3226" /><path d={`M${x - 46} 330H${x + 46}`} stroke="#4a3226" strokeWidth={13} /></g>)}
+      <path d={`M250 300${Array.from({length: 24}, (_, i) => { const x = 250 + ((i + 1) / 24) * 1420; return `L${x} ${cable(x)}`; }).join('')}`} stroke="#33241c" strokeWidth={6} fill="none" /><path d="M250 300L30 560M1670 300L1890 540" stroke="#33241c" strokeWidth={5} />
+      {[[360, 800, 1], [1470, 800, -1]].map(([x, y, s]) => <g key={x} transform={`translate(${x} ${y}) scale(${s} 1)`}><path d="M-60 -56H110V-38H-60Z" fill="#7a5238" />{[-20, 40, 96].map((a) => <rect key={a} x={a - 6} y={-44} width={12} height={70} fill="#4a3226" />)}</g>)}
+      <g><path d={`M${px} ${py}L${fx - 90} ${fy - 20}M${px} ${py}L${fx + 90} ${fy - 20}`} stroke="#33241c" strokeWidth={5} /><circle cx={px} cy={py} r={17} fill="#8a5a3a" stroke="#33241c" strokeWidth={5} /><path d={`M${px - 10} ${py}H${px + 10}M${px} ${py - 10}V${py + 10}`} stroke="#33241c" strokeWidth={4} transform={`rotate(${fx * 3} ${px} ${py})`} /></g>
+      <g transform={`translate(${fx} ${fy}) rotate(${0.9 * wave(t, 4, 0.2)})`}><path d="M-170 44Q0 74 170 44L150 92Q0 112 -150 92Z" fill="#2f5a62" opacity={0.35} /><path d="M-176 0H176L150 48H-150Z" fill="#8a5236" /><path d="M-176 0H176V14H-176Z" fill="#c98a5a" />{[-120, -60, 0, 60, 120].map((x) => <path key={x} d={`M${x} 14L${x * 0.87} 48`} stroke="#5b3423" strokeWidth={4} />)}{[-160, -54, 54, 160].map((x) => <rect key={x} x={x - 5} y={-76} width={10} height={78} fill="#5b3423" />)}<path d="M-166 -74H166M-166 -40H-54M54 -40H166" stroke="#5b3423" strokeWidth={9} />
+        <g transform="translate(-100 0)"><rect x={-34} y={-44} width={68} height={44} fill="#a8703f" stroke="#5b3423" strokeWidth={4} />{[-20, 0, 20].map((x, i) => <circle key={x} cx={x} cy={-50} r={16} fill={['#e0562a', '#f0a92e', '#c9402a'][i]} />)}</g><g transform="translate(96 0)"><path d="M-26 0L-34 -44H34L26 0Z" fill="#6a9ab0" />{[-22, -4, 16].map((x, i) => <g key={x}><path d={`M${x} -40V-78`} stroke="#4f8a3f" strokeWidth={5} /><circle cx={x} cy={-84} r={13} fill={['#f58aa4', '#fff', '#ec6a8a'][i]} /></g>)}</g><g transform={`translate(0 -76)`}><path d="M0 0V-80" stroke="#5b3423" strokeWidth={7} /><path d={`M0 -80Q${dir * 30} ${-96 + 6 * wave(t, 6)} ${dir * 66} ${-74 + 8 * wave(t, 6, 0.2)}L0 -50Z`} fill="#f6e6c8" /></g></g>
+      {LF.map(([a, b, s, k, side], i) => { const v = fr(b + t * k), x = side ? 1920 - 700 * a : 700 * a; return <path key={i} d="M0 0Q12 -12 26 0Q12 12 0 0Z" transform={`translate(${x + 80 * v * (side ? -1 : 1) + 30 * Math.sin(TAU * (v * 2 + a))} ${300 + 720 * v}) rotate(${360 * v * 2 + i * 30}) scale(${s})`} fill={side ? '#f9b6c6' : ['#d9542a', '#e8a02e'][i % 4 < 2 ? 0 : 1]} opacity={Math.min(1, 5 * Math.min(v, 1 - v))} />; })}
+      <path d="M0 1010Q480 960 960 1020T1920 1000V1080H0Z" fill="#35626b" opacity={0.35} />
+    </Svg>
+  );
+};

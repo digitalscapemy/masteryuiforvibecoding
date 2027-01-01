@@ -1,0 +1,18 @@
+import React from 'react';
+import {mulberry32, TAU, useT} from '../lib';
+import {along, Cv, fr, mix, P2, row} from './N0401Kit';
+
+/** Selendang bulu magenta membentuk 2028 atas baldu hitam: ribuan helai bulu halus beralun ditiup (gelombang), bulu lepas terapung, kilauan halus. */
+const R = mulberry32(123), G = row('R', '2028', 960, 300, 230, 400, 130), F = G.flatMap((g) => { const n = g.c === '8' ? 560 : g.c === '0' ? 470 : 430, p = along(g.d, n); return p.map((q, i) => { const a = p[Math.min(n - 1, i + 1)], b = p[Math.max(0, i - 1)]; return {p: q as P2, h: Math.atan2(a[1] - b[1], a[0] - b[0]), s: R() * 2 - 1, L: 52 + R() * 34, r: R(), q: R(), i}; }); }).map((f) => ({...f, z: R()})).sort((a, b) => a.z - b.z);
+const LO = Array.from({length: 15}, () => [R(), R(), R(), R()]);
+export const N0569FeatherBoaYear: React.FC = () => {
+  const t = fr(useT());
+  return <Cv draw={(c) => {
+    c.fillStyle = '#120810'; c.fillRect(0, 0, 1920, 1080); for (let i = 0; i < 26; i++) { const x = i * 80 - 60 + 12 * Math.sin(TAU * (t + i * 0.11)), g = c.createLinearGradient(x, 0, x + 110, 0); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(0.5, i % 3 ? 'rgba(110,26,70,.34)' : 'rgba(150,40,96,.4)'); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; c.beginPath(); c.moveTo(x, 0); c.bezierCurveTo(x + 50, 360, x - 50, 720, x + 20, 1080); c.lineTo(x + 130, 1080); c.bezierCurveTo(x + 60, 720, x + 160, 360, x + 110, 0); c.fill(); }
+    c.lineCap = 'round'; c.lineJoin = 'round'; c.save(); c.translate(20, 30); c.strokeStyle = 'rgba(0,0,0,.5)'; c.lineWidth = 128; for (const g of G) c.stroke(new Path2D(g.d)); c.restore(); c.strokeStyle = '#6a0a44'; c.lineWidth = 62; for (const g of G) c.stroke(new Path2D(g.d));
+    const fe = (x: number, y: number, a: number, L: number, c1: string, c2: string, bend: number, n: number, wd = 0.3) => { c.save(); c.translate(x, y); c.rotate(a); c.strokeStyle = c1; c.lineWidth = 1.7; for (let k = 1; k <= n; k++) { const v = k / n, px = L * v, py = bend * v * v, w = L * wd * Math.sin(Math.PI * (0.18 + 0.8 * v)) + 3; c.strokeStyle = v > 0.6 ? c2 : c1; c.beginPath(); c.moveTo(px - w * 0.9, py - w); c.quadraticCurveTo(px - w * 0.1, py - w * 0.3, px, py); c.quadraticCurveTo(px - w * 0.1, py + w * 0.3, px - w * 0.9, py + w); c.stroke(); } c.restore(); };
+    for (const f of F) { const wv = Math.sin(TAU * (2 * t - f.p[0] / 760 + f.p[1] / 1300)), fl = Math.sin(TAU * (4 * t + f.r)), side = f.s > 0 ? 1 : -1, sp = f.h + side * (0.5 + 1.15 * Math.abs(f.s)) + 0.26 * wv + 0.1 * fl, x = f.p[0] + 11 * f.s * Math.cos(f.h + 1.57), y = f.p[1] + 11 * f.s * Math.sin(f.h + 1.57), lt = 0.5 - 0.5 * Math.sin(sp + 0.5), dk = f.z, c1 = mix(mix('#7a0a4c', '#e01f86', dk), '#ff7ac0', lt * 0.5 * dk), c2 = mix(mix('#c01a78', '#ff4fa8', dk), '#ffd0ea', lt * 0.8 * dk); fe(x, y, sp, f.L * (0.94 + 0.06 * fl), c1, c2, 12 * wv + 8 * (f.q - 0.5), 8); }
+    for (const [a, b, d, e] of LO) { const u = fr(a + t * (1 + (e > 0.6 ? 1 : 0))), x = b * 2100 - 90 + 90 * Math.sin(TAU * (u * 2 + d)), y = -80 + 1240 * u, r = 0.9 * Math.sin(TAU * (u * 2 + d + 0.25)) + d * 3; c.save(); c.globalAlpha = 0.9; c.strokeStyle = '#ffc0e0'; c.lineWidth = 2; fe(x, y, r, 80 + 36 * d, '#e0408f', '#ffb0d8', 26 * Math.sin(TAU * u * 2), 22, 0.15); c.restore(); }
+    for (let i = 0; i < 40; i++) { const s = Math.max(0, Math.sin(TAU * ((1 + (i % 3)) * t + i * 0.173))) ** 10; if (s < 0.05) continue; const f = F[(i * 47) % F.length], x = f.p[0] + 40 * (f.r - 0.5), y = f.p[1] + 40 * (f.q - 0.5); c.strokeStyle = `rgba(255,255,255,${s})`; c.lineWidth = 2.4; const q = 18 * s; c.beginPath(); c.moveTo(x - q, y); c.lineTo(x + q, y); c.moveTo(x, y - q); c.lineTo(x, y + q); c.stroke(); }
+  }} />;
+};

@@ -1,0 +1,29 @@
+import React from 'react';
+import {TAU, useT, wave} from '../lib';
+import {fr, LG, RG, Svg} from './N0401Kit';
+
+/** Cakera astronomi manuskrip: gelang luar 12 petak dengan lambang bentuk, gelang zodiak sipi berputar berlawanan, jarum matahari 1 pusingan dan bulan berfasa berputar -1. */
+const pt = (r: number, a: number) => `${(r * Math.cos(a)).toFixed(1)} ${(r * Math.sin(a)).toFixed(1)}`;
+const arc = (r0: number, r1: number, a: number, b: number) => `M${pt(r1, a)}A${r1} ${r1} 0 0 1 ${pt(r1, b)}L${pt(r0, b)}A${r0} ${r0} 0 0 0 ${pt(r0, a)}Z`;
+export const N0482AstronomicalDial: React.FC = () => {
+  const t = useT(), CX = 1180, CY = 540, G = '#e9bd58', BL = '#12307a', RD = '#a8332a', CR = '#f3e6c4';
+  const ic = [<path key={0} d="M-16 8Q-22 -14 -6 -14Q0 -14 0 0Q0 -14 6 -14Q22 -14 16 8M0 0V18" />, <path key={1} d="M-14 -16Q0 -2 14 -16M0 -4a12 12 0 1 0 .1 0" />, <path key={2} d="M-10 -14V14M10 -14V14M-16 -16Q0 -10 16 -16M-16 16Q0 10 16 16" />, <path key={3} d="M-16 -4Q0 -18 14 -8M16 4Q0 18 -14 8M-10 -4a5 5 0 1 0 .1 0M10 4a5 5 0 1 0 .1 0" />, <path key={4} d="M-8 4a8 8 0 1 0 -6 6M-4 2Q-14 -18 6 -16Q20 -10 8 8Q4 18 16 14" />, <path key={5} d="M-16 -12V12M-16 -8Q-10 -18 -6 -8V12M-6 -8Q0 -18 4 -8V12M4 -4Q18 -12 12 8L4 18" />, <path key={6} d="M-16 14H16M-16 6H-6Q-14 -14 0 -14T6 6H16" />, <path key={7} d="M-16 -12V10M-16 -8Q-10 -16 -6 -8V10M-6 -8Q0 -16 4 -8V12Q8 18 16 10M10 8h7v7" />, <path key={8} d="M-14 14L14 -14M0 -14H14V0M-10 -2L4 12" />, <path key={9} d="M-16 -12L-8 10V-8Q0 -18 2 0V12Q2 18 -4 18M2 4a8 8 0 1 1 6 8" />, <path key={10} d="M-16 -4L-8 -12L0 -4L8 -12L16 -4M-16 10L-8 2L0 10L8 2L16 10" />, <path key={11} d="M-12 -16Q0 0 -12 16M12 -16Q0 0 12 16M-14 0H14" />];
+  return (
+    <Svg bg="#5b4a36">
+      <defs><LG i="wl" s={['#8f7a5c', '#5f4e38']} v={[0, 0, 1, 1]} /><RG i="sk" s={['#4f7fd6', '#1f46a0@0.6', '#0f2560']} /><RG i="gd" s={['#fff3b8', '#e9bd58@0.6', '#9a6a1c']} c={[0.36, 0.3, 0.85]} /><LG i="gl" s={['#fff0b0', '#d9a440@0.5', '#8a5a14']} v={[0, 0, 1, 1]} /><RG i="sh" s={['#000/0', '#000/0'].map((x) => x.replace('#000', '#000000'))} /></defs>
+      <rect width={1920} height={1080} fill="url(#wl)" />{Array.from({length: 9}, (_, r) => Array.from({length: 9}, (_, c) => <rect key={`${r}${c}`} x={c * 236 - (r % 2) * 118 + 4} y={r * 122 + 4} width={228} height={114} rx={8} fill={(r * 5 + c) % 3 ? '#ffffff0d' : '#00000014'} stroke="#3b2f20" strokeOpacity={0.5} strokeWidth={5} />))}
+      <g transform={`translate(${CX} ${CY})`}>
+        <circle r={512} cx={14} cy={20} fill="#1c140a" opacity={0.5} /><circle r={508} fill="url(#gl)" /><circle r={490} fill={BL} />
+        {Array.from({length: 24}, (_, i) => <path key={i} d={arc(414, 484, (i * TAU) / 24, ((i + 1) * TAU) / 24)} fill={i % 2 ? '#0f2560' : RD} stroke={G} strokeWidth={3} />)}{Array.from({length: 24}, (_, i) => <g key={i} transform={`rotate(${i * 15 + 7.5}) translate(0 -449)`}>{i % 2 ? <circle r={11} fill={G} /> : <path d="M0 -22L6 -6L22 0L6 6L0 22L-6 6L-22 0L-6 -6Z" fill={G} />}</g>)}
+        <circle r={410} fill="url(#sk)" stroke="url(#gl)" strokeWidth={9} /><path d={`M-410 0A410 410 0 0 0 410 0Q0 150 -410 0Z`} fill="#c9683a" /><path d={`M-360 190A410 410 0 0 0 360 190Q0 250 -360 190Z`} fill="#0b1638" />{Array.from({length: 44}, (_, i) => { const a = i * 2.4, r = 400 * Math.sqrt((i + 1) / 46); return <circle key={i} cx={r * Math.cos(a)} cy={r * Math.sin(a)} r={2 + (i % 3)} fill={CR} opacity={0.45 + 0.4 * wave(t, 3, i * 0.13)} />; })}
+        {[180, 290].map((r) => <circle key={r} r={r} fill="none" stroke={G} strokeWidth={3} opacity={0.7} />)}{[-60, -20, 20, 60].map((a) => <path key={a} d={`M0 120Q${a * 4} -120 ${a * 6} -${400 - Math.abs(a) * 1.4}`} stroke={G} strokeWidth={2.5} fill="none" opacity={0.6} />)}
+        {/* gelang zodiak sipi */}
+        <g transform={`rotate(${-360 * t}) translate(0 -92)`}><path d={`${arc(186, 282, 0, Math.PI)}${arc(186, 282, Math.PI, TAU - 0.0001)}`} fill={CR} stroke="url(#gl)" strokeWidth={9} />{Array.from({length: 12}, (_, i) => <g key={i}><path d={`M${pt(186, (i * TAU) / 12)}L${pt(282, (i * TAU) / 12)}`} stroke={RD} strokeWidth={4} /><g transform={`rotate(${i * 30 + 15}) translate(0 -234) scale(1.5)`} fill="none" stroke={i % 2 ? BL : RD} strokeWidth={3.6} strokeLinecap="round" strokeLinejoin="round">{ic[i]}</g></g>)}{Array.from({length: 72}, (_, i) => <path key={i} d={`M0 -282V-${i % 6 ? 274 : 266}`} stroke={BL} strokeWidth={2.5} transform={`rotate(${i * 5})`} />)}</g>
+        {/* jarum matahari dan bulan */}
+        <g transform={`rotate(${360 * t + 20})`}><path d="M-7 110L-5 -330H5L7 110Z" fill="url(#gl)" stroke="#6b4510" strokeWidth={2} /><g transform="translate(0 -330)">{Array.from({length: 16}, (_, i) => <path key={i} d={i % 2 ? 'M-7 -38L0 -72L7 -38Z' : 'M-5 -38Q-12 -56 2 -68Q-2 -52 7 -38Z'} fill={G} stroke="#6b4510" strokeWidth={1.5} transform={`rotate(${i * 22.5 - 360 * t * 2})`} />)}<circle r={40} fill="url(#gd)" stroke="#6b4510" strokeWidth={3} /></g></g>
+        <g transform={`rotate(${-360 * t * 2 - 70})`}><path d="M-6 90L-4 -220H4L6 90Z" fill="#dfe6f2" stroke="#3b4a6b" strokeWidth={2} /><g transform="translate(0 -236)"><circle r={38} fill="#0f2560" stroke="#dfe6f2" strokeWidth={5} /><path d="M0 -33A33 33 0 0 1 0 33A48 48 0 0 0 0 -33Z" fill="#f4f1e0" /></g></g>
+        <circle r={30} fill="url(#gd)" stroke="#6b4510" strokeWidth={4} /><circle r={11} fill={RD} /></g>
+      {[[150, 150], [150, 930]].map(([x, y], i) => <g key={i} transform={`translate(${x + 130} ${y}) scale(${1} ${i ? -1 : 1})`} opacity={0.9}><path d="M-190 -60Q-60 -60 -40 40Q-20 -40 120 -60M-190 -60Q-170 60 -60 90M-40 40Q-70 90 -130 60Q-150 20 -110 14" stroke={G} strokeWidth={9} fill="none" strokeLinecap="round" /><circle cx={-110} cy={14} r={11} fill={RD} />{[[-100, -48], [30, -38], [-150, 20]].map(([a, b]) => <path key={a} d={`M${a} ${b}q16 -30 40 -14q-10 24 -40 14Z`} fill="#3f7a5a" />)}</g>)}{0 * fr(t)}
+    </Svg>
+  );
+};
