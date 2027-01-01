@@ -18,3 +18,13 @@ P0367-MemphisShapes
 P0368-RetroGrid
 P0369-DecoFrame
 P0370-OpticalIllusion
+P0371-OrigamiPaddle
+P0372-CrossStitch
+P0373-StreetMural
+P0374-SprayWall
+P0375-AzulejoTiles
+P0376-BatikMotif
+P0377-GreatWave
+P0378-TravelPoster
+P0379-SwissGrid
+P0380-InkSplash
