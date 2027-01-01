@@ -28,3 +28,8 @@ N0427-FilmStripRoll
 N0428-WallSwitch
 N0429-CandlePassing
 N0430-SunMoonGate
+N0431-GarageShutter
+N0432-RevolvingDoor
+N0433-TrivisionBillboard
+N0434-LiftIndicator
+N0435-MagnetSwap
