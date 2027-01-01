@@ -44,3 +44,6 @@ C0971-SpiroBloom
 C0972-MoireSuns
 C0974-GlassPearls
 C0975-IrisZoom
+C0976-DotGlobePulse
+C0983-RippleDotGrid
+C0989-AcrylicStrokes
