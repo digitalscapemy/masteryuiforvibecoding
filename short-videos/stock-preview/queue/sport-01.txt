@@ -38,3 +38,13 @@ P0037-OasisBrowns
 P0038-SwanFountain
 P0039-SkyIslands
 P0040-LunarGolf
+P0041-LongShadowPin
+P0042-ChampionConfetti
+P0043-CeremonyStage
+P0044-SponsorHedge
+P0045-GreenCutaway
+P0046-RainDelay
+P0047-GatorHazard
+P0048-KangarooRough
+P0049-AegeanCliff
+P0050-SynthFairway
