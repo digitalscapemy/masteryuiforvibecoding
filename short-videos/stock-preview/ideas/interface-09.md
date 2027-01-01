@@ -49,4 +49,4 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - U0447-BaggageLoop: karusel bagasi dengan skrin anak panah | bagasi beredar, anak panah mengalir | lapangan terbang | tiga suku | riso | merah jambu, hijau | atas
 - U0448-SeatZones: kerusi kereta dengan zon haba | zon haba menyala berurutan | studio | sisi | line art | jingga, hitam | kanan
 - U0449-CoveStrips: jalur lampu siling mengubah suasana bilik | warna mengalir sepanjang jalur | bilik tamu kosong | perspektif | geometri cahaya | ungu, teal | tengah
-- U0450-EarbudCase: kes fon telinga tanpa wayar terurai | lapisan renggang rapat, lampu cas berdenyut | studio | isometrik | exploded view | putih, ungu | kanan
+- U0450-StylusLayers: pen digital terurai berlapis | lapisan renggang rapat, hujung berdenyut | studio | isometrik | exploded view | putih, ungu | atas

@@ -33,7 +33,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - U0531-OrigamiRack: rak dilipat daripada kertas | panel kertas melipat dan terbuka | meja | tiga suku | origami | putih, biru langit | kiri
 - U0532-VentPerforation: panel berlubang dengan cahaya bergerak | cahaya menyapu belakang lubang | muka rak | makro | op art | jingga, hitam | penuh
 - U0533-RoadCaseRack: kotak jelajah beroda berisi pelayan | penutup terbuka, roda bergolek | belakang pentas | sisi | stensil grafiti | hitam, kuning | kiri
-- U0534-HermitCrabServer: umang-umang dengan pelayan sebagai cangkerang | merangkak atas pasir, sepit melambai | pantai | sisi | storybook | pasir, koral | atas
+- U0534-SlothServer: sloth bergayut membawa pelayan di perut | bergayut berayun perlahan, lampu kelip | dahan hutan | sisi | storybook | hijau, coklat | kiri
 - U0535-PigeonholeDesk: rak petak menerima sampul permintaan | sampul terbang masuk petak | pejabat pos lama | depan | kolaj vintaj | kertas, merah | kiri
 - U0536-RaisedFloor: jubin lantai terangkat mendedahkan dulang kabel | jubin naik, denyut dalam kabel | bilik pelayan | keratan isometrik | isometrik | kelabu, sian | atas
 - U0537-ThermalRack: rak dilihat kamera haba | gumpalan panas bergerak naik | bilik | depan | peta haba canvas | ungu, kuning | kanan
@@ -45,7 +45,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - U0543-JukeboxSites: peti muzik memilih cakera laman | lengan mengambil piring, tiub buih | kedai makan | depan | neon | merah jambu, kuning, teal | sisi
 - U0544-PixelServerRoom: bilik pelayan piksel dengan robot kecil | robot berjalan, lampu kelip | bilik | sisi | pixel | nila, hijau | atas
 - U0545-StitchedRack: rak disulam atas kain linen | benang lampu dijahit, jarum bergerak | kain | depan | sulaman | linen, biru, merah | kiri
-- U0546-SpiritLevelRack: aras gelembung atas unit rak | rak condong lalu rata, gelembung ke tengah | bengkel | depan | kayu skeumorf | kraf, kuning | kanan
+- U0546-CuttingMatRack: kepingan kayu rak disusun atas tikar potong | kepingan bergelongsor ke tempat, lampu pin | meja kraf | atas | kayu skeumorf | hijau tikar, kayu | kanan
 - U0547-ChalkTopology: rajah sambungan pelayan kapur | garis dilukis, denyut bergerak | papan hitam | depan | kapur | hijau papan, putih | kanan
 - U0548-CrystalServer: pelayan kaca membias cahaya | pancaran pelangi berputar melalui kaca | ruang gelap | tiga suku | kaca | putih, pelangi | kiri
 - U0549-NightcapServer: pelayan tidur lalu bangun | nafas, buih tidur, lampu menyala bangun | bilik malam | depan | kartun rata | nila, kuning | kanan
