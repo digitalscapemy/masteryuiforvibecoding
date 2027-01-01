@@ -4,7 +4,7 @@ import {TAU, wave} from '../lib';
 import {ball, GL, Item, lin, M, mix, mixV, RX, RY, RZ, S, surf, T, tube, V} from './k13gl';
 import {Grain, ring, rnd, Vig} from './k13';
 const DK = lin('#7a0830'), MD = lin('#e0306a'), LT = lin('#ffa9bf');
-const petalM = (sd: number, cup: number) => surf(26, 22, (u, v) => { const a = u * 2 - 1, w = Math.sin(Math.min(1, v * 1.02 + 0.1) * 1.9) * 0.66, n = Math.sin(a * 5 + sd) * 0.03 + Math.sin(a * 11 + sd * 2) * 0.012, y = v * 1.15 * (1 - 0.16 * a * a * v) + n * v * v * 1.8; return [a * w, y * Math.cos(cup * v * 0.7), cup * v * v * 0.55 + a * a * 0.22 * v + n * 1.5 * v ** 3]; }, (u, v) => mixV(v < 0.5 ? mixV(DK, MD, v * 2) : mixV(MD, LT, (v - 0.5) * 2), LT, 0.25 * Math.abs(u - 0.5) * v));
+const petalM = (sd: number, cup: number) => surf(16, 13, (u, v) => { const a = u * 2 - 1, w = Math.sin(Math.min(1, v * 1.02 + 0.1) * 1.9) * 0.66, n = Math.sin(a * 5 + sd) * 0.03 + Math.sin(a * 11 + sd * 2) * 0.012, y = v * 1.15 * (1 - 0.16 * a * a * v) + n * v * v * 1.8; return [a * w, y * Math.cos(cup * v * 0.7), cup * v * v * 0.55 + a * a * 0.22 * v + n * 1.5 * v ** 3]; }, (u, v) => mixV(v < 0.5 ? mixV(DK, MD, v * 2) : mixV(MD, LT, (v - 0.5) * 2), LT, 0.25 * Math.abs(u - 0.5) * v));
 const PM = [petalM(0, 0.9), petalM(2.2, 1.05), petalM(4.1, 0.8)];
 const LEAF = surf(14, 20, (u, v) => { const a = u * 2 - 1, w = Math.sin(v * Math.PI) ** 0.8 * 0.34; return [a * w, v * 1.9, Math.abs(a) * 0.1 - v * v * 0.35]; }, (u) => mixV(lin('#14381f'), lin('#3f7d3a'), Math.abs(u - 0.5) * 1.6));
 const r = rnd(4), ST = ring(46).map(() => ({a: r(TAU), b: r(0.1, 0.62), l: r(0.28, 0.42)}));
