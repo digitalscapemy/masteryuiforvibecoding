@@ -28,3 +28,13 @@ X0077-OrangeSlices
 X0078-PaintedBauble
 X0079-FeltOrnaments
 X0080-StitchedBauble
+X0081-BeadedBall
+X0082-StainedBell
+X0083-NeonBells
+X0084-MosaicCandle
+X0085-BlueprintOrnament
+X0086-PixelStocking
+X0087-OrnamentBox
+X0088-LinocutBells
+X0089-RisoOrnaments
+X0090-FrostedBall
