@@ -1,0 +1,20 @@
+import React from 'react';
+import {mulberry32, TAU, useT} from '../lib';
+import {along, cl, Cv, fr, glow, P2} from './N0401Kit';
+
+/** Fius tunggal menyusur tulisan sambung 2028; hujung membakar mengeluarkan percik, belakangnya bara dan jelaga; akhir kitar fius baru muncul. */
+const PTH = 'M180 760C260 820 330 560 350 430C380 300 520 300 540 410C560 540 400 680 330 760C420 700 500 800 590 750C640 720 620 560 650 440C690 300 850 310 860 520C870 760 690 800 660 620C640 500 740 400 830 480C900 540 940 470 960 420C1000 310 1130 320 1140 420C1150 550 1000 680 940 760C1030 700 1100 800 1190 750C1290 690 1470 560 1460 430C1440 310 1290 320 1290 430C1290 560 1480 580 1480 690C1480 810 1290 810 1290 690C1300 590 1440 560 1530 460C1620 370 1700 380 1780 440';
+const N = 1500, P: P2[] = along(PTH, N);
+const TX = (() => { const r = mulberry32(3); return Array.from({length: 900}, () => [r() * 1920, r() * 1080, r() * 2.4 + 0.4, r()]); })();
+export const N0474FuseScript: React.FC = () => {
+  const t = fr(useT() + 0.72), u = cl((t - 0.03) / 0.82), k = Math.min(N - 1, Math.floor(u * N)), nw = cl((t - 0.9) / 0.1), on = u > 0 && u < 1;
+  return <Cv draw={(c) => {
+    const g = c.createRadialGradient(900, 500, 100, 960, 540, 1200); g.addColorStop(0, '#6a6c70'); g.addColorStop(0.6, '#4a4c51'); g.addColorStop(1, '#26272b'); c.fillStyle = g; c.fillRect(0, 0, 1920, 1080); for (const [x, y, s, q] of TX) { c.fillStyle = q > 0.5 ? 'rgba(255,255,255,.07)' : 'rgba(0,0,0,.14)'; c.fillRect(x, y, s * 2, s * 2); } c.strokeStyle = 'rgba(0,0,0,.25)'; c.lineWidth = 5; c.beginPath(); c.moveTo(0, 900); c.lineTo(1920, 880); c.stroke();
+    const line = (a: number, b: number, w: number, col: string, dx = 0, dy = 0) => { if (b - a < 2) return; c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); for (let i = a; i < b; i += 2) c.lineTo(P[i][0] + dx, P[i][1] + dy); c.stroke(); };
+    line(0, k, 58, 'rgba(12,10,10,.16)'); line(0, k, 34, 'rgba(12,10,10,.4)'); line(0, k, 20, '#120e0d'); // jelaga
+    c.globalAlpha = t > 0.9 ? nw : 1; const a0 = t > 0.9 ? 0 : k, b0 = t > 0.9 ? Math.floor(N * nw) : N; line(a0, b0, 21, 'rgba(0,0,0,.45)', 8, 11); line(a0, b0, 19, '#b98d52'); line(a0, b0, 7, '#e9cb94', -3, -4); c.strokeStyle = '#7a5426'; c.lineWidth = 3; for (let i = a0; i < b0 - 3; i += 5) { const [x, y] = P[i], [x2, y2] = P[i + 2], l = Math.hypot(x2 - x, y2 - y) || 1, nx = -(y2 - y) / l, ny = (x2 - x) / l; c.beginPath(); c.moveTo(x + nx * 9, y + ny * 9); c.lineTo(x2 + (x2 - x) * 1.6 - nx * 9, y2 + (y2 - y) * 1.6 - ny * 9); c.stroke(); } c.globalAlpha = 1;
+    c.globalCompositeOperation = 'lighter'; for (let i = Math.max(0, k - 900); i < k; i += 3) { const d = (k - i) / 900, b = (1 - d) ** 2.4 * (t < 0.9 ? 1 : 1 - nw) * (0.7 + 0.3 * Math.sin(i * 1.7 + TAU * 8 * t)); if (b > 0.02) { c.fillStyle = `rgba(255,${Math.round(150 * (1 - d))},40,${b})`; c.beginPath(); c.arc(P[i][0], P[i][1], 7.5, 0, TAU); c.fill(); } }
+    if (on || (t >= 0.85 && t < 0.9)) { const [x, y] = P[k], f = on ? 1 : 1 - (t - 0.85) / 0.05; glow(c, x, y, 460, '#ff8a2a', 0.55 * f); glow(c, x, y, 150, '#ffd08a', 0.95 * f); glow(c, x, y, 54, '#ffffff', f); for (let i = 0; i < 190; i++) { const v = fr(i * 0.61803 + t * 24), a = i * 2.39996 + Math.floor(i * 0.618 + t * 24) * 1.7, sp = (90 + ((i * 53) % 210)) * (1 + 0.5 * f), r = sp * (1 - (1 - v) ** 2), sx = x + r * Math.cos(a), sy = y + r * Math.sin(a) + 50 * v * v, r0 = r * 0.82; c.strokeStyle = `rgba(255,${190 + ((i * 7) % 60)},${90 + ((i * 13) % 110)},${(1 - v) * f})`; c.lineWidth = 3.2 * (1 - v) + 0.8; c.beginPath(); c.moveTo(x + r0 * Math.cos(a), y + r0 * Math.sin(a) + 40 * v * v); c.lineTo(sx, sy); c.stroke(); } }
+    c.globalCompositeOperation = 'source-over'; if (u > 0) for (let i = 0; i < 46; i++) { const back = i * 11, j = k - back; if (j < 0) continue; const age = back / 506, [x, y] = P[j]; glow(c, x + 30 * Math.sin(i * 1.3 + TAU * t), y - 120 * age, 34 + 90 * age, '#c9c6c2', 0.1 * (1 - age) * (t < 0.9 ? 1 : 1 - nw)); }
+  }} />;
+};
