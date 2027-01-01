@@ -1,0 +1,30 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Planet kecil berputar sekali; setiap suku mempunyai musim, pokok dan bendera sendiri; awan mengorbit lawan arah. */
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const A = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+const RG: React.FC<{id: string; c: string[]; o?: number[]; cx?: number; cy?: number; r?: number; u?: number[]}> = ({id, c, o, cx = 0.5, cy = 0.5, r = 0.5, u}) => <radialGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', cx: u[0], cy: u[1], r: u[2]} : {cx, cy, r})}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+/** Kain bendera berkibar: tiang di x=0, lebar w (negatif = kiri), tinggi h; tri = panji segi tiga. */
+const flagD = (w: number, h: number, t: number, k = 2, am = 10, tri = false, ph = 0) => { const P: string[] = [], Q: string[] = []; for (let i = 0; i <= 14; i++) { const u = i / 14, y = am * Math.pow(u, 0.8) * Math.sin(TAU * (k * t - u * 1.15 + ph)), x = w * (u - 0.03 * u * Math.cos(TAU * (k * t - u + ph))); P.push(`${x.toFixed(1)} ${(y + (tri ? u * h * 0.5 : 0)).toFixed(1)}`); Q.unshift(`${x.toFixed(1)} ${(y * 0.9 + h - (tri ? u * h * 0.5 : 0)).toFixed(1)}`); } return `M${P.join('L')}L${Q.join('L')}Z`; };
+/** Lengkung Catmull-Rom melalui titik. */
+const spl = (p: number[][], closed = false) => { const n = p.length, g = (i: number) => (closed ? p[((i % n) + n) % n] : p[cl(i, 0, n - 1)]); let d = `M${p[0][0].toFixed(1)} ${p[0][1].toFixed(1)}`; for (let i = 0; i < (closed ? n : n - 1); i++) { const a = g(i - 1), b = g(i), c = g(i + 1), e = g(i + 2); d += `C${(b[0] + (c[0] - a[0]) / 6).toFixed(1)} ${(b[1] + (c[1] - a[1]) / 6).toFixed(1)} ${(c[0] - (e[0] - b[0]) / 6).toFixed(1)} ${(c[1] - (e[1] - b[1]) / 6).toFixed(1)} ${c[0].toFixed(1)} ${c[1].toFixed(1)}`; } return closed ? d + 'Z' : d; };
+/** Bentuk organik tertutup di sekitar (x,y). */
+const blob = (s: number, x: number, y: number, rx: number, ry: number, n = 9, j = 0.25) => { const r = mulberry32(s); return spl(A(n, (i) => { const a = (i / n) * TAU, k = 1 - j / 2 + r() * j; return [x + Math.cos(a) * rx * k, y + Math.sin(a) * ry * k]; }), true); };
+const SE = [{g: '#8fd67a', d: '#5fae5a', t: ['#ffb3cf', '#ff8fb8'], f: '#ff6f9c'}, {g: '#5fbf5a', d: '#3a9148', t: ['#3fa05a', '#2f8049'], f: '#ffce3a'}, {g: '#e0a84a', d: '#b97a2e', t: ['#f08a2e', '#d9582e'], f: '#c9382e'}, {g: '#f4fafd', d: '#c3dcea', t: ['#4f8f94', '#3a7580'], f: '#3f7fd9'}];
+
+export const P0162SeasonPlanet: React.FC = () => {
+  const t = useT();
+  const R = 300, a = t * 360;
+  return (
+    <AbsoluteFill style={{background: '#8fd3f0'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        <defs><RG id="b" cx={0.5} cy={0.55} r={0.8} c={['#e6f8ff', '#a5def5', '#5fb4e0']} /><RG id="s" cx={0.35} cy={0.3} r={0.85} c={['#ffffff33', '#ffffff00', '#0f3a5a66']} o={[0, 0.45, 1]} /></defs><rect width={W} height={H} fill="url(#b)" />{A(3, (i) => <circle key={i} cx={960} cy={590} r={440 + i * 130} fill="#fff" opacity={0.1} />)}
+        <g transform={`translate(960 590) rotate(${a})`}>{SE.map((s, k) => <g key={k} transform={`rotate(${k * 90})`}>{A(7, (i) => { const g = -40 + i * 13.3 + (i % 2) * 3; if (Math.abs(g) < 9) return null; const z = 0.8 + ((i * 7 + k * 3) % 5) * 0.12; return <g key={i} transform={`rotate(${g}) translate(0 ${-R + 6}) scale(${z})`}>{k === 3 || (k === 1 && i % 2) ? <g><rect x={-6} y={-20} width={12} height={24} fill="#8a5a34" /><path d="M-40 -14L0 -76L40 -14ZM-32 -50L0 -104L32 -50ZM-22 -84L0 -128L22 -84Z" fill={s.t[i % 2]} />{k === 3 && <path d="M-22 -84L0 -128L22 -84Q10 -94 0 -86Q-10 -94 -22 -84ZM-32 -50L-18 -74Q0 -58 18 -74L32 -50Q14 -62 0 -52Q-16 -62 -32 -50Z" fill="#fff" />}</g> : <g transform={`rotate(${3 * wave(t, 3, i * 0.2)})`}><path d="M-6 4L-4 -56H4L6 4Z" fill="#8a5a34" /><path d={blob(k * 9 + i, 0, -88, 42, 46, 9, 0.25)} fill={s.t[i % 2]} /><path d={blob(k * 9 + i, -8, -98, 22, 22, 7, 0.25)} fill="#fff" opacity={0.25} /></g>}</g>; })}<rect x={-3.500} y={-R - 170} width={7} height={176} fill="#fff" /><path d={flagD(100, 60, t, 4, 7)} transform={`translate(3.500 ${-R - 168})`} fill={s.f} /></g>)}
+          {SE.map((s, k) => <g key={k} transform={`rotate(${k * 90})`}><path d={`M0 0L${-R * 0.7071} ${-R * 0.7071}A${R} ${R} 0 0 1 ${R * 0.7071} ${-R * 0.7071}Z`} fill={s.g} stroke={s.g} strokeWidth={1.500} /><path d={`M0 0L${-R * 0.58} ${-R * 0.58}Q-90 ${-R * 0.7} 0 ${-R * 0.66}T${R * 0.58} ${-R * 0.58}Z`} fill={s.d} /><path d={`M-72 ${-R + 8}Q0 ${-R - 6} 72 ${-R + 8}Q50 ${-R + 46} 0 ${-R + 42}Q-50 ${-R + 46} -72 ${-R + 8}Z`} fill={k === 3 ? '#d6e9f4' : '#d9f2a0'} /><path d={blob(k + 3, 120, -R * 0.66, 34, 20, 8, 0.3)} fill={k === 3 ? '#a9d3ec' : '#f7e4b0'} /><path d={blob(k + 9, -110, -R * 0.6, 40, 18, 8, 0.3)} fill={k === 1 ? '#6fc4e8' : s.g} /></g>)}<circle r={R * 0.47} fill="#7a5238" /><circle r={R * 0.36} fill="#96684a" /><circle r={R * 0.2} fill="#f0a04a" /><circle r={R * 0.1} fill="#ffd98a" />{A(9, (i) => <circle key={i} cx={Math.cos(i * 0.7) * R * 0.415} cy={Math.sin(i * 0.7) * R * 0.415} r={8 + (i % 3) * 4} fill="#5f3e2a" />)}</g><circle cx={960} cy={590} r={R} fill="url(#s)" />
+        {A(5, (i) => <g key={i} transform={`translate(960 590) rotate(${-a + i * 72}) translate(0 ${-R - 200 - (i % 2) * 60})`}><path d="M-80 20Q-100 -14 -58 -20Q-44 -56 -4 -44Q30 -62 48 -26Q92 -24 80 20Z" fill="#fff" opacity={0.92} /></g>)}{A(40, (i) => { const r = mulberry32(i + 3), g = r() * TAU, d = R + 30 + r() * 210, k = ((Math.floor(((g + Math.PI * 0.75) / TAU) * 4) % 4) + 4) % 4, G = g + (a * Math.PI) / 180; return <circle key={i} cx={960 + Math.cos(G) * (d - 12 * wave(t, 3, r()))} cy={590 + Math.sin(G) * (d - 12 * wave(t, 3, r()))} r={4 + r() * 5} fill={['#ffb3cf', '#fff3a0', '#f08a2e', '#ffffff'][k]} opacity={0.9} />; })}
+      </svg>
+    </AbsoluteFill>
+  );
+};

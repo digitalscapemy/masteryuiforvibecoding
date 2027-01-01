@@ -8,3 +8,13 @@ P0157-DecoSunburst
 P0158-SwissCircles
 P0159-PaperTunnel
 P0160-PopupBook
+P0161-TilePuzzleCourse
+P0162-SeasonPlanet
+P0163-ArgyleWeave
+P0164-TartanLoom
+P0165-BallTileWall
+P0166-MosaicHole
+P0167-GlassWindowGreen
+P0168-HoopEmbroidery
+P0169-CrossStitchGreen
+P0170-LinocutOak
