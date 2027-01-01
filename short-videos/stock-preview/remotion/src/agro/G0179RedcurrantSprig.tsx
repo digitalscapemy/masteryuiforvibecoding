@@ -1,0 +1,19 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** Kaca berkilat: tangkai redcurrant merah delima berputar 3D di ruang gelap, titis embun jatuh. */
+const CB = R(8, 23, (r, i) => { const v = i / 22; return {a: i * 2.4, v, d: 150 * (1 - v * 0.62) + 24, r: 74 * (1 - v * 0.5), p: r()}; });
+export const G0179RedcurrantSprig: React.FC = () => {
+  const t = useT(), q = t * TAU;
+  const spr = (X: number, Y: number, S: number, off: number, k: number) => { const it = CB.map((b, i) => { const a = b.a + q + off, x = Math.sin(a) * b.d, z = Math.cos(a), y = -330 + b.v * 700, sw = Math.sin((t * 1 + off) * TAU) * 20 * b.v, s = 1 + z * 0.13; return {z, n: <g key={i}><path d={`M${sw * 0.6} ${y - 76}Q${(x + sw) * 0.6} ${y - 84} ${x + sw} ${y - b.r * s}`} stroke="#8fa53f" strokeWidth={6} fill="none" strokeLinecap="round" /><g transform={`translate(${x + sw} ${y}) scale(${(b.r * s) / 60})`}><circle r={60} fill="url(#rb)" /><circle r={60} fill="#1a0208" opacity={Math.max(0, -z) * 0.45} /><ellipse cx={14} cy={20} rx={36} ry={30} fill="#ff6a5a" opacity={0.5} />{[[6, 8], [-10, 16], [14, 24]].map(([sx, sy], j) => <ellipse key={j} cx={sx + Math.sin(a + j) * 9} cy={sy} rx={9} ry={6} fill="#5f0614" opacity={0.55} />)}{[-38, -19, 0, 19, 38].map((m) => <path key={m} d={`M0 -58Q${m * 1.4} 0 0 58`} stroke="#ffb5a5" strokeWidth={1.8} opacity={0.35} fill="none" />)}<path d="M-40 -14Q-36 -40 -12 -46" stroke="#fff" strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.95} /><circle cx={-44} cy={4} r={4.5} fill="#fff" opacity={0.9} /><path d="M20 46Q42 36 48 12" stroke="#ffd0c0" strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.75} /><path d="M-9 56l3 16l6 -7l6 7l3 -16z" fill="#4a2a18" /></g></g>}; }).sort((a, b) => a.z - b.z), sw = (v: number) => Math.sin((t + off) * TAU) * 20 * v; return <g key={k} transform={`translate(${X} ${Y}) scale(${S})`}>{it.filter((o) => o.z < 0).map((o) => o.n)}<path d={`M0 -560C10 -500 -6 -440 0 -400Q${sw(0.3)} -100 ${sw(0.95)} 330`} stroke="#a5b84a" strokeWidth={11} fill="none" strokeLinecap="round" />{it.filter((o) => o.z >= 0).map((o) => o.n)}</g>; };
+  return (
+    <AbsoluteFill style={{background: '#0d0508'}}><Svg>
+      <defs>{rg('b', [[0, '#4a0f1c'], [0.5, '#1f080f'], [1, '#090306']], 0.68, 0.42, 0.75)}{rg('rb', [[0, '#ff7a6a'], [0.35, '#e01f30'], [0.8, '#8f0a1f'], [1, '#d9304a']], 0.56, 0.62, 0.7)}{rg('bk', [[0, '#ff5a6a', 0.4], [1, '#ff5a6a', 0]])}</defs><rect width={W} height={H} fill="url(#b)" />{R(4, 18, (r, i) => <circle key={i} cx={700 + r() * 1200 + wave(t, 1, r()) * 40} cy={r() * H} r={40 + r() * 110} fill="url(#bk)" opacity={0.5 + 0.3 * wave(t, 2, r())} />)}
+      <path d={tube([1960, 40, 1660, 30, 1380, 66, 1100, 40, 900, 80], [24, 20, 17, 11, 5])} fill="#6b4a2f" />{[[1500, 50, 150, 1], [1180, 50, 30, 0.9], [1740, 30, 60, 1.05]].map(([x, y, a, s], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${a + wave(t, 1, i * 0.3) * 5}) scale(${s})`}><path d={sm([0, 0, 50, -30, 70, -90, 120, -76, 170, -110, 190, -50, 250, -30, 210, 6, 230, 56, 160, 56, 110, 90, 80, 40])} fill="#3f6a35" /><path d="M0 0Q110 -16 230 -24M60 -8L110 -74M110 -14L176 -96M70 0L120 76M120 -4L200 44" stroke="#8fb56a" strokeWidth={5} fill="none" strokeLinecap="round" /></g>)}
+      {spr(1690, 530, 0.72, 0.4, 1)}{spr(940, 470, 0.56, 0.75, 2)}{spr(1310, 590, 1.02, 0, 3)}
+      {[[1310, 980, 0], [1690, 800, 0.33], [940, 690, 0.66]].map(([x, y, p], i) => { const u = (t * 2 + p) % 1, g = Math.min(1, u / 0.4), f = Math.max(0, (u - 0.4) / 0.6); return <g key={i} transform={`translate(${x + Math.sin(t * TAU) * 8} ${y + f * f * 700}) scale(${g * 1.15})`}><path d="M0 -28C17 0 17 16 0 21C-17 16 -17 0 0 -28Z" fill="#ffd5d5" opacity={0.85} /><circle cx={-5} cy={6} r={4} fill="#fff" /></g>; })}
+    </Svg></AbsoluteFill>
+  );
+};
