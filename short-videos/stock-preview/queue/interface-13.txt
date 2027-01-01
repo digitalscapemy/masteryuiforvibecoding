@@ -8,3 +8,13 @@ U0607-KnitNeedleCloud
 U0608-LaptopFountain
 U0609-IconDrizzle
 U0610-HybridCauseway
+U0611-TriCloudOrbit
+U0612-RobotStockroom
+U0613-CloudInJar
+U0614-FoldingCloud
+U0615-FileVendor
+U0616-CanopyCloudTree
+U0617-CloudJellyfish
+U0618-WoollySheepCloud
+U0619-TeapotSteamCloud
+U0620-CloudIsobars
