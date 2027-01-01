@@ -67,7 +67,7 @@ const BG = (c) => { c.fillStyle = PA; c.fillRect(0, 0, W, H); const r = mulberry
   // tebing tinggi kiri + sawah
   P(c, [[0, 560], [700, 566], [780, 600], [900, 760], [960, 900], [960, H], [0, H]], '#d9cfae', IK, 5); N(70, () => { const x = r() * 880, y = 590 + r() * 470; if (y < 570 + max(0, x - 700) * 1.5) return; L(c, x, y, x + 14 + r() * 30, y + 8, al(IK, 0.3), 3); }); P(c, [[0, 560], [690, 566], [650, 610], [0, 612]], JD, IK, 4); N(40, (i) => { const x = 14 + i * 17, y = 568 + (i % 3) * 15; N(3, (q) => L(c, x, y, x + (q - 1) * 7, y - 26, '#3f7a5f', 3.5)); });
   // air terusan
-  P(c, [[900, 820], [W, 810], [W, H], [960, H]], '#a9cfc6'); N(3, (q) => { const x = 1640 + q * 90; }); M(c, [[1700, 830], [1690, 640], [1740, 440], [1710, 330]], null, IK, 32, true); M(c, [[1696, 830], [1686, 640], [1736, 440], [1706, 330]], null, '#8a7a66', 20, true); P(c, [[1600, 812], [1700, 796], [1830, 800], [1930, 790], [1930, 850], [1610, 840]], '#c9bf9c', IK, 4); };
+  P(c, [[850, 716], [W, 712], [W, H], [960, H]], '#a9cfc6'); L(c, 850, 716, W, 712, al(IK, 0.4), 3); N(3, (q) => { const x = 1640 + q * 90; }); M(c, [[1700, 830], [1690, 640], [1740, 440], [1710, 330]], null, IK, 32, true); M(c, [[1696, 830], [1686, 640], [1736, 440], [1706, 330]], null, '#8a7a66', 20, true); P(c, [[1600, 812], [1700, 796], [1830, 800], [1930, 790], [1930, 850], [1610, 840]], '#c9bf9c', IK, 4); };
 const DRAW = (c, t) => {
   N(22, (i) => { const y = 850 + i * 10.5, w = 30 + i * 5, x = 960 + fr(i * 0.618 + 0.02 * wave(t, 2, i * 0.1)) * 1000; c.beginPath(); c.moveTo(x - w, y); c.quadraticCurveTo(x, y - 6, x + w, y); pt(c, null, al(i % 2 ? '#ffffff' : IK, 0.5), 3); });
   // dahan willow
@@ -77,7 +77,7 @@ const DRAW = (c, t) => {
   at(c, A[0], A[1], an, [1, -1], () => { // koordinat: x naik sepanjang palung, y ke atas(normal)
     R(c, -40, -34, ln + 60, 46, '#d9b37c', 6, IK, 6); R(c, -30, -24, ln + 40, 26, JD); N(7, (i) => { const x = fr(i / 7 + 3 * t) * ln; L(c, x - 50, -6, x, -6, '#ffffff', 4); });
     const LN2 = ln * 2 + TAU * rr, PN = 32, st = LN2 / PN, pos = (s) => { s = ((s % LN2) + LN2) % LN2; if (s < ln) return [s, -8, 0]; s -= ln; if (s < PI * rr) { const e = -PI / 2 + s / rr; return [ln + cos(e) * rr, rr - 8 + sin(e) * rr, s / rr]; } s -= PI * rr; if (s < ln) return [ln - s, rr * 2 - 8, PI]; s -= ln; const e = PI / 2 + s / rr; return [cos(e) * rr, rr - 8 + sin(e) * rr, PI + s / rr]; };
-    [[0, 0], [ln, 0]].forEach(([x]) => { C(c, x, rr - 8, rr - 12, '#c98f4f', IK, 6); N(6, (i) => at(c, x, rr - 8, -TAU * (8 * st) / (TAU * rr) * 0 + (8 * st * t) / rr + i * 1.047, 1, () => { R(c, 10, -6, rr - 4, 12, '#b9783a', 3, IK, 4); })); C(c, x, rr - 8, 12, IK); });
+    [[0, 0], [ln, 0]].forEach(([x]) => { C(c, x, rr - 8, rr - 12, '#c98f4f', IK, 6); N(6, (i) => at(c, x, rr - 8, Math.round((8 * st) / rr / (TAU / 6)) * (TAU / 6) * t + i * 1.047, 1, () => { R(c, 10, -6, rr - 4, 12, '#b9783a', 3, IK, 4); })); C(c, x, rr - 8, 12, IK); });
     N(PN, (i) => { const [x, y, a] = pos(i * st + 8 * st * t), [x2, y2] = pos((i + 1) * st + 8 * st * t); L(c, x, y + 4, x2, y2 + 4, IK, 9); L(c, x, y + 4, x2, y2 + 4, '#d9a25c', 4); at(c, x, y, a, 1, () => { R(c, -6, -20, 11, 34, '#e0b878', 2, IK, 4); }); });
     R(c, -40, 8, ln + 60, 12, '#c98f4f', 4, IK, 5); });
   // curahan di atas

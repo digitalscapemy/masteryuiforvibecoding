@@ -4,3 +4,5 @@ G0504-WoodenArd
 G0505-FlintThreshingSledge
 G0507-ThousandToothThresher
 G0508-DeerScarerFountain
+G0502-TajakSwing
+G0509-CrankWinnower
