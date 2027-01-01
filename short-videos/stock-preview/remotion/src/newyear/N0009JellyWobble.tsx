@@ -1,7 +1,7 @@
 import React from 'react';
 import {Rm} from './kit0104';
 /** Agar-agar 2028 menggeletar bergilir atas pinggan pastel. */
-export const N0009JellyWobble: React.FC = () => <Rm font="round" thin={0.27} thick={0.27} box={[2.4, 0.86, 0.6]} k={0.8}
+export const N0009JellyWobble: React.FC = () => <Rm res={1.5} font="round" thin={0.27} thick={0.27} box={[2.4, 0.86, 0.6]} k={0.8}
   cam="ro=vec3(.0,1.5,5.4);ta=vec3(0,.12,0);F=3.05;"
   map={`vec2 map(vec3 p){float y=p.y+.62;float i=floor((p.x+2.)/1.);float ph=clamp(p.x*.25,-1.,1.);float w=sin(TAU*(3.*T-ph*.6))*pow(.5+.5*sin(TAU*(T-ph*.5)),2.);p.x+=w*.11*y*y;p.z+=.06*cos(TAU*(3.*T-ph*.6))*y*y;p.y*=1.+.05*w;float d=num(p.xy).x;return vec2(ext(d+.1,p.z,.16)-.1,1);}`}
   bg={`vec3 bg(vec3 ro,vec3 rd,vec2 p){if(rd.y<-.02){vec3 w=ro+rd*((-.63-ro.y)/rd.y);float r=length(w.xz*vec2(.62,1.15));vec3 c=mix(vec3(.55,.86,.78),vec3(.70,.93,.86),smoothstep(6.,1.,length(w.xz)));float k=step(.5,fract((w.x+w.z)*.55));c*=.97+.05*k;c*=1.-.3*smoothstep(1.95,1.55,length((w.xz-vec2(.1,-.08))*vec2(.62,1.15)));

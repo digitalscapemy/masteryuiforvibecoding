@@ -2,7 +2,7 @@ import React from 'react';
 import {TAU} from '../lib';
 import {Rm} from './kit0104';
 /** Digit ais lut sinar atas bar biru, buih dan biasan. */
-export const N0008IceBlock: React.FC = () => <Rm font="geo" thin={0.22} thick={0.22} box={[2.2, 0.72, 0.34]}
+export const N0008IceBlock: React.FC = () => <Rm res={1.5} font="geo" thin={0.22} thick={0.22} box={[2.2, 0.72, 0.34]}
   cam="float a=.34*sin(TAU*T);ro=vec3(sin(a)*5.,.35,cos(a)*5.);ta=vec3(0,.06,0);F=2.9;" post="col=pow(col,vec3(1.45));"
   map={`vec2 map(vec3 p){float d=num(p.xy).x;float b=.012*ns(p.xy*9.)+.008*ns(p.yx*23.);return vec2(ext(d+.05,p.z,.2)-.05+b-.01,1);}`}
   bg={`float bk(vec2 q,float s){vec2 i=floor(q),f=fract(q)-.5;float h=h2(i);f+=.25*vec2(h-.5,h2(i+7.)-.5);return step(.55,h)*smoothstep(s,s-.07,length(f))*(.45+.55*h)*(.75+.25*sin(TAU*(T+h*5.)));}

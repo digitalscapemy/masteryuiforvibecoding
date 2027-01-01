@@ -28,7 +28,7 @@
 - N0076-DewLeaf: titis embun membentuk 2028 atas daun | titis bergetar, membias | daun besar | makro | shader kanta | hijau | bawah
 - N0077-TerrariumJars: empat balang terarium dengan digit 2028 | tumbuhan tumbuh, kabut | meja kayu | depan | line dan wash | hijau, biru lembut | atas
 - N0078-CloudDigits: awan gebu membentuk 2028 | awan bergerak, burung | langit biru | depan | shader awan | biru, putih | bawah
-- N0079-StarAnimals: buruj bintang membentuk 2028 atas pokok pain | bintang berkelip, garis disambung | malam hutan | bawah ke atas | carta bintang | nila, perak | bawah
+- N0079-ConstellationPines: buruj bintang membentuk 2028 atas pokok pain | bintang berkelip, garis disambung | malam hutan | bawah ke atas | carta bintang | nila, perak | bawah
 - N0080-JungleHibiscus: daun tropika dan bunga raya membingkai 2028 | daun melambai, bunga buka | rimba | depan | gouache tropika | merah, zamrud | tepi
 - N0081-RootYear: akar pokok bawah tanah membentuk 2028 | akar memanjang, daun bergoyang | keratan tanah | sisi | keratan rentas | tanah, hijau | langit
 - N0082-BaobabTrails: siluet baobab dengan jejak bintang berputar | langit berputar | savana malam | rendah | fotografi dedahan panjang | nila, jingga | atas

@@ -2,7 +2,7 @@ import React from 'react';
 import {TAU} from '../lib';
 import {Rm, clamp, mix} from './kit0104';
 /** Donat berglasir bentuk 2028, setiap satu berpusing perlahan. */
-export const N0012DonutDigits: React.FC = () => <Rm font="round" thin={0.3} thick={0.3} gap={50} ln={4.9} box={[2.5, 0.78, 0.45]} k={0.85}
+export const N0012DonutDigits: React.FC = () => <Rm res={1.5} font="round" thin={0.3} thick={0.3} gap={50} ln={4.9} box={[2.5, 0.78, 0.45]} k={0.85}
   cam="ro=vec3(0,.45,6.);ta=vec3(0,.04,0);F=3.2;"
   map={`vec2 map(vec3 p){float s=150./140.;float i=clamp(floor(p.x/s+2.),0.,3.);float cx=(i-1.5)*s;vec3 q=p;q.x-=cx;q.y-=.045*max(0.,sin(TAU*(2.*T-i*.14)));q.xz*=rot(.5*sin(TAU*(T-i*.16)));q.x=clamp(q.x,-.54,.54);float d=num(vec2(q.x+cx,q.y)).x;float a=ext(d+.13,q.z,.02)-.145;float w=.02*sin(q.x*13.+i*3.)+.018*sin(q.y*17.+i);float g=ext(d+.135,q.z-.03,.02)-.147;g=max(g,-(q.z-.03-w));vec2 r=vec2(a,0.);if(g<a)r=vec2(g,1.+i);return r;}`}
   bg={`vec3 bg(vec3 ro,vec3 rd,vec2 p){vec3 c=mix(vec3(.95,.62,.30),vec3(1.,.80,.45),sat(p.y*.5+.6));float a=atan(p.y+.2,p.x);c=mix(c,vec3(1.,.72,.36),.5*smoothstep(-.1,.1,sin(a*16.+TAU*T)));if(rd.y<0.){vec3 w=ro+rd*((-.72-ro.y)/rd.y);float d=num(vec2(w.x,-.42)).x;c*=1.-.45*smoothstep(.5,-.05,d)*smoothstep(.9,.0,abs(w.z));}return c;}`}

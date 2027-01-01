@@ -18,3 +18,13 @@ N0067-FernFiddle
 N0068-SucculentPack
 N0069-CoralReef
 N0070-TreeRings
+N0071-RiverDelta
+N0072-IslandChain
+N0073-PetalPond
+N0074-BambooCulms
+N0075-WindGrass
+N0076-DewLeaf
+N0077-TerrariumJars
+N0078-CloudDigits
+N0079-ConstellationPines
+N0080-JungleHibiscus
