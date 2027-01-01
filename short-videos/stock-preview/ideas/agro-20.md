@@ -19,7 +19,7 @@
 - G0968-OrigamiTractor: origami tractor with turning paper wheels | folds crease, wheels turn, paper fields roll | paper desk | side | origami | scarlet, kraft, sky | top
 - G0969-TunnelBook: layered tunnel book of farm scene | layers shift with viewpoint, lamp glows at the end | paper box | one point | paper tunnel | plum, rose, apricot, cream | center
 - G0970-PixelPlots: pixel crop plots growing through stages | sprites grow stage by stage, watering tick, harvest sparkle | game field | top down | pixel art | grass, brown, bright crops | corner
-- G0971-BeadedCorn: glass seed bead panel of corn and birds | beads string in row by row, glint sweeps | bead loom | front macro | beadwork | turquoise, maize, coral, black | border
+- G0971-CrochetVeggies: crocheted amigurumi vegetables rocking in a row | veggies lean and bounce in canon, yarn ball unwinds | craft shelf | front | crochet | wool tomato, leaf, mustard, cream | top
 - G0972-MarquetryPears: wood inlay panel of pears and leaves | veneer pieces slide into place, grain shimmer sweeps | cabinet panel | front | marquetry | walnut, maple, cherry, olive wood | left
 - G0973-WireRooster: wire sculpture rooster rotating | continuous wire turns in 3D, shadow on wall | gallery | front | 3D wire | copper, white wall | left
 - G0974-MarbledFields: ebru marbled paint combed into furrows | comb sweeps, ink stretches and returns | marbling tray | top down | marbling | ochre, teal, oxblood, ivory | none, full frame
@@ -44,7 +44,7 @@
 - G0993-PeckingToy: wooden paddle toy with pecking hens | weighted ball swings below, strings pull hens to peck in turn | toy table | 3/4 | painted wood toy | birch, red, yellow, mint | corner
 - G0994-NeonGrocer: wall of neon vegetable signs | tubes flicker on in turn, buzz, reflections on wet street | brick wall | front | neon sign | hot pink, lime, orange, brick | center wall
 - G0995-CucumberSubmarine: cucumber submarine exploring kelp and lettuce reef | propeller spins, periscope turns, radish fish dart | underwater garden | side | low poly | sea teal, cucumber green, radish pink | top
-- G0996-StampSheetCrops: sheet of perforated blank farm stamps | stamps tear off one by one, flip and settle back | album page | top down | engraved philatelic | rust, bottle green, navy, cream | corner
+- G0996-VinylFurrows: record player where grooves are crop furrows and tonearm is a plough | disc spins, crops sprout behind the needle | turntable | 3/4 top | surreal render | soil black, leaf, walnut, orange | left
 - G0997-CornRocket: corn cob rocket launching from field | husk peels as flames, smoke rolls, stars | farm launchpad | low front | comic retro space | navy, corn, flame | left
 - G0998-VegPlanets: solar system of vegetables | planets orbit, onion rings as saturn, moons spin | space | tilted plane | orrery render | space black, vivid veg | corners
 - G0999-BroccoliWoods: broccoli and cauliflower woodland with mist | mist slides, tiny train passes between stems | plate landscape | low wide | miniature photo look | broccoli green, cream fog | top
