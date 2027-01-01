@@ -9,9 +9,9 @@ C0708-HammockPalms
 C0709-GardenPingPong
 C0710-SurfVan
 C0711-GardenChess
-C0712-WaterBalloons
+C0712-CornholeToss
 C0713-DuckWaterSlide
-C0714-TreehouseParty
+C0714-LakeGazebo
 C0715-SwanPedalBoats
 C0716-OutdoorCinema
 C0717-FestoonTram
@@ -30,7 +30,7 @@ C0729-CrabLimbo
 C0730-SquirrelTea
 C0731-SunflowerArch
 C0732-UmbrellaCanopy
-C0733-BouncyCastle
+C0733-ZorbRolling
 C0734-HayrideWagon
 C0735-TurtleBalloons
 C0736-MarqueeDrape
