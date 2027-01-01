@@ -11,7 +11,7 @@
 - X0509-LanternAlley: lorong lama bertanglung tiang dua sisi | kamera mara | lorong batu | satu titik | perspektif | merah biru | atas
 - X0510-CanalTown: pekan air dengan tanglung di tangga | sampan lalu, pantulan | terusan | isometrik | isometrik | putih hitam merah | atas
 - X0511-OilPaperUmbrella: payung kertas minyak disinari dari dalam | payung berputar | halaman hujan | dekat | cat air | merah kuning | kiri
-- X0512-GourdLamp: tanglung labu air berlubang halus | titik cahaya berputar di dinding | bilik gelap | dekat | makro | coklat emas | kanan
+- X0512-BambooTubes: ruas buluh berukir titik disusun tegak bercahaya | corak titik berkelip, nyala | taman batu | rendah | makro | hijau emas | kanan
 - X0513-PorcelainGlow: tanglung porselin biru putih berukir tembus | cahaya berdenyut, berputar | meja lacquer | mata | porselin | biru putih | kiri
 - X0514-IceLanternTower: menara ais bercahaya berwarna | warna bertukar naik | dataran salji | rendah | low-poly | cyan magenta | langit
 - X0515-LiuliGlass: tanglung kaca liuli berpetak | cahaya beralih | tingkap | depan | kaca warna | zamrud ambar | sisi
@@ -41,7 +41,7 @@
 - X0539-CatInLantern: bayang kucing dalam tanglung besar | kucing meregang, ekor | beranda | dekat | buku cerita | oren biru | kanan
 - X0540-GroveFireflies: tanglung terbaring melepaskan kelip-kelip | kelip-kelip berpusar keluar | hutan buluh | rendah | zarah canvas | hijau emas | atas
 - X0541-ViaductTrain: kereta api bergerabak tanglung atas jejambat | merentas | lembah malam | sisi | flat malam | biru merah | langit
-- X0542-BicycleBasket: basikal membawa tanglung bertimbun | roda berputar | jalan bandar lama | sisi | risograph | merah teal | atas
+- X0542-TrishawLamps: beca roda tiga membawa tanglung bertimbun | roda berputar | jalan bandar lama | sisi | risograph | merah teal | atas
 - X0543-JunkHarbor: kapal jong berlampu di pelabuhan | belayar terangguk | pelabuhan | sisi | engraving | sepia merah | kiri
 - X0544-SatinStitchLantern: tanglung sulaman satin | benang berkilau, jahitan mengisi | sutera | dekat | sulaman | merah biru | kanan
 - X0545-WireLantern: tanglung rangka digital bertitik | berputar, imbasan | grid | mata | wireframe | cyan merah | kiri

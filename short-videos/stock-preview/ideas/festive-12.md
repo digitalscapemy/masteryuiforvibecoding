@@ -39,9 +39,9 @@
 - X0587-CrackerPals: watak mercun comel menari | melompat bergilir | bilik | depan | kawaii | merah pastel | atas
 - X0588-PagodaFireworks: letusan bunga api atas pagoda tasik | letus bergilir, pantulan | tasik | luas | lukisan malam | nila emas | tengah
 - X0589-PeonyBurst: letusan membentuk kelopak peoni | kelopak cahaya berkembang | langit | depan | zarah canvas | merah jambu emas | sisi
-- X0590-GroundFountain: pancutan percik kon atas tanah | air pancut percik | halaman rumah | rendah | garis cahaya | emas biru | sisi
-- X0591-MoltenIron: besi cair dibaling pada tembok jadi hujan api | percikan lebur | tembok batu | sisi | garis cahaya | oren batu | kanan
-- X0592-CatherineWheel: roda api berputar atas menara buluh | roda berputar, percik | padang | depan | garis cahaya | hijau emas | kiri
+- X0590-FireworkBattery: kotak bateri bunga api bertiub dengan keratan | tiub melancar bergilir | tanah | isometrik | isometrik keratan | emas biru | sisi
+- X0591-BambooClappers: kepingan buluh kuaiban berumbai diketuk | buka dan mengetuk | latar sutera | dekat | vektor lembut | buluh merah | kanan
+- X0592-DragonKite: layang-layang naga bersegmen | beralun dalam angin | langit bukit | luas | poster perjalanan | biru merah | bawah
 - X0593-PaperFireworks: bunga api potongan kertas berlapis | lapisan mengembang | bukit kertas | depan | papercut | nila merah | bawah
 - X0594-InkBursts: letusan dakwat di kertas beras | dakwat merebak | kertas | depan | dakwat | hitam merah | tengah
 - X0595-DroneFan: formasi dron membentuk kipas dan ikan | titik bertukar bentuk | langit bandar | luas | titik cahaya | cyan merah | bawah

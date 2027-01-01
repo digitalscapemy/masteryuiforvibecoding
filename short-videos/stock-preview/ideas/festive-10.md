@@ -3,12 +3,12 @@
 - X0451-NordicKnit: rajutan Fair Isle berzigzag dan rusa abstrak | jahitan muncul baris demi baris | kain penuh | atas | rajutan canvas | merah putih | corak penuh
 - X0452-CrossStitchHolly: sulaman silang daun holly pada gelung | silang muncul berpusing | kain aida | atas | sulaman | hijau merah | kiri
 - X0453-TartanLoom: tenunan tartan pada benang loseng | benang lalu, corak bergerak | perkakas tenun | atas | tenunan | merah hijau | corak penuh
-- X0454-WrapRoll: gulungan kertas pembalut terbuka | gulungan bergolek | meja | serong | render 3D | merah emas | atas
+- X0454-EnamelPins: pin enamel bermotif musim sejuk pada papan gabus | kilau melintas, pin bergoyang | papan gabus | atas | enamel | pelbagai | kanan
 - X0455-SnowflakeScissor: kertas dilipat dibuka jadi emping salji | lipatan terbuka tutup | meja biru | atas | papercut | biru putih | kanan
 - X0456-PeppermintSpiral: pusaran jalur pudina | pusaran berputar | abstrak | depan | op art | merah putih | tengah
 - X0457-PixelHearth: pendiang api berbata | api pixel berkelip | ruang tamu | depan | pixel art | oren coklat | atas
 - X0458-PixelIconFlip: grid ikon musim sejuk kecil | petak terbalik bergelombang | grid | depan | pixel art | pudina merah | corak penuh
-- X0459-NeonPoinsettia: bunga poinsettia tiub neon | kelopak menyala bertingkat | dinding bata | depan | neon | merah hijau | kiri
+- X0459-NeonSkate: kasut luncur ais tiub neon | jalur menyala, bilah berkilat | dinding bata | depan | neon | biru merah jambu | kiri
 - X0460-NeonStarBorder: bingkai tiub berbintang penjuru | cahaya berlari keliling | dinding gelap | depan | neon | biru merah jambu | tengah
 - X0461-MarqueeStar: papan bintang bermentol teater | mentol berkejaran | pentas | depan | render 3D | emas merah | kiri
 - X0462-HollyCorner: sulur holly merambat di penjuru | sulur tumbuh, beri kembang | kertas krim | depan | botani vintaj | hijau krim | tengah
@@ -25,28 +25,28 @@
 - X0473-LaceRosette: renda bulat bermotif salji | berputar berlawanan | baldu merah | atas | renda | putih maroon | kiri
 - X0474-MistletoeLino: ranting mistletoe bercetak | ranting beralun, beri berkilau | kertas | depan | linocut | hijau krim | kanan
 - X0475-CandyCaneRiso: tongkat gula bertindih dua warna | bergeser dan bersilang | kertas | depan | risograph | pink hijau | corak penuh
-- X0476-HalftoneComet: komet daripada titik halftone | titik membesar bergerak | kertas | depan | halftone | biru merah | bawah
+- X0476-HalftoneBow: reben simpul besar daripada titik halftone | titik membesar bergelombang | kertas | depan | halftone | merah krim | bawah
 - X0477-MosaicCardinal: burung cardinal daripada tesera | tesera berkilau, kepala angkat | dinding | sisi | mozek | merah putih | kiri
-- X0478-GlassRosette: roset kaca berwarna beri dan daun | cahaya berputar belakang kaca | dinding batu | depan | kaca warna | merah hijau | sisi
+- X0478-BerryWindow: tingkap bulat kaca warna bermotif beri dan daun | cahaya berputar belakang kaca | dinding batu | depan | kaca warna | merah hijau | sisi
 - X0479-BoxWave: medan kotak hadiah naik turun | gelombang ketinggian | grid | isometrik | isometrik | merah putih hijau | atas
 - X0480-ContourDrift: garis kontur timbunan salji | kontur mengalir | peta | atas | garis topografi | biru putih | kanan
-- X0481-WaxSealPress: lilin meterai merah dicap emping | cap turun naik, lilin merebak | sampul | makro | makro | merah krim | kiri
+- X0481-PenFlourish: mata pen celup melukis lingkaran hiasan | garis dakwat mengalir | kertas | makro | makro | hijau krim | kiri
 - X0482-WashiStrips: jalur pita washi disusun tirus | pita terbentang | buku skrap | atas | kolaj | pelbagai | kanan
 - X0483-ChalkWreathSketch: lakaran kapur reben dan lonceng | garis dilukis dan dipadam | papan hitam | depan | kapur | hitam putih | tengah
-- X0484-OrigamiStar: bintang kertas lipat lapan bucu | lipatan membuka menutup | meja | atas | origami | emas merah | kiri
+- X0484-OrigamiSquirrel: tupai kertas lipat memegang buah oak | ekor berlipat terbuka | meja | sisi | origami | jingga krim | kiri
 - X0485-QuilledScrolls: gulungan quilling membentuk ranting | gegelung membuka | kertas | atas | quilling | hijau merah | kanan
 - X0486-KaleidoBerries: kaleidoskop beri dan jarum pain | cermin berputar | abstrak | depan | kaleidoskop | hijau merah | corak penuh
-- X0487-HarmonographStar: lengkung harmonograf berbentuk emping | garis bertukar fasa | gelap | depan | garis matematik | cyan putih | sisi
+- X0487-StringArtFlake: benang direntang pada paku membentuk kristal | benang disambung satu demi satu | papan kayu | depan | string art | putih nila | sisi
 - X0488-FrostFern: pakis fros tumbuh pada kaca | hablur bercabang membesar cair | tingkap | dekat | fraktal | biru | tengah
 - X0489-FuseBeads: manik lebur pada papan pin | manik mengisi warna | papan pin | atas | manik | pelangi merah | corak penuh
 - X0490-SequinWave: kain sequin dua warna | sequin terbalik berombak | kain | dekat | sequin | merah emas | corak penuh
 - X0491-TinselMacro: helaian tinsel logam | kilau menjalar | gelap | makro | makro | perak hijau | kanan
 - X0492-JigsawWinter: puzzle pemandangan musim sejuk | keping masuk dan keluar | meja | atas | puzzle | biru merah | kiri
-- X0493-StampSheet: helaian setem bergerigi berikon | satu setem terangkat bergilir | album | atas | vintaj cetak | krim merah hijau | corak penuh
+- X0493-MatchboxDrawers: kotak mancis vintaj bergambar musim sejuk | laci menggelongsor | rak | atas | vintaj cetak | krim merah hijau | corak penuh
 - X0494-MarquetryTiles: jubin kayu marquetry bintang | jubin berputar | panel kayu | atas | marquetry | coklat madu | corak penuh
 - X0495-BlueprintFlake: pelan teknikal emping salji enam lengan | garis pembinaan dilukis | kertas pelan | depan | blueprint | biru putih | kanan
 - X0496-MarbledInk: dakwat marmar ebru merah hijau emas | pusaran cecair | dulang | atas | marbling | merah hijau | corak penuh
 - X0497-VoxelHolly: holly daripada kubus voxel | dibina kubus demi kubus, berputar | ruang kosong | isometrik | voxel | hijau merah | kiri
 - X0498-StarTunnel: terowong bingkai bintang | bergerak ke dalam | abstrak | depan | terowong | merah emas | tengah
 - X0499-PompomField: barisan pompom berbulu | melantun bergelombang | permukaan | serong | render 3D | merah putih pudina | atas
-- X0500-AdventDoors: kabinet berlaci kecil dengan pintu kertas | pintu buka bergilir | rak | depan | mainan kertas | hijau merah | corak penuh
+- X0500-HedgeMaze: labirin pagar hijau bersalji dengan laluan bercahaya | cahaya menjelajah laluan | taman | top-down | permainan papan | hijau putih | corak penuh

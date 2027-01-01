@@ -14,14 +14,14 @@
 - X0412-PlanetBaubles: sistem suria daripada bebola kaca | planet mengorbit | angkasa | serong | render 3D canvas | emas biru | sudut
 - X0413-RocketFir: roket berbentuk pokok cemara | melonjak, api berkibar | angkasa | depan | poster retro 60an | teal merah | kiri
 - X0414-LunarRover: kenderaan bulan membawa hadiah | roda berputar merentas kawah | bulan | isometrik | isometrik | kelabu merah | atas
-- X0415-MarsDome: kubah rumah hijau Marikh dengan satu cemara | lampu hidup, debu lalu | Marikh | luas | low-poly | karat hijau | langit
+- X0415-AlienAntenna: makhluk asing bermata tiga menghias antena melengkung | antena berdenyut, mata | planet ungu | depan | low-poly | ungu limau | langit
 - X0416-SaturnPenguin: penguin meluncur atas gelang Zuhal | meluncur bulatan | angkasa | serong | krayon buku cerita | ungu kuning | kiri
 - X0417-UfoBeam: piring terbang menyedut pokok cemara | pokok naik turun berputar dalam pancaran | ladang malam | depan | pixel art | hijau ungu | sisi
 - X0418-NebulaWreath: nebula berbentuk kalungan | zarah berpusar | angkasa dalam | depan | zarah canvas | hijau merah | tengah
 - X0419-CoralFir: terumbu karang membentuk kon bertingkat dengan ikan | ikan berpusing keliling | dasar laut | depan | gouache | turquoise karang | kiri
-- X0420-OctopusBaubles: sotong kurita memegang bebola di setiap tentakel | tentakel bergelombang | bawah laut | depan | flat tegas | magenta navy | atas
+- X0420-NarwhalRings: narwhal menangkap gelung daun dengan tanduk | gelung berputar di tanduk | laut Artik | sisi | flat tegas | magenta navy | atas
 - X0421-SeahorseCandy: sepasang kuda laut melingkar pada tongkat gula | terapung, sirip bergetar | laut cetek | dekat | cat air | pic aqua | kiri
-- X0422-SubmarineGarland: kapal selam merah dihias lampu | menyelam, buih, kipas | hutan kelpa | sisi | kolaj potongan | merah teal | atas
+- X0422-DiverHelmet: topi selam tembaga lama didiami ikan dan lampu bintang | ikan keluar masuk, buih | dasar laut | dekat | kolaj potongan | tembaga teal | atas
 - X0423-JellyfishBells: ubur-ubur berbentuk loceng bercahaya | mengembang kuncup naik | laut gelap | bawah | bioluminesen canvas | biru emas | kanan
 - X0424-PufferOrnament: ikan buntal mengembang seperti bebola berjalur | kembang kempis | akuarium | dekat | claymation | kuning merah | kiri
 - X0425-AnglerStar: ikan angler berumpan bintang | rahang membuka, umpan berayun | laut dalam | sisi | engraving | hitam krim | kanan
@@ -35,7 +35,7 @@
 - X0433-CloudCastle: istana di atas awan berbendera kosong | awan hanyut, tingkap menyala | langit pastel | luas | pastel fantasi | merah jambu lavender | kiri
 - X0434-MushroomHomes: rumah cendawan dengan bilik bawah tanah | lampu bilik, salji, asap | hutan pari-pari | keratan rentas | keratan rentas | merah coklat | langit
 - X0435-CrystalGrove: kelompok kristal tirus seperti cemara | cahaya membias bergerak | lembah ais | rendah | facet kaca | cyan violet | atas
-- X0436-SkyWhale: paus terbang menarik kereta salji awan | ekor mengayuh, awan lalu | langit malam | sisi | papercut berlapis | nila krim | atas
+- X0436-MantaNight: pari manta berenang antara bintang menarik lampu | sirip mengepak, awan lalu | langit malam | sisi | papercut berlapis | nila krim | atas
 - X0437-SpiralWorldTree: pokok dunia gergasi dengan tangga pilin dan pintu | tanglung naik tangga | hutan mistik | depan | line art emas | hijau tua emas | sisi
 - X0438-Firebird: burung api berekor berhias permata | ekor melambai, percik | hutan birch | sisi | seni rakyat lacquer | hitam merah emas | kiri
 - X0439-YetiKnitter: yeti mengait selendang panjang | jarum bergerak, selendang mengalir | gua salji | depan | felt | biru merah | kanan
