@@ -8,3 +8,13 @@ U0007-SubmitMorph
 U0008-HeartPopArt
 U0009-PondPushButton
 U0010-RadioPlanets
+U0011-SproutCheckbox
+U0012-DotKeypad
+U0013-ClaySearchBar
+U0014-RangeHistogram
+U0015-StepperCubes
+U0016-AccordionDropdown
+U0017-FaderConsole
+U0018-TrainToggle
+U0019-BrickDoorbell
+U0020-KeycapExplode
