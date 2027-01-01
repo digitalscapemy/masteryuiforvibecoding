@@ -38,3 +38,13 @@ U0337-LinocutControls
 U0338-CloisonneUI
 U0339-MacaronControls
 U0340-LeafShadowUI
+U0341-EdgeLitAcrylic
+U0342-QuilledInterface
+U0343-ChalkWireframe
+U0344-WashPaintedUI
+U0345-AxonometricSpec
+U0346-ObsidianGoldUI
+U0347-MoireInterface
+U0348-GemFacetUI
+U0349-BlindEmbossUI
+U0350-CelestialCardUI
