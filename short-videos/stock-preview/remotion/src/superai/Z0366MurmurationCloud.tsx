@@ -1,0 +1,17 @@
+// @ts-nocheck
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+const Cv = ({draw, k = 2}) => { const r = useRef(null), t = useT(); useLayoutEffect(() => { const g = r.current.getContext('2d', {willReadFrequently: true}); g.setTransform(k, 0, 0, k, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; draw(g, t); }); return <canvas ref={r} width={W * k} height={H * k} style={{position: 'absolute', width: W, height: H}} />; };
+const r = mulberry32(366), BD = Array.from({length: 2600}, () => { const a = r() * TAU, c = r() * 2 - 1, q = Math.cbrt(r()); return [a, c, q, r(), r()]; });
+const draw = (g, t) => {
+  let b = g.createLinearGradient(0, 0, 0, H); b.addColorStop(0, '#5a5f78'); b.addColorStop(0.45, '#c98a78'); b.addColorStop(0.72, '#f5a65a'); b.addColorStop(1, '#ffd48a'); g.fillStyle = b; g.fillRect(0, 0, W, H); b = g.createRadialGradient(1380, 800, 20, 1380, 800, 620); b.addColorStop(0, 'rgba(255,246,210,.95)'); b.addColorStop(0.12, 'rgba(255,226,150,.6)'); b.addColorStop(1, 'rgba(255,190,110,0)'); g.fillStyle = b; g.fillRect(0, 0, W, H); for (let i = 0; i < 9; i++) { const y = 420 + i * 46, x = (i * 517) % 1700 + 60 * Math.sin(TAU * (t + i * 0.2)); g.fillStyle = `rgba(255,214,170,${0.16 + (i % 3) * 0.07})`; g.beginPath(); g.ellipse(x, y, 340 + (i % 4) * 90, 9 + (i % 3) * 5, 0, 0, TAU); g.fill(); }
+  const A = TAU * t, cx = 900 + 130 * Math.sin(A), cy = 400 + 46 * Math.sin(A * 2), S = (a, c, q) => { const k = Math.sqrt(1 - c * c); let x = Math.cos(a) * k * q, y = c * q, z = Math.sin(a) * k * q; x *= 520 + 130 * Math.sin(A + 1); y *= 190 + 50 * Math.cos(A); z *= 260; y += 95 * Math.sin(x / 210 - A * 2) + 46 * Math.sin(x / 120 + A * 3 + z / 200); x += 70 * Math.sin(y / 110 + A * 2); const pin = Math.exp(-(((x - 210 * Math.sin(A * 1)) / 130) ** 2)); y *= 1 - 0.62 * pin; const w = 0.35 * Math.sin(A); return [cx + x * Math.cos(w) - y * Math.sin(w), cy + x * Math.sin(w) * 0.6 + y, z]; };
+  g.lineCap = 'round'; for (const [a, c, q, p, k] of BD) { const a2 = a + A * (p > 0.5 ? 1 : 1), o = S(a2, c, q), n = S(a2 + 0.02, c, q), dx = n[0] - o[0], dy = n[1] - o[1], l = Math.hypot(dx, dy) || 1, s = (3.6 + 3.4 * k) * (1 - o[2] / 900), fl = Math.sin(TAU * (t * 20 + p * 7)), ux = dx / l, uy = dy / l; g.strokeStyle = `rgba(44,38,56,${0.62 + 0.35 * k})`; g.lineWidth = 2.1 + k; const wx = -uy * s * 1.5, wy = ux * s * 1.5; g.beginPath(); g.moveTo(o[0] + wx - ux * s * 0.7, o[1] + wy - Math.abs(fl) * s * 1.1); g.lineTo(o[0], o[1]); g.lineTo(o[0] - wx - ux * s * 0.7, o[1] - wy - Math.abs(fl) * s * 1.1); g.stroke(); }
+  const hl = (y, am, c, s) => { g.fillStyle = c; g.beginPath(); g.moveTo(0, H); for (let x = 0; x <= W; x += 20) g.lineTo(x, y + am * Math.sin(x / 260 + s) + am * 0.4 * Math.sin(x / 97 + s * 2)); g.lineTo(W, H); g.fill(); }; hl(900, 26, '#a8665a', 1); hl(960, 20, '#6b4450', 3); hl(1020, 14, '#33273a', 5); g.strokeStyle = '#33273a'; for (let i = 0; i < 90; i++) { const x = i * 22, h = 22 + ((i * 37) % 30); g.lineWidth = 3; g.beginPath(); g.moveTo(x, 1030); g.quadraticCurveTo(x + 2, 1020 - h * 0.6, x + 8 * Math.sin(TAU * (t * 2 + i * 0.07)), 1016 - h); g.stroke(); }
+};
+/** Kawanan burung membentuk bentuk berfikir di langit senja, zarah 3D. */
+export const Z0366MurmurationCloud: React.FC = () => {
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};

@@ -1,0 +1,20 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+
+
+
+/** Lagu paus menjadi kontur laut; kontur merebak dari paus yang berenang, pandangan atas. */
+export const Z0367WhaleSongContours: React.FC = () => {
+  const t = useT();
+  const P0 = [700, 560], ct = Array.from({length: 24}, (_, k) => { const u = (k + t * 4 % 1 + Math.floor(0)) , q = 70 + (k + (t * 4) % 1) * 54; return [q, k]; }), cd = (q) => 'M' + Array.from({length: 121}, (_, i) => { const a = (i / 120) * TAU, R = q * (1.25 + 0.16 * Math.sin(a * 2 + 0.7) + 0.09 * Math.sin(a * 3 - 1 + q * 0.0016) + 0.035 * Math.sin(a * 7 + q * 0.004)) ; return `${(P0[0] + Math.cos(a) * R * 1.1).toFixed(1)} ${(P0[1] + Math.sin(a) * R * 0.82).toFixed(1)}`; }).join('L') + 'Z', tl = 1 + 0.22 * wave(t, 2), fn = 9 * wave(t, 2, 0.2), bx = 12 * wave(t, 1), by = 8 * wave(t, 2, 0.1);
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+<defs><radialGradient id="bg" gradientUnits="userSpaceOnUse" cx={700} cy={560} r={1300}><stop offset="0" stopColor="#bfe4f2" /><stop offset="0.35" stopColor="#6ab4d8" /><stop offset="0.7" stopColor="#2f78ae" /><stop offset="1" stopColor="#174a80" /></radialGradient></defs><rect width={W} height={H} fill="url(#bg)" /><g fill="none" strokeLinejoin="round">{ct.map(([q, k]) => { const o = Math.min(1, (q - 70) / 60) * Math.max(0, Math.min(1, (1370 - q) / 200)), id = ((k - Math.floor(t * 4)) % 4 + 4) % 4; return <g key={k}><path d={cd(q)} stroke="#fff" strokeWidth={id === 0 ? 7 : 3} opacity={o * (id === 0 ? 0.9 : 0.55)} />{id === 2 && <path d={cd(q + 20)} stroke="#fff" strokeWidth={6} strokeDasharray="2 20" strokeLinecap="round" opacity={o * 0.5} />}</g>; })}</g>
+{Array.from({length: 44}, (_, i) => { const a = i * 2.39996, q = 330 + ((i * 89) % 900), x = P0[0] + Math.cos(a) * q * 1.3, y = P0[1] + Math.sin(a) * q * 0.85; return <g key={i} transform={`translate(${x} ${y})`} stroke="#fff" strokeWidth={3} opacity={0.35 + 0.3 * wave(t, 2, i * 0.17)}><path d="M-9 0H9M0 -9V9" /></g>; })}
+<g transform={`translate(${P0[0] + bx} ${P0[1] + by}) rotate(${-24 + 3 * wave(t, 1, 0.25)}) scale(1.12)`}><g transform="translate(22 34)" opacity={0.22} fill="#0a2a4a"><path d="M258 0C240 -64 130 -84 20 -72C-90 -58 -190 -26 -262 -7V7C-190 26 -90 58 20 72C130 84 240 64 258 0Z" /></g>{[-1, 1].map((s) => <path key={s} d={`M84 ${s * 56}C60 ${s * 120} 4 ${s * (178 + fn)} -66 ${s * (196 + fn)}C-50 ${s * 150} -20 ${s * 96} 14 ${s * 60}Z`} fill="#153a5e" stroke="#e8f6fc" strokeWidth={4} strokeLinejoin="round" />)}<g transform={`translate(-256 0) scale(${tl} 1)`}><path d="M6 0C-20 -16 -40 -70 -92 -96C-80 -50 -74 -24 -58 0C-74 24 -80 50 -92 96C-40 70 -20 16 6 0Z" fill="#153a5e" stroke="#e8f6fc" strokeWidth={4} strokeLinejoin="round" /></g><path d="M258 0C240 -64 130 -84 20 -72C-90 -58 -190 -26 -262 -7V7C-190 26 -90 58 20 72C130 84 240 64 258 0Z" fill="#1d4e7c" stroke="#e8f6fc" strokeWidth={4} /><path d="M240 0C150 -12 40 -8 -60 0C40 8 150 12 240 0Z" fill="#3f7cae" /><g fill="none" stroke="#3f7cae" strokeWidth={5} strokeLinecap="round">{[-44, -28, 28, 44].map((y) => <path key={y} d={`M228 ${y * 0.5}Q150 ${y * 1.15} 50 ${y}`} />)}</g><path d="M146 -9Q154 0 146 9M134 -9Q142 0 134 9" stroke="#0e2c4a" strokeWidth={6} fill="none" strokeLinecap="round" /><circle cx={182} cy={-50} r={5} fill="#0e2c4a" /><circle cx={182} cy={50} r={5} fill="#0e2c4a" />{Array.from({length: 18}, (_, i) => <circle key={i} cx={-160 + ((i * 67) % 330)} cy={((i * 31) % 80) - 40} r={3 + (i % 3) * 1.5} fill="#8fc4e4" opacity={0.7} />)}</g>
+<g transform="translate(700 560)">{[0, 1, 2].map((i) => { const u = (t * 4 + i / 3) % 1, a = -24 * Math.PI / 180; return <path key={i} d="M0 -50Q44 0 0 50" transform={`translate(${Math.cos(a) * (310 + u * 130)} ${Math.sin(a) * (310 + u * 130)}) rotate(-24) scale(${0.5 + u})`} stroke="#fff6c8" strokeWidth={9} fill="none" strokeLinecap="round" opacity={Math.sin(Math.PI * u)} />; })}</g>
+    </svg></AbsoluteFill>
+  );
+};
