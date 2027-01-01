@@ -38,3 +38,13 @@ C0787-BabyQuilt
 C0788-ButtonBear
 C0789-FawnClearing
 C0790-ToyParade
+C0791-SillPlants
+C0792-HearthGlow
+C0793-DollhouseLights
+C0794-PictureWall
+C0795-NewNeighbor
+C0796-TeapotSteamHeart
+C0797-StarProjector
+C0798-DreamcatcherNursery
+C0799-KoalaHug
+C0800-MacrameRainbow
