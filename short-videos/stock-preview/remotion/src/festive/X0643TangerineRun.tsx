@@ -1,0 +1,26 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {TAU, wave} from '../lib';
+import {ball, circ, GL, Item, lin, M, merge, mix, rbox, RX, RY, RZ, S, slab, sub, surf, T, torus, tube, V} from './k13gl';
+import {fr, Grain, ring, Vig} from './k13';
+const R = 0.3, H0 = -1.9, H1 = 2.5, LX = -3.3;
+/** lintasan: lingkaran menurun + kembali ke lif */
+const track = (s: number): V => { if (s < 0.1) { const k = s / 0.1; return [mix(LX + 0.5, 1.9, k), mix(H1, H1 - 0.35, k), 1.35]; } if (s < 0.86) { const k = (s - 0.1) / 0.76, a = Math.PI / 2 - k * TAU * 3; return [1.9 + Math.cos(a) * 1.35, mix(H1 - 0.35, H0 + 0.35, k), Math.sin(a) * 1.35]; } const k = (s - 0.86) / 0.14; return [mix(1.9, LX + 0.5, k), mix(H0 + 0.35, H0, k), 1.35]; };
+const N = 400, LEN = (() => { let l = 0; const o = [0]; for (let i = 1; i <= N; i++) { l += Math.hypot(...sub(track(i / N), track((i - 1) / N))); o.push(l); } return o; })(), TL = LEN[N];
+const at = (d: number): V => { let i = 1; while (i < N && LEN[i] < d) i++; return track((i - 1 + (d - LEN[i - 1]) / (LEN[i] - LEN[i - 1] || 1)) / N); };
+const LIFT = H1 - H0, TOT = TL + LIFT + 0.9, NB = 18, gap = TOT / NB;
+const pos = (d: number): V => { if (d < TL) return at(d); d -= TL; if (d < 0.45) return [LX + 0.5 - d * 1.11, H0, 1.35]; d -= 0.45; if (d < LIFT) return [LX, H0 + d, 1.35]; d -= LIFT; return [LX + d * 1.11, H1, 1.35]; };
+const rail = (o: number, dy: number) => tube((s) => { const p = track(s), q = track(Math.min(1, s + 0.004)), p0 = track(Math.max(0, s - 0.004)), d = sub(q, p0), l = Math.hypot(d[0], d[2]) || 1; return [p[0] - d[2] / l * o, p[1] + dy, p[2] + d[0] / l * o]; }, () => 0.045, 220, 6);
+const RAIL = merge([[rail(0.2, -0.27), S(1)], [rail(-0.2, -0.27), S(1)]] as never), TIES = merge(ring(46).map((i) => { const p = track((i + 0.5) / 46), q = track((i + 0.6) / 46); return [rbox(0.05, 0.025, 0.27, 0.02, 2), M(T(p[0], p[1] - 0.33, p[2]), RY(-Math.atan2(q[2] - p[2], q[0] - p[0])))] as never; }));
+const POLE = merge([[tube((s) => [1.9, H0 - 0.5 + s * 5, 0], () => 0.1, 2, 14), S(1)], ...ring(10).map((i) => { const k = (i + 0.5) / 10, p = track(0.1 + 0.76 * k); return [tube((s) => [mix(1.9, p[0], s), p[1] - 0.36, mix(0, p[2], s)], () => 0.035, 2, 6), S(1)]; }), ...[[LX + 1.2, H1 - 0.55], [0.4, H1 - 0.7]].map(([x, y]) => [tube((s) => [x, mix(H0 - 0.5, y, s), 1.35], () => 0.06, 2, 8), S(1)])] as never);
+const TOWER = merge([[rbox(0.09, 2.75, 0.5, 0.04, 2), T(LX - 0.5, 0.25, 1.35)], [rbox(0.09, 2.75, 0.5, 0.04, 2), T(LX + 0.44, 0.1, 0.85), [0.9, 0.9, 0.9]], [rbox(0.62, 0.12, 0.62, 0.05, 2), T(LX, 3.1, 1.35)]] as never), BASE = rbox(5.6, 0.2, 2.4, 0.12);
+const gear = slab(circ(96).map(([x, y], i) => { const k = (i % 8) < 4 ? 1 : 0.84; return [x * k, y * k]; }), 0.16, 0.02, circ(96, 0.2)), or = ball(20, 14), leaf = surf(4, 6, (u, v) => { const a = u * 2 - 1; return [a * Math.sin(v * 3.14) * 0.14, Math.abs(a) * 0.05 + 0.08 * v, v * 0.5]; }, () => lin('#3f8f38')), cup = rbox(0.36, 0.04, 0.34, 0.03, 2), ORG = merge([[or, S(R, R * 0.9, R), lin('#ff7d12')], [leaf, M(T(0, R * 0.86, 0), S(0.5))], [leaf, M(T(0, R * 0.86, 0), RY(2.4), S(0.42))], [or, M(T(0, R * 0.88, 0), S(0.035)), lin('#3c5a20')]] as never), CHAIN = torus(1, 0.04, 40, 6);
+const draw = (t: number) => { const it: Item[] = [{m: BASE, x: T(-0.5, H0 - 0.72, 0), c: '#b3242a', rough: 0.35, coat: 0.5}, {m: RAIL, c: '#e6b45a', metal: 1, rough: 0.25}, {m: TIES, c: '#c98a52', rough: 0.6}, {m: POLE, c: '#c98a52', rough: 0.55, tex: 2}, {m: TOWER, c: '#d9a062', rough: 0.55, tex: 2}];
+  for (let i = 0; i < NB; i++) { const d = (i + fr(t * 4)) * gap, p = pos(d), q = pos(Math.min(TOT - 0.01, d + 0.02)), lift = d > TL + 0.45 && d < TL + 0.45 + LIFT, h = Math.atan2(q[2] - p[2], q[0] - p[0]); it.push({m: ORG, x: lift ? T(p[0], p[1], p[2]) : M(T(...p), RY(-h), RZ(-d / R)), rough: 0.42, coat: 0.25, sss: 0.2, tex: 1}); }
+  for (let i = 0; i < 8; i++) { const y = H0 - 0.4 + fr(i / 8 + t * 4 * gap / (LIFT + 0.6) * 1) * (LIFT + 0.6); void y; } const nc = 4; for (let i = -1; i <= Math.ceil(LIFT / gap) + 1; i++) { const y = H0 + ((i + fr(t * nc + fr(-(TL + 0.45) / gap))) * gap) - R - 0.05; if (y > H0 - R - 0.3 && y < H1 - R + 0.25) it.push({m: cup, x: T(LX, y, 1.35), c: '#b3242a', rough: 0.35, coat: 0.4}); }
+  const ga = t * TAU * 2; it.push({m: gear, x: M(T(LX + 0.05, H1 + 0.15, 2.0), RZ(-ga), S(0.5, 0.5, 1)), c: '#e6b45a', metal: 1, rough: 0.3}, {m: gear, x: M(T(LX + 0.05, H0 - 0.1, 2.0), RZ(-ga), S(0.5, 0.5, 1)), c: '#e6b45a', metal: 1, rough: 0.3}, {m: gear, x: M(T(LX + 0.9, H0 - 0.02, 2.02), RZ(ga + 0.13), S(0.42, 0.42, 1)), c: '#b3242a', rough: 0.4, coat: 0.4}); void CHAIN;
+  return {eye: [-1.5, 2.6, 15] as V, at: [0.75, 0.2, 0] as V, fov: 26, light: [-0.5, 1, 0.75] as V, li: 1.55, sky: '#fff3df', gnd: '#7a8a8a', amb: 0.62, floor: H0 - 0.92, fs: 0.4, sr: 6.5, ao: [[-3, 0, 2.6, 0.4], [0, 0, 2.8, 0.4], [3, 0, 2.6, 0.4]] as never, items: it}; };
+void RX; void wave;
+export const X0643TangerineRun: React.FC = () => (
+  <AbsoluteFill style={{background: 'linear-gradient(180deg,#8fc7c0 0%,#b9ddd2 62%,#9ecbc2 68%,#c6e4d8 100%)'}}><GL draw={draw} tex="if(id==1&&c.r>c.g*1.6){float k=ns(p*70.);n=normalize(n+.16*(vec3(k,ns(p*70.+5.),ns(p*70.+9.))-.5));}if(id==2)c*=.78+.42*ns(vec3(p.x*9.,p.y*1.2,p.z*9.));" /><Grain o={0.04} /><Vig o={0.2} c="20,60,60" /></AbsoluteFill>
+);
