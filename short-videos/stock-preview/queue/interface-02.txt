@@ -38,3 +38,13 @@ U0087-HexCardComb
 U0088-PrototypeNoodles
 U0089-TerrazzoLaying
 U0090-PixelBuilderBot
+U0091-FilmstripFrames
+U0092-SteelBallGrid
+U0093-HoloPageFrame
+U0094-OverprintCards
+U0095-DraftingTable
+U0096-ZipPanelLayout
+U0097-NestedBoxes
+U0098-DiagonalGridPoster
+U0099-LightTableSlides
+U0100-ConcreteRelief
