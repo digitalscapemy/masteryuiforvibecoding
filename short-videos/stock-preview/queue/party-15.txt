@@ -18,3 +18,13 @@ C0717-FestoonTram
 C0718-CroquetHoops
 C0719-IceTub
 C0720-SandcastleCandles
+C0721-RooftopSkyline
+C0722-VineyardTable
+C0723-ForestRave
+C0724-YachtBunting
+C0725-DockLanterns
+C0726-CoconutBowling
+C0727-MazeLights
+C0728-TikiTorches
+C0729-CrabLimbo
+C0730-SquirrelTea
