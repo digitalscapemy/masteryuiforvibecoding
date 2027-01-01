@@ -18,3 +18,13 @@ Z0917-OscilloscopeTrace
 Z0918-RadialEqualizer
 Z0919-LightWaterfall
 Z0920-BuoyArray
+Z0921-WaveFlume
+Z0922-HologramTurbine
+Z0923-PlantSensorTags
+Z0924-BitConveyor
+Z0925-SpectrogramScroll
+Z0926-DataTransitMap
+Z0927-SonarSeabed
+Z0928-TorsionWaveMachine
+Z0929-StandingStrings
+Z0930-OrbSchematic
