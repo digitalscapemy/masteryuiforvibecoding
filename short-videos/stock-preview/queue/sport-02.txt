@@ -28,3 +28,13 @@ P0077-MeteorBall
 P0078-BounceShower
 P0079-MarbleBurrow
 P0080-CascadeChip
+P0081-GravityFunnel
+P0082-ShadowLanding
+P0083-DecayBounce
+P0084-LaunchMonitor
+P0085-WindDrift
+P0086-PegboardDrop
+P0087-GrassLevelRoll
+P0088-TumblingIron
+P0089-GiantScreenReplay
+P0090-PuttCollision
