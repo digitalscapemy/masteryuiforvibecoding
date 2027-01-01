@@ -18,8 +18,8 @@ export const N0439RunwayThreshold: React.FC = () => {
       {[1480, 1700].map((a) => <rect key={a} x={a} y={532} width={150} height={16} fill="#f2f2ea" />)}{[1420, 1560, 1700].map((a) => [T + 64, B - 92].map((b) => <rect key={`${a}${b}`} x={a} y={b} width={90} height={26} fill="#f2f2ea" opacity={0.9} />))}
       {Array.from({length: 17}, (_, i) => [T - 12, B + 12].map((y) => { const p = Math.max(0, 1 - Math.abs(fr(t * 6 - i / 17) - 0.5) * 7); return <g key={`${i}${y}`}><circle cx={30 + i * 116} cy={y} r={16 + 30 * p} fill="url(#lp)" opacity={0.5 + 0.5 * p} /><circle cx={30 + i * 116} cy={y} r={5} fill="#fffbe6" /></g>; }))}{Array.from({length: 9}, (_, i) => <circle key={i} cx={28} cy={T + 30 + i * 52} r={24} fill="url(#lb)" opacity={0.7 + 0.3 * wave(t, 4, i * 0.1)} />)}
       {u > 0 && u < 1 && <><g transform={`translate(${x - sh * 0.5} ${540 + sh}) scale(${1 + 0.05 * up})`}>{plane(() => '#141a22', 0.42 - 0.2 * up)}</g><g transform={`translate(${x} ${540 - up * 70}) scale(${1 + 0.55 * up})`}>{plane((c) => c, 1)}<circle cx={-100} cy={-262} r={9 + 6 * Math.max(0, wave(t, 20))} fill="#ff4a3a" /><circle cx={-100} cy={262} r={9 + 6 * Math.max(0, wave(t, 20))} fill="#4affa0" /></g></>}
-      {[0, 1].map((i) => { const v = fr(t + i * 0.5); return <g key={i} transform={`translate(${lerp(-500, 2300, v)} ${160 + i * 720}) scale(1.3)`} fill="#fff" opacity={0.42 * Math.sin(Math.PI * v)}><ellipse rx={260} ry={60} /><ellipse cx={-90} cy={-40} rx={130} ry={60} /><ellipse cx={100} cy={34} rx={150} ry={56} /></g>; })}
       <rect width={1920} height={1080} fill="url(#dw)" />{0 * TAU}
+      {[0, 1].map((i) => { const v = fr(t + i * 0.5); return <g key={i} transform={`translate(${lerp(-500, 2300, v)} ${160 + i * 720}) scale(1.3)`} fill="#fff" opacity={0.7 * Math.sin(Math.PI * v)}><ellipse rx={260} ry={60} /><ellipse cx={-90} cy={-40} rx={130} ry={60} /><ellipse cx={100} cy={34} rx={150} ry={56} /></g>; })}
     </Svg>
   );
 };
