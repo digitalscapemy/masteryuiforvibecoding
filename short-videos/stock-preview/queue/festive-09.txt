@@ -23,3 +23,8 @@ X0422-DiverHelmet
 X0423-JellyfishBells
 X0424-PufferOrnament
 X0425-AnglerStar
+X0426-MammothHut
+X0427-RobotWrappers
+X0428-RobotStar
+X0429-RobotHound
+X0430-TinCarolers
