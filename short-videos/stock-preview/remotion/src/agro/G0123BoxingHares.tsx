@@ -23,7 +23,7 @@ export const G0123BoxingHares: React.FC = () => {
       <path d="M0 860C300 830 700 880 960 856S1620 830 1920 860V1080H0Z" fill={SG} stroke={CR} strokeWidth={8} />{Array.from({length: 3}, (_, j) => <path key={j} d={Array.from({length: 27}, (_, i) => `M${i * 76 - 20 + (j % 2) * 38} ${920 + j * 50}a30 30 0 0 1 60 0`).join('')} stroke={CR} strokeWidth={5} fill="none" opacity={0.85} />)}
       {[520, 700, 1230, 1420].map((x, i) => <g key={x} transform={`translate(${x} 866) rotate(${wave(t, 2, i * 0.2) * 5})`}>{[-36, -12, 14, 38].map((a) => <path key={a} transform={`rotate(${a})`} d="M-9 0Q-12 -70 0 -120Q12 -70 9 0Z" fill={a % 14 ? '#3f6f8f' : LB} stroke={CR} strokeWidth={4} />)}</g>)}
       {hare(1, 0, '#8a4a1c', '#c9833a')}{hare(-1, 0.5, '#2f5f96', '#7fa5cf')}
-      {[0, 1].map((i) => { const u = (t * k * 2 + i * 0.5) % 1; return <g key={i} transform="translate(960 480)" opacity={1 - u}>{Array.from({length: 8}, (_, j) => <path key={j} transform={`rotate(${j * 45 + i * 22})`} d={`M0 ${-40 - u * 60}v-26`} stroke={CR} strokeWidth={10 * (1 - u)} strokeLinecap="round" />)}</g>; })}
+      {[0, 1].map((i) => { const u = (t * k * 2 + i * 0.5) % 1; return <g key={i} transform="translate(960 480)" opacity={Math.min(1, u * 9) * (1 - u)}>{Array.from({length: 8}, (_, j) => <path key={j} transform={`rotate(${j * 45 + i * 22})`} d={`M0 ${-40 - u * 60}v-26`} stroke={CR} strokeWidth={10 * (1 - u)} strokeLinecap="round" />)}</g>; })}
       <path d={CK.join('')} stroke={LB} strokeWidth={2.6} opacity={0.4} fill="none" />
     </Svg></AbsoluteFill>
   );
