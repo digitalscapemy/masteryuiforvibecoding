@@ -1,0 +1,33 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const N = (n: number) => Array.from({length: n}, (_, i) => i);
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const lp = (a: number, b: number, k: number) => a + (b - a) * k;
+/** Senarai n nombor rawak tetap, k lajur. */
+const rnd = (s: number, n: number, k = 4) => { const r = mulberry32(s); return N(n).map(() => N(k).map(() => r())); };
+const Stops = (s: string) => s.split(',').map((q, i) => { const [o, c, a] = q.trim().split(' '); return <stop key={i} offset={o} stopColor={c} stopOpacity={a ?? 1} />; });
+/** Gradient linear: s = "offset warna [opacity], ..."; v menegak; d = "x1 y1 x2 y2". */
+const G: React.FC<{id: string; s: string; v?: boolean; d?: string; u?: boolean}> = ({id, s, v, d, u}) => { const [x1, y1, x2, y2] = d ? d.split(' ') : v ? [0, 0, 0, 1] : [0, 0, 1, 0]; return <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{Stops(s)}</linearGradient>; };
+const R: React.FC<{id: string; s: string; x?: number; y?: number; r?: number; u?: boolean}> = ({id, s, x = 0.5, y = 0.5, r = 0.5, u}) => <radialGradient id={id} cx={x} cy={y} r={r} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{Stops(s)}</radialGradient>;
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <AbsoluteFill style={{background: bg}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>{children}</svg></AbsoluteFill>;
+const rot = (a: number, x = 0, y = 0) => `rotate(${a.toFixed(2)} ${x} ${y})`;
+/** Salji/zarah: [x, y, saiz, opacity] jatuh berkala n butir. */
+const fall = (t: number, s: number, n: number, x0 = 0, x1 = 1920, y0 = -20, y1 = 1100, sway = 30) => rnd(s, n, 5).map(([a, b, c, d, e]) => { const k = fr(b + t * (1 + Math.floor(d * 2))), q = Math.min(1, k * 8, (1 - k) * 8); return [lp(x0, x1, a) + sway * Math.sin(TAU * (t * (1 + Math.floor(e * 2)) + c)), lp(y0, y1, k), 1.5 + c * 4, q]; });
+const Snow: React.FC<{p: number[][]; c?: string; k?: number; o?: number}> = ({p, c = '#fff', k = 1, o = 0.9}) => <g fill={c}>{p.map((q, i) => <circle key={i} cx={q[0].toFixed(1)} cy={q[1].toFixed(1)} r={(q[2] * k).toFixed(2)} opacity={(q[3] * o).toFixed(2)} />)}</g>;
+
+/** topi merah bulu putih di penyangkut | pompom berayun, salji luar | koridor kayu | depan | lukisan lembut | merah, hijau tua | kiri */
+export const X0310HatOnHook: React.FC = () => {
+  const t = useT();
+  const sw = 11 * wave(t, 2), s2 = 15 * wave(t, 2, -0.08), hx = 1330, hy = 330;
+  return <Sv bg="#3f6454"><defs><G id="b" v s="0 #4f7a67, 1 #335446" /><R id="l" x={0.7} y={0.35} r={0.7} s="0 #ffe2a8 .4, 1 #ffe2a8 0" /><G id="rd" d="0 0 1 1" s="0 #f0483f, .5 #c41f2b, 1 #7d0f1c" /><R id="fu" x={0.4} y={0.3} r={0.8} s="0 #fff, .6 #f3ede6, 1 #cbbfb4" /><G id="wd" v s="0 #c98d55, 1 #8a5430" /></defs><rect width={W} height={H} fill="url(#b)" />{N(13).map((i) => <g key={i}><path d={`M${i * 160} 620V1080`} stroke="#274337" strokeWidth={8} /><rect x={i * 160 + 24} y={700} width={112} height={300} fill="none" stroke="#5f8d79" strokeWidth={6} opacity={0.6} /></g>)}<rect y={600} width={W} height={26} fill="#5f8d79" /><rect y={626} width={W} height={10} fill="#274337" opacity={0.6} /><rect width={W} height={H} fill="url(#l)" />
+    <g transform="translate(360 110)"><rect x={-20} y={-20} width={420} height={470} fill="#e9ddc6" /><rect width={380} height={430} fill="#8fb8dc" /><path d="M0 330Q100 280 200 330T380 310V430H0Z" fill="#eef5fb" /><path d="M90 340L130 230L170 340ZM250 330L280 250L310 330Z" fill="#4f7f90" /><svg width={380} height={430}><Snow p={fall(t, 4, 50, 0, 380, -10, 430, 12)} k={1.1} /></svg><path d="M190 0V430M0 210H380" stroke="#e9ddc6" strokeWidth={18} /><rect x={-40} y={446} width={460} height={24} fill="#fff6e4" /><path d="M0 0H380V24Q280 60 190 24Q100 60 0 24Z" fill="#fff" opacity={0.5} /></g>
+    <rect x={1000} y={250} width={760} height={92} rx={12} fill="#1f362c" opacity={0.4} transform="translate(8 16)" /><rect x={1000} y={250} width={760} height={92} rx={12} fill="url(#wd)" /><path d="M1020 276H1740M1040 312H1700" stroke="#6b3d20" strokeWidth={4} opacity={0.5} />{[1110, 1330, 1550, 1680].map((x, i) => <g key={x}><path d={`M${x} 296V356Q${x} 384 ${x + 30} 374`} stroke="#d9a84a" strokeWidth={15} fill="none" strokeLinecap="round" /><circle cx={x} cy={290} r={17} fill="#f0c86a" /></g>)}
+    <g transform={`translate(1576 372) ${rot(2.4 * wave(t, 1, 0.3))}`}><path d="M-26 0Q-60 220 -50 430H-6Q-8 220 10 0Z" fill="#d9c49a" /><path d="M0 0Q30 200 44 380H90Q70 180 24 0Z" fill="#c9b083" />{N(5).map((i) => <path key={i} d={`M${-52 + i * 2} ${110 + i * 66}H${-8}M${24 + i * 6} ${90 + i * 60}h40`} stroke="#3f7f6a" strokeWidth={15} opacity={0.75} />)}<path d={N(5).map((i) => `M${-48 + i * 10} 430v26M${48 + i * 9} 380v26`).join('')} stroke="#d9c49a" strokeWidth={5} /></g>
+    <g transform={rot(sw * 0.35, hx, hy + 40)}><path d={`M${hx - 190} 640Q${hx - 200} 470 ${hx - 90} 400Q${hx - 20} 350 ${hx + 40} 360Q${hx + 60} 420 ${hx + 90} 470Q${hx + 130} 560 ${hx + 150} 640Z`} fill="#1f362c" opacity={0.35} transform="translate(22 24)" /><path d={`M${hx - 180} 650Q${hx - 200} 470 ${hx - 90} 400Q${hx - 20} 346 ${hx + 30} 366Q${hx + 70} 420 ${hx + 100} 480Q${hx + 140} 570 ${hx + 150} 650Z`} fill="url(#rd)" /><path d={`M${hx - 110} 470Q${hx - 130} 540 ${hx - 120} 620M${hx - 20} 440Q${hx - 10} 530 ${hx - 20} 620M${hx + 60} 480Q${hx + 84} 560 ${hx + 80} 620`} stroke="#8a101e" strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.6} /><path d={`M${hx - 120} 440Q${hx - 80} 400 ${hx - 20} 384`} stroke="#ff9a88" strokeWidth={13} fill="none" strokeLinecap="round" opacity={0.6} />
+      <g transform={rot(s2, hx + 30, 380)}><path d={`M${hx - 30} 364Q${hx + 60} 350 ${hx + 130} 430Q${hx + 190} 510 ${hx + 190} 590L${hx + 150} 594Q${hx + 120} 500 ${hx + 50} 460Z`} fill="url(#rd)" /><path d={`M${hx + 40} 384Q${hx + 130} 440 ${hx + 164} 540`} stroke="#ff9a88" strokeWidth={8} fill="none" opacity={0.5} strokeLinecap="round" />{N(14).map((i) => <circle key={i} cx={hx + 172 + 38 * Math.cos(i * 0.449)} cy={630 + 38 * Math.sin(i * 0.449)} r={22} fill="url(#fu)" />)}<circle cx={hx + 172} cy={630} r={46} fill="url(#fu)" /></g>
+      {N(15).map((i) => <circle key={i} cx={hx - 196 + i * 26.5} cy={676 + 7 * Math.sin(i * 1.9)} r={42} fill="url(#fu)" />)}{N(40).map((i) => <path key={i} d={`M${hx - 210 + i * 10.6} ${650 + ((i * 31) % 54)}q6 -8 12 0`} stroke="#d9cec4" strokeWidth={4} fill="none" strokeLinecap="round" />)}</g>
+    {rnd(5, 26, 4).map((q, i) => { const k = fr(q[1] + t); return <circle key={i} cx={q[0] * 1920} cy={1000 - 900 * k} r={2 + q[2] * 3} fill="#ffe9b8" opacity={0.5 * Math.sin(k * Math.PI)} />; })}
+  </Sv>;
+};
