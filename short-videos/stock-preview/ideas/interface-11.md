@@ -1,0 +1,52 @@
+# interface-11 pelayan dan rak: pemasangan, hosting, VPS, kolam
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- U0501-SledSlideIn: pelayan nipis meluncur masuk ke rak | unit masuk, lampu hijau menyala | bilik putih | tiga suku | isometrik | kelabu, hijau | kiri
+- U0502-CageNutScrew: skru masuk ke nat rak | pemutar skru berputar, skru maju | rel rak | makro | keratan rentas | besi, jingga | kiri
+- U0503-CableComb: berkas kabel disikat kemas | sikat meluncur, kabel kusut jadi lurus | rak belakang | depan | flat vektor | biru, kuning, kelabu | atas
+- U0504-CaddyEject: dulang cakera dikeluarkan dan diganti | dulang keluar masuk, tuil berayun | muka pelayan | depan | render licin | grafit, biru | kiri
+- U0505-SliceWorlds: satu kiub pelayan dibahagi petak dunia kecil | petak renggang, setiap petak hidup | ruang terapung | isometrik | isometrik | pastel | atas
+- U0506-PoolLounger: pelayan pelampung santai di kolam renang | terapung berputar, kaustik air | kolam | atas | poster retro | aqua, merah jambu | sudut
+- U0507-HomelabShelf: rak mini rumah atas meja | lampu kelip, tumbuhan dan cawan wap | sudut rumah | depan | cat air gradien | hangat, hijau | kanan
+- U0508-FanRow: barisan kipas pelayan | bilah berputar, garis angin | dalam casis | depan | makro logam | hitam, biru | bawah
+- U0509-MemorySlots: modul memori masuk ke slot | modul turun berurutan, klip menutup | papan induk | isometrik | flat isometrik lembut | hijau, emas | atas
+- U0510-RackElevation: lukisan pandangan depan rak | garis dimensi dilukis, unit muncul | kertas pelan | depan | blueprint | biru, putih | kanan
+- U0511-PatchCords: palam rangkaian masuk ke panel | palam menekan masuk, lampu port menyala | panel | depan dekat | komik garis | kuning, biru | bawah
+- U0512-ServerTrolley: troli membawa pelayan di lorong | roda berputar, pintu lalu | lorong | sisi | flat vektor | teal, jingga | atas
+- U0513-FoamUnbox: kotak dibuka mendedahkan pelayan | kepak terbuka, pelayan naik dari busa | lantai | tiga suku | papercut | kraf, putih | kiri
+- U0514-ByteBlocksMosaic: rak pelayan daripada jubin mozek | jubin lampu berkelip ikut gelombang | dinding | depan | mozek | biru, emas | tepi
+- U0515-ClayServers: keluarga pelayan tanah liat | badan memantul bergilir, kabel melambai | meja studio | depan | claymation | pastel | atas
+- U0516-BentoHosting: kotak bento berisi pelayan kecil dan makanan | penutup bergerak, petak terisi | meja kayu | atas | gouache | merah lacquer, hijau | kanan
+- U0517-LedPulseRack: lampu rak membentuk denyut garis | denyut berlari merentas lampu | rak gelap | depan | matriks titik | hijau, hitam | bawah
+- U0518-ChassisLayers: pelayan satu unit terurai berlapis | lapisan naik turun | studio | isometrik | exploded view | putih, biru | kanan
+- U0519-TapeCarousel: gudang pita dengan robot pengambil | lengan bergerak, kaset dimasukkan | silo bulat | atas | mekanikal flat | ungu, perak | sudut
+- U0520-ReelMainframe: kerangka utama lama dengan gelendong | gelendong berputar mula henti, lampu kelip | bilik 60an | depan | poster 60an | jingga, teal, krim | atas
+- U0521-ClosetCat: kucing tidur atas pelayan hangat | nafas kucing, ekor, haba naik | almari | depan | krayon | hangat, kelabu | kiri
+- U0522-RackSkyline: barisan rak jadi kaki langit bandar | tingkap menyala, awan lalu, kereta kecil | kota senja | depan | papercut | ungu, jingga | atas
+- U0523-BladeAccordion: bilah pelayan mengembang seperti akordion | bilah merenggang dan merapat | pentas | tiga suku | gradien 3D | merah, emas | atas
+- U0524-ConsoleDrawer: laci konsol rak ditarik keluar | laci keluar, skrin terbuka | rak | sisi | line art | putih, oren | kiri
+- U0525-SocketStrip: jalur kuasa rak dengan palam | denyut tenaga naik, palam menyala | belakang rak | depan dekat | ilustrasi garis tebal | kuning, arang | kanan
+- U0526-BatteryCabinet: kabinet bateri sandaran | sel mengisi dan menyusut bergilir | bilik kuasa | depan | infografik | limau, navy | kanan
+- U0527-CableRamen: semangkuk ramen dengan mi kabel | penyepit mengangkat kabel, wap naik | meja | atas condong | komik makanan | merah, kuning | kiri
+- U0528-StripeRebuild: cakera ganti membina semula data | blok disalin dari tiga cakera ke cakera baru | diagram | depan | infografik | merah bata, pudina | atas
+- U0529-PlatterSeek: piring cakera dan lengan pembaca | piring berputar, lengan mencari | dalam pemacu | atas | makro logam | perak, tembaga | kiri
+- U0530-FlashCells: sel storan pepejal terisi cahaya | sel terisi baris demi baris | papan litar | atas | corak UI | teal, hitam | tepi
+- U0531-OrigamiRack: rak dilipat daripada kertas | panel kertas melipat dan terbuka | meja | tiga suku | origami | putih, biru langit | kiri
+- U0532-VentPerforation: panel berlubang dengan cahaya bergerak | cahaya menyapu belakang lubang | muka rak | makro | op art | jingga, hitam | penuh
+- U0533-RoadCaseRack: kotak jelajah beroda berisi pelayan | penutup terbuka, roda bergolek | belakang pentas | sisi | stensil grafiti | hitam, kuning | kiri
+- U0534-SnailHost: siput membawa pelayan di belakang | merangkak, sesungut bergerak | batu lumut | sisi | storybook | hijau, coklat | atas
+- U0535-PigeonholeDesk: rak petak menerima sampul permintaan | sampul terbang masuk petak | pejabat pos lama | depan | kolaj vintaj | kertas, merah | kiri
+- U0536-RaisedFloor: jubin lantai terangkat mendedahkan dulang kabel | jubin naik, denyut dalam kabel | bilik pelayan | keratan isometrik | isometrik | kelabu, sian | atas
+- U0537-ThermalRack: rak dilihat kamera haba | gumpalan panas bergerak naik | bilik | depan | peta haba canvas | ungu, kuning | kanan
+- U0538-FerrisServers: roda ria dengan pelayan sebagai kabin | roda berputar, kabin kekal tegak, lampu | taman hiburan | depan | poster retro | merah, krim, biru | kiri
+- U0539-LoadingDock: forklift menurunkan peti pelayan | garpu naik turun, lori menunggu | dok | sisi | riso | jingga, biru | atas
+- U0540-StreetEdgeBox: kotak pelayan tiang di jalan hujan | hujan, lampu kelip, pantulan | jalan malam | rendah | cat minyak gradien | biru, ambar | kiri
+- U0541-BoardTower: menara papan litar kecil bertindan | lampu beralun, kipas kecil berputar | meja | tiga suku | wireframe warna | hijau, ungu | kanan
+- U0542-RisoRacks: cetakan rak bertindih warna | lapisan warna beralih, lampu bertukar | poster | depan | riso | merah jambu, biru | tepi
+- U0543-JukeboxSites: peti muzik memilih cakera laman | lengan mengambil piring, tiub buih | kedai makan | depan | neon | merah jambu, kuning, teal | sisi
+- U0544-PixelServerRoom: bilik pelayan piksel dengan robot kecil | robot berjalan, lampu kelip | bilik | sisi | pixel | nila, hijau | atas
+- U0545-StitchedRack: rak disulam atas kain linen | benang lampu dijahit, jarum bergerak | kain | depan | sulaman | linen, biru, merah | kiri
+- U0546-ApothecaryDrawers: kabinet laci kayu berisi laman mini | laci buka tutup bergilir dengan isi | kedai lama | depan | kayu skeumorf | kayu, tembaga | kanan
+- U0547-ChalkTopology: rajah sambungan pelayan kapur | garis dilukis, denyut bergerak | papan hitam | depan | kapur | hijau papan, putih | kanan
+- U0548-CrystalServer: pelayan kaca membias cahaya | pancaran pelangi berputar melalui kaca | ruang gelap | tiga suku | kaca | putih, pelangi | kiri
+- U0549-NightcapServer: pelayan tidur lalu bangun | nafas, buih tidur, lampu menyala bangun | bilik malam | depan | kartun rata | nila, kuning | kanan
+- U0550-DeskDioramaRack: rak pelayan dalam balang kubah kaca | habuk berkilau, lampu kelip | alas kayu | depan | render licin | emas, hijau tua | kiri

@@ -1,0 +1,52 @@
+# interface-10 aksesibiliti, mod gelap/terang, tema, animasi
+Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- U0451-DayNightPill: suis pil gergasi dengan langit di dalam | tombol matahari bergolek jadi bulan | latar lembut | depan | neumorfik | biru, ungu | atas
+- U0452-DiagonalTheme: laman rekaan dibelah terang dan gelap | garis pembahagi menyapu ulang-alik | latar rata | depan | flat vektor | putih, arang, limau | tepi
+- U0453-BraillePins: paparan pin sentuh bergerak | pin timbul tenggelam bergelombang | makro alat | condong | render licin | perak, hitam | atas
+- U0454-ContrastSteps: tangga kontras daripada pudar ke tajam | bola melompat naik tangga kontras | ruang kosong | isometrik | isometrik | kelabu, kuning | kiri
+- U0455-DotPlateStar: plat titik warna menyembunyikan bintang | warna bintang muncul dan hilang | plat bulat | depan | titik ujian warna | hijau, jingga | kanan
+- U0456-FocusHop: cincin fokus melompat antara komponen | cincin meregang dari butang ke kad | halaman | depan | flat vektor | biru kobalt, krim | penuh
+- U0457-PageToSound: blok halaman bertukar jadi gelombang suara | garis bacaan turun, bar suara keluar | halaman | sisi | infografik | nila, koral | bawah
+- U0458-LoupeIcons: kanta pembesar atas barisan ikon | kanta bergerak, ikon membesar | meja kertas | atas | skeumorf | tembaga, kertas | atas
+- U0459-BigButtons: butang bulat besar penyesuaian | butang ditekan bergilir oleh bola getah | meja | tiga suku | claymation | merah, biru, kuning | atas
+- U0460-ScalingLines: baris teks palsu membesar mengikut peluncur | bar membesar, susun atur mengalir | halaman | depan | poster swiss | merah, putih | kanan
+- U0461-DeskDimmer: meja kerja bertukar siang ke malam | tingkap gelap, lampu dan monitor bertukar | bilik kerja | isometrik | isometrik | pic, nila | sudut
+- U0462-EclipsePalette: gerhana mengubah palet landskap | bulan melintas matahari, warna bertukar | bukit | depan | poster retro | jingga, ungu | bawah
+- U0463-OwlAndLark: burung hantu dan burung pagi berkongsi dahan | satu tidur satu bangun bergilir | pokok separuh malam | depan | ukiran kayu | hitam, kuning | atas
+- U0464-ChameleonTheme: sesumpah menukar warna mengikut kad tema | warna mengalir sepanjang badan | dahan | sisi | papercut | hijau, magenta | atas
+- U0465-EasingBalls: bola mengikut lengkung easing berlainan | lima bola meluncur berlainan rentak | graf | depan | infografik | gelap, warna gula | kanan
+- U0466-SquashBall: bola memicit dan meregang melompat | lompatan dengan picit regang atas pentas | pentas | sisi | claymation | kuning, biru | atas
+- U0467-IconMorph: satu garis berubah bentuk jadi ikon | garis jadi awan, hati, bintang, daun | ruang kosong | depan | line art | putih, koral | tepi
+- U0468-KeyframeTrack: garis masa dengan berlian kunci | kepala main bergerak, bentuk atas beranimasi | editor | depan | UI gelap | arang, ungu, limau | atas
+- U0469-OnionBird: burung dengan kulit bawang animasi | kepak berkitar, bayang lukisan berganda | kertas animasi | depan | lakaran pensel | kertas, biru | sudut
+- U0470-FlipTileWave: jubin berputar berperingkat | gelombang selak merentas dinding jubin | dinding | depan | op art | hitam, putih, merah | penuh
+- U0471-ParallaxStack: lapisan hutan dalam bingkai tetingkap | lapisan menatal berlainan laju | tetingkap | depan | papercut | hijau, pic | atas
+- U0472-LilyChips: cip antara muka sebagai daun teratai tenang | riak perlahan, cip terapung | kolam | atas | dakwat cair | hijau kelabu, merah | kanan
+- U0473-ThemeWardrobe: almari dengan tema sebagai baju | penyangkut beralih, kad tema dipilih | almari | depan | gouache | kayu, pastel | atas
+- U0474-RollerRepaint: penggelek cat menukar tema kad | penggelek naik turun meninggalkan warna gelap | dinding | depan | flat tekstur | navy, pic | kiri
+- U0475-SunMoonWindow: tingkap kaca matahari dan bulan | sinar berputar, cahaya kaca berganti | dinding batu | depan | kaca warna | emas, biru | tepi
+- U0476-PeelingSkin: pelekat tema dikupas dari telefon | pelekat melengkung terkelupas, tema bawah muncul | meja | depan | bayang lembut | merah jambu, hijau | kiri
+- U0477-TokenAbacus: sempoa manik token warna | manik meluncur antara rod | meja | depan | kayu skeumorf | kayu, pelangi | atas
+- U0478-SundialMenu: jam matahari dikelilingi petak tema | bayang berputar menyalakan petak | taman batu | atas | minimal bayang | batu pasir, biru | sudut
+- U0479-VoiceBlooms: gelombang suara menumbuhkan bunga | bar suara jadi tangkai dan bunga kembang | ladang hitam | sisi | botani rata | hitam, merah jambu | atas
+- U0480-GazeHeat: peta haba perhatian atas susun atur | gumpalan haba bergerak ikut halaman | halaman | depan | peta haba canvas | biru ke merah | tepi
+- U0481-CaptionHorn: corong gramofon mengeluarkan bar kapsyen | piring berputar, bar mengalir dari corong | bilik | sisi | kolaj vintaj | sepia, teal | atas
+- U0482-TactilePaving: laluan jubin timbul menuju pintu | bonggol menyala beralun menunjuk arah | stesen | isometrik | isometrik | kuning, kelabu | atas
+- U0483-ArrowKeycaps: papan kekunci kosong menggerakkan fokus | kekunci tertekan, petak bergerak atas skrin | meja | tiga suku | render licin | krim, jingga | atas
+- U0484-ContrastCity: kota hitam kuning kontras tinggi | tingkap terbalik warna bergelombang | bandar | depan | linocut | hitam, kuning | atas
+- U0485-MoireDials: cakera jalur bertindih menghasilkan moire | dua cakera berputar berlawanan | latar | depan | op art | krim, hitam | tepi
+- U0486-AmberShift: monitor beralih cahaya biru ke ambar | pancaran warna berubah atas tumbuhan | meja malam | sisi | gradien cahaya | biru, ambar | kiri
+- U0487-SubpixelMacro: subpiksel skrin dari dekat | piksel terpadam dan menyala membentuk lengkung | skrin | makro | makro mozek cahaya | merah, hijau, biru | penuh
+- U0488-ToggleField: padang suis kecil membentuk gambar | suis bertukar beramai membentuk bulatan | dinding suis | atas | corak UI | hijau, putih | penuh
+- U0489-FoxCoat: musang menukar bulu ikut tema musim | bulu putih ke perang, latar bertukar | tundra | sisi | low-poly | salji, karat | kiri
+- U0490-StairToRamp: tangga bertukar jadi tanjakan untuk robot roda | anak tangga rata jadi cerun, robot naik | plaza | sisi | flat vektor | terakota, biru | atas
+- U0491-ReadingRuler: pembaris bacaan berwarna atas baris | jalur lutsinar turun baris demi baris | buku | atas | kertas tekstur | kuning, krim | kanan
+- U0492-MountainSlider: gunung dengan peluncur sebelum selepas | pembahagi bergerak menukar kontras | gunung | depan | cat air gradien | biru, kelabu | atas
+- U0493-SpringCards: kad antara muka tergantung pada spring | kad melantun, spring memampat | rangka mekanikal | depan | mekanikal flat | tembaga, pudina | kanan
+- U0494-FireflyJar: balang kelip-kelip sebagai lampu malam | kelip-kelip berlegar dan berkelip | tangga kayu | depan | storybook | hijau tua, kuning | kiri
+- U0495-SeasonQuadrants: satu pokok dalam empat panel tema | pokok bergoyang, zarah musim jatuh | bingkai | depan | riso | empat warna | tepi
+- U0496-BoldWipes: peralihan bentuk geometri | bulatan, bilah dan segi tiga menyapu skrin | satah | depan | bauhaus | merah, biru, kuning, krim | penuh
+- U0497-GuideDogMaze: anjing pandu berjalan ikut laluan blok | anjing berjalan, jubin menyala di hadapan | labirin antara muka | sisi | pixel | ungu, hijau | atas
+- U0498-VibrationSand: pasir atas plat getar haptik | pasir beralih corak gelombang | plat logam | atas | simulasi canvas | hitam, pasir | tepi
+- U0499-DarkroomTray: halaman muncul dalam dulang cecair | imej timbul dalam cecair beralun | bilik gelap | condong | monokrom merah | merah, hitam | atas
+- U0500-InkInversion: titisan dakwat menterbalikkan halaman | bulatan dakwat merebak lalu surut | kertas | depan | dakwat cair | hitam, putih, merah | kiri
