@@ -38,3 +38,13 @@ X0687-FeatherShuttle
 X0688-ChowPuppy
 X0689-DogLanternWalk
 X0690-DogBalloonOrigami
+X0691-PigFoilBalloon
+X0692-WingedPigs
+X0693-PigNap
+X0694-ZodiacDial
+X0695-GreatRace
+X0696-TrackTrails
+X0697-BronzeHeads
+X0698-SealStones
+X0699-WoodenBeasts
+X0700-PawConfetti

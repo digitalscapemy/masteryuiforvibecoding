@@ -1,0 +1,12 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {useT} from '../lib';
+import {f1, fr, Grain, ring, Svg} from './k13';
+import {Zo} from './k14z';
+const PAL = [['#e63329', '#ffe3b0'], ['#f6b62c', '#7a1410'], ['#1f5fa8', '#ffe3b0'], ['#f4e9d2', '#c8262a'], ['#16806a', '#ffe08a'], ['#26242c', '#f6b62c']], S = 240;
+/** hiasan belakang kad: bentuk bauhaus */
+const Bk: React.FC<{k: number; a: string; b: string}> = ({k, a, b}) => { const h = S / 2; switch (k % 6) { case 0: return <><circle r={h * 0.72} fill={b} /><circle r={h * 0.36} fill={a} /></>; case 1: return <path d={`M${-h} ${-h}H${h}L${-h} ${h}Z`} fill={b} />; case 2: return <path d={`M${-h} ${h}A${S} ${S} 0 0 1 ${h} ${-h}V${h}Z`} fill={b} />; case 3: return <>{[0, 1, 2].map((i) => <rect key={i} x={-h} y={-h + 20 + i * 76} width={S} height={38} fill={b} />)}</>; case 4: return <><path d={`M${-h} 0A${h} ${h} 0 0 1 ${h} 0Z`} fill={b} /><path d={`M${-h} ${h}A${h} ${h} 0 0 1 ${h} ${h}Z`} fill={b} /></>; default: return <>{ring(9).map((i) => <circle key={i} cx={(i % 3 - 1) * 72} cy={(Math.floor(i / 3) - 1) * 72} r={22} fill={b} />)}</>; } };
+const CELL = ring(8 * 5).map((n) => { const i = n % 8, j = Math.floor(n / 8); return {i, j, z: (i * 5 + j * 7) % 12, p: (i * 3 + j * 2) % 6, d: fr((i * 2 + j * 3) / 11), b: (i + j * 3) % 6}; });
+const sm = (q: number) => q * q * (3 - 2 * q);
+export const X0700PawConfetti: React.FC = () => { const t = useT(); return (
+  <AbsoluteFill style={{background: '#f4e9d2'}}><Svg><rect width={1920} height={1080} fill="#26242c" />{CELL.map((c, n) => { const q = fr(t * 2 - c.d), turn = q < 0.14 ? sm(q / 0.14) : q > 0.5 && q < 0.64 ? 1 - sm((q - 0.5) / 0.14) : q < 0.5 ? 1 : 0, ang = turn * Math.PI, sx = Math.abs(Math.cos(ang)), front = Math.cos(ang) > 0, [a, b] = PAL[c.p], lift = Math.sin(ang); return <g key={n} transform={`translate(${c.i * S + S / 2} ${c.j * S + S / 2 - 60})`}><rect x={-S / 2} y={-S / 2} width={S} height={S} fill="#17161c" /><g transform={`translate(${f1(8 * lift)} ${f1(-10 * lift)}) scale(${Math.max(0.001, sx).toFixed(4)} ${(1 + 0.05 * lift).toFixed(4)})`}><rect x={-S / 2 + 1} y={-S / 2 + 1} width={S - 2} height={S - 2} fill={front ? b : a} />{front ? <Bk k={c.b} a={b} b={a} /> : <g transform="scale(1.72) translate(0 2)"><Zo i={c.z} f={b} d={a} /></g>}<rect x={-S / 2 + 1} y={-S / 2 + 1} width={S - 2} height={S - 2} fill="#000" opacity={f1(0.35 * lift)} /></g></g>; })}</Svg><Grain o={0.1} s={420} /></AbsoluteFill>); };
