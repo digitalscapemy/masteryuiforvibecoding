@@ -1,0 +1,51 @@
+# agro-09: sawit, getah, kelapa, buluh, kayu, gaharu
+- G0401-PalmCrownAbove: oil palm crown seen from directly above with fronds in golden angle spiral | whole crown turns, fronds breathe | plantation floor | top down | layered vector | deep green, rust | right
+- G0402-PalmBunchRipening: single oil palm fruit bunch whose fruitlets ripen from black to orange | ripening wave sweeps, bunch rotates | studio | eye level | low poly 3D | orange, maroon, teal | left
+- G0403-PalmMillSteriliser: palm oil mill steriliser vessel with rail cages rolling in and steam venting | cages roll, steam puffs | mill yard | isometric | isometric | cream, red, grey | top left
+- G0404-RedOilClarifier: red palm oil rising and separating above water in a clarifier tank | oil droplets rise and merge | tank interior | section | liquid canvas | red orange, dark blue | right
+- G0405-PalmNurseryPolybags: oil palm seedlings in black polybags watered by mini sprinklers | sprinklers sweep, leaves bob | nursery | high angle grid | gouache | green, brown, sky | top
+- G0406-PalmBunchChute: loading ramp with oil palm bunches tumbling into a lorry | bunches roll down | collection ramp | side | risograph | orange, navy | left sky
+- G0407-KernelCracker: palm kernel nuts cracking open between ribbed rotor and plate | rotor spins, shells split | ripple mill | section | x-ray | cyan, white, black | left
+- G0408-RubberWintering: rubber plantation avenue shedding orange leaves in dry season | leaves fall, light shafts shift | plantation avenue | one point perspective | watercolor | orange, cream | centre sky
+- G0409-LatexMangle: hand cranked mangle rolling coagulated latex into ribbed sheets | rollers turn, sheet advances | shed | three quarter | engraving | sepia, cream | left
+- G0410-SmokedSheets: ribbed smoked rubber sheets drying on poles in a smokehouse | smoke drifts, sheets sway | smokehouse | front | painterly glow | amber, brown | none, full frame
+- G0411-RubberSeedBurst: rubber tree seed pod popping open and throwing mottled seeds | pod opens, seeds fly and return | branch | macro | comic pop art | yellow, green, brown | right
+- G0412-LatexPolymer: latex polymer chains stretching and recoiling elastically | chains stretch, crosslinks glow | molecular space | straight on | molecular wireframe | mint, violet, navy | top
+- G0413-RubberBandPegs: colourful natural rubber bands stretching between moving pegs | pegs orbit, bands stretch | table | top down | flat pop geometry | red, yellow, blue, cream | corner
+- G0414-BalloonFormers: balloon formers dipping into natural latex vats on a chain line | formers dip and rise coated | factory | side | claymation | candy pastel | top
+- G0415-CoirSpinning: golden coconut husk fibres twisting into coir rope | strands twist and travel | dark bench | extreme macro | fibre macro canvas | gold, brown, black | top
+- G0416-CoconutGrater: coconut half spinning on a serrated grater with falling white flakes | shell spins, flakes snow | kitchen | front | pop halftone | turquoise, white, brown | right
+- G0417-SantanPour: coconut milk ribbon folding into a bowl | ribbon folds, ripples spread | tabletop | close | smooth 3D gradient | white, sage, brown | left
+- G0418-CopraKiln: copra halves drying above a slow coconut husk fire in a brick kiln | flames lick, heat wavers | kiln | section | paper cut | terracotta, black, yellow | top
+- G0419-DriftingCoconut: sprouting coconut drifting on ocean swell toward an islet | bobbing, waves roll, clouds pass | open sea | waterline split | storybook gouache | teal, peach | sky
+- G0420-NiraTapping: coconut flower spathe dripping sweet sap into a clay pot | drops fall, pot ripples | treetop | close | gold line art | gold, midnight green | left
+- G0421-GulaMelakaMould: palm sugar syrup filling a row of bamboo moulds | ladle stream moves along, moulds fill and empty | kitchen | front | layered paper | caramel, cream, olive | top
+- G0422-CoconutCrabClimb: coconut crab climbing a palm trunk at night | legs climb, trunk scrolls | beach night | side close | linocut | indigo, orange, cream | right
+- G0423-CharcoalEmbers: coconut shell charcoal glowing and sparking | embers pulse, sparks rise | brazier | close | ember particles | black, orange | top
+- G0424-CocopeatSwell: compressed cocopeat brick swelling as water drips and a seedling stands up | brick swells and shrinks, drops fall | potting bench | side | stop motion cardboard | brown, mint | sides
+- G0425-CoconutShellButtons: coconut shell buttons sliding on a pattern | rows slide opposite, buttons rotate | flat | top down | seamless pattern | browns, blush | none, full frame
+- G0426-BambooShootRace: bamboo shoots pushing out of forest soil at different speeds | shoots rise, sheaths peel, sink | forest floor | low | ink wash | ink, sage, paper | right
+- G0427-BambooCanopyLookup: bamboo culms converging overhead with sun between leaves | culms sway, leaves drop toward camera | grove | worm's eye | radial perspective | lime, emerald | centre
+- G0428-BambooBridgeSway: long bamboo footbridge over a jungle river | bridge wave, river flows, mist | jungle gorge | wide side | two colour riso gradient | green, coral | sky
+- G0429-CulmSplitting: bamboo culm splitting radially into even strips around a star splitter | strips open like a flower and close | dark studio | end on | 3D wireframe shaded | jade, charcoal | sides
+- G0430-BambooScaffold: bamboo scaffolding growing floor by floor with lashings | poles slide in, then out | construction | isometric | blueprint | blue, white | left
+- G0431-BambooPaperMould: bamboo pulp mould lifting a wet paper sheet from a vat | mould dips and drains, fibres swirl | paper workshop | front | washi collage | cream, indigo | top
+- G0432-BambooInBloom: rare bamboo flowering with dangling yellow anthers | anthers shake, pollen drifts | specimen sheet | macro | botanical plate | parchment, green, ochre | left
+- G0433-BambooRhizome: running bamboo rhizome spreading under soil and sending shoots up | growth pulse travels | underground | section | neon section | lime neon, black violet | sky
+- G0434-PandaBambooLunch: cartoon panda munching a bamboo stalk in a bamboo garden | jaw chews, ears flick, stalk shortens | garden | front | kawaii vector | mint, black, white | left
+- G0435-WindLog: bamboo wind harp tubes sounding in a breeze | tubes swing, sound rings expand | temple hill farm | front | deco silhouettes | plum, gold | right
+- G0436-LogDrive: timber logs floating downriver past bends | logs drift and turn, foam flows | river | aerial top down | pixel art | teal, brown | none, full frame
+- G0437-LogLorryRoad: log lorry climbing a misty mountain forest road | wheels turn, ridges scroll in parallax | mountain | side | paper cut | pine green, mustard | sky
+- G0438-HarvesterHead: forestry harvester head stripping branches off a trunk | feed rollers spin, trunk slides, branches drop | forest | side | flat technical vector | yellow, black, moss | top right
+- G0439-VeneerPeeling: rotary lathe peeling a log into an endless sheet of veneer | log spins, sheet flows | plywood mill | isometric | isometric wood | birch, steel blue | top
+- G0440-PlywoodPress: cross grained plywood plies separating and pressing together | layers open and close | studio | three quarter exploded | exploded view | honey, slate | right
+- G0441-ReforestHills: saplings popping up across bare hills and growing to forest | growth ripple, clouds orbit | rolling hills | bird's eye | low poly 3D | sage, sand, sky | top
+- G0442-WoodPelletRain: wood pellets pouring and bouncing into a hopper | pellets fall and slide | biomass store | side | physics canvas | tan, teal | left
+- G0443-TimberJoint: interlocking timber scarf joint sliding together with a peg | parts slide, rotate, lock | studio | isometric | architectural line and wash | cedar, off white | left
+- G0444-PineResinTap: pine trunk with herringbone resin cuts dripping into a cup | resin beads run, sun flickers | pine forest | close | stained glass | amber, blue green | none
+- G0445-CorkOakStrip: cork oak bark sheet curling away from its red trunk | bark peels and returns, leaves rustle | Portuguese montado | eye level | oil pastel | rust, olive, lavender | right
+- G0446-MapleSapBuckets: maple trees with metal sap buckets in late snow | drops fall, snow melts glints, steam from sugar shack | maple wood | eye level | Nordic flat illustration | white, scarlet, blue | sky
+- G0447-AgarwoodHeart: dark agarwood resin spreading through a pale trunk cross section | resin veins grow and fade | slab | top down | mosaic tiles | cream, umber, gold | none
+- G0448-OudSmoke: agarwood chips smoking on a small burner | smoke ribbons curl | dark room | close | smoke simulation lines | black, smoke blue, ember | right
+- G0449-AquilariaSeeds: agarwood tree capsules opening with twin seeds dangling on threads | seeds swing, capsules gape | branch | close | wet watercolor | leaf green, rose, white | bottom left
+- G0450-RattanWeaving: rattan canes weaving over and under into a chair seat | cane ends travel, holes form | workshop | straight on | woven pattern | straw, teal | none

@@ -1,0 +1,51 @@
+# agro-12: rumah hijau, hidroponik, menegak, akuaponik
+- G0551-GeodesicGreenhouse: geodesic dome greenhouse with triangular vents opening | dome rotates, panels tilt | meadow | eye level | low poly 3D | glass aqua, green | sky
+- G0552-WalipiniPit: underground walipini greenhouse catching low winter sun | sun arcs, rays enter, vapour rises | Altiplano | section | section diagram | earth, yellow, blue | sky
+- G0553-SnowboundGlasshouse: glowing glasshouse during a snowy night | snow falls, lamps breathe, steam | nordic field | wide | night painting | indigo, amber | sky
+- G0554-DutchBucketDrip: tomato vines in Dutch buckets with timed drip and drain | drops travel, drain runs | grow room | isometric | isometric | white, red, green | top
+- G0555-KratkyJar: lettuce in a glass jar with roots reaching as water drops | level falls and refills, roots lengthen | windowsill | front | watercolor | green, pale blue | right
+- G0556-RaftPondHarvest: lettuce rafts gliding along a deep water pond | rafts slide in lanes, ripples | pond | top down | grid pattern | white, red lettuce, blue | none
+- G0557-EbbAndFlow: flood table filling and draining around potted herbs | water rises and falls, pump bubbles | bench | section | clean infographic | teal, terracotta | top
+- G0558-RotatingGrowTower: cylindrical grow tower with herbs turning under trickling water | tower turns, water trickles | white studio | front | clay 3D | white, greens, peach | sides
+- G0559-PlantFerrisWheel: tall A-frame rack rotating planting troughs like a ferris wheel | troughs travel around, gears turn | Singapore rooftop | side | mechanical flat | red, green, cream | right
+- G0560-ContainerFarmDoors: shipping container farm opening to magenta light | doors swing, light spills | car park dusk | isometric | night isometric | orange container, magenta, navy | top left
+- G0561-PhotonRain: red and blue photons raining on a leaf surface | photons fall, leaf cells flash | abstract | close | particle abstract | red, blue, black | top
+- G0562-UnderwaterBiospheres: transparent underwater domes growing basil on the seabed | bubbles rise, domes sway, fish pass | seabed | wide | underwater light | aqua, green | top
+- G0563-SkyscraperFarm: skyscraper cutaway with different crops on every floor | lifts move, lamps cycle | city | front | layered paper | pastel, green | sides
+- G0564-RooftopGlasshouse: glasshouses on city rooftops at golden hour | trains pass, vents open | city skyline | wide | flat retro | peach, teal | sky
+- G0565-SubwayFarm: disused railway tunnel lined with salad racks and led strips | camera travels, strips pulse | tunnel | one point perspective | perspective glow | white, pink, green | centre
+- G0566-OrbitLettuce: lettuce growing in a space station chamber with floating droplets | droplets float, earth rolls past | orbit | front | sci-fi panel | white, blue, purple light | left
+- G0567-LunarGreenhouse: inflatable moon greenhouse tubes under black sky | earth rises, rover crosses | moon | wide | retro space print | grey, orange, mint | sky
+- G0568-AuroraGreenhouse: arctic greenhouse village beneath aurora | aurora curtains ripple, snow sparkles | arctic | wide | aurora canvas | green, violet, amber | sky
+- G0569-SeawaterGreenhouse: desert greenhouse cooled by seawater evaporation | pads drip, moist air flows, fresh water collects | desert coast | section | flow diagram | sand, turquoise | sky
+- G0570-LakeGreenhouseBarge: floating greenhouse barge mirrored in a calm lake | barge bobs, mirror ripples, reeds bend | lake | wide | reflected vector | dawn rose, sage | sky
+- G0571-BumblebeeBox: cardboard bumblebee colony box sending bees to tomato flowers | bees loop out and back | tomato row | close | cute cartoon | yellow, green, kraft | right
+- G0572-HighwireTomatoTruss: lowered high wire tomato vines with long trusses ripening upward | colour ripens along truss, vines lower | greenhouse | front | botanical line colour | red, green, white | sides
+- G0573-PipeRailTrolley: picking trolley travelling the pipe rail between pepper rows | trolley approaches and recedes | pepper house | one point perspective | gouache | red, yellow, green | top
+- G0574-ThermalScreens: aluminised thermal screens folding open under a glass roof | screens slide, sun patches shift | greenhouse roof | low angle | geometric abstract | silver, blue, green | none
+- G0575-MistPropagation: cuttings rooting under a fine pulsing mist | mist pulses, droplets bead | propagation bench | macro | misty canvas | sage, white | top
+- G0576-CarbonDioxideFeed: carbon dioxide molecules flowing from perforated tube into leaves | molecules drift, oxygen leaves | canopy | close | molecule cartoon | grey, red, lime | top
+- G0577-AquaponicCycleRing: circular aquaponic nutrient loop from tilapia to bacteria to greens | particles circulate, fish swim | white space | top ring | circular infographic | blue, orange, green | centre
+- G0578-WatercressKoiChannel: watercress bed rooted in a stone channel above swimming trout | trout sway, cress waves | spring stream | side split | woodblock | blue grey, green | sky
+- G0579-ClayPebbles: clay grow pebbles tumbling around a net pot | pebbles drop and pack, roll out | white studio | front | physics canvas | terracotta, white | sides
+- G0580-RockwoolSeedlings: grid of rockwool cubes with seedlings popping up | seedlings pop in diagonal wave | tray | high angle | stop motion clay | cream, lime, lilac | none
+- G0581-NutrientVortex: coloured nutrient streams swirling together in a mixing tank | vortex turns, inks blend | tank | top down | fluid swirl | magenta, cyan, gold | sides
+- G0582-PhColourDrop: indicator drops changing hydroponic water colour in test vials | drops fall, colours diffuse and cycle | lab bench | front | glass vector | rainbow pastel | top
+- G0583-AlgaeFacade: building facade panels of bubbling green microalgae | bubbles rise, louvres turn | modern generic facade | front | architectural graphic | green gradients, white | none
+- G0584-MicrogreenMandala: microgreens sprouting in concentric rings | rings sprout outward, rotate | black slate | top down | mandala | lime, magenta stems, black | corners
+- G0585-HerbSpiralStair: spiral staircase planted with herbs turning slowly | spiral rotates, leaves rise | white void | front | 3D wire and wash | ink, green | sides
+- G0586-BellCloches: Victorian glass bell cloches over lettuces with condensation | drops run, sun glints, cloche lifts | kitchen garden | eye level | engraving | sepia, green tint | sky
+- G0587-ColdFrameLids: brick cold frames with lids opening over winter greens | lids lift, snow slides off | walled garden | isometric | storybook pencil | brick, snow, green | top
+- G0588-OrangeryArches: baroque orangery with citrus trees in tubs | sunlight sweeps through arches, oranges glow | palace garden hall | front | stained glass | orange, cobalt, leaf | none
+- G0589-IronPalmHouse: Victorian iron palm house drawn in fine lines | lines draw, palms sway | botanical garden | front | gold line art | gold, forest green | sky
+- G0590-StrawMatSolarGreenhouse: Chinese lean-to solar greenhouse rolling its insulating straw mat | mat rolls up at dawn, down at night | north China field | isometric | day night isometric | straw, blue, orange | top
+- G0591-SeaOfPlastic: aerial patchwork of white plastic greenhouses by the sea | cloud shadows pass, waves break | Almeria style coast | aerial | abstract aerial | white, sand, blue | sea
+- G0592-UpsideDownTomatoes: tomatoes growing upside down from buckets on a balcony | buckets sway, fruits redden | balcony | front | mid century print | tomato, mint, cream | bottom
+- G0593-BottleWindowFarm: column of recycled bottle planters in a window with water dripping down | drips chain from bottle to bottle | apartment window | front | cozy line colour | sky, green, wood | right
+- G0594-FogponicRoots: roots hanging in a chamber of rolling ultrasonic fog | fog rolls, roots sway | chamber | close | volumetric fog | white roots, deep teal | bottom
+- G0595-PotSpacingRobot: potted plants rearranging on a floor by low shuttle robots | pots slide to new spacing and back | nursery hall | top down | geometric choreography | grey, pink, green | none
+- G0596-DrumSeeder: vacuum drum seeder dropping seed rows into passing trays | drum turns, seeds drop, trays move | seed line | side | technical flat | blue, steel, soil | top
+- G0597-CactusNursery: cute cactus nursery benches under a striped shade | cacti wiggle, flowers open | desert nursery | front | kawaii vector | pink, mint, sand | top
+- G0598-FodderMatUnroll: hydroponic barley fodder mat unrolling like a carpet | mat unrolls and rolls, grass waves | fodder room | side | felt craft | green, cream, blue | top
+- G0599-WasabiStreamTerrace: wasabi growing in gravel terraces with spring water flowing | water steps down, leaves tremble, shade moves | mountain valley | oblique | pixel art | emerald, grey, blue | sky
+- G0600-GreenhouseSnowGlobe: tiny greenhouse inside a glass globe with leaves swirling | leaves swirl, lamps blink, globe turns | desk | front | glossy miniature | emerald, brass, blush | sides
