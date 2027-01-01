@@ -44,9 +44,10 @@ export const N0969WireframeYear: React.FC = () => {
       <Cv d={(c) => {
 bg(c, ['#04120c', '#050807', '#081a12']); const ry = 0.62 * Math.sin(TAU * t), rx = -0.18 + 0.1 * Math.cos(TAU * t);
 const P = (x: number, y: number, z: number) => { const X = x * Math.cos(ry) + z * Math.sin(ry), Z = -x * Math.sin(ry) + z * Math.cos(ry), Y = y * Math.cos(rx) - Z * Math.sin(rx), ZZ = y * Math.sin(rx) + Z * Math.cos(rx), s = 1500 / (1500 + ZZ); return [960 + X * s, 520 + Y * s, s]; };
+const F = (x: number, z: number) => { const s = 1500 / (1500 + z); return [960 + x * s, 520 + 330 * s, s]; };
 const ln = (a: number[], b: number[], k: string, w: number) => { c.strokeStyle = k; c.lineWidth = w; c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.stroke(); };
-for (let i = -14; i <= 14; i++) { ln(P(i * 100, 300, -700), P(i * 100, 300, 900), 'rgba(70,255,170,.34)', 1.8); }
-for (let i = -7; i < 8; i++) { const z = (i + md(t * 2)) * 100; ln(P(-1400, 300, z), P(1400, 300, z), 'rgba(70,255,170,.34)', 1.8); }
+for (let i = -24; i <= 24; i++) { ln(F(i * 100, -900), F(i * 100, 1900), 'rgba(70,255,170,.34)', 1.8); }
+for (let i = 0; i < 28; i++) { const z = (i - 9 + 1 - md(t * 2)) * 100; ln(F(-2400, z), F(2400, z), 'rgba(70,255,170,.34)', 1.8); }
 for (const g of L) for (const l of g) {
   const o = l.map((p, i) => { const q = l[Math.max(0, i - 1)], r = l[Math.min(l.length - 1, i + 1)], a = Math.atan2(r[1] - q[1], r[0] - q[0]); return [p[0], p[1], Math.sin(a) * 26, -Math.cos(a) * 26]; });
   const V = [[1, -60], [-1, -60], [-1, 60], [1, 60]].map(([s, z]) => o.map((p) => P(p[0] + p[2] * s, p[1] + p[3] * s, z)));
