@@ -1,0 +1,22 @@
+// @ts-nocheck
+import React from 'react';
+import {W, H, TAU, wave} from '../lib';
+import {Scene, PI, sin, cos, min, floor, fr, lp, al, LG, pt, P, M, C, R, L, at, grain, N, Sp, put, band, line, fill} from './G0801CaneRollers';
+
+/* cukilan jepun: kapal klipper teh berlumba */
+const IN = '#1c3a66', FO = '#f6efdc', PR = '#e0693a';
+const sea = (y, a, p, k, s) => (x) => y + a * sin(TAU * (x / p) + s);
+const ship = (s0) => Sp(900, 800, (c) => { c.translate(0, 130); M(c, [[-300, -14], [-200, 16], [200, 14], [330, -36], [270, 62], [180, 96], [-210, 92], [-280, 46]], '#23272f', IN, 7); P(c, [[-290, 8], [300, 0], [290, 18], [-280, 26]], '#c9a24a'); P(c, [[320, -36], [450, -92], [454, -84], [330, -22]], '#6b4423', IN, 4); [[-180, 360], [0, 430], [170, 380]].forEach(([x, h], m) => { L(c, x, 10, x + 8, -h - 20, '#4a2f1c', 11); N(5, (i) => { const y = -h + 20 + i * (h - 50) / 5, hh = (h - 50) / 5 - 7, w = 46 + i * 15; M(c, [[x - w, y], [x + w * 0.9, y - 4], [x + w * 1.3, y + hh * 0.5], [x + w * 1.05, y + hh], [x - w * 0.95, y + hh], [x - w * 0.66, y + hh * 0.5]], FO, IN, 5); M(c, [[x - w * 0.9, y + 4], [x - w * 0.4, y + 3], [x - w * 0.16, y + hh * 0.5], [x - w * 0.4, y + hh - 3], [x - w * 0.88, y + hh - 3], [x - w * 0.6, y + hh * 0.5]], al('#8fb0c4', 0.5)); L(c, x - w - 8, y, x + w, y - 4, '#4a2f1c', 5); }); P(c, [[x + 8, -h - 20], [x - 56, -h - 8], [x + 8, -h + 2]], s0, IN, 3); }); [[220, -300, 440, -92], [200, -210, 380, -64]].forEach(([a, b, d, e]) => M(c, [[a, b], [lp(a, d, 0.5) + 16, lp(b, e, 0.5) + 30], [d, e], [a + 10, e + 10]], FO, IN, 5)); M(c, [[-196, -120], [-340, -70], [-320, -16], [-200, -20]], FO, IN, 5); N(9, (i) => L(c, -300 + i * 72, 8, [-180, 0, 170][min(2, floor(i / 3))], -240, al(IN, 0.35), 2)); });
+const SH = [ship(PR), ship('#3f8f8a'), ship('#d9a83c')];
+const BG = (c) => { fill(c, LG(c, 0, 0, 0, 700, [0, '#2f5f95'], [0.2, '#8fb4c4'], [0.55, '#f3e4bd'], [1, '#f0b98a'])); C(c, 1560, 330, 120, PR); N(9, (i) => R(c, 0, 420 + i * 26, W, 3, al('#ffffff', 0.25))); M(c, [[60, 620], [260, 470], [380, 410], [480, 460], [760, 620]], '#5f86a8'); M(c, [[300, 455], [380, 410], [470, 455], [420, 480], [380, 452], [340, 482]], FO); };
+const claw = (c, x, y, s, k, t, ph) => at(c, x, y, 0, s, () => { const q = 10 * wave(t, 2, ph); M(c, [[-260, 120], [-170, -10], [-50, -120 - q], [70, -130 - q], [150, -70], [110, -40], [40, -66], [-30, -20], [-60, 60], [20, 120]], k, IN, 7); N(7, (i) => { const a = -2.3 + i * 0.36; C(c, 70 + cos(a) * 92, -60 + sin(a) * 70 - q, 24 - (i % 3) * 5, FO, IN, 5); }); N(7, (i) => { const a = -2.3 + i * 0.36; C(c, 70 + cos(a) * 84, -56 + sin(a) * 62 - q, 20 - (i % 3) * 4, FO); }); N(4, (i) => { c.beginPath(); c.moveTo(-210 + i * 44, 116); c.quadraticCurveTo(-130 + i * 36, -10 + i * 14, 0 + i * 18, -84 + i * 22); pt(c, null, al(FO, 0.8), 6); }); });
+const layer = (c, t, y, a, p, v, k, n) => { const f = (x) => y + a * sin(TAU * ((x / p) - v * t)) + a * 0.3 * sin(TAU * ((x / p) * 2 - v * 2 * t) + 1); band(c, f, k, H, 10); line(c, f, IN, 7); N(n, (j) => line(c, (x) => f(x) + 18 + j * 19 + 4 * sin(x / 70 + j), al(FO, 0.5 - j * 0.09), 5 - j * 0.6)); return f; };
+const DRAW = (c, t) => {
+  N(3, (i) => { const x = fr(t + i / 3) * (W + 700) - 350, y = 130 + i * 70; N(3, (k) => R(c, x - 180 + k * 46, y + k * 22, 330 - k * 46, 15, al(FO, 0.85), 8)); });
+  const f1 = layer(c, t, 690, 18, 480, 2, '#7fa9c0', 2); const pos = [[520, 0.52, 1, 0.3], [1300, 0.66, 2, 0.7]]; pos.forEach(([x, s, k, p]) => { const X = x + 60 * wave(t, 1, p), y = f1(X); at(c, X, y - 46 * s, 0.05 * wave(t, 2, p), 1, () => put(c, SH[k], 0, -60 * s, 0, s)); });
+  const f2 = layer(c, t, 770, 30, 640, 2, '#3f78a4', 3); const X = 930 + 90 * wave(t, 1), y = f2(X); at(c, X, y - 60, 0.06 * wave(t, 2, 0.1), 1, () => put(c, SH[0], 0, -78, 0, 1)); N(9, (i) => { const u = fr(i / 9 + t * 4); C(c, X + 320 + u * 60, y - 10 - 70 * sin(PI * u) * (0.5 + (i % 3) * 0.3), 13 * (1 - u) + 3, FO, IN, 3.5); });
+  layer(c, t, 880, 30, 960, 2, '#2a5a8c', 3); N(3, (i) => { const u = fr(i / 3 + t), x = -320 + u * (W + 640); claw(c, x, 930, 0.95, '#1f4a7a', t, i / 3); }); layer(c, t, 1010, 20, 480, 2, IN, 2);
+  N(5, (i) => { const u = fr(t + i / 5), x = lp(-80, W + 80, u), yy = 240 + i * 36 + 30 * sin(TAU * (u * 2 + i * 0.2)), q = 18 * wave(t, 8, i * 0.3); M(c, [[x - 48, yy - q], [x - 16, yy - 6], [x, yy + 3], [x + 16, yy - 6], [x + 48, yy - q], [x + 8, yy + 8], [x - 8, yy + 8]], FO, IN, 4); });
+};
+const FG = (c) => grain(c, 0.12, 4);
+export const G0882TeaClippers = () => <Scene bg={BG} d={DRAW} fg={FG} />;
