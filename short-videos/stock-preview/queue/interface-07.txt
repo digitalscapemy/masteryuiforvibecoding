@@ -8,3 +8,13 @@ U0307-ChromeBubbleUI
 U0308-SunsetGridPanels
 U0309-PhosphorConsole
 U0310-LeatherPlannerApp
+U0311-PaperSheetUI
+U0312-SquiggleUI
+U0313-RedCirclePoster
+U0314-GildedDecoUI
+U0315-WhiplashFrameUI
+U0316-PrimaryBlocksUI
+U0317-InventoryPixels
+U0318-MercuryToggle
+U0319-IridescentPass
+U0320-PuffyButtons
