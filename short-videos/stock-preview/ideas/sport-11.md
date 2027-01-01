@@ -1,0 +1,51 @@
+# sport-11: bulu tangkis, raket, trofi, pingat, haiwan bertanding (P0501–P0550)
+- P0501-ShuttleExplodedView: bahagian bola terpisah: gabus, jalur, benang, enam belas bulu | bahagian terpisah dan bercantum sambil berputar | pameran kejohanan | tiga suku | 3D kanvas | putih, hijau | kanan
+- P0502-CorkCrossSection: keratan gabus menunjukkan tangkai bulu tertanam | lapisan terbuka, butir gabus berkilau | panel muzium sukan | keratan | keratan rentas | tan, hijau | kiri
+- P0503-GooseFeatherGrading: bulu angsa disusun ikut lengkung di atas konveyor | konveyor gerak satu langkah, imbasan cahaya | kilang bola rasmi | atas | isometrik | putih, teal | atas
+- P0504-ThreadStitchingWheel: roda menjahit benang keliling tangkai bulu | putaran langkah, jarum naik turun | kilang | dekat | mekanikal vektor | merah jambu, kelabu | kiri
+- P0505-TubePackingLine: bola masuk ke dalam tiub kadbod | bola jatuh satu demi satu, penutup menutup, tiub bergerak | bekalan kejohanan | sisi | pastel rata | kuning, biru | atas
+- P0506-StringingMachine: mesin pemasang tali memegang bingkai | pengapit berputar, tali dianyam bertambah | bilik servis arena | atas | top-down | grafit, merah | kanan
+- P0507-TensionDial: dail penunjuk tegangan tali tanpa angka | jarum naik turun, tali berkilat | bengkel | dekat | skeuomorfik | hitam, loyang | kiri
+- P0508-GripTapeWrap: pita getah melilit pemegang | lilitan naik berpusing tanpa henti | bilik persalinan | dekat | makro bergradien | turquoise, putih | kanan
+- P0509-HeatMoldPress: acuan panas membentuk bingkai raket | acuan buka tutup, haba berkilau | kilang | depan | thermal | hitam, oren panas | atas
+- P0510-CarbonWeaveSheet: helaian gentian karbon beralun | tenunan berkilat mengikut alun | bahan raket | makro | tekstil makro | hitam, perak | penuh
+- P0511-RacketCarousel: paparan raket warna-warni berputar | karusel bergerak perlahan | gerai expo kejohanan | depan | 3D minimal pastel | pelangi pastel | atas
+- P0512-ThermoBagUnzip: beg peralatan memanjang dengan zip terbuka | zip bergerak, raket terkeluar sedikit, reben berayun | bangku bilik persalinan | depan | vektor rata | navy, limau | atas
+- P0513-GoldenShuttleTrophy: trofi bola emas atas tapak marmar | trofi berputar, kilau menyapu | pentas akhir | rendah | 3D kanvas | emas, hitam | kiri
+- P0514-CrystalRacketAward: anugerah kristal berbentuk raket | pembiasan warna bergerak, pancaran | meja hadiah | depan | kristal low-poly | biru, prisma | kanan
+- P0515-MedalTrioSway: tiga pingat bulu silang tergantung reben | berayun berbeza fasa, kilat bergerak | rak majlis | depan | bergantung bergradien | emas, perak, gangsa | bawah
+- P0516-CrossedRacketsCup: piala besar diapit raket silang | bintang kecil berputar, lilitan daun bergerak | emblem kejuaraan | depan | emblem retro | hijau botol, emas | sisi
+- P0517-TrophyCabinetGlow: almari kaca penuh piala pelbagai bentuk | lampu rak menyala bergilir, pantulan lalu | lobi kelab | depan | flat bergradien | kayu, kuning | penuh
+- P0518-MedalStampingPress: mesin menekan corak bulu pada cakera logam | penekan turun, cakera siap bergerak | kilang pingat | sisi | mekanikal vektor | grafit, emas | kiri
+- P0519-GlowNylonShuttle: bola nilon LED untuk main malam | warna LED beralih, bola berputar | taman malam festival | dekat | neon | pink, cyan | kiri
+- P0520-RhinoBeetleSmash: kumbang badak menghayun raket di tunggul kayu | tanduk menghayun, bola melambung | arena hutan | sisi | buku cerita | coklat, hijau | atas
+- P0521-MantisServe: cengkadak memegang raket daun | kaki depan servis, antena bergerak | gelanggang rumput embun | sisi | botanikal vintaj | hijau, krim | kanan
+- P0522-AntTeamCarry: pasukan semut mengusung bola ke podium gula | semut berbaris berjalan, bola terangguk | lantai taman | sisi | siluet | oren senja, hitam | atas
+- P0523-ButterflyGardenShuttle: rama-rama hinggap pada bola seperti bunga | sayap mengepak, putik terbuka | taman | dekat | cat air | lilac, kuning | atas
+- P0524-CatWatchingRally: kucing mengikut bola dengan mata di belakang net | kepala dan ekor bergerak ikut bola | halaman rumah | depan | kartun tebal | oren, hijau | atas
+- P0525-PenguinDoubles: empat penguin bermain beregu atas ais | raket bergilir, lompatan kecil | Antartika | sisi | vektor rata | biru ais, oren | atas
+- P0526-FrogLeapSmash: katak melompat memukul dari daun teratai | lompatan, riak air | kolam | sisi | pad pensel warna | hijau, pink | kiri atas
+- P0527-BunnyRacketPractice: arnab melantun bola di padang bunga | lompat kecil, telinga terayun | padang musim bunga | sisi | felt | pink, hijau | atas
+- P0528-ElephantTrunkServe: gajah memegang raket dengan belalai | belalai mengayun, telinga mengibas | sabana kejohanan | sisi | geometri rata | kelabu, kuning | kiri
+- P0529-SquirrelShuttleHoard: tupai menyimpan bola dalam lubang pokok | tupai angguk, bola masuk, daun gugur | hutan luruh | sisi | papercut | karat, coklat | kanan
+- P0530-WrenNestShuttle: burung kecil bersarang dalam bola terbalik | anak burung membuka paruh, daun bergerak | dahan di luar dewan | dekat | gouache | hijau lembut, krim | kiri
+- P0531-ProudGoosePodium: angsa berpingat berdiri atas podium pertama | leher melengkung bangga, konfeti | majlis hadiah | depan | clay | putih, merah | sisi
+- P0532-OctopusEightRackets: sotong kurita memegang lapan raket | setiap lengan mengayun, bola mengelilingi | final laut | depan | kartun tebal | ungu, oren | sudut
+- P0533-HoneycombShuttleBees: lebah mengisi sarang dengan bola kecil | lebah terbang orbit, sel menyala | sarang | dekat | corak geometri | madu, hitam | kanan
+- P0534-DandelionShuttleSeeds: dandelion yang bijinya bola kecil | biji terlepas ditiup, kepala kembali penuh | padang senja | dekat | silhouette lembut | oren pic | kanan
+- P0535-FeatherLotusBloom: teratai mekar daripada bulu putih | kelopak buka tutup, pantulan air | kolam malam pembukaan | tiga suku | ukiran kertas 3D | putih, nila | atas
+- P0536-ShuttleRocketLaunch: bola sebagai roket berlepas dari gelanggang | api, asap, getaran, bintang turun | pad pelancaran | depan | retro sci-fi | merah, teal | sisi
+- P0537-PendantShadeLamps: lampu siling berbentuk skirt bulu | berayun perlahan, cahaya malap terang | kafe kelab | depan | bergantung bergradien | hangat, hijau tua | bawah
+- P0538-FeatherJellyfish: obor-obor berkubah gabus dengan skirt bulu | mengembang menguncup naik | laut dalam | depan | bioluminesen | nila, cyan | sisi
+- P0539-MusicBoxShuttle: bola menari atas kotak muzik | silinder dan bola berputar, kunci berpusing | meja hadiah | tiga suku | skeuomorfik | merah jambu, emas | kiri
+- P0540-RobotArmRacketLab: lengan robot menguji ayunan raket | lengan bersendi mengayun berulang, graf titik | makmal peralatan | sisi | sains rata | putih, oren | kiri atas
+- P0541-XrayLuggageRacket: beg sukan melalui pengimbas lapangan terbang | beg bergerak dalam pengimbas, warna x-ray | perjalanan pasukan | sisi | x-ray | oren, biru, hijau | atas
+- P0542-CourtShoesSqueak: sepasang kasut gelanggang melangkah sendiri | langkah sisi, percik habuk | garis servis | rendah | pop art | merah, putih, biru | atas
+- P0543-KitFlatlay: susunan rapi peralatan perlawanan | setiap barang berputar ke tempat ikut grid | atas meja | atas | knolling top-down | mustard, putih | kanan
+- P0544-AbacusPointCounter: sempoa manik sebagai pengira mata | manik meluncur satu demi satu | meja penjaga mata kampung | depan | kayu | kayu, merah, biru | atas
+- P0545-TossCoinSpin: syiling undian berukir bola berputar | lambungan berputar, kilau | sebelum sepak mula | dekat | 3D kanvas | perak, hijau | kanan
+- P0546-BalanceScaleFeathers: neraca menimbang bola dengan gram kecil | lengan neraca berayun seimbang | pemeriksaan rasmi | depan | ukiran vintaj | loyang, krim | atas
+- P0547-StringReelSpools: gelendong tali pelbagai warna berputar | tali ditarik melintas membentuk jalur | kedai servis | depan | pop art | warna terang | bawah
+- P0548-GiantShuttleSkyline: bola gergasi mendarat di plaza bandar mini | kereta kecil mengelilingi, lampu berkelip | tugu kejohanan | isometrik | isometrik | pastel bandar | atas
+- P0549-SnailSlowRally: dua siput bermain sangat perlahan | bola merentas perlahan, mata siput mengikut | atas cendawan selepas hujan | sisi | clay | ungu, hijau | atas
+- P0550-PeacockRacketTail: merak mengembangkan ekor daripada raket kecil | ekor kembang kuncup, bulu berkilau | taman istana | depan | art nouveau | biru, emas | sudut

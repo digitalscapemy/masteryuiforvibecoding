@@ -1,0 +1,51 @@
+# sport-10: badminton gerakan dan fizik, mata kejohanan tanpa pemain (P0451–P0500)
+- P0451-SmashCometTrail: pukulan smash menjunam dengan ekor komet | junaman berulang, percik bara | arena final gelap | sisi | cahaya zarah | hitam, oren | kiri
+- P0452-SoftDropShot: pukulan drop jatuh lembut tepat selepas jaring | lengkung perlahan, bayang mengecil bertemu | dewan pastel | sisi | cat air | lilac, hijau | atas
+- P0453-NetCordBalance: bola teragak atas pita net pada mata penentu | bergolek kiri kanan di atas pita | final | makro | makro bokeh | teal, putih | atas
+- P0454-AirflowStreamlines: garisan aliran melalui skirt bulu | garis mengalir, kelajuan berwarna | makmal sukan | sisi | visualisasi CFD | pelangi atas navy | atas
+- P0455-StrobeClearArc: pukulan clear dirakam berbilang dedahan | bayang strobo menyala berturutan di lengkung | arena gelap | sisi | strobo | hitam, putih, cyan | bawah
+- P0456-FiveShotPaths: lima laluan pukulan dari satu titik | titik bergerak serentak di lima lengkung | carta jurulatih | sisi | infografik | krim, lima warna | atas
+- P0457-TurnoverDiagram: bola berbalik gabus ke depan selepas dipukul | urutan fasa berputar dengan anak panah | lukisan teknikal | sisi | blueprint | biru, putih | bawah
+- P0458-StringbedImpact: permukaan tali melendut menerima hentaman | tali melentur dan memantul, riak | saat kena | makro condong | 3D kanvas | hitam, kuning limau | kiri
+- P0459-InkVortexWake: pusaran belakang objek bergerak sebagai dakwat | gulungan vorteks mengalir ke kanan | latar putih | sisi | dakwat marbling | nila, putih | atas
+- P0460-ParachuteDragPair: skirt bulu dibanding payung terjun | kedua-dua turun berayun melepasi awan | langit | depan | papercut | biru langit, merah | tengah
+- P0461-VerticalWindTube: bola terapung dalam tiub angin menegak | naik turun seimbang, zarah naik | stesen ujian rasmi | depan | sains rata | pudina, putih | kiri
+- P0462-RearSpinView: bulu dilihat tepat dari belakang berputar | putaran simetri enam belas bilah | laluan ke gelanggang | belakang | makro simetri | putih, biru malam | penuh
+- P0463-TumblingNetShot: bola berguling-guling melintasi net rendah | jungkir balik atas net | papan kapur taktik | sisi | kapur | hijau papan, putih | atas
+- P0464-MangaSmashFrame: panel aksi garis laju dengan bola menerkam lensa | garis laju berdenyut, bola membesar bergegar | panel komik | depan | manga hitam putih | hitam, putih, merah | tepi
+- P0465-MatchPointFreeze: bola tergantung di udara ketika masa terhenti | debu melayang, kamera mengelilingi separuh | mata kejohanan | dekat | sinematik bergradien | ambar, hitam | kanan
+- P0466-ShortServeLine: raket menolak servis pendek satu garisan | garisan berterusan dilukis membentuk ayunan | latar krim | sisi | line art satu garis | hitam atas krim, merah | kanan
+- P0467-RallyMetronome: rali ulang alik selaras bandul metronom | bandul dan bola berayun serentak | meja studio | depan | 3D minimal pastel | kuning, biru | atas
+- P0468-ChalkLineLanding: gabus jatuh tepat pada garis kapur | debu kapur meletup dan turun | gelanggang simen kejohanan | makro rendah | makro bokeh | kelabu, putih, hijau | atas
+- P0469-LandingHeatmap: peta haba taburan titik jatuh | titik baru jatuh, warna panas mengembang | analisis perlawanan | atas | data haba | ungu, kuning | kanan
+- P0470-SixCornerFootwork: laluan kaki enam penjuru dari tengah | denyut cahaya keluar masuk enam arah | latihan kejohanan | atas | light painting | hitam, hijau elektrik | kanan
+- P0471-SwingChronophoto: kipas dedahan berbilang satu ayunan raket | bayang raket menyala mengikut ayunan | studio lama | sisi | kronofotografi sepia | sepia | kiri bawah
+- P0472-DuelingRackets: dua raket bermain sendiri tanpa pemain | raket mengayun, bola berpindah | arena kartun | sisi | kartun tebal | merah lawan biru | atas
+- P0473-ShuttleLauncher: mesin pelancar automatik di gelanggang latihan | corong memusing, tembakan berentak | kem kejohanan | isometrik | isometrik | oren, kelabu | kanan atas
+- P0474-MultiFeedShower: latihan hujan berpuluh bola ke arah lensa | bola melayang melepasi kamera | dewan latihan | depan | 3D kanvas | biru, putih | tengah
+- P0475-KeepUpBounce: bola dilambung menegak berulang atas satu raket | lantun naik turun, raket condong | sudut pemanasan | sisi | pastel rata | pic, hijau laut | kiri
+- P0476-CrosswindLeaves: bola hanyut ditiup angin lintang bersama daun | laluan melengkung, daun berputar | gelanggang taman musim luruh | sisi | gouache | oren, hijau zaitun | atas
+- P0477-ForceVectorBoard: anak panah graviti dan seretan pada bola | anak panah memanjang memendek ikut laju | papan hitam jurulatih | sisi | kapur | hitam, kuning | kanan
+- P0478-PressureIsobars: jalur tekanan udara di hadapan gabus | jalur isobar mengembang, warna beralih | simulasi | sisi dekat | data haba | biru ke merah | atas
+- P0479-ImpactSoundRings: cincin bunyi dari detik pukulan | gelang bergelombang merebak, zarah berbaris | arena senyap | depan | op-art cincin | hitam, putih, kuning | tengah
+- P0480-SkirtFlexXray: skirt bulu mengecut di bawah tekanan smash | diameter mengecil dan mengembang, tangkai melentur | imbasan makmal | sisi | x-ray | hitam, biru sinar | kanan
+- P0481-FilmstripTumble: jalur filem dengan bingkai bola berputar | jalur bergerak tepat satu bingkai, putaran berterusan | bilik suntingan | condong | retro filem | hitam, krim, merah | atas bawah
+- P0482-DominoShuttleRow: barisan bola berdiri rebah seperti domino | rebah berturutan, bangun semula | lantai final | condong | 3D kanvas | merah, putih | atas
+- P0483-PlanetOrbitLob: lob mengelilingi planet kecil bergelanggang | orbit elips, bulan berputar | angkasa | depan | buku cerita | ungu, kuning | tepi
+- P0484-RacketWindTunnel: kepala raket dalam terowong angin berasap | benang asap berpecah melalui tali | makmal aerodinamik | sisi | volumetrik | kelabu, hijau laser | atas
+- P0485-HighLobOverStadium: lob melambung melepasi bumbung stadium ke arah bulan | naik dan turun melepasi awan | stadium malam | lebar | papercut | nila, perak | kiri
+- P0486-PaintSplashSmash: hentaman bertukar jadi percikan cat | cat meletup dan kembali, titis terbang | latar putih acara | sisi | percikan cecair | magenta, cyan, kuning | kiri
+- P0487-StringHarpWaves: tali raket bergetar sebagai gelombang berdiri | harmonik berbeza setiap tali | layar osiloskop | dekat | osiloskop | hijau fosfor | bawah
+- P0488-RallyPathKnot: laluan rali penuh ditenun jadi simpulan reben | simpulan berputar perlahan, titik berlari | galeri | 3D | reben 3D | gradien pink-oren | sisi
+- P0489-DeceptionTwoPaths: helah satu pukulan dua kemungkinan laluan | laluan bertukar antara padu dan putus-putus | papan taktik | atas | Swiss minimal | merah, putih, hitam | kanan
+- P0490-GamePointLamp: lampu meja pengadil dan bola dalam tiub terbuka sebelum mata akhir | lampu berdenyut merah, asap nipis | meja pengadil | dekat | noir | hitam, merah | kiri
+- P0491-DiveCamView: pandangan dari atas bola menjunam ke gelanggang | gelanggang berpusing mendekat dan menjauh | arena | POV | 3D kanvas | biru royal, kuning | tepi
+- P0492-CourtPinball: mesin pinball bertema gelanggang | bola melantun antara bumper, lampu menyala | arked kejohanan | atas condong | arked retro | ungu, oren | kanan
+- P0493-WoodenAutomaton: automata kayu engkol menggerakkan dua raket kecil | sesondol berputar, raket bergilir pukul | meja tukang | depan | kayu | kayu, teal | atas
+- P0494-IceSheetBreakthrough: bola menembusi kepingan ais | serpihan keluar dan bercantum semula | arena ais | sisi | kristal low-poly | biru ais | kiri
+- P0495-PondSurfaceTouch: bulu menyentuh permukaan kolam | riak bulatan merebak, pantulan herot | taman acara pagi | dekat rendah | atmosfera bergradien | hijau tenang | atas
+- P0496-ParticleDissolve: bola terurai jadi ribuan zarah dan kembali | zarah terbang ikut angin lalu bercantum | pentas digital | depan | cahaya zarah | biru elektrik, putih | kanan
+- P0497-MagneticFieldRackets: dua raket sebagai kutub medan garis | garis medan mengalir, bola di tengah terapung | poster sains final | depan | garis medan | merah, biru, krim | atas
+- P0498-WinningPointBurst: bola mencecah lantai dan konfeti meletup | konfeti naik dan jatuh, lampu berkelip | saat juara | rendah | konfeti kanvas | emas, merah, hijau | atas
+- P0499-NetCatchBulge: net membonjol menangkap bola laju | kain jaring tertolak dan melantun balik | final | tiga suku | hologram wireframe | pink, hitam | kiri
+- P0500-MobiusCourtRally: gelanggang berbentuk jalur mobius dengan bola berlari tanpa henti | jalur berputar, bola menyusur | ruang mustahil | 3D | ukiran garis | hijau tua, krim | sisi
