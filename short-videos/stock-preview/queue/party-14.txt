@@ -8,3 +8,13 @@ C0657-AlpineLake
 C0658-PapercutBursts
 C0659-PixelBursts
 C0660-ShellCutaway
+C0661-MortarFan
+C0662-FountainGarden
+C0663-DaytimeSmoke
+C0664-DandelionBurst
+C0665-AnemoneBursts
+C0666-FortressRiver
+C0667-SteelWoolOrbit
+C0668-AnvilSparks
+C0669-SaturnRings
+C0670-PalmBurst
