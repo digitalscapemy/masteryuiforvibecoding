@@ -8,3 +8,13 @@ C0507-FoldingSeats
 C0508-LedWallStage
 C0509-TrussRig
 C0510-RibbonMic
+C0511-FlashTripods
+C0512-CameraJib
+C0513-HeadTable
+C0514-CeremonialGong
+C0516-GoldShovels
+C0517-LaunchOrb
+C0519-GalaTables
+C0520-SummitTable
+C0515-PlaqueUnveil
+C0518-PlainPennants
