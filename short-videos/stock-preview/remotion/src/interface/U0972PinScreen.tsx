@@ -1,0 +1,7 @@
+import {TAU} from '../lib';
+import {Cv, mix, P} from './U0801LoadSeesaw';
+const S = 24, draw = (p: P, t: number) => {
+  p.bg('#1c242d'); const c = p.c; for (let j = -1; j < 47; j++) for (let i = -1; i < 82; i++) { const x = i * S + (j % 2 ? S / 2 : 0), y = j * S, a = TAU * t; // dua bentuk timbul: bulat & segi empat bulat bergerak
+    const bl = (cx: number, cy: number, R: number) => { const d = Math.hypot(x - cx, y - cy) / R; return d < 1 ? Math.sqrt(1 - d * d) : 0; }, sq = (cx: number, cy: number, w: number, h: number) => { const dx = Math.max(0, Math.abs(x - cx) - w), dy = Math.max(0, Math.abs(y - cy) - h), d = Math.hypot(dx, dy); return d < 60 ? 0.5 + 0.5 * Math.cos((d / 60) * Math.PI) : 0; }; const h = Math.max(bl(620 + Math.cos(a) * 290, 520 + Math.sin(a) * 210, 270), 0.72 * sq(1330 - Math.cos(a) * 240, 560 - Math.sin(a) * 190, 190, 110), 0.14 + 0.13 * Math.sin(x * 0.012 + y * 0.008 - TAU * 2 * t)); const q = 6.4 + h * 4.2, ox = h * 9, oy = h * 13; c.fillStyle = 'rgba(4,8,12,0.55)'; c.beginPath(); c.arc(x + 3 + ox, y + 5 + oy, q, 0, TAU); c.fill(); c.fillStyle = mix('#3b4b5a', '#7f99b3', h); c.beginPath(); c.arc(x - ox * 0.1, y - oy * 0.1, q, 0, TAU); c.fill(); c.fillStyle = mix('#66788a', '#f4f9ff', h); c.beginPath(); c.arc(x - ox * 0.45, y - oy * 0.45, q * 0.82, 0, TAU); c.fill(); c.fillStyle = mix('#8fa3b5', '#ffffff', h); c.beginPath(); c.arc(x - ox * 0.45 - q * 0.26, y - oy * 0.45 - q * 0.3, q * 0.3, 0, TAU); c.fill(); } p.vig(0.45, '#05080c');
+};
+export const U0972PinScreen = () => <Cv draw={draw} />;
