@@ -1,0 +1,52 @@
+# sport-20: basikal poster, seni, isometrik, corak, infografik, retro (P0951–P1000)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- P0951-SwissWheelPoster: poster bulatan roda separuh bingkai | jejari berputar jadi blok warna | poster event | potong besar | Swiss modernis | merah, putih, hitam | kiri
+- P0952-ConstructivistWedge: basikal atas baji pepenjuru merah | baji mara, roda berputar | poster revolusi sukan | pepenjuru | konstruktivis | merah, hitam, krim | sudut
+- P0953-DecoAlpsPoster: basikal di kaki gunung poster pelancongan lama | sinar matahari berputar, awan | alps | rendah | poster deco | biru, pic, hijau | atas
+- P0954-RisoWheels: tindihan roda berwarna tak sejajar | tiga roda bergerak dan bertindih warna | kertas kasar | depan | risograf halftone | biru, merah jambu, kuning | tepi
+- P0955-LinocutClimber: basikal mendaki cerun garis ukiran | garis cukilan mengalir menuruni cerun | gunung | sisi | linocut | hijau tua, krim | atas
+- P0956-WaveRide: basikal di atas ombak gergasi | ombak bergulung, buih cakar | laut | sisi | ukiyo-e | indigo, krim, merah | langit
+- P0957-BauhausAssemble: bulatan, segi tiga dan garis bercantum jadi basikal | bentuk bergerak masuk membina basikal | latar krim | sisi | Bauhaus | primer, krim | atas
+- P0958-SpokeMoire: dua set jejari bertindih menghasilkan moire | putaran berlawanan | penuh bingkai | depan | moire garis | hitam, putih, lime | tiada
+- P0959-SeventiesStripes: jalur retro melengkung jadi jalan dan roda | jalur mengalir ke dalam roda | poster 70an | sisi | retro 70an | jingga, perang, mustard | kiri atas
+- P0960-MemphisVelo: bahagian basikal dalam bentuk ceria | hendal, pelana, gear melompat | latar pastel | depan | Memphis | pastel, hitam | tengah
+- P0961-OneLineBike: satu garis berterusan melukis basikal | garis dilukis dan dipadam | kertas kosong | sisi | satu garis | putih, hitam, merah | sekeliling
+- P0962-QuilledWheel: roda dan gear daripada gulungan kertas | lingkaran kertas mengembang dan berputar | kad | depan | quilling | pelangi, putih | sudut
+- P0963-IsoTownRace: bandar mini dengan litar lumba basikal | basikal kecil beredar antara blok rumah | bandar mini | isometrik | isometrik siang | pastel, asfalt | sudut
+- P0964-SpringToyTrack: basikal timah mainan pada trek berputar | kunci pegas berputar, basikal beredar | meja kayu | tiga suku | mainan timah | merah, biru, emas | tengah
+- P0965-PopUpBook: buku pop-up membuka laluan gunung dan basikal | halaman terbuka, gunung naik | meja | depan | pop-up kertas | krim, hijau, merah | atas
+- P0966-RouteMap: peta laluan peringkat dengan garis bercahaya | garis laluan dilukis, penanda melantun | peta topografi | tegak atas | infografik kartografi | hijau pudar, magenta | kanan
+- P0967-StageProfile: graf profil ketinggian jadi gunung berwarna | basikal merayap sepanjang profil, kawasan terisi | panel data | sisi | infografik kawasan | navy, gradient panas | atas
+- P0968-PulsePeaks: garis degupan jantung menjadi banjaran didaki basikal | garis nadi bergerak, basikal menuruti | latar gelap | sisi | garis bercahaya | hitam, merah, putih | atas
+- P0969-StageTiles: grid jubin ikon jenis peringkat | jubin terbalik bergilir menunjukkan gunung, pecut, batu | papan jadual | depan | flip tile ikon | pelbagai pastel | tiada
+- P0970-CogTessellation: tessellation gear bergigit memenuhi bingkai | semua gear berputar berlawanan | penuh bingkai | depan | corak mekanikal | teal, tembaga | tiada
+- P0971-CelticChain: simpulan rantai basikal tidak berhujung | pautan mengalir dalam simpulan | latar kulit | depan | simpulan Celtic | hijau, emas | tengah
+- P0972-BikeWallpaper: corak ulang basikal pelbagai jenis | baris bergerak berlawanan arah | penuh bingkai | sisi | corak tekstil | navy, mustard, krim | tiada
+- P0973-HandlebarAntlers: hendal dan pelana disusun sebagai kepala banteng di dinding galeri | cahaya menyapu, bayang bergerak | galeri seni | depan | still life minimal | putih, kulit | kanan
+- P0974-SpokeMandala: mandala daripada hab, jejari dan pautan | lapisan berputar berlawanan | penuh tengah | depan | mandala garis | ungu, emas | sudut
+- P0975-NeonBikeSign: papan neon basikal menyala berperingkat | tiub menyala urutan, roda berputar | dinding bata | sisi | neon | merah jambu, sian | kanan
+- P0976-RimTunnel: terowong rim roda tak berkesudahan | rim mengembang ke kamera dan berputar | abstrak | satu titik | geometri synthwave | ungu, jingga | tengah
+- P0977-GlassPeloton: tingkap kaca warna tiga basikal di bawah matahari | cahaya bergerak merentas kaca | bingkai plumbum | depan | kaca warna | permata | tiada
+- P0978-TileMosaicWheel: mozek jubin lantai berbentuk roda besar | gelombang kilau merebak ikut gelang | lantai dataran | tegak atas | mozek | biru laut, putih, emas | tengah
+- P0979-StitchedBike: basikal disulam pada kain denim | benang menjahit laluan, roda berpusing langkah | denim | sisi | sulaman | denim, merah, putih | kanan
+- P0980-KnitPattern: corak sweater kait bermotif basikal dan gunung | corak naik berbaris | kain bulu | depan | kait | merah, krim, hijau | tiada
+- P0981-BatikVelo: batik roda, sulur dan awan | canting mengalir, warna meresap | kain | depan | batik | soga perang, nila | tengah
+- P0982-KilimCranks: kilim geometri gear dan hendal | jalur motif beralih berlawanan | permaidani | depan | tenunan kilim | merah bata, teal | tiada
+- P0983-PixelRoadRace: lumba basikal gaya permainan lama | latar parallax, basikal pixel berlumba | jalan pantai | sisi | pixel art | senja 16 warna | langit
+- P0984-VoxelHill: bukit voxel dengan jalan spiral dan basikal | bukit berputar, basikal mendaki | pulau terapung | isometrik | voxel | hijau, langit | sekeliling
+- P0985-LowPolyTurntable: basikal wireframe berputar penuh atas grid | putaran 360, sudut berkilau | ruang digital | orbit | wireframe 3D | hitam, sian | sisi
+- P0986-PennyBlueprint: pelan teknikal basikal roda besar | garisan dimensi dilukis, roda berputar | kertas biru | sisi | blueprint | biru, putih | kanan
+- P0987-ChalkTactics: papan hitam strategi kumpulan pecut | anak panah kapur bergerak, basikal kapur bertukar tempat | papan hitam | tegak atas | kapur | hijau papan, putih | sudut
+- P0988-AquarelleBike: basikal cat air muncul dari tompok warna | warna merebak dan surut | kertas cat air | sisi | cat air basah | pelangi lembut | atas
+- P0989-SumiSprint: sapuan berus menjadi basikal laju | sapuan meluncur, titisan dakwat | kertas beras | sisi | sumi-e | hitam, merah cap | kiri
+- P0990-StampSheet: helaian setem bermotif basikal | setem bergilir timbul bergerak | helaian setem | depan | setem gravur | pastel dakwat | tiada
+- P0991-EventPass: pas masuk event kosong di tali leher | pas berpusing, hologram berubah | latar kabur venue | depan | produk 3D | hitam, holografik | kiri
+- P0992-PopCardInvite: sampul undangan terbuka mengeluarkan kad basikal | kad naik, roda putar, confetti kertas | meja | depan | kraf kertas 3D | krim, merah, emas | atas
+- P0993-BannerBackdrop: latar sepanduk kosong dengan jalur laju dan roda separa | jalur meluncur, roda berputar di sudut | sepanduk event | depan | grafik korporat sukan | biru, hijau limau | tengah
+- P0994-MatchboxLabel: label kotak mancis lama basikal bersayap | sayap mengepak, sinar berputar | label vintaj | depan | litografi vintaj | merah, krim, hijau | bingkai
+- P0995-BikeEvolution: evolusi basikal dari kayu hingga aero | basikal berganti berturutan di garis masa | muzium | sisi | infografik sejarah | sepia ke neon | atas
+- P0996-ZoetropeWheel: zoetrope dengan bingkai basikal animasi | dram berputar, gambar hidup | meja antik | tiga suku | alat optik antik | sepia, merah | atas
+- P0997-ZenSandTracks: dua roda melukis corak dalam pasir zen | jejak berpusar terbentuk dan diratakan | taman pasir | tegak atas | relief pasir | pasir, slate | kiri
+- P0998-MangaSpeed: garis laju komik memusat ke roda | garis berdenyut, tona titik bergerak | panel komik | depan | manga | hitam putih, merah | tengah
+- P0999-KineticSculpture: arca kinetik daripada roda basikal | berpuluh roda berputar ditiup angin | taman arca | rendah | arca siluet berwarna | langit, karat | langit
+- P1000-ParticleBike: zarah cahaya membentuk basikal lalu terurai | zarah berkumpul dan bertaburan | ruang gelap | sisi | zarah canvas | hitam, emas, biru | sekeliling
