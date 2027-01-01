@@ -5,7 +5,7 @@ import {arr, C, G, mod, P2, S, sm} from './kit1720';
 /** Vektor instruksional: lengan caliper mengapit rim, kabel tertarik, anak panah daya. */
 const BL = '#1f4f8f', RD = '#e2483d', CR = '#f7efdd', IK = '#1c2733';
 export const P0854RimBrakePads: React.FC = () => {
-  const t = useT(), q = mod(t * 2), k = sm(0.08, 0.3, q) * (1 - sm(0.58, 0.82, q)), a = 9 * (1 - k), pull = 26 * k;
+  const t = useT(), q = mod(t * 2), k = sm(0.08, 0.3, q) * (1 - sm(0.58, 0.82, q)), a = 6 * (1 - k), pull = 26 * k;
   const arm = (s: number) => <g transform={`translate(1060 330) rotate(${-s * a}) scale(${s} 1)`} stroke={IK} strokeWidth={6} strokeLinejoin="round"><path d={C([[-16, -40], [60, -64], [190, -30], [270, 90], [262, 240], [226, 352], [168, 350], [196, 236], [196, 130], [130, 46], [40, 22], [-20, 34]], true)} fill={s > 0 ? BL : '#2f6cb8'} /><path d="M70 -36C170 -20 226 60 232 150" stroke="#9cc2ea" strokeWidth={10} fill="none" strokeLinecap="round" /><rect x={100} y={300} width={92} height={74} rx={12} fill="#8d99a6" /><path d="M58 292H112V384H58Q66 338 58 292Z" fill={RD} /><path d="M70 306V370M84 304V372" strokeWidth={5} /><circle cx={146} cy={337} r={19} fill={CR} /><path d="M138 337h16M146 329v16" strokeWidth={5} /></g>;
   const arr2 = (x: number, d: number) => <path d={`M${x} 667h${d * (70 + 20 * k)}m${-d * 28} -24l${d * 28} 24l${-d * 28} 24`} stroke={RD} strokeWidth={16} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={0.2 + 0.8 * k} />;
   return <S bg={CR}>

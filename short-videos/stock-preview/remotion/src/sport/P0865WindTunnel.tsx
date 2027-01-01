@@ -1,0 +1,19 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {al, arr, Bike, Ctx, Cv, G, lg, mod, rg, S} from './kit1720';
+
+/** Basikal aero dalam terowong angin; garis asap melengkung mengikut bentuk. */
+const BX = 900, BY = 820, BS = 1.55, TOP = BY - 190 * BS - 70;
+const sy = (y0: number, x: number, t: number, i: number) => { const d = (x - (BX + 20)) / 470, g = Math.exp(-(d ** 4)), mid = BY - 110 * BS, rel = (y0 - mid) / 300, push = Math.sign(rel || 1) * g * Math.max(0, 1 - Math.abs(rel)) ** 1.3 * 190, dn = x < BX - 300 ? ((BX - 300 - x) / 900) : 0, turb = Math.abs(rel) < 0.75 ? dn * 44 * (0.6 * Math.sin(TAU * (x / 210 + t * 4) + i * 0.9) + 0.4 * Math.sin(TAU * (x / 118 + t * 6) + i * 1.9)) : 0; return y0 + push * (x < BX - 300 ? Math.exp(-dn * 2) : 1) + turb; };
+const smoke = (front: boolean) => (c: Ctx, t: number) => { c.lineCap = 'round'; for (let i = 0; i < 40; i++) { if ((i % 3 === 0) !== front) continue; const y0 = TOP - 90 + i * 15.5, n = 84; for (let k = 0; k < n; k++) { const x = W + 20 - k * 24, x2 = x - 24, d = mod((k / n) * 3 + t * 9 + i * 0.37), o = (0.18 + 0.5 * Math.sin(Math.PI * d) ** 2) * (front ? 0.55 : 0.8); c.strokeStyle = al(i % 9 === 0 ? '#58c8ff' : '#ffffff', o); c.lineWidth = 2.2 + 1.6 * Math.sin(Math.PI * d); c.beginPath(); c.moveTo(x, sy(y0, x, t, i)); c.lineTo(x2, sy(y0, x2, t, i)); c.stroke(); } } };
+const back = (c: Ctx, t: number) => { c.fillStyle = lg(c, 0, 0, 0, H, [[0, '#0b1118'], [0.5, '#16222e'], [1, '#080c11']]); c.fillRect(0, 0, W, H); for (let i = 0; i < 9; i++) { c.strokeStyle = '#25394b'; c.lineWidth = 3; c.strokeRect(-60 + i * 240, 60, 240, 800); c.fillStyle = '#2f4a60'; for (const [a, b] of [[20, 20], [220, 20], [20, 780], [220, 780]]) { c.beginPath(); c.arc(-60 + i * 240 + a, 60 + b, 5, 0, TAU); c.fill(); } } const g = rg(c, 1000, 40, 900, [[0, '#9fdcff55'], [1, '#9fdcff00']]); c.fillStyle = g; c.fillRect(0, 0, W, H); for (let i = 0; i < 3; i++) { c.fillStyle = al('#dff4ff', 0.85 + 0.1 * wave(t, 1, i * 0.3)); c.fillRect(420 + i * 420, 30, 260, 12); }
+  c.save(); c.translate(1830, 470); c.scale(0.4, 1); c.strokeStyle = '#2f4a60'; c.lineWidth = 30; c.beginPath(); c.arc(0, 0, 390, 0, TAU); c.stroke(); c.fillStyle = '#0c141c'; c.beginPath(); c.arc(0, 0, 372, 0, TAU); c.fill(); for (let i = 0; i < 8; i++) { c.save(); c.rotate((i / 8) * TAU + t * TAU * 5); c.fillStyle = '#33536b'; c.beginPath(); c.moveTo(-14, -60); c.quadraticCurveTo(-90, -230, -40, -360); c.quadraticCurveTo(50, -350, 60, -300); c.quadraticCurveTo(60, -180, 20, -60); c.fill(); c.restore(); } c.fillStyle = '#58c8ff'; c.beginPath(); c.arc(0, 0, 60, 0, TAU); c.fill(); c.restore(); };
+export const P0865WindTunnel: React.FC = () => {
+  const t = useT();
+  return <AbsoluteFill><Cv draw={back} /><Cv draw={smoke(false)} s={1.5} /><S bg="transparent"><defs><G id="p" s={[[0, '#2b3f50'], [1, '#101a23']]} /></defs>
+    <path d="M0 872H1920V1080H0Z" fill="#0c141c" /><ellipse cx={BX} cy={876} rx={560} ry={54} fill="url(#p)" stroke="#58c8ff" strokeWidth={4} /><ellipse cx={BX} cy={868} rx={500} ry={42} fill="#1b2a37" />{arr(24, (i) => <path key={i} d={`M${BX + 520 * Math.cos(i * 0.2618)} ${876 + 48 * Math.sin(i * 0.2618)}l${14 * Math.cos(i * 0.2618)} ${3 * Math.sin(i * 0.2618)}`} stroke="#58c8ff" strokeWidth={4} opacity={0.4 + 0.6 * (mod(i / 24 + t * 2) < 0.2 ? 1 : 0)} />)}
+    <path d={`M${BX - 222} 850V${BY - 130}M${BX + 224} 850V${BY - 130}`} stroke="#3c566b" strokeWidth={13} /><Bike x={BX} y={BY + 22} s={BS} kind="aero" disc="#0e151c" a={t * 360 * 9} k={12} n={12} deep={22} c={{f: '#eef4f8', f2: '#d3dfe8', tire: '#090d12', rim: '#1b2732', sp: '#9fb3c2', seat: '#0e151c', bar: '#0e151c'}} />
+    <g transform="translate(120 130)">{arr(5, (i) => <rect key={i} y={i * 26} width={120 + 70 * wave(t, 1 + (i % 3), i * 0.21)} height={12} rx={6} fill={i === 2 ? '#58c8ff' : '#3c566b'} />)}</g>
+  </S><Cv draw={smoke(true)} s={1.5} /></AbsoluteFill>;
+};
