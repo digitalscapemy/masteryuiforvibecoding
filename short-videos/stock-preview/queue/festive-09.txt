@@ -3,3 +3,8 @@ X0402-SandSnowman
 X0403-FlamingoWreath
 X0404-CrabGift
 X0405-DolphinWreath
+X0406-PineappleTree
+X0407-CactusHat
+X0408-CamelBells
+X0409-TumbleweedLights
+X0410-FennecDune
