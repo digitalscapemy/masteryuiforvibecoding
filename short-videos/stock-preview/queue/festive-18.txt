@@ -18,3 +18,13 @@ X0867-CinnabarBoxLayers
 X0868-CarvedLacquerLight
 X0869-PearlInlayScreen
 X0870-InkShrimpPond
+X0871-BrushSweepCircle
+X0872-InkstoneGrind
+X0873-FlowerSealPress
+X0874-BlueGreenHandscroll
+X0875-FoldingFanPleats
+X0876-RoundSilkFanMoth
+X0877-FanWheelFormation
+X0878-OperaMaskCarousel
+X0879-MaskColorFill
+X0880-PhoenixCrownPearls
