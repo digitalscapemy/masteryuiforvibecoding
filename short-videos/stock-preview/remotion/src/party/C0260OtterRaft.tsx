@@ -24,8 +24,8 @@ export const C0260OtterRaft: React.FC = () => {
   const t = useT();
 const r0 = wave(t, 1) * 5, by = wave(t, 2) * 9, x = 760 + wave(t, 1, 0.3) * 34;
   return <AbsoluteFill><Cv d={wat} /><Svg>
-    {Array.from({length: 24}, (_, i) => { const y = 60 + (i * 211) % 1000, X = md(i * 0.377 + t) * 2300 - 190, w = 60 + (i % 5) * 28; return <path key={i} d={`M${X} ${y}q${w / 2} ${-14 + wave(t, 3, i * 0.13) * 7} ${w} 0t${w} 0`} stroke="#eafcf6" strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.5} />; })}
-    {[0, 1, 2, 3].map((i) => { const u = md(t * 2 + i / 4); return <ellipse key={i} cx={x} cy={580 + by} rx={360 + u * 360} ry={(170 + u * 190)} fill="none" stroke="#eafcf6" strokeWidth={9 * (1 - u)} opacity={0.75 * (1 - u)} />; })}
+    {Array.from({length: 24}, (_, i) => { const y = 60 + (i * 211) % 1000, X = md(i * 0.377 + t) * 2500 - 380, w = 60 + (i % 5) * 28; return <path key={i} d={`M${X} ${y}q${w / 2} ${-14 + wave(t, 3, i * 0.13) * 7} ${w} 0t${w} 0`} stroke="#eafcf6" strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.5} />; })}
+    {[0, 1, 2, 3].map((i) => { const u = md(t * 2 + i / 4); return <ellipse key={i} cx={x} cy={580 + by} rx={360 + u * 360} ry={(170 + u * 190)} fill="none" stroke="#eafcf6" strokeWidth={9 * (1 - u)} opacity={0.75 * (1 - u) * Math.min(1, u * 8)} />; })}
     <g transform={`translate(${x} ${560 + by}) rotate(${-12 + r0})`}>
       <ellipse cx={10} cy={60} rx={370} ry={150} fill="#1f5f6e" opacity={0.3} />
       <path d={`M250 40C330 40 420 ${10 + wave(t, 2) * 30} 520 ${20 + wave(t, 2, 0.1) * 56}C430 ${90 + wave(t, 2) * 30} 330 110 240 90Z`} fill="#7a5238" />

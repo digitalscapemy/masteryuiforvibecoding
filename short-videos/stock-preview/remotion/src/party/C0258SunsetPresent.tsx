@@ -25,7 +25,7 @@ const stars = (g: CanvasRenderingContext2D) => { lin(g, [[0, '#12063a'], [0.4, '
 
 export const C0258SunsetPresent: React.FC = () => {
   const t = useT();
-const hz = 660, ay = t * TAU + 0.5, ax = 0.42, by = 560 + wave(t, 2) * 18, S = 150;
+const hz = 660, ay = t * TAU + 0.5, ax = -0.42, by = 560 + wave(t, 2) * 18, S = 150;
   const q = (x: number, y: number, z: number) => { const p = rp([x, y, z], ay, ax), k = 1100 / (1100 - p[2]); return [960 + p[0] * k, by + p[1] * k, p[2]]; };
   const box = (s: number, y0: number, y1: number, top: boolean) => { const f: {p: number[][]; n: number[]; rb: number[][]; id: number}[] = [[1, 0], [0, 1], [-1, 0], [0, -1]].map(([a, b], id) => { const P = (u: number, y: number) => q(a * s - b * u, y, b * s + a * u); return {p: [P(-s, y0), P(s, y0), P(s, y1), P(-s, y1)], rb: [P(-s * 0.2, y0), P(s * 0.2, y0), P(s * 0.2, y1), P(-s * 0.2, y1)], n: rp([a, 0, b], ay, ax), id}; }).filter((v) => v.n[2] > 0); return <g>{f.map((v) => <g key={v.id}><path d={pl(v.p)} fill={v.n[0] > 0 ? 'url(#c2)' : 'url(#c1)'} stroke="#eaffff" strokeWidth={2.5} strokeLinejoin="round" /><path d={pl(v.rb)} fill={mix('#ff3fb4', '#3a0a5a', v.n[0] > 0 ? 0.35 : 0)} /></g>)}{top && <><path d={pl([q(-s, y0, -s), q(s, y0, -s), q(s, y0, s), q(-s, y0, s)])} fill="url(#c3)" stroke="#eaffff" strokeWidth={2.5} /><path d={pl([q(-s * 0.2, y0, -s), q(s * 0.2, y0, -s), q(s * 0.2, y0, s), q(-s * 0.2, y0, s)])} fill="#ff6fd0" /><path d={pl([q(-s, y0, -s * 0.2), q(s, y0, -s * 0.2), q(s, y0, s * 0.2), q(-s, y0, s * 0.2)])} fill="#ff6fd0" /></>}</g>; };
   const tp = q(0, -S * 0.86, 0);
