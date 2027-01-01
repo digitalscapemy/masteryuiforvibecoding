@@ -30,7 +30,6 @@ P0629-RainyStartLine
 P0630-DroneWingShow
 P0631-AirHornBlast
 P0632-DuskPodium
-P0633-GrandstandSeats
 P0634-BarrierAssembly
 P0635-ClayArchRise
 P0636-RaceVillage
@@ -48,3 +47,4 @@ P0647-RooftopTrack
 P0648-HelixRampRace
 P0649-ConfettiFinishMat
 P0650-CourseMarkers
+P0633-TrackRollout

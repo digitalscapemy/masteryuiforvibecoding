@@ -3,13 +3,13 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - P0701-FinisherMedalSpin: pingat penamat berukir laluan berputar | putaran penuh, kilau | ruang gelap | depan | produk 3D realistik | emas, biru | kiri
 - P0702-MedalPegWall: pingat tergantung pada rel kayu | berayun bergilir | dinding rumah | depan | vektor berlapis | emas, perak, pudina | bawah
 - P0703-MedalMint: mesin tempa menekan pingat | tekan, pingat keluar | kilang tempa | keratan sisi | keratan rentas | keluli, tembaga | kiri
-- P0704-RibbonLoom: alat tenun menenun reben pingat | torak ulang alik, reben memanjang | bengkel | atas | tekstil gradient realistik | merah, putih, biru | kanan
+- P0704-BronzePour: gangsa lebur dituang ke acuan pingat pasir | tuangan mengalir, acuan menyala sejuk bergilir | bengkel faundri | tiga suku | tekstil gradient realistik | hitam, jingga | kiri
 - P0705-BlankBib: bib kosong berpin empat | kertas beralun, pin berkilau | kain jersi | makro | gradient 3D lembut | putih, biru | tengah bib
 - P0706-BibPrintLine: bib kosong keluar mesin pencetak | helaian jatuh tersusun | bilik logistik | isometrik | isometrik | putih, koral | kiri
 - P0707-PodiumRise: tiga blok podium naik turun | blok tumbuh bergilir, bintang muncul | latar geometri | depan | grafik Bauhaus | merah, kuning, biru | atas
 - P0708-LogPodium: podium batang balak berlumut | kunang-kunang, paku pakis beralun | hutan | tiga suku | lukisan digital lembut | hijau, coklat | atas
 - P0709-IcePodium: podium ukiran ais | cahaya membias dalam ais, salji | arena salji | depan | gradient kaca | biru, ungu | atas
-- P0710-ColourPowderBurst: letupan serbuk warna fun run | kepulan mengembang dan hilang | latar putih | depan | canvas zarah | pelangi | tengah
+- P0710-ColourZoneTunnel: terowong gelung penyembur serbuk warna | gelung menyembur bergilir, kepulan naik | laluan fun run | satu titik lenyap | canvas zarah | pelangi | langit
 - P0711-DyedWhiteShoe: kasut putih diwarnai serbuk | warna merebak naik, percik | lantai putih | sisi | cat air | pelangi pastel, putih | atas
 - P0712-FoamRun: lorong buih fun run | buih mengembang, gelembung naik | padang | rendah | gradient 3D lembut | pink, biru | langit
 - P0713-GlowStickArch: gerbang batang glow | warna berlari sepanjang gerbang | padang malam | depan | neon | hijau, pink | tengah

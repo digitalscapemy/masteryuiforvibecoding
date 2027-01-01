@@ -44,7 +44,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - P0792-CardboardCourse: diorama kadbod laluan | lif kadbod gerakkan awan, gerbang, pokok | meja | depan | diorama kadbod | kraf, putih, merah | atas
 - P0793-FlipbookShoe: buku selak kasut berlari | muka surat menyelak | meja | atas condong | lakaran pensel | kertas, grafit, biru | kiri
 - P0794-DominoFinish: domino jatuh ke garisan penamat | jatuh berantai dan bangkit | meja | tiga suku | unjuran 3D kiraan sendiri | pelangi pastel | atas
-- P0795-MarbleRaceTrack: guli berlumba lorong berliku | guli mengalir lorong kayu | gelanggang mainan | atas | still life realistik | kayu, kaca warna | sudut
+- P0795-SlotTrackShoes: kasut mainan berlumba di litar slot elektrik | dua kasut mengikut alur, percik di selekoh | meja mainan | atas condong | still life realistik | hitam, merah, biru | sudut
 - P0796-WireStadiumMorph: stadium wireframe bernafas | tribun beralun berputar | ruang hitam | tiga suku | wireframe | hijau, hitam | atas
 - P0797-LayeredSoleDepth: tapak kasut kertas berlapis dalam | lapisan bergerak kedalaman | bingkai | atas | seni kertas kedalaman | oren ke ungu | sisi
 - P0798-VinylTrackLanes: piring hitam beralur balapan | berputar, lengan jarum | meja putar | atas | poster retro | hitam, bata | kiri

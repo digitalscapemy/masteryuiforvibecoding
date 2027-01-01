@@ -32,7 +32,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - P0630-DroneWingShow: dron membentuk sayap dan gerbang atas stadium | titik berubah bentuk | langit malam | dari bawah | canvas zarah | navy, sian, emas | bawah
 - P0631-AirHornBlast: hon udara memulakan perlumbaan | hon mengembang, gelang bunyi | latar poster | sisi | pop art halftone | kuning, merah, sian | kanan
 - P0632-DuskPodium: podium tiga tingkat di padang olahraga | lampu sorot bersilang perlahan | padang senja | depan jauh | minimal gradient | ungu, oren | langit
-- P0633-GrandstandSeats: kerusi grandstand kosong melipat | gelombang kerusi turun naik | grandstand | depan tegak | corak geometri | biru, oren | tiada
+- P0633-TrackRollout: gulungan getah balapan terbentang di tapak stadium | gulungan bergolek membuka lorong, kemudian tergulung | tapak berumput | tiga suku 3D | corak geometri | bata, hijau pudina | atas
 - P0634-BarrierAssembly: pagar besi menyambung sendiri | pagar meluncur masuk dan keluar | jalan kota | isometrik luas | stop-motion isometrik | kuning, kelabu | atas
 - P0635-ClayArchRise: gerbang plastisin naik dari leper | mengembung dan kempis | padang plastisin | depan | claymation | oren, hijau | langit
 - P0636-RaceVillage: kampung khemah pelari | kanopi bernafas, belon berpusing | padang | atas tegak | udara top-down | putih, merah, hijau | rumput
