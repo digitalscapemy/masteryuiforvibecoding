@@ -1,0 +1,18 @@
+// @ts-nocheck
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+const Cv = ({draw, k = 2}) => { const r = useRef(null), t = useT(); useLayoutEffect(() => { const g = r.current.getContext('2d', {willReadFrequently: true}); g.setTransform(k, 0, 0, k, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; draw(g, t); }); return <canvas ref={r} width={W * k} height={H * k} style={{position: 'absolute', width: W, height: H}} />; };
+const r = mulberry32(350), FL2 = Array.from({length: 1500}, () => [r() * TAU, r(), r(), r(), r()]), KN = Array.from({length: 320}, () => [r() * TAU, r(), r(), r()]), SS = Array.from({length: 260}, () => [r() * W, r() * H, r() * 1.8 + 0.4, r()]);
+const draw = (g, t) => {
+  g.fillStyle = '#050309'; g.fillRect(0, 0, W, H); const CX = 1230, CY = 540; for (const [x, y, q, p] of SS) { g.fillStyle = `rgba(235,235,255,${0.25 + 0.55 * (0.5 + 0.5 * Math.sin(TAU * (t * (1 + Math.floor(p * 2)) + p * 9)))})`; g.beginPath(); g.arc(x, y, q, 0, TAU); g.fill(); }
+  g.save(); g.translate(CX, CY); g.rotate(-0.3); g.scale(1.12, 0.9); g.globalCompositeOperation = 'lighter'; let b = g.createRadialGradient(0, 0, 60, 0, 0, 640); b.addColorStop(0, 'rgba(20,90,110,.55)'); b.addColorStop(0.3, 'rgba(30,150,120,.5)'); b.addColorStop(0.45, 'rgba(230,140,40,.5)'); b.addColorStop(0.62, 'rgba(210,50,30,.34)'); b.addColorStop(1, 'rgba(90,10,40,0)'); g.fillStyle = b; g.beginPath(); g.arc(0, 0, 640, 0, TAU); g.fill(); g.lineCap = 'round';
+  for (const [a0, u, v, c, w] of FL2) { const br = 1 + 0.03 * Math.sin(TAU * (t + a0 / TAU * 3)), R0 = (170 + u * 210) * br, L = (70 + v * 190) * (0.9 + 0.1 * Math.sin(TAU * (t * 2 + c * 5))), sw = 0.055 * Math.sin(TAU * (t + a0 / TAU * 4 + u)), a = a0 + sw * 0.5, k = R0 + L * 0.5, col = k < 285 ? (c > 0.5 ? '60,220,170' : '70,190,220') : k < 390 ? (c > 0.5 ? '255,180,70' : '255,130,50') : (c > 0.6 ? '255,90,60' : '205,40,50'), fl = Math.pow(0.5 + 0.5 * Math.cos(TAU * (k / 420 - t * 2 + c * 0.2)), 4); g.strokeStyle = `rgba(${col},${0.1 + 0.16 * w + 0.16 * fl})`; g.lineWidth = 1.4 + w * 5; g.beginPath(); g.moveTo(Math.cos(a) * R0, Math.sin(a) * R0); g.quadraticCurveTo(Math.cos(a + sw) * (R0 + L * 0.5), Math.sin(a + sw) * (R0 + L * 0.5), Math.cos(a + sw * 1.6 + (c - 0.5) * 0.05) * (R0 + L), Math.sin(a + sw * 1.6 + (c - 0.5) * 0.05) * (R0 + L)); g.stroke(); }
+  for (const [a, u, v, c] of KN) { const R = 190 + u * 90 + 6 * Math.sin(TAU * (t + v)), x = Math.cos(a) * R, y = Math.sin(a) * R, s = 2.5 + v * 4; g.fillStyle = `rgba(255,214,150,${0.55 + 0.35 * Math.sin(TAU * (t * 2 + c))})`; g.beginPath(); g.arc(x, y, s, 0, TAU); g.fill(); g.strokeStyle = 'rgba(255,170,90,.28)'; g.lineWidth = s * 1.2; g.beginPath(); g.moveTo(x, y); g.lineTo(x * (1.16 + 0.2 * v), y * (1.16 + 0.2 * v)); g.stroke(); }
+  for (let i = 0; i < 3; i++) { const u = (t * 2 + i / 3) % 1; g.strokeStyle = `rgba(140,240,230,${Math.sin(Math.PI * u) * 0.2})`; g.lineWidth = 16; g.beginPath(); g.arc(0, 0, 30 + u * 170, 0, TAU); g.stroke(); } const p = 1 + 0.2 * Math.sin(TAU * t * 4); b = g.createRadialGradient(0, 0, 0, 0, 0, 90 * p); b.addColorStop(0, 'rgba(255,255,255,1)'); b.addColorStop(0.14, 'rgba(190,240,255,.8)'); b.addColorStop(1, 'rgba(80,160,255,0)'); g.fillStyle = b; g.beginPath(); g.arc(0, 0, 90 * p, 0, TAU); g.fill(); g.restore(); g.globalCompositeOperation = 'source-over';
+};
+/** Nebula gelang seperti iris; jejari gas beralun dengan pusat berkelip. */
+export const Z0350HelixNebula: React.FC = () => {
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};

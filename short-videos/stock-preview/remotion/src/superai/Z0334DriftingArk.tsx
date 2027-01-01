@@ -1,0 +1,23 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+
+
+
+/** Kapal organik seperti biji benih hanyut di angkasa dengan silia beralun, dakwat basah. */
+export const Z0334DriftingArk: React.FC = () => {
+  const t = useT();
+  const x0 = 900 + 30 * wave(t, 1), y0 = 590 + 26 * wave(t, 1, 0.2), ro = -8 + 2.4 * wave(t, 1, 0.1);
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+<defs><filter id="b" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation={14} /></filter><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#eceff0" /><stop offset="0.6" stopColor="#c9d3da" /><stop offset="1" stopColor="#9fb0bc" /></linearGradient><radialGradient id="k"><stop offset="0" stopColor="#34495c" stopOpacity="0.5" /><stop offset="0.75" stopColor="#4b6378" stopOpacity="0.24" /><stop offset="1" stopColor="#4b6378" stopOpacity="0" /></radialGradient><radialGradient id="au"><stop offset="0" stopColor="#ffe2a0" /><stop offset="0.4" stopColor="#e0a53c" stopOpacity="0.8" /><stop offset="1" stopColor="#c8862a" stopOpacity="0" /></radialGradient><linearGradient id="bo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#7c93a5" /><stop offset="0.5" stopColor="#40566a" /><stop offset="1" stopColor="#172531" /></linearGradient></defs>
+<rect width={W} height={H} fill="url(#bg)" />{[[260, 300, 520, 190], [1500, 860, 620, 230], [1640, 260, 420, 170], [420, 960, 520, 180], [980, 120, 480, 120]].map(([x, y, a, b], i) => <ellipse key={i} cx={x + 46 * wave(t, 1, i * 0.21)} cy={y + 18 * wave(t, 1, i * 0.37)} rx={a} ry={b} fill="url(#k)" opacity={0.75} transform={`rotate(${-12 + i * 5} ${x} ${y})`} />)}<g fill="none" stroke="#5a7285" strokeLinecap="round" opacity={0.3}>{[0, 1, 2, 3, 4].map((i) => <path key={i} d={'M' + Array.from({length: 41}, (_, j) => `${j * 50 - 40} ${(180 + i * 190 + 34 * Math.sin(TAU * (j / 20 + t * (i % 2 ? 1 : -1) + i * 0.2)) + 16 * Math.sin(TAU * (j / 8 - t))).toFixed(1)}`).join('L')} strokeWidth={4 + (i % 3) * 9} opacity={0.5} />)}</g>
+{Array.from({length: 46}, (_, i) => <circle key={i} cx={(i * 761) % 1920} cy={(i * i * 29 + i * 137) % 1080} r={2 + (i % 5) * 1.4} fill={i % 4 ? '#24384a' : '#d99a30'} opacity={0.25 + 0.35 * (0.5 + 0.5 * wave(t, 1 + (i % 2), i * 0.23))} />)}
+<g transform={`translate(${x0} ${y0}) rotate(${ro})`}><g fill="none" strokeLinecap="round">{Array.from({length: 64}, (_, i) => { const u = (i % 32) / 31, s = i < 32 ? -1 : 1, x = -470 + u * 900, h = Math.sin(Math.PI * Math.min(1, 0.06 + u * 0.92)) ** 0.7 * 168 * (1 - 0.25 * u), L = 110 + 60 * Math.sin(Math.PI * u), w = Math.sin(TAU * (t * 3 - u * 2.5 + (s > 0 ? 0.3 : 0))), w2 = Math.sin(TAU * (t * 3 - u * 2.5 - 0.16 + (s > 0 ? 0.3 : 0))); return <path key={i} d={`M${x} ${s * (h - 12)}Q${x - 20 + 26 * w} ${s * (h + L * 0.55)} ${x - 60 + 62 * w2} ${s * (h + L)}`} stroke={i % 7 === 3 ? '#c8902e' : '#2a4053'} strokeWidth={i % 3 ? 5 : 8} opacity={0.75} />; })}{[0, 1, 2, 3, 4].map((i) => <path key={i} d={'M-470 0' + Array.from({length: 14}, (_, j) => { const u = (j + 1) / 14; return `L${(-470 - u * 340).toFixed(1)} ${((i - 2) * 60 * u + 50 * u * Math.sin(TAU * (t * 2 - u * 1.2 + i * 0.13))).toFixed(1)}`; }).join('')} stroke="#2a4053" strokeWidth={10 - i % 2 * 4} opacity={0.55} />)}</g>
+<path d="M-490 0C-400 -150 -160 -196 60 -180C280 -164 430 -80 500 0C430 84 280 168 60 182C-160 196 -400 150 -490 0Z" fill="#1b2b38" opacity={0.4} filter="url(#b)" /><path d="M-490 0C-400 -150 -160 -196 60 -180C280 -164 430 -80 500 0C430 84 280 168 60 182C-160 196 -400 150 -490 0Z" fill="url(#bo)" /><g fill="none" stroke="#152430" strokeLinecap="round" opacity={0.5}><path d="M-470 -6C-200 -110 220 -110 490 0M-470 0C-200 -40 220 -36 496 0M-470 6C-200 60 220 64 490 4M-460 12C-200 140 220 140 480 8" strokeWidth={7} /></g><path d="M-400 -74C-240 -156 60 -174 260 -128" stroke="#dbe6ec" strokeWidth={17} fill="none" strokeLinecap="round" opacity={0.35} />
+{[-330, -210, -80, 60, 200, 320].map((x, i) => <g key={x}><circle cx={x} cy={-14 + (i % 2) * 24} r={66} fill="url(#au)" opacity={0.55 + 0.4 * wave(t, 2, -i / 6)} /><ellipse cx={x} cy={-14 + (i % 2) * 24} rx={22} ry={27} fill="#ffe9b8" /><path d={`M${x} ${4 + (i % 2) * 24}V${-22 + (i % 2) * 24}m0 8q-12 -2 -12 -14m12 8q11 -2 12 -14`} stroke="#6b7a3a" strokeWidth={4} fill="none" strokeLinecap="round" /></g>)}</g>
+{Array.from({length: 18}, (_, i) => { const u = (t + i / 18) % 1; return <circle key={i} cx={x0 - 420 - u * 560} cy={y0 + 70 + ((i * 47) % 130) - 65 + 30 * Math.sin(u * 6 + i)} r={3 + (i % 3) * 3} fill="#d99a30" opacity={Math.sin(Math.PI * u) * 0.8} />; })}
+    </svg></AbsoluteFill>
+  );
+};

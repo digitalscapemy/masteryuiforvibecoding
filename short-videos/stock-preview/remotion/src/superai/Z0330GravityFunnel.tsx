@@ -1,0 +1,29 @@
+// @ts-nocheck
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W} from '../lib';
+
+const Cv = ({draw, k = 2}) => { const r = useRef(null), t = useT(); useLayoutEffect(() => { const g = r.current.getContext('2d', {willReadFrequently: true}); g.setTransform(k, 0, 0, k, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; draw(g, t); }); return <canvas ref={r} width={W * k} height={H * k} style={{position: 'absolute', width: W, height: H}} />; };
+/** Matematik 3D ringkas: putaran, unjuran perspektif, muka disusun ikut kedalaman. */
+const rX = ([x, y, z], a) => [x, y * Math.cos(a) - z * Math.sin(a), y * Math.sin(a) + z * Math.cos(a)];
+const rY = ([x, y, z], a) => [x * Math.cos(a) + z * Math.sin(a), y, -x * Math.sin(a) + z * Math.cos(a)];
+const rZ = ([x, y, z], a) => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a), z];
+const pj = ([x, y, z], f = 1800, cx = W / 2, cy = H / 2) => { const s = f / (f + z); return [cx + x * s, cy + y * s, s]; };
+const nrm = (a, b, c) => { const u = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], v = [c[0] - a[0], c[1] - a[1], c[2] - a[2]], n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], l = Math.hypot(...n) || 1; return n.map((q) => q / l); };
+const box3 = (x, y, z, w, h, d) => { const v = [[x, y, z], [x + w, y, z], [x + w, y + h, z], [x, y + h, z], [x, y, z + d], [x + w, y, z + d], [x + w, y + h, z + d], [x, y + h, z + d]]; return [[0, 1, 2, 3], [5, 4, 7, 6], [4, 0, 3, 7], [1, 5, 6, 2], [4, 5, 1, 0], [3, 2, 6, 7]].map((f) => f.map((i) => v[i])); };
+const lathe = (pr, n = 24) => { const o = []; for (let i = 0; i < pr.length - 1; i++) for (let j = 0; j < n; j++) { const a = (j / n) * TAU, b = ((j + 1) / n) * TAU, [r, y] = pr[i], [q, v] = pr[i + 1]; o.push([[r * Math.cos(a), y, r * Math.sin(a)], [r * Math.cos(b), y, r * Math.sin(b)], [q * Math.cos(b), v, q * Math.sin(b)], [q * Math.cos(a), v, q * Math.sin(a)]]); } return o; };
+const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const MB = [[330, 2, 0, 34, [255, 110, 92]], [236, 3, 0.4, 26, [30, 78, 216]], [430, 1, 0.7, 42, [30, 78, 216]], [160, 5, 0.15, 19, [255, 110, 92]], [520, 1, 0.25, 28, [255, 190, 170]]], DEP = (q) => 300 * 90 / (q + 78) * 1.5;
+const draw = (g, t) => {
+  let b = g.createLinearGradient(0, 0, 0, H); b.addColorStop(0, '#ffffff'); b.addColorStop(1, '#dfe7f5'); g.fillStyle = b; g.fillRect(0, 0, W, H); const CX = 800, CY = 470, T = (x, y, z) => pj(rX([x, y, z], 0.62), 2100, CX, CY), PL = (q, a) => T(Math.cos(a) * q, DEP(q) - DEP(640), Math.sin(a) * q), rip = (q, a) => { let d = DEP(q) - DEP(640); for (const [R, k, p, m] of MB) { const A = TAU * (t * k + p), dx = Math.cos(a) * q - Math.cos(A) * R, dz = Math.sin(a) * q - Math.sin(A) * R; d += m * 1.1 * Math.exp(-(dx * dx + dz * dz) / (m * m * 4)); } return T(Math.cos(a) * q, d, Math.sin(a) * q); };
+  b = g.createRadialGradient(CX, CY + 330, 40, CX, CY + 330, 800); b.addColorStop(0, 'rgba(40,70,150,.2)'); b.addColorStop(1, 'rgba(40,70,150,0)'); g.fillStyle = b; g.fillRect(0, 0, W, H);
+  const QS = [22, 34, 48, 66, 88, 114, 146, 184, 228, 278, 334, 396, 464, 540, 620, 700], NA = 48, V = QS.map((q) => Array.from({length: NA + 1}, (_, i) => rip(q, (i / NA) * TAU))); const F = []; for (let i = 0; i < QS.length - 1; i++) for (let j = 0; j < NA; j++) { const A = V[i][j], B = V[i + 1][j], C = V[i + 1][j + 1], D = V[i][j + 1], a = ((j + 0.5) / NA) * TAU, q = (QS[i] + QS[i + 1]) / 2, sl = (DEP(QS[i]) - DEP(QS[i + 1])) / (QS[i + 1] - QS[i]), n = Math.hypot(sl, 1), l = (1 * 0.7 + sl * (Math.cos(a) * 0.5 + Math.sin(a) * 0.35) * -1) / n; F.push([Math.sin(a) * q, [A, B, C, D], l, q]); }
+  F.sort((p, q) => q[0] - p[0]); const MS = MB.map(([R, k, p, m, c]) => { const a = TAU * (t * k + p); return {z: Math.sin(a) * R, a, R, m, c}; }).sort((p, q) => q.z - p.z); let mi = 0;
+  const ball = ({a, R, m, c}) => { const y = DEP(R) - DEP(640) - m * 0.75, p = T(Math.cos(a) * R, y, Math.sin(a) * R), s = T(Math.cos(a) * R + m * 0.5, y + m, Math.sin(a) * R - m * 0.3), r = m * 1.15; let q = g.createRadialGradient(s[0], s[1], 2, s[0], s[1], r * 1.5); q.addColorStop(0, 'rgba(10,25,80,.5)'); q.addColorStop(1, 'rgba(10,25,80,0)'); g.fillStyle = q; g.beginPath(); g.ellipse(s[0], s[1], r * 1.5, r * 0.9, 0, 0, TAU); g.fill(); q = g.createRadialGradient(p[0] - r * 0.35, p[1] - r * 0.42, r * 0.05, p[0], p[1], r); q.addColorStop(0, '#fff'); q.addColorStop(0.16, `rgb(${c.map((v) => Math.min(255, v * 1.15 + 50) | 0)})`); q.addColorStop(0.62, `rgb(${c})`); q.addColorStop(0.94, `rgb(${c.map((v) => v * 0.45 | 0)})`); q.addColorStop(1, `rgb(${c.map((v) => v * 0.7 | 0)})`); g.fillStyle = q; g.beginPath(); g.arc(p[0], p[1], r, 0, TAU); g.fill(); };
+  for (const [z, p, l, q] of F) { const k = Math.max(0, Math.min(1, 0.3 + l * 0.75)), fd = Math.min(1, (700 - q) / 160), dp = Math.min(1, q / 260); g.fillStyle = `rgba(${150 + 100 * k * (0.5 + dp * 0.5) | 0},${170 + 82 * k * (0.5 + dp * 0.5) | 0},${225 + 28 * k | 0},${fd})`; g.beginPath(); p.forEach((v, i) => i ? g.lineTo(v[0], v[1]) : g.moveTo(v[0], v[1])); g.closePath(); g.fill(); g.strokeStyle = `rgba(38,84,214,${(0.35 + 0.45 * (1 - dp)) * fd})`; g.lineWidth = 1.8; g.stroke(); }
+  g.lineCap = 'round'; for (const m of MS) { for (let i = 0; i < 26; i++) { const a = m.a - i * 0.034, f = (s) => T(Math.cos(a - s) * m.R, DEP(m.R) - DEP(640) - 3, Math.sin(a - s) * m.R), A = f(0), B = f(0.036); g.strokeStyle = `rgba(${m.c},${0.55 * (1 - i / 26) ** 2})`; g.lineWidth = m.m * 0.5 * (1 - i / 26); g.beginPath(); g.moveTo(A[0], A[1]); g.lineTo(B[0], B[1]); g.stroke(); } } MS.forEach(ball);
+};
+/** Guli mengorbit corong graviti; grid melentur di ruang putih, render 3D. */
+export const Z0330GravityFunnel: React.FC = () => {
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};
