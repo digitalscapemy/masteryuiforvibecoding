@@ -8,3 +8,13 @@ U0507-HomelabShelf
 U0508-FanRow
 U0509-MemorySlots
 U0510-RackElevation
+U0511-PatchCords
+U0512-ServerTrolley
+U0513-FoamUnbox
+U0514-ByteBlocksMosaic
+U0515-ClayServers
+U0516-BentoHosting
+U0517-LedPulseRack
+U0518-ChassisLayers
+U0519-TapeCarousel
+U0520-ReelMainframe
