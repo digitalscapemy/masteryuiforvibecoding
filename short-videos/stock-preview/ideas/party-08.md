@@ -1,0 +1,52 @@
+# party-08 (C0351–C0400): birthday dewasa dan majlis elegan
+
+- C0351-DecoFans: kipas art deco berlapis | kipas membuka dalam gelombang | dinding | hadapan | art deco | hitam, emas | corak penuh
+- C0352-PetalsOnSilk: kelopak ros atas sutera hitam | lipatan beralun, kelopak meluncur jatuh | sutera | atas | kain canvas | hitam, merah | kiri
+- C0353-CrystalChandelier: candelier kristal bertingkat | berputar, prisma memancar warna | dewan gelap | bawah | 3D unjuran SVG | champagne, kelabu | bawah
+- C0354-MidnightPiano: piano bermain sendiri dengan kelopak | tuts turun berturutan, kelopak jatuh | bilik gelap | dekat atas | perspektif sinematik | hitam, gading, merah | atas
+- C0355-SaxSmoke: saksofon dengan asap emas | asap mengalir dari loceng, kilau | kelab jazz | depan | gradient sinematik | biru petang, loyang | kiri
+- C0356-JazzTrio: bes, dram dan piano tanpa pemain | tali bergetar, simbal goyang, bulatan bunyi | pentas kecil | depan | papercut kubisme | mustard, teal, merah | atas
+- C0357-CandelabraTable: candelabra perak di hujung meja panjang | nyalaan menari, pantulan bergerak | dewan makan | perspektif tengah | chiaroscuro | hitam, ambar, perak | kiri atas
+- C0358-FoilFifty: angka lima puluh bertabur permata emas | permata berkilau bergelombang | ruang hitam | depan | zarah canvas | emas, hitam | bawah
+- C0359-GoldLeafLiquid: serpihan daun emas dalam cecair hitam | berpusar perlahan, memantul | botol cecair | makro | zarah 3D canvas | hitam, emas | tengah
+- C0360-PerfumeAtomizer: botol minyak wangi kristal dengan pam | pam ditekan, kabus emas menyembur | meja solek | sisi | still life gradient | amethyst, emas | kanan
+- C0361-PearlStrands: untaian mutiara beralun | mutiara bergolek sepanjang tali | satin | atas dekat | 3D sfera canvas | gading, kelabu mutiara | atas
+- C0362-PeacockPlumes: bulu merak berkilau | bulu mengembang, mata berkilau bergilir | kipas | hadapan | ilustrasi art nouveau | zamrud, biru, emas | bawah
+- C0363-PlumeFall: bulu burung unta putih jatuh | jatuh beralun berputar | ruang gelap | depan | line halus canvas | hitam, putih | kanan
+- C0364-PaperRoseWall: dinding ros kertas | setiap ros berputar mekar bergilir | dinding | hadapan | papercut spiral | blush, wain, krem | corak penuh
+- C0365-RoseUnfurl: sekuntum ros gergasi mekar | kelopak membuka berputar | makro | atas | geometri kelopak | wain ke pink | tepi
+- C0366-CrystalShards: kristal tajam membias cahaya | faset berputar, sinar spektrum | ruang | dekat | bias kristal | ais, pelangi, hitam | kiri
+- C0367-BrilliantCut: berlian potongan brilian | berputar, faset menyala | ruang navy | depan | 3D faset canvas | putih, biru, navy | kiri
+- C0368-SilverCloche: penutup hidangan perak diangkat | terangkat, wap emas dan ros didedah | meja putih | depan | krom gradient | perak, merah | kanan
+- C0369-PlaceSetting: set meja makan elegan dari atas | bayang lilin berputar, reben beralun | linen hitam | atas tegak | top-down garis emas | hitam, emas, putih | kiri
+- C0370-PenthouseTable: meja makan di teres menghadap bandar | lampu bandar berkelip, lilin, langsir | teres malam | lebar | bandar vektor malam | nila, ambar | langit
+- C0371-GalaYacht: kapal layar mewah berlampu | berlayar, pantulan emas, ombak | laut malam | sisi | minimal pantulan | biru gelap, emas | atas
+- C0372-LagoonLanterns: teres lagun Venice dengan gondola kosong | gondola berayun, lampu dan riak | terusan | lebar | cetakan ukiran kayu warna | teal, terakota, emas | langit
+- C0373-DecoLimousine: limosin era 1930-an dengan lampu depan | jalan bergulir, sinar lampu | bulevard malam | 3/4 sisi | poster deco | hitam, emas, zamrud | atas
+- C0374-GramophonePetals: gramofon bercorong besar | cakera berputar, kelopak keluar | bilik vintaj | sisi | ukiran vintaj warna | mahogani, loyang, pink | kanan
+- C0375-VintageMic: mikrofon era swing | cincin cahaya, tirai beralun | pentas baldu | dekat | krom retro | merah, krom | kanan
+- C0376-TrumpetRays: trompet dengan sinar emas | injap ditekan, sinar berdenyut | poster | sisi | poster litograf | oren karat, krem, hitam | atas
+- C0377-PocketWatchGears: jam poket terbuka dengan gear | gear berputar, imbang berayun | kain | dekat | mekanikal emas | emas, coklat tua | kiri
+- C0378-InkMarbleGold: urat marmar hitam emas mengalir | urat bergerak perlahan | permukaan | hadapan | marmar canvas | hitam, emas, putih | full frame
+- C0379-KintsugiVase: pasu retak dicantum emas | emas mengalir mengisi retakan, kilau | rak zen | depan | seramik still life | celadon, emas, kelabu | kanan
+- C0380-GoldenTreeRings: gelang umur pokok | gelang emas mengembang keluar | keratan kayu | atas | garis organik | walnut, emas | kanan
+- C0381-TaperCandles: lilin batang panjang pelbagai tinggi | nyalaan condong bergilir | meja batu hitam | hadapan | minimal siluet | hitam, gading, ambar | atas
+- C0382-FloatingCandleBowl: lilin terapung dalam mangkuk air | berpusing, riak dan kelopak | mangkuk kaca | atas tegak | pantulan air | teal tua, ambar, ros | tepi
+- C0383-GoldSmoke: helaian asap emas | asap berpintal naik | ruang hitam | depan | garis asap canvas | hitam, emas, wain | kiri
+- C0384-BowTieFlatlay: tali leher kupu-kupu dan kancing manset | hujung simpul diketatkan, kilau bergerak | kain kot | atas | flatlay fabrik | navy, hitam, perak | kanan
+- C0385-StilettoGlam: kasut tumit tinggi berkilauan | berputar pada pentas, kilau glitter | pentas cermin | sisi | fesyen ilustrasi | hitam, magenta, perak | kiri
+- C0386-VanityMirror: cermin solek bermentol | mentol berlari, pantulan kilau | bilik persalinan | depan | retro glam | ros, krem, kuning | tengah cermin
+- C0387-GrandStaircase: tangga berpilin besar dari atas | berputar masuk, lampu berlari | dewan | atas tegak | spiral geometri | gading, merah, emas | tengah
+- C0388-BallroomFloor: lantai parket dewan dansa | sorotan corak cahaya berputar | dewan kosong | perspektif rendah | perspektif parket | madu, emas, biru | atas
+- C0389-BlackSwanLake: angsa hitam bermahkota di tasik | meluncur, riak bulan | tasik malam | sisi | siluet lukisan | hitam, perak, biru | kiri
+- C0390-OysterPearl: tiram membuka mutiara | cangkerang buka tutup, cahaya mutiara | dasar pasir | depan | nacre iridesen | mutiara, teal, pink | atas
+- C0391-TiffanyLilies: panel kaca lili berbingkai plumbum | cahaya melintas di belakang | tingkap | hadapan | kaca warna | hijau, putih, ambar | kanan
+- C0392-GoldworkWreath: kalungan sulaman benang emas | benang berkilau berputar, jarum bergerak | baldu hijau | hadapan | sulaman | zamrud, emas | tengah
+- C0393-NeonRose: ros neon dengan pantulan basah | tiub menyala dari tangkai ke kelopak | lorong hujan | depan | neon | merah, hijau, biru gelap | kiri
+- C0394-GoldLineRose: garis emas tunggal membentuk ros dan gelas | garis dilukis mengalir | kertas hitam | hadapan | line art | hitam, emas | kiri
+- C0395-GoldDustWaves: bukit debu emas bergelombang | zarah beralun | ruang | rendah | medan zarah | hitam, emas | atas
+- C0396-SpeakeasyLounge: lounge jazz mini tersembunyi | kipas siling, pintu rak buku terbuka, lampu | bilik | isometrik | isometrik | hijau tua, kulit, loyang | kiri
+- C0397-BlackOrchid: orkid ungu hitam melengkung | bunga mengangguk, titisan air jatuh | studio | sisi | botani gelap | plum, hijau, kelabu | kiri
+- C0398-GalleryFrames: bingkai emas kosong di dinding galeri | lampu galeri menyala bergilir, kamera pan | galeri | hadapan | trompe l'oeil | biru petrol, emas | dalam bingkai
+- C0399-ViolinBow: biola dengan busur menggesek | busur bergerak, tali bergetar, kilau varnis | pentas gelap | dekat | potret instrumen gradient | amber, coklat, hitam | kanan
+- C0400-TuftedVelvet: baldu berbutang kristal | cahaya menyapu lipatan berlian | dinding | hadapan | kapitone canvas | zamrud, kristal | full frame
