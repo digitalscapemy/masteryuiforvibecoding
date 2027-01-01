@@ -38,3 +38,13 @@ P0937-BlossomTunnel
 P0938-SnowGlobeBike
 P0939-MonsoonKampung
 P0940-CamelConvoy
+P0941-LlamaPass
+P0942-GiraffeCheer
+P0943-ToriiPath
+P0944-TulipStripes
+P0945-AuroraCamp
+P0946-LagoonBridge
+P0947-CowbellCheer
+P0948-SheepBlock
+P0949-BalanceBikeCup
+P0950-CapParade
