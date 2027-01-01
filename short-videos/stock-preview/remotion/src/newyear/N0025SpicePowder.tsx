@@ -1,0 +1,13 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {rgba, Cv, hold, sprite, word} from './kit0104';
+/** Serbuk kunyit dan paprika atas batu gelap: 2028 dari ribuan butir, hanyut dan kembali. */
+const G = word({y: 300, h: 420, font: 'script', gap: 50}), r0 = mulberry32(25), C = [['#ffb703', '#f48c06', '#ffd75e', '#dc7a02'], ['#d62828', '#a4161a', '#ef5b3c', '#7f1010']];
+const P = G.flatMap((g) => g.pts(3).flatMap((p) => Array.from({length: 11}, () => { const q = (r0() + r0() + r0() - 1.5) * 62; return {x: p.x - Math.sin(p.a) * q, y: p.y + Math.cos(p.a) * q, e: Math.abs(q) / 40, s: 2.2 + r0() * 3.6, c: C[g.i % 2][Math.floor(r0() * 4)], a: r0() * TAU, d: r0()}; }))).sort((a, b) => b.e - a.e);
+const draw = (c: CanvasRenderingContext2D, t: number) => {
+  c.drawImage(sprite('st25', W, H, (x) => { const g = x.createRadialGradient(800, 400, 100, 960, 540, 1200); g.addColorStop(0, '#474a4e'); g.addColorStop(1, '#1b1d20'); x.fillStyle = g; x.fillRect(0, 0, W, H); const r = mulberry32(1); for (let i = 0; i < 9000; i++) { x.fillStyle = `rgba(${r() > 0.5 ? '210,220,230' : '0,0,0'},${r() * 0.13})`; x.beginPath(); x.arc(r() * W, r() * H, r() * 3, 0, TAU); x.fill(); } x.strokeStyle = 'rgba(200,210,220,.13)'; for (let i = 0; i < 7; i++) { x.lineWidth = 1 + r() * 3; let X = r() * W, Y = 0; x.beginPath(); x.moveTo(X, Y); for (let k = 0; k < 24; k++) { X += (r() - 0.45) * 90; Y += 50; x.lineTo(X, Y); } x.stroke(); } }), 0, 0, W, H);
+  const A = hold(t, 0.15, 0.5, 0.5, 0.85); for (const p of P) { const n = Math.sin(p.x * 0.006 + p.y * 0.004) * 2.2 + Math.sin(p.y * 0.011 - p.x * 0.003) * 1.6, k = A * (14 + p.e * 90 + p.d * 50), x = p.x + Math.cos(n + t * TAU) * k, y = p.y + Math.sin(n + t * TAU) * k * 0.7; c.fillStyle = p.c; c.fillRect(x, y, p.s, p.s); }
+  const spoon = (x: number, y: number, a: number, k: number) => { c.save(); c.translate(x, y); c.rotate(a + wave(t, 1, k * 0.5) * 0.02); c.fillStyle = 'rgba(0,0,0,.4)'; c.beginPath(); c.ellipse(8, 16, 92, 66, 0, 0, TAU); c.fill(); c.fillStyle = '#8a5a32'; c.beginPath(); c.roundRect(70, -15, 420, 30, 15); c.fill(); c.beginPath(); c.ellipse(0, 0, 92, 66, 0, 0, TAU); c.fill(); c.fillStyle = '#b98050'; c.fillRect(80, -10, 400, 6); c.fillStyle = '#5b3619'; c.beginPath(); c.ellipse(0, 2, 78, 53, 0, 0, TAU); c.fill(); const r = mulberry32(k + 5); for (let i = 0; i < 700; i++) { const b = r() * TAU, d = Math.sqrt(r()); c.fillStyle = C[k][Math.floor(r() * 4)]; c.fillRect(Math.cos(b) * d * 72, Math.sin(b) * d * 48 - (1 - d) * 16, 4, 4); } c.restore(); };
+  spoon(250, 150, Math.PI + 0.25, 0); spoon(1650, 945, 0.2, 1);
+};
+export const N0025SpicePowder: React.FC = () => <Cv draw={draw} />;
