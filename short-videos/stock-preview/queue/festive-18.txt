@@ -8,3 +8,13 @@ X0857-PlateWallSpin
 X0858-GaiwanStack
 X0859-SilkBoltCascade
 X0860-DancingRibbon
+X0861-DyedClothYard
+X0862-BrocadeDrawloom
+X0863-PomegranateHoop
+X0864-TigerShoesStep
+X0865-FrogButtonLoop
+X0866-SilkPurseScent
+X0867-CinnabarBoxLayers
+X0868-CarvedLacquerLight
+X0869-PearlInlayScreen
+X0870-InkShrimpPond
