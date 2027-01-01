@@ -42,7 +42,7 @@
 - C0090-ScooterTrail: skuter berbakul belakang | bergerak laju, cebisan dan pita terlepas di belakang | jalan pantai senja | sisi | art deco | biru tua, kuning | atas
 - C0091-CoilSpring: spring gergasi di bawah pinggan | termampat lalu melantun melontar isi pinggan | ruang putih | sisi | Bauhaus | merah, biru, kuning, hitam | atas
 - C0092-CeilingFanFling: kipas siling kayu | berputar melontar cebisan dari bilah | bilik tropika | mendongak | kolaj fabrik | rotan, hijau, koral | sudut
-- C0093-BowlingBurst: bola boling dan sepuluh pin | bola bergolek, pin tumbang bercahaya lalu tegak semula | lorong gelap | satu titik lenyap | neon | ungu, sian, jingga | atas
+- C0093-PegCascade: papan pasak condong | cebisan bulat jatuh melantun antara pasak bercahaya ke lubang bawah | pusat hiburan gelap | depan | neon | ungu, sian, jingga | kiri
 - C0094-BiplaneTrail: pesawat dua sayap lama | membuat lingkaran udara dengan jejak cebisan | langit berawan | sisi | kolaj majalah | krim, merah, biru | tengah
 - C0095-MarbleRun: landasan guli kayu berliku | guli mencetuskan pintu kecil, cebisan jatuh setiap aras | dinding | depan | mainan kayu rata | kayu, loyang, teal | tengah
 - C0096-OpenSuitcase: beg pakaian kulit | tudung terbuka tertutup, cebisan dan pita melonjak | lantai stesen | tiga suku | retro grafik | coklat, turquoise, kuning | atas
