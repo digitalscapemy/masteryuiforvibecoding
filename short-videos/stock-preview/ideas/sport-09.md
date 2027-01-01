@@ -38,7 +38,7 @@
 - P0437-FrozenLakeAurora: garisan gelanggang dilukis atas tasik beku | aurora beralun, salji halus, pantulan ais | kutub | rendah lebar | atmosfera bergradien | hijau aurora, nila | langit
 - P0438-TinRoofMonsoon: dewan beratap zink terbuka ketika hujan lebat | titisan tirai dari cucur atap, percik di lantai luar | musim tengkujuh | dari dalam ke luar | atmosfera bergradien | kelabu, hijau | tengah
 - P0439-RiverLampCourt: pelita kertas hanyut melepasi gelanggang tepi sungai | pelita bergerak ikut arus, pantulan | tebing sungai malam | lebar | vektor rata malam | nila, jingga | langit
-- P0440-StudioWinnersPodium: podium tiga tingkat dengan panel latar kosong | lampu lembut berpusing, konfeti perlahan | studio | depan | 3D kanvas | pic, putih | atas
+- P0440-StudioWinnersPodium: podium tiga tingkat dengan panel latar kosong | lampu lembut berpusing, konfeti perlahan | studio | depan | 3D minimal pastel | pic, putih | atas
 - P0441-PerimeterLedBoards: papan LED tepi gelanggang tanpa tulisan | gelombang warna mengalir keliling gelanggang | arena | sudut rendah | 3D kanvas | neon lembut atas hitam | atas
 - P0442-TrophyCarpetWalk: karpet biru berpagar tali ke piala atas alas | kilat kamera kecil, kilau emas menyapu | lobi majlis | satu titik | teater bergradien | biru diraja, emas | atas
 - P0443-WarmupShuttleBasket: bakul rotan penuh bulu tangkis di tepi gelanggang | bulu masuk melantun ke dalam bakul satu demi satu | pemanasan | dekat | pastel rata | pastel | kiri
