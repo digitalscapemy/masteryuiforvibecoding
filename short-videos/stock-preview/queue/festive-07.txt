@@ -8,3 +8,13 @@ X0307-SkatingReindeer
 X0308-RooftopGiftDrop
 X0309-ChimneyShaftLookup
 X0310-HatOnHook
+X0311-HoppingHats
+X0312-WalkingBoots
+X0313-BootPolish
+X0314-WoodenClogsCarrot
+X0315-VelvetBeltBuckle
+X0316-MittensClothesline
+X0317-OverloadedSled
+X0318-SleighCockpit
+X0319-SleighPitStop
+X0320-SleighBlueprint
