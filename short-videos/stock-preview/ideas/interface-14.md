@@ -1,0 +1,52 @@
+# interface-14 (U0651–U0700): deploy: roket, kontena, pipeline, CI/CD, kapal, kilang
+
+- U0651-SiloRocketApp: roket membawa tetingkap app keluar dari silo bawah tanah | pintu silo buka, roket naik, asap | keratan tanah | sisi | flat vektor | biru malam, oren | kiri
+- U0652-ContainerShipIso: kapal kontena dengan kontena berikon app melintasi laut | kapal beralun, buih | laut | isometrik | isometrik | teal, merah, kuning | atas kiri
+- U0653-AirshipContainerHoist: kapal udara mengangkat kontena di subuh | kabel turun naik, ekor bergoyang | dataran pelabuhan | sisi | siluet gradien | jingga, nila | atas
+- U0654-StageStampLine: tali sawat kotak melalui tiga mesin bina, uji, hantar | mesin menghentak, kotak bertukar warna | kilang | isometrik | isometrik clay | lilac, pudina, kuning | atas kanan
+- U0655-VacuumCapsules: kapsul bergerak dalam tiub kaca antara pejabat | kapsul meluncur, injap | dinding bangunan | keratan | keratan rentas retro | hijau zaitun, krim, merah | kanan
+- U0656-SlingshotWindow: lastik melontar tetingkap pelayar ke langit | getah ditarik, lepas | padang | sisi | kartun tebal | kuning, hitam, biru | kanan atas
+- U0657-BlueGreenRails: wesel landasan menukar kereta dari laluan biru ke hijau | wesel beralih, gerabak lalu | yard | atas | top-down rata | biru, hijau, batu kelabu | kiri
+- U0658-CanaryFirst: seekor kenari kuning terbang dahulu sebelum kawanan | sayap mengepak, kawanan ikut | langit pucat | sisi | cat air | kuning, kelabu biru | kiri atas
+- U0659-RobotWeldFrame: lengan robot mengimpal bingkai tetingkap app | lengan bergerak, percikan | kilang gelap | sisi | render gelap | kelabu, oren | kanan
+- U0660-FoundryAppPour: logam cair dituang ke acuan berbentuk ikon app | periuk condong, aliran, acuan menyejuk | faundri | sisi | steampunk | loyang, merah tua, jingga | kiri
+- U0661-OrigamiRocketFlight: roket origami terbang melalui awan kertas | roket beralun, awan lalu | langit kertas | serong | origami | merah, putih, biru pucat | kiri bawah
+- U0662-PixelLauncherLevel: platform permainan rekaan di mana kotak kod menaiki lif ke roket | lif, lompat, roket bergegar | dunia piksel | sisi | pixel art | ungu, kuning, sian | atas
+- U0663-ContainerFreightLino: kereta api barang berkontena merentas ladang | gerabak berlalu, asap | dataran | sisi | linocut | hitam, oren, krim | atas
+- U0664-HeliliftModule: helikopter kren menurunkan modul pelayan ke bumbung | rotor, modul turun naik | bumbung bandar | serong | low-poly | pic, teal | kiri
+- U0665-CargoPlaneRamp: pelan kapal terbang kargo dimuatkan kotak binaan | kotak naik tanjakan, kipas | kertas pelan | sisi | blueprint | biru, putih | atas
+- U0666-RollbackYoyo: yoyo turun dan kembali naik sebagai lambang undur versi | yoyo berputar naik turun, jejak versi | latar grafik | hadapan | retro 80-an | magenta, sian, krim | kanan
+- U0667-VersionBlockTower: menara blok tanah liat bertambah satu tingkat setiap versi | blok jatuh, memantul, menara turun | studio | hadapan | tanah liat | karang, kuning, teal | kiri
+- U0668-InfinityRibbonRun: reben tak terhingga dengan bekas bergerak tanpa henti | kotak meluncur pada reben | kosong | hadapan | reben 3D gradien | ungu, oren | atas bawah
+- U0669-QualityTrommel: dram penapis berputar memisahkan kiub rosak | dram berputar, kiub jatuh | kilang | sisi | flat ceria | biru, merah jambu, kuning | atas
+- U0670-CheckpointGates: kotak melalui tiga palang dengan lampu bertukar hijau | palang naik turun | jalan | isometrik | isometrik line | krim, hijau, hitam | kanan
+- U0671-BottlingLine: botol kaca diisi cecair kod bercahaya dan ditutup | botol bergerak, isi, penutup | kilang | sisi | retro 70-an | oren, coklat, krim | atas
+- U0672-PastaRollerPages: mesin pasta menggelek helaian laman web dari doh | penggelek berputar, helaian keluar beralun | dapur | sisi | ukiran kayu | hitam, krim, biru | kiri atas
+- U0673-CncCarveWindow: mesin CNC mengukir tetingkap pelayar pada papan kayu | gelendong bergerak, serpihan | meja mesin | dekat | render lembut | walnut, hijau limau | kanan
+- U0674-CurtainStaging: tirai teater kertas membuka tetingkap laman | tirai buka tutup, lampu | pentas | hadapan | papercut | merah, emas, biru tua | tengah kertas
+- U0675-BoosterSeparation: roket berperingkat berpisah di tepi angkasa | peringkat jatuh, enjin menyala | atas bumi | sisi | lukisan angkasa digital | hitam, biru, jingga | kanan
+- U0676-ReleaseMetroMap: peta metro dengan kereta di stesen bina uji lancar | kereta bergerak, stesen menyala | peta | atas | peta transit | putih, merah, biru, hijau | kiri bawah
+- U0677-PinballPipeline: mesin pinball di mana bola melalui bumper ujian | bola melantun, lampu | meja pinball | atas serong | neon | ungu gelap, merah jambu, sian | kanan
+- U0678-PaperBoatConvoy: konvoi bot kertas membawa kotak kecil di saluran hujan | bot beralun lalu | jalan basah | sisi | buku cerita gouache | merah, hijau laut | atas
+- U0679-CanalLockRaise: kunci terusan menaikkan bot bermuatan versi | air naik, pintu buka | terusan | keratan sisi | keratan rentas infografik | biru, bata, hijau | atas
+- U0680-YardCarrierPlan: kenderaan pengangkut automatik menyusun kontena di yard | kenderaan ikut laluan | terminal | atas | top-down tekstur | asfalt, warna kontena | kanan
+- U0681-ExplodedContainer: kontena terbuka menjadi lapisan app terurai | lapisan berpisah dan bercantum | kosong | isometrik | exploded view | putih, biru, oren | kiri
+- U0682-PitLaneSwap: kereta lumba berhenti di pit, tayar ditukar lengan automatik | tayar keluar masuk, jek | laluan pit | atas | grafik komik | merah, hitam, kuning | kanan
+- U0683-KilnWindows: ketuhar tembikar membakar jubin tetingkap app | api, pintu, jubin menyala | studio tembikar | hadapan | tekstur gouache panas | terakota, arang | kiri
+- U0684-PopsicleDipLine: aiskrim batang berikon app dicelup coklat dan tabur | batang bergerak, celup naik | kilang aiskrim | hadapan | ilustrasi vintaj | krim, coklat, pudina | atas
+- U0685-CuckooSchedule: jam kukuk mengeluarkan roket kecil mengikut jadual | roket keluar masuk, bandul | dinding kabin | hadapan | seni rakyat | hijau, merah, kayu | kanan
+- U0686-ScaffoldWebsite: tapak binaan di mana kren membina laman web | kren berpusing, blok dipasang | tapak | isometrik | isometrik senja | oren, ungu | atas
+- U0687-TrajectoryConsole: peta trajektori pelancaran dengan kapsul bergerak pada lengkung | kapsul, telemetri berkelip | konsol | hadapan | HUD garis | hijau gelap, ambar | kiri bawah
+- U0688-ReleaseMetronomes: deretan metronom berayun sebagai rentak keluaran | bandul berayun berfasa | rak | hadapan | gradien minimal | biru nila, pic | atas
+- U0689-JackBoxRelease: kotak mainan engkol mengeluarkan roket pada spring | engkol, penutup, spring melantun | bilik mainan | hadapan | mainan timah | merah, kuning, biru | kanan
+- U0690-GearboxStages: kotak gear dengan tiga peringkat bersambung | gear berputar nisbah tepat | mesin dibelah | dekat | logam macro | keluli, tembaga | atas
+- U0691-FeatureFlagRow: deretan bendera warna kosong dinaikkan satu demi satu | bendera naik, berkibar | bukit rata | hadapan | minimal geometri | krim, hijau, karang | atas
+- U0692-LanderTouchdown: pendarat bulan menurunkan tetingkap app | turun, habuk, kaki mampat | bulan | sisi | retro sci-fi 60-an | kelabu ungu, oren | kiri
+- U0693-PaceCarRegatta: bot layar membawa layar berikon app berlumba ke garisan pelampung | layar condong, ombak | teluk | sisi | poster art deco | biru laut, krim, merah | atas
+- U0694-EmbroideredLiftoff: roket sulaman berlepas dengan api benang | jahitan api berjalan | kain denim | hadapan | sulaman | denim, merah, kuning | kanan
+- U0695-LeadlightRocket: tingkap kaca warna roket dan bulan | cahaya melintas panel | dinding gelap | hadapan | kaca warna | merah, biru, emas | kiri kanan
+- U0696-GreatSwellRocket: roket muncul dari ombak besar gaya cetakan blok | ombak bergulung, buih | laut | sisi | cetakan blok Jepun | nila, krim, merah | kanan
+- U0697-ContainerWeavePattern: corak anyaman kontena berlapis bergerak berselang | lajur meluncur bertentangan | kosong | atas | corak geometri | merah, biru, kuning, putih | tiada, bingkai penuh
+- U0698-OneLineTruck: satu garis melukis lori membawa kontena | garis mengalir berterusan, roda | kosong | sisi | satu garis | krim, hitam, merah | atas
+- U0699-ArchimedesLift: skru Archimedes mengangkat bola data ke tangki atas | skru berputar, bola naik | kincir | sisi | kayu lukis teknik | oker, biru | kiri
+- U0700-ForkliftPallets: forklift mengangkut palet app ke rak tinggi | garpu naik turun, roda | gudang | sisi | flat industri gelap | kuning, arang, putih | atas kiri

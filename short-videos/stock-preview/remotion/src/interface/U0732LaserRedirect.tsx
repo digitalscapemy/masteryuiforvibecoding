@@ -1,0 +1,37 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, pulse, TAU, useT, W, wave} from '../lib';
+
+type N = number;
+const cl = (x: N, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const es = (x: N) => { const k = cl(x); return k * k * (3 - 2 * k); };
+const md = (x: N, m = 1) => ((x % m) + m) % m;
+const lp = (a: N, b: N, k: N) => a + (b - a) * k;
+const ra = <T,>(n: N, f: (i: N) => T) => Array.from({length: n}, (_, i) => f(i));
+/** 0..1 licin antara fasa a dan b; hold = naik a-b, turun c-d. */
+const seg = (t: N, a: N, b: N) => es((t - a) / (b - a));
+const hold = (t: N, a: N, b: N, c: N, d: N) => seg(t, a, b) - seg(t, c, d);
+const mx = (a: string, b: string, k: N) => { const p = (s: string, i: N) => parseInt(s.length < 6 ? s[i + 1] + s[i + 1] : s.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lp(p(a, i), p(b, i), cl(k))).toString(16).padStart(2, '0')).join(''); };
+const pg = (p: N[][], close = true) => 'M' + p.map((q) => q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join('L') + (close ? 'Z' : '');
+const Sv: React.FC<{bg?: string; children?: React.ReactNode}> = ({bg, children}) => <AbsoluteFill style={{background: bg}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>{children}</svg></AbsoluteFill>;
+const LG: React.FC<{id: string; c: string[]; h?: boolean; o?: N[]}> = ({id, c, h, o}) => <linearGradient id={id} x1="0" y1="0" x2={h ? 1 : 0} y2={h ? 0 : 1}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const RG: React.FC<{id: string; c: string; a?: N; m?: string}> = ({id, c, a = 1, m}) => <radialGradient id={id}><stop offset="0" stopColor={m ?? c} stopOpacity={a} /><stop offset=".45" stopColor={c} stopOpacity={a * 0.4} /><stop offset="1" stopColor={c} stopOpacity="0" /></radialGradient>;
+
+const Cv: React.FC<{t: N; d: (c: CanvasRenderingContext2D, t: N) => void}> = ({t, d}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null);
+  React.useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H); d(c, t); });
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', inset: 0, width: W, height: H}} />;
+};
+
+/** Ikon app generik dalam kotak 100x100 berpusat 0,0. */
+const GL = ['M-28 20L-8 -8L6 10L14 0L30 20ZM12 -22a7 7 0 1 0 .1 0Z', 'M-16 -24L26 0L-16 24Z', 'M-22 -28H10L24 -14V28H-22Z', 'M-28 26V4H-14V26ZM-7 26V-12H7V26ZM14 26V-28H28V26Z', 'M-28 -22H28V14H-4L-18 28V14H-28Z', 'M0 26C-40 -2 -24 -28 -8 -24C-3 -23 0 -18 0 -14C0 -18 3 -23 8 -24C24 -28 40 -2 0 26Z', 'M0 30C-14 10 -22 2 -22 -8A22 22 0 1 1 22 -8C22 2 14 10 0 30ZM0 -16a8 8 0 1 0 .1 0Z', 'M-10 20V-26L22 -32V12A9 8 0 1 1 14 5V-18L-2 -15V20A9 8 0 1 1 -10 13Z', 'M-30 -24H-20L-14 8H18L26 -14H-10ZM-10 16a6 6 0 1 0 .1 0ZM14 16a6 6 0 1 0 .1 0Z', 'M0 -30L8 -9L30 -8L12 6L19 28L0 15L-19 28L-12 6L-30 -8L-8 -9Z'];
+const Ap: React.FC<{x?: N; y?: N; s?: N; k: N; c: string; g?: string; r?: N; st?: string; sw?: N; a?: N}> = ({x = 0, y = 0, s = 1, k, c, g = '#fff', r = 22, st, sw = 4, a = 0}) => <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`}><rect x={-50} y={-50} width={100} height={100} rx={r} fill={c} stroke={st} strokeWidth={st ? sw : 0} /><path d={GL[md(k, 10)]} fill={g} fillRule="evenodd" /></g>;
+
+/** cermin berputar mengubah arah sinar ke sasaran baru. */
+export const U0732LaserRedirect: React.FC = () => { const t = useT(); const k = hold(t, 0.14, 0.32, 0.62, 0.8), m = [820, 600], src = [130, 600]; const T1 = [820, 150], T2 = [1500, 860]; const th = (b: N[]) => Math.atan2(b[1] - m[1], b[0] - m[0]); let a1 = th(T1), a2 = th(T2); const oa = lp(a1, a2, k), mir = (oa + Math.PI) / 2; const far = [m[0] + Math.cos(oa) * 2000, m[1] + Math.sin(oa) * 2000]; const lk1 = k < 0.01, lk2 = k > 0.99; const end = lk1 ? T1 : lk2 ? T2 : far; const P2 = [1500, 860], P3 = [1500, 300];
+  const Bm: React.FC<{a: N[]; b: N[]; c: string}> = ({a, b, c}) => <g strokeLinecap="round"><path d={pg([a, b], false)} stroke={c} strokeWidth={54} opacity={0.08} /><path d={pg([a, b], false)} stroke={c} strokeWidth={24} opacity={0.22} /><path d={pg([a, b], false)} stroke={c} strokeWidth={9} /><path d={pg([a, b], false)} stroke="#fff" strokeWidth={3.5} /><path d={pg([a, b], false)} stroke="#fff" strokeWidth={9} strokeDasharray="26 130" strokeDashoffset={-156 * 14 * t} opacity={0.8} /></g>; const Mr: React.FC<{x: N; y: N; a: N}> = ({x, y, a}) => <g transform={`translate(${x} ${y})`}><circle r={104} fill="#000" opacity={0.5} cx={9} cy={14} /><circle r={100} fill="url(#kn)" stroke="#59637a" strokeWidth={4} />{ra(24, (i) => <path key={i} d="M0 -95V-82" stroke="#7f8aa3" strokeWidth={i % 6 ? 3 : 7} transform={`rotate(${i * 15})`} />)}<g transform={`rotate(${a * 180 / Math.PI})`}><rect x={-76} y={2} width={152} height={30} rx={6} fill="#39425a" /><rect x={-80} y={-9} width={160} height={15} rx={5} fill="url(#mi)" /></g></g>; const Tg: React.FC<{x: N; y: N; on: N; c: string; i: N}> = ({x, y, on, c, i}) => <g transform={`translate(${x} ${y})`}><circle r={190} fill={`url(#g${i})`} opacity={on} /><rect x={-76} y={-62} width={152} height={124} rx={18} fill="#1a2030" stroke={mx('#3f4a63', c, on)} strokeWidth={8} /><path d={GL[i ? 9 : 2]} transform="scale(1.35)" fill={mx('#3f4a63', '#ffffff', on)} fillRule="evenodd" />{on > 0.5 && <circle r={96 + 70 * md(t * 5)} fill="none" stroke={c} strokeWidth={5} opacity={1 - md(t * 5)} />}</g>;
+  const d2: [N, N] = [0, 0]; const a3 = (Math.atan2(m[1] - P2[1], m[0] - P2[0]) + Math.atan2(P3[1] - P2[1], P3[0] - P2[0])) / 2 + Math.PI / 2;
+  return <><Sv><defs><radialGradient id="b" cx=".45" cy=".5"><stop offset="0" stopColor="#1c2333" /><stop offset="1" stopColor="#090c14" /></radialGradient><radialGradient id="kn" cx=".4" cy=".35"><stop offset="0" stopColor="#39425a" /><stop offset="1" stopColor="#1a2030" /></radialGradient><LG id="mi" c={['#ffffff', '#9fd8ff', '#5f86ad']} /><RG id="g0" c="#ff4a5a" a={0.8} /><RG id="g1" c="#35e6d0" a={0.8} /></defs><rect width={W} height={H} fill="url(#b)" />{ra(24, (i) => ra(13, (j) => <circle key={i + '-' + j} cx={40 + i * 80} cy={60 + j * 80} r={6} fill="#04060b" stroke="#2b3448" strokeWidth={2} />))}
+    <Tg x={820} y={150} on={lk1 ? 1 : 0} c="#ff4a5a" i={0} /><Bm a={[210, 600]} b={m} c="#ff3a4a" /><Bm a={m} b={end} c="#ff3a4a" />{lk2 && <Bm a={P2} b={[1500, 300]} c="#ff3a4a" />}<Tg x={1500} y={240} on={lk2 ? 1 : 0} c="#35e6d0" i={1} />
+    <g transform="translate(130 600)"><rect x={-150} y={-70} width={240} height={150} rx={16} fill="#000" opacity={0.5} transform="translate(8 14)" /><rect x={-150} y={-72} width={240} height={144} rx={16} fill="#39425a" />{ra(7, (i) => <path key={i} d={`M${-110 + i * 24} -72v144`} stroke="#232a3b" strokeWidth={8} />)}<rect x={84} y={-26} width={34} height={52} rx={6} fill="#8b93a5" /><circle cx={60} cy={-46} r={9} fill="#ff4a5a" opacity={0.6 + 0.4 * wave(t, 6)} /></g><Mr x={m[0]} y={m[1]} a={mir} /><Mr x={P2[0]} y={P2[1]} a={a3} /><circle cx={m[0]} cy={m[1] - 2} r={60} fill="url(#g0)" />{lk2 && <circle cx={P2[0]} cy={P2[1]} r={60} fill="url(#g0)" />}</Sv>
+    <Cv t={t} d={(c, t) => { const r = mulberry32(5); for (let i = 0; i < 140; i++) { const x = 220 + r() * 590, y = 600 + (r() - 0.5) * 16, a = Math.max(0, wave(t, 2 + Math.floor(r() * 4), r())); c.globalAlpha = a * 0.8; c.fillStyle = '#ffb3ba'; c.fillRect(x, y, 2.5, 2.5); } }} /></>; };
