@@ -1,0 +1,10 @@
+N0001-ChocolateBar
+N0002-HoneyFill
+N0003-PancakeBatter
+N0004-LatteFoam
+N0005-SushiMaki
+N0006-RamenStrand
+N0007-PopcornBurst
+N0008-IceBlock
+N0009-JellyWobble
+N0010-PretzelDough

@@ -150,9 +150,9 @@ float ao(vec3 q,vec3 n){float a=0.,s=1.;for(int i=1;i<5;i++){float h=.05*float(i
 float shd(vec3 q,vec3 l,float mx){float r=1.,t=.03;for(int i=0;i<16;i++){float d=map(q+l*t).x;r=min(r,9.*d/t);t+=clamp(d,.03,.3);if(r<.01||t>mx)break;}return sat(r);}
 vec3 stu(vec3 r,vec3 lo,vec3 hi){vec3 c=mix(lo,hi,smoothstep(-.6,.9,r.y));c+=1.5*smoothstep(.75,.95,sin(r.x*4.+r.y*2.5+.8))*smoothstep(-.2,.4,r.y);c+=2.2*smoothstep(.9,.97,r.y);c+=.5*smoothstep(.5,.9,-r.x)*smoothstep(.9,.2,abs(r.y));return c;}
 ${map}
-${shade}
 ${bg}
-void mainImage(out vec4 o,vec2 p){vec3 ro=vec3(0,0,5),ta=vec3(0);float F=2.;${cam}
+${shade}
+void mainImage(out vec4 o,vec2 p){vec3 ro=vec3(0,0,5),ta=vec3(0);float F=2.;{${cam}}
 vec3 f=normalize(ta-ro),s=normalize(cross(f,vec3(0,1,0))),u=cross(s,f),rd=normalize(p.x*s+p.y*u+F*f);
 vec3 B=vec3(${box.map((b) => b.toFixed(3)).join()}),m=1./rd,a=-m*ro-abs(m)*B,b=-m*ro+abs(m)*B;float tn=max(max(a.x,a.y),max(a.z,0.)),tf=min(min(b.x,b.y),b.z);
 vec3 col;bool hit=false;float t=tn;vec2 h;
@@ -163,3 +163,8 @@ o=vec4(pow(max(col,0.),vec3(.4545)),1);}`} />
 );
 /** Bantal 2D untuk shader rata: xyz normal, w jarak. w = lebar cerun. */
 export const PIL = `vec4 pil(vec2 p,float w){float e=.006;vec3 h;for(int i=0;i<3;i++){float d=num(p+(i==1?vec2(e,0):i==2?vec2(0,e):vec2(0))).x;float x=1.-sat(-d/w);h[i]=w*sqrt(max(0.,1.-x*x));}return vec4(normalize(vec3((h.x-h.yz)/e,1.)),num(p).x);}`;
+/** Garisan digit SVG; strokeWidth dalam px skrin. */
+export const Dig: React.FC<{g: Glyph[]; w: number; c: string; dx?: number; dy?: number} & Omit<React.SVGProps<SVGPathElement>, 'd'>> = ({g, w, c, dx = 0, dy = 0, strokeDasharray, strokeDashoffset, ...p}) => (
+  <>{g.map((q) => <path key={q.i} d={q.d} transform={`translate(${q.x + dx} ${q.y + dy}) scale(${q.s})`} fill="none" stroke={c} strokeWidth={w / q.s} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={strokeDasharray === undefined ? undefined : String(strokeDasharray).split(' ').map((v) => +v / q.s).join(' ')} strokeDashoffset={strokeDashoffset === undefined ? undefined : +strokeDashoffset / q.s} {...p} />)}</>
+);
+export const Svg: React.FC<{children: React.ReactNode}> = ({children}) => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{children}</svg>;
