@@ -8,3 +8,13 @@ C0857-CoasterLoop
 C0858-BumperCarsTop
 C0859-RingToss
 C0860-TinDuckGallery
+C0861-CanPyramid
+C0862-HighStriker
+C0863-TokenPusher
+C0864-CottonCandySpin
+C0865-TicketRoll
+C0866-TicketBoothLino
+C0867-SilkScarves
+C0868-CardFan
+C0869-ThreeCups
+C0870-LinkingRings
