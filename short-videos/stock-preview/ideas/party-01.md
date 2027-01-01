@@ -15,7 +15,7 @@
 - C0013-PaperRotors: baling-baling kertas berbilah dua | berputar autogiro semasa turun | padang awan | sisi | poster retro | jingga, teal, krim | atas
 - C0014-OrigamiCranes: burung bangau kertas kecil | terbang turun dalam formasi, sayap mengepak | langit subuh | sisi | low-poly lipatan | pic, biru, putih | bawah
 - C0015-GlitterSmoke: debu kelip halus | berpusar ikut medan angin seperti asap | ruang gelap | depan | zarah canvas | emas ros, biru malam | kiri
-- C0016-SoapBubbleCargo: buih sabun berisi serpihan warna | naik, pecah dan melepaskan isi | taman kabur | depan | render lembut 3D | lilac, hijau, kuning | tengah
+- C0016-PaperPods: kelopak buah kertas berbentuk tanglung kecil | merekah bergilir dan melepaskan isi berwarna | dahan kabur | depan | render lembut 3D | lilac, hijau, kuning | tengah
 - C0017-PaperBlossoms: bunga kertas ditebuk lima kelopak | terbang menuju kamera dari titik lenyap | terowong putih | satu titik lenyap | papercut | fuchsia, jingga, putih | tengah
 - C0018-ButterflyFlakes: rama-rama kertas | keluar berpusar dari satu titik bawah, mengepak | latar krim | depan | cat air | biru, ungu, jingga | atas
 - C0019-PixelRain: blok piksel empat warna | jatuh berlangkah dan berkelip | langit malam 8-bit | rata | pixel art | biru tua, magenta, kuning | tengah
@@ -44,7 +44,7 @@
 - C0042-FeltCircles: bulatan felt tebal | diletak bertindih satu demi satu dengan bayang | meja kraf | dari atas | tekstil felt | mustard, teal, merah bata | kanan
 - C0043-MirrorFlakes: kepingan cermin segi empat | berpusing memantul dua lampu warna ke dinding | studio | depan | pantulan gradient | perak, biru, jingga | tengah
 - C0044-DandelionRelease: kepala dandelion | benih bertukar jadi cebisan warna ditiup angin | padang senja | makro sisi | minimal botani | hijau tua, putih, pelangi | kanan
-- C0045-WhiteOnWhite: bulatan dan jalur kertas putih | terbang rendah, bayang sahaja menampakkannya | dinding putih | depan | papercut monokrom | putih, kelabu hangat | tengah
+- C0045-AlliumGlobe: bunga allium bulat bertangkai | kuntum kecil tercabut jadi cebisan warna ditiup angin | padang senja | makro sisi | minimal botani | hijau tua, ungu, pelangi | kanan
 - C0046-NoirGoldEdge: kepingan hitam matt bertepi emas | berputar perlahan, tepi menyala | ruang hitam | depan | art deco | hitam, emas | tengah
 - C0047-CometTails: cebisan dengan ekor pita panjang | melengkung ikut lintasan komet dari sudut | langit teal | depan | gouache grafik | teal, krim, merah | bawah kiri
 - C0048-CrayonScraps: bentuk dilukis krayon | bergetar tangan dan jatuh berayun | kertas lukisan | rata | krayon | merah, hijau, ungu | tengah
