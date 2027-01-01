@@ -38,3 +38,13 @@ X0987-SilkTasselRow
 X0988-SlitMeshStretch
 X0989-PixelCloudScroll
 X0990-AgateSliceBands
+X0991-WireMountainFlight
+X0992-ArchBlockStack
+X0993-PaperCrownZigzag
+X0994-SoftBlobMerge
+X0995-DiagonalRibbonReveal
+X0996-GiantLinkChain
+X0997-CloudCollarMedallion
+X0998-DrumskinGrains
+X0999-GoldInkOrbit
+X1000-InfiniteFlowerZoom
