@@ -1,0 +1,23 @@
+import React from 'react';
+import {useT, wave} from '../lib';
+import {along, arr, Bike, C, G, lerp, mod, P2, rnd, S, spl} from './kit1720';
+
+/** Gaya batik beralun: jalan berliku antara teres sawah bertakung. */
+const GD = '#e7c15a', NL = '#173a5e';
+const ter = (j: number): P2[] => arr(13, (i) => { const x = -60 + i * 170, k = j / 9; return [x, lerp(330, 1010, k ** 1.15) + (70 + 30 * k) * Math.sin(i * 0.62 + j * 0.5) * (1 - k * 0.35) - 60 * Math.exp(-(((x - 1500) / 380) ** 2)) * (1 - k)]; });
+const RD = spl([[-140, 1000], [260, 900], [700, 930], [1120, 850], [1380, 720], [1180, 620], [800, 590], [640, 500], [860, 420], [1240, 390], [1560, 330], [2060, 330]], 12), wd = (y: number) => 14 + ((y - 320) / 680) * 66;
+export const P0838RiceTerraceStage: React.FC = () => {
+  const t = useT();
+  return <S bg="#f6e7b8">
+    <defs><G id="s" s={[[0, '#f4b96a'], [0.6, '#f9dfa3'], [1, '#f6e7b8']]} />{arr(10, (j) => <G key={j} id={'t' + j} s={[[0, ['#cfe3c9', '#8fc7b8', '#a9d6a0'][j % 3]], [0.18, ['#6fa9a0', '#4d9a8c', '#62a865'][j % 3]], [1, ['#2f6f63', '#2b7a5c', '#3c8447'][j % 3]]]} />)}</defs>
+    <rect width={1920} height={420} fill="url(#s)" /><circle cx={430} cy={170} r={84} fill="#fff3cf" />{arr(3, (i) => <circle key={i} cx={430} cy={170} r={110 + i * 30 + 6 * wave(t, 2, i * 0.3)} fill="none" stroke={GD} strokeWidth={5} strokeDasharray={`${14 + i * 8} 12`} />)}
+    {[[900, 150, 1], [1480, 110, 1.2]].map(([x, y, s], i) => <g key={i} transform={`translate(${x + 50 * wave(t, 1, i * 0.4)} ${y}) scale(${s})`} fill="none" stroke={NL} strokeWidth={6} strokeLinecap="round"><path d="M-150 30C-190 0 -130 -40 -100 -10C-110 -60 -30 -70 -20 -20C-30 10 -60 0 -50 -18M-20 -20C10 -70 90 -50 80 0C70 24 44 14 52 -4M80 0C120 -30 160 0 130 30H-150" fill="#fdf3d6" /></g>)}
+    <path d={C([[-20, 380], [240, 250], [480, 340], [760, 210], [1040, 330], [1380, 190], [1680, 300], [1940, 240]]) + 'V700H-20Z'} fill="#5b8f8a" stroke={NL} strokeWidth={5} /><path d={C([[-20, 420], [300, 350], [620, 400], [980, 330], [1300, 380], [1940, 320]]) + 'V700H-20Z'} fill="#3e786a" stroke={NL} strokeWidth={5} />
+    {arr(10, (j) => { const p = ter(j), dd = C(p), k = j / 9; return <g key={j}><path d={dd + 'V1120H-60Z'} fill={`url(#t${j})`} /><path d={dd} stroke={GD} strokeWidth={6 + k * 6} fill="none" /><path d={dd} stroke={NL} strokeWidth={3} fill="none" transform={`translate(0 ${6 + k * 5})`} />
+      {j % 3 === 2 ? arr(44, (i) => { const x = i * 46 - 20, y = along(p, (x + 60) / 2040)[1] + 20 + k * 22, h = 12 + k * 20, w = 5 * wave(t, 2, i * 0.07 + j * 0.1); return <path key={i} d={`M${x} ${y}q${w * 0.5} ${-h * 0.6} ${w - 5} ${-h}M${x} ${y}q${w * 0.5} ${-h * 0.6} ${w + 6} ${-h}`} stroke="#d5ec9a" strokeWidth={2.5 + k * 2} fill="none" strokeLinecap="round" />; }) : arr(3, (q) => <path key={q} d={C(p.map(([x, y], i) => [x + 60 * wave(t, 1, q * 0.3 + j * 0.1), y + 22 + k * 14 + q * (11 + k * 9) + 3 * wave(t, 3, i * 0.2 + q * 0.3)] as P2))} stroke="#f7fbe8" strokeWidth={2 + k * 2} fill="none" strokeDasharray={`${70 + q * 40} ${90 - q * 10} 20 60`} opacity={0.6} strokeLinecap="round" />)}</g>; })}
+    {RD.slice(0, -1).map((p, i) => <path key={i} d={`M${p}L${RD[i + 1]}`} stroke={NL} strokeWidth={wd(p[1]) + 12} strokeLinecap="round" />)}{RD.slice(0, -1).map((p, i) => <path key={i} d={`M${p}L${RD[i + 1]}`} stroke="#fbeecb" strokeWidth={wd(p[1])} strokeLinecap="round" />)}{RD.slice(0, -1).map((p, i) => (i % 3 ? null : <path key={i} d={`M${p}L${RD[i + 1]}`} stroke="#d99a4a" strokeWidth={wd(p[1]) * 0.1} strokeLinecap="round" />))}
+    {[[190, 560, 1], [1700, 560, 1.15], [1560, 900, 1.7], [480, 720, 1.1]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s}) rotate(${2 * wave(t, 1, i * 0.3)})`}><path d="M0 40C6 -20 -4 -60 8 -120" stroke="#5a3b1e" strokeWidth={11} fill="none" strokeLinecap="round" />{[-160, -125, -85, -50, -15, 15].map((a) => <path key={a} d="M0 0Q40 -26 92 6Q44 -4 0 8Z" fill="#1f5d4a" stroke={GD} strokeWidth={2} transform={`translate(8 -120) rotate(${a})`} />)}</g>)}
+    {arr(7, (i) => { const q = mod(t + i / 7), [x, y, a] = along(RD, q), s = wd(y) / 92, l = Math.cos(a) < 0; return {x, y, a, s, l, i, q}; }).sort((a, b) => a.y - b.y).map((b) => <Bike key={b.i} x={b.x} y={b.y + 4} s={b.s} flip={b.l} rot={Math.max(-18, Math.min(18, Math.atan(Math.tan(b.a)) * 57.3 * (b.l ? -1 : 1)))} a={t * 360 * 15} k={t * 360 * 6 + b.i * 50} n={10} c={{f: ['#c8442e', '#173a5e', '#e08a2e', '#fff'][b.i % 4], tire: '#12283f', rim: GD, seat: '#5a3b1e', bar: '#5a3b1e', sp: '#fdf3d6'}} />)}
+    {rnd(3, 30, (r, i) => <circle key={i} cx={r() * 1920} cy={r() * 300} r={4} fill={NL} opacity={0.14} />)}
+  </S>;
+};
