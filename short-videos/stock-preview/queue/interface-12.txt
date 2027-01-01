@@ -18,3 +18,13 @@ U0567-InsulatorYard
 U0568-CraneFloors
 U0569-PodConvoy
 U0570-LouverWall
+U0571-ExchangerWheel
+U0572-PipeGallery
+U0573-ColdAisle
+U0574-RingCampus
+U0575-HeatedPool
+U0576-NeonFacade
+U0577-PuzzleCampus
+U0578-CuckooHall
+U0579-BottledCampus
+U0580-TetherElevator
