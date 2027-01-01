@@ -28,3 +28,13 @@ U0377-CompassDrafts
 U0378-EraserClears
 U0379-PigmentBowls
 U0380-ContrastDiscs
+U0381-MacawSwatches
+U0382-GradientBrushstroke
+U0383-HandleTheHills
+U0384-SkyGradientStrips
+U0385-IconTownBlocks
+U0386-PixelSprouting
+U0387-HoopIcons
+U0388-LeadedIconPane
+U0389-NeonArrowPointer
+U0390-PaletteTesserae
