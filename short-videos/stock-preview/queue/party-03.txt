@@ -18,3 +18,13 @@ C0117-MixerWhisk
 C0118-PipingNozzle
 C0119-CakeAssemblyLine
 C0120-CakeLayersExploded
+C0121-CakeDraft
+C0122-CandleEighteen
+C0123-CandleFifty
+C0124-SmashCakeOne
+C0125-CandleCarousel
+C0126-FountainCandle
+C0127-WaxDripMacro
+C0128-SmokeWishes
+C0129-CakeKnife
+C0130-FondantDrape
