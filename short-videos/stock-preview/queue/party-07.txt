@@ -38,3 +38,13 @@ C0337-CakeCircuit
 C0338-PandaGlider
 C0339-SockPuppets
 C0340-TeddyTea
+C0341-WindUpTin
+C0342-YoyoFrog
+C0343-PatchElephant
+C0344-UnicornArc
+C0345-DragonCandle
+C0346-TreehouseParty
+C0347-MushroomVillage
+C0348-WobbleToys
+C0349-CrayonDrawing
+C0350-BouncyCastle
