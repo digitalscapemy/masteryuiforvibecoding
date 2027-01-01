@@ -38,3 +38,13 @@ X0237-SpiceJarShelf
 X0238-PancakeSnowman
 X0239-MapleTaffySnow
 X0240-BarszczUszka
+X0241-RoastVegetables
+X0242-GravyVolcano
+X0243-FeastTablePan
+X0244-CoconutSnowballs
+X0245-WhistlingKettle
+X0246-SugarGlassCookies
+X0247-CandyFactoryLine
+X0248-CookieJarHop
+X0249-JellyWobble
+X0250-WafflePress
