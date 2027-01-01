@@ -38,3 +38,13 @@ G0737-DiatomJewels
 G0738-JellyBloom
 G0739-CoastUpwelling
 G0740-MangroveNursery
+G0741-SeagrassDugong
+G0742-StoneTidalWeir
+G0743-SaltPyramid
+G0744-FishOnIce
+G0745-SardineTin
+G0746-XrayFish
+G0747-CaviarTin
+G0748-OysterReefFilter
+G0749-RobotFishPatrol
+G0750-FishTessellation
