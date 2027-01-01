@@ -1,0 +1,27 @@
+import React from 'react';
+import {mulberry32, TAU, useT, wave} from '../lib';
+import {dig, ez, fr, LG, lerp, RG, Svg} from './N0401Kit';
+
+/** Filem bergerak serong antara dua gelendong, 10 bingkai satu period; bingkai kaca cahaya tengah berhenti pada 2028. Bingkai i ada adegan sendiri. */
+const FW = 380, N = 10, SC = ['7', 'sun', 'tree', 'city', 'burst', '8', 'boat', 'hill', 'moon', 'bird'];
+const DU = (() => { const r = mulberry32(9); return Array.from({length: 40}, () => [r(), r(), 1 + r() * 3, 1 + Math.floor(r() * 2)]); })();
+export const N0427FilmStripRoll: React.FC = () => {
+  const t = fr(useT() + 0.5), adv = 5 * ez(t, 0.04, 0.42) + 5 * ez(t, 0.72, 0.99), jit = Math.abs(Math.sin(Math.PI * adv)) * 2;
+  const pic = (k: string, lit: number) => { const a = `rgba(255,236,190,${0.25 + 0.75 * lit})`, d = '#3b2415'; return <g><rect x={-165} y={-120} width={330} height={240} fill={k === '8' ? 'url(#f8)' : k === '7' ? '#a9835a' : ['sun', 'boat', 'bird'].includes(k) ? '#d9a866' : '#b98d5a'} />
+    {k === '8' || k === '7' ? [0, 1, 2, 3].map((i) => <path key={i} d={dig('F', `202${k}`[i], -142 + i * 74, -62, 62, 122)} fill={k === '8' ? '#fff7df' : d} fillRule="evenodd" />) : k === 'sun' ? <><circle cy={30} r={56} fill="#f6e2b4" /><rect x={-165} y={34} width={330} height={86} fill={d} /></> : k === 'tree' ? <><path d="M-165 70H165V120H-165Z" fill={d} /><path d="M-8 74V0H8V74Z" fill={d} /><circle cy={-26} r={54} fill={d} /></> : k === 'city' ? <path d="M-165 120V20H-120V-30H-80V40H-40V-70H0V10H40V-50H90V30H120V-10H165V120Z" fill={d} /> : k === 'burst' ? Array.from({length: 16}, (_, i) => <path key={i} d="M0 -26V-92" stroke="#f6e2b4" strokeWidth={8} strokeLinecap="round" transform={`rotate(${i * 22.5})`} />) : k === 'boat' ? <><path d="M-165 60H165V120H-165Z" fill={d} /><path d="M-70 40H70L46 72H-46ZM0 32V-80L60 26Z" fill="#f6e2b4" /></> : k === 'hill' ? <path d="M-165 120V60Q-90 -60 -10 50Q60 -30 165 70V120Z" fill={d} /> : k === 'moon' ? <><circle r={56} fill="#f6e2b4" /><circle cx={24} cy={-14} r={48} fill="#b98d5a" /></> : [[-60, -20], [20, -50], [70, 10]].map(([x, y]) => <path key={x} d={`M${x - 38} ${y - 16}Q${x - 12} ${y - 20} ${x} ${y}Q${x + 12} ${y - 20} ${x + 38} ${y - 16}`} stroke={d} strokeWidth={9} fill="none" />)}
+    <rect x={-165} y={-120} width={330} height={240} fill={a} opacity={0.14 * lit} /><rect x={-165} y={-120} width={330} height={240} fill="#1a0e08" opacity={0.55 * (1 - lit)} /></g>; };
+  const reel = (x: number, y: number, r: number, dir: number) => <g transform={`translate(${x} ${y}) rotate(${dir * adv * 36 * (TAU / TAU)})`}><circle r={r + 14} fill="#0c0705" opacity={0.5} cx={14} cy={18} /><circle r={r} fill="url(#rl)" /><circle r={r * 0.86} fill="#2a1a10" />{Array.from({length: 7}, (_, i) => <circle key={i} r={r * 0.82 - i * r * 0.05} fill="none" stroke="#5b3a22" strokeWidth={2} />)}<circle r={r * 0.9} fill="none" stroke="#e9d3a4" strokeWidth={r * 0.1} />{[0, 72, 144, 216, 288].map((a) => <path key={a} d={`M${-r * 0.1} ${-r * 0.2}L${-r * 0.16} ${-r * 0.92}H${r * 0.16}L${r * 0.1} ${-r * 0.2}Z`} fill="#d9c08c" transform={`rotate(${a})`} />)}<circle r={r * 0.26} fill="#d9c08c" /><circle r={r * 0.1} fill="#2a1a10" />{[0, 120, 240].map((a) => <circle key={a} cy={-r * 0.17} r={r * 0.03} fill="#2a1a10" transform={`rotate(${a})`} />)}</g>;
+  return (
+    <Svg bg="#24332f">
+      <defs><RG i="bg" s={['#4d6f66', '#2b423c@0.55', '#121b19']} c={[0.5, 0.45, 0.75]} /><LG i="f8" s={['#f0a03c', '#c8531c']} /><LG i="rl" s={['#f4e2b8', '#a8874e']} v={[0, 0, 1, 1]} /><LG i="fm" s={['#1a100a', '#3a2416@0.5', '#150c07']} /><RG i="lt" s={['#fff3cf/0.75', '#ffdf9a/0.25@0.5', '#ffdf9a/0']} /><LG i="sh" s={['#ffffff/0.25', '#ffffff/0']} /></defs>
+      <rect width={1920} height={1080} fill="url(#bg)" />{[120, 300, 820, 1000].map((y) => <path key={y} d={`M0 ${y}H1920`} stroke="#0d1513" strokeWidth={3} opacity={0.4} />)}
+      {reel(150, 190, 250, 1)}{reel(1790, 860, 220, 1)}
+      <g transform="translate(960 500) rotate(6)"><ellipse rx={420} ry={330} fill="url(#lt)" opacity={0.9 + 0.05 * wave(t, 12)} />
+        <rect x={-1200} y={-176} width={2400} height={352} fill="#0c0705" opacity={0.45} transform="translate(0 24)" /><rect x={-1200} y={-180} width={2400} height={360} fill="url(#fm)" />
+        {[-3, -2, -1, 0, 1, 2, 3, 4].map((q) => { const b = Math.floor(adv) + q, x = (b - adv) * FW, l = Math.max(0, 1 - Math.abs(x) / 300); return <g key={b} transform={`translate(${x} ${jit * 0.5})`}>{Array.from({length: 6}, (_, i) => <g key={i} fill="#8fb0a4" opacity={0.85}><rect x={-178 + i * 63.3} y={-168} width={32} height={30} rx={7} /><rect x={-178 + i * 63.3} y={138} width={32} height={30} rx={7} /></g>)}{pic(SC[((b % N) + N) % N], l)}</g>; })}
+        <rect x={-1200} y={-180} width={2400} height={90} fill="url(#sh)" opacity={0.5} />
+        <rect x={-196} y={-214} width={392} height={428} rx={22} fill="none" stroke="#e9d3a4" strokeWidth={20} /><rect x={-196} y={-214} width={392} height={428} rx={22} fill="none" stroke="#7a5a2e" strokeWidth={4} />{[[-196, -214], [196, -214], [-196, 214], [196, 214]].map(([x, y]) => <circle key={`${x}${y}`} cx={x} cy={y} r={17} fill="#f4e2b8" stroke="#7a5a2e" strokeWidth={4} />)}</g>
+      {DU.map(([a, b, s, k], i) => <circle key={i} cx={lerp(0, 1920, fr(a + 0.04 * Math.sin(TAU * (t + b))))} cy={1080 * fr(b - t * k)} r={s} fill="#ffe9b8" opacity={0.35 * Math.sin(Math.PI * fr(b - t * k))} />)}
+    </Svg>
+  );
+};
