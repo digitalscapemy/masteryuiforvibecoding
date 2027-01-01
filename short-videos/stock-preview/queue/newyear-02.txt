@@ -8,3 +8,13 @@ N0057-WheatCircle
 N0058-SunflowerZero
 N0059-CactusPots
 N0060-BlossomBranch
+N0061-PebbleTide
+N0062-BarkCarving
+N0063-PressedLeaves
+N0064-DandelionDrift
+N0065-GlowMushrooms
+N0066-LilyPads
+N0067-FernFiddle
+N0068-SucculentPack
+N0069-CoralReef
+N0070-TreeRings
