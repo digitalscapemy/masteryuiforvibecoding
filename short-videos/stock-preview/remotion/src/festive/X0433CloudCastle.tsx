@@ -47,7 +47,7 @@ export const X0433CloudCastle: React.FC = () => {
       <defs><Lg id="sk" s={[[0, '#8f7fe0'], [0.45, '#e9a6e0'], [0.8, '#ffd0cf'], [1, '#fff0da']]} /></defs><Full f="url(#sk)" /><Stars t={t} n={80} seed={8} h={620} r={3.6} />
       <circle cx={430} cy={250} r={120} fill="#fff6dd" opacity={0.9} /><circle cx={480} cy={220} r={108} fill="#a98ae2" opacity={0.9} />
       {[0, 1].map((c) => <g key={c} transform={`translate(${f1(mod(t) * W - c * W)} 0)`}>{[[200, 560, 0.5], [820, 660, 0.42], [1400, 470, 0.38], [1820, 620, 0.5]].map(([x, y, s], i) => cl(x, y, s, '#ffe3ef', '#e7b3e0', 0.85, i))}</g>)}
-      <g transform={`translate(1280 ${f1(b)})`}>
+      <g transform={`translate(1280 ${f1(84 + b)}) scale(0.92)`}>
         {cl(-230, 840, 1.1, '#f6d3ef', '#cf9fdc')}{cl(260, 830, 1.15, '#f6d3ef', '#cf9fdc')}
         {tw(-170, 800, 74, 400, 150, '#f3d7f5', '#8f8cf0', 1)}{tw(180, 800, 78, 440, 160, '#f3d7f5', '#8f8cf0', 2)}{tw(0, 800, 120, 560, 200, '#fbe6fa', '#ff9bbd', 3)}{tw(-90, 800, 70, 300, 120, '#fff0fb', '#7fcfe8', 4)}{tw(96, 800, 72, 330, 126, '#fff0fb', '#7fcfe8', 5)}
         <rect x={-250} y={610} width={500} height={200} fill="#fff0fb" /><rect x={60} y={610} width={190} height={200} fill="#8a6fc0" opacity={0.18} />{ar(11, (i) => <rect key={i} x={-256 + i * 47} y={584} width={30} height={34} fill="#fff" />)}{tw(-256, 812, 92, 270, 130, '#f7dcf6', '#ff9bbd', 6)}{tw(256, 812, 92, 270, 130, '#eccdf0', '#ff9bbd', 7)}
