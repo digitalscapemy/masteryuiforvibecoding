@@ -8,3 +8,13 @@ Z0607-DoubleSlitFringe
 Z0608-BuretteColour
 Z0609-ElementTiles
 Z0610-KarmanStreet
+Z0611-MagnetosphereShield
+Z0612-CalorimeterTracks
+Z0613-PerovskiteTilt
+Z0614-LithiumLayers
+Z0615-CatalystDance
+Z0616-LitmusStrips
+Z0617-BubbleReactor
+Z0618-MoleculeForge
+Z0619-CycloneTwin
+Z0620-ChalkGlassware
