@@ -18,3 +18,13 @@ C0567-BellTower
 C0568-FlaskEruption
 C0569-RosettePinwheels
 C0570-TortoiseChampion
+C0571-PawnToQueen
+C0572-TangramCup
+C0573-TelescopeDream
+C0574-AcornScholar
+C0575-PaperPlaneSquad
+C0576-GoldfishLeap
+C0577-MarbleRunBell
+C0578-PixelFrogClimb
+C0579-StarStamp
+C0580-GuillocheCertificate
