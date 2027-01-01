@@ -20,7 +20,7 @@ const P = (c: Ctx, p: Pt[], f?: Paint | null, s?: Paint | null, w = 2) => { c.be
 const L = (c: Ctx, p: Pt[], s: Paint, w = 2) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.strokeStyle = s; c.lineWidth = w; c.stroke(); };
 const R = (c: Ctx, x: number, y: number, w: number, h: number, r: number | number[], f?: Paint | null, s?: Paint | null, l = 2) => { c.beginPath(); c.roundRect(x, y, Math.max(0, w), Math.max(0, h), r); FS(c, f, s, l); };
 const C = (c: Ctx, x: number, y: number, r: number, f?: Paint | null, s?: Paint | null, w = 2) => { c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); FS(c, f, s, w); };
-const AR = (c: Ctx, x: number, y: number, r: number, a0: number, a1: number, s: Paint, w: number) => { c.beginPath(); c.arc(x, y, r, a0, a1); c.strokeStyle = s; c.lineWidth = w; c.stroke(); };
+const AR = (c: Ctx, x: number, y: number, r: number, a0: number, a1: number, s: Paint, w: number) => { c.beginPath(); c.arc(x, y, Math.max(0, r), a0, a1); c.strokeStyle = s; c.lineWidth = w; c.stroke(); };
 const PA = (c: Ctx, d: string, f?: Paint | null, s?: Paint | null, w = 2) => { const p = new Path2D(d); if (f) { c.fillStyle = f; c.fill(p); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(p); } };
 const ks = (g: CanvasGradient, k: string[]) => { k.forEach((v, i) => g.addColorStop(i / (k.length - 1), v)); return g; };
 const LG = (c: Ctx, x0: number, y0: number, x1: number, y1: number, ...k: string[]) => ks(c.createLinearGradient(x0, y0, x1, y1), k);
@@ -43,7 +43,7 @@ const ICS: Record<string, string> = {check: 'M-8 0L-2.500 6L8-6', plus: 'M0-8V8M
 const IC = (c: Ctx, n: string, x: number, y: number, s: number, k: Paint, w = 2.4, rot = 0) => T(c, x, y, rot, s / 10, () => (ICD[n] ? PA(c, ICD[n], k) : PA(c, ICS[n], null, k, w)));
 
 const r0 = mulberry32(5), FP = A(70, () => [r0(), r0(), r0() * TAU, 10 + r0() * 26]);
-const cy = (c: Ctx, x: number, y: number, w: number, h: number, r: number, k: string, ns = false) => { if (!ns) SE(c, x + w / 2 + 14, y + h + 8, w * 0.58, h * 0.3 + 12, 0.42, '#5a3b1d'); R(c, x, y, w, h, r, LG(c, x, y, x + w * 0.3, y + h, mx(k, '#ffffff', 0.35), k, mx(k, '#3a1c00', 0.25))); CP(c, () => c.roundRect(x, y, w, h, r), () => { FP.forEach((f) => A(3, (i) => AR(c, x + f[0] * w, y + f[1] * h, f[3] * 0.5 + i * 6, f[2], f[2] + 1.3, al(i % 2 ? '#ffffff' : '#3a1c00', 0.055), 3))); R(c, x + r * 0.4, y + h * 0.1, w - r * 0.8, h * 0.13, h * 0.07, al('#ffffff', 0.3)); }); };
+const cy = (c: Ctx, x: number, y: number, w: number, h: number, r: number, k: string, ns = false) => { if (!ns) SE(c, x + w / 2 + 14, y + h + 8, w * 0.58, h * 0.3 + 12, 0.42, '#5a3b1d'); R(c, x, y, w, h, r, LG(c, x, y, x + w * 0.3, y + h, mx(k, '#ffffff', 0.35), k, mx(k, '#3a1c00', ns ? 0.07 : 0.25))); CP(c, () => c.roundRect(x, y, w, h, r), () => { FP.forEach((f) => A(3, (i) => AR(c, x + f[0] * w, y + f[1] * h, f[3] * 0.5 + i * 6, f[2], f[2] + 1.3, al(i % 2 ? '#ffffff' : '#3a1c00', 0.055), 3))); R(c, x + r * 0.4, y + h * 0.1, w - r * 0.8, h * 0.13, h * 0.07, al('#ffffff', 0.3)); }); };
 const draw = (c: Ctx, t0: number) => {
   const t = Math.round(t0 * 100) / 100; BG(c, '#cfe4ee', '#b4d0e0'); P(c, [[0, 720], [W, 690], [W, H], [0, H]], LG(c, 0, 690, 0, H, '#e9dcc6', '#d3c0a2')); GL(c, 380, 80, 900, '#ffffff', 0.7);
   const w = kf(t, [[0.05, 260], [0.22, 1240], [0.72, 1240], [0.92, 260]]) + 12 * sn(t, 4), x = 960 - w / 2, y = 420 + 5 * sn(t, 3), h = 250, o = sm(w, 500, 1200);

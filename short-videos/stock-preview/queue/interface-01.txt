@@ -18,3 +18,13 @@ U0017-FaderConsole
 U0018-TrainToggle
 U0019-BrickDoorbell
 U0020-KeycapExplode
+U0021-PullRefreshSheet
+U0022-SlideArrowTrack
+U0023-LiquidStars
+U0024-ReactionBubbles
+U0025-PixelPointer
+U0026-CaretTyping
+U0027-DragReorder
+U0028-PetalMenu
+U0029-MushroomTooltips
+U0030-LaserCheckmark
