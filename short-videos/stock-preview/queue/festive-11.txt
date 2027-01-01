@@ -18,3 +18,14 @@ X0517-BanyanLights
 X0518-FestivalArch
 X0519-GlowingPagoda
 X0520-PeacockSilk
+X0521-ButterflyReeds
+X0522-OrigamiLantern
+X0523-NightKite
+X0524-PlazaSpiral
+X0525-CutShadow
+X0526-WorkshopBench
+X0527-BrushedPlum
+X0528-PersimmonLamps
+X0529-StoneSteps
+X0530-WaterStreaks
+X0531-LanternBlur
