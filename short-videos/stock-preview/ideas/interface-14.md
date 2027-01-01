@@ -21,7 +21,7 @@
 - U0669-QualityTrommel: dram penapis berputar memisahkan kiub rosak | dram berputar, kiub jatuh | kilang | sisi | flat ceria | biru, merah jambu, kuning | atas
 - U0670-CheckpointGates: kotak melalui tiga palang dengan lampu bertukar hijau | palang naik turun | jalan | isometrik | isometrik line | krim, hijau, hitam | kanan
 - U0671-BottlingLine: botol kaca diisi cecair kod bercahaya dan ditutup | botol bergerak, isi, penutup | kilang | sisi | retro 70-an | oren, coklat, krim | atas
-- U0672-CookieCutterPages: pemotong kuki menekan bentuk laman web pada doh | acuan turun naik, doh bergerak | dapur | atas serong | ukiran kayu | hitam, krim, biru | kanan
+- U0672-PastaRollerPages: mesin pasta menggelek helaian laman web dari doh | penggelek berputar, helaian keluar beralun | dapur | sisi | ukiran kayu | hitam, krim, biru | kiri atas
 - U0673-CncCarveWindow: mesin CNC mengukir tetingkap pelayar pada papan kayu | gelendong bergerak, serpihan | meja mesin | dekat | render lembut | walnut, hijau limau | kanan
 - U0674-CurtainStaging: tirai teater kertas membuka tetingkap laman | tirai buka tutup, lampu | pentas | hadapan | papercut | merah, emas, biru tua | tengah kertas
 - U0675-BoosterSeparation: roket berperingkat berpisah di tepi angkasa | peringkat jatuh, enjin menyala | atas bumi | sisi | lukisan angkasa digital | hitam, biru, jingga | kanan

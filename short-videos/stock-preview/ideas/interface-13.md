@@ -32,7 +32,7 @@
 - U0630-JigsawCloudFinish: susun suai awan dengan kepingan terakhir masuk | kepingan jatuh masuk, berputar | meja | atas | gaya poster Swiss | merah, putih, biru | kanan
 - U0631-CloudOrganPipes: awan yang meniup fail melalui corong gramofon | corong berdenyut, fail keluar | pentas | sisi | potongan kayu | hitam, krim, merah bata | kanan
 - U0632-LeadedCloudPane: tingkap kaca berwarna awan dengan sinar | cahaya merentas kaca | dinding batu | hadapan | kaca warna | biru nila, ambar | kiri
-- U0633-PendulumInkCloud: bandul dakwat melukis awan lengkung harmonograf | bandul berayun, garis bertambah | meja lukis | atas | garis harmonograf | biru malam, putih | kanan
+- U0633-GlassblowCloud: gelembung kaca cair ditiup menjadi awan di hujung paip berputar | kaca mengembang, paip berputar, percik haba | studio kaca gelap | dekat | kaca bercahaya | hitam, jingga, biru | kanan
 - U0634-PogoFolders: folder melompat dengan kayu pogo menaiki anak awan | lompat, spring mampat | langit | sisi | flat lembut | lavender, putih, oren | kiri atas
 - U0635-AlpineGondolas: kereta kabel membawa cakera keras ke puncak awan | gondola naik turun | pergunungan | sisi | poster pelancongan | hijau pain, pic, merah | atas kiri
 - U0636-CloudHumidifier: pelembap udara meniup kabus menjadi awan di atas pelayan mini | kabus naik berpusar, lampu | meja malam | dekat | kilat realistik | putih, teal | kanan
