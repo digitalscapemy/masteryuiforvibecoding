@@ -8,3 +8,13 @@ X0457-PixelAurora
 X0458-PixelIconFlip
 X0459-NeonSkate
 X0460-NeonStarBorder
+X0461-EmbossedTin
+X0462-HollyCorner
+X0463-PineconeGarnish
+X0464-EucalyptusHexagon
+X0465-SatinWaves
+X0466-GoldDustVortex
+X0467-BokehDrift
+X0468-TriangleFlip
+X0469-DecoFountain
+X0470-AtomicStarbursts
