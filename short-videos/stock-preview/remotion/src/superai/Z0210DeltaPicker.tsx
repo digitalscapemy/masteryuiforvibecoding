@@ -1,7 +1,7 @@
 // @ts-nocheck
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
-import {H, pulse, useT, W} from '../lib';
+import {H, useT, W} from '../lib';
 
 /** Kekunci berkala: kf(t, [masa, nilai], ...) dengan smoothstep, balik ke kekunci pertama di hujung. */
 const kf = (t, ...k) => { t = ((t % 1) + 1) % 1; let i = k.length - 1; for (let j = 0; j < k.length; j++) if (k[j][0] <= t) i = j; if (t < k[0][0]) i = k.length - 1; const a = k[i], b = k[(i + 1) % k.length]; const d = (b[0] - a[0] + 1) % 1 || 1; let u = ((t - a[0] + 1) % 1) / d; u = u * u * (3 - 2 * u); return a[1] + (b[1] - a[1]) * u; };
@@ -28,7 +28,7 @@ export const Z0210DeltaPicker: React.FC = () => {
 <path d={`M${x - 84} ${y - 104}H${x + 84}L${x + 44} ${y - 62}H${x - 44}Z`} fill="#ffc400" stroke="#1a1240" strokeWidth={8} strokeLinejoin="round" /><path d={`M${x} ${y - 62}V${y - 18}`} stroke="#1a1240" strokeWidth={30} /><path d={`M${x - 42} ${y + 24}Q${x - 36} ${y - 22} ${x} ${y - 22}Q${x + 36} ${y - 22} ${x + 42} ${y + 24}Z`} fill="#ff6f4e" stroke="#1a1240" strokeWidth={7} />{hold && <Candy x={x} y={y + 56} n={c} r={8 * Math.sin(i)} />}
 {u > 0.68 && <Candy x={bin} y={612 + ez((u - 0.68) / 0.3) ** 1.5 * 330} n={c} r={(u - 0.68) * 400} />}
 {u < 0.1 && <Candy x={pre} y={942 + u * 300} n={SEQ[(i + N - 1) % N]} r={128} />}
-{[420, 960, 1500].map((X, k) => <g key={k} transform={`translate(${X} ${pulse(u, 0.99, 0.08) * (k === c ? 8 : 0)})`} stroke="#1a1240" strokeWidth={10} strokeLinejoin="round"><path d="M-170 890H170L140 1100H-140Z" fill={COL[k]} /><path d="M0 890H170L140 1100H0Z" fill="url(#d2)" stroke="none" /><path d="M-186 866H186V910H-186Z" fill="#fff" /></g>)}
+{[420, 960, 1500].map((X, k) => <g key={k} transform={`translate(${X} ${Math.exp(-(((u - 0.92) / 0.028) ** 2)) * (k === c ? 9 : 0)})`} stroke="#1a1240" strokeWidth={10} strokeLinejoin="round"><path d="M-170 890H170L140 1100H-140Z" fill={COL[k]} /><path d="M0 890H170L140 1100H0Z" fill="url(#d2)" stroke="none" /><path d="M-186 866H186V910H-186Z" fill="#fff" /></g>)}
     </svg></AbsoluteFill>
   );
 };

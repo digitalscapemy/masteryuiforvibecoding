@@ -1,0 +1,31 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W} from '../lib';
+
+const P = (p, z = true) => 'M' + p.map((q) => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join('L') + (z ? 'Z' : '');
+/** Kekunci berkala: kf(t, [masa, nilai], ...) dengan smoothstep, balik ke kekunci pertama di hujung. */
+const kf = (t, ...k) => { t = ((t % 1) + 1) % 1; let i = k.length - 1; for (let j = 0; j < k.length; j++) if (k[j][0] <= t) i = j; if (t < k[0][0]) i = k.length - 1; const a = k[i], b = k[(i + 1) % k.length]; const d = (b[0] - a[0] + 1) % 1 || 1; let u = ((t - a[0] + 1) % 1) / d; u = u * u * (3 - 2 * u); return a[1] + (b[1] - a[1]) * u; };
+// arsir garis selari di dalam poligon cembung ringkas melalui clip
+/** Lengan robot berurat kabel dan takal dalam gaya etsa garis; pergelangan mengangguk. */
+export const Z0228TendonForearm: React.FC = () => {
+  const t = useT();
+  const n = kf(t, [0, -0.32], [0.25, 0.34], [0.5, -0.1], [0.75, 0.3]), cu = kf(t, [0, 0], [0.3, 0.75], [0.5, 0.2], [0.72, 0.85]), wr = [1230, 560], deg = (n * 180) / Math.PI;
+  const PU = [[520, 480, 62], [520, 640, 62], [860, 500, 44], [860, 622, 44]];
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+<defs>{[[0, 7, 1.6, 0.9], [1, 11, 1.4, 0.6], [2, 5, 1.9, 1]].map(([i, s, w, o]) => <pattern key={i} id={`h${i}`} width={s} height={s} patternUnits="userSpaceOnUse" patternTransform={`rotate(${[38, -42, 38][i]})`}><path d={`M0 0V${s}`} stroke="#3a2410" strokeWidth={w * 2} strokeOpacity={o} /></pattern>)}<radialGradient id="bg" cx="0.5" cy="0.5" r="0.8"><stop offset="0" stopColor="#f5e8cb" /><stop offset="1" stopColor="#dcc394" /></radialGradient><clipPath id="a"><path d="M330 400H980L1180 480V640L980 724H330Q250 720 250 562T330 400Z" /></clipPath></defs>
+<rect width={W} height={H} fill="url(#bg)" /><g stroke="#3a2410" fill="none" strokeWidth={4} strokeLinejoin="round" strokeLinecap="round"><rect x={50} y={50} width={1820} height={980} strokeWidth={5} /><rect x={66} y={66} width={1788} height={948} strokeWidth={1.6} />
+<path d="M330 440Q600 470 980 440L1190 510V664L1000 760H350Q270 750 250 600Z" fill="url(#h1)" stroke="none" transform="translate(30 70)" opacity={0.5} />
+<path d="M330 400H980L1180 480V640L980 724H330Q250 720 250 562T330 400Z" fill="#f1e2c0" strokeWidth={7} /><g clipPath="url(#a)"><path d="M240 650H1200V740H240Z" fill="url(#h0)" stroke="none" /><path d="M240 690H1200V740H240Z" fill="url(#h1)" stroke="none" />{Array.from({length: 34}, (_, i) => <path key={i} d={`M${260 + i * 28} 404q10 14 0 ${18 + (i % 3) * 9}`} strokeWidth={1.8} />)}<path d="M330 430H985L1160 498V622L985 694H330Q286 690 286 562T330 430Z" fill="#e7d3a6" strokeWidth={4} /><path d="M330 430H985L1160 498V530L985 470H330Q300 480 290 540Q292 436 330 430Z" fill="url(#h2)" stroke="none" opacity={0.75} /></g>
+<rect x={120} y={450} width={150} height={224} rx={20} fill="#f1e2c0" strokeWidth={6} /><rect x={120} y={590} width={150} height={84} rx={20} fill="url(#h0)" stroke="none" />{[480, 530, 580, 630].map((y) => <circle key={y} cx={156} cy={y} r={10} fill="#3a2410" />)}
+<g transform="translate(660 562)"><rect x={-92} y={-40} width={184} height={80} rx={10} fill="#f1e2c0" /><rect x={-92} y={4} width={184} height={36} fill="url(#h0)" stroke="none" />{Array.from({length: 13}, (_, i) => <path key={i} d={`M${-80 + i * 13} -38V38`} strokeWidth={2.6} />)}<path d="M92 -16H130V16H92" fill="#f1e2c0" /></g>
+{[-1, 1].map((s) => { const y = s < 0 ? 418 : 702, sl = -t * 48 * 6; return <g key={s}><path d={`M520 ${s < 0 ? 418 : 702}L860 ${s < 0 ? 456 : 666}L${wr[0] + Math.sin(-n) * 0} ${wr[1] + s * 84}`} strokeWidth={9} /><path d={`M520 ${s < 0 ? 418 : 702}L860 ${s < 0 ? 456 : 666}L${wr[0]} ${wr[1] + s * 84}`} stroke="#f1e2c0" strokeWidth={3.4} strokeDasharray="7 9" strokeDashoffset={s * n * 86} /></g>; })}
+{PU.map(([x, y, r], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${(i % 2 ? -1 : 1) * n * 92 * (62 / r)})`}><circle r={r} fill="#f1e2c0" strokeWidth={6} /><circle r={r * 0.78} strokeWidth={2.4} />{[0, 60, 120, 180, 240, 300].map((q) => <path key={q} transform={`rotate(${q})`} d={`M${r * 0.28} -${r * 0.1}L${r * 0.72} -${r * 0.16}V${r * 0.16}L${r * 0.28} ${r * 0.1}Z`} fill="url(#h2)" strokeWidth={2.4} />)}<circle r={r * 0.24} fill="#3a2410" /></g>)}
+<g transform={`translate(${wr[0]} ${wr[1]}) rotate(${deg})`}><path d="M0 -84Q150 -96 236 -76V76Q150 96 0 84Z" fill="#f1e2c0" strokeWidth={7} /><path d="M0 20Q150 30 236 16V76Q150 96 0 84Z" fill="url(#h0)" stroke="none" /><path d="M40 -60H200V-20H40Z" strokeWidth={3} />{Array.from({length: 9}, (_, i) => <path key={i} d={`M${50 + i * 18} -58v36`} strokeWidth={2} />)}
+{[[-58, -1, 0], [0, -1, 1], [60, 1, 2]].map(([y, s, k]) => { const a = s * (0.12 + cu * 0.55) * (k === 1 ? 0.7 : 1) * -1, L1 = 150, e = [236 + Math.cos(a) * L1, y + Math.sin(a) * L1], b = a * -0.2 - s * -cu * 1.0 * (k === 1 ? 0.8 : 1), f = [e[0] + Math.cos(b) * 120, e[1] + Math.sin(b) * 120]; return <g key={k}><path d={`M236 ${y}L${e[0]} ${e[1]}`} strokeWidth={46} /><path d={`M236 ${y}L${e[0]} ${e[1]}`} stroke="#f1e2c0" strokeWidth={34} /><path d={`M${e[0]} ${e[1]}L${f[0]} ${f[1]}`} strokeWidth={38} /><path d={`M${e[0]} ${e[1]}L${f[0]} ${f[1]}`} stroke="#f1e2c0" strokeWidth={26} /><path d={`M200 ${y + 7}L${e[0]} ${e[1] + 9}L${f[0]} ${f[1] + 7}`} strokeWidth={4} strokeDasharray="3 7" /><circle cx={236} cy={y} r={22} fill="#f1e2c0" strokeWidth={5} /><circle cx={e[0]} cy={e[1]} r={20} fill="#f1e2c0" strokeWidth={5} /><circle cx={e[0]} cy={e[1]} r={6} fill="#3a2410" /></g>; })}<circle r={86} fill="#f1e2c0" strokeWidth={7} /><circle r={66} strokeWidth={2.6} />{Array.from({length: 24}, (_, i) => <path key={i} d="M0 -66V-84" transform={`rotate(${i * 15})`} strokeWidth={3} />)}<circle r={30} fill="url(#h2)" strokeWidth={5} /></g>
+<path d={`M${wr[0]} 300A260 260 0 0 1 ${wr[0] + 230} 438`} strokeWidth={2.6} strokeDasharray="12 9" /><path d={`M${wr[0] + 260 * Math.sin(Math.PI / 4 + n * 0.8)} ${wr[1] - 260 * Math.cos(Math.PI / 4 + n * 0.8)}m-13 -13l26 26m0 -26l-26 26`} strokeWidth={4} stroke="#8a2f16" />
+<g strokeWidth={2.4}><path d="M150 860H1180M150 842v36M1180 842v36" />{Array.from({length: 40}, (_, i) => <path key={i} d={`M${150 + i * 25.75} 860v${i % 5 ? 9 : 16}`} />)}</g></g>
+    </svg></AbsoluteFill>
+  );
+};

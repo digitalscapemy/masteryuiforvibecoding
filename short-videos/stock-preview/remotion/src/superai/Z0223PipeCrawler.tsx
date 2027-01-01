@@ -1,0 +1,27 @@
+// @ts-nocheck
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+const Cv = ({draw, k = 2}) => { const r = useRef(null), t = useT(); useLayoutEffect(() => { const g = r.current.getContext('2d', {willReadFrequently: true}); g.setTransform(k, 0, 0, k, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; draw(g, t); }); return <canvas ref={r} width={W * k} height={H * k} style={{position: 'absolute', width: W, height: H}} />; };
+const sh = (c, k) => { const n = parseInt(c.slice(1), 16), f = (v) => Math.round(Math.min(255, Math.max(0, k < 0 ? v * (1 + k) : v + (255 - v) * k))); return `rgb(${f(n >> 16)},${f((n >> 8) & 255)},${f(n & 255)})`; };
+const NR = 36, NS = 28, SP = 150, r = mulberry32(223), TX = Array.from({length: NR * NS}, () => r());
+const draw = (g, t) => {
+  g.fillStyle = '#020a0c'; g.fillRect(0, 0, W, H); const sc = t * SP * 12, F = 760, R = 560, Z0 = 90, pj = (z, a, q = R) => { const s = F / (z + 1), cx = 960 + 130 * Math.sin(z / 1500) * Math.min(1, z / 2000), cy = 540 - 90 * (z / 3000) ** 2; return [cx + Math.cos(a) * q * s, cy + Math.sin(a) * q * s]; };
+  const rz = 880, sweep = (t * 6) % 1;
+  for (let i = NR - 1; i >= 0; i--) { const z = i * SP - (sc % SP) + Z0, z2 = z + SP, id = (i + Math.floor(sc / SP)) % NR; if (z2 < Z0) continue; const zz = Math.max(Z0, z); for (let j = 0; j < NS; j++) { const a = (j / NS) * TAU, b = ((j + 1) / NS) * TAU, p = [pj(zz, a), pj(zz, b), pj(z2, b), pj(z2, a)], m = (zz + z2) / 2, d1 = Math.abs(m - rz), li = Math.exp(-d1 / 420) * 1.0, sw = Math.exp(-(((m - (200 + sweep * 3600)) / 150) ** 2)) * (1 - sweep), n = TX[(id % 12) * NS + j] * 0.3, up = 0.55 + 0.45 * Math.sin((a + b) / 2 - 1.2), fog = Math.exp(-m / 2300); let L = (0.05 + li * 0.95 * (0.6 + 0.4 * up)) * (0.85 + n); g.fillStyle = `rgb(${Math.round(255 * Math.min(1, L * 0.95 * 0.9 + sw * 0.1))},${Math.round(255 * Math.min(1, L * 0.62 + 0.06 * fog + sw * 0.75))},${Math.round(255 * Math.min(1, L * 0.3 + 0.09 * fog + sw * 0.7))})`; g.beginPath(); p.forEach((q, k) => (k ? g.lineTo(...q) : g.moveTo(...q))); g.closePath(); g.fill(); g.strokeStyle = g.fillStyle; g.lineWidth = 0.8; g.stroke(); }
+    if (id % 3 === 0 && z > Z0) { for (const [dz, c] of [[0, 'rgba(0,0,0,.55)'], [14, `rgba(255,205,130,${0.5 * Math.exp(-Math.abs(z - rz) / 460) + 0.05})`]]) { g.strokeStyle = c; g.lineWidth = (26 * F) / (z + dz) / 1.6; g.beginPath(); for (let j = 0; j <= 60; j++) { const q = pj(z + dz, (j / 60) * TAU, R - 8); j ? g.lineTo(...q) : g.moveTo(...q); } g.stroke(); } for (let j = 0; j < 20; j++) { const q = pj(z, (j / 20) * TAU, R - 12), s = (15 * F) / z; g.fillStyle = `rgba(20,30,30,.9)`; g.beginPath(); g.arc(q[0], q[1], s * 0.8, 0, TAU); g.fill(); g.fillStyle = `rgba(255,214,150,${0.5 * Math.exp(-Math.abs(z - rz) / 500)})`; g.beginPath(); g.arc(q[0] - s * 0.2, q[1] - s * 0.2, s * 0.4, 0, TAU); g.fill(); } }
+    // robot pada kedalaman rz
+    if (z <= rz && z2 > rz) { const s = F / rz, [cx, cy] = [pj(rz, 0, 0)[0], pj(rz, 0, 0)[1] + 6 * Math.sin(TAU * t * 8)], S = s * 300; g.lineCap = 'round'; { let q = g.createRadialGradient(cx, cy, S * 0.5, cx, cy, S * 2.3); q.addColorStop(0, 'rgba(255,196,110,.5)'); q.addColorStop(1, 'rgba(255,170,70,0)'); g.fillStyle = q; g.fillRect(0, 0, W, H); }
+      for (let k = 0; k < 6; k++) { const a = (k / 6) * TAU + 0.52, e = pj(rz, a, R - 46), kx = cx + Math.cos(a + 0.22) * S * 1.05, ky = cy + Math.sin(a + 0.22) * S * 1.05; g.strokeStyle = '#0c1a1d'; g.lineWidth = 30; g.beginPath(); g.moveTo(cx + Math.cos(a) * S * 0.6, cy + Math.sin(a) * S * 0.6); g.lineTo(kx, ky); g.lineTo(...e); g.stroke(); g.strokeStyle = '#ffb648'; g.lineWidth = 8; g.beginPath(); g.moveTo(kx, ky); g.lineTo(...e); g.stroke(); g.save(); g.translate(...e); g.rotate(a); g.fillStyle = '#0a1214'; g.beginPath(); g.roundRect(-34, -30, 74, 60, 14); g.fill(); g.fillStyle = '#3c5258'; for (let q = 0; q < 4; q++) g.fillRect(-30 + 0, -26 + ((q * 16 + t * 16 * 90) % 64) * 0.85, 66, 5); g.restore(); }
+      let q = g.createRadialGradient(cx - S * 0.2, cy - S * 0.25, S * 0.05, cx, cy, S * 0.9); q.addColorStop(0, '#58757c'); q.addColorStop(0.6, '#1f3338'); q.addColorStop(1, '#091315'); g.fillStyle = q; g.beginPath(); g.arc(cx, cy, S * 0.86, 0, TAU); g.fill();
+      for (let k = 0; k < 24; k++) { const a = (k / 24) * TAU, on = 0.65 + 0.35 * Math.cos(a * 2 - TAU * t * 6); g.fillStyle = `rgba(255,${200 + 40 * on},${120 + 90 * on},${0.55 + 0.45 * on})`; g.beginPath(); g.arc(cx + Math.cos(a) * S * 0.71, cy + Math.sin(a) * S * 0.71, 11, 0, TAU); g.fill(); }
+      g.fillStyle = '#061012'; g.beginPath(); g.arc(cx, cy, S * 0.5, 0, TAU); g.fill(); for (let k = 0; k < 9; k++) { g.save(); g.translate(cx, cy); g.rotate((k / 9) * TAU + t * TAU); g.fillStyle = k % 2 ? '#22393f' : '#2c484f'; g.beginPath(); g.moveTo(0, 0); g.lineTo(S * 0.44, -S * 0.1); g.lineTo(S * 0.4, S * 0.2); g.fill(); g.restore(); }
+      g.fillStyle = '#46e6d8'; g.beginPath(); g.arc(cx, cy, S * 0.13, 0, TAU); g.fill();  }
+  }
+  const v = g.createRadialGradient(960, 540, 420, 960, 540, 1150); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,8,10,.85)'); g.fillStyle = v; g.fillRect(0, 0, W, H);
+};
+/** Robot bercincin lampu merayap jauh dalam paip; gelang cahaya menyapu dinding. */
+export const Z0223PipeCrawler: React.FC = () => {
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};

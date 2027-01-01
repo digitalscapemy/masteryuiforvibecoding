@@ -1,0 +1,27 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, useT, W} from '../lib';
+
+/** Kekunci berkala: kf(t, [masa, nilai], ...) dengan smoothstep, balik ke kekunci pertama di hujung. */
+const kf = (t, ...k) => { t = ((t % 1) + 1) % 1; let i = k.length - 1; for (let j = 0; j < k.length; j++) if (k[j][0] <= t) i = j; if (t < k[0][0]) i = k.length - 1; const a = k[i], b = k[(i + 1) % k.length]; const d = (b[0] - a[0] + 1) % 1 || 1; let u = ((t - a[0] + 1) % 1) / d; u = u * u * (3 - 2 * u); return a[1] + (b[1] - a[1]) * u; };
+const ez = (u) => { u = Math.min(1, Math.max(0, u)); return u * u * (3 - 2 * u); };
+const HU = 'M170 560Q250 590 330 640Q900 720 1470 640Q1560 590 1640 548Q1650 660 1540 742Q900 850 260 742Q160 670 170 560Z';
+const r = mulberry32(232), DT = Array.from({length: 70}, () => [r(), r(), r()]);
+/** Robot menyembur jalur warna pada perahu kayu, cetakan risograph dua warna. */
+export const Z0232CanoeSprayer: React.FC = () => {
+  const t = (useT() + 0.25) % 1;
+  const go = kf(t, [0, 0], [0.04, 0], [0.42, 1], [0.5, 1], [0.54, 1], [0.92, 0]), x = 300 + go * 1220, dir = t < 0.48, on = (t > 0.05 && t < 0.42) || (t > 0.55 && t < 0.92), A = dir ? 0 : 1, by = 640 + 70 * Math.sin(Math.PI * go) ;
+  const prog = dir ? x : x, y0 = by, bx = 560 + go * 760;
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+<defs><pattern id="o" width={12} height={12} patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><circle cx={6} cy={6} r={3.2} fill="#ff6a2b" /></pattern><pattern id="n" width={12} height={12} patternUnits="userSpaceOnUse" patternTransform="rotate(62)"><circle cx={6} cy={6} r={2.7} fill="#0f6f73" /></pattern><pattern id="n2" width={9} height={9} patternUnits="userSpaceOnUse" patternTransform="rotate(62)"><circle cx={4} cy={4} r={3.1} fill="#0f6f73" /></pattern><clipPath id="h"><path d={HU} /></clipPath><clipPath id="L"><rect x={0} y={0} width={x} height={H} /></clipPath><clipPath id="R"><rect x={x} y={0} width={W} height={H} /></clipPath></defs>
+<rect width={W} height={H} fill="#f8f0de" /><rect x={90} y={80} width={1740} height={520} fill="url(#n)" opacity={0.28} />{[170, 620, 1070, 1520].map((q, i) => <g key={q}><rect x={q} y={120} width={270} height={250} fill="#f8f0de" /><rect x={q + 7} y={127} width={270} height={250} fill="none" stroke="#0f6f73" strokeWidth={6} /><path d={`M${q + 135} 127v250M${q + 7} 250h270`} stroke="#0f6f73" strokeWidth={5} /><circle cx={q + 190 - i * 30} cy={240} r={44} fill="#ff6a2b" opacity={i === 1 ? 0.9 : 0} /></g>)}
+<path d="M0 860H1920V1080H0Z" fill="#0f6f73" /><path d="M0 860H1920V1080H0Z" fill="#f8f0de" opacity={0.25} /><path d="M0 860H1920V900H0Z" fill="url(#n2)" />{Array.from({length: 13}, (_, i) => <path key={i} d={`M${i * 170 - 40} 1080L${i * 130 + 200} 862`} stroke="#f8f0de" strokeWidth={4} opacity={0.5} />)}
+<path d="M200 850Q900 900 1610 850L1560 900H250Z" fill="#083f42" opacity={0.6} />{[460, 1300].map((q) => <path key={q} d={`M${q - 100} 930L${q - 50} 740H${q + 50}L${q + 100} 930H${q + 62}L${q + 36} 830H${q - 36}L${q - 62} 930Z`} fill="#083f42" />)}
+<path d={HU} fill="#f8f0de" /><g clipPath="url(#h)"><g clipPath={`url(#R)`}><path d="M100 500H1700V660Q900 800 100 660Z" fill="#0f6f73" opacity={0.85} /></g><g clipPath={`url(#L)`}><path d="M100 500H1700V660Q900 800 100 660Z" fill="#ff6a2b" opacity={0.95} /><path d="M100 628Q900 760 1700 628V664Q900 804 100 664Z" fill="#ffd15c" /></g><path d="M100 720Q900 850 1700 720V900H100Z" fill="url(#n2)" opacity={0.8} />{[0, 1, 2].map((i) => <path key={i} d={`M150 ${596 + i * 52}Q900 ${716 + i * 54} 1660 ${586 + i * 52}`} stroke="#083f42" strokeWidth={4} fill="none" opacity={0.7} />)}</g><path d={HU} fill="none" stroke="#083f42" strokeWidth={9} strokeLinejoin="round" transform="translate(4 3)" /><path d="M170 560Q250 590 330 640Q900 720 1470 640Q1560 590 1640 548" stroke="#ffd15c" strokeWidth={15} fill="none" strokeLinecap="round" />
+{on && DT.map(([a, b, c], i) => { const u = (t * 20 + c) % 1, w = (a - 0.5) * 210 * u; return <circle key={i} cx={x + w} cy={470 + u * (230 + b * 40)} r={3 + b * 7} fill={A ? '#0f6f73' : '#ff6a2b'} opacity={(1 - u) * 0.8} />; })}{on && <path d={`M${x - 12} 460L${x - 120} ${y0 + 70}H${x + 120}L${x + 12} 460Z`} fill={`url(#${A ? 'n' : 'o'})`} opacity={0.75} />}
+<path d="M-10 26H1930V64H-10Z" fill="#083f42" />{Array.from({length: 40}, (_, i) => <path key={i} d={`M${i * 50} 60l25 -30`} stroke="#f8f0de" strokeWidth={4} />)}<rect x={bx - 90} y={34} width={180} height={70} rx={12} fill="#ff6a2b" stroke="#083f42" strokeWidth={8} /><path d={`M${bx} 104L${(bx + x) / 2 + 150} 250L${x} 340`} stroke="#083f42" strokeWidth={56} fill="none" strokeLinejoin="round" strokeLinecap="round" /><path d={`M${bx} 104L${(bx + x) / 2 + 150} 250L${x} 340`} stroke="#ffd15c" strokeWidth={38} fill="none" strokeLinejoin="round" strokeLinecap="round" /><circle cx={(bx + x) / 2 + 150} cy={250} r={34} fill="#f8f0de" stroke="#083f42" strokeWidth={8} /><path d={`M${x - 40} 330H${x + 40}V410L${x + 15} 462H${x - 15}L${x - 40} 410Z`} fill="#ff6a2b" stroke="#083f42" strokeWidth={8} strokeLinejoin="round" /><rect x={x + 40} y={346} width={50} height={56} rx={8} fill={A ? '#0f6f73' : '#ffd15c'} stroke="#083f42" strokeWidth={7} /><path d={`M${x + 64} 346C${x + 110} 240 ${bx + 190} 180 ${bx + 60} 100`} stroke="#083f42" strokeWidth={9} fill="none" />
+    </svg></AbsoluteFill>
+  );
+};
