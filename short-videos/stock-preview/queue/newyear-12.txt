@@ -29,3 +29,6 @@ N0575-GlassSlipperStair
 N0579-GiftBagRow
 N0580-SnapCracker
 N0581-AirTubeDancers
+N0582-MemphisPartyPoster
+N0583-GlowIceCubes
+N0584-DanceStepShoes
