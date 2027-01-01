@@ -8,3 +8,13 @@ P0357-TesseraeBall
 P0358-StitchedPatch
 P0359-CarvedBlock
 P0360-LinoLandscape
+P0361-PaperRings
+P0362-TicketStub
+P0363-InviteEnvelope
+P0364-RoadBillboard
+P0365-FoodTrucks
+P0366-PennantLawn
+P0367-MemphisShapes
+P0368-RetroGrid
+P0369-DecoFrame
+P0370-OpticalIllusion
