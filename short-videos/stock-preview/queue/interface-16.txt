@@ -28,3 +28,13 @@ U0777-CableKnotwork
 U0778-CoiledCordStretch
 U0779-AppIconOrrery
 U0780-ZipperedApps
+U0781-StaplerAppCards
+U0782-ChainReactionBell
+U0783-EventMagnetArm
+U0784-EventBusCity
+U0785-PenguinParcelQueue
+U0786-RadioTowerBroadcast
+U0787-FloatingServiceIsles
+U0788-MonolithSplitCubes
+U0789-ElasticMeshSheet
+U0790-CarillonServices
