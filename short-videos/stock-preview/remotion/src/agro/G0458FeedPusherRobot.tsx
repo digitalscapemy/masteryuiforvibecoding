@@ -65,7 +65,7 @@ const Scene = ({bg, d, fg}) => {
 const BG = (c) => { c.fillStyle = LG(c, 0, 0, 0, H, '#e7e9ec', '#cfd4da'); c.fillRect(0, 0, W, H); const r = mulberry32(3); for (let i = 0; i < 9; i++) L(c, i * 240, 0, i * 240, 760, al('#aeb6bf', 0.35), 4); N(700, () => E(c, r() * W, r() * 760, r() * 5, r() * 2, al('#9aa3ad', 0.15))); c.fillStyle = '#b9c0c8'; c.fillRect(0, 800, W, 280); };
 const FL = (() => { const r = mulberry32(14); return N(1500, () => ({x: r() * W, q: r(), a: r() * 3.1, l: 16 + r() * 20, k: ['#9fae4a', '#b9c463', '#7f9138', '#d3d184', '#c9b560'][floor(r() * 5)], w: 5 + r() * 4})).sort((a, b) => a.q - b.q); })();
 const DRAW = (c, t) => {
-  const X = lp(-330, W + 330, t), Y = 560;
+  t = fr(t + 0.4); const X = lp(-330, W + 330, t), Y = 560;
   const sw = (x) => ss(X + 130, X - 40, x) * (1 - ss(0.84, 1, t)), yl = (x) => lp(470, 655, sw(x)), yh = 800; // tepi makanan
   // alas makanan
   const ed = N(81, (i) => [i * 24, yl(i * 24) + 9 * sin(i * 1.3) + 6 * sin(i * 0.6)]); P(c, [...ed.map(([x, y]) => [x, y - 12]), [W, 830], [0, 830]], al('#5f6a72', 0.16)); P(c, [...ed, [W, 830], [0, 830]], LG(c, 0, 460, 0, 820, '#8a9a3e', '#a7b452', '#7c8c38')); 
