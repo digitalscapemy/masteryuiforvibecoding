@@ -1,6 +1,6 @@
 import React, {useLayoutEffect, useRef} from 'react';
 import {AbsoluteFill} from 'remotion';
-import {H, mulberry32, TAU, useT, W} from '../lib';
+import {H, mulberry32, pulse, TAU, useT, W} from '../lib';
 
 /** Alat lukis kanvas untuk unit newyear-05..08: digit 2028 sebagai path sendiri, 3D ringkas, glow, noise. Tiada font. */
 export type C = CanvasRenderingContext2D;
@@ -211,7 +211,7 @@ export const gear = (r: number, n: number, d: number, a = 0): P2[] => N(n * 4, (
 export const life = (u: number, a = 0.12, b = 0.75) => ss(0, a, u) * (1 - ss(b, 1, u));
 /** Salji/zarah jatuh berkala: k pusingan integer. */
 export const fall = (c: C, n: number, seed: number, t: number, col: string, r0: number, r1: number, sp: number, a = 0.9, drift = 40) => { const r = R(seed); c.fillStyle = col; for (let i = 0; i < n; i++) { const x = r() * (W + 200) - 100, y0 = r(), s = r0 + r() * r() * (r1 - r0), k = max(1, round(sp * (0.5 + s / r1))), p = r(), y = fr(y0 + k * t) * (H + 60) - 30; c.globalAlpha = a * (0.45 + 0.55 * r()); c.beginPath(); c.arc(x + sin(TAU * (t * (1 + (i % 2)) + p)) * drift, y, s, 0, TAU); c.fill(); } c.globalAlpha = 1; };
-export {H, TAU, W};
+export {H, pulse, TAU, W};
 /** Kepala skru/cakera logam. */
 export const ring58 = (c: C, x: number, y: number, r: number, col: string) => { circ(c, x + 2, y + 4, r, '#00000066'); circ(c, x, y, r, lg(c, x - r, y - r, x + r, y + r, [sh(col, 1.6), col, sh(col, 0.4)])); circ(c, x, y, r * 0.78, lg(c, x + r, y + r, x - r, y - r, [sh(col, 1.4), col, sh(col, 0.5)])); };
 /** Denyut Gauss tanpa pusingan. */
