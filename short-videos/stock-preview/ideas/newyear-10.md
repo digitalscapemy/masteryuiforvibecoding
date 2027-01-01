@@ -1,0 +1,51 @@
+# newyear-10: countdown 3-2-1, jam, jam pasir, tengah malam (N0451–N0500)
+- N0451-FilmLeader: kepala filem kira undur 3-2-1 lalu 2028 | jarum sapu berpusing, calar filem | skrin projektor | depan | filem hitam putih | kelabu, krim | sisi
+- N0452-CuckooClock: jam kukuk, burung keluar dengan papan 2028 | pintu buka, bandul, pemberat kon pain | dinding kayu | depan | ilustrasi folk | merah bata, hijau | kanan
+- N0453-DragRaceTree: lampu pokok perlumbaan kuning turun ke hijau, 2028 | lampu turun berturut | litar malam | rendah | sinematik asap | hitam, ambar, hijau | kanan
+- N0454-RocketGantry: roket bertanda 2028 berlepas | menara lepas buka, api dan asap | pad pelancaran | sisi | poster angkasa 50-an | krim, oren, teal | kiri
+- N0455-SandfallYear: pasir jam pasir membina 2028 | butir jatuh menimbun bentuk | dalam bebola kaca | makro | zarah canvas | madu, arang | kiri
+- N0456-PocketWatchLid: jam saku membuka penutup, jarum ke dua belas | penutup engsel, rantai | baldu | atas serong | ukiran emas | emas, burgundi | kiri
+- N0457-DiverLume: jam tangan selam berpendar | jarum sapu licin, cahaya pudar naik | gelap air | makro | makro berpendar | hitam, hijau pendar | kanan
+- N0458-ThreeWicks: tiga lilin padam satu demi satu, 2028 menyala di dinding | api padam, asap naik | rak batu | depan | chiaroscuro | arang, ambar | atas
+- N0459-FlipDotCount: papan cakera kepak 3-2-1-2028 | cakera terbalik bergelombang | dinding stesen | depan | dot matrix mekanikal | hitam, kuning limau | tepi
+- N0460-PendulumPins: bandul Foucault menjatuhkan pin dalam bulatan | satah ayun berputar | lantai muzium | atas serong | diorama marmar | marmar, loyang | sudut
+- N0461-MetroArrival: kereta bawah tanah tiba dengan paparan 2028 | lampu mendekat, kereta berhenti, berlalu | platform | satu titik lenyap | vektor bandar | hijau jubin, putih | kiri
+- N0462-SaltFlatTubes: tiang tiub kalimantang tujuh segmen 3-2-1-2028 | tiub hidup padam, pantulan | padang garam senja | depan rendah | instalasi cahaya | merah jambu, ungu | atas
+- N0463-GuillocheDial: muka jam guilloche, dua jarum bertemu di dua belas | jarum bertemu, kilau corak | permukaan jam | makro | guilloche geometri | perak, biru royal | bawah
+- N0464-ExplodedWatch: jam terurai lapis demi lapis | lapisan berpisah dan bercantum, gear pusing | ruang studio | isometrik | exploded view | loyang, kelabu lembut | kiri
+- N0465-HandsMosaicYear: ratusan jarum jam kecil membentuk 2028 | semua jarum berputar lalu sejajar | dinding | depan | seni kinetik | biru dongker, loyang | tepi
+- N0466-ThawingClock: jam beku dalam ketul ais mencair dan berdetik | ais surut, titisan, jarum mula | meja biru | depan | kaca ais | biru ais, perak | kanan
+- N0467-FoilCountdown: belon foil 3, 2, 1 mengembang bergilir lalu 2028 | belon kembang kempis | studio | depan | 3D belon | merah jambu emas, pic | bawah
+- N0468-GoboSpotlight: lampu sorot gobo menayang 3-2-1-2028 di lantai | pancaran bertukar bentuk | pentas kosong | tinggi | cahaya volumetrik | biru tua, putih panas | atas
+- N0469-RadarSweepYear: imbasan radar melukis 2028 | garis sapu berputar, titik berpendar | konsol | depan | skrin fosfor | hijau fosfor, hitam | kanan
+- N0470-MidnightMeridian: garis tengah malam menyapu glob | glob berputar, percikan kecil di belakang garis | angkasa | depan | glob titik | biru, emas | kiri
+- N0471-InkCountdown: dakwat membentuk 3-2-1 lalu 2028 | zarah dakwat bermetamorfosis | air jernih | depan | dakwat zarah | nila, putih | tepi
+- N0472-MoonDialSky: bulan sebagai muka jam dengan dua jarum | jarum berjalan, awan kertas lalu | langit malam | depan | kolaj papercut | biru nila, kuning mentega | bawah
+- N0473-OwlWallClock: jam burung hantu kayu dengan mata dan ekor berayun | mata kiri kanan, ekor bandul | dinding kertas corak | depan | mid-century | mustard, teal | kiri
+- N0474-FuseScript: fius terbakar menyusur tali berbentuk 2028 | percik bergerak sepanjang tali | lantai konkrit | top-down | makro percik | kelabu, oren | atas
+- N0475-SpinnerBoard: papan pemutar permainan berhenti di 2028 | anak panah berputar perlahan berhenti | meja permainan | atas | kadbod flat | krim, warna primer | kanan
+- N0476-GaugeToYear: tolok tekanan naik ke zon 2028 | jarum naik bergegar, stim | bilik dandang | depan | steampunk | tembaga, hijau tua | kanan
+- N0477-HourglassTrio: tiga jam pasir habis bergilir | pasir turun bergilir, bingkai terbalik | rak | depan | flat geometri | terakota, mint, biru | atas
+- N0478-BehindTowerDial: dalam menara jam, kota berkilau di balik muka jam lutsinar | jarum bayang, gear gergasi | loteng menara | dalam ke luar | siluet sinematik | sepia, biru malam | kiri
+- N0479-BassDrumCount: kayu dram mengetuk tiga kali, kulit dram 2028 | kayu turun, gelang bunyi | pentas | depan | poster rock | merah, krim, hitam | kiri
+- N0480-BallStairDrop: bola menuruni anak tangga 3, 2, 1 ke tapak 2028 | bola melantun turun | tangga pastel | isometrik | isometrik | pic, lilac, mint | atas
+- N0481-PaperPlaneDial: kapal terbang kertas sebagai jarum jam atas awan | dua kapal mengorbit laju berbeza | langit | top-down | origami | biru langit, putih | tengah
+- N0482-AstronomicalDial: jam astronomi cakera berlapis | cakera zodiak abstrak berputar, matahari bulan bergerak | dinding batu | depan | manuskrip berhias | lapis lazuli, emas | kiri
+- N0483-PixelHourglass: jam pasir piksel terbalik lalu 2028 | pasir piksel turun berlangkah | skrin permainan | depan | pixel art | ungu, sian | atas
+- N0484-JackpotReels: tiga gelendong gambar dan angka berhenti di 2028 | gelendong berputar berhenti bergilir | mesin karnival | depan | vegas retro | merah, emas | atas
+- N0485-MidnightWindowsill: jam loceng di ambang tingkap bersalji | jarum ke tengah malam, kilat warna di luar | bilik hangat | depan | gouache selesa | biru, oren lampu | kanan
+- N0486-BulbCountdown: papan mentol kira undur ke 2028 | mentol berlari di bingkai, corak bertukar | hadapan panggung | depan rendah | mentol pawagam | merah tua, ambar | bawah
+- N0487-StopwatchSweep: jam randik mekanikal | butang ditekan, jarum menyapu, berhenti | latar merah | depan | produk studio | merah, krom | kiri
+- N0488-ZenRakeYear: pencakar zen melukis 2028 dalam pasir | pencakar bergerak, alur kekal lalu rata | taman batu | top-down | relief pasir | pasir, lumut | sudut
+- N0489-TubularChimes: loceng tiub orkestra dipukul | tukul bergerak, tiub bergetar | pentas gelap | 3/4 | render logam | loyang, ungu tua | kiri
+- N0490-KitchenTimer: pemasa dapur berbentuk labu berputar dan bergegar | dail pusing, lompat berdering | kaunter dapur | depan | claymation | labu jingga, biru muda | kanan
+- N0491-ClockShardYear: serpihan muka jam berkecai lalu membentuk 2028 | serpihan terbang dan bercantum | ruang putih | depan | low-poly | putih, hitam, merah | tepi
+- N0492-SpiralDroste: jam lingkaran zum tanpa henti | spiral mengecil ke pusat | kosong | depan | Droste | gading, biru dakwat | bawah
+- N0493-NixieGlow: empat tiub nixie bertukar hingga 2028 | katod menyala bergilir | bangku makmal | dekat | kaca berpendar | oren, kayu gelap | atas
+- N0494-ChalkHopscotch: batu melompat petak kapur 3-2-1 ke petak 2028 | batu melantun, debu kapur | laluan taman | atas serong | kapur jalanan | kelabu asfalt, pastel | kanan
+- N0495-PlatformClockSnow: jam gantung platform berasap dan salji | jarum bergerak, wap lokomotif | stesen lama | sudut rendah | etsa | sepia, biru | kiri
+- N0496-ClosingRings: gelang kemajuan menutup lalu 2028 muncul | tiga gelang mengisi | latar lembut | depan | UI minimal | lavender, coral | sisi
+- N0497-CrystalBallDrop: bola kristal turun tiang, tanda 2028 menyala | bola turun, segi berkilau | bumbung menara generik | rendah | kristal segi | biru malam, putih | kiri
+- N0498-FireflyCount: kelip-kelip membentuk 3-2-1-2028 | titik terbang dan berkumpul | padang rumput malam | lebar | bokeh alam | hijau tua, kuning | tepi
+- N0499-RibbonReroute: satu reben menjadi 3, 2, 1 lalu 2028 | reben mengalir berubah laluan | kertas | depan | reben gradient | fuchsia, jingga | bawah
+- N0500-EclipseMidnight: gerhana membentuk cincin pada saat tengah malam | bulan melintas, korona bernafas | langit atas bukit | lebar | atmosfera | hitam, platinum | kiri

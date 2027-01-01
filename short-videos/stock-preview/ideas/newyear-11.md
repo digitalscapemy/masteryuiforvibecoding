@@ -1,0 +1,51 @@
+# newyear-11: bunga api tahun baru (N0501–N0550)
+- N0501-HarborSparkYear: percikan membentuk 2028 atas pelabuhan | letupan, angka terbentuk lalu gugur | pelabuhan bot | lebar | zarah canvas | biru laut, emas | sisi
+- N0502-VolcanoBay: bunga api atas teluk gunung berapi | letupan bergilir, kawah berasap | teluk kepulauan | jauh | lukisan gouache | ungu, magenta | kiri
+- N0503-TerraceMirrors: teres padi memantul bunga api | mekar dalam petak air | kampung bukit | tinggi | tatal Asia | hijau nila, merah | atas
+- N0504-SparklerWriting: percik bunga api tangan menulis 2028 | titik api melukis garis cahaya | taman gelap | depan | dedahan panjang | hitam, emas putih | bawah
+- N0505-AlpineChalets: kampung chalet salji dengan 2028 terpijak di salji | letupan menerangi lereng | lembah Alps | tinggi | vektor lembut | biru salji, merah | atas
+- N0506-PaperMetropolis: kota kertas berlapis dengan bunga api potong 2028 | lapisan mekar dan berputar | kota | depan | papercut | nila, merah jambu, krim | bawah
+- N0507-WoodblockBay: bunga api atas ombak gaya cetakan kayu | mekar garis, ombak beralun | teluk perahu | sisi | woodblock | biru Prusia, krim, merah | kiri
+- N0508-PixelRooftops: bumbung piksel dengan letupan 2028 | letupan berlangkah, tingkap berkelip | bandar | depan | pixel art | nila, limau | atas
+- N0509-CanyonCarved: 2028 terukir di dinding ngarai diterangi bunga api | cahaya warna menyapu tebing | ngarai gurun | rendah | low-poly | karat, ungu | atas
+- N0510-OneLineRocket: satu garis melukis roket, letupan dan 2028 | garis terlukis berterusan | kertas | depan | line art | putih, hitam, merah | kanan
+- N0511-DandelionBurst: dandelion mekar seperti bunga api | benih menyala bergilir | padang senja | rendah | ilustrasi lembut | biru senja, perak | atas
+- N0512-FirefallBridge: air terjun api dari jambatan membentuk 2028 | hujan percik menegak | jambatan gantung | lebar | sinematik | hitam, emas | atas
+- N0513-IglooAurora: iglu dengan blok ais 2028 bawah aurora dan letupan | aurora beralun, letupan kecil | Artik | lebar | gradient malam | hijau, biru ais | kiri
+- N0514-TenementRoofSign: papan bumbung 2028 dengan tangki air dan bunga api | letupan di belakang papan, mentol berkelip | bumbung bandar lama | sisi | komik noir | hitam, kuning | kanan
+- N0515-AerialStreetsYear: jalan bandar dari atas membentuk 2028, letupan di bawah kamera | bulatan api mengembang, kereta bergerak | kota grid | tegak atas | top-down | biru malam, ambar | sudut
+- N0516-CastleMoat: istana zaman pertengahan dengan letupan dan parit | roket dari menara, pantulan | istana | sisi | permaidani manuskrip | merah, lapis | kiri
+- N0517-JellyfishShells: bunga api obor-obor di laut dalam | loceng mekar, tentakel percik turun | laut dalam | depan | bioluminesen | biru hitam, pink | kiri
+- N0518-NeonBurstSign: papan neon letupan dan 2028 | tiub menyala berperingkat | dinding bata | depan | neon | pink, sian | kanan
+- N0519-StainedRosette: tingkap kaca warna roset bunga api 2028 | cahaya bergerak di belakang kaca | tembok batu | depan | kaca warna | rubi, safir | sisi
+- N0520-TesseraeBurst: mozek jubin letupan dan 2028 | jubin berkilau gelombang keluar | dinding | depan | mozek | emas, turquoise | tepi
+- N0521-StitchedBurst: sulaman bunga api dan 2028 | benang dijahit keluar dari pusat | kain linen | dekat | sulaman | linen, merah, biru | kiri
+- N0522-IsoTownRoofs: pekan isometrik, 2028 di empat bumbung | letupan kecil, kereta berjalan | pekan | isometrik | isometrik | biru senja, oren | sudut
+- N0523-WatercolorLake: kembang cat air sebagai bunga api atas tasik | pigmen merebak dan pudar | tasik gunung | lebar | cat air | ros, biru, kuning | bawah
+- N0524-CatherineWheel: roda api berputar di tiang, 2028 di tengah | roda putar memancut percik | halaman kampung | depan | percik canvas | hitam, jingga | kiri
+- N0525-GerbFountains: pancutan api tanah di depan arca 2028 | pancutan naik turun bergilir | plaza | rendah | pentas realistik | perak, biru | atas
+- N0526-StormLighthouse: bunga api dan rumah api atas laut bergelora | ombak pecah, letupan di awan | tanjung | sisi | cat minyak | hijau laut, emas | kiri
+- N0527-ViaductExpress: kereta wap melintas jejambat bawah bunga api | kereta bergerak, wap, letupan | lembah | sisi | poster perjalanan | nila, merah, krim | atas
+- N0528-DesertPyramids: piramid purba dan unta dengan letupan | letupan emas, bayang berubah | gurun | lebar | flat retro | ungu, emas | atas
+- N0529-RegattaSails: layar perahu bertanda 2028 bawah letupan | perahu beralun, letupan | laut malam | sisi | poster nautika | dongker, putih, merah | atas
+- N0530-BaobabSavanna: pokok baobab dan gajah bawah bunga api | letupan di celah dahan, telinga gajah bergerak | savana | siluet | siluet | merah senja, emas | atas
+- N0531-RisoShells: letupan bertindih dan 2028 dua warna | bulatan mengembang berputar | abstrak | depan | risograph | oren, biru | atas
+- N0532-ChrysanthemumShell: satu bunga api kekwa gergasi perlahan | bintang keluar, gugur, hilang | langit hitam | dekat | simulasi fizik | emas willow | sisi
+- N0533-RocketCrate: peti roket bertanda 2028 dan fius | fius menyala, roket naik bergilir | padang salji | depan dekat | ilustrasi vintaj label | merah, kuning, hijau | kanan
+- N0534-ShellBlueprint: pelan keratan peluru bunga api, bintang membentuk 2028 | lapisan terurai, garis ukur | kertas pelan | depan | blueprint | biru, putih | kiri
+- N0535-CrystalShatterYear: kristal meletup jejari mengelilingi 2028 | serpih kristal keluar masuk, kilau | ruang gelap | depan | kristal low-poly | ametis, sian | sisi
+- N0536-PalmBeachSand: 2028 ditulis di pasir pantai, letupan dipantul air | ombak menyapu, letupan | pantai tropika malam | tinggi | tropika vektor | turquoise, coral | atas
+- N0537-CanalWindmills: kincir angin Belanda dan bunga api | bilah pusing, pantulan terusan | tanah rata | lebar | jubin delft | biru putih | atas
+- N0538-KaleidoShells: kaleidoskop letupan | corak berputar simetri | abstrak | depan | kaleidoskop | pelangi atas hitam | penuh
+- N0539-ChalkPavement: lukisan kapur letupan dan 2028 di turapan | kapur melukis garis, debu | kaki lima | top-down | kapur | asfalt, neon pastel | kiri
+- N0540-RainyPaneBursts: bunga api kabur di balik tingkap hujan | titisan menggelongsor, bokeh mekar | tingkap | dekat | bokeh | biru, oren | kiri
+- N0541-GalaxyShells: galaksi lingkaran meletup seperti bunga api | lengan spiral mekar | angkasa | lebar | kosmik canvas | ungu, pic | kiri
+- N0542-PeacockTrain: ekor merak dari bunga api | bulu percik terbuka, mata berkilau | taman malam | depan | ilustrasi hiasan | zamrud, biru, emas | kiri
+- N0543-CliffTownDomes: pekan tebing Mediterranean dengan kubah, tangga 2028 | letupan, lampu rumah menyala | tebing laut | serong | flat Mediterranean | putih, kobalt, merah jambu | kanan
+- N0544-RadialBarBurst: letupan dari bar jejari data dengan 2028 | bar memanjang berdenyut | ruang bersih | depan | infografik | putih, pelangi | kiri
+- N0545-RaysPoster: poster tebal 2028, sinar meletup dari sifar | sinar putar, bintang keluar | poster | depan | poster konstruktivis | merah, krim, hitam | atas
+- N0546-TrailArcs: lengkung jejak roket minimal dengan 2028 halus | garis naik, kepala titik mekar | kosong | depan | garis minimal | putih gading, tinta | bawah
+- N0547-ClayVillageShells: kampung tanah liat dengan bunga api plastisin | bebola plastisin keluar berlangkah | bukit salji | depan | claymation | biru muda, warna gula | atas
+- N0548-SporeFireworks: hutan cendawan meletup spora bercahaya | topi cendawan berdenyut, spora mekar | hutan fantasi | rendah | fantasi | teal, magenta | kanan
+- N0549-WindowLightYear: tingkap pencakar langit menyala jadi 2028, bunga api di atas | tingkap hidup, letupan | pusat bandar | depan | flat malam | dongker, kuning | atas
+- N0550-LanceworkFrame: rangka kayu lancework terbakar membentuk 2028 | nyala putih kecil, asap dan titisan | padang festival | depan | realistik api | putih magnesium, arang | atas
