@@ -1,0 +1,32 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, useT, W, wave} from '../lib';
+
+const rg = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+const LG: React.FC<{id: string; s: any[][]; h?: boolean; u?: number[]}> = ({id, s, h, u}) => <linearGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', x1: u[0], y1: u[1], x2: u[2], y2: u[3]} : {x1: 0, y1: 0, x2: h ? 1 : 0, y2: h ? 0 : 1})}>{s.map((q, i) => <stop key={i} offset={q[0]} stopColor={q[1]} stopOpacity={q[2] ?? 1} />)}</linearGradient>;
+const RG: React.FC<{id: string; s: any[][]; c?: number[]; u?: number[]}> = ({id, s, c = [0.5, 0.5, 0.5], u}) => <radialGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', cx: u[0], cy: u[1], r: u[2]} : {cx: c[0], cy: c[1], r: c[2]})}>{s.map((q, i) => <stop key={i} offset={q[0]} stopColor={q[1]} stopOpacity={q[2] ?? 1} />)}</radialGradient>;
+const hs = (x: number, y: number) => { let h = Math.imul(x | 0, 374761393) + Math.imul(y | 0, 668265263); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+const TR = rg(4, (k) => { const r = mulberry32(k * 7 + 2); return rg([9, 8, 7, 6][k], (i) => [i * 1920 / [8, 7, 6, 5][k] + (r() - 0.5) * 90, [26, 38, 54, 84][k] * (0.8 + r() * 0.5), r()]); });
+/** rusa mekanikal dalam hutan kertas: kepala mendongak, lapisan bergerak. */
+export const Z0954AutomatonDeer: React.FC = () => {
+  const t = useT();
+  const hd = -7 + 9 * wave(t, 1), ear = 8 * Math.pow(Math.max(0, wave(t, 3)), 4);
+  return (
+    <AbsoluteFill>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+        <defs><RG id="bg" u={[1180, 480, 1100]} s={[[0, '#fff6cf'], [0.35, '#bfe3b0'], [0.75, '#4f9f82'], [1, '#1f5f54']]} /><LG id="gd" u={[-200, -300, 200, 300]} s={[[0, '#fff0b0'], [0.5, '#e6b040'], [1, '#a86a18']]} /><RG id="g" s={[[0, '#fff6cf', 0.95], [0.4, '#ffe08a', 0.35], [1, '#ffe08a', 0]]} /></defs>
+        <rect width={W} height={H} fill="url(#bg)" />
+        {TR.map((L, k) => { const C = ['#7fbf9c', '#4a967c', '#256a58', '#0d3b33'][k], dx = [5, 10, 18, 30][k] * wave(t, 1); return <g key={k}>{k === 3 && <g transform="translate(1180 620)">
+            <circle cy={-160} r={470} fill="url(#g)" opacity={0.85} /><ellipse cx={10} cy={330} rx={290} ry={22} fill="#0a2f29" opacity={0.5} />
+            {[[-150, 0], [-112, 1], [112, 1], [150, 0]].map(([x, f], i) => <g key={i} opacity={f ? 0.75 : 1}><path d={`M${x - 20} 60L${x - 13} 190L${x - 20} 318H${x + 14}L${x + 9} 190L${x + 22} 60Z`} fill={f ? '#a86a18' : 'url(#gd)'} /><circle cx={x - 1} cy={190} r={14} fill="#fff0b0" stroke="#8a5412" strokeWidth={4} /><path d={`M${x - 22} 318h38v16h-38Z`} fill="#6b3f0c" /></g>)}
+            <path d="M-190 -40Q-196 -90 -130 -96Q0 -84 110 -100Q160 -150 176 -210L236 -190Q222 -90 186 -20Q176 70 120 88Q0 64 -110 92Q-188 80 -190 -40Z" fill="url(#gd)" stroke="#8a5412" strokeWidth={4} /><path d={`M-188 -60Q-${226 + 8 * wave(t, 3)} -76 -214 -28Q-200 -20 -186 -30Z`} fill="#fff0b0" />
+            {[[-110, 0, 54, 1, 12], [-14, -6, 40, -1, 9], [72, -4, 52, 1, 12]].map(([x, y, q, s, n], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${s * t * 360 * 12 / n * 1})`}><circle r={q} fill="#8a5412" />{rg(n, (j) => <rect key={j} x={-5} y={-q - 7} width={10} height={14} fill="#8a5412" transform={`rotate(${j * 360 / n})`} />)}<circle r={q * 0.72} fill="#ffe7a0" />{rg(4, (j) => <path key={j} d={`M0 0V${-q * 0.7}`} stroke="#8a5412" strokeWidth={6} transform={`rotate(${j * 90})`} />)}<circle r={q * 0.22} fill="#8a5412" /></g>)}
+            {/* kepala */}<g transform={`rotate(${hd} 206 -190)`}>{[-1, 1].map((s) => <g key={s} fill="none" stroke={s < 0 ? '#c98f2c' : '#fff0b0'} strokeWidth={12} strokeLinecap="round" strokeLinejoin="round"><path d={`M${222 + s * 12} -280C${190 + s * 50} -340 ${180 + s * 90} -380 ${200 + s * 78} -470`} /><path d={`M${206 + s * 42} -330Q${216 + s * 90} -350 ${226 + s * 112} -400M${193 + s * 72} -384Q${170 + s * 60} -420 ${160 + s * 54} -454`} /></g>)}{[[278, -470], [122, -470], [338, -400], [114, -400], [214, -454], [106, -454]].map(([x, y], i) => <g key={i}><circle cx={x} cy={y} r={34} fill="url(#g)" opacity={0.6 + 0.4 * wave(t, 2, i * 0.17)} /><circle cx={x} cy={y} r={7} fill="#fffbe6" /></g>)}
+              <path d={`M196 -262L${142 - ear} ${-292 - ear}Q150 -250 190 -240Z`} fill="#e6b040" stroke="#8a5412" strokeWidth={4} /><path d="M176 -190Q176 -276 226 -286Q262 -284 282 -246L340 -214Q352 -196 334 -184L268 -180Q246 -150 226 -160Z" fill="url(#gd)" stroke="#8a5412" strokeWidth={4} strokeLinejoin="round" /><circle cx={248} cy={-238} r={12} fill="#23160a" /><circle cx={252} cy={-242} r={4} fill="#fff" /><circle cx={334} cy={-202} r={9} fill="#23160a" /><circle cx={208} cy={-218} r={12} fill="#ffe7a0" stroke="#8a5412" strokeWidth={4} /></g></g>}
+          <g transform={`translate(${dx} 0)`}>{[1, 0].map((sh) => <g key={sh} transform={sh ? 'translate(10 12)' : undefined} fill={sh ? '#06231e' : C} opacity={sh ? 0.22 : 1}>{L.filter(([x]) => k < 3 || Math.abs(x - 1180) > 420).map(([x, w, q], i) => <path key={i} d={`M${x - w * 0.5} -20L${x - w * 0.42} 620Q${x - w * 0.5} 900 ${x - w * 1.3} 1100H${x + w * 1.3}Q${x + w * 0.5} 900 ${x + w * 0.42} 620L${x + w * 0.5} -20ZM${x} ${200 + q * 220}Q${x + w * 1.6} ${150 + q * 200} ${x + w * 2.6} ${60 + q * 160}L${x + w * 2.3} ${52 + q * 160}Q${x + w * 1.4} ${110 + q * 190} ${x} ${150 + q * 220}ZM${x} ${330 + q * 160}Q${x - w * 1.5} ${270 + q * 150} ${x - w * 2.2} ${190 + q * 140}L${x - w * 1.9} ${180 + q * 140}Q${x - w * 1.2} ${230 + q * 140} ${x} ${280 + q * 160}Z`} />)}<path d={`M-80 ${[860, 900, 940, 985][k]}Q300 ${[820, 870, 900, 930][k]} 760 ${[866, 906, 946, 1000][k]}T1500 ${[850, 900, 950, 985][k]}T2020 ${[860, 890, 940, 970][k]}V1200H-80Z`} /></g>)}{k > 1 && rg(16, (i) => { const x = i * 130 - 30 + hs(i, k) * 60; return Math.abs(x - 1180) > 340 && <path key={i} d={`M${x} ${990 + k * 12}q-34 -60 -56 -110q40 30 52 70q-8 -70 6 -124q16 60 12 122q20 -44 56 -66q-22 60 -50 108Z`} fill={C} transform={`rotate(${3 * wave(t, 2, hs(i, 9))} ${x} 1000)`} />; })}</g></g>; })}
+        {rg(26, (i) => { const k = hs(i, 41), x = 120 + hs(i, 42) * 1700 + 50 * wave(t, 1 + (i % 2), k), y = 300 + hs(i, 43) * 620 + 40 * wave(t, 1, k + 0.3); return <g key={i} opacity={0.5 + 0.5 * wave(t, 2 + (i % 2), k)}><circle cx={x} cy={y} r={22} fill="url(#g)" /><circle cx={x} cy={y} r={4} fill="#fffbe6" /></g>; })}
+      </svg>
+    </AbsoluteFill>
+  );
+};

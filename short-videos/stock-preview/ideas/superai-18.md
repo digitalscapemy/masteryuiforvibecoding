@@ -1,0 +1,51 @@
+# superai-18: kaca, cecair, kristal, orb dan inti AI (Z0851–Z0900)
+- Z0851-GlassSphereDusk: sfera kaca membias landskap senja terbalik | awan dan cahaya bergerak dalam bola | tepi tasik | dekat | bias canvas | jingga, biru | kiri
+- Z0852-GalileoThermometer: tiub kaca dengan mentol warna terapung | mentol naik turun | ambang | depan | render studio | pelbagai permata | kiri
+- Z0853-TourmalineSlices: hirisan turmalin tembikai bercahaya belakang | cahaya menyapu hirisan | meja lampu | atas | tekstur canvas | merah jambu, hijau | tiada
+- Z0854-SloshingOrb: bola kaca separuh berisi cecair berkocak | cecair condong dan berbuih | latar oren | depan | retro 70an | oren, teal | kanan
+- Z0855-MercuryChannels: logam cecair mengalir dalam alur | titisan perak menyusur alur lingkaran | plat hitam | atas | makro | perak, hitam | kiri
+- Z0856-SoapFilm: filem sabun berwarna interferens | jalur warna mengalir | penuh bingkai | makro | interferens canvas | pelangi, hitam | tiada
+- Z0857-SeleniteCave: tiang hablur selenit gergasi di gua | cahaya menyusur tiang, kabus | gua | luas | lukisan digital | susu, biru | tengah
+- Z0858-BellJarStar: bintang kecil dalam kubah kaca | korona bernafas, percik | meja kayu | depan | fotografi gelap | emas, biru malam | kiri
+- Z0859-ObsidianSphere: sfera obsidian retak bercahaya dari dalam | kepingan terbuka dan rapat | kosong | depan | render poligon | hitam, oren | kanan
+- Z0860-OrbPedestal: orb inti dipegang tiga cakar seramik di alas muzium | gelang berputar, cahaya bernafas | muzium | depan | produk minimal | putih, teal | kiri
+- Z0861-IceCubeOrb: orb beku dalam kiub ais mencair | titis turun, orb berdenyut | pinggan gelap | depan | makro | biru, ambar | kanan
+- Z0862-LiquidCrystalFilm: filem hablur cecair di bawah polarisasi | warna birefringens berpusar | penuh bingkai | mikroskop | tekstur canvas | magenta, hijau, emas | tiada
+- Z0863-InkPlume: kepulan dakwat mekar dalam air | dakwat berpusar turun | tangki | depan | simulasi canvas | dakwat biru, putih | kanan
+- Z0864-PrismMobile: gantungan hablur memantul pelangi ke dinding | hablur berputar, tompok pelangi bergerak | bilik terang | depan | realis lembut | putih, pelangi | kiri
+- Z0865-GlassPyramidNest: piramid kaca warna bersarang berputar | piramid berputar lawan arah | pasir | condong | kaca warna | ruby, kobalt, ambar | kiri
+- Z0866-LiquidMirror: cermin raksa berputar memantul bintang | dulang berputar, bintang beredar | balai cerap | condong | infografik sains | perak, nila | atas
+- Z0867-QuartzCluster: gugusan kuarza tinggi berdenyut dari dalam | cahaya merambat dari tapak ke hujung | gua | rendah | low-poly | merah jambu, ungu tua | kanan
+- Z0868-GlassBlobs: gumpalan kaca lutsinar pastel bercantum | blob bergerak dan melebur | latar gradien | depan | glassmorphism | pastel pic, biru | tepi
+- Z0869-TideOrb: orb separuh tenggelam di laut tenang | riak keluar, pantulan beralun | laut subuh | luas | minimal landskap | nila, pic | atas
+- Z0870-SplitSphereCore: sfera terbelah dua mendedahkan teras | dua hemisfera membuka, gelang dalaman | studio krim | depan | exploded view | putih, oren | kiri
+- Z0871-OrbPhases: barisan orb dengan fasa cahaya berbeza | bayang bergerak seperti fasa | rak dinding | depan | gouache | ungu, emas | atas
+- Z0872-StirrerVortex: bikar dengan vorteks pengacau magnet | bar berputar, pusaran cecair | makmal | depan | flat vektor | hijau neon lembut, navy | kiri
+- Z0873-HexLiquidCells: sel heksagon kaca diisi cecair | aras naik turun beralun | penuh bingkai | depan | corak geometri | teal, kuning | tiada
+- Z0874-OpalFire: permukaan batu opal dengan kilat warna | tompok warna bertukar mengikut sudut | penuh bingkai | makro | tekstur canvas | hijau, merah, susu | tiada
+- Z0875-LeidenfrostDrops: titisan meluncur di plat bergerigi panas | titis berlumba, wap | plat logam | sisi | makro | tembaga, biru | atas
+- Z0876-ClearGears: gear kaca lutsinar berkait | gear berputar tepat nisbah | latar cerah | depan | render lutsinar | sian, putih | kanan
+- Z0877-WatercolorOrbs: orb cat air mekar di atas kertas | pigmen merebak dan kering | kertas | atas | cat air | merah jambu, biru | kanan
+- Z0878-BismuthHopper: hablur bismut bertangga pelangi | tangga tumbuh dan warna bergeser | kosong | isometrik | isometrik | pelangi logam, arang | kiri
+- Z0879-MirrorCubeDesert: kubus cermin di dataran garam | awan dan pantulan bergerak | dataran garam | luas | surreal | biru pucat, pic | atas
+- Z0880-EmulsionCells: titisan minyak berwarna dalam air | bulatan hanyut dan membesar | penuh bingkai | makro | gradient mesh | merah, biru, kuning | tiada
+- Z0881-LichtenbergBlock: blok akrilik dengan rajah kilat beku | dahan kilat tumbuh dan pudar | tapak gelap | depan | neon | ungu, biru | kanan
+- Z0882-GlassPetals: kelopak kaca membuka mengelilingi teras | kelopak buka dan tutup | gelap hijau | depan | line art bercahaya | hijau pudina, emas | kiri
+- Z0883-CloudChamber: kebuk awan dengan jejak zarah | jejak kabus muncul dan pudar | kebuk kaca | atas | fotografi alam | kelabu, hijau | tepi
+- Z0884-EdgeLitSphere: kepingan akrilik berukir membentuk sfera bercahaya tepi | cahaya melintas keping demi keping | tapak hitam | condong | art deco | emas, navy | kiri
+- Z0885-TestTubeTides: rak tabung uji beraras cecair berirama | aras naik turun seperti muzik | makmal | depan | flat vektor | koral, biru, kuning | atas
+- Z0886-NitrogenFlask: kelalang sejuk melimpahkan kabus | kabus tumpah di meja | makmal | depan | cat air | biru, putih | kanan
+- Z0887-JellyCube: akuarium kubus dengan obor-obor cahaya | obor-obor berdenyut dalam kubus | pelantar | isometrik | isometrik | nila, merah jambu | kiri
+- Z0888-GlassHelixRun: guli menuruni tiub kaca heliks | guli berpusing turun | studio | depan | 3D canvas | biru, oren | kiri
+- Z0889-GoldDripOrb: orb seramik disalut lelehan emas | emas meleleh turun dan menitis | latar merah jambu | depan | produk minimal | emas, blush | kiri
+- Z0890-RainPaneOrb: titis hujan di kaca, orb kabur di belakang | titis meluncur, orb terapung | bandar malam | dekat | bokeh | biru, oren | kanan
+- Z0891-BrilliantGem: permata potongan brilliant di meja pusing | berputar, faset berkilat | studio hitam | condong | poligon 3D | putih, biru | kiri
+- Z0892-PoolCaustics: corak kaustik air di lantai jubin | jaring cahaya beralun | kolam | atas | simulasi canvas | turquoise | tiada
+- Z0893-CircuitSnowdome: kubah kaca dengan menara litar dan salji data | zarah berpusar di dalam kubah | meja | depan | claymation-look | hijau, krim | kanan
+- Z0894-IceCaveOrb: orb terapung menerangi gua ais | orb naik turun, cahaya dinding berubah | gua ais | luas | lapisan landskap | biru, ambar | tengah
+- Z0895-GlassChimes: loceng angin tiub kaca memantul cahaya | tiub berayun, percik cahaya | beranda | depan | seni kaca | hijau laut, pic | kiri
+- Z0896-PowerCapsule: kapsul tenaga dua cecair berpusar di dok | cecair berpilin, cincin menyala | dok mesin | sisi | sci-fi matte | putih, biru, oren | atas
+- Z0897-ViscousCoil: cecair likat bergelung seperti tali | tali turun dan bergelung | studio | dekat | makro | karamel, krim | kanan
+- Z0898-GlassTorus: torus kaca membias jalur latar | berputar, jalur melengkung | studio jalur | depan | op art bias | hitam, putih, merah | tiada
+- Z0899-GelatinBlocks: blok jeli lutsinar bergoyang | menggeletar dan melantun | pinggan | condong | isometrik | merah, kuning, hijau | atas
+- Z0900-CrystalRange: banjaran gunung daripada hablur berfaset | cahaya subuh bergerak, kabus | pergunungan | luas | permata low-poly | merah jambu, zamrud | atas
