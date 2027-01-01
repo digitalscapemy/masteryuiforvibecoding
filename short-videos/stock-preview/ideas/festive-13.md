@@ -10,11 +10,11 @@
 - X0609-LotusLayers: teratai di kolam bertingkat | kelopak papercut buka, daun beralun | kolam malam | hadapan | papercut berlapis | merah jambu, teal | atas
 - X0610-PhalaenopsisSpray: orkid rama-rama berjurai | tangkai mengangguk, warna merebak | kertas putih | sisi | cat air | ungu, putih | kiri
 - X0611-CherryRaft: kelopak ceri hanyut menjadi rakit di sungai | arus membawa kelopak keliling batu | anak sungai | atas | top-down zarah | merah jambu, biru tua | tengah kanan
-- X0612-PeachValley: lembah pokok pic berbunga dengan sampan kosong | skrol lukisan bergerak, kabus lalu | pergunungan | panorama | lukisan skrol mineral | biru hijau, merah jambu | langit
+- X0612-CanolaRiver: bukit bunga kanola kuning dengan sungai berliku | skrol lukisan bergerak, kabus lalu | pergunungan karst | panorama | lukisan skrol mineral | biru hijau, kuning | langit
 - X0613-MumDeco: kekwa emas berjejari | lapisan kelopak berputar berlawanan | panel hitam | hadapan simetri | art deco | emas, hitam | sekeliling
 - X0614-PomegranateJewel: delima merekah berbiji permata | dua belah terbuka, biji berkelip | latar teal | hadapan | low-poly 3D | merah, teal | kiri
 - X0615-PersimmonStrings: kesemak dikeringkan pada tali | tali berayun lembut | beranda kayu | hadapan | linocut | oren, indigo | tengah
-- X0616-LycheeBranch: gugusan laici | satu buah terkupas menampakkan isi | daun gelap | dekat | gouache | merah, putih, hijau | kanan
+- X0616-LoquatBranch: gugusan biwa loquat | buah bergoyang, daun besar berkibar | daun gelap | dekat | gouache | jingga aprikot, hijau | kanan
 - X0617-PineapplePop: nanas berguling tuah ong lai | nanas menari dengan denyut titik | panel warna | hadapan | pop art halftone | kuning, magenta, biru | kiri
 - X0618-CamelliaSnow: kamelia merah gugur sekuntum ke salji | bunga jatuh, salji tersembur | taman batu | sisi | cetakan blok kayu | merah, putih, indigo | atas
 - X0619-GladiolusSpire: gladiol tumbuh menegak | kuntum membuka dari bawah ke atas | latar merah | hadapan | garis emas | emas, merah | kiri kanan
@@ -43,7 +43,7 @@
 - X0642-ApricotMarquetry: bunga aprikot mai kuning | kuntum tersusun dari kepingan kayu | panel kayu | hadapan | marquetry | madu, walnut, kuning | kiri
 - X0643-TangerineRun: limau tangerin dalam litar bola | bergolek, naik lif, turun semula | mesin mainan kayu | sisi | kinetik 3D | oren, kayu, merah | kanan atas
 - X0644-BromeliadRosette: bromeliad lingkaran | roset membuka dari tengah | latar gelap | atas | low-poly 3D | merah, hijau | kiri
-- X0645-RosetteWall: dinding kipas kertas berbentuk bunga | setiap roset berputar dan mengembang | dinding pesta | hadapan | kertas lipat 3D | merah, emas, pink | tengah
+- X0645-PopupGarden: buku pop-up taman musim bunga | halaman membuka, kuntum kertas bangun | meja | hadapan | kertas lipat 3D | merah, emas, pink | atas
 - X0646-KusudamaBall: bola bunga kusudama | berputar, kelopak kertas buka | latar biru muda | hadapan | origami | merah, putih, emas | kiri
 - X0647-JujubeRiso: kurma merah jujube dan biji teratai | berputar jatuh dalam grid | abstrak | atas | risograph | merah, kuning, teal | penuh
 - X0648-CymbidiumLacquer: orkid rumput cymbidium | daun panjang melambai, kilau emas menyapu | panel lacquer hitam | hadapan | mother-of-pearl | hitam, emas, mutiara | kanan

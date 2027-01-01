@@ -1,7 +1,7 @@
 # festive-14: monyet (12) dan 11 zodiak lain (X0651–X0700)
 - X0651-MonkeySwing: monyet emas berayun pada dahan | berayun berpaut ekor, daun gugur | hutan buluh | sisi | papercut berlapis | emas, merah, hijau | kiri
 - X0652-MonkeyDrum: monyet memukul dram merah | dua tangan haiwan memukul ikut rentak | pentas bulat | hadapan | claymation 3D | perang, merah, emas | kanan
-- X0653-MacaqueSpring: kera salji berendam di kolam panas dengan limau | wap naik, limau terapung | gunung bersalji | sisi | cetakan blok kayu | indigo, putih, oren | atas
+- X0653-MonkeyTeaCliff: monyet memetik pucuk teh di tebing tinggi | tangan haiwan memetik, bakul terisi, kabus | tebing karst | sisi | cetakan blok kayu | indigo, hijau, oren | kanan
 - X0654-MonkeyCloudRide: monyet menunggang awan ajaib | awan bergulung, gunung berlalu | langit | sisi | dakwat cina | hitam, emas, merah | kanan
 - X0655-MonkeyMoonChain: rantaian monyet berpaut ekor mencapai bulan dalam air | rantai berayun, riak memecah bulan | tasik malam | sisi | siluet | biru malam, kuning bulan | kiri
 - X0656-MonkeyClimbPixel: monyet memanjat batang buluh | panjat tanpa henti, buluh bergerak ke bawah | hutan | sisi | pixel art | hijau, coklat, merah | kanan
@@ -14,7 +14,7 @@
 - X0663-RatLamp: tikus memanjat kaki pelita minyak | memanjat, api berkelip | dapur malam | sisi | gouache | coklat hangat, biru | kanan
 - X0664-RatProcession: perarakan perkahwinan tikus dengan usungan | berjalan beriringan | jalan kampung | sisi | nianhua cetakan rakyat | merah, kuning, hijau | atas
 - X0665-RatCheekRice: tikus gemuk di guni beras | pipi mengunyah, beras mengalir | stor bijirin | dekat | claymation 3D | kelabu, krim, merah | kiri
-- X0666-OxTerrace: lembu jantan dan teres sawah | kepala mengangguk, awan lalu atas teres | lembah | tiga suku | low-poly 3D | emas, hijau, merah | kanan
+- X0666-OxBlossomHill: lembu jantan gagah di bukit berbunga | kepala mengangguk, pokok kristal berputar | bukit | tiga suku | low-poly 3D | emas, merah jambu, merah | kanan
 - X0667-SpringOx: patung lembu musim bunga berjalur lima warna | berputar, tisu warna berkibar | halaman | sisi | papercut berlapis | lima warna, krim | kiri
 - X0668-ClothTiger: harimau kain bulaohu | bergoyang seperti kuda goyang | rak kain | tiga suku | felt jahitan | kuning, merah, hitam | kanan
 - X0669-TigerStripes: muka harimau muncul dari belang | belang mengalir lalu membentuk muka | abstrak | hadapan | garis op art | oren, hitam | tepi
@@ -39,7 +39,7 @@
 - X0688-ChowPuppy: anak anjing chow chow berbulu tebal | ekor mengibas, kepala senget, salji | muka pintu merah | hadapan | bulu kanvas | perang, merah, putih | kiri
 - X0689-DogLanternWalk: anjing membawa lampu di mulut | berjalan malam, cahaya berayun | lorong batu | sisi | gouache | biru malam, kuning | atas
 - X0690-DogBalloonOrigami: anjing origami | melipat diri dari kertas dan berdiri | meja putih | tiga suku | origami | merah, putih | kiri
-- X0691-PiggyRed: tabung babi merah berkilat | melompat, syiling masuk | studio merah | tiga suku | 3D berkilat | merah, emas | kanan
+- X0691-PigFoilBalloon: babi belon kerajang berkilat | terapung dan berpusing pada tali | studio merah | tiga suku | 3D berkilat | pink krom, merah | kanan
 - X0692-WingedPigs: babi bersayap di awan | mengepak dan terbang barisan | langit pastel | sisi | cat air | pink, biru | atas
 - X0693-PigNap: babi tidur atas bantal brokat | perut naik turun, gelembung mimpi | bilik hangat | sisi | 3D lembut | pink, emas, merah | kiri
 - X0694-ZodiacDial: cakera dua belas haiwan | gelang berputar berlawanan arah | panel gelap | hadapan | garis emas relief | emas, hitam | tengah
