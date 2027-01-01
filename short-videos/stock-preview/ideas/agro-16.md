@@ -3,7 +3,7 @@
 - G0752-LacewingEggs: lacewing hijau dan telur bertangkai | sayap membuka, telur bergoyang | daun | makro | garis halus lutsinar | pudina, emas | kanan
 - G0753-HoverflyYarrow: lalat bunga terapung atas yarrow | terapung, sayap kabur | tepi ladang | sisi | botani cat air | putih, kuning | kiri
 - G0754-TrichogrammaEgg: tebuan halus memparasit telur rama-rama | berjalan atas telur berjalur | daun | mikro | SEM warna palsu | ungu, emas | kiri
-- G0755-RhinoBeetle: kumbang badak pada pelepah kelapa | tanduk mengangkat, sayap buka | kelapa | atas | Art Deco | hitam, emas, hijau | tepi
+- G0755-JapaneseBeetles: kumbang Jepun logam memakan daun mawar hingga jadi renda | berjalan, antena kipas | daun | makro | Art Deco | hijau logam, tembaga | tepi
 - G0756-WeevilBucket: perangkap baldi kumbang merah sawit | kumbang jatuh dalam corong | ladang sawit | keratan | keratan rata | merah, hijau | kanan
 - G0757-PheromonePlume: perangkap delta dengan jaluran feromon | rama-rama zigzag ikut bau | dusun senja | sisi | partikel asap | ungu, putih | kiri
 - G0758-StickyCards: kad melekat kuning biru dengan lalat putih | serangga terbang hinggap | rumah hijau | depan | flat grafik | kuning, biru | kanan
@@ -40,7 +40,7 @@
 - G0789-BlightZoospores: sporangia hawar melepas zoospora | berenang berekor dua | titis air | mikroskop | gradient mikroskop | limau, biru | kanan
 - G0790-MosaicVirusRod: batang heliks virus mosaik tembakau | subunit melingkar memasang | nano | 3D | molekul 3D canvas | ungu, jingga | atas
 - G0791-MosaicLeafTiles: daun berpenyakit mosaik dalam jubin | jubin hijau kuning bertukar | dinding | depan | mozek | hijau, kuning | kiri
-- G0792-PhageLanding: bakteriofaj mendarat atas bakteria hawar | kaki melentur, suntik DNA | permukaan sel | mikro | blueprint neon | sian, magenta | kiri
+- G0792-ClubrootCabbage: akar kubis bengkak penyakit clubroot | puru mengembang, spora berenang | tanah | keratan | plat patologi lama | krem, ungu, hijau | kanan
 - G0793-OakGall: puru oak tebuan dibelah | larva berdenyut dalam kebuk | dahan | keratan | ukiran berwarna | coklat, hijau | kanan
 - G0794-BananaWiltRing: keratan batang pisang layu fusarium | gelang vaskular bertukar warna | makmal | radial | keratan radial | krem, marun | tepi
 - G0795-CornSmut: tongkol jagung dengan puru hawar | puru mengembang berkilat | ladang | dekat | claymation | kelabu mutiara, kuning | kiri

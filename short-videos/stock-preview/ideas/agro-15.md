@@ -1,6 +1,6 @@
 # agro-15: akuakultur dan laut (G0701–G0750)
 - G0701-SeaCucumber: timun laut ternakan di dasar | tentakel menyapu pasir, badan beralun | dasar laut | sisi | claymation | ungu, pasir | atas
-- G0702-AbaloneShell: cangkerang abalone berkilau dalaman | kilau pelangi bergerak | batu | top-down | iridesen canvas | hijau, merah jambu | kiri
+- G0702-MantisShrimp: udang lipan bermata tangkai berwarna | mata berputar, kaki renang beralun | liang karang | sisi | ilustrasi pelangi tegas | hijau, merah, biru | kiri
 - G0703-GeoduckTubes: tiub tanaman geoduck di pantai surut | sifon memancut bergilir | pantai lumpur | serong atas | grid grafik | kelabu, jingga | atas
 - G0704-SeahorseRope: kuda laut berpaut pada tali ternakan | sirip bergetar, melentur | tangki | sisi | cat air | koral, pirus | kiri
 - G0705-CoralNurseryTree: pokok paip semaian karang | serpihan karang berayun | terumbu | sisi | gradient bawah air | biru, merah jambu | kanan
@@ -37,7 +37,7 @@
 - G0736-ArtemiaHatch: artemia menetas dari sista | berenang berdenyut | tangki kon | makro | ilustrasi lembut | jingga, biru muda | atas
 - G0737-DiatomJewels: diatom cangkang silika bersimetri | berputar silih ganti | slaid | grid radial | kaleidoskop | emas, teal | penuh
 - G0738-JellyBloom: kawanan obor-obor dekat pukat | loceng mengembang, tentakel | laut malam | sisi | cahaya lutsinar | ungu, biru | bawah
-- G0739-PlanktonSwirl: mekar plankton dari satelit | pusaran mengalir | lautan | satelit | aliran canvas | zamrud, biru tua | penuh
+- G0739-CoastUpwelling: arus naik membawa nutrien ke pantai | air sejuk naik berputar, kawanan ikan | pesisir | keratan blok | infografik oseanografi | biru tua ke zamrud | atas
 - G0740-MangroveNursery: anak bakau dalam tiub buluh | pasang surut, ketam rebab | pesisir | sisi | batik tulis | hijau, sogan | langit
 - G0741-SeagrassDugong: duyung meragut rumput laut | meragut, debu pasir | padang rumput laut | sisi | sulaman | hijau, biru | atas
 - G0742-StoneTidalWeir: empangan batu perangkap pasang | air surut dedahkan dinding berlingkar | pulau | udara | mozek batu | hitam, pirus | kanan

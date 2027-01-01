@@ -33,7 +33,7 @@
 - G0632-RainGauge: tolok hujan kaca | paras naik dengan titisan | pagar kebun | makro | kaca lutsinar | biru kelabu, hijau | kiri
 - G0633-TippingBucket: tolok baldi jongkit | baldi terjungkit bergilir | keratan stesen | dekat | mekanikal rata | kuning, biru tua | kanan
 - G0634-WeatherHouse: rumah cuaca kayu mainan | matahari dan awan keluar masuk pintu | rak | depan | mainan kayu | kayu, merah | tepi
-- G0635-FarmWindsock: sarung angin berjalur | berkibar dan mengembung | bukit rumput | sisi minimal | minimal geometri | merah putih, langit | kiri
+- G0635-HailCannon: meriam kon penghalau hujan batu | cincin kejutan naik ke awan | dusun epal | sisi | poster vintaj | kuning, biru petang | kanan
 - G0636-LouverScreen: kotak cuaca putih berbilah | pintu buka, termometer naik turun | padang rumput | 3/4 | pastel kapur | putih, hijau pucat | kanan
 - G0637-EvaporationPan: kuali sejatan dan paras air | wap naik berpilin | stesen agromet | isometrik | isometrik lembut | perak, jingga | atas
 - G0638-CloudSeeding: pesawat menabur benih awan | jejak jadi kristal dan hujan | atas ladang | sisi udara | poster 1930-an | merah, krem | kiri bawah
@@ -44,8 +44,8 @@
 - G0643-IcedBlossom: bunga epal disalut ais pelindung | ais menebal berkilau, titis | malam fros | makro | kristal bersegi | biru ais, merah jambu | kiri
 - G0644-FrostFan: kipas menara penghalau fros | bilah memutar, udara panas turun | kebun malam | rendah | grafik terma | nila, jingga | kanan
 - G0645-ValleyFog: lautan kabus dalam lembah anggur | kabus beralun antara rabung | subuh | tinggi | lapisan kabus dakwat | biru susu, emas | atas
-- G0646-SunDogs: halo dan matahari palsu atas salji | habuk berlian berkelip | ladang bersalji | luas | minimal cahaya | putih, biru | bawah
+- G0646-VirgaShafts: hujan virga hilang sebelum cecah tanah | tirai hujan beralun memudar | dataran tinggi kering | panorama | pastel lembut | ungu, persik | bawah
 - G0647-SheepUmbrella: biri-biri berkongsi payung | hujan memantul, ekor goyang | padang | depan | kartun rata tebal | kuning, kelabu | kiri
 - G0648-HailNet: jaring kalis hujan batu atas kebun | bebola ais melantun, jaring beralun | kebun pear | sisi | fizik garis | hitam putih, hijau | bawah
 - G0649-IsobarRelief: peta isobar atas relief ladang | garis tekanan berputar | rantau | atas | topografi timbul | krim, merah, biru | kanan
-- G0650-SeasonWheel: gelang ladang empat musim | roda berputar setahun | planet cincin | depan | diorama bulat | empat warna | tengah gelang
+- G0650-WaterClockBowl: mangkuk tembaga jam air pembahagi giliran pengairan | tenggelam perlahan dan timbul semula | besen batu | atas serong | still life hangat | tembaga, biru gelap | kiri
