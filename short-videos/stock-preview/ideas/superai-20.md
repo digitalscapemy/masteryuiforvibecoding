@@ -1,6 +1,6 @@
 # superai-20: retro-futurism, woodcut, papercut, dongeng, gaya seni (Z0951–Z1000)
 - Z0951-AtomicMainframe: komputer zaman atom dengan gelendong pita | gelendong berputar, lampu berkelip | pejabat 1950an | depan | mid-century | teal, mustard | atas
-- Z0952-JukeboxOracle: peti nyanyi krom dengan teras cahaya | tiub buih naik, piring bertukar | restoran | depan | retro poster | merah, krom | kiri
+- Z0952-TelevisorConsole: televisyen kabinet kayu dengan iris berpusar | corak skrin berputar, tombol berpusing | ruang tamu 1950an | depan | retro poster | merah, walnut | kiri
 - Z0953-SunEngine: matahari dengan gear di dalam | sinar berputar, gear berkait | langit | depan | woodcut | oker, hitam | sudut
 - Z0954-AutomatonDeer: rusa mekanikal dalam hutan kertas | kepala mendongak, lapisan bergerak | hutan | sisi | papercut | hijau tua, emas | kiri
 - Z0955-ClockworkGoose: angsa jentera bertelur emas bercahaya | angsa mengangguk, telur bergolek | bangsal jerami | sisi | storybook | emas, biru | kanan
@@ -16,21 +16,21 @@
 - Z0965-CubistRooster: ayam jantan kubis dengan bahagian mesin | satah bergeser | studio | depan | kubisme | oker, biru kelabu | kanan
 - Z0966-ClayCloudFactory: kilang tanah liat menghasilkan awan | omboh bergerak, awan keluar | bukit | sisi | claymation-look | ungu, kuning | atas
 - Z0967-GreekVaseBull: pasu purba dengan lembu jentera berlari | pasu berputar | alas muzium | depan | tembikar yunani | terakota, hitam | kiri
-- Z0968-ScarabOrb: kumbang skarab menolak orb bercahaya | menolak naik, orb bergolek | dinding batu pasir | sisi | relief frieze | pasir, lapis | atas
+- Z0968-SunBargeOrb: bahtera timbul membawa orb matahari | dayung bergerak, alun | dinding batu pasir | sisi | relief frieze | pasir, lapis | atas
 - Z0969-StoneWheels: roda batu berukir berlapis berputar | gelang batu berkait | kuil hutan | depan | ukiran batu | kelabu, jed | kanan
 - Z0970-FolkBirds: burung jentera seni rakyat nordik pada dahan | ekor membuka, bunga berputar | panel kayu | depan | seni rakyat | merah, biru, krim | atas
 - Z0971-CarpetCourier: permaidani terbang membawa orb atas kota gurun | permaidani beralun, kota berlalu | kota gurun malam | sisi | miniatur parsi | nila, emas | atas
 - Z0972-ShadowCrane: burung jenjang jentera di skrin wayang bayang | sayap mengepak, batang bergerak | pentas wayang | depan | wayang bayang | ambar, hitam | kanan
 - Z0973-WalnutWorkshop: bengkel kecil dalam tempurung walnut | lampu berayun, roda berputar | lantai hutan | depan | gouache | coklat, hijau | kiri
 - Z0974-FrogWell: katak di perigi dengan bola cahaya | katak mengembung, bola melantun | taman istana | sisi | storybook | hijau, emas | kanan
-- Z0975-ClockworkPhoenix: burung api jentera bangkit dari bara | sayap membuka, bara naik | sarang bara | depan | storybook | merah, emas | tepi
+- Z0975-NightingaleCage: bulbul jentera menyanyi di sangkar emas terbuka | paruh dan sayap bergerak, kunci berputar | balkoni istana | depan | storybook | emas, hijau | kanan
 - Z0976-GingerbreadServer: rumah roti halia berbentuk rak pelayan | gula-gula berkelip, asap krim | meja dapur | depan | claymation-look | coklat, merah jambu | kanan
 - Z0977-LinocutHeron: bangau kolam dengan litar di bulu | menunduk, riak air | paya | sisi | linocut | merah bata, krim | kiri
 - Z0978-RisoOrbits: planet dan orbit cetakan riso | planet beredar, titik separa ton bergeser | angkasa | depan | risograph | merah jambu neon, biru | kiri
 - Z0979-PixelAltar: altar kristal terapung dalam gua piksel | kristal naik turun, obor | gua | sisi | pixel art | ungu, sian | atas
 - Z0980-VoxelIsland: pulau voksel terapung dengan kerangka utama | air terjun, awan voksel | langit | isometrik | voxel | hijau, biru | kiri
 - Z0981-BrassBathysphere: sfera selam loyang dengan lampu | terumbang-ambing, buih, kipas | laut dalam | sisi | engraving | sepia, teal | kanan
-- Z0982-ArcTower: menara gegelung memancar arka di malam pulp | arka kilat, pantulan | padang | rendah | pulp sci-fi | hijau, oren | kanan
+- Z0982-PulpSaucer: piring terbang mengangkat batu hablur gaya majalah pulp | alur cahaya, piring bergoyang | padang batu | rendah | pulp sci-fi | hijau, oren | kiri
 - Z0983-SynthPyramid: piramid krom atas grid gelombang synth | grid meluncur, cahaya mengimbas | ufuk | depan | synthwave | magenta, sian | atas
 - Z0984-MemphisParade: bentuk corak 80an berarak | bentuk berputar dan melantun | latar krim | depan | memphis | pudina, pink, hitam | tengah
 - Z0985-HalftoneBolt: petir dan orb komik separa ton | letusan berdenyut, titik mengalir | latar komik | depan | pop art | kuning, merah, biru | sudut
@@ -39,7 +39,7 @@
 - Z0988-BatikCircuit: bunga batik dengan urat litar | bunga berputar, titik lilin muncul | kain penuh | depan | batik | soga, indigo | tiada
 - Z0989-HoopRocket: roket sulaman dalam ram bulat | api jahitan, bintang berkelip | ram di meja | atas | sulaman | navy, oren | kanan
 - Z0990-FeltRadioHill: bukit kain felt dengan menara radio | gelombang felt keluar, biri-biri | bukit | luas | felt | hijau, oren | atas
-- Z0991-MosaicPeacock: merak mozek bizantin dengan mata orb | ekor berkilau bergelombang | dinding emas | depan | mozek | emas, biru | atas
+- Z0991-MosaicDolphins: lumba-lumba mozek mengelilingi orb | berenang membulat, jubin berkilau | lantai vila | atas | mozek | emas, biru | tepi
 - Z0992-LeadedBee: lebah kaca berplumbum dengan badan teras | sayap bergetar, cahaya berubah | tingkap | depan | kaca warna | madu, biru | tepi
 - Z0993-CardboardMoonbase: pangkalan bulan daripada kadbod | kubah buka, kenderaan berjalan | bulan | depan | kadbod | coklat, biru | atas
 - Z0994-TinPeckingBird: burung timah mainan mematuk biji cahaya | mematuk, kunci berputar | meja kayu | sisi | timah vintaj | merah, kuning | kiri
