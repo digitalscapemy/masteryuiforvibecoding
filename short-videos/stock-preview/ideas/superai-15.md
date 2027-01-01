@@ -1,0 +1,51 @@
+# superai-15: seni dan kreativiti mesin (Z0701–Z0750)
+- Z0701-BrushArmEasel: lengan robot melukis landskap atas kanvas | berus menyapu | studio | sisi | flat vector | terakota-biru | kiri
+- Z0702-PenPlotter: plotter pen melukis roset | kepala gerak, garis tumbuh | kertas | atas serong | line art | nila atas krim | kanan
+- Z0703-SelfPlayingAccordion: akordion bermain sendiri, lipatan bernafas | kembang kuncup, butang tekan | kerusi pentas | depan | engraving | sepia-merah | atas
+- Z0704-PigmentPlanets: palet pelukis, titisan cat mengorbit seperti planet | orbit | angkasa studio | atas | claymation | pelangi-kayu | kiri
+- Z0705-SupershapeSculpt: arca permukaan super berubah bentuk tanpa henti | morf, putar | galeri | depan | canvas permukaan 3D | terakota-krim | kanan
+- Z0706-FacetTulip: faset segi tiga terbang bercantum jadi tulip | pasang, lerai | galeri | depan | low-poly | merah jambu-hijau | kiri
+- Z0707-LivingGallery: galeri bingkai dengan lukisan bergerak | setiap lukisan beranimasi | galeri | depan | flat vector | merah marun-emas | atas
+- Z0708-MiuraSheet: lembaran lipatan miura buka dan tutup | kembang kuncup | meja | 3/4 | origami | oren-putih | kiri
+- Z0709-RibbonChoreo: reben menari dalam ruang, jejak koreografi | alun 3D | pentas gelap | depan | canvas permukaan 3D | merah-ungu | kiri
+- Z0710-GougeSunrise: pahat mengukir garis blok kayu jadi matahari | alur tumbuh, serpih | bengkel | atas | linocut | hitam-merah | kiri
+- Z0711-LissajousScope: osiloskop melukis lengkung Lissajous berubah | garis fosfor | skrin bulat | depan | fosfor retro | hijau-hitam | kanan
+- Z0712-GlassKaleido: kaleidoskop kepingan kaca | putar cermin | tiub | depan | kaca warna | pelbagai | tiada
+- Z0713-SpiralLineCat: satu garis lingkaran menebal membentuk kucing | garis berputar, ekor | kertas | depan | line art | biru tua-krim | tepi
+- Z0714-TessellatedGeese: ubin burung saling mengunci siang dan malam | burung terbang berlawanan | corak | depan | riso | merah-biru | tiada
+- Z0715-FilmStripWorlds: jalur filem, setiap petak dunia berbeza | jalur bergerak | latar gelap | sisi | papercut | pelbagai pastel | atas
+- Z0716-StyleSweep: satu gunung disapu bar menukar gaya lukisan | bar sapu | landskap | jauh | kolaj | pelbagai | langit
+- Z0717-BrushForest: hutan batang berus cat, daun titik cat | cat menitis, daun tumbuh | bukit | sisi | cat air | pelangi-krim | langit
+- Z0718-PixelSelfEasel: kanvas piksel mengisi sendiri dengan matahari terbit | piksel muncul | bilik piksel | depan | pixel art | jingga-nila | kiri
+- Z0719-VoxelRabbit: voxel terbang bercantum jadi arnab | pasang, lerai | pentas | 3/4 | voxel | merah jambu-putih | kiri
+- Z0720-TileFish: kepingan mozek tersusun jadi ikan | jubin hinggap | dinding | depan | mozek | turquoise-oren | kiri
+- Z0721-StitchBird: mesin jahit menyulam burung di dahan | jarum naik turun, benang | kain | dekat | sulaman | merah-hijau linen | kiri
+- Z0722-LightTrailSwan: jejak cahaya melukis angsa satu garis | garis mengalir | tasik malam | depan | neon | putih-biru | atas
+- Z0723-SandMandala: pasir warna jatuh membentuk mandala | tumbuh, putar | lantai | atas | top-down | pelbagai hangat | tepi
+- Z0724-GlazeDip: pasu dicelup ke dalam glasir dan naik berwarna | turun naik, titis | bengkel seramik | sisi | 3D lembut | krim-biru celadon | kanan
+- Z0725-CurrentStrokes: medan aliran sapuan berus seperti lukisan minyak | sapuan mengalir | langit abstrak | depan | canvas sapuan | biru-kuning | tiada
+- Z0726-BauhausDancers: bentuk geometri menari membina komposisi | putar, gelongsor | poster | depan | bauhaus | merah-biru-kuning | tiada
+- Z0727-HalftoneOrchid: orkid terbentuk daripada titik membesar | titik berombak | latar polos | depan | halftone | magenta-hitam | kiri
+- Z0728-NibVine: mata pen dakwat melukis pokok menjalar | garis tumbuh | kertas | dekat | dakwat | hitam-merah | kanan
+- Z0729-PopcornShapes: mesin popkorn meletupkan bentuk idea | letup, jatuh | gerai | depan | claymation | merah-kuning | kanan
+- Z0730-CloudWhale: awan bertukar jadi paus lalu awan | morf, hanyut | langit | depan | 3D lembut | biru-pic | kiri
+- Z0731-PaperTheatre: teater kertas berlapis, laut dan kapal bergerak | ombak gelongsor | kotak pentas | depan | papercut | nila-emas | atas
+- Z0732-RugUnroll: permaidani bergulung buka sambil corak dijana | gulung buka tutup | lantai | atas | tekstil | biru-merah-krim | tepi
+- Z0733-ClockworkSongbird: burung mekanikal menyanyi, not terbang | paruh, sayap | dahan kuningan | sisi | flat vector | kuningan-teal | kanan
+- Z0734-ViolinStanding: tali biola bergetar jadi reben cahaya | gelombang berdiri | badan biola | makro | makro | kayu-emas | atas
+- Z0735-ThereminField: alat theremin dengan medan gelombang neon | gelombang beralun | pentas berkabus | depan | neon | hijau-ungu | atas
+- Z0736-VoronoiPavilion: pavilion parametrik tumbuh jalur demi jalur | tumbuh, bayang | taman | 3/4 | line art | putih-hijau | kiri
+- Z0737-ClothOnSphere: kain sutera jatuh menyelubungi bola | alun kain | studio | depan | canvas permukaan 3D | zamrud | kiri
+- Z0738-GemCutter: permata kasar diasah faset | putar, kilat | bangku tukang | dekat | low-poly | merah delima-hitam | kiri
+- Z0739-RainbowRoller: robot penggelek mengecat pelangi pada dinding | gulung, warna tumbuh | dinding bandar | depan | flat vector | pelangi-krim | kiri
+- Z0740-ComicPanels: panel komik tanpa teks, roket merentasi panel | roket lompat panel | halaman | depan | halftone | merah-sian-kuning | satu panel kosong
+- Z0741-FlipDotMural: papan flip-dot memaparkan ombak dan burung | titik flip | dinding | depan | titik | kuning-hitam | tiada
+- Z0742-BlotWings: tompok dakwat simetri membuka seperti sayap | mekar, lipat | kertas basah | depan | cat air | ungu-merah jambu | tepi
+- Z0743-PatternStamp: cop bergilir menekan corak grid | tekan, angkat | kertas | atas serong | riso | oren-hijau | kanan
+- Z0744-DrosteEasel: kanvas di dalam kanvas tanpa henti | zum tak terhingga | studio | depan | ilusi | koral-teal | dinding
+- Z0745-GradientMixer: dua penggelek cat bercampur jadi gradien | penggelek putar | dinding | depan | claymation | merah jambu-biru | bawah
+- Z0746-TotemStacker: bentuk bertindih jadi totem haiwan geometri | susun, goyang | padang | depan | Scandinavian folk | hijau-merah-kuning | kiri
+- Z0747-WireSculptor: dawai membengkok jadi kuda berlari | dawai putar | alas | 3/4 | canvas wireframe | tembaga-krim | kanan
+- Z0748-WireGown: gaun rangka dawai berputar dan kain beralun | putar, kembang | studio reka | depan | canvas wireframe | pic-ungu | kiri
+- Z0749-LanternSlide: projektor slaid memancar taman bunga di dinding | bunga tumbuh dalam sinar | bilik gelap | sisi | siluet | amber-hijau | atas
+- Z0750-KnotworkPen: jalinan simpul tak berpenghujung dilukis | garis bergerak di atas bawah | perkamen | depan | iluminasi manuskrip | emas-biru-merah | tepi

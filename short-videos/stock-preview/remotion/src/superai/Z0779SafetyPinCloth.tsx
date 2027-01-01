@@ -1,0 +1,37 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, pulse, TAU, useT, W, wave} from '../lib';
+
+/** pin keselamatan gergasi mencantum dua kain | pin buka tutup */
+const ss = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+/** 0 -> 1 antara a..b, kekal, 1 -> 0 antara c..d. */
+const trap = (x: number, a: number, b: number, c: number, d: number) => ss(a, b, x) * (1 - ss(c, d, x));
+const mix = (a: number, b: number, k: number) => a + (b - a) * k;
+const rgb = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+/** Gelapkan (k<0) atau cerahkan (k>0) warna hex. */
+const sh = (h: string, k: number) => '#' + rgb(h).map((v) => Math.round(Math.max(0, Math.min(255, k < 0 ? v * (1 + k) : v + (255 - v) * k))).toString(16).padStart(2, '0')).join('');
+const al = (h: string, a: number) => `rgba(${rgb(h).join(',')},${Math.max(0, a).toFixed(3)})`;
+const N = (n: number) => Array.from({length: n}, (_, i) => i);
+const Cv: React.FC<{t: number; draw: (c: CanvasRenderingContext2D, t: number) => void}> = ({t, draw}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null);
+  React.useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); c.globalAlpha = 1; c.lineCap = 'round'; c.lineJoin = 'round'; draw(c, t); }, [t]);
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', inset: 0, width: W, height: H}} />;
+};
+const glc = (c: CanvasRenderingContext2D, x: number, y: number, r: number, col: string, a = 1) => { const g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, al(col, a)); g.addColorStop(0.35, al(col, a * 0.42)); g.addColorStop(0.7, al(col, a * 0.1)); g.addColorStop(1, al(col, 0)); c.fillStyle = g; c.fillRect(x - r, y - r, r * 2, r * 2); };
+const ln = (c: CanvasRenderingContext2D, p: number[][], col: string, w = 2, z = false) => { c.strokeStyle = col; c.lineWidth = w; c.beginPath(); p.forEach((v, i) => (i ? c.lineTo(v[0], v[1]) : c.moveTo(v[0], v[1]))); if (z) c.closePath(); c.stroke(); };
+
+const St = (c: CanvasRenderingContext2D, x0: number, x1: number, col: string, sd: number) => { c.fillStyle = col; c.fillRect(x0, 0, x1 - x0, H); for (let y = 0; y < H; y += 9) { c.fillStyle = al('#000000', 0.07); c.fillRect(x0, y, x1 - x0, 3); } for (let x = x0; x < x1; x += 9) { c.fillStyle = al('#ffffff', 0.07); c.fillRect(x, 0, 3, H); } const r = mulberry32(sd); for (let i = 0; i < 260; i++) { c.fillStyle = al(i % 2 ? '#ffffff' : '#000000', 0.1); c.fillRect(x0 + r() * (x1 - x0), r() * H, 12 + r() * 16, 2.5); } };
+const draw0 = (c: CanvasRenderingContext2D, t: number) => {
+const gp = 26 + 30 * (0.5 - 0.5 * trap(t, 0.1, 0.36, 0.66, 0.92) * 2 + 0.5) * 0.9, cl = trap(t, 0.1, 0.36, 0.66, 0.92), XM = 960; c.fillStyle = '#3a2420'; c.fillRect(0, 0, W, H); const e1 = XM - gp, e2 = XM + gp; St(c, 0, e1, '#c93b36', 3); St(c, e2, W, '#f3e6cc', 7); const sd2 = c.createLinearGradient(e1, 0, e2, 0); sd2.addColorStop(0, al('#1a0c0a', 0.9)); sd2.addColorStop(0.5, al('#1a0c0a', 0.2)); sd2.addColorStop(1, al('#1a0c0a', 0.9)); c.fillStyle = sd2; c.fillRect(e1, 0, e2 - e1, H);
+for (let y = 20; y < H; y += 40) { ln(c, [[e1 - 8, y], [e1 - 44, y + 18]], '#f7e3b8', 8); ln(c, [[e2 + 8, y], [e2 + 44, y + 18]], '#c93b36', 8); } N(54).forEach((i) => { const y = i * 20 + 6; ln(c, [[e1, y], [e1 + 7 + (i % 3) * 5, y + 6 * Math.sin(i)]], '#e06a5c', 3); ln(c, [[e2, y], [e2 - 7 - (i % 4) * 4, y + 6 * Math.sin(i * 2)]], '#fff6e0', 3); });
+const fl = (x: number, y: number, s: number, k1: string, k2: string, a0: number) => { N(6).forEach((i) => { const a = a0 + i / 6 * TAU; N(7).forEach((j) => { const o = (j - 3) * 0.1; ln(c, [[x + Math.cos(a + o * 1.4) * 24 * s, y + Math.sin(a + o * 1.4) * 24 * s], [x + Math.cos(a + o) * (78 - Math.abs(j - 3) * 9) * s, y + Math.sin(a + o) * (78 - Math.abs(j - 3) * 9) * s]], j % 2 ? k1 : sh(k1, 0.18), 7 * s); }); }); N(12).forEach((i) => { const a = i / 12 * TAU; ln(c, [[x, y], [x + Math.cos(a) * 20 * s, y + Math.sin(a) * 20 * s]], k2, 7 * s); }); }, lf = (x: number, y: number, a: number, k: string) => N(11).forEach((j) => { const u = j / 10, w = Math.sin(u * Math.PI) * 25, X = x + Math.cos(a) * u * 90, Y = y + Math.sin(a) * u * 90; ln(c, [[X - Math.sin(a) * w, Y + Math.cos(a) * w], [X + Math.sin(a) * w + Math.cos(a) * 9, Y - Math.cos(a) * w + Math.sin(a) * 9]], j % 2 ? k : sh(k, 0.15), 7); });
+const w0 = 0.04 * wave(t, 2); [[260, 860, 1.15], [600, 940, 0.75], [140, 560, 0.8]].forEach(([x, y, s], i) => { lf(x + 60 * s, y - 40 * s, -0.5 + w0, '#f0c05a'); lf(x - 60 * s, y - 30 * s, Math.PI + 0.5 + w0, '#f0c05a'); fl(x, y, s, '#f7e3b8', '#f0a53a', w0 + i); }); [[1660, 860, 1.15], [1310, 950, 0.75], [1790, 560, 0.8]].forEach(([x, y, s], i) => { lf(x + 60 * s, y - 40 * s, -0.5 + w0, '#3f7f6a'); lf(x - 60 * s, y - 30 * s, Math.PI + 0.5 + w0, '#3f7f6a'); fl(x, y, s, '#d8423a', '#f0a53a', w0 + i); });
+const met = (P: number[][], w: number) => { ln(c, P.map((p) => [p[0] + 9, p[1] + 17]), al('#1a0c0a', 0.35), w); ln(c, P, '#6a7480', w); ln(c, P.map((p) => [p[0], p[1] - w * 0.1]), '#b9c4ce', w * 0.66); ln(c, P.map((p) => [p[0], p[1] - w * 0.2]), '#ffffff', w * 0.2); }, Y1 = 380, Y2 = 530, XL = 520, XR = 1370, oa = (1 - cl) * 0.2; const cv0 = N(21).map((i) => { const a = -Math.PI / 2 - (i / 20) * Math.PI; return [XL + Math.cos(a) * 75, (Y1 + Y2) / 2 + Math.sin(a) * 75]; }); const tip = (u: number) => [XL + Math.cos(oa) * (XR - XL - 10) * u, Y2 + Math.sin(oa) * (XR - XL - 10) * u + 9 * Math.sin(u * Math.PI) * cl];
+met([...N(2).map((i) => [mix(XR, XL, i), Y1])], 31); met(cv0, 31); const nd = N(25).map((i) => tip(i / 24)); met(nd.slice(0, 7), 23); met(nd.slice(17), 20); ln(c, [nd[24], [nd[24][0] + 22, nd[24][1] + 22 * Math.sin(oa)]], '#dfe6ec', 9); N(3).forEach((i) => { const x = mix(700, 1200, i / 2); void x; }); ln(c, nd.slice(6, 18), al('#1a0c0a', 0.16), 34); [nd[6], nd[17]].forEach((p) => { c.fillStyle = al('#1a0c0a', 0.55); c.beginPath(); c.ellipse(p[0], p[1], 16, 11, 0, 0, TAU); c.fill(); }); met(N(25).map((i) => { const a = i / 24 * TAU; return [XL - 74 + Math.cos(a) * 30, (Y1 + Y2) / 2 + Math.sin(a) * 30]; }), 15);
+c.fillStyle = al('#1a0c0a', 0.35); c.beginPath(); c.roundRect(XR - 30, Y1 - 24, 130, 220, 60); c.fill(); const g = c.createLinearGradient(XR - 40, 0, XR + 90, 0); g.addColorStop(0, '#f7fafc'); g.addColorStop(0.45, '#aab5c0'); g.addColorStop(1, '#5a6570'); c.fillStyle = g; c.beginPath(); c.moveTo(XR - 36, Y1 - 36); c.quadraticCurveTo(XR + 90, Y1 - 50, XR + 90, (Y1 + Y2) / 2); c.quadraticCurveTo(XR + 90, Y2 + 44, XR + 6, Y2 + 30); c.lineTo(XR - 20, Y2 - 8); c.quadraticCurveTo(XR + 30, Y2 - 20, XR + 20, (Y1 + Y2) / 2); c.quadraticCurveTo(XR + 14, Y1 + 24, XR - 36, Y1 + 24); c.fill(); c.strokeStyle = al('#ffffff', 0.8); c.lineWidth = 7; c.beginPath(); c.moveTo(XR - 20, Y1 - 24); c.quadraticCurveTo(XR + 70, Y1 - 34, XR + 74, (Y1 + Y2) / 2 - 10); c.stroke(); const sp = pulse(t, 0.37, 0.02); if (sp > 0.02) { glc(c, XR + 20, Y2, 130, '#fff3c8', sp); N(8).forEach((i) => { const a = i / 8 * TAU; ln(c, [[XR + 20 + Math.cos(a) * 70, Y2 + Math.sin(a) * 70], [XR + 20 + Math.cos(a) * 110, Y2 + Math.sin(a) * 110]], al('#fff3c8', sp), 7); }); }
+};
+
+export const Z0779SafetyPinCloth: React.FC = () => {
+  const t = useT();
+  return <AbsoluteFill><Cv t={t} draw={draw0} /></AbsoluteFill>;
+};

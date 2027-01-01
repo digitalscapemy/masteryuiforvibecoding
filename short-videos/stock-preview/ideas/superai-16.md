@@ -1,0 +1,51 @@
+# superai-16: keselamatan, penjajaran, imbangan, kompas, etika (Z0751–Z0800)
+- Z0751-GimbalHeart: teras cahaya kekal tegak dalam gelang gimbal | gelang berputar | ruang gelap | depan | canvas permukaan 3D | emas-sian | kiri
+- Z0752-SteadyNeedle: kompas loyang, bingkai berayun, jarum tetap | bingkai putar | peta lama | atas | 3D lembut | loyang-teal | kiri
+- Z0753-BumperLane: bola boling dipandu penghadang empuk ke pin | bola lantun, pin jatuh | lorong | 3/4 | claymation | biru-kuning | atas kanan
+- Z0754-LighthouseMind: rumah api dengan orb kecerdasan, sinar berputar | sinar sapu, ombak | tebing | sisi | linocut | kuning-navy | langit
+- Z0755-FlyballGovernor: gabenor bola empar mengawal kelajuan mesin | bola naik turun, putar | enjin | depan | engraving | sepia-tembaga | kanan
+- Z0756-WeathercockRoofs: penunjuk angin atas bumbung beralih ke satu arah | anak panah putar serentak | bandar bumbung | depan | gouache | putih-oren-navy | langit
+- Z0757-PlumbTower: batu ladung tegak di sisi menara condong dibetulkan | menara tegak, ladung ayun | tapak | depan | flat vector | krim-merah | kanan
+- Z0758-WillowBend: pokok willow lentur dalam ribut tanpa patah | dahan alun | tepi tasik | sisi | cat air | hijau-kelabu | kiri
+- Z0759-GentleElephant: gajah robot melangkah hati-hati mengelilingi anak ayam | angkat kaki | padang bunga | sisi | papercut | kelabu-kuning | langit
+- Z0760-SandboxOrb: orb bermain membina istana dalam kotak pasir berpagar | orb melompat, istana naik | halaman | isometrik | isometrik | pasir-biru | sudut
+- Z0761-GlassClockwork: minda dalam kotak kaca telus, gear kelihatan | gear putar | pedestal | depan | 3D lembut | kaca-ungu-emas | kiri
+- Z0762-OnionLens: lapisan kulit sfera dibuka satu demi satu menunjukkan inti | lapisan buka | ruang putih | depan | exploded view | pic-biru | kanan
+- Z0763-CraneCounterweight: kren menara menimbang orb dengan pemberat taman | lengan putar lembut | tapak | sisi | flat vector | ungu-hijau | atas
+- Z0764-SeatbeltOrb: orb memakai tali keledar dalam kereta mainan | kereta bergerak, bukit lalu | jalan bukit | sisi | claymation | hijau-oren | atas
+- Z0765-StethoscopeOrb: stetoskop memeriksa orb kecerdasan, denyut teratur | denyut, gelombang lalu | meja | depan | line art | nila-merah | atas
+- Z0766-SignalGarden: bunga lampu isyarat merah kuning hijau mekar bergilir | warna bertukar, tangkai alun | kebun | depan | riso | merah-teal | atas
+- Z0767-PointsLever: suis landasan mengubah laluan kereta ke jalan selamat | bilah beralih, kereta lalu | lembah | isometrik | isometrik | hijau-merah | sudut
+- Z0768-SeedSieve: ayak nilai: biji baik jatuh, batu tertahan | ayak goyang | atas tanah | sisi | keratan rentas | coklat-emas | atas
+- Z0769-SpiritLevel: gelembung aras air kembali ke tengah | gelembung gelongsor | papan kayu | makro | makro | hijau-limau kayu | atas
+- Z0770-ForgedHeart: jantung geometri dibina litar, denyut lembut | denyut, litar mengalir | gelap | depan | low-poly | merah-emas | kiri
+- Z0771-DivingBell: orb meneroka laut dalam loceng selam bertali udara | turun naik, buih | laut dalam | keratan | keratan rentas | biru-kuning | langit
+- Z0772-ChipParachute: cip turun perlahan dengan payung terjun | hanyut turun | langit | depan | pop art | merah-putih-biru | kanan
+- Z0773-ZipperRift: zip menutup rekahan bercahaya | zip naik turun | fabrik ruang | depan | tekstil | denim-emas | kiri
+- Z0774-TwoRopeKnot: dua tali berlainan warna menyimpul dan mengetat | tali bergerak | putih | depan | 3D lembut | biru-oren | atas
+- Z0775-GuidedBoats: bot kertas mengikut lampu suluh terapung | bot hanyut | sungai malam | serong | origami | nila-amber | atas
+- Z0776-TokenJars: guli undian jatuh ke balang telus pelbagai warna | jatuh, paras naik | meja | depan | flat vector | pelangi lembut | atas
+- Z0777-CharcoalFilter: air keruh turun lapisan penapis jadi jernih | titis, alir | balang tinggi | keratan | keratan rentas | coklat-biru | kanan
+- Z0778-TrellisLight: pokok cahaya menjalar ikut kekisi | tumbuh, mekar | dinding taman | depan | art nouveau | hijau-emas | kiri
+- Z0779-SafetyPinCloth: pin keselamatan gergasi mencantum dua kain | pin buka tutup | kain | dekat | sulaman | merah-krim-perak | atas
+- Z0780-BuoyChannel: kapal autonomi melalui lorong pelampung | kapal maju, pelampung angguk | teluk | atas | top-down | biru-merah-hijau | sudut
+- Z0781-SwanEscort: ibu angsa mengiringi anak angsa dan orb kecil | berenang, riak | tasik | sisi | line art berisi | putih-biru pucat | kiri
+- Z0782-CanaryLamp: burung kenari atas lampu pelombong memberi isyarat | kicau, lampu tukar hijau | lombong | depan | siluet | kuning-hitam | kanan
+- Z0783-SluiceGate: pintu air mengawal aliran tenaga bercahaya | pintu naik turun, alir | empangan | sisi | papercut | teal-oren | atas
+- Z0784-CubeUnfolds: kubus hitam membuka jadi bunga cahaya | panel terbuka | lantai gelap | 3/4 | canvas permukaan 3D | hitam-pelangi lembut | atas
+- Z0785-TripleKeyIris: tiga kunci berputar serentak membuka iris tengah | kunci putar, iris buka | panel bulat | atas | top-down | kayu-hijau | tepi
+- Z0786-PrinciplePillars: tiang menyokong bumbung, tiang dipasang satu demi satu | tiang naik | bukit | depan | low-poly | marmar-pic | langit
+- Z0787-FairSlices: pai dibahagi sama rata, kepingan beredar | kepingan keluar masuk | meja | atas | bauhaus | merah-kuning-hijau | tepi
+- Z0788-RampAndStairs: bola berlainan saiz naik tangga dan tanjakan sampai sama | bola bergolek | pentas | sisi | bauhaus | koral-biru | atas
+- Z0789-KnifeSwitch: suis bilah gergasi membuka litar dengan selamat | bilah turun naik, arka | panel | depan | flat retro | kuningan-hijau | kanan
+- Z0790-TurtleShield: kura-kura cip menarik diri dan keluar dari cangkerang | kepala masuk keluar | pantai | sisi | pixel art | hijau-pasir | langit
+- Z0791-StarSextant: sekstan menyelaras bintang dengan ufuk | lengan sapu | dek laut | sisi | blueprint | biru-emas | kanan
+- Z0792-MirrorFox: musang robot melihat pantulan sebagai musang hidup | ekor, riak | tasik | depan | siluet | oren-ungu | langit
+- Z0793-FireHearth: api ditahan gelang batu memanaskan perkampungan | api, asap | kem malam | serong | woodblock | jingga-nila | langit
+- Z0794-LockstepGears: gear halus dan gear besar bertaut sempurna bentuk daun | gear berputar | putih | depan | kolaj | hijau-kertas | kiri
+- Z0795-ControlRods: rod kawalan naik turun dalam teras bercahaya | rod berombak, cahaya malap | teras | serong | canvas wireframe | hijau-ungu | atas
+- Z0796-RockingCradle: orb muda dalam buaian dijaga bintang | buai | bilik malam | depan | papercut | biru malam-krim | atas
+- Z0797-TwinHelmShip: kemudi kapal dengan dua roda berputar serentak | roda putar, laut miring | anjung kapal | depan | woodblock | merah-biru | tingkap
+- Z0798-EggInSprings: telur terampai selamat di tengah kiub spring | spring anjal | studio | 3/4 | 3D lembut | pic-merah | kiri
+- Z0799-VaultGarden: taman dalam kubah kaca, embun dan cahaya dikawal | kabus, daun | lantai bulan | depan | stipple | hijau-hitam | langit
+- Z0800-PathStones: batu loncatan menyala satu demi satu melintasi jurang kabus | batu naik, menyala | jurang | perspektif | canvas bola 3D | teal-emas | atas

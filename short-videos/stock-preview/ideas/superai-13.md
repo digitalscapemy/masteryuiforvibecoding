@@ -1,0 +1,51 @@
+# superai-13: sains (Z0601–Z0650)
+- Z0601-KinesinWalker: protein motor kinesin berjalan atas mikrotubul sambil tarik vesikel | langkah bergilir | dalam sel | sisi | 3D lembut | ungu-koral | atas
+- Z0602-LigandPocket: molekul bola-batang masuk poket enzim lalu keluar | dok dan lepas | gelap | dekat | 3D lembut | teal-oren | kiri
+- Z0603-BlochArrow: sfera Bloch dengan anak panah keadaan qubit | presesi | putih | depan | line art | nila atas krim | kanan
+- Z0604-TipRackRobot: gantri pipet lapan saluran mengisi dulang telaga warna | gerak X, celup | meja makmal | isometrik | isometrik | pudina-kuning | bawah kiri
+- Z0605-BuckyballCage: sangkar karbon bola C60 berputar memerangkap atom bercahaya | putar, atom berdenyut | ruang gelap | 3/4 | canvas bola 3D | sian-magenta | kiri
+- Z0606-WavePacketWall: pakej gelombang kuantum menembusi dinding halangan | gerak, pantul, tembus | makmal abstrak | sisi | papercut | biru laut-jingga | atas
+- Z0607-DoubleSlitFringe: gelombang air melalui dua celah jadi jalur interferens | riak | dulang riak | atas | canvas medan | biru-putih | bawah
+- Z0608-BuretteColour: titisan buret menukar warna kelalang kon | titis, sebar | bangku makmal | depan | cat air | merah jambu-hijau | kanan
+- Z0609-ElementTiles: jubin unsur kosong bertingkat berombak seperti jadual | naik turun bergelombang | latar studio | isometrik | isometrik | pastel | atas kanan
+- Z0610-KarmanStreet: pusaran Karman di belakang silinder | pusaran hanyut | terowong angin | atas | canvas partikel | emas atas biru tua | tiada
+- Z0611-MagnetosphereShield: garis medan planet menangkis angin suria | zarah terpesong | angkasa | sisi | canvas wireframe | ungu-sian | kiri atas
+- Z0612-CalorimeterTracks: runut zarah melengkung keluar dari titik perlanggaran dalam pengesan bulat | ledak, pudar | pengesan | depan | riso | merah-biru-kuning | tepi
+- Z0613-PerovskiteTilt: oktahedron perovskit berkongsi bucu condong serentak | condong kiri kanan | hablur | depan | low-poly | hijau-emas | kiri
+- Z0614-LithiumLayers: ion litium menyelit antara lapisan elektrod bateri | ulang alik | keratan bateri | keratan | keratan rentas | hijau-kelabu | atas
+- Z0615-CatalystDance: molekul hinggap atas permukaan pemangkin, pecah dan bergabung | turun, tukar pasangan, naik | permukaan atom | serong | claymation | tangerin-biru | atas
+- Z0616-LitmusStrips: jalur kertas litmus dicelup bergilir berubah warna | celup, warna meresap | rak tabung | depan | flat vector | pelangi-putih | atas
+- Z0617-BubbleReactor: fotobioreaktor tiub gegelung mengalir buih alga | buih naik | makmal | depan | line art berisi | hijau limau-putih | kanan
+- Z0618-MoleculeForge: molekul dicetak 3D lapis demi lapis atas pelantar | muncung mengimbas | pencetak | 3/4 | wireframe biru cetak | blueprint | kanan
+- Z0619-CycloneTwin: glob cuaca dengan garis angin siklon diramal | pusaran berputar | angkasa | depan | canvas partikel | putih-teal | kanan
+- Z0620-ChalkGlassware: radas kaca kapur menyuling sendiri | buih, wap, titis | papan hitam | depan | kapur | putih-pastel | atas
+- Z0621-ColumnBands: turus kromatografi, jalur warna berasingan turun | jalur turun | rak | depan dekat | makro | pelangi atas putih | kiri
+- Z0622-MassSpecFan: ion berlainan jisim dibengkokkan magnet jadi kipas | zarah melengkung | spektrometer | atas serong | 3D lembut | biru ais-kelabu | atas
+- Z0623-QuasicrystalTiles: jubin kuasihablur lima simetri tumbuh dari pusat | gelombang warna keluar | satah | atas | line art | putih-biru | tepi
+- Z0624-HistoneSpool: benang genom berlilit pada gelendong histon | benang mengalir | nukleus | dekat | claymation | magenta-krim | atas
+- Z0625-IonGate: saluran ion membuka membenarkan ion melepasi membran | buka tutup, ion lalu | membran sel | keratan | flat vector | kuning-nila | atas
+- Z0626-VialCarousel: karusel botol sampel diimbas sinar | putar berperingkat | makmal gelap | atas | top-down | sian-hitam | kanan
+- Z0627-SphericalFlame: nyalaan sfera biru dalam graviti sifar | nafas, titisan bahan api | ruang eksperimen | depan | 3D lembut | biru-jingga | kiri
+- Z0628-ShakenGrains: biji berlainan saiz digoncang, yang besar naik ke atas | goncang, edar | balang rata | depan | canvas bola 2D | pasir-arang-koral | tepi
+- Z0629-SoapCatenoid: selaput sabun antara dua gelang meregang | regang, warna interferens | studio | depan | canvas permukaan 3D | pelangi lembut | kiri
+- Z0630-FractalTree: pokok hipotesis bercabang, dahan dicantas dan satu berbuah | tumbuh, gugur | dataran | depan | linocut | hijau tua-krim | kanan
+- Z0631-TectonicTwin: kerak bumi berlapis dengan plat menyelam dan magma | arus perolakan | keratan bumi | keratan | keratan rentas | merah-koko | atas
+- Z0632-NanoCarAxle: kereta nano roda bola karbon meluncur atas emas atom | roda berpusing | permukaan emas | sisi rendah | canvas bola 3D | emas-hitam | atas
+- Z0633-GraphenePeel: lembaran grafin dikupas dari grafit | lembaran melengkung | grafit | serong | canvas wireframe | kelabu-limau | kanan
+- Z0634-OpticalTweezer: dua pancaran cahaya memerangkap manik lutsinar | manik dipindah | ruang mikro | sisi | pop art | merah-sian | atas
+- Z0635-BioluminFlask: kelalang bakteria bercahaya berdenyut | goncang, denyut | rak gelap | depan | siluet | biru elektrik | atas
+- Z0636-AntHillModel: simulasi koloni semut cari laluan terpendek | semut berarak | tanah | atas | pixel art | coklat-hijau | sudut
+- Z0637-ExoplanetTransit: planet melintasi bintang dengan lengkung cahaya menurun | lintasan, titik graf | angkasa | depan | mozek | emas-nila | bawah kiri
+- Z0638-LaserTable: sinar laser melantun cermin pada meja optik berlubang | denyut foton | meja optik | atas | top-down | hijau laser-kelabu | bawah
+- Z0639-CellAtlas: atlas sel sebagai taman bulat corak tekapan | bulatan membuka | krim | atas | kolaj | pelbagai warna bumi | tepi
+- Z0640-MoleculeMobile: molekul kafein sebagai mobil gantung | ayun imbang | bilik kanak-kanak | depan | papercut | pic-teal | bawah
+- Z0641-VolcanoSensor: sensor atas gunung berapi membaca gegaran | asap, jalur seismik | kepulauan | jauh | woodblock | merah-nila | langit kiri
+- Z0642-FossilScan: fosil ammonit diimbas laser jadi dot 3D | garis imbas sapu | batu | atas | stipple | pasir-sian | kanan
+- Z0643-PhaseTriangle: ais, air dan wap bertukar dalam satu molekul berkotak | susun, cair, terbang | tiga petak | depan | bauhaus | biru-merah-krim | tepi atas
+- Z0644-AutoclaveLine: bekas kultur bergerak pada penghantar ke pengimbas | jalan penghantar | kilang bio | sisi | flat vector | koral-biru pucat | atas
+- Z0645-LatticeKnit: struktur metamaterial terkait mengembang dan mengecut | auksetik | latar polos | depan | line art tebal | oren-navy | tiada
+- Z0646-MemsGears: gear mikro cip MEMS berputar di sebelah debunga | gear bertaut | permukaan silikon | mikroskop | makro | kelabu-amber | atas
+- Z0647-BenardCells: sel perolakan heksagon dalam bendalir panas | naik di pusat turun di tepi | dulang panas | atas | canvas partikel | merah jambu-teal | tiada
+- Z0648-CrystalGarden: taman kimia silikat tumbuh dalam tangki | batang warna tumbuh | tangki kaca | depan | siluet warna | turquoise-oren | atas
+- Z0649-IsoQuantumLab: makmal kuantum mini dengan kriostat emas dan rak | pam, lampu, robot bergerak | bilik | isometrik | isometrik | nila-emas | sudut
+- Z0650-FeynmanSquiggle: rajah interaksi zarah dengan garis beralun | zarah meluncur, gelombang | perkamen | depan | engraving | sepia-merah | bawah
