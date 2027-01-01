@@ -14,7 +14,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - P0762-MotionStreaks: jalur warna kelajuan | jalur mendatar melintas | abstrak | sisi | dedahan panjang canvas | biru, oren | bawah
 - P0763-SoleprintPattern: corak tapak kasut | petak berputar bergilir | tekstil | atas | corak ulang | koral, krim, hijau | tiada
 - P0764-FinisherFoil: kertas kerajang timbul motif pingat | kilau kerajang menyapu | kertas undangan | atas | emboss kerajang | emas, hijau tua | tengah
-- P0765-DecoGate: gerbang penamat art deco | kipas sinar berputar membuka | poster | simetri | art deco | hitam, emas, teal | tengah
+- P0765-DecoTorchTower: menara obor art deco di tengah lorong | sinar berputar, api beralun | poster | simetri | art deco | hitam, emas, teal | sisi
 - P0766-SynthwaveRoad: jalan grid synthwave bergerbang | grid bergerak, gerbang mendekat | retro digital | satu titik | synthwave | pink, ungu | langit
 - P0767-SunRoadRiso: jalan berliku ke matahari titik | matahari berdenyut, jalan mengalir | poster | depan | risograph | oren, biru | atas
 - P0768-ValleyRouteTunnel: buku terowong kertas lembah laluan | lapisan parallax bergeser | teater kertas | depan | papercut berlapis | hijau, krim, merah | tengah
@@ -29,7 +29,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - P0777-InviteEnvelope: sampul undangan gala larian | kad naik dari sampul, meterai lilin | meja marmar | atas | still life realistik | hijau, krim, emas | kad
 - P0778-BannerDrape: kain latar pentas event kosong | kain beralun, lampu menyapu | pentas | depan | tekstil gradient realistik | biru diraja, putih | tengah
 - P0779-PolyRoadLoop: gelung jalan atas pulau terapung | pulau berputar, awan mengorbit | langit | tiga suku | low-poly | hijau, pink | atas
-- P0780-PixelHurdler: kasut piksel melompat pagar | latar bergerak, lompat | permainan retro | sisi | pixel art | biru langit, merah | atas
+- P0780-PixelCourseMap: peta dunia piksel dengan laluan pusat semak | bot, air, penanda bergerak ikut laluan | pulau permainan | atas condong | pixel art | biru, hijau, merah | laut
 - P0781-ContourRunner: garis kontur bertukar jadi laluan | kontur beralun, titik berlari | peta gelap | atas | topografi | hitam, lime | kanan
 - P0782-BrushCircleTrack: bulatan berus balapan | sapuan berputar, percik | kertas | tengah | sapuan berus dakwat | hitam, merah | tengah
 - P0783-WoodblockRaceRoad: jalan pantai berpokok pain blok kayu | ombak jalur, layar | pantai timur | sisi | woodcut | nila, hijau, pic | langit

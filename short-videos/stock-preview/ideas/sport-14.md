@@ -24,7 +24,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - P0672-AidTableFruit: pisang, oren dan gel tersusun | berputar bergilir di tempat | meja bantuan | atas tegak | knolling | kuning, oren, pudina | jalur tengah
 - P0673-OrangeWheelRace: hirisan oren bergolek berlumba | bergolek, titis jus | lorong lucu | sisi | risograph | oren, hijau | atas
 - P0674-SpongeBucket: span jatuh dalam baldi air | jatuh, percik, terapung | stesen sejuk | keratan depan | keratan rentas | kuning, biru | kanan
-- P0675-MistArch: gerbang kabus penyejuk | semburan kabus, pelangi halus | jalan panas | tiga suku | lukisan digital lembut | biru, emas | atas
+- P0675-HydrantCooldown: pili bomba menyembur jalan panas | semburan air melengkung, pelangi halus | simpang bandar | tiga suku | lukisan digital lembut | merah, biru, emas | atas
 - P0676-PulseRoad: garis nadi jadi jalan berbukit | garis mengalir jadi puncak | cakrawala | sisi jauh | grafik minimal garis | merah, krim | atas
 - P0677-PressureFootmap: peta tekanan tapak kaki kasut | haba bergerak tumit ke jari | plat sensor | atas tegak | peta haba | pelangi haba, hitam | kiri kanan
 - P0678-StrideMetronome: metronom irama langkah | bandul berayun, lorong berdetik | meja jurulatih | depan | poster retro | merah, krim, teal | kanan
