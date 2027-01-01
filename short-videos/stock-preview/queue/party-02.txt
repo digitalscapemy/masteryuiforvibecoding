@@ -28,3 +28,13 @@ C0077-TickerTapeCanyon
 C0078-TapStream
 C0079-SlingshotLaunch
 C0080-ToyCatapult
+C0081-DieCutLine
+C0082-PaintBucket
+C0083-SieveSort
+C0084-BulletTimePop
+C0085-ZenRake
+C0086-GeyserPop
+C0087-ElephantSpray
+C0088-RainCloudPuff
+C0089-ConfettiOak
+C0090-ScooterTrail
