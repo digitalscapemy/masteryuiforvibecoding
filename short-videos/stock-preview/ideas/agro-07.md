@@ -9,7 +9,7 @@
 - G0307-CoffeeSiphon: vacuum coffee siphon | water rises and falls between globes | lab cafe | front | steampunk blueprint | copper, navy | left
 - G0308-MokaPot: moka pot on flame in cutaway | water climbs and fills top chamber | kitchen stove | cutaway | italian futurist poster | red, black, cream | right
 - G0309-LatteSwirl: milk rosetta forming in a latte | pattern flows round the cup | pink table | top | fluid rings | caramel, white, pink | left
-- G0310-CezveSand: turkish coffee pot in hot sand | pot circles in sand grooves, foam rises | brass tray | three quarter | ottoman tile frame | brass, sand, cobalt | right
+- G0310-PhinFilter: vietnamese phin filter dripping over condensed milk | drops fall, layers swirl | street stool | front | lacquer painting | brass, cream, green | right
 - G0311-CoffeeRust: coffee rust orange spores on a leaf and shade recovery | spots fade as leaf heals | dark leaf | macro | false colour micro | green, orange, indigo | left
 - G0312-CoffeeCupping: cupping bowls in a ring with spoon | spoon dips each bowl, aroma wisps | lab table | top | radial flat | brown, teal, cream | none
 - G0313-TeaBudPair: two leaves and a bud | leaves unfold, dew drop slides | morning | macro | translucent macro | young green, pale gold | right
@@ -19,15 +19,15 @@
 - G0317-TenchaShade: shaded tencha tea under black nets | nets ripple, light lines slide on rows | uji like farm | wide | halftone manga | black, green, white | top
 - G0318-PuerhCake: compressed puerh tea cake with wrapper | wrapper folds open, cake turns | aged shelf | front | embossed paper relief | umber, kraft | left
 - G0319-BloomingTea: blooming tea ball opening in glass pot | flower unfurls in hot water | glass pot | front | glass transparent | amber, pink, green | right
-- G0320-SamovarSteam: brass samovar with teapot on top | tap drips, steam curls | winter window | front | folk lacquer painting | gold, red, snow | left
+- G0320-KombuchaScoby: kombucha jar with floating scoby culture | disc thickens, bubbles rise | pantry shelf | front | folk lacquer painting | amber, cream, teal | left
 - G0321-GaiwanPour: gaiwan pouring to tiny cups on a tea tray | pour circles the cups | slate tray | oblique | porcelain blue line | white, celadon | left
-- G0322-MoroccanTea: silver teapot high pour to patterned glass | long stream with bubbles | tiled courtyard | front | zellige geometry | silver, emerald, gold | right
-- G0323-TehTarik: pulled milk tea between two steel mugs | long arc stretches, mugs rise and fall | stall dusk | front | comic pop | orange, teal, cream | left
+- G0322-BubbleTeaPearls: milk tea cup with tapioca pearls | pearls travel up the wide straw | pastel cafe | front | kawaii vector | caramel, lilac, mint | right
+- G0323-TarragonVinegar: tarragon sprig infusing a vinegar bottle | light refracts, leaves drift | kitchen window | front | art glass | green, straw, blue | left
 - G0324-ButterTeaChurn: tibetan butter tea wooden churn | plunger goes up and down, froth | highland hut | front | thangka cloud style | maroon, gold, blue | right
 - G0325-RooibosBush: rooibos needle bushes turning red | heaps fermented, colour spreads | cedar mountains | wide | layered landscape gradient | red, ochre, mauve | top
 - G0326-YerbaMate: mate gourd with metal straw | water fills, herb swells, steam | gaucho leather | front | leather tooling | green, brown, silver | right
 - G0327-ChamomileComb: chamomile comb harvester lifting flowers | comb sweeps through daisies | white flower field | side | flat scandinavian | white, yellow, blue | top
-- G0328-RoselleCalyx: roselle calyx steeped in jug | red calyx opens, colour plume sinks | veranda | front | watercolour layered | ruby, cream | right
+- G0328-AloeGelSlab: aloe vera leaf cut to clear gel | slabs slide apart, gel stretches | desert clinic green | front | watercolour layered | aqua green, white | right
 - G0329-ButterflyPeaTea: butterfly pea tea changing blue to purple | lemon drop swirls colour | glass | front | gradient liquid glass | blue, violet, lemon | left
 - G0330-CocoaFerment: cocoa beans fermenting in tiered boxes | beans shift down boxes, warmth rises | wooden boxes | isometric | isometric heatmap | purple, orange, wood | right
 - G0331-CocoaTrunk: cocoa pods growing straight from trunk | pods swell and change colours | rainforest | front | tropical rousseau naive | orange, purple, green | left
@@ -49,4 +49,4 @@
 - G0347-LongPepper: indian long pepper catkins | catkins turn with scale spirals | manuscript | front | parametric spiral scale | umber, ochre, teal | right
 - G0348-CuminThreshing: cumin umbels and seeds | seeds swirl out of umbels to pile | dry field | front | sand animation | sand, brown | right
 - G0349-AnnattoPod: annatto spiny pod with red seeds | pod opens like mouth, red dye drips | amazon | front | vector pop high contrast | red, lime, purple | left
-- G0350-GinsengRoot: ginseng root walking figure shape with berries | fine rootlets extend and retract | dark forest soil | cutaway | gold line lacquer | gold, black, red | left
+- G0350-BorageStars: borage blue star flowers frozen in ice cubes | cubes turn, flowers bloom | dark bar | front | gold line lacquer | blue, silver, black | left

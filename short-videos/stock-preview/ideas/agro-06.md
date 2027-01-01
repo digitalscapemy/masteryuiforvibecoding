@@ -15,7 +15,7 @@
 - G0263-CanihuaSnow: canihua plants on the high altiplano with falling frost | plants blush red, clouds race | altiplano | wide | tapestry bands | crimson, ochre, blue | top
 - G0264-ChiaGel: chia seeds forming gel halos in water | halos swell as seeds sink | glass | macro | refraction circles | grey, aqua, white | top left
 - G0265-GemCorn: glass gem rainbow corn cob | cob turns with shining kernels | black velvet | front | glossy 3D canvas | rainbow, black | right
-- G0266-PopcornKettle: popcorn bursting from a copper kettle | kernels pop in arcs and fall back | red stage | front | pop art | red, yellow, white | left
+- G0266-KernzaRoots: kernza perennial wheatgrass with very deep root curtain | roots race downward past soil bands | prairie section | side section | pop art | red, yellow, white | right
 - G0267-TeosinteMaize: teosinte grass morphing to maize ear | step by step ears cycle on a ring | dark green board | front | chalkboard drawing | chalk, green | none
 - G0268-CanolaContour: canola fields flowering between green strips | yellow strips flow with the hills | rolling hills | aerial | contour stripes flat | yellow, green, blue | top
 - G0269-MustardSeedJar: mustard seeds ground to paste in a stone crock | seeds roll around rim, paste swirls | bistro table | top view | pointillism | mustard, brown, blue | right

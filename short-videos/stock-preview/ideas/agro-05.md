@@ -22,7 +22,7 @@
 - G0220-ArrowrootPond: arrowroot starch settling in water tubs | white starch sinks and clears | island farm yard | isometric | isometric claymation | white, teal, terracotta | top
 - G0221-WaterChestnut: water chestnut corms in flooded mud | rush leaves sway, corms glow | paddy section | side section | cross stitch pixel | chestnut, jade, navy | top right
 - G0222-BambooShoot: bamboo shoots piercing the forest floor | sheaths peel upward in growth | misty bamboo grove | low front | ink wash | ink, pale green | right
-- G0223-BitterMelonWarts: bitter melon skin ridges and warts | ridges travel along the turning fruit | dark studio | macro | bump shaded canvas | jade, black | left
+- G0223-EnsetCorm: enset false banana with fermented corm pit | giant leaves paddle, pit cover lifts | ethiopian homestead | front | bump shaded canvas | jade, terracotta, cream | left
 - G0224-SnakeGourd: snake gourds hanging and curling | gourds twist like snakes, white lace flowers | trellis against sky | low angle | mid century cutout | mint, coral, white | bottom
 - G0225-LuffaFibre: luffa fruit peeled to fibre sponge | skin slides off revealing net | bath stone | front | line network wireframe | straw, moss, cream | right
 - G0226-ChayoteFence: chayote pears with sprout on fence | vines creep along wires | highland farm | side | children's crayon | pale green, sky, wood | top
