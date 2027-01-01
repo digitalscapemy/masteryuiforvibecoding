@@ -62,13 +62,13 @@ const Scene = ({bg, d, fg}) => {
   return <canvas ref={ref} width={W * Q} height={H * Q} style={{width: W, height: H, display: 'block'}} />;
 };
 /* ---- scene ---- */
-const I = iso(960, 480, 100), NA = 8;
+const I = iso(960, 570, 128), NA = 8;
 const BG = (c) => { c.fillStyle = LG(c, 0, 0, W, H, '#f3f7f6', '#dfeae6'); c.fillRect(0, 0, W, H); const el = (r, z) => N(60, (i) => I(cos((i / 60) * TAU) * r, sin((i / 60) * TAU) * r, z)); P(c, el(4.2, -0.6).map(([x, y]) => [x, y + 30]), al('#a9c0b8', 0.35)); P(c, el(4.1, -0.5), '#c3d3cd'); P(c, el(4.1, -0.3), '#ecf3f0'); P(c, el(3.5, -0.3), null, '#cfddd8', 5); };
 const plant = (c, x, y, z, top, rt, s = 1) => { const b = I(x, y, z); if (rt) { box(c, I, x - 0.2, y - 0.2, z, 0.4, 0.4, 0.36, '#5b4636'); const q = I(x, y, z + 0.36); L(c, q[0], q[1], q[0], q[1] - 58 * s, '#5f9a3a', 9); L(c, q[0] - 2, q[1], q[0] - 2, q[1] - 58 * s, '#9fd06a', 3); } if (top !== null) { const q = I(x, y, z + 0.36 + 0.58 + top); L(c, q[0], q[1], q[0], q[1] - 52, '#7cc44f', 8); [[-2.5, 46], [-0.6, 46], [-2.0, 40], [-1.15, 42], [-1.57, 36]].forEach(([a, l], i) => leaf(c, q[0], q[1] - 44, a, l, 12, i % 2 ? '#57b04a' : '#7ed05a', '#c9f0a5')); } };
 const DRAW = (c, t) => {
-  const st = t * NA, idx = floor(st + 1e-9), f = st - idx, rot = (idx + ss(0.55, 1, f)) * (TAU / NA), R0 = 2.7, dip = win(f, 0.04, 0.2, 0.34, 0.5);
+  t = fr(t + 0.012); const st = t * NA, idx = floor(st + 1e-9), f = st - idx, rot = (idx + ss(0.55, 1, f)) * (TAU / NA), R0 = 2.7, dip = win(f, 0.04, 0.2, 0.34, 0.5);
   // silinder tengah
-  const el = (r, z, n = 48) => N(n, (i) => I(cos((i / n) * TAU) * r, sin((i / n) * TAU) * r, z)); const drum = (r, z0, z1, k) => { const A = el(r, z0), B = el(r, z1); c.beginPath(); N(25, (i) => { const p = A[(i + 42) % 48]; c[i ? 'lineTo' : 'moveTo'](...p); }); N(25, (i) => c.lineTo(...B[(66 - i) % 48])); c.closePath(); pt(c, LG(c, A[30][0], 0, A[6][0], 0, sh(k, -0.1), sh(k, 0.3), sh(k, -0.28))); P(c, B, sh(k, 0.25)); }; drum(3.2, -0.3, -0.05, '#dbe7e2'); P(c, el(3.05, -0.05), null, '#8fd0b0', 6);
+  const el = (r, z, n = 48) => N(n, (i) => I(cos((i / n) * TAU) * r, sin((i / n) * TAU) * r, z)); const drum = (r, z0, z1, k) => { const A = el(r, z0), B = el(r, z1); c.beginPath(); N(25, (i) => { const p = A[(i + 42) % 48]; c[i ? 'lineTo' : 'moveTo'](...p); }); N(25, (i) => c.lineTo(...B[(66 - i) % 48])); c.closePath(); pt(c, LG(c, A[18][0], 0, A[42][0], 0, sh(k, -0.1), sh(k, 0.3), sh(k, -0.28))); P(c, B, sh(k, 0.25)); }; drum(3.2, -0.3, -0.05, '#dbe7e2'); P(c, el(3.05, -0.05), null, '#8fd0b0', 6);
   const arms = N(NA, (i) => { const a = (i / NA) * TAU + rot; return {i, a, x: cos(a) * R0, y: sin(a) * R0}; }); const stA = TAU * 0.125, ord = arms.slice().sort((a, b) => a.x + a.y - b.x - b.y);
   // slot: kedudukan stesen: kerja di sudut pi/4 (paling dekat), memuat di belakang
   const slotAge = (o) => { const d = fr((o.a - stA) / TAU); return d; }; // 0 = di stesen, bertambah selepasnya

@@ -69,7 +69,7 @@ const BG = (c) => { c.fillStyle = CRM; c.fillRect(0, 0, W, H); c.fillStyle = LG(
 const FG = (c) => grain(c, 0.42);
 const CN = (() => { const r = mulberry32(15); return N(95, () => { const a = r() * TAU, d = sqrt(r()); return [cos(a) * d * 330, sin(a) * d * 210, 44 + r() * 40, floor(r() * 3), r()]; }); })();
 const DRAW = (c, t) => {
-  const on = win(t, 0.12, 0.2, 0.62, 0.72), j = on * 7 * sin(TAU * 50 * t), GY = 965;
+  t = fr(t + 0.25); const on = win(t, 0.12, 0.2, 0.62, 0.72), j = on * 7 * sin(TAU * 50 * t), GY = 965;
   E(c, TX + 60, GY + 22, 560, 40, al(DK, 0.28));
   // traktor di kiri
   const q = -560; at(c, TX + q, GY, 0, 1, () => { R(c, 150, -150, 330, 34, '#8a3a34', 8); R(c, 150, -150, 330, 9, '#c96a5e', 4); P(c, [[-190, -130], [-180, -230], [20, -240], [20, -110], [-190, -100]], '#a8433b', DK, 7); N(4, (i) => L(c, -170 + i * 36, -210, -170 + i * 36, -140, DK, 7)); P(c, [[10, -110], [10, -370], [150, -370], [176, -110]], CRM, DK, 7); R(c, 30, -350, 104, 120, '#9fb8a8', 8, DK, 6); R(c, -8, -386, 184, 24, '#a8433b', 8, DK, 6); R(c, -140, -310, 14, 84, DK, 5); N(4, (i) => { const k = fr(2 * t + i / 4); C(c, -133 - k * 60, -320 - k * 110, 12 + k * 34, al(DK, 0.24 * (1 - k))); }); [[-130, 62], [110, 104]].forEach(([x, r]) => { C(c, x, -r, r, DK); C(c, x, -r, r * 0.56, GD); N(6, (i) => C(c, x + cos(i * 1.047) * r * 0.36, -r + sin(i * 1.047) * r * 0.36, r * 0.07, DK)); C(c, x, -r, r * 0.13, DK); }); });

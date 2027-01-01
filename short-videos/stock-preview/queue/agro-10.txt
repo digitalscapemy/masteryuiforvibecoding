@@ -6,3 +6,9 @@ G0456-PickerDrones
 G0457-MilkingRobotArm
 G0460-PrescriptionSpreader
 G0462-OpticalTomatoSorter
+G0458-FeedPusherRobot
+G0459-SlurryRobot
+G0461-YieldMapPainting
+G0467-CaneBilletHarvester
+G0469-VtolPhotoMosaic
+G0470-SoilCoreRover
