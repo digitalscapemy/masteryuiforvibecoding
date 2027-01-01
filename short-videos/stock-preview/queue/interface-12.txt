@@ -38,3 +38,13 @@ U0587-TerracedRoof
 U0588-DeepShaft
 U0589-MeterWall
 U0590-SmokeStreams
+U0591-HallContours
+U0592-ToyBlockHall
+U0593-ConcreteHall
+U0594-RosetteCampus
+U0595-InkValleyHall
+U0596-CoolingPlantPixel
+U0597-MillHall
+U0598-SwanReflection
+U0599-HexModules
+U0600-DayDisc
