@@ -1,0 +1,10 @@
+C0501-VelvetCurtainOpen
+C0502-LecternMics
+C0503-BowedDoors
+C0504-CarpetUnroll
+C0505-MovingHeads
+C0506-RopeStanchions
+C0507-FoldingSeats
+C0508-LedWallStage
+C0509-TrussRig
+C0510-RibbonMic
