@@ -8,3 +8,13 @@ N0757-CircuitPulse
 N0758-HelixCode
 N0759-ElementTiles
 N0760-FlaskQuartet
+N0761-PetriColonies
+N0762-TeslaArcs
+N0763-WaferLaser
+N0764-HoloPedestal
+N0765-SynthGrid
+N0766-OscilloscopeTrace
+N0767-RadarBlips
+N0768-OrbitalClouds
+N0769-IronFilings
+N0770-LensFocus

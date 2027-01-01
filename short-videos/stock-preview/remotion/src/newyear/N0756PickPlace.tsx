@@ -16,7 +16,7 @@ const S = 50, ORD = CELLS.map(([i, j, n]) => [i as number, j as number, n as num
 /** Mesin pick and place isometrik meletakkan mikrocip pada papan litar membentuk 2028. */
 export const N0756PickPlace: React.FC = () => {
   const t = useT();
-  const T = md(t + 0.5), ON = Array.from({length: 2}, (_, h) => h);
+  const T = md(t + 0.58), ON = Array.from({length: 2}, (_, h) => h);
   const q = cl((T - 0.02) / 0.46) * N, k = Math.min(N - 1, Math.floor(q)), f = q - Math.floor(q), c = ORD[k], pv = ORD[Math.max(0, k - 1)], mv = ss(0, 0.55, f), work = T > 0.02 && T < 0.48, out = ss(0.8, 0.92, T), rest = work ? 0 : 1, hx0 = (pv[0] + (c[0] - pv[0]) * mv) * S + 20, hy0 = (pv[1] + (c[1] - pv[1]) * mv) * S + 20, rs = T < 0.02 ? 1 - ss(0, 0.02, T) : T >= 0.48 ? ss(0.48, 0.54, T) : 0, HX = hx0 + (1440 - hx0) * rs, HY = hy0 + (180 - hy0) * rs, HZ = 90 - (work ? Math.sin(cl((f - 0.55) / 0.45) * Math.PI) * 62 : 0);
   return (
     <AbsoluteFill style={{background: '#e9eef0'}}>
