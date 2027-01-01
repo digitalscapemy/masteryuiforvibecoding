@@ -1,0 +1,11 @@
+import {C, GL2, LX, M, N, P3, S3, TAU, W, H, YS, comp, cos, fill, glow, grain, lg, mk, rX, rY, rZ, rg, sin, tr, vig, R, circ, abs, star, poly} from './kit58';
+/** 2028 di tengah tiga gelang gimbal giroskop. */
+const h = 168;
+export const N0227GimbalYear = mk((c: C, t) => {
+  const s = new S3({yaw: 0, pitch: 0.14, d: 2200, f: 2200, cy: 540}, [-0.5, 0.75, 0.6], 0.28), r = R(3);
+  N(80, (i) => { const a = r() * TAU + TAU * t * (i % 2 ? 1 : 2) * (i % 3 ? 1 : -1), d = 420 + r() * 620, y = (r() - 0.5) * 700, e = s.pr([cos(a) * d, y, sin(a) * d]); glow(c, e[0], e[1], 7 + r() * 9, '#ffd98a', 0.25 + 0.3 * r()); });
+  const ring = (m: M, rad: number, w: number, th: number, col: string) => { const n = 72, V = (a: number, k: number, z: number): P3 => m(cos(a) * (rad + k * th), sin(a) * (rad + k * th), z * w); N(n, (i) => { const a = (i / n) * TAU, b = ((i + 1) / n) * TAU; s.face([V(a, 1, -1), V(b, 1, -1), V(b, 1, 1), V(a, 1, 1)], col); s.face([V(b, -1, -1), V(a, -1, -1), V(a, -1, 1), V(b, -1, 1)], col); s.face([V(a, -1, 1), V(a, 1, 1), V(b, 1, 1), V(b, -1, 1)], i % 6 ? col : '#7a4d12'); s.face([V(a, 1, -1), V(a, -1, -1), V(b, -1, -1), V(b, 1, -1)], col); }); };
+  const q1 = rY(TAU * t), q2 = comp(q1, rX(TAU * t + 0.5)), q3 = comp(q2, rY(TAU * t + 0.9)); ring(q1, 455, 22, 13, '#e0a53a'); ring(q2, 398, 20, 12, '#f0c970'); ring(q3, 340, 18, 11, '#c9852a');
+  [[q1, 455, 0], [q2, 398, 1]].forEach(([m, d, k]) => [-1, 1].forEach((g) => s.ball((m as M)(k ? g * ((d as number) - 28) : g * 0, k ? 0 : g * ((d as number) - 28), 0), 20, '#ffe2a0', 0.9, 0.35))); [-1, 1].forEach((g) => s.cyl(tr(0, g * 486, 0), 16, 16, -22, 22, '#b9812f', 16));
+  YS.forEach((d, i) => s.ext(comp(rY(0.28 * sin(TAU * t)), tr(LX(h, 0.66, 0.16)[i], h / 2, -24)), GL2(d, 0.23, 0.66, true), h, 48, '#fff0c4', '#a8742a')); s.flush(c); glow(c, W / 2, 540, 420, '#ffcf70', 0.24 + 0.05 * sin(TAU * 2 * t));
+}, (c) => { fill(c, lg(c, 0, 0, 0, H, ['#0b2b26', '#072019', '#04110e'])); fill(c, rg(c, W / 2, 520, 820, ['#1f6b59', '#1f6b5900'])); N(7, (i) => circ(c, W / 2, 540, 560 + i * 90, null, '#ffd98a' + ['22', '1c', '18', '14', '10', '0c', '08'][i], 2)); N(24, (i) => { const a = (i / 24) * TAU; poly(c, star(W / 2 + cos(a) * 605, 540 + sin(a) * 605, i % 2 ? 5 : 11, 4, 0.3), '#ffd98a66'); }); grain(c, 0.06); vig(c, 0.55); void abs; void rZ; });

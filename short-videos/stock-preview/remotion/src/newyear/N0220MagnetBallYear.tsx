@@ -1,0 +1,9 @@
+import {C, GL2, LX, N, PI, R, S3, TAU, W, H, YS, ball, cos, cv, ell, fill, fr, gp, grain, lazy, lg, mk, rg, sin, ss, vig, P3} from './kit58';
+/** Bebola keluli magnet berkumpul membentuk 2028. */
+const h = 500, D = 33;
+const B = lazy(() => { let c!: C; cv(10, 10, (q) => (c = q)); c.setTransform(1, 0, 0, 1, 0, 0); const r = R(8), o: {p: P3; q: P3; d: number; k: boolean; s: number}[] = []; YS.forEach((d, i) => { const x0 = LX(h, 0.66, 0.18)[i], g = gp(GL2(d, 0.235, 0.66, true), 0, 0, h); for (let j = 0; j * D * 0.866 < h; j++) for (let m = 0; m * D < h * 0.66; m++) { const x = (m + 0.5 + (j % 2) * 0.5) * D, y = (j + 0.5) * D * 0.866; if (!c.isPointInPath(g, x, y, 'evenodd')) continue; const a = r() * TAU, e = 500 + r() * 1100; o.push({p: [x0 + x, h / 2 - y, 0], q: [cos(a) * e * 1.2, sin(a) * e * 0.6, -500 + r() * 1300], d: r() * 0.14 + Math.abs(x0 + x) / 9000, k: r() > 0.86, s: r()}); } }); return o; });
+export const N0220MagnetBallYear = mk((c: C, t) => {
+  const s = new S3({yaw: 0.14 * sin(TAU * t), pitch: 0.06, d: 1900, f: 1900, cy: 520});
+  B().forEach((b) => { const k = ss(0.16 + b.d, 0.42 + b.d, t) * (1 - ss(0.5 + b.d, 0.8 + b.d, t)), w = sin(PI * k), a = k * 2.2 * (b.s > 0.5 ? 1 : -1), x = b.p[0] + (b.q[0] - b.p[0]) * k, y = b.p[1] + (b.q[1] - b.p[1]) * k + 60 * k * sin(TAU * (2 * t + b.s)), z = b.p[2] + (b.q[2] - b.p[2]) * k + 160 * w * sin(a); s.ball([x, y, z], D / 2, b.k ? '#e5283a' : '#aeb9c4', 1, b.k ? 0.35 : 0.22); });
+  ell(c, W / 2, 900, 760, 46, rg(c, W / 2, 900, 760, ['#1b222c55', '#1b222c00'])); s.flush(c); void fr; void ball;
+}, (c) => { fill(c, lg(c, 0, 0, 0, H, ['#f3f5f7', '#d5dbe2', '#b3bcc7'])); fill(c, rg(c, 760, 300, 950, ['#ffffff', '#ffffff00'])); ell(c, W / 2, 960, 1300, 190, lg(c, 0, 780, 0, H, ['#e9edf1', '#a6b0bc'])); grain(c, 0.04); vig(c, 0.25, '#2a3340'); });
