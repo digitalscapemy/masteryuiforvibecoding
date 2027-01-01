@@ -7,7 +7,7 @@
 - X0105-SnowHareRun: arnab salji berlari | kitaran lari, ombak salji | padang | sisi | ukiyo-e | indigo, krim | atas
 - X0106-CardinalBranch: burung kardinal merah | kepala berpaling, salji jatuh dari dahan | dahan | dekat | gouache | merah, kelabu | kanan
 - X0107-PenguinHuddle: penguin berhimpit | teroleng bergilir, ribut lalu | Antartika | hadapan | ilustrasi pastel | biru muda, kuning | atas
-- X0108-PolarBearFloe: beruang kutub atas ais | bongkah hanyut teroleng | laut Artik | 3/4 | low-poly | putih, teal | kanan
+- X0108-WalrusRaft: walrus berehat di atas ais | berguling malas, misai bergerak, laut beralun | laut Artik | 3/4 | low-poly | coklat merah, teal | kanan
 - X0109-TumblingFlakes: pelbagai emping salji | berguling 3D jatuh perlahan | udara | makro | 3D unjuran | biru tua, putih | tengah
 - X0110-FrozenWaterfall: air terjun beku | urat air masih mengalir di celah ais | gaung | hadapan | gradien realistik | biru turquoise | kiri
 - X0111-IceCave: gua ais biru | cahaya menyapu dinding beralun | glasier | dalam | gradien realistik | biru laut dalam | tengah
@@ -36,7 +36,7 @@
 - X0134-FrozenBubble: buih membeku | kristal bulu merebak atas buih | salji | makro | canvas kristal | emas, biru | kanan
 - X0135-SunHalo: halo matahari | sun dog berdenyut, habuk ais berkilau | padang salji | luas | gradien realistik | emas, biru pucat | bawah
 - X0136-IceDisc: cakera ais berputar | berpusing dalam sungai | sungai hutan | atas tegak | top-down | putih, hijau hitam | penjuru
-- X0137-BearDen: beruang tidur dalam sarang | nafas naik turun, salji di atas | bawah tanah | keratan | keratan rentas | coklat hangat, biru | atas kanan
+- X0137-DormouseNest: dormouse tidur dalam bebola daun | nafas, akar dan salji di atas | bawah tanah | keratan | keratan rentas | coklat hangat, biru | atas kanan
 - X0138-IceSkates: sepasang kasut luncur | melukis angka lapan di ais | gelanggang tasik | 3/4 | line art | biru pucat, merah | tepi
 - X0139-MuskOxRing: lembu musk dalam ribut | bulu beralun, salji melintang | tundra | sisi | scratchboard | hitam, putih | atas
 - X0140-LynxWalk: lynx berjalan | kitaran jalan dalam hutan | hutan | sisi | low-poly | oren pudar, biru | atas

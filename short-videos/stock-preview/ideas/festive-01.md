@@ -8,7 +8,7 @@
 - X0006-SpiralLightTree: pokok lingkaran cahaya 3D | zarah mendaki pilin berputar | ruang gelap | sederhana | canvas zarah 3D | emas, biru malam | tepi
 - X0007-BottleTree: pokok botol kaca hijau | cahaya bergerak dalam botol | dinding batu | hadapan | kaca lut sinar | hijau botol, kuning | kiri
 - X0008-SkylineTree: pokok daripada tingkap menara | tingkap menyala bergelombang | bandar malam | jauh | grafik geometri | indigo, kuning | langit
-- X0009-BlueprintTree: pokok lukisan teknikal | garis ukuran melukis, bahagian berpusing | kertas pelan | hadapan | blueprint | biru, putih | kanan
+- X0009-PixelTree: cemara piksel bermusim | siang malam bertukar, lampu piksel mengejar | bukit piksel | hadapan | pixel art | hijau, biru, kuning | kanan
 - X0010-FacetTree: pokok poligon berputar | faset berubah cahaya | pentas kosong | 3/4 | low-poly | teal, merah jambu | kiri
 - X0011-StringArtTree: pokok benang dan paku | benang menganyam antara paku | papan kayu | hadapan | string art | kayu, putih, merah | kiri
 - X0012-NeonTree: pokok tiub neon | segmen menyala berturut | dinding bata basah | hadapan | neon | magenta, hijau | kanan

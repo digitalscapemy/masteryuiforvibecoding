@@ -6,7 +6,7 @@
 - X0154-RedPhoneBox: pondok telefon merah | salji jatuh, lampu berkelip | jalan British | hadapan | gouache | merah, biru malam | kiri
 - X0155-ParisRooftops: bumbung mansard bersalji | asap cerobong, kucing berjalan | Perancis | paras mata | mid-century | kelabu biru, merah jambu | atas
 - X0156-BrownstoneSteps: rumah brownstone | tingkap bertukar, salji | bandar Amerika | hadapan | flat | bata, hijau | kanan
-- X0157-LampBridge: jambatan batu berlampu | lampu menyala berturut, sungai mengalir | Bohemia | sisi | siluet | ungu, kuning | atas
+- X0157-GatehouseLights: pintu gerbang Gothic berlampu | tingkap dan lampu menyala berturut, gagak terbang | Bohemia | jauh | siluet | ungu, kuning | atas
 - X0158-GreekBoats: bot berlampu Christmas Greece | teroleng, lampu mengejar | pelabuhan putih | sisi | geometri minimal | putih, kobalt | atas
 - X0159-LuminariaAdobe: farolito kertas dan rumah adobe | nyalaan berkelip berbaris | New Mexico | 3/4 | low-poly | terracotta, ungu | langit
 - X0160-CandleBalcony: malam lilin kecil Colombia | lilin merebak menyala di anjung | rumah kolonial | hadapan | ilustrasi rakyat | kuning, biru, merah | atas
@@ -32,7 +32,7 @@
 - X0180-LightTram: trem berlampu Budapest | bergerak, bandar lalu | Hungary | sisi | canvas cahaya | kuning, biru | atas
 - X0181-LighthouseWreath: rumah api berkalungan | pancaran berpusing, ombak | pantai bersalji | jauh | mid-century | merah, putih, teal | kiri
 - X0182-CoveredBridge: jambatan berbumbung merah | sungai mengalir, salji meluncur dari bumbung | New England | 3/4 | gouache naif | merah, putih | atas
-- X0183-DelftWindmill: kincir angin jubin Delft | bilah berputar, awan bergerak | Belanda | hadapan | jubin Delft | biru, putih | tepi
+- X0183-FrozenFountain: air pancut batu beku di dataran lama | air menitis di celah ais, merpati mengangguk, salji | Franconia | hadapan | lukisan porselin | biru, putih | tepi
 - X0184-LakeCabin: kabin kayu tepi tasik | asap, pantulan | Kanada | 3/4 | low-poly | biru, jingga | langit
 - X0185-MateraNight: bandar batu bertingkat | ribuan lampu menyala | Itali | luas | canvas cahaya | batu madu, biru | langit
 - X0186-TrulliVillage: rumah trulli berbumbung kon | projeksi corak cahaya berubah | Puglia | hadapan | geometri minimal | putih, ungu | atas

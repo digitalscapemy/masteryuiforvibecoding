@@ -4,7 +4,7 @@
 - X0052-RedBaubleMacro: bebola merah berkilat | pantulan bilik bergerak pada permukaan | meja | makro | makro | merah, emas | kiri
 - X0053-BaubleOrbit: bebola sebagai planet | mengorbit mengelilingi bintang | angkasa grafik | atas condong | art deco | biru tua, emas | tepi
 - X0054-RollingBaubles: bebola menuruni landasan zigzag | bergolek dan jatuh | dinding mainan | hadapan | flat geometri | pastel terang | kanan
-- X0055-SleighBellStrap: tali kulit berloceng | tali beralun, loceng bergegar | latar kayu | dekat | gouache | kulit, loyang | atas
+- X0055-GildedPinecones: kon pain disadur emas | saduran emas menjalar naik turun | meja | dekat | gouache | coklat, emas, hijau | atas
 - X0056-HandbellRow: barisan loceng tangan | berdenting bergilir, gelombang bunyi | pentas baldu | hadapan | art deco | emas, hijau tua | atas
 - X0057-JingleBellParts: bahagian loceng kecil | kulit terbuka, bebola bergetar, cantum semula | ruang kosong | 3/4 | exploded view | emas, krim | kanan
 - X0058-HearthStockings: stoking di perapian | api menari, stoking berayun | ruang tamu | hadapan | flat interior | merah, bata | atas
@@ -21,7 +21,7 @@
 - X0069-PaperSnowflake: kertas dilipat digunting | membuka jadi emping salji | latar biru | atas | papercut | putih, biru | kanan
 - X0070-HimmeliStraw: himmeli jerami | struktur geometri berputar | tingkap musim sejuk | hadapan | wireframe 3D | jerami, kelabu | tepi
 - X0071-LightStringTangle: tali lampu berbelit | warna mengejar sepanjang wayar | lantai kayu | atas tegak | top-down | kayu gelap, warna | tengah
-- X0072-FilamentBulb: mentol filamen | filamen bernafas, salji melepasi | luar | makro | makro | ambar, biru | kanan
+- X0072-BubbleLight: lampu buih vintaj | buih naik dalam tiub cecair warna | dahan cemara | makro | makro | ambar, merah, hijau | kanan
 - X0073-HollySprig: ranting holi | garis melukis, beri muncul | kertas | dekat | line art | hijau, merah, putih | kanan
 - X0074-MistletoeInk: seikat mistletoe | daun bergoyang, beri menitis embun | kertas beras | hadapan | dakwat cair | hijau kelabu, krim | kiri
 - X0075-PoinsettiaPaper: bunga poinsettia | lapisan kelopak kertas mekar | latar gelap | atas | papercut | merah, hijau | penjuru
