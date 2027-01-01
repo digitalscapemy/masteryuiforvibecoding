@@ -2,3 +2,7 @@ N0553-MirrorTileYear
 N0554-ConeHatParade
 N0555-YearSpectacles
 N0556-MuseletTwist
+N0551-PhotoBoothStrip
+N0552-WetRingMarks
+N0557-FringeBackdrop
+N0558-SupperTopdown
