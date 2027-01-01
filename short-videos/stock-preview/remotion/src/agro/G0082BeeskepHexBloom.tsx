@@ -8,7 +8,7 @@ const S = 74, CX = 1240, CY = 540;
 const CL = Array.from({length: 21}, (_, i) => Array.from({length: 21}, (_, j) => { const q = i - 10, r = j - 10, d = Math.max(Math.abs(q), Math.abs(r), Math.abs(q + r)); return {x: CX + S * 1.5 * q, y: CY + S * Math.sqrt(3) * (r + q / 2), d, z: Math.abs(Math.sin(q * 12.9 + r * 78.2) * 43758) % 1}; })).flat().filter((c) => c.d <= 7 && c.x > 560 && c.y > -90 && c.y < 1170);
 const hp = (r: number) => 'M' + [0, 1, 2, 3, 4, 5].map((i) => `${(Math.cos(i * TAU / 6) * r).toFixed(1)} ${(Math.sin(i * TAU / 6) * r).toFixed(1)}`).join('L') + 'Z';
 export const G0082BeeskepHexBloom: React.FC = () => {
-  const t = (useT() + 0.3) % 1;
+  const t = (useT() + 0.5) % 1;
   return (
     <AbsoluteFill style={{background: '#fbf6ea'}}><Svg>
       <defs>{rg('b', [[0, '#fffdf6'], [1, '#efe0bf']], 0.35, 0.45, 0.85)}{lg('h', [[0, '#ffe08a'], [0.5, '#f5ad25'], [1, '#c9780c']], 0.4, 1)}{rg('sh', [[0, '#a5752f', 0.35], [1, '#a5752f', 0]])}</defs><rect width={W} height={H} fill="url(#b)" /><circle cx={CX} cy={CY} r={640} fill="url(#sh)" />
