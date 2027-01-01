@@ -18,3 +18,13 @@ U0667-VersionBlockTower
 U0668-InfinityRibbonRun
 U0669-QualityTrommel
 U0670-CheckpointGates
+U0671-BottlingLine
+U0672-PastaRollerPages
+U0673-CncCarveWindow
+U0674-CurtainStaging
+U0675-BoosterSeparation
+U0676-ReleaseMetroMap
+U0677-PinballPipeline
+U0678-PaperBoatConvoy
+U0679-CanalLockRaise
+U0680-YardCarrierPlan
