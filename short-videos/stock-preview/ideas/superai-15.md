@@ -1,7 +1,7 @@
 # superai-15: seni dan kreativiti mesin (Z0701–Z0750)
 - Z0701-BrushArmEasel: lengan robot melukis landskap atas kanvas | berus menyapu | studio | sisi | flat vector | terakota-biru | kiri
 - Z0702-PenPlotter: plotter pen melukis roset | kepala gerak, garis tumbuh | kertas | atas serong | line art | nila atas krim | kanan
-- Z0703-PianoRoll: gulungan kertas berlubang memainkan papan kekunci | gulung, kekunci tekan | ruang muzik | depan | engraving | sepia-merah | atas
+- Z0703-SelfPlayingAccordion: akordion bermain sendiri, lipatan bernafas | kembang kuncup, butang tekan | kerusi pentas | depan | engraving | sepia-merah | atas
 - Z0704-PigmentPlanets: palet pelukis, titisan cat mengorbit seperti planet | orbit | angkasa studio | atas | claymation | pelangi-kayu | kiri
 - Z0705-SupershapeSculpt: arca permukaan super berubah bentuk tanpa henti | morf, putar | galeri | depan | canvas permukaan 3D | terakota-krim | kanan
 - Z0706-FacetTulip: faset segi tiga terbang bercantum jadi tulip | pasang, lerai | galeri | depan | low-poly | merah jambu-hijau | kiri
@@ -11,7 +11,7 @@
 - Z0710-GougeSunrise: pahat mengukir garis blok kayu jadi matahari | alur tumbuh, serpih | bengkel | atas | linocut | hitam-merah | kiri
 - Z0711-LissajousScope: osiloskop melukis lengkung Lissajous berubah | garis fosfor | skrin bulat | depan | fosfor retro | hijau-hitam | kanan
 - Z0712-GlassKaleido: kaleidoskop kepingan kaca | putar cermin | tiub | depan | kaca warna | pelbagai | tiada
-- Z0713-BobbinLace: renda gelendong terjalin sendiri | gelendong bersilang | bantal renda | atas | line art | putih-biru tua | tepi
+- Z0713-SpiralLineCat: satu garis lingkaran menebal membentuk kucing | garis berputar, ekor | kertas | depan | line art | biru tua-krim | tepi
 - Z0714-TessellatedGeese: ubin burung saling mengunci siang dan malam | burung terbang berlawanan | corak | depan | riso | merah-biru | tiada
 - Z0715-FilmStripWorlds: jalur filem, setiap petak dunia berbeza | jalur bergerak | latar gelap | sisi | papercut | pelbagai pastel | atas
 - Z0716-StyleSweep: satu gunung disapu bar menukar gaya lukisan | bar sapu | landskap | jauh | kolaj | pelbagai | langit
@@ -40,7 +40,7 @@
 - Z0739-RainbowRoller: robot penggelek mengecat pelangi pada dinding | gulung, warna tumbuh | dinding bandar | depan | flat vector | pelangi-krim | kiri
 - Z0740-ComicPanels: panel komik tanpa teks, roket merentasi panel | roket lompat panel | halaman | depan | halftone | merah-sian-kuning | satu panel kosong
 - Z0741-FlipDotMural: papan flip-dot memaparkan ombak dan burung | titik flip | dinding | depan | titik | kuning-hitam | tiada
-- Z0742-InkDropBlooms: titisan dakwat mekar jadi bunga dalam air | mekar, pudar | kertas basah | atas | cat air | ungu-merah jambu | tengah
+- Z0742-BlotWings: tompok dakwat simetri membuka seperti sayap | mekar, lipat | kertas basah | depan | cat air | ungu-merah jambu | tepi
 - Z0743-PatternStamp: cop bergilir menekan corak grid | tekan, angkat | kertas | atas serong | riso | oren-hijau | kanan
 - Z0744-DrosteEasel: kanvas di dalam kanvas tanpa henti | zum tak terhingga | studio | depan | ilusi | koral-teal | dinding
 - Z0745-GradientMixer: dua penggelek cat bercampur jadi gradien | penggelek putar | dinding | depan | claymation | merah jambu-biru | bawah
