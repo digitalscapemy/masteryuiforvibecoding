@@ -38,3 +38,13 @@ G0787-LesionScan
 G0788-PowderyMildew
 G0789-BlightZoospores
 G0790-MosaicVirusRod
+G0791-MosaicLeafTiles
+G0792-ClubrootCabbage
+G0793-OakGall
+G0794-BananaWiltRing
+G0795-CornSmut
+G0796-WitchweedRoots
+G0797-DodderCoil
+G0798-SolarizeSheet
+G0799-FlameWeeder
+G0800-LeafShield
