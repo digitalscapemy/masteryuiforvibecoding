@@ -1,0 +1,30 @@
+import React from 'react';
+import {H, useT, W, wave} from '../lib';
+
+const R = (n: number) => Array.from({length: n}, (_, i) => i);
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const Lg: React.FC<{id: string; c: (string | [string, number])[]; h?: boolean; o?: number[]}> = ({id, c, h, o}) => <linearGradient id={id} x1="0" y1="0" x2={h ? 1 : 0} y2={h ? 0 : 1}>{c.map((s, i) => <stop key={i} offset={Array.isArray(s) ? s[1] : i / (c.length - 1)} stopColor={Array.isArray(s) ? s[0] : s} stopOpacity={o ? o[i] : 1} />)}</linearGradient>;
+const Svg: React.FC<{children: React.ReactNode; bg?: string}> = ({children, bg}) => <svg width={W} height={H} viewBox="0 0 1920 1080" style={{position: 'absolute', left: 0, top: 0, background: bg}}>{children}</svg>;
+
+export const G0276CamelinaJet: React.FC = () => {
+  const t = useT();
+  const pipe = 'M360 850V930H640V700H900V930H1180V640H1420', drop = (c: string) => <path d="M0 -17C8 -5 12 1 12 8A12 12 0 0 1 -12 8C-12 1 -8 -5 0 -17Z" fill={c} />;
+  const pts: [number, number][] = [[360, 850], [360, 930], [640, 930], [640, 700], [900, 700], [900, 930], [1180, 930], [1180, 640], [1420, 640]], ln = pts.slice(1).map((p, i) => Math.abs(p[0] - pts[i][0]) + Math.abs(p[1] - pts[i][1])), tot = ln.reduce((a, b) => a + b, 0), at = (u: number) => { let d = u * tot, i = 0; while (i < ln.length - 1 && d > ln[i]) { d -= ln[i]; i++; } const f = d / ln[i]; return [lerp(pts[i][0], pts[i + 1][0], f), lerp(pts[i][1], pts[i + 1][1], f)]; };
+  const fl = wave(t, 1) * 14;
+  return (
+    <Svg>
+      <defs><Lg id="s" c={['#6fc3ec', '#c9ecf7', '#fff3df']} /></defs><rect width={W} height={H} fill="url(#s)" />
+      {R(5).map((i) => <g key={i} transform={`translate(${2200 - fr(i / 5 + t) * 2600} ${150 + (i * 97) % 360}) scale(${0.7 + (i % 3) * 0.25})`}><path d="M-120 30C-150 0 -100 -30 -70 -16C-50 -60 20 -60 40 -24C80 -46 130 -14 110 20C106 40 -100 44 -120 30Z" fill="#fff" opacity={0.85} /></g>)}
+      <path d="M0 800C300 770 900 790 1920 776V1080H0Z" fill="#8fcf7a" /><path d="M0 980H1920V1080H0Z" fill="#5da85c" />
+      {R(3).map((j) => R(8).map((i) => { const x = 70 + i * 62 + (j % 2) * 30, y = 800 + j * 40; return <g key={`${i}${j}`} transform={`translate(${x} ${y}) rotate(${wave(t, 2, i * 0.1 + j * 0.2) * 5}) scale(${0.75 + j * 0.15})`}><path d="M0 0V-130" stroke="#3f8f4a" strokeWidth={7} />{R(7).map((k) => <g key={k}><path d={`M0 ${-50 - k * 12}l${(k % 2 ? 1 : -1) * 24} -14`} stroke="#3f8f4a" strokeWidth={4} /><circle cx={(k % 2 ? 1 : -1) * 26} cy={-66 - k * 12} r={8.5} fill={k % 3 ? '#ffc531' : '#ffe07a'} /></g>)}<circle cy={-136} r={9} fill="#ffe07a" /></g>; }))}
+      <path d={pipe} stroke="#33566b" strokeWidth={54} strokeLinejoin="round" fill="none" /><path d={pipe} stroke="#e9f4f6" strokeWidth={38} strokeLinejoin="round" fill="none" /><path d={pipe} stroke="#ffb22e" strokeWidth={22} strokeLinejoin="round" fill="none" /><path d={pipe} stroke="#ffe08a" strokeWidth={10} strokeDasharray="40 50" strokeDashoffset={-t * 90 * 12} strokeLinejoin="round" strokeLinecap="round" fill="none" />
+      <g transform="translate(360 800)"><path d="M-100 -96H100L36 40H-36Z" fill="#f08a3c" stroke="#33566b" strokeWidth={9} strokeLinejoin="round" /><path d="M-110 -116H110V-92H-110Z" fill="#33566b" />{R(7).map((i) => { const q = fr(t * 4 + i / 7); return <circle key={i} cx={((i * 43) % 130) - 65} cy={-290 + q * q * 180} r={9} fill="#d98f1c" opacity={Math.min(1, q * 6)} />; })}</g>
+      <g transform="translate(770 700)"><rect x={-90} y={-150} width={180} height={250} rx={46} fill="#fff" stroke="#33566b" strokeWidth={9} /><rect x={-66} y={-20} width={132} height={96} rx={26} fill="#ffb22e" /><path d={`M-66 ${-16}q33 ${-16 + fl * 0.6} 66 0t66 0V20H-66Z`} fill="#ffb22e" />{R(5).map((i) => { const q = fr(t * 3 + i / 5); return <circle key={i} cx={-44 + i * 22} cy={66 - q * 80} r={5 + (i % 2) * 3} fill="#fff3c9" opacity={Math.sin(q * Math.PI)} />; })}<g transform={`translate(0 -84) rotate(${t * 360})`}>{R(8).map((i) => <rect key={i} x={-7} y={-40} width={14} height={18} rx={3} transform={`rotate(${i * 45})`} fill="#33566b" />)}<circle r={28} fill="#33566b" /><circle r={12} fill="#fff" /></g></g>
+      <g transform="translate(1050 850)"><path d="M-56 80V-90C-56 -116 56 -116 56 -90V80Z" fill="#e2f1f4" stroke="#33566b" strokeWidth={9} /><path d="M-56 -30H56M-56 30H56" stroke="#33566b" strokeWidth={6} />{R(3).map((i) => { const q = fr(t * 2 + i / 3); return <circle key={i} cx={Math.sin(q * 6) * 12} cy={-120 - q * 110} r={12 + q * 22} fill="#fff" opacity={0.8 * Math.sin(q * Math.PI)} />; })}</g>
+      {R(12).map((i) => { const q = fr(t * 2 + i / 12), [x, y] = at(q); return <g key={i} transform={`translate(${x} ${y}) scale(${Math.min(1, q * 20, (1 - q) * 20)})`}>{drop(q < 0.45 ? '#d9571e' : '#1f9a78')}</g>; })}
+      <g transform={`translate(1500 ${470 + fl}) rotate(${-9 + wave(t, 1, 0.25) * 2})`}><path d={`M-280 4C-460 -6 -700 -20 -980 -60`} stroke="#fff" strokeWidth={22} strokeLinecap="round" opacity={0.75} strokeDasharray="120 34" strokeDashoffset={t * 154 * 6} fill="none" /><path d="M-270 -40L-330 -150H-264L-180 -50Z" fill="#1f9a78" /><path d="M-300 -10C-290 -56 -200 -62 60 -66C190 -66 290 -34 316 6C300 44 180 58 20 58C-160 58 -280 40 -300 -10Z" fill="#fff" stroke="#33566b" strokeWidth={8} /><path d="M-296 6C-200 30 180 36 314 10C296 46 180 58 20 58C-160 58 -270 44 -296 6Z" fill="#ffb22e" /><path d="M244 -36C270 -28 290 -18 302 -4H238Z" fill="#33566b" />{R(8).map((i) => <circle key={i} cx={-170 + i * 46} cy={-20} r={11} fill="#6fc3ec" stroke="#33566b" strokeWidth={4} />)}<path d="M40 16L-110 190H-50L140 20Z" fill="#dfeaec" stroke="#33566b" strokeWidth={8} strokeLinejoin="round" /><rect x={-24} y={84} width={100} height={42} rx={20} fill="#1f9a78" stroke="#33566b" strokeWidth={7} /><path d="M-250 -14L-320 54H-280L-190 -6Z" fill="#dfeaec" stroke="#33566b" strokeWidth={7} strokeLinejoin="round" /></g>
+      <path d={`M1420 640C1470 640 1490 620 1500 ${560 + fl}`} stroke="#33566b" strokeWidth={26} strokeDasharray="26 14" fill="none" />
+    </Svg>
+  );
+};
