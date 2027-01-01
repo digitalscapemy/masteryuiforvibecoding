@@ -18,3 +18,13 @@ Z0517-SandcastleTides
 Z0518-CarrotRabbit
 Z0519-BranchingLights
 Z0520-ArrowTiles
+Z0521-SummitRopes
+Z0522-DenoiseVase
+Z0523-PotteryEpochs
+Z0524-CurveFitting
+Z0525-BatchBakery
+Z0526-CheckpointRegatta
+Z0527-BowlCascade
+Z0528-OrigamiFrogs
+Z0529-RadialPhylogeny
+Z0530-CratePusher
