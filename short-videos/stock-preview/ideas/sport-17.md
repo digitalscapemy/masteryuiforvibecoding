@@ -6,7 +6,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - P0804-SprintFinish: tiga basikal pecut melepasi garisan petak penamat | roda berputar, pagar meluncur laju | jalan penamat | sisi pan | vektor gerak laju | merah, krim, navy | atas
 - P0805-CobbleSector: roda basikal melantun atas batu bulat purba | batu bergerak, debu memercik | ladang mendung | makro rendah | tekstur lukisan gouache | kelabu, zaitun | kiri atas
 - P0806-PelotonBird: peloton basikal membentuk anak panah di jalan | formasi berubah berlian ke baji | jalan ladang kuning | tegak dari atas | top-down rata | kuning kanola, asfalt | tepi
-- P0807-InflatableArch: gerbang penamat kembung kosong | gerbang mengembang bernafas, panji berkibar | padang alpine | depan | claymation look | jingga, hijau, biru | bawah gerbang
+- P0807-TeamPaddock: kampung khemah pasukan dengan basikal tergantung di rak | khemah bernafas, kipas dan panji kosong bergerak | paddock padang rumput | tinggi serong | claymation look | jingga, hijau, biru | atas
 - P0808-TrialRamp: rumah pelancar ujian masa dengan basikal aero meluncur turun tanjakan | basikal keluar satu demi satu | dataran kota | sisi | art deco geometri | hitam, emas, teal | kanan
 - P0809-CriteriumNight: litar kriterium empat segi di blok bandar | jejak cahaya mengelilingi blok | bandar malam | isometrik | isometrik malam | ungu, amber | sudut atas
 - P0810-TunnelPass: lampu belakang basikal menembusi terowong gunung | gelang lampu siling meluncur ke kamera | terowong | satu titik lenyap | canvas perspektif | natrium jingga, hitam | tengah
@@ -14,7 +14,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - P0812-EchelonWind: barisan serong basikal melawan angin padang pasir | pasir bertiup, panji melentur | gurun | serong tinggi | risograf dua warna | terakota, biru | langit
 - P0813-BridgeStream: jambatan gantung dipenuhi aliran basikal | basikal menyeberang, kabel bergetar | teluk berkabus | sisi jauh | line art halus | putih, merah bata | langit
 - P0814-SnowWallPass: jalan pas antara dinding salji tinggi | basikal mendaki ke arah kamera, salji jatuh | pas alpine | depan rendah | papercut lapis | biru ais, putih, merah | atas
-- P0815-VineyardStage: ladang anggur beralun dengan jalan putih | basikal merentas bukit, awan bergerak | lembah anggur | naif tinggi | seni rakyat naif | burgundy, zaitun, krim | langit
+- P0815-HeatherMoor: padang heather ungu bertembok batu dengan jalan halus | bayang awan menyapu, basikal merayap | tanah tinggi | rendah jauh | jalur tekstur rata | ungu, lumut, kelabu | langit
 - P0816-DelftDike: benteng dengan kincir angin dan basikal | bilah kincir berpusing, air beriak | dataran rendah | depan jubin | jubin seramik biru putih | kobalt, putih | langit jubin
 - P0817-PhotoFinishStrip: gambar penamat imbas celah roda depan | garis masa menyapu, roda meregang | makmal penamat | sisi | slit-scan data | kelabu, sian, merah | jalur bawah
 - P0818-TeamPursuit: empat basikal trek bergilir mengetuai barisan | pendahulu naik ke selekoh dan turun ke belakang | trek dalam | sisi tinggi | geometri retro futurist | krim, merah, hitam | atas
@@ -23,11 +23,11 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - P0821-CrestBanner: basikal muncul di puncak bukit bawah kain rentang kosong | silhouette melintasi puncak, matahari berdenyut | bukit senja | rendah | siluet gradient | jingga, ungu | langit
 - P0822-RainReflection: roda basikal di jalan basah memercik air | pantulan neon bergetar, hujan jatuh | bandar hujan | rendah sisi | canvas pantulan | biru petrol, kuning | atas
 - P0823-ForestShafts: basikal melalui koridor pokok tinggi dengan jalur cahaya | pokok parallax tiga lapis | hutan pain | sisi | papercut kedalaman | hijau tua, emas | tengah
-- P0824-LevelCrossing: peloton basikal menunggu di palang kereta api | kereta lalu, lampu berkelip, palang naik turun | desa | sisi | buku cerita vektor | bata, sawah, biru | langit
+- P0824-SteamTrainDuel: basikal berlumba selari dengan kereta api wap | roda lokomotif dan basikal berputar, asap bergulung | desa | sisi | buku cerita vektor | bata, sawah, biru | langit
 - P0825-RoundaboutSplit: aliran basikal berpecah mengelilingi bulatan dan bergabung semula | dua arus mengalir | bulatan bertaman | tegak dari atas | diorama kertas | hijau, asfalt, merah jambu | sudut
 - P0826-BroadcastDrone: dron siaran mengekori basikal tunggal | rotor berputar, bingkai kamera menjejak | lebuh raya tasik | dron sisi | HUD siaran | teal, putih | kanan
 - P0827-BarrierStraight: lorong penghadang kosong ke garisan penamat | panel bendera berombak, kamera maju | jalan penamat pagi | satu titik lenyap | perspektif vektor pastel | pastel pic, pudina | langit
-- P0828-TimingMat: tikar pengesan masa dilintasi roda | gelombang isyarat merebak setiap lintasan | garis masa | makro rendah | isometrik teknikal | grafit, hijau limau | atas
+- P0828-SpeedTrapBoard: papan LED titik mengukur laju roda yang melintas | bar cahaya melonjak setiap basikal lalu | tepi jalan pekan | serong | isometrik teknikal | grafit, hijau limau | atas
 - P0829-PelotonRibbon: peloton jadi reben warna mengalir melalui lembah | reben berombak tanpa putus | lembah poligon | udara | reben 3D abstrak | pelangi lembut, slate | atas
 - P0830-DescentLean: basikal condong tajam di selekoh turun | condong kiri kanan, tebing meluncur | jalan gunung | depan | komik dinamik | kuning, hitam, biru | atas
 - P0831-MedievalAlley: lorong kota batu dengan basikal melintas | basikal lalu bawah gerbang, panji berayun | kota lama | depan dalam | pop-up kertas berlipat | pasir, terakota, hijau | pintu gerbang
@@ -46,7 +46,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - P0844-ChapelWall: dinding cerun batu bulat ke kapel di puncak | basikal mendaki, loceng berayun | bukit berumput | rendah | ukiran kayu | hitam, krim, hijau lumut | langit
 - P0845-BoardTrackShadow: bayang roda jejari meluncur atas papan trek bergaris | bayang dua roda melintas | lantai kayu | tegak atas | kajian bayang minimal | kayu, biru, merah | atas
 - P0846-LoneBreakaway: basikal tunggal jauh di depan kumpulan pada jalan panjang | jarak meregang, jalan beralun | padang rumput | sisi sangat jauh | minimal negatif space | krim, merah bata | luas
-- P0847-FinishConfetti: garisan penamat kosong dengan letupan confetti dari dua meriam | confetti jatuh berpusing | jalan penamat malam | depan rendah | canvas confetti | navy, emas, koral | tengah
+- P0847-StreamerSprint: basikal menerobos ratusan pita kertas panjang | pita melengkung dan terurai mengikut angin | jalan malam | tiga suku depan | canvas pita | navy, emas, koral | tengah
 - P0848-CastleProlog: basikal masuk jambatan angkat istana | jambatan turun naik, panji kosong berkibar | istana parit | sisi | diorama papan kayu mainan | merah, biru, kayu | langit
 - P0849-TyphoonFlags: panji tepi laluan berkibar saat peloton melintas | kain berombak berturutan | jalan raya laut | rendah | kain 3D gelombang | putih, biru, koral | atas
 - P0850-GrandDepartBalloons: belon udara panas naik di atas barisan mula basikal | belon terapung, basikal beredar | padang pagi | jauh | kertas pastel vintaj | pastel, emas | langit

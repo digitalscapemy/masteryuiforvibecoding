@@ -16,7 +16,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - P0914-BearCruiser: beruang menunggang basikal pantai | mengayuh, bakul madu bergoyang | laluan pantai | sisi | tekstur crayon | biru, madu, pic | langit
 - P0915-PenguinIceBike: penguin menunggang basikal atas ais | penguin berkayuh, pantulan ais, aurora | kutub | sisi | vektor malam sejuk | biru gelap, hijau | langit
 - P0916-CatBasket: kucing duduk dalam bakul basikal | kucing menoleh, telinga bergerak, lorong berlalu | lorong bunga | depan | lukisan lembut anime | pic, hijau | sisi
-- P0917-HamsterPower: hamster berlari dalam roda yang memacu basikal | hamster lari, tali sawat memutar roda | meja mainan | sisi | mesin Rube vektor | kuning, biru | atas
+- P0917-SquirrelSprint: tupai mengayuh basikal kecil membawa buah ek dalam bakul | ekor beralun, buah ek melantun | dahan pokok gergasi | sisi | vektor mikro dunia | kuning, biru | atas
 - P0918-OwlNightRide: burung hantu mengayuh dengan lampu bulan | sayap mengibas, lampu menerangi jalan | hutan malam | sisi | papercut malam | nila, kuning | langit
 - P0919-FlamingoPeloton: flamingo berbaris mengayuh basikal | leher beralun serentak | lagun merah jambu | sisi | grafik tropika | merah jambu, teal | atas
 - P0920-TurtleCargo: kura-kura mengayuh basikal kargo membawa taman | tumbuhan bergoyang, kayuh perlahan | laluan pantai | sisi | watak felt | hijau, pasir | langit
@@ -49,4 +49,4 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - P0947-CowbellCheer: lembu loceng bersorak di tepi jalan pendakian | loceng berayun, lembu mengangguk saat basikal lalu | padang rumput | sisi | potongan kertas Scherenschnitt | hitam, merah, krim | atas
 - P0948-SheepBlock: kawanan biri-biri memenuhi jalan di hadapan basikal | biri-biri mengalir mengelilingi basikal | bukit hijau | tegak atas | tekstur bebola kapas | hijau, putih | sudut
 - P0949-BalanceBikeCup: basikal imbang kanak-kanak tanpa penunggang berlumba di trek mainan | berkejaran pada trek kayu lengkung | bilik permainan | isometrik | mainan kayu | warna primer, kayu | tengah
-- P0950-FinisherWall: dinding pingat penamat polos bergoyang di cangkuk | gelombang cahaya menyapu pingat | dewan kelab | depan | corak metalik | navy, tiga logam | tengah
+- P0950-CapParade: barisan topi kasket basikal polos dengan jalur warna | muncung topi terangkat berombak | dinding kelab | depan | corak berulang rata | navy, krim, merah | tepi
