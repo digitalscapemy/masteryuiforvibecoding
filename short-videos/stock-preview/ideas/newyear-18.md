@@ -24,7 +24,7 @@
 - N0873-BucketToss: air dibuang dari tingkap Puerto Rico | baldi jongket, air melengkung | fasad kolonial malam | bawah | vektor tropika | koral, biru | kanan
 - N0874-IceLakePine: pokok berhias di bawah ais tasik Baikal | gelembung naik, cahaya ais | bawah ais | dalam air | cahaya bawah air | pirus, hijau | kiri
 - N0875-CoinSoupBowl: sup kuih beras Korea | hirisan berputar, wap naik | meja gelap tembaga | atas | seramik celadon | celadon, putih | tepi
-- N0876-CrystalBallDrop: bola kristal turun pada tiang dengan 2028 di bawah | bola turun, faset berkilau | bumbung bandar | bawah | geodesik 3D | biru neon lembut, emas | kiri
+- N0876-EmaPlaqueYear: plak kayu harapan kuil dengan 2028 | plak berayun pada tali merah | rak kuil Jepun | depan dekat | kayu realistik | kayu cerah, merah | atas
 - N0877-SkilletCornbread: kuali besi roti jagung dan kacang mata hitam | wap, mentega mencair | meja kayu selatan Amerika | atas | kartun rustik | kuning jagung, hitam | kanan
 - N0878-ThreePotatoes: tiga kentang Peru di bawah kerusi | kentang bergolek keluar bergilir | lantai berjubin | rendah | andes tekstil | magenta, oker | atas
 - N0879-SweepingBroom: penyapu menyapu debu keluar pintu | penyapu mengayun, debu emas keluar | rumah Mexico | sisi | mural | biru kobalt, jingga | atas

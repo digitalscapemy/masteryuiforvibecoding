@@ -5,7 +5,7 @@
 - N0954-MoonZeroYear: 2028 minimal dengan sifar sebagai bulan | fasa sifar berubah | langit kosong | depan | minimal dua ton | arang, gading | keliling
 - N0955-FrostPaneYear: 2028 kaca buram atas gumpalan warna | gumpalan gradien hanyut | abstrak | depan | glassmorphism | pink, oren, ungu | tepi
 - N0956-LongShadowYear: bayang panjang 2028 berputar | bayang menyapu seperti matahari | lantai polos | atas | bayang panjang | kuning, mustard gelap | keliling
-- N0957-BeadTrackYear: manik bergolek dalam alur 2028 | manik berjalan sepanjang alur | papan kayu | atas | alur 3D | maple, warna manik | bawah
+- N0957-PinScreenYear: mainan skrin paku menimbulkan 2028 | paku naik turun beralun | latar gelap | depan | skrin paku | perak, biru | tepi
 - N0958-ContourYear: garis kontur merambat dari 2028 | kontur mengembang keluar | penuh | atas | peta kontur | hijau tua, pudina | tepi
 - N0959-FlowFieldYear: zarah mengalir mengelilingi 2028 | aliran zarah bersinar | gelap | depan | medan aliran | hitam, turquoise | tepi
 - N0960-MetalRibbonYear: pita logam terlipat jadi 2028 | kilau merambat pada pita | studio gelap | depan | pita logam | tembaga, arang | atas
@@ -14,17 +14,17 @@
 - N0963-TinyYearOrbit: 2028 kecil dengan titik mengorbit | titik mengorbit, ekor halus | ruang kosong | depan | negative space | pic, arang | keliling
 - N0964-ConfettiVoidYear: confetti memenuhi latar kecuali ruang 2028 | confetti berkeliling | penuh | atas | ruang negatif | pelbagai, putih | dalam digit
 - N0965-SoundBarYear: bar bunyi tinggi rendah membentuk 2028 | bar berdenyut | gelap | depan | visual audio | limau, hitam | atas bawah
-- N0966-MetaballYear: titisan bergabung jadi 2028 | titisan bercantum dan berpisah | latar polos | depan | metaball | biru elektrik, putih | bawah
+- N0966-OverlapDiscYear: cakera lutsinar bertindih membentuk 2028 | cakera membesar mengecil | latar putih | depan | tindih lutsinar | biru, merah, kuning | bawah
 - N0967-HexFlipYear: sel heksagon terbalik menampakkan 2028 | gelombang terbalik | penuh | depan | heksagon | teal, emas | tepi
-- N0968-LoopTrailYear: jejak cahaya dedahan panjang 2028 | cahaya berlari atas digit | gelap | depan | lukisan cahaya | biru, magenta | bawah
+- N0968-WashiTapeYear: pita washi ditampal membentuk 2028 | pita meluncur masuk sekeping demi sekeping | kertas putih | atas | pita washi | pastel bercorak | bawah
 - N0969-WireframeYear: 2028 rangka dawai 3D berayun | model berputar perlahan | grid | depan | wireframe | hitam, hijau | tepi
 - N0970-PaperDepthYear: lubang berlapis kertas berbentuk 2028 | lapisan bernafas paralaks | dalam kertas | depan | kertas berlapis dalam | gradien biru ke pic | tepi
-- N0971-CubeFieldYear: medan kubus naik membentuk 2028 | kubus naik turun | penuh | isometrik | medan isometrik | lavender, putih | tepi
+- N0971-PyramidStudYear: grid kancing piramid berubah cahaya menampakkan 2028 | arah cahaya berpusing | penuh | depan | relief piramid | lavender, putih | tepi
 - N0972-BraidRopeYear: tali tebal dijalin jadi 2028 | jalinan bergerak sepanjang tali | latar polos | depan | tali | biru laut, putih | bawah
-- N0973-FilingsYear: serbuk besi berdiri ikut magnet 2028 | serbuk berputar arah | kertas putih | atas | medan magnet | kelabu, merah | tepi
+- N0973-PaperStrawYear: penyedut kertas berjalur membentuk 2028 | jalur berputar sepanjang penyedut | latar pastel | atas | penyedut kertas | merah, pudina, putih | bawah
 - N0974-InkBrushYear: 2028 sapuan berus dakwat | dakwat mengering dan percik | kertas beras | depan | dakwat sumi | hitam, merah cap | bawah
 - N0975-FoilSheenYear: 2028 kerajang hologram | warna pelangi beralih | latar putih | depan | kerajang holografik | pelangi pastel | atas bawah
-- N0976-AuroraThinYear: 2028 garis nipis di depan tirai cahaya | tirai cahaya beralun | langit | depan | gradien tirai | hijau, ungu | bawah
+- N0976-HorizonBandsYear: jalur ufuk warna beralih dalam 2028 | jalur naik perlahan dalam digit | latar polos | depan | gradien berjalur | senja, krim | bawah
 - N0977-SpiralLineYear: satu lingkaran berubah tebal menampakkan 2028 | lingkaran berputar halus | penuh | depan | garis pilin | merah bata, krim | penuh
 - N0978-TriFoldYear: jaring segi tiga berlipat menampakkan 2028 | segi tiga berubah ton | penuh | depan | jaring poligon | biru, perak | tepi
 - N0979-PillTileYear: jubin lengkung modular membentuk 2028 | jubin berputar ke tempat | grid | depan | jubin modular | tangerin, merah jambu | tepi
@@ -33,19 +33,19 @@
 - N0982-ScanRevealYear: garis imbasan menukar latar dan 2028 songsang | garis melintas menyongsangkan warna | penuh | depan | inversi warna | hitam, kuning | bawah
 - N0983-WeaveYear: jalur anyaman menampakkan 2028 | jalur menyorong | penuh | atas | anyaman | nila, pasir | tepi
 - N0984-RibbonBorderFrame: bingkai reben melingkar | reben mengalir keliling | kosong | depan | bingkai reben | maroon, emas | tengah
-- N0985-ScallopGold: corak sisik emas berkilau | kilau menyapu sisik | penuh | depan | corak art deco | hijau laut, emas | penuh
-- N0986-BokehDrift: cahaya bulat kabur hanyut | bulatan hanyut dan berkelip | malam | depan | bokeh | ambar, biru | tengah
-- N0987-StarTunnel: terowong bintang geometri | bintang mendekat | gelap | tengah | terowong geometri | ungu, emas | tengah
+- N0985-HerringboneGold: corak tulang ikan emas berkilau | kilau menyapu pepenjuru | penuh | depan | corak logam | hijau laut, emas | penuh
+- N0986-SoftGridGlow: grid petak cahaya lembut bernafas | cahaya merambat petak ke petak | malam | depan | grid gradien | ambar, biru | tengah
+- N0987-CapsuleRain: kapsul gradien meluncur pepenjuru | kapsul panjang meluncur | penuh | depan | geometri gradien | ungu, koral | kanan
 - N0988-FizzPattern: corak gelembung minuman naik | gelembung naik berbaris | penuh | depan | corak minimal | champagne, putih | penuh
 - N0989-MidnightRings: cincin riak tengah malam | cincin merebak dari tengah | gelap | depan | riak sepusat | biru malam, perak | tengah
-- N0990-GlitterDune: gelombang debu berkilau | zarah beralun | gelap | sisi | gelombang zarah | emas mawar | atas
+- N0990-PaperPlumeArcs: lengkung jalur kertas bertingkat | lengkung buka tutup berselang | penuh | sisi | kertas timbul | emas mawar, marun | atas
 - N0991-LineFireworkTiles: jubin letupan garis berselang | letupan buka bergilir | penuh | depan | corak garis | merah karang, krim | penuh
-- N0992-RadialMoire: dua jejari bertindih moire | satu lapisan berputar | penuh | depan | moire | hitam, putih, biru | tengah
-- N0993-SilkWave: kain sutera beralun | lipatan mengalir | penuh | depan | kain gradien | champagne, ros | penuh
+- N0992-TwistColumn: tiang pita berpilin | pilinan berputar menegak | latar polos | depan | pita berpilin | biru, putih | kiri kanan
+- N0993-GlassRodRow: batang kaca menegak membias warna | warna bergerak di belakang kaca | penuh | depan | biasan kaca | champagne, ros, biru | penuh
 - N0994-ArcSweepDial: lengkung jam abstrak menyapu | lengkung berputar laju berbeza | latar polos | depan | geometri dail | teal, koral | kanan
 - N0995-SnowCrystalGrid: hablur salji bertukar bentuk dalam grid | hablur kembang dan berputar | penuh | depan | corak hablur | biru ais | penuh
 - N0996-SunburstFold: sinar matahari kertas berlipat | sinar berputar perlahan | penuh | tengah | kertas lipat kipas | kuning, putih | tengah bawah
-- N0997-TerrazzoDrift: serpih terrazzo hanyut | serpih berputar perlahan | penuh | atas | terrazzo | krim, pudina, pic | penuh
-- N0998-QuarterTiles: jubin suku bulatan berputar | jubin berputar bergelombang | penuh | depan | corak geometri retro | zaitun, pink, krim | penuh
+- N0997-SwatchFan: kipas kad sampel warna tanpa tulisan | kad terbuka dan menutup | latar krim | atas | kad warna | spektrum pastel | kanan
+- N0998-BlobStripes: jalur organik lembut beralun | jalur mengalir seperti zebra cair | penuh | depan | jalur organik | zaitun, pink, krim | penuh
 - N0999-StreamerCurtain: tirai jalur metalik berkilau | jalur bergoyang, kilau | pentas | depan | tirai kerajang | perak, biru | tengah
 - N1000-ConfettiCorners: confetti tersembur dari dua sudut | confetti naik dan jatuh | latar lembut | depan | confetti kanvas | krim, emas, hijau | tengah
