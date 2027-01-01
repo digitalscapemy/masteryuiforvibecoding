@@ -28,3 +28,16 @@ G0277-PerillaLeafSeed
 G0278-JojobaDesert
 G0279-SunflowerShelling
 G0280-OliveMillstone
+G0281-FavaPod
+G0282-AdzukiFold
+G0283-BlackEyedPea
+G0284-PigeonPeaHedge
+G0285-BambaraPods
+G0286-TeparyMonsoon
+G0287-ScarletRunner
+G0288-HyacinthBean
+G0289-JackBeanGiant
+G0290-BorlottiSpeckle
+G0291-LimaCrescent
+G0292-BlackTurtleBean
+G0293-HorseGramSieve
