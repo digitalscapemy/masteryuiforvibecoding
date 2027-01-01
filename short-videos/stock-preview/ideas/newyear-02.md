@@ -30,8 +30,8 @@
 - N0078-CloudDigits: awan gebu membentuk 2028 | awan bergerak, burung | langit biru | depan | shader awan | biru, putih | bawah
 - N0079-StarAnimals: buruj bintang membentuk 2028 atas pokok pain | bintang berkelip, garis disambung | malam hutan | bawah ke atas | carta bintang | nila, perak | bawah
 - N0080-JungleHibiscus: daun tropika dan bunga raya membingkai 2028 | daun melambai, bunga buka | rimba | depan | gouache tropika | merah, zamrud | tepi
-- N0081-AcornOak: buah oak berakar jadi pokok | akar turun, pokok naik, musim | bawah dan atas tanah | keratan | keratan rentas | tanah, hijau | langit
-- N0082-AlliumBurst: bunga allium bulat mekar seperti percikan | kuntum kecil mengembang | taman malam | rendah | titik radial | ungu, nila | atas
+- N0081-RootYear: akar pokok bawah tanah membentuk 2028 | akar memanjang, daun bergoyang | keratan tanah | sisi | keratan rentas | tanah, hijau | langit
+- N0082-BaobabTrails: siluet baobab dengan jejak bintang berputar | langit berputar | savana malam | rendah | fotografi dedahan panjang | nila, jingga | atas
 - N0083-SnowdropRise: bunga snowdrop menolak salji | muncul, angguk | hutan Januari | rendah | cat air | putih, hijau lembut | atas
 - N0084-AmaryllisBulb: ubi amaryllis mekar di ambang tingkap | batang naik, kelopak buka | tingkap bersalji | sisi | poster pertengahan abad | merah, teal | kiri
 - N0085-NightCereus: bunga kaktus malam mekar bawah bulan | kelopak buka tutup | gurun malam | sisi | art nouveau | perak, biru gelap | kanan
@@ -46,7 +46,7 @@
 - N0094-SeasonWheel: satu pokok dalam roda empat musim | roda berputar | lingkaran | depan | infografik bulat | empat warna musim | tepi
 - N0095-GlowShore: ombak biolum tengah malam | ombak pecah biru | pantai | tinggi serong | shader ombak | biru elektrik, hitam | langit
 - N0096-FloralClock: jam taman daripada bunga tanpa angka | jarum bergerak, bunga beralun | taman awam | atas | mozek bunga | merah, kuning, hijau | sudut
-- N0097-MarigoldStrings: rentangan bunga tahi ayam berbaris | hayun gelombang | dinding biru | depan | corak tekstil | oren, biru | tiada, bingkai penuh
+- N0097-TidepoolStars: kolam pasang surut dengan tapak sulaiman | air masuk keluar, anemon | batu pantai | atas | cat air basah | teal, oren | tepi
 - N0098-JacarandaAvenue: deretan jakaranda ungu musim panas | kelopak gugur | jalan hemisfera selatan | perspektif satu titik | impresionis titik | ungu, krim | tengah
 - N0099-PohutukawaCoast: pokok berbunga merah tepi laut musim panas | ombak, dahan goyang | pantai New Zealand | lebar | poster perjalanan | merah, aqua | langit
 - N0100-OrchidMoon: orkid dengan bulan besar | angguk, rama cahaya | teres malam | sisi | siluet berlapis | magenta, perak | kiri

@@ -30,12 +30,12 @@
 - N0178-ZipperReveal: zip terbuka mendedah 2028 | zip turun naik | jaket | depan | ilustrasi fesyen | kuning, hitam | tepi
 - N0179-ButtonSort: butang jahit disusun 2028 | butang berputar | kain kotak | atas | memphis | warna campur, krim | tepi
 - N0180-StickyNotes: nota lekat di dinding membentuk 2028 | nota berkibar gelombang | pejabat | depan | piksel kertas | kuning, merah jambu | tepi
-- N0181-PaperFireworks: percikan kertas dalam diorama kota | cakera kertas mengembang | kotak bayang | depan | diorama papercut | biru tua, emas | atas
-- N0182-ThreadSpools: gelendong benang berputar dari atas | benang memancar ke tengah | meja tukang jahit | atas | radial garis | pelangi, putih | tengah
+- N0181-ShadowScreen: teater bayang kain dengan 2028 dan bintang | pelita bergoyang, bayang membesar | skrin kain | depan | bayang wayang | jingga, hitam | tepi
+- N0182-BeadCurtain: tirai manik kaca memaparkan 2028 | untaian berayun gelombang | pintu bohemian | depan | manik canvas | teal, oren | tiada, bingkai penuh
 - N0183-LetterFuture: sampul surat terbuka melepaskan bintang | penutup buka, bintang naik | meja malam | depan | vektor malam | nila, kuning | atas
-- N0184-TuxedoBow: tali leher kupu-kupu dan kemeja formal | simpulan mengemas, kilau | dekat dada baju kosong | depan | minimal hitam putih | hitam, putih | kiri
+- N0184-UmbrellaRow: empat payung kain berangka 2028 dari atas | payung berayun, hujan jatuh | jalan basah | atas | ilustrasi bandar hujan | kuning, kelabu | bawah
 - N0185-TulleSwirl: lapisan kain tule berpusar | putaran lembut | pentas | atas | lut sinar berlapis | lilac, perak | tengah
-- N0186-OrigamiCranes: burung bangau origami terbang berkumpulan | kepak sayap | awan kertas | sisi | low-poly kertas | merah, putih | kiri
+- N0186-LaundryLine: empat baju-T berangka 2028 di ampaian | berkibar ditiup angin | halaman | depan | buku bergambar | biru, putih | bawah
 - N0187-PinwheelField: kincir kertas di padang berputar | putaran ikut angin | bukit | depan | poster Skandinavia | primer lembut | langit
 - N0188-PaperBoats: bot kertas dengan lilin di sungai | hanyut, pantulan | sungai bandar lama | tinggi | cat air malam | nila, jingga | atas
 - N0189-WishingTree: pokok dengan reben hajat | reben berkibar | bukit angin | sisi | naif folk | merah, hijau | kanan
@@ -44,9 +44,9 @@
 - N0192-JacquardStars: fabrik jacquard bintang berputar arah | corak bintang beralih | kain | depan | corak ulang | hijau, emas | tiada, bingkai penuh
 - N0193-BatikBurst: motif batik memancar seperti percikan | lilin mengembang | kain | depan | batik | soga, nila | tiada, bingkai penuh
 - N0194-ShiboriIndigo: pewarna indigo merebak pada kain | kembang dan kuncup | air | atas | shader celup ikat | indigo, putih | tiada, bingkai penuh
-- N0195-PaperMoonStage: pentas teater kertas dengan bulan sabit | awan bergerak tali, bulan ayun | teater mainan | depan | teater vintaj | merah baldu, biru | tengah
-- N0196-PaperKites: layang-layang kertas menari | ekor beralun | langit pagi | bawah | ukiran warna rata | oren, biru | bawah
+- N0195-TuftedRug: permaidani gebu 2028 | gelombang bulu disapu | lantai | atas | shader bulu | krim, zamrud | tepi
+- N0196-FabricBlinds: bidai kain menegak berpusing mendedah 2028 | jalur berpusing gelombang | tingkap studio | depan | jalur kinetik | teal, oren | tiada, bingkai penuh
 - N0197-MarbledPaper: kertas marmar suminagashi | dakwat berpusar | takung air | atas | shader marbling | teal, emas, krim | tiada, bingkai penuh
 - N0198-FeltMountains: landskap gunung felt dengan matahari butang | matahari naik turun, awan kapas | dunia felt | lebar | felt lapis | ungu, oren | langit
 - N0199-ScarfRoad: selendang rajut jadi jalan merentas bukit salji | jalan mengalir, kereta kayu | bukit | lebar | isometrik lembut | merah, putih | atas
-- N0200-EventTickets: tiket masuk kosong berterbangan | berpusing melayang | lampu pentas | depan | kitsch retro | kuning, merah, teal | tengah
+- N0200-PaperBagLights: beg kertas berlubang 2028 bercahaya lilin | cahaya berkelip | anak tangga salji | depan | malam hangat | kuning, nila | atas

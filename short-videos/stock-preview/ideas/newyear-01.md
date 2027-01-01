@@ -33,15 +33,15 @@
 - N0031-TwelveGrapes: dua belas biji anggur keliling muka jam tanpa angka | jarum ke tengah malam, anggur melantun | pinggan Sepanyol | atas | seramik lukis | hijau, biru kobalt | tengah
 - N0032-LentilPot: periuk sup kacang dal dengan keping emas | menggelegak, wap berpusar | dapur batu Itali | depan | cat minyak impasto | perang, tembaga | atas
 - N0033-SobaBowl: mi soba malam tahun baru dengan daun bawang | wap dan mi ditarik penyepit sendiri | kedai kayu bersalji | sisi | ukiyo-e | nila, krim | kanan
-- N0034-CorkStrobe: gabus botol meletup dalam siri strobo | lintasan berulang, semburan | gelap studio | sisi | strobo foto | hitam, emas | kanan
+- N0034-ToastPopper: empat keping roti bakar berangka 2028 | melompat dari pembakar roti, wap | kaunter dapur retro | depan | retro dapur 50an | teal, perang roti | atas
 - N0035-CutleryClock: sudu garpu sebagai jarum jam atas pinggan | berdetik ke tengah malam | meja marmar hijau | atas | minimal editorial | hijau tua, emas | kiri
-- N0036-PomegranateBurst: delima pecah menabur biji permata | biji terbang radial dan kembali | lantai rumah Greek | atas | low-poly | delima, putih | sudut
+- N0036-PastaSoup: pasta bentuk digit 2028 dalam sup tomato | terapung, riak, wap | mangkuk putih | atas | cat minyak rata | merah tomato, putih | tepi
 - N0037-CoinPie: pai tradisi dengan syiling tersembunyi | hirisan keluar mendedahkan syiling | meja biru Mediterranean | isometrik | keratan rentas | biru, kuning | atas
 - N0038-SugarDoughnutBalls: bebola doh goreng ditabur gula halus | gula jatuh, bebola bergolek | gerai malam Belanda | sisi | pensel warna | oren, biru malam | atas
-- N0039-PunchBowl: mangkuk punch kristal dengan gelang ais buah | gelang ais berputar, senduk | meja pesta retro | tiga suku | retro 70an | merah, oren, perang | atas
-- N0040-OysterPearl: tiram terbuka atas ais dengan mutiara | cangkerang buka tutup | dulang ais | atas | art nouveau | kelabu perak, teal | tepi
-- N0041-FonduePot: periuk fondue keju dengan garpu berputar | roti berpusar, keju menitis | kabin Alps | sisi | linocut | merah, krim | kiri
-- N0042-CanapeTrays: dulang kanape bergerak bersilang | tali sawat dua arah | jamuan | atas | corak Bauhaus | primer, krim | tiada, bingkai penuh
+- N0039-ChiliDigits: cili merah melengkung disusun jadi 2028 | cili bergetar, biji melompat | kain tenun | atas | cukilan warna | merah, hijau, kuning | tepi
+- N0040-EggTray: dulang telur coklat dan putih memaparkan 2028 | telur berputar bergilir gelombang | dulang kadbod | atas | grid sfera | perang, krim | tepi
+- N0041-GrillMarks: kesan panggang 2028 atas daging burger | api menyala, asap | gril arang | atas | komik dewasa | arang, oren | tepi
+- N0042-BiscuitDunk: biskut mentega bercop 2028 dicelup teh | turun naik ke cawan, riak | meja minum petang | sisi | ilustrasi pastel | biru muda, perang | atas
 - N0043-CaviarSpoon: telur ikan berkilat dalam sudu mutiara | mutiara bergolek, kilau | latar hitam | makro | 3D makro | hitam, mutiara | kanan
 - N0044-EggSunrise: telur mata naik seperti matahari atas bukit bakon | kuning telur terbit dan terbenam | landskap sarapan | depan | kolaj kertas | kuning, merah jambu | atas
 - N0045-GreenSmoothie: pengisar jus hijau berpusar | pusaran, buah jatuh | dapur pagi | keratan sisi | infografik rata | hijau, kuning | kanan
@@ -49,4 +49,4 @@
 - N0047-FruitFireworks: buah-buahan meletup radial seperti bunga api | hirisan keluar berputar | langit gelap | depan | maksimalis vektor | pelangi, ungu gelap | bawah
 - N0048-CocktailPlan: pelan teknikal gelas koktel berlapis | garis dilukis, lapisan terisi | kertas pelan | ortografik | blueprint | biru, putih | kanan
 - N0049-SpoonReflection: sudu perak memantulkan bunga api | pantulan mekar dalam cekung | meja linen gelap | dekat | 3D pantulan | perak, nila | kiri
-- N0050-LazySusan: meja bulat penuh hidangan berputar | meja berputar, lilin berkelip | jamuan malam | atas | flat lay kraf | merah bata, hijau | sudut
+- N0050-WatermelonCarve: tembikai dipotong terbuka berukir 2028 | ayunan, titis jus | meja pantai | depan | 3D buah | merah, hijau | atas
