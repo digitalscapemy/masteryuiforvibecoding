@@ -28,3 +28,13 @@ X0777-SteelyardScale
 X0778-EnvelopeDomino
 X0779-CircleSquare
 X0780-GoldenPeaks
+X0781-SilverSycee
+X0782-CoinKaleidoscope
+X0783-MoltenGoldRiver
+X0784-BlankScrolls
+X0785-WishTree
+X0786-DigitalRedPacket
+X0787-FortuneSticks
+X0788-JadeBiDisc
+X0789-BangleRoll
+X0790-PearlWaves
