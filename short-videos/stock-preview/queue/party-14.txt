@@ -28,3 +28,13 @@ C0677-UkiyoBoats
 C0678-ChalkBursts
 C0679-StitchedBursts
 C0680-LeadlightBurst
+C0681-NeonTubeBurst
+C0682-WatercolorBursts
+C0683-SteamTrainSparks
+C0684-BambooCannon
+C0685-FuseSpark
+C0686-FireflyBurst
+C0687-GlacierBurst
+C0688-CactusDesert
+C0689-RiverBarge
+C0690-PorcelainBurst
