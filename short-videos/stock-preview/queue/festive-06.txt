@@ -8,3 +8,13 @@ X0257-PunchedMusicDisc
 X0258-GlobeCabin
 X0259-GlobeShelfWorlds
 X0260-GlobeLighthouse
+X0261-GlobeFilling
+X0262-NutcrackerSquirrel
+X0263-ClockworkFrogs
+X0264-TeddyStitching
+X0265-JackBoxSnowman
+X0266-SpinningTops
+X0267-TinRobotMarch
+X0268-NestingPenguins
+X0269-NoahArkToy
+X0270-TumblerToys
