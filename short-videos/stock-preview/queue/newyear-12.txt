@@ -38,3 +38,5 @@ N0587-InstantPrints
 N0588-GlitterJar
 N0589-TuxedoPin
 N0590-WishStarJar
+N0591-SilkCanopy
+N0592-OrbitingTrays
