@@ -8,3 +8,13 @@ X0507-BambooRibs
 X0508-PaperPanels
 X0509-LanternAlley
 X0510-CanalTown
+X0511-OilPaperUmbrella
+X0512-BambooTubes
+X0513-PorcelainGlow
+X0514-IceLanternTower
+X0515-LiuliGlass
+X0516-LanternBarge
+X0517-BanyanLights
+X0518-FestivalArch
+X0519-GlowingPagoda
+X0520-PeacockSilk
