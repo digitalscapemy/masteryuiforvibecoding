@@ -8,3 +8,13 @@ Z0507-WindupDuck
 Z0508-BalanceStack
 Z0509-TrussTrials
 Z0510-HopperStrobe
+Z0511-BoneWalker
+Z0512-MutationGrid
+Z0513-ReplayDrum
+Z0514-CurriculumSteps
+Z0515-DuelingTops
+Z0516-KnightTour
+Z0517-SandcastleTides
+Z0518-CarrotRabbit
+Z0519-BranchingLights
+Z0520-ArrowTiles
