@@ -27,7 +27,7 @@
 - Z0175-SolarLeaf: daun dengan sel suria antara urat | cahaya menyapu, elektron turun tangkai | langit | makro | botani hibrid | hijau, biru suria | kanan
 - Z0176-AerostatTurbine: belon bercincin dengan turbin di langit | turbin berputar, awan lalu, tali tegang | awan | sisi | kolaj kertas | putih, merah, biru | kanan
 - Z0177-WaveBuoys: pelampung tenaga ombak turun naik | pelampung mengangguk ikut ombak | laut | sisi | ukiyo-e | biru prusia, krim, merah | atas
-- Z0178-MeterDisc: cakera meter elektrik berputar | cakera aluminium berputar, tanda lalu | kotak kaca | dekat | retro still life | hitam, perak, krim | kanan
+- Z0178-ChartRecorder: perekam carta bulat beban kuasa | kertas berputar, pena melukis lengkung | panel loji | depan | retro still life | krim, merah, hijau pudar | kanan
 - Z0179-TeslaArcs: gegelung tesla memancar arka | arka bercabang berubah | makmal gelap | depan | canvas kilat | ungu, putih, tembaga | tepi
 - Z0180-CableBraider: mesin menjalin kabel kuasa | gelendong menari berselang, jalinan naik | kilang | atas | flat mekanikal | merah, kuning, biru, kelabu | sudut
 - Z0181-AislePlan: pelan aliran udara panas sejuk | anak panah udara mengalir antara rak | pelan | atas | blueprint | biru, merah, putih | kanan
@@ -47,6 +47,6 @@
 - Z0195-WireBirds: burung berbaris atas talian kuasa seperti not muzik | melompat bergilir, wayar melentur | langit petang | depan | siluet | pic, hitam, merah | bawah
 - Z0196-SteamCompute: lokomotif wap menarik gerabak pelayan | roda dan rod berputar, asap | padang | sisi | poster retro | merah, hijau tua, krim | atas
 - Z0197-HeatBalloons: belon udara diisi haba dari bumbung pelayan | belon mengembang dan naik berayun | bandar | sisi | gradien pastel | pic, lilac, kuning | atas
-- Z0198-HamsterWheel: hamster berlari dalam roda menjana mentol | roda berputar, mentol menyala | meja | sisi | 3D kartun lembut | krim, biru, kuning | kanan
+- Z0198-EelTank: belut elektrik menyalakan mentol dari akuarium | belut beralun, mentol berkelip | bilik malam | depan | kartun lembut | teal, kuning, navy | kanan
 - Z0199-KelpTurbines: rumpai gergasi dengan turbin arus kecil | rumpai beralun, rotor berputar | hutan kelp | bawah air | siluet | hijau emas, teal tua | tengah
 - Z0200-SunDraper: kain suria digulung dari gelendong besar | kain panel terbuka beralun | gurun | tiga suku | simulasi kain | nila, emas, pasir | atas

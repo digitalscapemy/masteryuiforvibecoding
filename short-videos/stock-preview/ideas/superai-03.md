@@ -42,11 +42,11 @@
 - Z0140-ExplodedPackage: pakej pemproses terurai berlapis | lapisan naik dan bercantum | studio | isometrik | exploded view | perak, hijau, biru | kanan
 - Z0141-WaferMoonrise: wafer silikon terbit seperti bulan | wafer naik turun, pantulan tasik | tasik gunung | jauh | landskap surreal | ungu, pic, perak | kiri
 - Z0142-NeonProcessor: papan neon pemproses berkaki | kaki menyala berlari keliling | dinding konkrit | depan | neon | kuning, biru, konkrit | kiri
-- Z0143-AntCarrier: semut mengangkat cip kecil | kaki berjalan, daun bergoyang | ranting | makro sisi | gouache | hijau, merah bata, emas | atas
+- Z0143-HermitChip: umang-umang bercangkerang pakej cip | berjalan di pasir, sesungut goyang | pantai | sisi | gouache | pasir, merah, teal | atas
 - Z0144-LinoSilicon: cip sebagai matahari atas ladang | sinar berputar, ladang beralun | desa | depan | linocut | merah, hitam, krim | atas tepi
 - Z0145-TapeReelFeeder: gegelung komponen menyuap pita | pita bergerak, muncung mengambil | mesin SMT | sisi | flat grafik | mint, jingga, navy | atas
 - Z0146-QuartzOscillator: hablur kuarza bergetar memberi denyut | hablur melentur, gelombang keluar | ruang gelap | depan | lutsinar hablur | putih, ungu pudar | kanan
 - Z0147-WaferDicing: bilah berlian memotong wafer | bilah berputar, air menyembur | mesin potong | makro | fotografi kelajuan tinggi | pelangi filem, kelabu | atas
 - Z0148-BreadboardBlink: papan roti litar dengan LED berlari | LED menyala berturutan | meja | atas | flatlay | putih, merah, hijau | kanan
 - Z0149-CircuitCarpet: permaidani bermotif jejak litar | motif berkilau dari pusat, jumbai bergoyang | lantai | atas | tenunan tekstil | merah delima, navy, krim | tiada
-- Z0150-ChipGlassRose: tingkap mawar daripada pelan lantai cip | segmen menyala berpusing | dinding gelap | depan | kaca warna | biru, emas, merah | sudut
+- Z0150-GlassDieShot: pelan lantai cip segi empat daripada kaca warna | blok menyala bergilir | dinding gelap | depan | kaca warna | biru, emas, merah | tepi

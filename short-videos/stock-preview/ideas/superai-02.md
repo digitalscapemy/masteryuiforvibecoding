@@ -2,35 +2,35 @@
 
 - Z0051-WalnutMind: walnut terbelah dengan isi berlekuk seperti fikiran | dua belah terbuka, isi berdenyut | papan kayu | depan | still life realistik | coklat, emas | kanan
 - Z0052-CoralCortex: batu karang otak dengan ikan kecil | ikan berkeliling, cahaya air | terumbu | sisi | gouache | turquoise, koral, kuning | kanan atas
-- Z0053-RomanescoMind: kepala romanesco berpilin fraktal | pilin berputar masuk, puncak menyala | penuh bingkai | atas | fraktal generatif | hijau limau, teal | tiada
+- Z0053-DragonCurve: lengkung naga kertas melipat diri | lipatan membuka dan menutup berperingkat | penuh bingkai | atas | fraktal generatif | limau, teal, navy | tepi
 - Z0054-HarpAxon: neuron sebagai harpa bertali | tali bergetar, nada naik | pentas | depan | art deco | emas, hitam, zamrud | kanan
 - Z0055-AxonMonorail: monorel meluncur atas rel bersarung myelin | gerabak meluncur antara sarung | bandar saraf | isometrik | isometrik | ungu, kuning, putih | atas
 - Z0056-PyramidInk: sel piramid korteks gaya lukisan sains lama | denyut dakwat menuruni akson | kertas lama | depan | dakwat | sepia, hitam | kanan
 - Z0057-SynapseFountain: dua hujung saraf memancut vesikel | pancutan zarah menyeberang celah | gelap | dekat | canvas zarah | jingga, biru elektrik | atas
 - Z0058-CortexPistons: turus korteks heksagon naik turun | gelombang piston menyapu | satah | isometrik | prisma heksagon | pic, merah hati, krim | atas
 - Z0059-ContourCortex: otak sebagai peta kontur | garis kontur mengalir, puncak menyala | kertas peta | atas | garis kontur | krim, hijau hutan, jingga | kanan
-- Z0060-BrainMetro: peta laluan tren berbentuk otak | titik tren bergerak ikut laluan warna | papan peta | rata | grafik peta | putih, lima warna | kanan
+- Z0060-SpinningTops: gasing berpusing mencari imbangan | gasing berputar dan mengelilingi | papan warna | atas serong | flat grafik | merah, teal, kuning | atas
 - Z0061-BrainBalloon: belon udara panas berlekuk seperti korteks | naik turun, awan lalu | langit | sisi | kolaj kertas | merah jambu, biru langit, krim | kanan
 - Z0062-NeonNeuron: papan neon satu sel saraf | tiub dendrit ke akson menyala | dinding bata | depan | neon | ungu, sian, bata | kiri
 - Z0063-KnitCortex: otak dikait benang tebal | jarum mengait, barisan bertambah | bakul kraf | depan | kait benang | mustard, merah jambu, kelabu | kanan
-- Z0064-OctopusArms: sotong kurita dengan fikiran di setiap lengan | lengan beralun, cahaya bergerak sendiri | dasar laut | depan | bioluminesen | nila, koral, aqua | atas
+- Z0064-StarfishNerves: tapak sulaiman dengan gelang saraf | denyut berlari ke lima lengan | pasir laut | atas | bioluminesen | koral, aqua, nila | sudut
 - Z0065-CrystalCortex: otak hablur berfaset bercahaya | cahaya beralih antara faset | ruang gelap | sisi | low-poly | biru ais, ungu | kiri
 - Z0066-SpikeRaster: plot raster tembakan neuron | titik menatal, gelombang purata bergerak | panel data | rata | visualisasi data | arang, kuning, sian | atas
 - Z0067-TwinHemispheres: dua hemisfera, satu geometri satu tumbuhan | roda berputar, daun tumbuh | latar dua warna | depan | flat grafik | biru, koral, hijau | tepi
 - Z0068-AstrocyteStars: sel glia berbentuk bintang | lengan bercahaya berdenyut bergilir | tisu | mikroskop | mikroskop pendarfluor | hijau, merah, biru | sudut
 - Z0069-BrainwaveDunes: isyarat otak bertindan jadi bukit pasir | puncak garis bergerak | gurun garis | depan serong | garis generatif | pasir, terakota, ungu | atas
 - Z0070-MemoryPalace: istana kecil berbilik kenangan | bilik menyala bergilir, tangga bergerak | pulau terapung | isometrik | isometrik | biru pudar, emas, pic | kiri
-- Z0071-SlimeMoldMind: kulapuk lendir kuning mencari laluan | urat berdenyut antara makanan | agar hitam | atas | simulasi corak | kuning, hitam | kanan
+- Z0071-CuttlefishSkin: kulit sotong katak menukar corak ikut fikiran | bintik kromatofor mengembang bergelombang | laut | dekat | simulasi corak | perang, biru, gading | kanan
 - Z0072-BrainJar: otak dalam balang kaca makmal lama | buih naik, otak terapung, lampu kelip | makmal fiksyen lama | depan | poster retro | hijau, jingga, ungu | kanan
 - Z0073-DendriteSpines: tonjolan duri dendrit bermuka bulat | duri mengembang mengecil ikut isyarat | tisu | makro | makro gradien | magenta, oren, nila | atas
 - Z0074-CrumpledCortex: helaian berkerut terbuka jadi rata | lipatan mengembang dan mengecut | ruang putih | tiga suku | jaring 3D | putih, biru, merah | atas
 - Z0075-NeuronBonsai: bonsai dengan dahan seperti dendrit | cahaya memanjat, daun gugur | pasu seramik | sisi | dakwat | hitam, merah, krim | kiri
 - Z0076-ConnectomeArcs: sambungan kawasan otak sebagai lengkung bertindih | lengkung menyala bergilir | garis dasar | depan | visualisasi data | navy, pelangi pudar | atas
-- Z0077-GyriMarbleRun: trek guli kayu berliku bentuk otak | guli bergolek sepanjang alur | dinding mainan | depan | mainan kayu | kayu maple, merah, biru | kanan
-- Z0078-CordSwitchboard: papan suis telefon lama sebagai saraf | kord tersambung, lampu menyala bergilir | bilik operator | depan | retro still life | walnut, loyang, merah | atas
+- Z0077-TangramShapes: kepingan tangram menukar bentuk | tujuh keping bergerak jadi kucing, burung, kapal | meja | atas | mainan kayu | maple, merah, biru | kanan
+- Z0078-PianolaRoll: rol kertas berlubang memainkan pianola | rol bergerak, kekunci turun sendiri | bilik lama | depan | retro still life | walnut, gading, merah | atas
 - Z0079-MindPattern: corak ulang objek fikiran kecil | ikon berputar dan melompat bergilir | penuh bingkai | rata | corak geometri | pink, biru, kuning | tiada
 - Z0080-GlassCortex: tingkap kaca warna berbentuk otak | cahaya beralih antara kaca | tingkap bulat | depan | kaca warna | rubi, kobalt, amber | sudut
-- Z0081-DreamSheep: biri-biri berbulu litar melompat pagar | lompat satu demi satu | bukit malam | sisi | flat comel | biru malam, putih, kuning | atas
+- Z0081-DreamWhale: paus terbang di langit mimpi berbintang | ekor mengayun, awan lalu | langit malam | sisi | flat comel | biru malam, lilac, kuning | atas
 - Z0082-HydraNerveNet: hidra dengan jaring saraf lutsinar | tentakel beralun, kilat merambat | air | dekat | lutsinar neon lembut | hijau mint, hitam | kiri
 - Z0083-SynapseBridge: jambatan tali merentas dua tebing saraf | papan muncul satu demi satu | gaung kabus | sisi | papercut | teal, pic, maroon | atas
 - Z0084-FoldedCortex: otak kertas berlipat | faset kertas mengembang kempis | meja warna | depan | origami | kuning, putih, oren | kanan
