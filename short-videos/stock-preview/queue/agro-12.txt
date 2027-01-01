@@ -30,3 +30,6 @@ G0576-CarbonDioxideFeed
 G0577-AquaponicCycleRing
 G0583-AlgaeFacade
 G0586-BellCloches
+G0579-ClayPebbles
+G0589-IronPalmHouse
+G0590-StrawMatSolarGreenhouse
