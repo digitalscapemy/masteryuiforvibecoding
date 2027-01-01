@@ -38,3 +38,13 @@ Z0937-GlassCarousel
 Z0938-LedKnob
 Z0939-MeltingCube
 Z0940-StitchedWaveform
+Z0941-TesseraSignal
+Z0942-LaserVase
+Z0943-VortexRings
+Z0944-RibbonCablePulse
+Z0945-CurvedLedWall
+Z0946-TrivisionPanel
+Z0947-WeatherCube
+Z0948-PixelDunes
+Z0949-OneLineMorph
+Z0950-ScannedGuitar
