@@ -8,3 +8,13 @@ X0807-SiheyuanDusk
 X0808-HutongSnow
 X0809-StuddedGateOpen
 X0810-StoneWellCourt
+X0811-StoneBoatPavilion
+X0812-RotundaLowpoly
+X0813-WallOverRidges
+X0814-CanalTownBoat
+X0815-TulouRings
+X0816-CliffHangingTemple
+X0817-LakeTeahouseNight
+X0818-DrumTowerFlags
+X0819-IncenseCoils
+X0820-BronzeTripodCourt
