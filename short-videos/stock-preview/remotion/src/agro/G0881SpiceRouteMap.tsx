@@ -1,7 +1,7 @@
 // @ts-nocheck
 import React from 'react';
 import {W, H, TAU, wave, mulberry32} from '../lib';
-import {Scene, PI, sin, cos, min, floor, hypot, atan2, fr, cl, ss, win, al, RG, pt, P, M, C, E, R, L, at, N, rn, fill, vig} from './G0801CaneRollers';
+import {Scene, PI, sin, cos, min, floor, hypot, atan2, fr, cl, ss, win, mix, al, RG, pt, P, M, C, E, R, L, at, N, rn, fill, vig} from './G0801CaneRollers';
 
 /* peta antik kosong: kapal menyusuri laluan rempah */
 const IK = '#5a3a1e', TE = '#2f6f74', RS = '#b8502c';
@@ -12,7 +12,7 @@ const BG = (c) => { fill(c, '#e9d3a4'); const r = mulberry32(6); for (let i = 0;
 const DRAW = (c, t) => {
   // ombak kecil
   N(34, (i) => { const r = rn(1, i + 3)[0], x = 700 + r.a * 1000, y = 130 + r.b * 880, o = 12 * wave(t, 1, r.c); if (LAND.some((l) => { const cx = l.reduce((s, p) => s + p[0], 0) / l.length, cy = l.reduce((s, p) => s + p[1], 0) / l.length; return hypot(x - cx, y - cy) < 190; })) return; c.beginPath(); N(3, (k) => c.arc(x + o + k * 24, y, 12, PI, 0)); pt(c, null, al(TE, 0.4 + 0.3 * wave(t, 2, r.d)), 3.5); });
-  const u = fr(t) , uu = ss(0, 1, u) * 0.5 + u * 0.5, v = win(t, 0.01, 0.07, 0.93, 0.995); N(66, (i) => { const k = i / 65, p = cr(k), q = cr(min(1, k + 0.006)), done = k < uu; at(c, p[0], p[1], atan2(q[1] - p[1], q[0] - p[0]), 1, () => R(c, -7, -2.5, 14, done ? 7 : 4, al(done ? RS : IK, done ? 1 : 0.45), 3)); }); [0, 1].forEach((e) => { const p = cr(e); L(c, p[0] - 17, p[1] - 17, p[0] + 17, p[1] + 17, RS, 8); L(c, p[0] + 17, p[1] - 17, p[0] - 17, p[1] + 17, RS, 8); });
+  const u = fr(t) , uu = ss(0, 1, u) * 0.5 + u * 0.5, v = win(t, 0.01, 0.07, 0.93, 0.995); N(66, (i) => { const k = i / 65, p = cr(k), q = cr(min(1, k + 0.006)), done = k < uu, fd = v; at(c, p[0], p[1], atan2(q[1] - p[1], q[0] - p[0]), 1, () => R(c, -7, -2.5, 14, 4 + (done ? 3 * fd : 0), done ? mix('#a88a5c', RS, fd) : al(IK, 0.45), 3)); }); [0, 1].forEach((e) => { const p = cr(e); L(c, p[0] - 17, p[1] - 17, p[0] + 17, p[1] + 17, RS, 8); L(c, p[0] + 17, p[1] - 17, p[0] - 17, p[1] + 17, RS, 8); });
   // kompas
   at(c, 1020, 250, 0, 1, () => { C(c, 0, 0, 118, al('#f3e2ba', 0.9), IK, 5); C(c, 0, 0, 100, null, IK, 2.5); N(32, (i) => at(c, 0, 0, (i / 32) * TAU, 1, () => L(c, 100, 0, 112, 0, IK, 3))); at(c, 0, 0, 0.35 * sin(TAU * t) + 0.12 * sin(TAU * 3 * t), 1, () => { N(8, (i) => at(c, 0, 0, (i / 8) * TAU, 1, () => { const l = i % 2 ? 56 : 96; P(c, [[0, 0], [14, -14], [0, -l]], i % 2 ? '#c99a4c' : RS, IK, 2.5); P(c, [[0, 0], [-14, -14], [0, -l]], '#f7ebcb', IK, 2.5); })); C(c, 0, 0, 9, IK); }); });
   // kapal
