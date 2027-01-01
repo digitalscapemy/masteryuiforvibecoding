@@ -46,3 +46,5 @@ G0492-FarmControlRoom
 G0499-SeedCoatingDrum
 G0500-ImplementCarousel
 G0496-TractorAssembly
+G0497-TeaPluckerRail
+G0498-MowerSlalom
