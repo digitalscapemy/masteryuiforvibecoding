@@ -38,3 +38,13 @@ U0737-ExpiringCards
 U0738-IslandRipples
 U0739-SplitFlapTiles
 U0740-CaveEchoPing
+U0741-DolphinPing
+U0742-NestedEggNames
+U0743-TurbofanBrowser
+U0744-SkateWindow
+U0745-CanPhoneString
+U0746-DayNightNodes
+U0747-ObservatoryFinder
+U0748-StarChartLookup
+U0749-RapidsKayak
+U0750-BasketWeaveNetwork
