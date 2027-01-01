@@ -21,7 +21,7 @@
 - X0219-GumdropHills: landskap bukit gumdrop dan sungai sirap | sungai gula mengalir, awan gula kapas melintas | negeri gula-gula | pandang jauh | papercut berlapis | merah jambu, ungu | atas
 - X0220-PeppermintGears: gula pudina bulat sebagai gear | gear pudina saling memutar | mesin abstrak | depan | grafik geometri | merah, putih, mint | kiri
 - X0221-WalnutCrack: kulit walnut emas | terbelah dua dan tertutup, cahaya di dalam | baldu hitam | makro | ukiran logam | emas, hitam | kanan
-- X0222-ChestnutPan: buah berangan atas kuali berlubang | melompat atas bara, percik api | gerai jalanan malam | sisi | woodcut | hitam, jingga | atas
+- X0222-MontBlancPiping: pencuci mulut Mont Blanc krim berangan | bebenang krim melilit jadi gunung | piring | sisi | woodcut | coklat, krim, jingga | atas
 - X0223-ClovePomander: buah oren berduri cengkih | berputar 3D dengan corak cengkih lingkaran | meja kayu rosmari | depan | sfera titik 3D | oren, hijau | kiri
 - X0224-CroquemboucheSpun: menara choux karamel | benang gula berpusar membalut menara | majlis Paris | depan | line art halus | emas, biru gelap | sisi
 - X0225-PavlovaWreath: kek meringue bentuk lingkaran dengan beri | beri jatuh tersusun pada lingkaran | meja musim panas Australia | atas | top-down pastel | putih, merah beri, aqua | tengah

@@ -2,7 +2,7 @@
 
 - X0251-ToyWorkshopBelt: tali sawat beruang mainan | beruang bergerak, lengan robot memasang reben | kilang mainan | isometrik | isometrik | merah, teal | atas
 - X0252-TrainTurntable: meja putar lokomotif mainan | landasan berputar, loko keluar masuk depoh kipas | depoh | tepat atas | top-down flat | hijau, merah | sisi
-- X0253-GiftTunnelTrain: kereta wagon kecil menembusi terowong kotak | muncul dari kotak ke kotak | lantai kayu | sisi | papercut | navy, emas | atas
+- X0253-TrainSnowTrestle: kereta mainan atas jambatan kekuda tinggi | melintasi gaung kertas bersalji | gaung | sisi | papercut | navy, emas | atas
 - X0254-LocoCrankRods: roda dan rod engkol lokomotif kayu | rod bergerak sepadan roda | studio | makro sisi | makro realistik | merah, loyang | atas
 - X0255-StreetOrganBox: organ jalanan mini berpaip | engkol berputar, paip menyembul, buku tebuk bergerak | dataran | depan | vektor hiasan logam | burgundi, loyang | atas
 - X0256-SwanMusicBox: angsa porselin berputar atas cermin | berputar, pantulan, riak cahaya | kotak baldu | depan | porselin lembut | merah jambu, putih | sisi
@@ -12,23 +12,23 @@
 - X0260-GlobeLighthouse: globe berisi rumah api dan laut | ombak beralun, suluhan berputar | ambang tingkap | depan | woodblock Jepun | indigo, krim | kanan
 - X0261-GlobeFilling: mesin mengisi salji ke kubah kaca | corong menabur, kubah bergerak dan ditutup | makmal globe | sisi | line art berwarna | mint, navy | atas
 - X0262-NutcrackerSquirrel: pemecah kacang kayu bentuk tupai | rahang menggigit walnut, ekor tuas | rak perapian | sisi | folk art kayu | merah, hijau, kuning | kiri
-- X0263-SeesawToys: jongkang-jongket kayu dengan beruang dan arnab | naik turun bergilir, telinga terhumban | bilik loteng | sisi | gouache klasik | biru debu, merah | atas
+- X0263-ClockworkFrogs: katak timah berkunci putar | melompat bergilir, kunci berputar | lantai loteng | sisi | gouache klasik | hijau, biru debu | atas
 - X0264-TeddyStitching: beruang kain dijahit | benang menjahit dada, tampal hati | meja jahit | depan | sulaman benang | coklat, merah | kiri
 - X0265-JackBoxSnowman: kotak engkol dengan orang salji pegas | melantun keluar masuk | studio kuning | depan | kartun tebal | kuning, biru | kanan
 - X0266-SpinningTops: tiga gasing kayu berputar | berputar dan berpresesi, garis warna | lantai licin | sisi rendah | 3D parametrik | pelangi vintaj | atas
 - X0267-TinRobotMarch: barisan robot timah kunci putar | berbaris serentak, kunci berpusing | kedai mainan | depan | litograf timah | teal, oren | atas
 - X0268-NestingPenguins: boneka bersusun bentuk penguin | terbuka mengeluarkan penguin lebih kecil | rak putih | depan | minimal geometri | hitam, kuning, biru | atas
 - X0269-NoahArkToy: bahtera kayu mainan dengan haiwan berpasangan | bahtera terumbang, haiwan muncul di tingkap | permaidani biru | sisi | ukiran kayu bercat | pastel | atas
-- X0270-StackingRings: gelang susun mainan pada tiang | gelang melompat keluar dan tersusun semula | lantai | sisi | blok geometri Bauhaus | primer lembut | sisi
-- X0271-MarbleRunSlope: landasan guli kayu | guli bergolek zigzag dan naik lif | dinding | depan | mekanikal flat | kayu, warna guli | kanan
+- X0270-TumblerToys: mainan tumbler beruang, ayam dan landak | bergoyang dan tegak semula | lantai | sisi | geometri Bauhaus | primer lembut | atas
+- X0271-JacobsLadder: mainan tangga Yakub blok dan reben | blok terbalik berjatuhan berantai | dinding | depan | mekanikal flat | kayu, merah, mint | kanan
 - X0272-KaleidoscopeToys: paparan kaleidoskop mainan kecil | cermin enam berputar | tiub kaleidoskop | depan simetri | simetri kaleidoskop | permata | corak penuh
 - X0273-ToyBiplane: kapal terbang kayu dua sayap | terbang mengelilingi awan kapas | diorama langit | sisi serong | stop-motion felt | biru langit, merah | bawah
 - X0274-WrapPaperRoll: gulungan kertas pembalut bercorak | terbuka merentas meja lalu bergulung semula | meja kraf | tepat atas | corak cetak | hijau, merah, krim | corak penuh
-- X0275-RibbonBowTie: reben satin mengikat simpul | gelung reben membesar jadi bow | permukaan gelap | depan | satin gradient | merah wain | atas
+- X0275-RibbonLoom: alat tenun reben perayaan | torak berulang-alik, corak reben memanjang | bengkel tenun | depan | satin dan benang | merah wain, hijau | atas
 - X0276-GiftMountainRange: banjaran gunung daripada kotak hadiah | awan melintas, lampu kabel naik | lanskap fantasi | pandang jauh | landskap poster | biru, ungu, emas | atas
-- X0277-KraftTwineParcel: bungkusan kertas kraf tali jut | tali mengikat silang, ranting cemara jatuh | meja kayu pucat | atas | still life eko | kraf, hijau | kiri
-- X0278-FuroshikiKnot: balutan kain furoshiki | sudut kain melipat dan menyimpul | tatami | atas serong | kertas washi | indigo, merah | kanan
-- X0279-GiftCityBlocks: bandar daripada kotak hadiah | trafik lampu bergerak, kotak naik turun | bandar mini | isometrik | isometrik malam | navy, magenta | atas
+- X0277-WaxSealParcel: lilin meterai dituang dan dicop atas bungkusan | lilin meleleh merebak, cop turun | meja kayu pucat | atas serong | still life eko | kraf, merah | kiri
+- X0278-TangramMorph: kepingan tangram kayu | menyusun jadi musang, rumah dan pokok | meja tatami | atas | tangram | indigo, merah, krim | kanan
+- X0279-ToyFactoryNight: kilang mainan berasap bintang | cerobong mengepul, lori keluar masuk | kawasan salji | isometrik | isometrik malam | navy, magenta | atas
 - X0280-ToyPaintBrushes: berus mengecat kereta kayu | sapuan warna memenuhi bentuk | meja cat | atas | cat air basah | warna-warni, putih | atas
 - X0281-WoodShavingPlane: ketam kayu menyerut papan di bengkel mainan | menyerut, serutan bergulung | bangku bengkel | sisi | woodcut dua ton | kayu, hitam | atas
 - X0282-OverflowSack: guni baldu penuh mainan | hadiah menyembul keluar masuk | salji | depan | komik halftone | merah, kuning | kiri
@@ -37,7 +37,7 @@
 - X0285-TinDrumRoll: dram mainan dan dua kayu | kayu mengetuk, kulit bergetar, bintang terlompat | pentas salji | sisi | poster sirkus | biru, merah, emas | sisi
 - X0286-PondToyYacht: bot layar mainan | berlayar di kolam beriak | kolam taman musim sejuk | sisi | riak garis | biru abu, putih | atas
 - X0287-WoodenYoyo: yoyo kayu dengan tali | turun naik berputar di hujung tali | dinding berwarna | depan | benda bergantung op-art | oren, biru | kanan
-- X0288-ToyDrawbridge: jambatan angkat mainan | dua daun jambatan naik, bot kecil lalu | sungai permaidani | sisi | diorama low-poly | teal, kuning | atas
+- X0288-ToySnowplow: lori penyodok salji mainan | bilah menolak salji kapas, roda berputar | jalan permaidani | sisi | diorama low-poly | teal, kuning | atas
 - X0289-JackBoxBlueprint: pelan mekanisme kotak muzik dan gear | gear berputar, garis terlukis | kertas pelan | depan | blueprint | biru, putih | kanan
 - X0290-ShadowGifts: kotak hadiah dengan bayang mainan di dinding | bayang bertukar bentuk mengikut lampu suluh bergerak | bilik gelap | depan | teater bayang | amber, biru tua | atas
 - X0291-InfiniteGiftBoxes: kotak dalam kotak tanpa penghujung | zum masuk berterusan | terowong kotak | tepat atas | zum rekursif | merah, emas, hijau | tengah
@@ -45,8 +45,8 @@
 - X0293-SpringStairs: pegas berjalan turun tangga hadiah | melengkung dan melangkah | tangga kotak | sisi | garis pegas 3D | ungu, kuning | atas
 - X0294-MagnetFishing: permainan memancing magnet | kolam berputar, mulut ikan terbuka, pancing turun | meja | atas serong | vektor retro | biru, koral | kanan
 - X0295-SingingBirdBox: kotak burung mekanikal berenamel | penutup terbuka, burung kecil berputar mengepak | meja solek | depan | enamel hiasan | hijau sage, emas | sisi
-- X0296-StringArtGift: seni benang dan paku berbentuk hadiah | benang melilit paku demi paku | papan kayu | depan | string art | merah, putih, kayu | sisi
+- X0296-PinArtGift: papan pin timbul membentuk hadiah dan bintang | ribuan pin naik turun | studio | serong | relief pin logam | perak, merah | tepi
 - X0297-TinRocketRide: roket timah mainan | naik turun atas lengkung dengan asap kapas | pameran kedai | depan | airbrush retro | merah, perak | kiri
 - X0298-ToyTheatreStage: pentas teater kertas mainan | tirai terbuka, latar hutan bergerak berlapis | meja | depan | teater kertas | merah, biru | tengah
 - X0299-ToyExcavatorSnow: jengkaut mainan mengorek salji | lengan mengorek dan menuang salji dalam trak | salji halaman | sisi | clay mainan | kuning, biru | atas
-- X0300-PixelToyWindow: tingkap pameran kedai mainan | kereta api lalu, lampu berkelip, salji | jalan malam | depan | pixel art | ungu, sian | atas
+- X0300-PixelToyParade: perarakan mainan kecil | robot, kereta, itik dan gasing berbaris | rak | sisi | pixel art | ungu, sian | atas
