@@ -39,7 +39,7 @@
 - P0188-EtchedClub: etsa hatch kayu lama bersilang dalam bingkai oval | hatch bergerak, daun laurel | sijil | hadapan | etsa | sepia | bawah
 - P0189-WashBloomFlag: kelopak warna air mekar jadi green dan bendera | pigmen mengembang | kertas | hadapan | cat air | hijau, biru | atas
 - P0190-ScrapCollage: kolaj kertas koyak: bola, tali, rumput | potongan bergoyang berlangkah | papan | hadapan | kolaj | kraf, merah, hijau | kanan
-- P0191-PostageSheet: helaian setem bergambar lubang tanpa nilai | setem terangkat bergilir | album | top-down | setem vintaj | pudar | full frame
+- P0191-CardBackFan: kad permainan bermotif golf berkembang seperti kipas | kipas membuka dan berpusing | meja baize | top-down | grafik kad vintaj | hijau, merah, krim | atas
 - P0192-VinylPutt: piring hitam dengan green pada label dan bola di alur | piring berputar, bola ikut alur | majlis kelab | top-down | grafik retro | hitam, hijau | kanan
 - P0193-SuitcaseLabels: bagasi lama dengan pelekat lapangan pelbagai negara | bagasi bergerak atas karusel | lapangan terbang | sisi | vintaj perjalanan | coklat, teal | atas
 - P0194-KaleidoTees: kaleidoskop tee, bola, daun | cermin berputar | latar | penuh | kaleidoskop | hijau, merah, emas | tengah

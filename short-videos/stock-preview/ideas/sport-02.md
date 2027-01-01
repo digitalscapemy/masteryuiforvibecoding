@@ -37,12 +37,12 @@
 - P0086-PegboardDrop: bola jatuh melalui papan pin ke cawan | lantun kiri kanan, cawan menyala | permainan pesta kelab | hadapan | pastel 3D | pastel | atas
 - P0087-GrassLevelRoll: bola melintas antara helai rumput gergasi | rumput melentur bila bola lalu | aras rumput | aras tanah | makro berlapis | hijau tembus cahaya | atas
 - P0088-TumblingIron: kayu besi berpusing di udara melintasi matahari | pusingan melayang | senja padang | sisi | siluet | merah, hitam | kiri
-- P0089-BallEclipse: bola melintasi matahari membentuk gerhana | korona berdenyut, lintasan | langit | terus | astronomi kanvas | hitam, emas | tepi
+- P0089-GiantScreenReplay: skrin gergasi stadium memainkan semula bola masuk lubang | main semula perlahan, lampu sorak berdenyut | tepi green senja | tiga suku | skrin piksel | biru tua, hijau | kiri
 - P0090-PuttCollision: dua bola berlaga di green lalu berpisah | bergolek, laga, pantul | perlawanan match play | top-down | grafik gerak | hijau, kuning | atas
 - P0091-DuneRoll: bola turun muka bunker curam meninggalkan alur | alur terbentuk, pasir gelongsor | bunker dalam | sisi | line art | krim, coklat | atas
 - P0092-PixelPutt: bola piksel dipukul masuk dan bendera naik | langkah piksel, bintang meletus | padang piksel | sisi | pixel art | hijau, biru | langit
 - P0093-HeartbeatPutt: garis degupan jantung menjadi laluan putt | denyut bergerak ke cawan | latar gelap | hadapan | monoline | hitam, merah, hijau | atas
-- P0094-HourglassBunker: jam pasir dengan bola golf dan pasir bunker | pasir turun, bola tenggelam, jam terbalik | meja | hadapan | kaca realistik | madu, hijau | kiri
+- P0094-SeesawBeam: bola golf mengimbang atas palang jungkat-jungkit antara dua cawan | palang condong, bola bergolek ulang-alik | pentas ujian | hadapan | fizik minimal | madu, hijau | atas
 - P0095-OrigamiBirdie: burung origami membawa bola ke cawan | sayap mengepak, bola turun | langit kertas | sisi | origami | kuning, biru | kanan
 - P0096-ThunderDriver: kepala driver disambar kilat | kilat bercabang, kilatan halftone | ribut | rendah | komik pop | ungu, kuning | kiri
 - P0097-TeeMagnetField: medan tee kecil berpaling mengikut bola yang melintas | tee berputar seperti jarum kompas | permukaan putih | top-down | kinetik abstrak | putih, merah | penuh

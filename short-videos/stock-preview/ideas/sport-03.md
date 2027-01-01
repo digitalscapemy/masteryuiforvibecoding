@@ -24,7 +24,7 @@
 - P0123-WhaleMini: paus biru mini golf memancut bola | pancutan mengangkat bola | taman air mini golf | sisi | vinil mainan | biru, kuning | kiri
 - P0124-SquirrelDuel: tupai memukul buah oak dengan kayu kecil | ayunan, oak bergolek ke lubang | kejohanan hutan | sisi | kartun tebal | jingga, hijau | atas
 - P0125-PenguinPutt: penguin meluncur menolak bola atas ais | gelungsur perut, bola ke lubang ais | kejohanan kutub | sisi | vektor rata | biru, putih | atas
-- P0126-HedgehogCaddie: landak membawa tee warna pada duri | berjalan, tee bergoyang | rough | sisi | cat air | coklat, merah | kanan
+- P0126-TortoiseCaddie: kura-kura membawa beg golf di atas cangkerang | melangkah perlahan, kayu bergoyang | rough | sisi | cat air | zaitun, merah | kanan
 - P0127-OtterRetriever: memerang terapung mengumpul bola dalam kolam | terapung telentang, bola bertambah | hazard air | tinggi | gouache | teal, coklat | atas
 - P0128-CrabBunker: ketam menolak bola keluar bunker pantai | jalan mengiring, pasir jatuh | pantai | rendah | komik | merah, pasir | atas
 - P0129-MolePopup: tikus tanah muncul dari lubang memegang bendera | muncul bergilir | green pagi | hadapan | claymation | hijau, coklat | langit
@@ -32,7 +32,7 @@
 - P0131-FlamingoPutter: flamingo mengayun putter dengan paruh | leher berayun, bola bergolek | lagun | sisi | pop rata | merah jambu, pudina | kiri
 - P0132-FoxMoonlight: musang mencuri bola di green bawah bulan | musang berlari, ekor beralun | malam | sisi | woodcut | hitam, jingga | atas
 - P0133-RabbitCartRace: dua arnab dalam kereta golf berlumba | latar bergulung, telinga ditiup | laluan kereta | sisi | animasi klasik | kuning, biru | atas
-- P0134-OctopusClubs: sotong kurita memegang lapan kayu | lengan berayun bergilir, buih | dasar laut | hadapan | ilustrasi tekstur | ungu, koral | atas
+- P0134-BeaverTeeDam: memerang Kanada membina empangan daripada tee gergasi | ekor menepuk, tee disusun, air mengalir | anak sungai padang | sisi | ilustrasi tekstur | coklat, teal | atas
 - P0135-AntCrew: barisan semut mengangkat bola ke cawan | kaki berjalan, bola bergerak | aras tanah | makro sisi | makro gradient | tanah, putih | atas
 - P0136-ElephantDrive: gajah mainan mengayun kayu dengan belalai | ayunan, bola terbang | padang mainan | sisi | mainan kayu | kelabu, merah | kanan atas
 - P0137-TrolleyRobot: troli robot membawa beg mengikut laluan | roda bergerak, sensor mengimbas | fairway pintar | tiga suku | hologram | putih, sian | kanan
@@ -48,4 +48,4 @@
 - P0147-IronForge: kepala besi ditempa atas andas | tukul turun, percikan | bengkel tempaan | sisi | cahaya bara | hitam, jingga | kanan atas
 - P0148-UmbrellaBloom: payung golf dua warna terbuka tertutup dari atas | kembang bergilir, berputar | laluan hujan | top-down | grafik radial | warna terang | penuh
 - P0149-LockerRoom: bilik loker kayu dengan kasut, topi dan kayu | pintu loker membuka bergilir, lampu | bilik loker kelab | hadapan | ilustrasi dalaman | walnut, hijau | atas
-- P0150-GumballGolf: mesin gula-gula penuh bola golf warna | tombol berputar, bola keluar | lobi mini golf | hadapan | kaca pop | merah, pastel | kanan
+- P0150-BucketDispenser: mesin pengeluar bola range menuang ke baldi | bola mengalir, paras baldi naik turun | lobi driving range | hadapan | kaca pop | merah, pastel | kanan

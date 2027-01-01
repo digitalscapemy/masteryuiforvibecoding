@@ -19,7 +19,7 @@
 - P0018-RangeDusk: petak driving range bertingkat dengan bola terbang | lengkung bola ke cincin sasaran | Korea senja | sisi | neon lembut vektor | ungu, hijau neon | atas
 - P0019-PuttingClock: dua belas bola keliling lubang bergolek masuk bergilir | bola masuk dan kembali bergilir | green latihan | top-down | minimal 3D look | hijau, putih | kiri
 - P0020-StarterClock: jam pemula tanpa angka di pondok tee | jarum berputar, bandul berayun | pondok pemula | hadapan | art deco | hijau botol, emas | kiri
-- P0021-WelcomeArch: gerbang masuk sepanduk kosong dengan belon | belon bergoyang, kertas jatuh | pintu kejohanan | hadapan | clay look | pastel hijau, karang | sepanduk kosong
+- P0021-TopiaryArch: gerbang pagar hijau berbentuk bola dan tee dengan sepanduk kosong | daun beralun, rama-rama terbang | pintu kejohanan | hadapan | clay look | hijau, karang | sepanduk kosong
 - P0022-LagoonResort: pondok bumbung rumbia atas lagun dan nyiur | nyiur melentur, air berkilau | Maldives | tinggi | gouache | turquoise, hijau | atas
 - P0023-AutumnPond: pokok maple terpantul dalam kolam tepi green | daun gugur ke air, riak bulat | taman New England | hadapan | pointillism | merah, emas | tengah langit
 - P0024-CanyonMesa: bendera atas mesa seberang jurang | helang berlegar, lapisan parallax | canyon | panorama | papercut | merah bata, ungu | atas
