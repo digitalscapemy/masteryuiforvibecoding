@@ -8,3 +8,13 @@ U0357-CursorMurmuration
 U0358-RibbonPointer
 U0359-CursorSlalom
 U0360-KeylineIcon
+U0361-GlyphMorphTrio
+U0362-IconCookieCutter
+U0363-BaselineBars
+U0364-SpacingRail
+U0365-LeadingSprings
+U0366-MarginMeadow
+U0367-RuleOfThirds
+U0368-TypeScaleStairs
+U0369-PaintTubeSqueeze
+U0370-InkOverlapCircles
