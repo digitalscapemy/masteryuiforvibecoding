@@ -38,8 +38,8 @@
 - G0537-BasketStack: harvest carrying baskets of the world with weave rising | weave builds upward ring by ring | studio | front | cross stitch | straw, red, navy | sides
 - G0538-KsarGranary: honeycomb ksar granary vaults with doors opening | doors open, swallows fly, shadow sweeps | Tunisian desert | front | adobe paper model | sand, blue | sky
 - G0539-HorreoStilts: Galician horreo granary on stilts in Atlantic rain | rain falls, maize sways inside | Galicia | three quarter | etching with tint | granite, moss | left
-- G0540-OllaIrrigation: buried clay olla seeping water to melon roots | moisture halo spreads, level drops and refills | garden | section | terracotta cutout | terracotta, aqua, soil | sky
-- G0541-QanatShafts: qanat tunnel and row of shafts carrying water to an oasis | water runs, buckets rise | desert | section wide | sandstone layers | sand, turquoise | sky
+- G0540-ClaySeedJars: painted clay seed storage jars with lids lifting and seeds streaming in | lids hover, seeds pour, patterns glow | Anatolian storeroom | front | terracotta cutout | terracotta, aqua, cream | top
+- G0541-HorseCollarHarness: carved wooden horse collar and harness parts assembling around brass bells | parts fly together and apart, bells shake | folk museum wall | front | folk ornament | sand, turquoise, red | sides
 - G0542-PaddyClappers: strings of bamboo clappers and palm leaf strips scaring birds over paddy | strings jerk in wave, sparrows lift | Bali terraces | wide | batik tulis lines | soga brown, green | sky
 - G0543-PindekanPinwheels: tall Balinese bamboo pinwheels humming above rice terraces | propellers spin, poles sway | hill | low angle | tropical flat | cyan, lime, yellow | sky
 - G0544-TurfSpade: peat spade slicing turf blocks and stacking them to dry | block slides, stacks grow | bog | section | rough wool texture | peat, heather | sky

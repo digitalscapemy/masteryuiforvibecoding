@@ -27,17 +27,17 @@
 - G0476-SmartHiveScale: beehive on a sensor scale with weight wave and bees leaving | bees orbit, wave draws | meadow | front | soft UI illustration | honey, lilac | right
 - G0477-PaddyDuckRobot: raft robot stirring paddy water between rice rows to stop weeds | robot drifts, mud ripples | flooded paddy | high side | ukiyo-e woodblock | indigo, green, cream | sky
 - G0478-VacuumSeedDisc: vacuum planter disc picking single seeds and releasing them | disc turns, seeds stick then fall | planter unit | macro front | precise machine render | red, steel, cyan seed | left
-- G0479-RollerCrimper: chevron roller crimper flattening flowering rye cover crop | roller turns, stalks lie down | field | side low | gouache texture | wheat green, rust | sky
+- G0479-PotatoPlanterCups: cup belt potato planter lifting seed tubers and dropping them into a ridge | belt climbs, tubers fall, soil covers | field | side cutaway | gouache texture | umber, yellow, teal | sky
 - G0480-BaleWrapper: bale wrapper spinning a round bale in white film | bale spins, film arms orbit | hay meadow | isometric | isometric | pale green, white, red | top left
 - G0481-HydrogenTractor: hydrogen tractor see-through view with fuel cell flow to wheels | bubbles flow, wheels turn, vapour | studio | side | x-ray | ice blue, navy | top
 - G0482-RubberTrackBelt: crawler track belt running around drive and idler wheels | lugs travel, soil crumbs drop | field edge | macro side | bold flat geometry | black, orange, tan | top
 - G0483-SatelliteFix: three navigation satellites ranging a tractor on a curved earth | rings expand and meet, satellites orbit | orbit | wide | space diorama | navy, gold, green | sides
 - G0484-MushroomPickerCup: suction cup robot lifting white mushrooms from a dark bed | cup lowers, lifts, places | growing shelf | close | moody render | white, umber, blue | left
 - G0485-UvNightStrawberry: night robot bathing strawberry rows in violet UV light | robot passes, glow sweeps | strawberry table rows | perspective | night glow canvas | violet, red, black | sky
-- G0486-HailNetClosing: hail nets sliding closed over an orchard as hail bounces off | nets travel, hail bounces | orchard | side | line and dot | white, navy, green | sky
-- G0487-FrostWindMachine: tall frost fan mixing warm air down to a blossoming orchard | blades turn, warm streamlines spiral | orchard dawn | wide | flow field lines | pink, ice blue, orange | side
+- G0486-BirdLaserSweep: autonomous green laser sweeping a blueberry field at dawn to move starlings | beam sweeps, birds lift | berry field | side | line and dot | navy, green, pink | sky
+- G0487-VinePruningArms: robot arms with shears pruning dormant grapevines along a wire | arms reach, canes drop, row scrolls | winter vineyard | side | fine line drawing | plum, frost blue, orange | sky
 - G0488-LaserLandLevelling: laser levelling scraper smoothing a rice field against a rotating beam | beam sweeps, soil moves, bumps vanish | dry paddy | side | diagram flat | ochre, red, white | sky
-- G0489-TileDrainPlough: drainage plough laying perforated pipe underground | pipe unrolls, water seeps in | field | section | layered felt | brown, blue, yellow | sky
+- G0489-PeanutInverter: peanut digger inverter lifting plants and laying pods upward in a windrow | blades lift, plants flip, soil falls | sandy field | side | layered felt | sand, green, brown | sky
 - G0490-StonePicker: cartoon stone picker scooping rocks from a field | reel turns, stones hop | field | side | claymation | grey, orange, lilac | top left
 - G0491-GrainBagFiller: long white grain bag growing as a bagging machine fills it | bag extends, tractor creeps | stubble field | aerial oblique | minimal flat | straw, white, sky | top
 - G0492-FarmControlRoom: wall of farm monitoring screens with maps, gauges and camera views | charts move, maps scan | dark room | front | dashboard UI | teal, orange, charcoal | none
@@ -47,5 +47,5 @@
 - G0496-TractorAssembly: tractors being assembled along a moving line by robot arms | line indexes, arms weld | factory | side | retro futurist print | mint, orange, cream | top
 - G0497-TeaPluckerRail: rail guided tea trimming machine shaving a curved hedge | machine slides, clippings fly | tea slope | oblique | knitted texture | greens, cream | top
 - G0498-MowerSlalom: orchard robot mower weaving around tree trunks | mower slaloms, stripes change | orchard | top down | paper quilling look | greens, pink | none
-- G0499-NozzleFanMacro: flat fan spray nozzle breaking a liquid sheet into droplets | sheet ripples, droplets stream | black studio | macro | high speed canvas | white, cobalt | sides
+- G0499-SeedCoatingDrum: rotating pan coating seeds in bright blue and pink film | seeds tumble, mist sprays, colour spreads | seed plant | front | glossy 3D canvas | white, cobalt, pink | sides
 - G0500-ImplementCarousel: compact robot tractor swapping implements on a turntable | turntable rotates, tool couples | studio | isometric | toy render | coral, sky, white | top

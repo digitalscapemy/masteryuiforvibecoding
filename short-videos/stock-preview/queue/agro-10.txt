@@ -16,3 +16,8 @@ G0463-GraftingCarousel
 G0464-VibroPollinator
 G0465-AlmondTreeShaker
 G0466-GrapeStraddler
+G0454-LaserWeeding
+G0473-VirtualFence
+G0474-DraftingGate
+G0475-PoultryHouseRover
+G0476-SmartHiveScale

@@ -80,6 +80,6 @@ const DRAW = (c, t) => {
   const hd = 0.09 * wave(t, 2); at(c, X + 226, BY - 12, hd, 1, () => { R(c, -14, -44, 96, 72, DKK, 18); L(c, 4, -42, 70, -42, RM, 5); C(c, 66, -8, 14, '#7ff0d0'); C(c, 66, -8, 6, '#fff'); P(c, [[72, -12], [760, -150], [760, 190], [72, -4]], LG(c, 72, 0, 760, 0, al('#7ff0d0', 0.5), al('#7ff0d0', 0))); N(4, (i) => { const k = fr(2 * t + i / 4), d = 90 + k * 560; L(c, d, -8 - d * 0.2, d, -8 + d * 0.28, al('#dffff4', 0.6 * (1 - k)), 4); }); });
   leg(X + 190, 0, false); leg(X - 170, 0.5, false); N(10, (i) => { const k = fr(st * t + i * 0.1), x = X - 200 - k * 200 + (i % 3) * 30; C(c, x, G - 14 - 40 * k * (1 - k) * 2, 5 + 12 * k, al('#ffc79a', 0.22 * (1 - k))); });
   // jagung depan
-  N(9, (i) => { const x = fr(i / 9 - t * 3) * (W + 700) - 350; corn(c, x, H + 60, 420 + (i * 71) % 120, '#0d0d22', 18 * wave(t, 2, i * 0.3)); });
+  N(5, (i) => { const x = fr(i / 5 - t * 2) * (W + 700) - 350; corn(c, x, H + 80, 300 + (i * 71) % 90, '#0d0d22', 14 * wave(t, 2, i * 0.3)); });
 };
 export const G0472PatrolRobotDog = () => <Scene bg={BG} d={DRAW} />;
