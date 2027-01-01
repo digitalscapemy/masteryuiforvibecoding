@@ -7,7 +7,7 @@
 - X0906-LeapingCarpFalls: ikan kap melompat air terjun | lompatan melepasi air terjun berperingkat | ngarai sungai | depan | ukiyo-e bergaris | biru, oren | kanan
 - X0907-KoiCirclePair: dua koi merah dan hitam membentuk bulatan | berenang mengejar ekor dalam bulatan | kolam gelap | tegak atas | grafik keseimbangan dua warna | hitam, merah, putih | tepi
 - X0908-KoiPondOverhead: kawan koi bercorak | berenang bersilang di bawah pad daun dan riak | kolam jernih | tegak atas | realis kanvas beranimasi | teal, oren, putih | tengah
-- X0909-CarpScaleShine: sisik ikan kap | gelombang kilau bergerak pada sisik | badan ikan | makro | sisik logam | merah, emas | full frame
+- X0909-CoralReefSpring: terumbu karang merah dan rumpai | karang lembut beralun, ikan kecil lalu | laut selatan | sisi bawah air | tisu lut sinar | merah, teal | atas
 - X0910-FishStreamRibbon: beribu ikan kecil membentuk arus | arus ikan berliku seperti reben | sungai dalam | sisi bawah air | kawanan partikel | emas atas biru tua | atas
 - X0911-FantailGoldfish: ikan emas ekor kipas | ekor lut sinar beralun, buih naik | mangkuk porselin dalam | depan dekat | sutera lut sinar | oren, hijau air | kanan
 - X0912-KarstRaftRiver: puncak karst dan rakit buluh kosong | rakit hanyut, pantulan bergelombang | sungai Li | sisi jauh | cat air basah | biru hijau | langit
@@ -15,10 +15,10 @@
 - X0914-GuestPineCliff: pokok pain menyambut di tebing granit | lautan awan berombak di bawah | gunung kuning | sisi | dakwat bersulam warna | kelabu, hijau pain | kanan
 - X0915-StripedRedHills: bukit belang warna | bayang awan meluncur atas jalur mineral | Danxia Gansu | udara | jalur kontur pasir | merah, kuning, biru kelabu | langit
 - X0916-AlpenglowSummit: puncak salji besar | cahaya matahari terbit menuruni puncak | pergunungan barat | telefoto | low-poly | merah jambu, biru | langit
-- X0917-CanolaKarstSpring: ladang bunga sesawi kuning sekitar bukit | angin menyapu gelombang bunga | Yunnan musim bunga | udara rendah | lukisan impasto titik | kuning, hijau, biru | langit
+- X0917-BarleyHighlandWind: ladang barli tanah tinggi bersempadan batu putih | angin menyapu, awan rendah | dataran tinggi | udara rendah | lukisan impasto titik | hijau, kuning, biru | langit
 - X0918-DragonEclipse: naga melingkari matahari yang gerhana | cakera gelap melintas, korona memancar | angkasa mitos | depan | ukiran emas atas hitam | emas, hitam | kiri kanan
 - X0919-MoonHaloClouds: lingkaran cahaya bulan dan awan ruyi | gelang pelangi berdenyut, awan hanyut | langit malam sejuk | mendongak | pastel kapur lembut | nila, mutiara | bawah
-- X0920-SolarTermWheel: roda 24 musim suria | petak landskap kecil berpusing melalui setahun | latar polos | depan | infografik radial | spektrum musim | sisi kiri kanan
+- X0920-FourSeasonPanels: empat panel lanskap bukit yang sama | musim beralih panel ke panel seperti ombak | latar gading | depan | infografik panel menegak | salji, hijau, emas, karat | atas
 - X0921-HalfSnowHalfBloom: sebatang pokok separuh sejuk separuh bunga | sempadan musim bergerak merentas pokok | padang | depan | dwi panel bertukar | putih biru, merah jambu | sisi
 - X0922-IcicleSprout: tiang ais mencair di atas tunas | titisan jatuh, tunas membuka daun | cucuran bumbung | makro | makro lembut | biru ais, hijau | kanan
 - X0923-RiverIceBreakup: kepingan ais sungai pecah | kepingan hanyut dan berpusing ke hilir | sungai utara musim bunga | tegak atas | poligon rata | putih, teal gelap | tengah air
@@ -35,7 +35,7 @@
 - X0934-RedPandaTail: panda merah tidur di dahan | ekor berbelang berayun, badan bernafas | hutan rhododendron | sisi | kain flanel | karat, hijau | kiri
 - X0935-SikaDeerPines: rusa totol antara batang pain | mengangkat kepala, telinga bergerak, kabus | hutan subuh | sisi | siluet berlapis | emas pudar, hijau | atas
 - X0936-FiveRedBats: lima kelawar bertuah | terbang dalam bulatan mengelilingi bunga awan | langit krim | depan | motif porselin merah | merah besi, krim | penjuru
-- X0937-SnowLeopardRidge: harimau bintang salji di rabung | berjalan perlahan, ekor tebal beralun | pergunungan tinggi | sisi | gouache sejuk | kelabu biru, putih | atas
+- X0937-YakSnowPass: yak berbulu panjang di laluan gunung | berjalan, bulu beralun, salji ditiup | pergunungan tinggi | sisi | gouache sejuk | coklat, biru putih | atas
 - X0938-LingzhiForest: cendawan lingzhi besar | topi berlapis memancarkan spora emas | lantai hutan mitos | rendah | gradient bercahaya | merah kayu, emas | atas
 - X0939-InkWaterfall: air terjun dakwat tinggi | jaluran air jatuh, kabus naik di kaki | ngarai sunyi | depan menegak | dakwat sapuan kanvas | hitam, kelabu | kanan
 - X0940-ScrollWaveOcean: ombak bergulung bergaya lama | puncak ombak bergulung bergilir | laut simbolik | sisi berlapis | garis emas atas nila | nila, emas | atas

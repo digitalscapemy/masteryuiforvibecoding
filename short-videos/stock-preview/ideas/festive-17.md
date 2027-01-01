@@ -8,7 +8,7 @@
 - X0807-SiheyuanDusk: rumah empat penjuru berhalaman | lampu setiap sayap menyala dan padam bergilir | Beijing senja | isometrik tinggi | diorama isometrik miniatur | kelabu bata, merah, ambar | atas kiri
 - X0808-HutongSnow: lorong bata kelabu berpintu merah | salji turun, asap dapur naik | Beijing musim sejuk | perspektif lorong | gouache rata | kelabu, putih, merah | langit tengah
 - X0809-StuddedGateOpen: pintu besar merah berpaku emas | dua daun pintu terbuka, cahaya keemasan melimpah | pintu kota | depan tegak | timbulan logam SVG | merah, emas | tengah bila terbuka
-- X0810-LatticeSunFloor: bayang kekisi tingkap kayu | bayang condong merentas lantai batu ikut matahari | bilik belajar kosong | atas lantai serong | cahaya dan bayang minimal | krim, coklat | separuh kanan
+- X0810-StoneWellCourt: perigi batu lama dengan takal | timba turun dan naik membawa air | halaman kampung | depan tiga suku | cahaya dan bayang minimal | krim, coklat, merah | kanan
 - X0811-StoneBoatPavilion: wakaf batu berbentuk perahu | riak air dan pantulan tingkap berwarna bergerak | tasik istana musim panas | sisi jauh | litograf lembut | jed, putih, merah | langit atas
 - X0812-RotundaLowpoly: dewan bulat tiga lapis bumbung biru | model berpusing penuh di atas teres marmar | pentas kosong | tiga suku atas | low-poly 3D | biru kobalt, emas, putih | kiri kanan
 - X0813-WallOverRidges: tembok panjang dan menara kawal di rabung gunung | awan mengalir melintasi rabung | pergunungan utara | udara jauh | papercut kertas berlapis biru | biru, jingga | langit atas
@@ -30,7 +30,7 @@
 - X0829-PagodaStairwell: tangga pilin dalam menara kayu | tangga berpusing tanpa hujung ke atas | dalam pagoda | tegak dari bawah | op-art pilin | kayu, merah, krim | tengah terang
 - X0830-CaissonCeiling: siling berkubu lapan segi bertingkat | lapisan berpusing bergantian ke pusat emas | dewan istana | tegak mendongak | timbulan emas | biru hijau, emas | tengah
 - X0831-WaveScreenWall: dinding pengadang jubin timbul ombak dan awan | ombak seramik beralun, matahari seramik naik turun | halaman istana | depan panjang | seramik timbul berkilat | biru, hijau, kuning | jalur atas
-- X0832-StoneLionPair: sepasang singa batu penjaga | bola batu di bawah kaki berputar, kelopak gugur | pintu masuk istana | depan simetri | arca batu berlorek titik | kelabu, merah | tengah
+- X0832-SpiritWayElephants: jalan kebesaran berbaris gajah batu | kabus dan cahaya pagi bergerak antara arca | laluan makam lama berpokok | satu titik lenyap | arca batu berlorek titik | kelabu, hijau | tengah langit
 - X0833-LeakWindowWall: tingkap berbentuk kipas, labu, daun | kamera meluncur sepanjang dinding, taman lain di setiap bukaan | taman Suzhou | sisi selari | kolaj papercut dalam kotak | putih, hijau, merah | dinding antara tingkap
 - X0834-WokEarGables: dinding hujung bulat bentuk telinga kuali | awan bergerak belakang dinding, daun pisang mengangguk | kampung Lingnan | rendah sisi | poster grafik rata tekstur | terakota, teal, krim | langit
 - X0835-BambooOperaShed: teater buluh sementara | rangka buluh terbina batang demi batang | padang Hong Kong | depan isometrik | lukisan garis struktur | buluh kuning, biru | atas
