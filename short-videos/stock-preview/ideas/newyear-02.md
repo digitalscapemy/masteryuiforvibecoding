@@ -46,7 +46,7 @@
 - N0094-SeasonWheel: satu pokok dalam roda empat musim | roda berputar | lingkaran | depan | infografik bulat | empat warna musim | tepi
 - N0095-GlowShore: ombak biolum tengah malam | ombak pecah biru | pantai | tinggi serong | shader ombak | biru elektrik, hitam | langit
 - N0096-FloralClock: jam taman daripada bunga tanpa angka | jarum bergerak, bunga beralun | taman awam | atas | mozek bunga | merah, kuning, hijau | sudut
-- N0097-TidepoolStars: kolam pasang surut dengan tapak sulaiman | air masuk keluar, anemon | batu pantai | atas | cat air basah | teal, oren | tepi
+- N0097-TravertineSteps: teres batu kapur berair panas bertingkat | air melimpah, wap subuh | lereng gunung | serong | cat air basah | biru susu, peach | atas
 - N0098-JacarandaAvenue: deretan jakaranda ungu musim panas | kelopak gugur | jalan hemisfera selatan | perspektif satu titik | impresionis titik | ungu, krim | tengah
 - N0099-PohutukawaCoast: pokok berbunga merah tepi laut musim panas | ombak, dahan goyang | pantai New Zealand | lebar | poster perjalanan | merah, aqua | langit
 - N0100-OrchidMoon: orkid dengan bulan besar | angguk, rama cahaya | teres malam | sisi | siluet berlapis | magenta, perak | kiri

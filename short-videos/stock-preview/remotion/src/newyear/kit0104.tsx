@@ -134,3 +134,32 @@ export const Gl: React.FC<{body: string; res?: number; txt?: string; font?: stri
   });
   return <canvas ref={r} width={W * res} height={H * res} style={{position: 'absolute', inset: 0, width: W, height: H, ...style}} />;
 };
+/** Sprite canvas tersimpan (kunci unik setiap scene). w,h unit 1920; dilukis 2x. */
+const spr = new Map<string, HTMLCanvasElement>();
+export const sprite = (k: string, w: number, h: number, f: (c: CanvasRenderingContext2D) => void) => {
+  let s = spr.get(k); if (!s) { s = document.createElement('canvas'); s.width = w * 2; s.height = h * 2; const c = s.getContext('2d', {willReadFrequently: true})!; c.scale(2, 2); f(c); spr.set(k, s); } return s;
+};
+/** Lukis sprite berpusat x,y dengan putaran dan skala. */
+export const put = (c: CanvasRenderingContext2D, s: HTMLCanvasElement, x: number, y: number, a = 0, k = 1, ky = k) => { c.save(); c.translate(x, y); c.rotate(a); c.scale(k, ky); c.drawImage(s, -s.width / 4, -s.height / 4, s.width / 2, s.height / 2); c.restore(); };
+/** Ray-march: map(p)->(jarak,id), shade(q,n,rd,id), bg(rd,p). cam: GLSL yang mengisi ro, ta, F. box = separuh saiz kotak objek (sinar luar kotak terus bg). */
+export const Rm: React.FC<{map: string; shade: string; bg: string; cam?: string; box?: [number, number, number]; steps?: number; res?: number; eps?: number; k?: number; post?: string; txt?: string; font?: string; thin?: number; thick?: number; gap?: number; ln?: number}> = ({map, shade, bg, cam = '', box = [2.2, 0.75, 0.4], steps = 56, eps = 0.0018, k = 1, post = '', ...g}) => (
+  <Gl {...g} body={`
+vec2 map(vec3 p);
+vec3 nor(vec3 q){vec2 e=vec2(1,-1)*.0025;return normalize(e.xyy*map(q+e.xyy).x+e.yyx*map(q+e.yyx).x+e.yxy*map(q+e.yxy).x+e.xxx*map(q+e.xxx).x);}
+float ao(vec3 q,vec3 n){float a=0.,s=1.;for(int i=1;i<5;i++){float h=.05*float(i);a+=(h-map(q+n*h).x)*s;s*=.6;}return sat(1.-3.*a);}
+float shd(vec3 q,vec3 l,float mx){float r=1.,t=.03;for(int i=0;i<16;i++){float d=map(q+l*t).x;r=min(r,9.*d/t);t+=clamp(d,.03,.3);if(r<.01||t>mx)break;}return sat(r);}
+vec3 stu(vec3 r,vec3 lo,vec3 hi){vec3 c=mix(lo,hi,smoothstep(-.6,.9,r.y));c+=1.5*smoothstep(.75,.95,sin(r.x*4.+r.y*2.5+.8))*smoothstep(-.2,.4,r.y);c+=2.2*smoothstep(.9,.97,r.y);c+=.5*smoothstep(.5,.9,-r.x)*smoothstep(.9,.2,abs(r.y));return c;}
+${map}
+${shade}
+${bg}
+void mainImage(out vec4 o,vec2 p){vec3 ro=vec3(0,0,5),ta=vec3(0);float F=2.;${cam}
+vec3 f=normalize(ta-ro),s=normalize(cross(f,vec3(0,1,0))),u=cross(s,f),rd=normalize(p.x*s+p.y*u+F*f);
+vec3 B=vec3(${box.map((b) => b.toFixed(3)).join()}),m=1./rd,a=-m*ro-abs(m)*B,b=-m*ro+abs(m)*B;float tn=max(max(a.x,a.y),max(a.z,0.)),tf=min(min(b.x,b.y),b.z);
+vec3 col;bool hit=false;float t=tn;vec2 h;
+if(tn<tf){for(int i=0;i<${steps};i++){h=map(ro+rd*t);if(h.x<${eps}){hit=true;break;}t+=h.x*${k.toFixed(2)};if(t>tf)break;}}
+if(hit){vec3 q=ro+rd*t;col=shade(q,nor(q),rd,h.y);}else col=bg(ro,rd,p);
+${post}
+o=vec4(pow(max(col,0.),vec3(.4545)),1);}`} />
+);
+/** Bantal 2D untuk shader rata: xyz normal, w jarak. w = lebar cerun. */
+export const PIL = `vec4 pil(vec2 p,float w){float e=.006;vec3 h;for(int i=0;i<3;i++){float d=num(p+(i==1?vec2(e,0):i==2?vec2(0,e):vec2(0))).x;float x=1.-sat(-d/w);h[i]=w*sqrt(max(0.,1.-x*x));}return vec4(normalize(vec3((h.x-h.yz)/e,1.)),num(p).x);}`;
