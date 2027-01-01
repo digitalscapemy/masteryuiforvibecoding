@@ -1,0 +1,52 @@
+# agro-06
+
+- G0251-TeffSpill: teff the tiniest grain next to a round flatbread | grains rain and bubbles open on injera | clay griddle | top view | macro particles canvas | rust, cream, charcoal | right
+- G0252-FonioGrass: fonio grass in sahel wind | fine finger heads bend in waves | sandy savanna | side | fine line strokes canvas | straw, peach, indigo | top
+- G0253-TriticaleAwns: triticale ears with long awns crossing | awns interlace as moire | pale gold field | front | op art moire | gold, white | none
+- G0254-SpeltDehull: spelt spikelets losing tight hulls | hulls pop off and close | mill stone | front | exploded diagram | bronze, teal | right
+- G0255-EinkornAncient: einkorn ears with a flint sickle on a cave wall | ears sway in torch flicker | cave | front | prehistoric cave painting | ochre, soot, sand | right
+- G0256-KamutGiant: khorasan wheat kernel turning in space | huge kernel turns, light passes the crease | dark amber | macro | ray shaded 3D canvas | amber, black | left
+- G0257-JobsTears: jobs tears beads on a string and plant | beads slide along a loop of thread | linen | front | beadwork | pearl grey, green, linen | right
+- G0258-WildRiceLake: wild rice stand on a northern lake with empty canoe | canoe drifts, grains fall in | lake at dawn | side | layered mist gradient | rose, slate, gold | top
+- G0259-BlackRiceBowl: black rice turning water purple | purple pigment swirls in glass | white counter | front | fluid canvas | violet, white | right
+- G0260-FingerMilletHand: finger millet heads curling like claws | heads curl and open | red earth terraces | front | african mud cloth pattern | black, cream, rust | none
+- G0261-PearlMilletSpike: pearl millet spikes full of grain | grain wave runs round each spike | pale lilac studio | front | halftone dots | slate blue, yellow, lilac | left
+- G0262-CanarySeed: canary grass and a yellow canary | canary hops and pecks seed heads | garden | side | children book flat | yellow, sky, green | right
+- G0263-CanihuaSnow: canihua plants on the high altiplano with falling frost | plants blush red, clouds race | altiplano | wide | tapestry bands | crimson, ochre, blue | top
+- G0264-ChiaGel: chia seeds forming gel halos in water | halos swell as seeds sink | glass | macro | refraction circles | grey, aqua, white | top left
+- G0265-GemCorn: glass gem rainbow corn cob | cob turns with shining kernels | black velvet | front | glossy 3D canvas | rainbow, black | right
+- G0266-PopcornKettle: popcorn bursting from a copper kettle | kernels pop in arcs and fall back | red stage | front | pop art | red, yellow, white | left
+- G0267-TeosinteMaize: teosinte grass morphing to maize ear | step by step ears cycle on a ring | dark green board | front | chalkboard drawing | chalk, green | none
+- G0268-CanolaContour: canola fields flowering between green strips | yellow strips flow with the hills | rolling hills | aerial | contour stripes flat | yellow, green, blue | top
+- G0269-MustardSeedJar: mustard seeds ground to paste in a stone crock | seeds roll around rim, paste swirls | bistro table | top view | pointillism | mustard, brown, blue | right
+- G0270-SafflowerDye: safflower thistles releasing red and yellow dye | petals fall and dye spreads in cloth | dye house | front | wet watercolour bleed | orange, crimson, cream | left
+- G0271-CastorPods: castor bean spiky red pods and mottled seeds | pods split and seeds tumble | dark green | front | beetle like enamel jewel | red, green, silver | right
+- G0272-HempSeedCube: hemp seeds and press cake oil drops | green oil drips into bottle | lab bench | isometric | isometric | green, cream, graphite | top
+- G0273-PumpkinSeedOil: dark green pumpkin seed oil ribbon | oil ribbon folds on spoon | pale grey | front | liquid gradient | forest green, pale grey | right
+- G0274-PoppySeedHead: poppy seed heads as pepper shakers | heads tip and shake seeds | dusk field | front | silhouette | dusk blue, peach | top
+- G0275-NigerSeedFlower: niger yellow daisies in ethiopian highland | flowers open in bands with bees | highland | front | ethiopian folk flat | yellow, green, red | right
+- G0276-CamelinaJet: camelina seeds turning to jet fuel | seeds flow through pipe to aircraft trail | sky | side | infographic flat | sky, orange, white | top
+- G0277-PerillaLeafSeed: perilla leaves and seeds | leaves flip purple to green in rhythm | grid | top view | grid pattern tile | purple, green, blush | none
+- G0278-JojobaDesert: jojoba shrub with waxy nuts | golden liquid wax drop swells from nut | desert noon | front | desert minimal gradient | sage, sand, gold | left
+- G0279-SunflowerShelling: sunflower kernels shelled by rollers | striped shells crack between drums | mill | side cutaway | mechanical cutaway | black white stripe, steel, orange | top
+- G0280-OliveMillstone: olive paste under granite edge runner stones | stones circle the basin, oil trickles | old mill | three quarter | etched sepia | olive, stone | right
+- G0281-FavaPod: fava bean velvet lined pod | beans rise and nestle in the pod | white fleece | front | felted wool | green, white | top
+- G0282-AdzukiFold: adzuki beans in red bean bun | bun opens, steam, beans orbit | tatami table | front | japanese minimal | azuki red, rice white, moss | left
+- G0283-BlackEyedPea: black eyed peas that look around | eyes roll in sync | mint backdrop | front | quirky character flat | cream, black, mint | none
+- G0284-PigeonPeaHedge: pigeon pea hedge with yellow red flowers | wind rows, pods rattle, pigeon flies | dry farm | side | indian miniature painting | saffron, green, rose | top
+- G0285-BambaraPods: bambara groundnut pods swelling under soil | pods inflate under crust cracks | soil section | side section | lowpoly facets | rust, cream, green | top right
+- G0286-TeparyMonsoon: tepary beans sprouting after desert storm | rain sweep then sprouts rise | sonoran desert | wide | petroglyph sand painting | sand, turquoise, black | right
+- G0287-ScarletRunner: scarlet runner bean wigwam | vines spiral up poles with red flowers | cottage garden | front | embroidery | scarlet, green, linen | left
+- G0288-HyacinthBean: hyacinth bean purple pods | pods glow translucent in back light | arbor | macro | backlit translucent | purple, pink, gold | left
+- G0289-JackBeanGiant: jack bean giant pods crossing like swords | pods swing in pendulum rhythm | green gradient | front | kinetic pendulum minimal | green, white, coral | bottom
+- G0290-BorlottiSpeckle: borlotti beans with speckled skin | speckles drift as beans spill around | pink marble | top | generative speckle pattern | rose, cream, wine | none
+- G0291-LimaCrescent: lima beans as crescent moons phases | beans turn through phases | night blue | front | celestial chart | cream, midnight, gold | none
+- G0292-BlackTurtleBean: black turtle beans as tiny turtles crossing sand | turtle beans crawl to a soup bowl sea | beach | top view | playful papercraft | black, sand, tomato red | right
+- G0293-HorseGramSieve: horse gram shaken on brass sieves | nested sieves sway and sort sizes | courtyard | front | brass metallic render | brass, brown, teal | left
+- G0294-GrassPeaField: blue grass pea flowers over cracked field | flowers bloom across dry cracks | drought field | oblique | cyanotype print | prussian blue, white | top
+- G0295-VelvetBean: velvet bean furry pods smothering weeds | purple flower chain grows over soil | cover crop | side | velvet texture strokes | plum, gold, green | right
+- G0296-CarobScale: carob seeds weighed on jewel balance | balance tips back and forth | dark desk | front | art deco | brown, gold, emerald | none
+- G0297-GuarGum: guar beans thickening a swirling drink | powder turns liquid into stretchy ribbon | lab glass | front | cel shaded comic | lime, magenta, white | left
+- G0298-SachaInchi: sacha inchi star shaped pods | stars turn and open to seeds | amazon dark | front | kaleidoscope mandala | green, brown, gold | none
+- G0299-SheaNutButter: shea nuts churned to ivory butter | swirl of butter turns in calabash | village yard | top | swirl relief | ivory, brown, terracotta | right
+- G0300-SorrelMilletDuo: proso millet drooping panicles around a grain jar | panicles shower grain to jar | russian stove shelf | front | khokhloma lacquer | red, gold, black | left

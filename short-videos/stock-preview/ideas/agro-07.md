@@ -1,0 +1,52 @@
+# agro-07
+
+- G0301-CoffeeCherry: coffee cherries ripening on a branch | colours run green to red along branch | highland shade | macro | realistic gradient | red, green, dark | right
+- G0302-CoffeeBlossom: white coffee blossoms after rain | blossoms pop open along branches | misty farm | front | ink and white gouache | white, sage, mist | left
+- G0303-CoffeePulper: hand coffee pulper | wheel turns, cherries in, beans out | farm shed | side cutaway | vintage machine print | red, iron, cream | right
+- G0304-CoffeeWashChannel: coffee beans washed in serpentine channel | beans flow with water round bends | wet mill | top view | flat top down canvas | concrete, aqua, parchment | none
+- G0305-EspressoShot: espresso pouring from a double spout | twin streams and crema rising | cafe dark | macro front | glossy gradient | hazelnut, black | right
+- G0306-PourOverDrip: pour over cone dripper | spiral water, bloom, drip drops | wooden stand | side | minimal line and flat | white, brown, sand | left
+- G0307-CoffeeSiphon: vacuum coffee siphon | water rises and falls between globes | lab cafe | front | steampunk blueprint | copper, navy | left
+- G0308-MokaPot: moka pot on flame in cutaway | water climbs and fills top chamber | kitchen stove | cutaway | italian futurist poster | red, black, cream | right
+- G0309-LatteSwirl: milk rosetta forming in a latte | pattern flows round the cup | pink table | top | fluid rings | caramel, white, pink | left
+- G0310-CezveSand: turkish coffee pot in hot sand | pot circles in sand grooves, foam rises | brass tray | three quarter | ottoman tile frame | brass, sand, cobalt | right
+- G0311-CoffeeRust: coffee rust orange spores on a leaf and shade recovery | spots fade as leaf heals | dark leaf | macro | false colour micro | green, orange, indigo | left
+- G0312-CoffeeCupping: cupping bowls in a ring with spoon | spoon dips each bowl, aroma wisps | lab table | top | radial flat | brown, teal, cream | none
+- G0313-TeaBudPair: two leaves and a bud | leaves unfold, dew drop slides | morning | macro | translucent macro | young green, pale gold | right
+- G0314-TeaWithering: tea leaves withering in trough with air | leaves float over air jets | tea factory | isometric | isometric | green, white, wood | top
+- G0315-TeaRoller: orthodox tea rolling table | brass plate circles crushing leaves | factory | top view | brass engraving rings | brass, green, black | right
+- G0316-MatchaWhisk: bamboo whisk foaming matcha | whisk zigzags, foam grows | dark bowl | top | brush stroke zen | matcha, black, cream | left
+- G0317-TenchaShade: shaded tencha tea under black nets | nets ripple, light lines slide on rows | uji like farm | wide | halftone manga | black, green, white | top
+- G0318-PuerhCake: compressed puerh tea cake with wrapper | wrapper folds open, cake turns | aged shelf | front | embossed paper relief | umber, kraft | left
+- G0319-BloomingTea: blooming tea ball opening in glass pot | flower unfurls in hot water | glass pot | front | glass transparent | amber, pink, green | right
+- G0320-SamovarSteam: brass samovar with teapot on top | tap drips, steam curls | winter window | front | folk lacquer painting | gold, red, snow | left
+- G0321-GaiwanPour: gaiwan pouring to tiny cups on a tea tray | pour circles the cups | slate tray | oblique | porcelain blue line | white, celadon | left
+- G0322-MoroccanTea: silver teapot high pour to patterned glass | long stream with bubbles | tiled courtyard | front | zellige geometry | silver, emerald, gold | right
+- G0323-TehTarik: pulled milk tea between two steel mugs | long arc stretches, mugs rise and fall | stall dusk | front | comic pop | orange, teal, cream | left
+- G0324-ButterTeaChurn: tibetan butter tea wooden churn | plunger goes up and down, froth | highland hut | front | thangka cloud style | maroon, gold, blue | right
+- G0325-RooibosBush: rooibos needle bushes turning red | heaps fermented, colour spreads | cedar mountains | wide | layered landscape gradient | red, ochre, mauve | top
+- G0326-YerbaMate: mate gourd with metal straw | water fills, herb swells, steam | gaucho leather | front | leather tooling | green, brown, silver | right
+- G0327-ChamomileComb: chamomile comb harvester lifting flowers | comb sweeps through daisies | white flower field | side | flat scandinavian | white, yellow, blue | top
+- G0328-RoselleCalyx: roselle calyx steeped in jug | red calyx opens, colour plume sinks | veranda | front | watercolour layered | ruby, cream | right
+- G0329-ButterflyPeaTea: butterfly pea tea changing blue to purple | lemon drop swirls colour | glass | front | gradient liquid glass | blue, violet, lemon | left
+- G0330-CocoaFerment: cocoa beans fermenting in tiered boxes | beans shift down boxes, warmth rises | wooden boxes | isometric | isometric heatmap | purple, orange, wood | right
+- G0331-CocoaTrunk: cocoa pods growing straight from trunk | pods swell and change colours | rainforest | front | tropical rousseau naive | orange, purple, green | left
+- G0332-CocoaMelanger: stone melanger grinding chocolate | granite wheels roll in glossy paste | workshop | three quarter top | glossy chocolate canvas | chocolate, granite | right
+- G0333-CocoaPress: cocoa butter press giving cake and butter | press closes, butter streams | factory | side | mechanical flat duotone | cocoa, butter, teal | left
+- G0334-MolinilloFroth: wooden molinillo spinning in chocolate jug | rotates and foam bubbles | aztec frieze | front | mesoamerican codex | brown, turquoise, red | none
+- G0335-CocoaNibs: cocoa nibs separating from husk in air | light husk lifts, nibs drop | dark | front | particle canvas | brown, gold, black | right
+- G0336-RosemaryHedge: rosemary sprigs drawn in sea wind | needles brush as wave passes | coastal cliff | side | dry brush strokes | blue green, sea, chalk | top
+- G0337-ThymeStones: creeping thyme between stepping stones | purple bloom spreads around stones | garden path | top | knitted wool | violet, grey, green | none
+- G0338-SageSmoke: sage leaves with soft smoke | smoke ribbon curls, leaf embers glow | desert night bowl | front | smoke ribbon canvas | sage, lilac, black | right
+- G0339-DillUmbel: dill umbels like fireworks | umbels burst open in rings | evening | front | firework line radial | yellow green, navy | none
+- G0340-CurlyParsley: curly parsley frill edges | frills ruffle endlessly | white plate | top macro | differential growth curve | parsley green, white | right
+- G0341-CurryLeafSizzle: curry leaves and mustard in hot oil pan | leaves dance, bubbles pop | black pan | top | graphic south indian poster | green, black, turmeric | left
+- G0342-BayLaurelWreath: bay laurel leaves in wreath | leaves ripple in order round ring | stone wall | front | marble bas relief | marble, olive | none
+- G0343-SumacCones: sumac red cones and powder | powder puffs and settles on cones | hillside | front | dust pastel chalk | crimson, sage, sand | left
+- G0344-AllspiceBranch: allspice berries drying from green to brown | berries roll along patterned tray | caribbean yard | top | caribbean block colour | brown, aqua, coral | none
+- G0345-PinkPeppercorn: pink peppercorn clusters | clusters sway, berries bounce | blush | front | minimal 3D blush | pink, blush, grey green | left
+- G0346-SichuanPepper: sichuan pepper husks opening and buzzing | husks split, vibration rings spread | black lacquer | macro | electric ripple rings | red, black, gold | right
+- G0347-LongPepper: indian long pepper catkins | catkins turn with scale spirals | manuscript | front | parametric spiral scale | umber, ochre, teal | right
+- G0348-CuminThreshing: cumin umbels and seeds | seeds swirl out of umbels to pile | dry field | front | sand animation | sand, brown | right
+- G0349-AnnattoPod: annatto spiny pod with red seeds | pod opens like mouth, red dye drips | amazon | front | vector pop high contrast | red, lime, purple | left
+- G0350-GinsengRoot: ginseng root walking figure shape with berries | fine rootlets extend and retract | dark forest soil | cutaway | gold line lacquer | gold, black, red | left
