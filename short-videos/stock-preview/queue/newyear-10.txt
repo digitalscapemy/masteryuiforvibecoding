@@ -43,3 +43,8 @@ N0492-SpiralDroste
 N0493-BlockPrintCount
 N0494-ChalkHopscotch
 N0495-PlatformClockSnow
+N0497-QuizBuzzer
+N0498-FishSchoolCount
+N0499-RibbonReroute
+N0500-SwanClockLake
+N0496-ClosingRings
