@@ -13,11 +13,11 @@
 - N0662-ShoeLaces: Y sneaker lace weaving itself into digits | tali menganyam | lantai | atas | macro | putih, oren | bawah
 - N0663-TentRidge: glowing tent on ridge under turning milky way | bintang berputar | gunung | luas | canvas particles | indigo, jingga | atas
 - N0664-MountainGondolas: Y cable cars with digits crossing alpine valley | kabin bergerak | Alps | sisi | retro poster | biru, merah | atas
-- N0665-JigsawFinish: Y jigsaw puzzle pieces locking to complete digits | kepingan masuk | meja | atas | top-down | hijau, koral | tepi
+- N0665-SlidingTiles: Y fifteen style sliding tile puzzle shifting into digits | jubin meluncur | meja | atas | top-down | hijau, koral | tepi
 - N0666-KnittingRows: Y knitting needles growing fabric with digit pattern | jarum menganyam, baris naik | pangkuan | dekat | knitted texture | merah, krim | penuh
 - N0667-EaselCanvas: Y paintbrush filling digits on studio easel | berus menyapu | studio | depan | watercolor | pelbagai cat | kiri
 - N0668-PianoRoll: Y piano roll notes forming digits falling onto keys | nota jatuh, kekunci tekan | sequencer | depan | flat vector | gelap, ungu | tepi
-- N0669-PotteryWheel: clay pot rising and widening on spinning wheel | tanah liat naik | studio | sisi | clay look | terakota | kanan
+- N0669-MarbleRun: wooden zigzag track with glass balls rolling down ramps | bola turun zigzag | bilik hobi | sisi | clay look | terakota, teal | kanan
 - N0670-FishingBobber: fishing float dipping on misty lake at dawn | pelampung, riak | tasik | rendah | ink wash | kelabu, merah | atas
 - N0671-KiteQuartet: Y four diamond kites carrying digits with ribbon tails | melayang, ekor beralun | padang | bawah | papercut | biru, pelangi | bawah
 - N0672-PaperPlanePath: Y paper plane loops dashed trail into digits | kapal terbang menulis | kertas grid | depan | line art | putih, navy | atas

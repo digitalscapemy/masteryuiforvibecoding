@@ -3,7 +3,7 @@
 - N0602-GiraffeScarf: Y giraffe with very long scarf printed 2028 | selendang berkibar, mengunyah | savana | sisi | flat vector | kuning, teal | kanan
 - N0603-KittenYarn: Y kitten chasing yarn ball that writes 2028 | benang menulis dan tergulung | lantai krim | sisi | line art | krim, merah | atas
 - N0604-HedgehogLeaves: Y hedgehog carrying autumn leaves shaped 2028 on its spines | berjalan, daun bergoyang | hutan | rendah | gouache | oker, hijau tua | atas
-- N0605-OctopusJuggle: Y octopus juggling four coral digits | juggling bulatan | dasar laut | depan | flat vector | ungu, koral | tepi
+- N0605-SeahorseCoral: Y seahorses wrapping tails around coral branches grown as digits | melentur, sirip bergetar | terumbu | depan | flat vector | ungu, koral | tepi
 - N0606-SnailTrail: Y snail leaving silver slime trail digits on a leaf | merayap, kilau bergerak | daun embun | dekat | makro | hijau malam, perak | bawah
 - N0607-FireflyMeadow: Y fireflies gathering into glowing digits over tall grass | berkumpul dan bersurai | padang malam | luas | canvas particles | hijau gelap, kuning | atas
 - N0608-HamsterWheel: Y hamster running in wheel powering bulb sign 2028 | roda berputar, mentol menyala | bengkel | sisi | cutaway machine | merah bata, krim | atas
@@ -26,7 +26,7 @@
 - N0625-SealBalls: Y seals balancing beach balls marked with digits on noses | mengimbang, bola berputar | pentas ais | depan | clay look | biru, merah | atas
 - N0626-CrabSand: Y crab drawing digits in beach sand before tide erases them | menggores pasir, ombak | pantai | atas | top-down | pasir, turkuois | bawah
 - N0627-DucklingPuddle: ducklings in rain boots splashing behind mother duck | berbaris, percikan | lorong hujan | sisi | crayon | kuning, biru | atas
-- N0628-LlamaTassel: llama with swinging tassels and mountain sun | jumbai berayun | Andes | sisi | embroidery | fuchsia, teal | kanan
+- N0628-LemurTails: row of ring tailed lemurs swaying striped tails on a log | ekor berayun bergilir | hutan kering | depan | embroidery | fuchsia, teal | atas
 - N0629-BearDen: bear sleeping in underground den while sprout opens above the snow | bernafas, tunas terbuka | sarang bawah tanah | keratan | cross-section | coklat, putih | atas
 - N0630-SquirrelAcorns: Y squirrel arranging acorns into digits | acorn dihantar satu-satu | lantai hutan | atas | risograph | oren, hijau | atas
 - N0631-PeacockGlass: Y peacock with fan tail and digits in panels | ekor berkelip | tingkap | depan | stained glass | zamrud, biru | penuh

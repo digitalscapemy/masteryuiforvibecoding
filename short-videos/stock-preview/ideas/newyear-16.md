@@ -4,7 +4,7 @@
 - N0753-RingedPlanet: Y digits orbiting as ring around striped planet | mengorbit depan belakang | angkasa | depan | 3D render look | pic, ungu | tepi
 - N0754-StarSwirl: Y spiral galaxy arms condensing into digits of stars | pusaran, kumpul | angkasa | luas | canvas particles | ungu, biru | tepi
 - N0755-MarsDome: crops and water tank under pressurised dome on red planet | kipas, tumbuh | Marikh | keratan | cross-section | merah, hijau | atas
-- N0756-PrinterLayers: Y desktop printer building digits layer by layer | nozzle bergerak, lapisan | makmal | isometrik | isometric | putih, oren | tepi
+- N0756-RouterMill: Y milling spindle carving digits into metal plate with coolant chips | spindle bergerak, serpihan | bengkel | isometrik | isometric | putih, oren | tepi
 - N0757-CircuitPulse: Y circuit board traces routing digits with pulses | nadi elektrik | papan litar | atas | line art | hijau, emas | tepi
 - N0758-HelixCode: Y double helix rotating beside base pair digits | heliks berputar | makmal | sisi | 3D render look | teal, magenta | atas
 - N0759-ElementTiles: Y periodic table tiles flipping up digits | jubin berbalik | carta | depan | flat vector | pastel sains | penuh
@@ -37,7 +37,7 @@
 - N0786-VoxelWaves: Y field of cubes rising in waves to show digits | kiub naik turun | abstrak | isometrik | isometric | ungu, pic | penuh
 - N0787-FiberTips: Y fibre optic tips glowing as digits | denyut cahaya | gelap | dekat | macro | biru, putih | tepi
 - N0788-LoadingYear: Y progress bar filling beneath outlined digits | bar penuh, digit terisi | skrin | depan | flat vector | putih, biru | atas
-- N0789-GyroRings: brass gyroscope gimbal rings turning | gelang berputar | meja | depan | engraving | tembaga, krim | kiri
+- N0789-StaticSphere: van de graaff globe lifting silk streamers with static sparks | reben terangkat, percikan | makmal lama | depan | engraving | tembaga, krim | kiri
 - N0790-PendulumWave: row of pendulums drifting in and out of phase | ayunan gelombang | makmal | depan | gradient realism | gelap, warna | atas
 - N0791-NanoHexes: Y hexagonal nanobots docking into digits | dok dan pisah | mikroskopik | atas | hexagon mosaic | biru, hijau | penuh
 - N0792-CosmicRoseGlass: planets and comet arranged in rose window | roda berpusing | tingkap | depan | stained glass | biru, ruby | penuh

@@ -10,7 +10,7 @@
 - N0709-DonutPie: Y infographic with donut ring as zero and two pies as eight | hirisan berputar | infografik | depan | flat vector | koral, teal | bawah
 - N0710-FunnelMarbles: marbles sorting through a sales funnel into cups | guli jatuh | studio | depan | 3D render look | ungu, kuning | tepi
 - N0711-GapBridge: bridge planks extending over a canyon between two cliffs | papan menyambung | jurang | sisi | papercut | teal, oren | atas
-- N0712-FilamentBulb: Y light bulb with filament bent as digits glowing | filamen menyala | gelap | dekat | 3D render look | ambar | tepi
+- N0712-VacuumTubes: Y four glass glow discharge tubes with digit cathodes flickering on walnut base | katod menyala bergilir | meja gelap | dekat | 3D render look | ambar | atas
 - N0713-StepBlocks: Y rising staircase blocks with digits and rolling ball | bola naik | studio | isometrik | isometric | biru, kuning | atas
 - N0714-PencilRocket: pencil rocket taking off from notebook page | berlepas, asap | meja | sisi | risograph | merah, biru | kanan
 - N0715-KnightMove: chess knight hopping across board in L path | melompat | papan catur | sudut | woodcut | hitam, krim | atas
@@ -36,7 +36,7 @@
 - N0735-RoundTable: chairs gliding in around a round meeting table | kerusi bergerak | bilik mesyuarat | atas | top-down | hijau tua, kayu | tepi
 - N0736-NeonArrowSign: Y neon arrow sign running lights upward beside digits | lampu berlari | dinding | depan | neon | hijau, merah jambu | tepi
 - N0737-SheetCells: Y spreadsheet cells filling colour into digits | sel terisi | skrin | depan | grid pattern | hijau, putih | penuh
-- N0738-EnvelopeReveal: Y envelope opening and card with digits sliding out | surat keluar masuk | meja | depan | paper collage | kraf, merah | atas
+- N0738-WaxSeal: Y brass stamp pressing digits into hot red wax on document | cop turun, lilin merebak | meja | atas | gouache | krim, merah | tepi
 - N0739-FolderTabs: Y filing drawer with four folder tabs of digits rising | fail naik | kabinet | depan | gouache | zaitun, mustard | atas
 - N0740-WoodType: Y letterpress wooden type digits rolled with ink | roller dakwat | meja cetak | atas | macro | kayu, hitam, merah | tepi
 - N0741-TowerCranes: Y construction cranes lowering last digit onto rooftop frame | kren menurunkan | tapak | sisi | silhouette | senja | atas
