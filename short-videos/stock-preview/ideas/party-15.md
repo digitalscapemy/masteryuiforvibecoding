@@ -9,7 +9,7 @@
 - C0708-HammockPalms: buaian antara palma | berayun, bayang | pulau | sisi | siluet gradien | jingga + ungu | atas
 - C0709-GardenPingPong: meja pingpong laman | bola melantun antara dua bet berdiri | halaman | serong | kertas berlapis | hijau + putih + merah | atas
 - C0710-SurfVan: van pantai berlampu | lampu bumbung berkelip, papan luncur, ombak | pantai senja | sisi | vektor retro | toska + krim + koral | atas
-- C0711-BubbleMachine: mesin buih | buih berterusan naik dengan pelangi | padang rumput | sisi | 3D lut sinar | hijau muda + biru | kanan
+- C0711-GardenChess: catur gergasi taman | buah catur bergerak petak ke petak | laman batu | tiga suku | 3D berkilat | hijau muda + putih hitam | kanan
 - C0712-WaterBalloons: belon air | pecah bergilir, mahkota air | pagar kayu | depan | slow motion percikan | kayu putih + warna terang | atas
 - C0713-DuckWaterSlide: gelongsor air itik getah | itik meluncur berpusing | taman air | isometrik | isometrik | biru langit + kuning | kiri
 - C0714-TreehouseParty: rumah pokok berpesta | tangga tali bergoyang, tingkap menyala | pokok besar | sisi | ilustrasi buku kanak-kanak | hijau + merah | kiri
@@ -32,10 +32,10 @@
 - C0731-SunflowerArch: gerbang bunga matahari | bunga mengangguk, kelopak jatuh | laluan ladang | simetri | akrilik impasto | kuning + biru | tengah
 - C0732-UmbrellaCanopy: siling payung berwarna | payung berputar | lorong pejalan | dari bawah | vektor bawah langit | pelangi + biru | tiada
 - C0733-BouncyCastle: istana lantun | menggelembung, bola melantun | rumput | depan | 3D kembung | kuning + biru + merah | atas
-- C0734-IceBar: bar ukiran ais | cahaya dalam ais, salji | plaza musim sejuk | depan | poligon ais | biru pucat + ungu | atas
+- C0734-HayrideWagon: gerabak jerami berlampu | roda bergolek, tanglung berayun | ladang senja | sisi | ukiran kayu warna | jingga labu + ungu | atas
 - C0735-TurtleBalloons: penyu berbelon | berjalan berbaris | pantai subuh | sisi | flat tekstur | hijau laut + pic | atas
 - C0736-MarqueeDrape: khemah majlis putih | tirai beralun, candelier | rumput | dalam | realis lembut | putih + hijau pucat | tengah
-- C0737-SackRace: guni berlumba sendiri | melompat bergilir | padang | sisi | kolaj kertas | jut + langit | atas
+- C0737-WheelbarrowBlooms: kereta sorong berbunga | bergolek, bunga bergoyang | laluan taman | sisi | kolaj kertas | merah jambu + hijau | atas
 - C0738-FlyingDiscs: cakera terbang | melintas dan berpusing | bukit | dari bawah | memphis | biru + jingga + kuning | tengah
 - C0739-PlayParachute: payung terjun pelangi | kain mengembang, bola melantun | rumput | top-down | 3D kain | pelangi + hijau | tepi
 - C0740-MaypoleWeave: tiang maypole | reben menganyam | padang musim bunga | tinggi sedikit | seni rakyat Nordik | putih + merah + biru | tepi

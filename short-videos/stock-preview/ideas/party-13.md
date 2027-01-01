@@ -22,7 +22,7 @@
 - C0621-RecordCrate: kotak piring hitam | sampul diselak satu demi satu | kedai rekod | isometrik | isometrik | mustard + teal | kiri
 - C0622-MovingHeads: lampu kepala bergerak pada kekuda | alur putar dan tukar warna | siling pentas | dari bawah | cahaya volumetrik | biru diraja + magenta | bawah
 - C0623-ModularSynth: synthesizer modular | wayar patch beralun, LED berlari | rak | makro | 3D berkilat | krim + jingga + kelabu | kiri
-- C0624-BrassBandCollage: trombon, trompet dan tuba | gelangsar trombon keluar masuk, not kertas terbang | poster | depan | kolaj kertas | mustard + biru tua | tengah
+- C0624-FrenchHornCoil: horn Perancis | tiub berpilin berputar, konfeti keluar dari corong | poster | depan | kolaj kertas | mustard + biru tua | kiri
 - C0625-ViolinBowing: biola dan penggesek | penggesek menggesek, tali bergetar | meja kayu | atas | cat minyak | coklat madu | kanan
 - C0626-HarpLine: harpa | tali dipetik berombak | ruang kosong | depan | line art | putih gading + emas | kiri
 - C0627-BongoSand: sepasang bongo | pasir melompat dari kulit | teres petang | tiga suku | still life hangat | jingga bakar + coklat | kanan
@@ -43,7 +43,7 @@
 - C0642-UkuleleHibiscus: ukulele | berayun, kelopak hibiscus berputar | dek pantai | atas | akrilik tropika | kuning air + turquoise | kanan
 - C0643-GramophoneBloom: gramofon | bunga tumbuh dari corong, piring berputar | taman | sisi | ukiran botani vintaj | sepia + merah jambu | atas
 - C0644-SnareDrumline: barisan dram perarakan | batang kayu mengetuk berombak | padang kawad | serong berbaris | low-poly | putih + merah + biru muda | atas
-- C0645-HandbellRow: loceng tangan berwarna | berayun bergilir, cincin bunyi | rak | depan | enamel mengkilat | pelangi pastel + kelabu | atas
+- C0645-KalimbaThumb: kalimba | bilah logam bergetar bergilir, riak bunyi | meja kayu | atas | kayu mengkilat | zaitun + madu | kanan
 - C0646-GlowstickTrails: jejak batang cahaya | lingkaran lissajous bercahaya | malam | depan | light painting | hitam + hijau + merah jambu + biru | tengah
 - C0647-TurntableBooth: gerai DJ mini | pinggan berputar, lampu berkelip | pulau terapung | isometrik | voxel | nila + kuning | keliling
 - C0648-KaraokeLounge: bilik karaoke | lampu bintang berputar, skrin gelombang | bilik sofa | satu titik | flat malam | magenta + biru malam | dinding

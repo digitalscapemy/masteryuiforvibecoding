@@ -5,7 +5,7 @@
 - C0754-RevealBox: kotak kejutan jantina | belon keluar bergilir pink dan biru | rumput | depan | 3D berkilat | krim + pink + biru | atas
 - C0755-KnitBooties: but bayi rajut | pom-pom bergoyang, benang menganyam | meja kayu putih | atas | rajutan | mint + krim | kanan
 - C0756-WoodRattle: krincing kayu | bergoncang, manik berpusing | kain linen | dekat | 3D kayu | kayu muda + pastel | kiri
-- C0757-RockingHorse: kuda goyang | berayun, rambut beralun | bilik mainan | sisi | ukiran vintaj | krim + merah + biru | kanan
+- C0757-SheepFence: biri-biri melompat pagar | melompat satu demi satu | bukit awan malam | sisi | poster lembut | biru lena + putih | atas
 - C0758-SpringCradle: buaian spring kain | naik turun, kelambu beralun | rumah kampung | depan | ilustrasi kampung | kuning air + hijau | kiri
 - C0759-HairTrimTray: dulang cukur jambul | gunting berreben, bunga, air beriak | kain songket | top-down | still life perak | ungu diraja + perak | tepi
 - C0760-BungaTelur: pohon bunga telur | berputar, kilau telur | meja majlis | depan | kraf kerajang | emas + hijau zamrud | kiri
@@ -31,12 +31,12 @@
 - C0780-RevealHydrangea: bunga hidrangea pink biru | kelopak bertukar warna berombak | pasu | depan | botani lukisan | krim + pink + biru | kiri
 - C0781-OnesieLine: baju bayi pada ampaian | berkibar | padang bunga | depan | flat Scandinavia | kelabu hijau + mustard | atas
 - C0782-BunnyMoon: arnab tidur atas bulan sabit | bulan berayun, telinga bergerak | langit malam | depan | cat minyak lembut | biru malam + krim | kiri
-- C0783-SkyWhale: paus terbang membawa anak | berenang dalam awan | langit subuh | sisi | gouache | pic + biru kelabu | atas
+- C0783-MantaLullaby: ikan pari manta dan anak | meluncur mengepak perlahan | laut cahaya | bawah | gouache | biru muda + pic | atas
 - C0784-BeeNursery: sarang lebah nurseri | bayi lebah bergoyang dalam sel | sarang | depan | kertas quilling | madu + putih | kiri
 - C0785-AcornCradles: buaian topi buah oak | biji hazel tidur berayun | dahan oak | dekat | 3D tumbuhan | hijau + coklat | atas
 - C0786-BlossomNest: sarang telur biru | telur bergerak, kelopak jatuh | dahan berbunga | dekat | lukisan Cina halus | putih + biru robin | kanan
 - C0787-BabyQuilt: selimut perca bayi | petak berombak, jahitan | atas katil | top-down | kuilt | pelbagai pastel | tiada
-- C0788-HoopStitch: gelung sulaman arnab | benang menjahit bunga | meja linen | atas | sulaman | linen + hijau + ros | kanan
+- C0788-ButtonBear: butang membentuk beruang | butang berkumpul dan berputar | kain linen | atas | kraf butang | linen + koko + ros | kanan
 - C0789-FawnClearing: anak rusa dalam rimba | telinga bergerak, rama-rama | rimba | depan | papercut | hijau kabut + perang | atas
 - C0790-ToyParade: mainan kayu bertarik | gajah, itik, singa beroda bergerak | rak | sisi | poster pertengahan abad | mustard + teal + merah | atas
 - C0791-SillPlants: tumbuhan tingkap rumah baru | daun tumbuh, cahaya bergerak | ambang tingkap | depan | linocut | hijau + terakota | atas
