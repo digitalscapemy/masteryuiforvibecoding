@@ -1,0 +1,27 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W, wave} from '../lib';
+
+const ss = (a: number, b: number, v: number) => { const q = Math.max(0, Math.min(1, (v - a) / (b - a))); return q * q * (3 - 2 * q); };
+const md = (v: number, m = 1) => ((v % m) + m) % m;
+const Sh = ({d, c, x = 7, y = 10}: any) => <><path d={d} fill="#5a2a30" opacity={0.2} transform={`translate(${x} ${y})`} /><path d={d} fill={c} /></>;
+/** Pengadang kedai kecil digulung naik dan awning dibuka ketika matahari terbit. */
+export const N0734ShopShutter: React.FC = () => {
+  const t = useT();
+  const T = md(t + 0.5), o = ss(0.06, 0.34, T) * (1 - ss(0.78, 0.98, T)), aw = ss(0.16, 0.42, T) * (1 - ss(0.76, 0.94, T)), sy = 620 - o * 400, sh = 480 * (1 - o * 0.92), lt = o;
+  return (
+    <AbsoluteFill style={{background: '#ffd3a8'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8f86c8" /><stop offset="1" stopColor="#f2b2a0" /></linearGradient><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ffc27a" /><stop offset="1" stopColor="#fff0cf" /></linearGradient><clipPath id="c"><rect x={560} y={400} width={800} height={480} /></clipPath></defs>
+<rect width={W} height={H} fill="url(#a)" /><rect width={W} height={H} fill="url(#b)" opacity={lt} /><g transform={`translate(330 ${sy})`}><circle r={150} fill="#fff" opacity={0.25} /><circle r={104} fill="#ffdc7a" /></g>
+<Sh d="M-20 900V520H120V420H260V560H360V460H480V900Z" c="#d98a86" /><Sh d="M1440 900V480H1560V380H1720V540H1820V440H1940V900Z" c="#d98a86" />{Array.from({length: 18}, (_, i) => <rect key={i} x={[20, 70, 150, 200, 390, 430, 1470, 1510, 1590, 1640, 1690, 1850, 1890, 20, 150, 1590, 1850, 430][i]} y={i < 13 ? 590 : 690} width={24} height={34} fill={lt > 0.5 ? '#ffe9c4' : '#ffd98a'} opacity={0.85} />)}
+<path d="M0 896H1920V1080H0Z" fill="#a8736a" /><path d="M0 896H1920V920H0Z" fill="#c99084" />{Array.from({length: 13}, (_, i) => <path key={i} d={`M${i * 160 - 30} 920L${i * 180 - 130} 1080`} stroke="#8f5c56" strokeWidth={5} />)}
+<Sh d="M500 900V220H1420V900Z" c="#f6e2c8" x={14} y={10} /><Sh d="M470 236L500 150H1420L1450 236Z" c="#8a3a44" /><Sh d="M640 200H1280V330H640Z" c="#2f7f78" /><path d="M664 222H1256V308H664Z" fill="none" stroke="#fff3dc" strokeWidth={6} /><g fill="#fff3dc"><path d="M740 240h50q26 0 26 25t-26 25h-50z" /><rect x={850} y={254} width={250} height={22} rx={11} /><path d="M1150 264q0 -26 26 -26t26 26q0 14 -26 34q-26 -20 -26 -34z" /></g>
+<rect x={560} y={400} width={800} height={480} fill={lt > 0.1 ? '#ffe3a8' : '#4a2c34'} /><g clipPath="url(#c)"><rect x={560} y={400} width={800} height={480} fill="#ffdf9c" /><path d="M560 400H1360V880H560Z" fill="#fff" opacity={0.25} />{[520, 650].map((y) => <Sh key={y} d={`M590 ${y}H1060V${y + 16}H590Z`} c="#a8643c" />)}{Array.from({length: 7}, (_, i) => <g key={i}>{i % 2 ? <Sh d={`M${610 + i * 62} 520V470q0 -20 20 -20t20 20v50z`} c={['#e8604c', '#2f7f78', '#f0a63c'][i % 3]} /> : <Sh d={`M${606 + i * 62} 520V476h48v44z`} c={['#2f7f78', '#f0a63c', '#8f6bb0'][i % 3]} />}<Sh d={`M${606 + i * 62} 650v-${40 + (i % 3) * 16}h44v${40 + (i % 3) * 16}z`} c={['#f0a63c', '#e8604c', '#5fa86a'][i % 3]} /></g>)}<Sh d="M590 740H1060V880H590Z" c="#c98250" /><path d="M590 740H1060V762H590Z" fill="#e0a06a" />{[640, 760, 880, 1000].map((x, i) => <g key={x}><Sh d={`M${x - 40} 740q0 -44 40 -44t40 44z`} c={['#d99a50', '#c9783c', '#e8b46a', '#b8643c'][i]} /></g>)}<path d="M700 400V450M920 400V450" stroke="#5a2a30" strokeWidth={6} />{[700, 920].map((x) => <g key={x}><Sh d={`M${x - 46} 490Q${x - 40} 446 ${x} 446T${x + 46} 490Z`} c="#e8604c" /><circle cx={x} cy={494} r={14} fill="#fff8d8" /></g>)}<Sh d="M1120 450H1320V880H1120Z" c="#2f7f78" /><path d="M1146 480H1294V720H1146Z" fill="#bfe6e0" /><circle cx={1146} cy={770} r={11} fill="#ffd98a" />
+  <g><rect x={560} y={400} width={800} height={sh} fill="#9aa5b4" />{Array.from({length: 15}, (_, i) => { const y = 400 + sh - (i + 1) * 34; return y > 370 && <g key={i}><rect x={560} y={y} width={800} height={30} fill="#b5bfcc" /><rect x={560} y={y + 24} width={800} height={10} fill="#7d8998" /></g>; })}<rect x={900} y={400 + sh - 24} width={120} height={14} rx={7} fill="#4a5563" /></g></g><rect x={540} y={378} width={840} height={34} rx={8} fill="#7d8998" />
+<g>{Array.from({length: 10}, (_, i) => { const x0 = 510 + i * 90, x1 = x0 + 90, d = 20 + aw * 130, s = 1 + aw * 0.09, a = 960 + (x0 - 960) * s, b = 960 + (x1 - 960) * s, y = 350 + d; return <g key={i}><path d={`M${x0} 344H${x1}L${b} ${y}H${a}Z`} fill={i % 2 ? '#fff3dc' : '#e8604c'} /><path d={`M${a} ${y}H${b}V${y + 20}Q${(a + b) / 2} ${y + 56 + wave(t, 3, i * 0.1) * 5} ${a} ${y + 20}Z`} fill={i % 2 ? '#f0dcbc' : '#c9483a'} /></g>; })}</g>
+{[[500, 0], [1430, 1]].map(([x, k]) => <g key={x} transform={`translate(${x} 900)`}><Sh d="M-50 0L-62 -80H62L50 0Z" c="#a8643c" />{[-40, -14, 14, 40].map((q, i) => <g key={q} transform={`translate(${q * 0.6} -80) rotate(${q * 0.8 + wave(t, 2, i * 0.2 + k * 0.3) * 4})`}><path d="M0 0V-76" stroke="#3f8a55" strokeWidth={8} /><path d="M0 -30q24 -24 40 -14q-8 26 -40 14z" fill="#5fa86a" /><g transform={`translate(0 -84) scale(${0.6 + 0.4 * lt})`}>{[0, 72, 144, 216, 288].map((w) => <ellipse key={w} cy={-15} rx={12} ry={17} fill={i % 2 ? '#ffb13c' : '#ff7f9a'} transform={`rotate(${w})`} />)}<circle r={9} fill="#fff3dc" /></g></g>)}</g>)}
+      </svg>
+    </AbsoluteFill>
+  );
+};

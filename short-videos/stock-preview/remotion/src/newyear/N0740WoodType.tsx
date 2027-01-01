@@ -1,0 +1,26 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W} from '../lib';
+
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const ss = (a: number, b: number, v: number) => { const q = Math.max(0, Math.min(1, (v - a) / (b - a))); return q * q * (3 - 2 * q); };
+const md = (v: number, m = 1) => ((v % m) + m) % m;
+/** Digit blok padat (evenodd), kotak 100×160. */
+const BF: Record<number, string> = {2: 'M0 50V30Q0 0 30 0H70Q100 0 100 30V62Q100 78 88 88L40 126H100V160H0V122L66 68V40Q66 32 58 32H42Q34 32 34 40V50Z', 0: 'M30 0H70Q100 0 100 30V130Q100 160 70 160H30Q0 160 0 130V30Q0 0 30 0ZM34 42V118Q34 128 44 128H56Q66 128 66 118V42Q66 32 56 32H44Q34 32 34 42Z', 8: 'M30 0H70Q98 0 98 28V56Q98 72 86 79Q100 86 100 104V130Q100 160 70 160H30Q0 160 0 130V104Q0 86 14 79Q2 72 2 56V28Q2 0 30 0ZM36 38V56Q36 64 44 64H56Q64 64 64 56V38Q64 30 56 30H44Q36 30 36 38ZM34 102V120Q34 130 44 130H56Q66 130 66 120V102Q66 94 56 94H44Q34 94 34 102Z'};
+const YR = [2, 0, 2, 8];
+
+/** Huruf kayu cetak 2028 digelek dakwat merah oleh roller. */
+export const N0740WoodType: React.FC = () => {
+  const t = useT();
+  const T = md(t + 0.5), go = ss(0.04, 0.44, T) - ss(0.56, 0.96, T), x = 60 + go * 1800, dir = T < 0.5 ? 1 : -1, ink = (X: number) => (T < 0.5 ? ss(X - 60, X + 60, x) : ss(X - 60, X + 60, x));
+  return (
+    <AbsoluteFill style={{background: '#3a2a20'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+<defs><pattern id="w" width="260" height="70" patternUnits="userSpaceOnUse"><rect width="260" height="70" fill="#dfae70" /><path d="M0 12Q80 4 140 14T260 10M0 30Q90 22 150 32T260 28M0 50Q70 44 150 52T260 48M0 64H260" stroke="#c48d4c" strokeWidth="3.4" fill="none" /></pattern><pattern id="f" width="300" height="60" patternUnits="userSpaceOnUse"><rect width="300" height="60" fill="#6b4630" /><path d="M0 14Q120 6 300 16M0 38Q140 30 300 40" stroke="#563522" strokeWidth="5" fill="none" /></pattern><linearGradient id="r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#4a0c10" /><stop offset="0.35" stopColor="#d2323a" /><stop offset="0.5" stopColor="#f0656a" /><stop offset="1" stopColor="#5c0f14" /></linearGradient><linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#8a5526" /><stop offset="0.4" stopColor="#e0a862" /><stop offset="1" stopColor="#7a4519" /></linearGradient><linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#ffe7c0" stopOpacity="0.28" /><stop offset="1" stopColor="#140a06" stopOpacity="0.45" /></linearGradient></defs>
+<rect width={W} height={H} fill="url(#f)" /><rect width={W} height={H} fill="url(#s)" /><rect x={90} y={70} width={1740} height={850} rx={12} fill="#140a06" opacity={0.5} transform="translate(14 20)" /><rect x={90} y={70} width={1740} height={850} rx={12} fill="#5a626a" /><rect x={110} y={90} width={1700} height={810} rx={6} fill="#2c3238" />{[[130, 104, 1660, 40], [130, 846, 1660, 40]].map(([a, b, c, d], i) => <rect key={i} x={a} y={b} width={c} height={d} fill="url(#w)" />)}{[150, 560, 960, 1360, 1750].map((a) => <rect key={a} x={a} y={156} width={22} height={678} fill="#8f989f" />)}
+{YR.map((d, n) => { const X = 190 + n * 400, k = ink(X + 185); return <g key={n} transform={`translate(${X} 160)`}><rect x={6} y={8} width={346} height={664} rx={8} fill="#140a06" opacity={0.5} /><rect width={346} height={664} rx={8} fill="#a8763e" /><rect x={8} y={8} width={330} height={648} rx={6} fill="#8f6130" /><g transform="translate(33 40) scale(2.8 3.64)"><path d={BF[d]} fillRule="evenodd" fill="#4a2e14" transform="translate(3.4 3.8)" /><clipPath id={'c' + n}><path d={BF[d]} clipRule="evenodd" /></clipPath><g clipPath={`url(#c${n})`}><rect width={100} height={160} fill="#dfae70" /><g transform={`scale(${1 / 2.8} ${1 / 3.64})`}><rect width={290} height={590} fill="url(#w)" /></g><rect width={100 * cl((x - X - 33) / 280)} height={160} fill="#c2242e" opacity={0.96} /><path d={Array.from({length: 16}, (_, i) => `M0 ${4 + i * 10}H100`).join('')} stroke="#e85a60" strokeWidth={1.4} opacity={0.35 * k} /><path d="M14 20L40 12M20 148L70 142" stroke="#fff" strokeWidth={3} opacity={0.2 + 0.3 * k} /></g></g></g>; })}
+<g transform={`translate(${x} 0)`}><rect x={-66} y={110} width={150} height={760} rx={10} fill="#140a06" opacity={0.45} transform="translate(22 24)" /><rect x={-74} y={100} width={148} height={760} rx={16} fill="url(#r)" />{Array.from({length: 9}, (_, i) => { const u = md(i / 9 + (x / 465) * 1), a = u * Math.PI, X = -Math.cos(a) * 72; return <rect key={i} x={X - 3 * Math.sin(a)} y={106} width={6 * Math.sin(a) + 1} height={748} fill="#fff" opacity={0.16 * Math.sin(a)} />; })}<path d="M-20 92H20V60Q20 30 60 30H110M-20 868H20" stroke="#8f989f" strokeWidth={0} fill="none" /><path d="M0 100V60Q0 30 40 30H150Q190 30 190 70V890Q190 930 150 930H40Q10 930 0 900V860" stroke="#2c3238" strokeWidth={30} fill="none" /><path d="M0 100V60Q0 30 40 30H150Q190 30 190 70V890Q190 930 150 930H40Q10 930 0 900V860" stroke="#c9d1d8" strokeWidth={17} fill="none" /><rect x={186} y={420} width={270} height={120} rx={54} fill="#140a06" opacity={0.4} transform="translate(14 22)" /><rect x={176} y={428} width={280} height={104} rx={50} fill="#e0a862" /><rect x={176} y={440} width={270} height={30} rx={15} fill="#f4cf98" opacity={0.7} /></g>
+      </svg>
+    </AbsoluteFill>
+  );
+};
