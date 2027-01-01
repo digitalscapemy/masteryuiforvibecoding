@@ -25,8 +25,8 @@ const gl = (c: C, x: number, y: number, r: number, col: string, o = 1, add = tru
   const a = c.globalAlpha, m = c.globalCompositeOperation; c.globalAlpha = a * cl(o); if (add) c.globalCompositeOperation = 'lighter'; c.drawImage(s, x - r, y - r, r * 2, r * 2); c.globalAlpha = a; c.globalCompositeOperation = m;
 };
 const vg = (c: C, o = 0.35, col = '#000000') => { const g = c.createRadialGradient(W / 2, H * 0.48, H * 0.42, W / 2, H / 2, W * 0.66); g.addColorStop(0, al(col, 0)); g.addColorStop(1, al(col, o)); c.fillStyle = g; c.fillRect(0, 0, W, H); };
-/** Lukis kabur: hanya untuk lapisan pegun yang dicache. */
-const bl = (c: C, px: number, f: () => void) => { c.save(); c.filter = `blur(${px * 2}px)`; f(); c.restore(); };
+/** Lapisan kabur: dilukis pada 1/4 saiz, dikaburkan sekali, dibesarkan semula. Untuk lapisan pegun sahaja. */
+const bl = (c: C, px: number, f: (c: C) => void) => { const [e, g] = mk(W / 2, H / 2), [e2, g2] = mk(W / 2, H / 2), m = c.getTransform(); g.setTransform(m.a / 4, m.b / 4, m.c / 4, m.d / 4, m.e / 4, m.f / 4); g.lineCap = g.lineJoin = 'round'; f(g); g2.filter = `blur(${px / 2}px)`; g2.drawImage(e, 0, 0); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.imageSmoothingQuality = 'high'; c.drawImage(e2, 0, 0, W * 2, H * 2); c.restore(); };
 const ln = (c: C, x0: number, y0: number, x1: number, y1: number, s: Ink, w = 3) => { c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.strokeStyle = s as string; c.lineWidth = w; c.stroke(); };
 /** Kanvas 4K deterministik; lapisan pegun bg dilukis sekali sahaja. */
 const stage = (bg: ((c: C) => void) | null, draw: (c: C, t: number) => void): React.FC => {
@@ -45,7 +45,7 @@ const stage = (bg: ((c: C) => void) | null, draw: (c: C, t: number) => void): Re
   };
 };
 
-const bg = (c: C) => { c.fillStyle = lg(c, 0, 0, 0, H, '#010503', '#03120b', '#020806'); c.fillRect(0, 0, W, H); bl(c, 60, () => el(c, 960, 640, 760, 130, '#0f5a3566')); P(c, 'M0 800H1920V1080H0Z', lg(c, 0, 800, 0, H, '#06251a', '#010403')); for (let i = 0; i < 4; i++) P(c, `M${-40 + i * 90} ${560 + i * 44}Q960 ${640 + i * 40} ${1960 - i * 90} ${560 + i * 44}V${590 + i * 44}Q960 ${670 + i * 40} ${-40 + i * 90} ${590 + i * 44}Z`, al('#0d3a26', 0.35)); rr(c, 300, 772, 1320, 30, 6, '#04140d', '#14593a', 2); for (let i = 0; i < 9; i++) { rr(c, 380 + i * 145 - 24, 744, 48, 30, 6, '#0a1d15', '#1c6b47', 2); } };
+const bg = (c: C) => { c.fillStyle = lg(c, 0, 0, 0, H, '#010503', '#03120b', '#020806'); c.fillRect(0, 0, W, H); bl(c, 60, (c) => el(c, 960, 640, 760, 130, '#0f5a3566')); P(c, 'M0 800H1920V1080H0Z', lg(c, 0, 800, 0, H, '#06251a', '#010403')); for (let i = 0; i < 4; i++) P(c, `M${-40 + i * 90} ${560 + i * 44}Q960 ${640 + i * 40} ${1960 - i * 90} ${560 + i * 44}V${590 + i * 44}Q960 ${670 + i * 40} ${-40 + i * 90} ${590 + i * 44}Z`, al('#0d3a26', 0.35)); rr(c, 300, 772, 1320, 30, 6, '#04140d', '#14593a', 2); for (let i = 0; i < 9; i++) { rr(c, 380 + i * 145 - 24, 744, 48, 30, 6, '#0a1d15', '#1c6b47', 2); } };
 const beam = (c: C, x: number, y: number, a: number, L: number, col: string, o: number) => { const X = x + Math.cos(a) * L, Y = y + Math.sin(a) * L; const g = (q: number) => lg(c, x, y, X, Y, al(col, q), al(col, q * 0.55), al(col, 0.0)); ln(c, x, y, X, Y, g(o * 0.1), 26); ln(c, x, y, X, Y, g(o * 0.28), 9); ln(c, x, y, X, Y, g(o), 2.6); };
 const draw = (c: C, t: number) => {
   c.globalCompositeOperation = 'lighter'; const B = 0.75 + 0.25 * Math.exp(-4 * fr(t * 20));

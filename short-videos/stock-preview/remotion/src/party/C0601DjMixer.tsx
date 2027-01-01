@@ -27,8 +27,8 @@ const sd = (c: C, x: number, y: number, rx: number, ry: number, o = 0.4, col = '
 const vg = (c: C, o = 0.35, col = '#000000') => { const g = c.createRadialGradient(W / 2, H * 0.48, H * 0.42, W / 2, H / 2, W * 0.66); g.addColorStop(0, al(col, 0)); g.addColorStop(1, al(col, o)); c.fillStyle = g; c.fillRect(0, 0, W, H); };
 /** Tekstur bintik pegun (kertas/kanvas/pasir). */
 const nz = (c: C, o = 0.06, seed = 3, px = 2, x = 0, y = 0, w = W, h = H) => { const r = mulberry32(seed), [e, g] = mk(256, 256), d = g.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { const v = r() > 0.5 ? 255 : 0; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = r() * r() * 255 * o; } g.putImageData(d, 0, 0); c.save(); c.beginPath(); c.rect(x, y, w, h); c.clip(); c.scale(px / 2, px / 2); c.fillStyle = c.createPattern(e, 'repeat')!; c.fillRect(x * 2 / px, y * 2 / px, w * 2 / px, h * 2 / px); c.restore(); };
-/** Lukis kabur: hanya untuk lapisan pegun yang dicache. */
-const bl = (c: C, px: number, f: () => void) => { c.save(); c.filter = `blur(${px * 2}px)`; f(); c.restore(); };
+/** Lapisan kabur: dilukis pada 1/4 saiz, dikaburkan sekali, dibesarkan semula. Untuk lapisan pegun sahaja. */
+const bl = (c: C, px: number, f: (c: C) => void) => { const [e, g] = mk(W / 2, H / 2), [e2, g2] = mk(W / 2, H / 2), m = c.getTransform(); g.setTransform(m.a / 4, m.b / 4, m.c / 4, m.d / 4, m.e / 4, m.f / 4); g.lineCap = g.lineJoin = 'round'; f(g); g2.filter = `blur(${px / 2}px)`; g2.drawImage(e, 0, 0); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.imageSmoothingQuality = 'high'; c.drawImage(e2, 0, 0, W * 2, H * 2); c.restore(); };
 /** Bayang jatuh kertas. */
 const dsh = (c: C, dx: number, dy: number, b: number, col: string, f: () => void) => { c.save(); c.shadowColor = col; c.shadowBlur = b * 2; c.shadowOffsetX = dx * 2; c.shadowOffsetY = dy * 2; f(); c.restore(); };
 const ln = (c: C, x0: number, y0: number, x1: number, y1: number, s: Ink, w = 3) => { c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.strokeStyle = s as string; c.lineWidth = w; c.stroke(); };
@@ -52,7 +52,7 @@ const stage = (bg: ((c: C) => void) | null, draw: (c: C, t: number) => void): Re
 const X = [1010, 1180, 1350, 1520], BEAT = 20;
 const bg = (c: C) => {
   c.fillStyle = lg(c, 0, 0, W, H, '#0b0d16', '#151829', '#0a0b12'); c.fillRect(0, 0, W, H);
-  bl(c, 60, () => { el(c, 300, 180, 420, 200, '#12566e88'); el(c, 1700, 1000, 520, 220, '#7a185566'); });
+  bl(c, 60, (c) => { el(c, 300, 180, 420, 200, '#12566e88'); el(c, 1700, 1000, 520, 220, '#7a185566'); });
   c.translate(W / 2, H / 2); c.rotate(-0.1); c.translate(-W / 2, -H / 2);
   dsh(c, 24, 40, 50, '#000000cc', () => rr(c, 800, -120, 940, 1360, 34, '#1b1e2a'));
   rr(c, 800, -120, 940, 1360, 34, lg(c, 800, 0, 1740, 1000, '#343a4d', '#20232f', '#14161f'), '#4b5269', 3);

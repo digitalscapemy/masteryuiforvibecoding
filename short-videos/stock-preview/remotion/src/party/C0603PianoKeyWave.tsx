@@ -26,8 +26,8 @@ const gl = (c: C, x: number, y: number, r: number, col: string, o = 1, add = tru
   const a = c.globalAlpha, m = c.globalCompositeOperation; c.globalAlpha = a * cl(o); if (add) c.globalCompositeOperation = 'lighter'; c.drawImage(s, x - r, y - r, r * 2, r * 2); c.globalAlpha = a; c.globalCompositeOperation = m;
 };
 const vg = (c: C, o = 0.35, col = '#000000') => { const g = c.createRadialGradient(W / 2, H * 0.48, H * 0.42, W / 2, H / 2, W * 0.66); g.addColorStop(0, al(col, 0)); g.addColorStop(1, al(col, o)); c.fillStyle = g; c.fillRect(0, 0, W, H); };
-/** Lukis kabur: hanya untuk lapisan pegun yang dicache. */
-const bl = (c: C, px: number, f: () => void) => { c.save(); c.filter = `blur(${px * 2}px)`; f(); c.restore(); };
+/** Lapisan kabur: dilukis pada 1/4 saiz, dikaburkan sekali, dibesarkan semula. Untuk lapisan pegun sahaja. */
+const bl = (c: C, px: number, f: (c: C) => void) => { const [e, g] = mk(W / 2, H / 2), [e2, g2] = mk(W / 2, H / 2), m = c.getTransform(); g.setTransform(m.a / 4, m.b / 4, m.c / 4, m.d / 4, m.e / 4, m.f / 4); g.lineCap = g.lineJoin = 'round'; f(g); g2.filter = `blur(${px / 2}px)`; g2.drawImage(e, 0, 0); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.imageSmoothingQuality = 'high'; c.drawImage(e2, 0, 0, W * 2, H * 2); c.restore(); };
 /** Kamera perspektif: yaw, pitch, jarak, fokus, pusat skrin. y ke atas. */
 const cam = (ya: number, pi: number, d: number, f: number, cx = W / 2, cy = H / 2) => { const a = Math.cos(ya), b = Math.sin(ya), e = Math.cos(pi), g = Math.sin(pi); return (x: number, y: number, z: number) => { const X = x * a - z * b, Z = x * b + z * a, Y = y * e + Z * g, D = Math.max(1, d - y * g + Z * e), k = f / D; return [cx + X * k, cy - Y * k, D, k]; }; };
 const ln = (c: C, x0: number, y0: number, x1: number, y1: number, s: Ink, w = 3) => { c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.strokeStyle = s as string; c.lineWidth = w; c.stroke(); };
@@ -49,7 +49,7 @@ const stage = (bg: ((c: C) => void) | null, draw: (c: C, t: number) => void): Re
 };
 
 const V = cam(-0.5, 0.52, 1150, 1500, 900, 590), N = 24, KW = 74;
-const bg = (c: C) => { c.fillStyle = lg(c, 0, 0, 0, H, '#0a0706', '#1a0f0a', '#2a170c'); c.fillRect(0, 0, W, H); bl(c, 50, () => { el(c, 500, 120, 300, 90, '#8a4a1a55'); el(c, 1500, 60, 380, 120, '#a8621f55'); }); const r = mulberry32(8); for (let i = 0; i < 26; i++) { const x = r() * W, y = r() * 380, s = 14 + r() * 44; el(c, x, y, s, s, al('#ffb455', 0.03 + r() * 0.07), al('#ffd08a', 0.1), 2); } };
+const bg = (c: C) => { c.fillStyle = lg(c, 0, 0, 0, H, '#0a0706', '#1a0f0a', '#2a170c'); c.fillRect(0, 0, W, H); bl(c, 50, (c) => { el(c, 500, 120, 300, 90, '#8a4a1a55'); el(c, 1500, 60, 380, 120, '#a8621f55'); }); const r = mulberry32(8); for (let i = 0; i < 26; i++) { const x = r() * W, y = r() * 380, s = 14 + r() * 44; el(c, x, y, s, s, al('#ffb455', 0.03 + r() * 0.07), al('#ffd08a', 0.1), 2); } };
 const q = (c: C, a: number[][], f: string | CanvasGradient) => pl(c, a.map((p) => V(p[0], p[1], p[2])), f);
 const draw = (c: C, t: number) => {
   const pr = (i: number) => { let s = 0; for (const [k, o] of [[1, 0], [1, 0.5]]) { const d = (((i / (N + 6) - k * t * 1 - o) % 1) + 1.5) % 1 - 0.5; s += Math.exp(-((d / 0.055) ** 2)); } return cl(s); };

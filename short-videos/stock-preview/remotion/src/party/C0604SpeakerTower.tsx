@@ -30,8 +30,8 @@ const sd = (c: C, x: number, y: number, rx: number, ry: number, o = 0.4, col = '
 const vg = (c: C, o = 0.35, col = '#000000') => { const g = c.createRadialGradient(W / 2, H * 0.48, H * 0.42, W / 2, H / 2, W * 0.66); g.addColorStop(0, al(col, 0)); g.addColorStop(1, al(col, o)); c.fillStyle = g; c.fillRect(0, 0, W, H); };
 /** Tekstur bintik pegun (kertas/kanvas/pasir). */
 const nz = (c: C, o = 0.06, seed = 3, px = 2, x = 0, y = 0, w = W, h = H) => { const r = mulberry32(seed), [e, g] = mk(256, 256), d = g.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { const v = r() > 0.5 ? 255 : 0; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = r() * r() * 255 * o; } g.putImageData(d, 0, 0); c.save(); c.beginPath(); c.rect(x, y, w, h); c.clip(); c.scale(px / 2, px / 2); c.fillStyle = c.createPattern(e, 'repeat')!; c.fillRect(x * 2 / px, y * 2 / px, w * 2 / px, h * 2 / px); c.restore(); };
-/** Lukis kabur: hanya untuk lapisan pegun yang dicache. */
-const bl = (c: C, px: number, f: () => void) => { c.save(); c.filter = `blur(${px * 2}px)`; f(); c.restore(); };
+/** Lapisan kabur: dilukis pada 1/4 saiz, dikaburkan sekali, dibesarkan semula. Untuk lapisan pegun sahaja. */
+const bl = (c: C, px: number, f: (c: C) => void) => { const [e, g] = mk(W / 2, H / 2), [e2, g2] = mk(W / 2, H / 2), m = c.getTransform(); g.setTransform(m.a / 4, m.b / 4, m.c / 4, m.d / 4, m.e / 4, m.f / 4); g.lineCap = g.lineJoin = 'round'; f(g); g2.filter = `blur(${px / 2}px)`; g2.drawImage(e, 0, 0); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.imageSmoothingQuality = 'high'; c.drawImage(e2, 0, 0, W * 2, H * 2); c.restore(); };
 const ln = (c: C, x0: number, y0: number, x1: number, y1: number, s: Ink, w = 3) => { c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.strokeStyle = s as string; c.lineWidth = w; c.stroke(); };
 /** Kanvas 4K deterministik; lapisan pegun bg dilukis sekali sahaja. */
 const stage = (bg: ((c: C) => void) | null, draw: (c: C, t: number) => void): React.FC => {
@@ -52,7 +52,7 @@ const stage = (bg: ((c: C) => void) | null, draw: (c: C, t: number) => void): Re
 
 const S = [[250, 760, 420, 400, 2], [250, 430, 420, 320, 1], [250, 150, 420, 270, 3], [690, 800, 360, 360, 1], [690, 520, 360, 270, 3]];
 const bg = (c: C) => {
-  c.fillStyle = lg(c, 0, 0, W, 0, '#160b07', '#2b1208', '#0b0605'); c.fillRect(0, 0, W, H); for (let i = 0; i < 9; i++) { rr(c, 1020 + i * 110, 60, 84, 560, 4, al('#3a1a0c', 0.5)); } bl(c, 70, () => { el(c, 1250, 420, 420, 300, '#c24d0f44'); el(c, 1250, 420, 200, 150, '#ff8a2b44'); });
+  c.fillStyle = lg(c, 0, 0, W, 0, '#160b07', '#2b1208', '#0b0605'); c.fillRect(0, 0, W, H); for (let i = 0; i < 9; i++) { rr(c, 1020 + i * 110, 60, 84, 560, 4, al('#3a1a0c', 0.5)); } bl(c, 70, (c) => { el(c, 1250, 420, 420, 300, '#c24d0f44'); el(c, 1250, 420, 200, 150, '#ff8a2b44'); });
   P(c, 'M0 1000H1920V1080H0Z', lg(c, 0, 1000, 0, 1080, '#3a1b0d', '#0d0604')); sd(c, 640, 1040, 760, 60, 0.9); nz(c, 0.05);
   S.forEach(([x, y, w, h]) => { const Y = y - 120 + (y > 700 ? 0 : 20); rr(c, x - 20, Y, w, h, 16, lg(c, x, 0, x + w, 0, '#1d1a1a', '#2e2928', '#4a2a18'), '#000', 3); rr(c, x - 6, Y + 14, w - 28, h - 28, 10, null, '#ffffff12', 3); ln(c, x + w - 22, Y + 12, x + w - 22, Y + h - 12, '#ff9a4a', 3); [[18, 18], [w - 58, 18], [18, h - 18], [w - 58, h - 18]].forEach(([a, b]) => el(c, x + a - 6, Y + b, 6, 6, '#6e6460')); });
 };

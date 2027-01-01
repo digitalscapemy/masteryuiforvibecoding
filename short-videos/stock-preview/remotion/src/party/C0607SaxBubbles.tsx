@@ -31,8 +31,8 @@ const gl = (c: C, x: number, y: number, r: number, col: string, o = 1, add = tru
 /** Bayang sentuh lembut. */
 const sd = (c: C, x: number, y: number, rx: number, ry: number, o = 0.4, col = '#000000') => { c.save(); c.translate(x, y); c.scale(rx, ry); c.fillStyle = rg(c, 0, 0, 1, al(col, o), al(col, o * 0.62), al(col, o * 0.2), al(col, 0)); c.fillRect(-1, -1, 2, 2); c.restore(); };
 const vg = (c: C, o = 0.35, col = '#000000') => { const g = c.createRadialGradient(W / 2, H * 0.48, H * 0.42, W / 2, H / 2, W * 0.66); g.addColorStop(0, al(col, 0)); g.addColorStop(1, al(col, o)); c.fillStyle = g; c.fillRect(0, 0, W, H); };
-/** Lukis kabur: hanya untuk lapisan pegun yang dicache. */
-const bl = (c: C, px: number, f: () => void) => { c.save(); c.filter = `blur(${px * 2}px)`; f(); c.restore(); };
+/** Lapisan kabur: dilukis pada 1/4 saiz, dikaburkan sekali, dibesarkan semula. Untuk lapisan pegun sahaja. */
+const bl = (c: C, px: number, f: (c: C) => void) => { const [e, g] = mk(W / 2, H / 2), [e2, g2] = mk(W / 2, H / 2), m = c.getTransform(); g.setTransform(m.a / 4, m.b / 4, m.c / 4, m.d / 4, m.e / 4, m.f / 4); g.lineCap = g.lineJoin = 'round'; f(g); g2.filter = `blur(${px / 2}px)`; g2.drawImage(e, 0, 0); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.imageSmoothingQuality = 'high'; c.drawImage(e2, 0, 0, W * 2, H * 2); c.restore(); };
 /** Kanvas 4K deterministik; lapisan pegun bg dilukis sekali sahaja. */
 const stage = (bg: ((c: C) => void) | null, draw: (c: C, t: number) => void): React.FC => {
   let still: HTMLCanvasElement | null = null;
@@ -60,7 +60,7 @@ const sax = (c: C) => {
   for (let i = 0; i < 9; i++) { const u = 0.36 + i * 0.045, [x, y] = BZ(u), r = 24 + i * 1.5; sd(c, x - 24, y + 12, r * 1.2, r * 1.2, 0.5); el(c, x - 30, y, r, r, lg(c, x - 50, y - 24, x, y + 24, '#fff4c4', '#cf8f26', '#7c450e'), '#5a300a', 2); el(c, x - 30, y, r * 0.55, r * 0.55, lg(c, x - 40, y - 12, x - 20, y + 12, '#a3661a', '#ffe79a')); }
   const rod = [[1090, 330], [1150, 560], [1215, 820]]; cv(c, rod, '#7a450f', 11); cv(c, rod.map((p) => [p[0] - 2, p[1] - 2]), '#ffe9a6', 4); cv(c, [[1330, 560], [1390, 700], [1440, 760]], '#8a5212', 10);
 };
-const bg = (c: C) => { c.fillStyle = rg(c, 1350, 420, 1400, '#1c3468', '#0d1a3a', '#050a18'); c.fillRect(0, 0, W, H); c.globalCompositeOperation = 'lighter'; pl(c, [[1250, -20], [1450, -20], [1900, 1080], [880, 1080]], lg(c, 0, 0, 0, H, '#5f8cff55', '#5f8cff11')); c.globalCompositeOperation = 'source-over'; bl(c, 40, () => { el(c, 500, 900, 700, 120, '#3b62b02a'); el(c, 1500, 980, 600, 90, '#6f97e02a'); }); sd(c, 1380, 1050, 420, 50, 0.7); sax(c); };
+const bg = (c: C) => { c.fillStyle = rg(c, 1350, 420, 1400, '#1c3468', '#0d1a3a', '#050a18'); c.fillRect(0, 0, W, H); c.globalCompositeOperation = 'lighter'; pl(c, [[1250, -20], [1450, -20], [1900, 1080], [880, 1080]], lg(c, 0, 0, 0, H, '#5f8cff55', '#5f8cff11')); c.globalCompositeOperation = 'source-over'; bl(c, 40, (c) => { el(c, 500, 900, 700, 120, '#3b62b02a'); el(c, 1500, 980, 600, 90, '#6f97e02a'); }); sd(c, 1380, 1050, 420, 50, 0.7); sax(c); };
 const draw = (c: C, t: number) => {
   for (let i = 0; i < 14; i++) { const u = fr(t + i * 0.618), x = 200 + ((i * 411) % 1700) + 120 * wave(t, 1, i * 0.2), y = 1000 - u * 620; gl(c, x, y, 260 + (i % 4) * 60, '#3e66b8', Math.sin(PI * u) * 0.13); }
   for (let i = 0; i < 34; i++) { const u = fr(t * (i % 3 === 0 ? 2 : 1) + i * 0.618), s = 1 - Math.pow(1 - u, 2), x = 1555 + (((i * 37) % 21) - 10) * 7 * (0.6 + s * 1.2) - s * (120 + ((i * 53) % 420)) + 26 * wave(t, 2, i * 0.37), y = 556 - s * (430 + ((i * 29) % 160)), r = (9 + ((i * 17) % 26)) * ss(0, 0.12, u) * (1 - ss(0.9, 1, u) * 0.4), o = ss(0, 0.05, u) * (1 - ss(0.86, 1, u)); if (o < 0.01) continue;
