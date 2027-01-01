@@ -53,7 +53,7 @@ const flight = (u: number, h0 = 2.6, hm = 3, ub = 0.74, hb = 1) => { if (u < ub)
 const rally = (t: number, n = 4) => { const q = fr(t) * n, i = Math.floor(q) % 2, u = q % 1; return [i ? 1 - 2 * u : -1 + 2 * u, u, i ? -1 : 1]; };
 
 export const P0238CameraDrone = () => {
-  const t = useT(), P = cam({eye: [-30, 54, -66], at: [2, 0, 4], f: 1180, cx: 900, cy: 610}), a = TAU * t, dx = 30 * Math.sin(a), dz = 26 * Math.sin(2 * a) * 0.8, dy = 24 + 2 * wave(t, 2), D = P(dx, dy, dz), vx = Math.cos(a), vz = Math.cos(2 * a) * 1.6, [s, u, d] = rally(t, 4), b = P(d * s * 4, flight(u, 2.5, 4), s * 17), h = P(d * s * 4, 0, s * 17);
+  const t = useT(), P = cam({eye: [-30, 54, -66], at: [2, 0, 4], f: 1180, cx: 900, cy: 610}), a = TAU * t, dx = 30 * Math.sin(a), dz = 26 * Math.sin(2 * a) * 0.8, dy = 24 + 2 * wave(t, 2), D = P(dx, dy, dz), vx = Math.cos(a), vz = Math.cos(2 * a) * 1.6, [s, u, d] = rally(t, 4), b = P(s * 4, flight(u, 2.5, 4), s * 17), h = P(s * 4, 0, s * 17);
   const pth = arr(61, (i: number) => { const q = (i / 60) * TAU; return [30 * Math.sin(q), 24, 20.8 * Math.sin(2 * q)]; }), tx = dx * 0.3, tz = dz * 0.3, cone = arr(4, (i: number) => { const q = [[-9, -6], [9, -6], [9, 6], [-9, 6]][i]; return [tx + q[0], 0, tz + q[1]]; });
   return <S bg="#f3a05a"><path d={flr(P, -140, -62, 140, 190)} fill="#1d7f80" />{arr(9, (i: number) => <path key={i} d={flr(P, -140, -60 + i * 28, 140, -46 + i * 28)} fill="#23898a" />)}
     <path d={flr(P, -32, -44, 32, 44)} fill="#17686b" /><Court P={P} ap="#f3a05a" c="#135a66" k="#ef6a3c" ax={16} az={30} w={0.32} />

@@ -60,7 +60,7 @@ const rally = (t: number, n = 4) => { const q = fr(t) * n, i = Math.floor(q) % 2
 const P = cam({eye: [-50, 46, -50], at: [0, 0, 0], ortho: 16.5, cx: 1090, cy: 610});
 const BK = (() => { const o: A = []; for (let k = 0; k < 4; k++) for (let i = 0; i < 9; i++) o.push({x: 19 + k * 5, z: -28 + i * 7, h: 2.6 + k * 2.6, k, d: 7, w: 5}); for (let k = 0; k < 4; k++) for (let i = 0; i < 5; i++) o.push({x: -14 + i * 7, z: 36 + k * 5, h: 2.6 + k * 2.6, k, d: 5, w: 7, e: 1}); const r = mulberry32(5); o.forEach((q: A, i: number) => { q.on = 0.02 + q.k * 0.085 + r() * 0.1 + (q.e ? 0.03 : 0); q.i = i; }); return o.sort((a: A, b: A) => b.x + b.z - a.x - a.z); })();
 export const P0236GrandstandBlocks = () => {
-  const t = fr(useT() + 0.52), [s, u, d] = rally(t, 4), b = P(d * s * 4, flight(u, 2.5, 4), s * 17), h = P(d * s * 4, 0, s * 17);
+  const t = fr(useT() + 0.52), [s, u, d] = rally(t, 4), b = P(s * 4, flight(u, 2.5, 4), s * 17), h = P(s * 4, 0, s * 17);
   return <S bg="#eef1ec"><defs><LG id="bg" s={['#f8f9f5', '#dfe5dd']} /></defs><R f="url(#bg)" /><path d={arr(40, (i: number) => pg(P, [[-120 + i * 8, 0, -120], [-120 + i * 8, 0, 200]], false) + pg(P, [[-120, 0, -120 + i * 8], [200, 0, -120 + i * 8]], false)).join('')} stroke="#d3dbd1" strokeWidth={2} />
     <path d={flr(P, -20, -35, 42, 58)} fill="#cfd8cf" />
     <Court P={P} ap="#1f8a85" c="#ef7c3c" k="#f6b25e" ax={15} az={29} w={0.4} />

@@ -55,7 +55,7 @@ const P = cam({eye: [0, 12, -50], at: [0, 7, 10], f: 1350, cy: 560});
 const rib = (z: number, q = 0) => arr(25, (i: number) => { const a = Math.PI * (i / 24); return [Math.cos(a) * (44 - q), 9 + Math.sin(a) * (25 - q), z]; });
 const DUST = (() => { const r = mulberry32(4); return arr(60, () => [r() * 60 - 30, 3 + r() * 20, r() * 50 - 20, r(), 1 + Math.floor(r() * 2)]); })();
 export const P0201HangarCourt = () => {
-  const t = useT(), o = 5 + 25 * (0.5 - 0.5 * Math.cos(TAU * t)), [s, u, d] = rally(t, 6), bz = s * 19, by = flight(u, 2.6, 4.4), b = P(s * 4 * d, by + 0.3, bz), sh = P(s * 4 * d, 0, bz);
+  const t = useT(), o = 5 + 25 * (0.5 - 0.5 * Math.cos(TAU * t)), [s, u, d] = rally(t, 6), bz = s * 19, by = flight(u, 2.6, 4.4), b = P(s * 4, by + 0.3, bz), sh = P(s * 4, 0, bz);
   const Z = 58, door = (sg: number, k: number) => { const a = sg * (k > 0.7 ? o * 0.9 + 0.2 : o * 0.45 + 14.5), w = sg * 15; return <g key={`${sg}${k}`}><path d={pg(P, [[a, 0, Z + k], [a + w, 0, Z + k], [a + w, 25, Z + k], [a, 25, Z + k]])} fill={k > 0.7 ? '#33506b' : '#2a435b'} /><path d={arr(7, (i: number) => flrv(a + (w * i) / 6, Z + k)).join('') } stroke="#1c2f42" strokeWidth={3} /><path d={pg(P, [[a + w * 0.1, 16, Z + k], [a + w * 0.9, 16, Z + k], [a + w * 0.9, 20, Z + k], [a + w * 0.1, 20, Z + k]])} fill="#f6b36a" opacity={0.75} /></g>; };
   return <S bg="#0f1d2b"><defs><LG id="sky" s={['#f0603f', '#ff9a4d', '#ffe0a0']} /><LG id="fl" s={['#b9743f', '#27445c', '#142433']} /><LG id="lt" s={['#ffe6ac', '#ffb25c']} o={[0.9, 0]} /><LG id="wl" s={['#16293b', '#35536c', '#16293b']} x={1} y={0} /></defs>
     <path d={pg(P, [...rib(Z), [-44, 0, Z], [44, 0, Z]])} fill="url(#sky)" />

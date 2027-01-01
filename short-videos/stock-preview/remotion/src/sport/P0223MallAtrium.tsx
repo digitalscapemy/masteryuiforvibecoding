@@ -55,7 +55,7 @@ const rally = (t: number, n = 4) => { const q = fr(t) * n, i = Math.floor(q) % 2
 
 const P = cam({eye: [0, 130, -10], at: [0, 0, 0], f: 1420, cy: 540});
 export const P0223MallAtrium = () => {
-  const t = useT(), [s, u, d] = rally(t, 4), b = P(d * s * 4, flight(u, 2.5, 4), s * 17), h = P(d * s * 4, 0, s * 17), fl = [12, 24, 36];
+  const t = useT(), [s, u, d] = rally(t, 4), b = P(s * 4, flight(u, 2.5, 4), s * 17), h = P(s * 4, 0, s * 17), fl = [12, 24, 36];
   const ring = (y: number, a: number, e: number, o: number) => pg(P, [[-a, y, -e], [a, y, -e], [a, y, e], [-a, y, e]]) + pg(P, [[-a - o, y, -e - o], [-a - o, y, e + o], [a + o, y, e + o], [a + o, y, -e - o]]);
   const lift = (x: number, z: number, ph: number, k: number) => { const y = 15 + 15 * wave(t, 1, ph); return <g key={k}><path d={[[-3.4, -3.4], [3.4, -3.4], [3.4, 3.4], [-3.4, 3.4]].map(([a, c]) => pg(P, [[x + a, 0, z + c], [x + a, 39, z + c]], false)).join('')} stroke="#9fb7c9" strokeWidth={4} /><Box P={P} x={x} y={y} z={z} w={6} h={7} d={6} c="#bfe3f2" top="#f4fbff" l="#8cc4dc" r="#6ba9c6" st="#5b8eab" /><circle cx={P(x, y + 7, z)[0]} cy={P(x, y + 7, z)[1]} r={9} fill="#ff7a5c" /></g>; };
   return <S bg="#dfe8ee"><path d={flr(P, -60, -50, 60, 50)} fill="#f1f4f5" /><path d={arr(21, (i: number) => pg(P, [[-60 + i * 6, 0, -50], [-60 + i * 6, 0, 50]], false) + pg(P, [[-60, 0, -50 + i * 5], [60, 0, -50 + i * 5]], false)).join('')} stroke="#dbe2e7" strokeWidth={3} />

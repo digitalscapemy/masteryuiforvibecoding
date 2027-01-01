@@ -51,7 +51,7 @@ const flight = (u: number, h0 = 2.6, hm = 3, ub = 0.74, hb = 1) => { if (u < ub)
 const rally = (t: number, n = 4) => { const q = fr(t) * n, i = Math.floor(q) % 2, u = q % 1; return [i ? 1 - 2 * u : -1 + 2 * u, u, i ? -1 : 1]; };
 
 export const P0216BroadcastCamera = () => {
-  const t = useT(), pan = wave(t, 1) * 9, P = cam({eye: [-40, 15, -30], at: [6, 2, 2], f: 1150, cx: 1180, cy: 640}), [s, u, d] = rally(t, 6), b = P(d * s * 5, flight(u, 2.5, 3.5), s * 18), Q = cam({eye: [0, 12, -44], at: [wave(t, 1) * 3, 1, 0], f: 260, cx: 0, cy: 10}), q = Q(d * s * 5, flight(u, 2.5, 3.5), s * 18);
+  const t = useT(), pan = wave(t, 1) * 9, P = cam({eye: [-40, 15, -30], at: [6, 2, 2], f: 1150, cx: 1180, cy: 640}), [s, u, d] = rally(t, 6), b = P(s * 5, flight(u, 2.5, 3.5), s * 18), Q = cam({eye: [0, 12, -44], at: [wave(t, 1) * 3, 1, 0], f: 260, cx: 0, cy: 10}), q = Q(s * 5, flight(u, 2.5, 3.5), s * 18);
   return <S bg="#0d3b45"><defs><LG id="bg" s={['#06262e', '#11535c', '#2a8a86']} /><RG id="hz" s={['#a8f0dc', '#3fb5a8', '#3fb5a8']} o={[0.55, 0.2, 0]} /></defs><R f="url(#bg)" /><ellipse cx={1250} cy={500} rx={900} ry={360} fill="url(#hz)" />
     {arr(7, (i: number) => <path key={i} d={`M${500 + i * 190} 0L${430 + i * 190 + wave(t, 1, i / 7) * 60} 700H${560 + i * 190 + wave(t, 1, i / 7) * 60}L${524 + i * 190} 0Z`} fill="#c9fff0" opacity={0.07} />)}
     {arr(7, (k: number) => <path key={k} d={`M560 ${392 + k * 18}H1920`} stroke="#0a333c" strokeWidth={12} strokeDasharray={`${9 + k} ${7 + k}`} />)}
