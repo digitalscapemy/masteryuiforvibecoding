@@ -1,37 +1,37 @@
 # superai-19: UI hologram, aliran data, gelombang, partikel (Z0901–Z0950)
-- Z0901-HologramManta: ikan pari hologram di atas projektor | sayap mengepak, garis imbas | bilik gelap | depan | hologram titik | sian, hitam | kiri
+- Z0901-HologramTriceratops: dinosaur tiga tanduk hologram di atas projektor | berjalan di tempat, garis imbas | bilik muzium | sisi | hologram titik | sian, hitam | kiri
 - Z0902-CanyonStream: sungai titik cahaya mengalir di ngarai | zarah mengalir ke arah kamera | ngarai malam | satu titik | partikel canvas | oren, nila | atas
-- Z0903-PaperSoundwaves: bentuk gelombang bunyi sebagai lapisan kertas | lapisan beralun paralaks | latar kertas | depan | papercut | senja lima warna | atas
-- Z0904-ParticleHummingbird: burung kelicap daripada partikel | sayap mengepak, zarah tercicir | gelap | sisi | partikel canvas | hijau, magenta | kiri
+- Z0903-TuningForkWaves: garpu tala memancar arka bunyi | bilah bergetar, arka merebak | latar krim | depan | papercut | merah, biru, krim | kanan
+- Z0904-ParticleRose: bunga ros daripada partikel | kelopak berpusar, zarah terlepas | gelap | depan | partikel canvas | merah, magenta | kiri
 - Z0905-ChladniSand: pasir pada plat getaran membentuk corak nod | corak bertukar antara mod | plat loyang | atas | simulasi sains | loyang, putih | kiri
-- Z0906-IronFilings: serbuk besi mengikut medan magnet | magnet berputar, jarum besi berpaling | kertas putih | atas | top-down | kelabu, merah | sudut
+- Z0906-EllipseBounce: foton melantun dalam rongga elips | sinar memantul membentuk sampul | papan putih | atas | top-down | merah, kelabu | sudut
 - Z0907-ArcReadout: paparan bulat berlapis arka dan tanda | arka berputar pelbagai kelajuan | ruang kosong | depan | HUD | ambar, hitam | kanan
 - Z0908-StackedPanels: panel kaca antara muka bertindih terpisah | lapisan naik dan rapat | pelantar | isometrik | exploded view | biru, putih | kanan
 - Z0909-PinScreen: papan pin logam bergelombang membentuk timbulan | pin keluar masuk seperti gelang | meja | condong | 3D canvas | keluli, biru | tepi
-- Z0910-SilkFlowField: medan aliran benang sutera | garis mengalir | penuh bingkai | depan | generatif garis | zamrud, pic | tiada
+- Z0910-StringArtCurves: seni benang pada paku membentuk parabola | benang berganti titik | papan | depan | generatif garis | zamrud, pic | tengah
 - Z0911-RippleTank: dua punca riak berinterferens | gelombang bersilang | tangki | atas | simulasi sains | biru laut | tiada
-- Z0912-PunchTapeReader: pita tebuk lama melalui pembaca | pita bergerak, lubang melintasi cahaya | meja | dekat | retro mesin | krim, hijau tentera | atas
-- Z0913-LightLoom: alat tenun menenun gentian cahaya | torak berulang-alik, kain maju | studio | condong | tekstil | biru, emas | atas
-- Z0914-HexFloorPulse: lantai heksagon menyala dalam gelang | denyut merebak | dewan kosong | perspektif | perspektif canvas | ungu, sian | atas
+- Z0912-MarbleLogicGates: guli melalui get logik kayu | guli jatuh, suis berayun | papan kayu | depan | mainan kayu | kayu, hijau tentera | tepi
+- Z0913-BraidMachine: mesin jalinan gelendong beredar menjalin cahaya | gelendong menari, tali naik | studio | condong | tekstil | biru, emas | atas
+- Z0914-SequenceCorridor: lorong gerbang menyala berturutan | cahaya merambat ke hujung | lorong | satu titik | perspektif canvas | ungu, sian | tengah
 - Z0915-WindblownTree: pokok yang daunnya partikel ditiup angin | zarah terbang dan tumbuh semula | bukit | sisi | partikel canvas | merah, krim | kanan
 - Z0916-FluidDial: dail sentuh besar dengan gelang warna cair | dail berputar, gelang beralun | panel | depan | neumorphic | putih, koral | kiri
 - Z0917-OscilloscopeTrace: osiloskop lama dengan jejak Lissajous hijau | jejak berputar | bengkel | depan | retro mesin | hijau fosfor, kelabu | kanan
 - Z0918-RadialEqualizer: equalizer bulatan kertas pastel | palang radial berdenyut | latar pastel | depan | papercut | pic, pudina | kiri
 - Z0919-LightWaterfall: jalur cahaya mencurah ke kolam gelap | jalur jatuh, percikan titik | dewan gelap | depan | pendedahan panjang | putih, biru | kanan
-- Z0920-WindTunnelSphere: garis asap terowong angin melepasi sfera | garis asap mengalir, vorteks | terowong ujian | sisi | teknikal | putih, hijau tua | atas
-- Z0921-DotMatrixRipple: kekisi titik putih membesar dalam riak | titik mengembang | dinding putih | depan | minimal | putih, merah | tiada
+- Z0920-KarmanStreet: jalan vorteks Karman di belakang silinder | pusaran berselang hanyut | satah aliran | atas | teknikal | putih, hijau tua | atas
+- Z0921-WaveFlume: tangki ombak berdinding kaca dengan dayung | dayung menolak, ombak merambat, pelampung | makmal | sisi | minimal | biru, merah | atas
 - Z0922-HologramTurbine: enjin turbin hologram terpisah | bilah berputar, bahagian berpisah | hangar | sisi | wireframe 3D | biru, oren | atas
 - Z0923-PlantSensorTags: pokok pasu dengan widget terapung tanpa teks | gelang isi, graf bergerak | meja putih | depan | flat ilustrasi | hijau, krim | kiri
-- Z0924-PneumaticTubes: kapsul meluncur dalam rangkaian tiub udara | kapsul bergerak di simpang | dinding bilik | depan | steampunk | tembaga, hijau botol | tiada
+- Z0924-BitConveyor: kiub bit bercahaya di tali sawat melalui gerbang imbas | kiub bergerak bertukar warna | kilang mini | sisi | steampunk | tembaga, hijau botol | atas
 - Z0925-SpectrogramScroll: spektrogram panas bergulir | jalur frekuensi bergerak kiri | skrin | depan | data art | ungu, kuning | atas
-- Z0926-VoxelSwell: medan voksel beralun seperti laut | voksel naik turun | terapung | isometrik | voxel | biru, putih | atas
+- Z0926-DataTransitMap: garis laluan transit dengan titik data bergerak | titik berhenti dan bertukar laluan | peta kosong | depan | flat vektor | pelbagai, putih | sudut
 - Z0927-SonarSeabed: imbasan sonar mendedahkan dasar laut dan bangkai kapal titik | sapuan cahaya | dasar laut | condong | awan titik | hijau, hitam | atas
-- Z0928-SlinkyPulse: spring mainan dengan denyut membujur | mampatan merambat | meja | sisi | render studio | pelangi, kelabu muda | atas
+- Z0928-TorsionWaveMachine: mesin gelombang kilasan berbatang | batang berayun merambat | meja | condong | render studio | kuning, kelabu muda | atas
 - Z0929-StandingStrings: lima tali dengan gelombang pegun berbeza harmonik | tali bergetar | panel kayu | depan | minimal | walnut, emas | kiri
 - Z0930-OrbSchematic: pelan antara muka orb dengan garis ukuran | bahagian dilukis, kompas berputar | kertas biru | depan | blueprint | biru pelan, putih | kanan
 - Z0931-LedCloth: kain jaring LED berkibar | kain beralun, corak cahaya bergerak | pentas kosong | condong | 3D canvas | putih, merah jambu | bawah
-- Z0932-HologramBonsai: bonsai hologram di atas meja kayu | daun cahaya gugur dan tumbuh | bilik jepun | depan | hologram lapisan | pudina, kayu | kiri
-- Z0933-RibbonGradient: reben gradien lembut berlipat | reben beralun | penuh bingkai | depan | gradient mesh | oren, ungu, biru | tiada
+- Z0932-SuitcaseHologram: bagasi terbuka memancar istana hologram | menara cahaya naik turun | lantai kayu | depan | hologram lapisan | pudina, kulit | kiri
+- Z0933-LaserHarp: harpa laser dengan denyut pada alur | alur bergetar, nota cahaya naik | pentas berkabus | depan | gradient mesh | hijau, ungu | tepi
 - Z0934-DashOrbits: gelang putus-putus sepusat berputar | gelang pelbagai kelajuan | latar kosong | depan | swiss minimal | hitam, kuning | kanan
 - Z0935-DoubleSlit: gelombang melalui dua celah menghasilkan jalur | muka gelombang maju | meja optik | condong | infografik sains | biru, merah jambu | atas
 - Z0936-PaperPlaneStream: aliran kapal terbang kertas berpusar | kapal terbang mengikut arus | langit pastel | luas | origami | biru langit, putih | kiri
@@ -44,8 +44,8 @@
 - Z0943-VortexRings: gelang asap dilancar dari meriam udara | gelang bergerak dan mengembang | studio hitam | sisi | fotografi gelap | putih, ungu | atas
 - Z0944-RibbonCablePulse: kabel reben pelangi dengan denyut data | denyut berlari ikut lenturan | papan | dekat | vektor makro | pelangi, arang | sudut
 - Z0945-CurvedLedWall: dinding LED melengkung dalam dewan kosong | warna mengalir, pantulan lantai | dewan | luas | visual seni bina | biru, magenta | bawah
-- Z0946-FlipDotBoard: papan cakera terbalik membentuk gelombang | cakera kuning terbalik | panel | depan | retro mesin | kuning, hitam | tiada
-- Z0947-WindMap: peta angin dengan anak panah pusaran | anak panah berpusar | peta lautan | atas | data art | pudina, navy | tiada
+- Z0946-TrivisionPanel: panel prisma tiga muka berputar menukar imej | bilah berputar berurutan | dinding | depan | retro mesin | kuning, biru | atas
+- Z0947-WeatherCube: kubus kaca dengan cuaca mini berganti | awan, hujan dan matahari dalam kubus | pelantar | isometrik | isometrik | pudina, navy | kiri
 - Z0948-PixelDunes: piksel jatuh membina bukit pasir lalu hanyut | piksel jatuh dan hanyut | skrin | sisi | pixel art | pasir, teal | atas
-- Z0949-ContourMorph: garis kontur topografi berubah | kontur mengembang | kertas krim | atas | line art | coklat, krim | sudut
+- Z0949-PlotterWave: pemplot pen melukis garis beralun | pen bergerak, kertas maju | meja | atas | line art | coklat, krim | atas
 - Z0950-ScannedGuitar: gitar akustik diimbas laser menjadi jaring titik | garis imbas bergerak, separuh bertukar | studio | depan | render pecah dua | kayu, sian | kanan

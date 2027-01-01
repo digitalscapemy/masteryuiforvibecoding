@@ -1,18 +1,18 @@
 # superai-17: singulariti, portal, masa, dimensi, fraktal (Z0801–Z0850)
-- Z0801-EventHorizon: lohong hitam dengan cakera akresi melengkung | cakera berpusar mengelilingi bayang | angkasa | sisi condong | simulasi canvas | jingga, hitam | kiri atas
+- Z0801-EraElevator: lif kaca melintasi tingkat zaman berlainan | tingkat bergulir, lif terapung | bangunan dibelah | keratan | keratan rentas | pelbagai zaman, krim | kanan
 - Z0802-DuneDoorways: pintu di padang pasir, di dalamnya pintu sama tanpa henti | zum masuk tanpa henti (Droste) | gurun senja | depan | flat ilustrasi | terakota, ungu | kiri
 - Z0803-JuliaCoral: set Julia bermetamorfosis seperti karang | parameter mengelilingi bulatan | laut dalam | depan | fraktal canvas | teal, merah jambu | tepi
-- Z0804-SpiralFern: pucuk paku pakis rekursif membuka | gulungan terbuka dan tertutup | studio krim | dekat | line art | hijau, krim | kanan
-- Z0805-PenroseStairs: tangga mustahil berpusing empat sisi dengan bola | bola naik tanpa henti | ruang pastel | isometrik | isometrik | pastel pic, biru | kanan
-- Z0806-PendulumWave: barisan lima belas bandul tempoh berlainan | bandul berayun membentuk gelombang | studio gelap | depan | render studio | tembaga, biru dakwat | atas
+- Z0804-BirdTessellation: segi tiga bertukar menjadi burung gaya metamorfosis | jubin terlepas dan terbang | penuh bingkai | depan | tesselasi | hitam, krim, merah | tiada
+- Z0805-FourGravityRoom: bilik berperabot pada empat dinding | bilik berputar suku demi suku | bilik | depan | flat ilustrasi | hijau sage, oren | tepi
+- Z0806-DayNightCube: kubus dengan siang satu muka dan malam satu muka | kubus berputar | latar kosong | condong | 3D canvas | biru langit, nila | kiri
 - Z0807-ImpossibleTriangle: segitiga mustahil kayu dengan guli | guli mengelilingi rasuk | dinding hijau | depan | ilusi optik | kayu, hijau zamrud | kiri
 - Z0808-KleinBottle: botol Klein kaca berdawai | permukaan berputar, aliran masuk ke diri | ruang putih | sisi | wireframe 3D | biru, putih | kiri
-- Z0809-MobiusTrack: jalur Mobius dengan kapsul cahaya | kapsul melintas dua muka | ruang lavender | condong | 3D canvas | lavender, kuning | bawah
+- Z0809-PageTurnWorld: halaman landskap diselak mendedahkan dunia lain | halaman melengkung diselak | buku langit | depan | papercut | pic, nila | atas
 - Z0810-FlatlandSphere: sfera menembusi satah nipis, keratannya bulatan | sfera turun naik, keratan membesar | makmal minimal | condong | minimal | merah, putih | kanan
-- Z0811-SierpinskiPyramid: piramid Sierpinski daripada tetrahedron kecil | berputar dengan cahaya bergerak di aras | gurun malam | condong | low-poly | emas, biru malam | kanan
+- Z0811-SquareWhirl: segi empat bersarang berpilin tanpa henti | zum berpusar masuk | penuh bingkai | depan | op art | hitam, krim, merah | tiada
 - Z0812-KochFlake: lengkung Koch berlapis kertas | lapisan tepi makin halus berputar | latar kertas | atas | papercut | biru pucat, putih | sudut
 - Z0813-SpongeCorridor: lorong span Menger berongga segi empat | kamera terbang ke dalam tanpa henti | struktur infiniti | satu titik | perspektif canvas | hijau batu, kuning | tengah
-- Z0814-TreeRingCircuit: keratan batang pokok, gelang umur jadi litar | gelang tumbuh keluar | meja kayu | atas | ukiran kayu | coklat, hijau elektrik | kanan
+- Z0814-DeepTimeStrata: lapisan tebing dari fosil ke papan litar | cahaya memanjat lapisan | tebing | keratan | infografik sains | tanah, hijau | kanan
 - Z0815-WorldEdgeFalls: laut mengalir jatuh di pinggir dunia ke bintang | air terjun, bot mainan terapung | tepi dunia | luas | storybook | biru, emas | atas
 - Z0816-MossPortal: gerbang batu berlumut bulat di hutan dengan langit lain | permukaan berpusar, kunang-kunang | hutan hujan | depan | kolaj lapisan | hijau, magenta | kiri
 - Z0817-SeabedDoor: pintu rumah tegak di dasar laut | pintu buka, cahaya dan buih keluar | dasar laut | depan | gouache | biru, kuning hangat | kiri
@@ -23,14 +23,14 @@
 - Z0822-MetronomeRow: barisan metronom tidak segerak menjadi segerak | bandul berayun beza fasa | rak | depan | retro poster | mustard, hijau tua | atas
 - Z0823-LightCones: dua kon cahaya ruang-masa dengan garis dunia | zarah menaiki garis dunia | kertas pelan | condong | blueprint | biru pelan, putih | kiri
 - Z0824-TimelineBranches: garis masa bercabang seperti dahan kilat perlahan | denyut memilih cabang | ruang gelap | sisi | generatif garis | emas, nila | atas kiri
-- Z0825-NautilusChambers: keratan nautilus, ruang menyala satu-satu | cahaya melingkar keluar | kertas antik | keratan | engraving | sepia, hijau laut | kanan
+- Z0825-WhiteHoleBloom: lohong putih memancar kelopak warna | kelopak cahaya mengembang keluar | angkasa cerah | depan | simulasi canvas | putih, pic, biru | sudut
 - Z0826-PhyllotaxisBloom: titik filotaksis mengalir keluar sudut emas | titik lahir di pusat dan membesar | latar kosong | atas | generatif titik | koral, nila | sudut
 - Z0827-ApollonianMarbles: gasket Apollonius sebagai bola kaca bersentuhan | bulatan berputar seperti gear | dulang | atas | 3D glossy | pelbagai permata | sudut
 - Z0828-CantorBars: palang membelah tiga menjadi habuk Cantor | palang terbahagi turun | poster | depan | swiss minimal | merah, putih gading | kanan
 - Z0829-DragonFold: jalur kertas dilipat menjadi lengkung naga | lipatan membuka 0 ke 90 darjah | meja | atas | origami | oren, biru petrol | kanan
 - Z0830-PythagorasTree: pokok daripada segi empat Pythagoras | bergoyang, sudut berubah | bukit | sisi | mid-century | zaitun, oren | kiri
-- Z0831-LorenzWings: penarik Lorenz seperti rama-rama cahaya | zarah mengelilingi dua sayap | gelap | depan | pendedahan panjang | sian, ungu | atas
-- Z0832-Harmonograph: mesin harmonograf melukis mawar | lengan berayun, pen melukis | meja kayu | condong | lukisan dakwat | dakwat biru, kertas | kiri
+- Z0831-HopfFibers: gentian Hopf bulatan berkait pada torus | berputar empat dimensi | gelap | depan | pendedahan panjang | pelangi, hitam | tepi
+- Z0832-SkyZipper: zip membuka langit siang mendedahkan bintang | zip turun dan naik | langit | depan | surreal | biru, nila | kiri
 - Z0833-NestedSolids: pepejal Plato bersarang berputar lawan arah | lima polihedron berputar | latar marun | depan | dawai loyang 3D | loyang, marun | kiri
 - Z0834-InfinityMirror: kotak cermin infiniti dengan jalur lampu | bingkai cahaya masuk ke dalam | galeri | depan | neon | merah jambu, biru | tengah
 - Z0835-KaleidoscopeGate: kaleidoskop permata dua belas sektor | serpihan gelongsor dan bercermin | penuh bingkai | depan | kaleidoskop | ruby, zamrud | tiada
@@ -42,10 +42,10 @@
 - Z0841-ExponentialPillars: tiang-tiang meninggi secara eksponen ke titik terang | gelombang cahaya naik | dataran | isometrik | isometrik | putih, oren | kiri atas
 - Z0842-OrbitalRingGate: gelang gerbang gergasi di orbit planet | segmen berputar, cahaya melintas | orbit | luas | sci-fi matte | teal, kelabu | kanan
 - Z0843-TimeLoaf: roti yang setiap kepingnya waktu hari berlainan | keping terpisah dan rapat | papan dapur | condong | claymation-look | roti, langit | atas
-- Z0844-SeasonFilmstrip: jalur filem heliks dengan bingkai empat musim | jalur berputar naik | studio | sisi | retro 3D | sepia, warna musim | kanan
-- Z0845-MoireRings: dua set gelang halus menghasilkan moire | pusat beredar | penuh bingkai | depan | op art | hitam, putih | tiada
+- Z0844-CosmicCoffee: cawan kopi dengan kosmos berpusar | pusaran krim bintang, wap | meja kafe | atas | gouache | kopi, nila | kanan
+- Z0845-NewtonBasins: fraktal lembangan Newton tiga akar | akar beredar, sempadan berubah | penuh bingkai | depan | fraktal canvas | koral, teal, krim | tiada
 - Z0846-HyperbolicTiles: jubin hiperbola cakera Poincare | tesselasi bergelongsor ke tepi | cakera | depan | matematik canvas | indigo, pasir | kiri
-- Z0847-ZenSingularity: taman pasir zen, bola melukis spirograf | bola menggelek meninggalkan alur | taman batu | atas | top-down | pasir, kelabu | kanan
-- Z0848-WhalePortal: paus terbang keluar dari gelang di awan | badan beralun, awan bergerak | atas awan | sisi | storybook | biru, pic | atas
+- Z0847-ParallelRooms: bilik selari hampir serupa dengan beza kecil | kamera menyusur sisi | bangunan semesta | sisi | mid-century | pastel, coklat | atas
+- Z0848-PortalTrain: kereta api masuk satu gelang keluar gelang lain | gerabak meluncur, awan hanyut | langit | sisi | storybook | merah, biru | atas
 - Z0849-TunnelBook: buku terowong kertas berlapis menuju cahaya | lapisan bergerak paralaks | kotak kertas | depan | papercut | koral, nila | tengah
 - Z0850-VoxelImplosion: voksel berpusar runtuh ke satu titik lalu mengembang | sedut dan letup perlahan | hitam | depan | voxel | lime, hitam | tepi
