@@ -38,3 +38,13 @@ N0037-CoinPie
 N0038-SugarDoughnutBalls
 N0039-ChiliDigits
 N0040-EggTray
+N0041-GrillMarks
+N0042-BiscuitDunk
+N0043-CaviarSpoon
+N0044-EggSunrise
+N0045-GreenSmoothie
+N0046-TeaFireworks
+N0047-FruitFireworks
+N0048-CocktailPlan
+N0049-SpoonReflection
+N0050-WatermelonCarve

@@ -1,0 +1,11 @@
+import React from 'react';
+import {TAU} from '../lib';
+import {Rm, mix} from './kit0104';
+/** Separuh tembikai berukir 2028 timbul, berayun atas meja pantai. */
+export const N0050WatermelonCarve: React.FC = () => <Rm font="round" thin={0.18} thick={0.18} gap={34} ln={4.4} box={[2.9, 1.5, 1.2]} res={1.6} k={0.9} steps={44}
+  cam="float a=.34*sin(TAU*T);ro=vec3(sin(a)*6.4,.7,cos(a)*6.4);ta=vec3(0,-.02,0);F=2.75;"
+  map={`vec2 map(vec3 p){p.xy*=rot(.035*sin(TAU*(2.*T+.1)));p.y+=.02;vec3 e=vec3(2.75,1.38,1.25);float k=length(p/e);float s=(k-1.)*1.25;float cut=p.z-.18;float b=max(s,cut);float d=num(p.xy*1.28).x/1.28;b=max(b,-max(d,-(p.z+.05)));return vec2(b*.8,k);}`}
+  bg={`vec3 bg(vec3 ro,vec3 rd,vec2 p){if(rd.y<-.03){vec3 w=ro+rd*((-1.37-ro.y)/rd.y);float s=smoothstep(1.25,.3,length((w.xz-vec2(.25,-.3))/vec2(2.7,1.2)));float y=w.z*1.6;float f=fract(y);vec3 c=mix(vec3(.90,.94,.94),vec3(.74,.84,.86),.6*fbm(vec2(w.x*1.2+floor(y)*5.,w.z*12.)));c*=.72+.28*smoothstep(0.,.03,f);c*=1.-.6*s;return c*.8;}vec3 c=mix(vec3(.55,.86,.92),vec3(.10,.48,.72),smoothstep(0.,.35,rd.y));c=mix(c,vec3(.02,.35,.48)+.10*sin(rd.y*900.+sin(rd.x*40.)*3.+TAU*2.*T),smoothstep(.055,.045,rd.y)*1.);return c;}`}
+  shade={`vec3 shade(vec3 q,vec3 n,vec3 rd,float id){q.xy*=rot(.035*sin(TAU*(2.*T+.1)));q.y+=.02;vec3 l=normalize(vec3(-.5,.9,.75));vec3 b;float in1=step(id,.985)*step(-.04,q.z+.3);if(id>.985&&q.z<.15){float a=atan(q.y,q.x*.5);float st=smoothstep(.1,.5,sin(a*9.+fbm(q.xy*5.+q.z*3.)*5.));b=mix(vec3(.03,.16,.04),vec3(.20,.46,.10),st);}else{b=mix(vec3(.86,.06,.08),vec3(.95,.16,.16),fbm(q.xy*9.)*.9);b*=.9+.2*ns(q.xy*46.);b=mix(b,vec3(.97,.60,.50),smoothstep(.84,.89,id));b=mix(b,vec3(.86,.94,.70),smoothstep(.89,.93,id));b=mix(b,vec3(.05,.22,.06),smoothstep(.965,.98,id));
+vec2 g=q.xy*3.6;vec2 c=floor(g);vec2 f=fract(g)-.5-.5*(vec2(h2(c),h2(c+9.))-.5);f*=rot(h2(c+3.)*6.);float sd=length(f*vec2(1.,1.7))-.13;if(q.z>.1&&id<.8&&num(q.xy*1.28).x>.16)b=mix(b,vec3(.03,.012,.01),smoothstep(.02,-.02,sd)*step(.3,h2(c+5.)));if(q.z<.15)b=mix(b,vec3(.98,.93,.66),.92);}
+float d=max(dot(n,l),0.);vec3 c=b*(.35+.9*d*mix(.5,1.,ao(q,n)));vec3 r=reflect(rd,n);c+=.35*pow(max(dot(r,l),0.),18.)+.05*stu(r,vec3(.2),vec3(.6));return c;}`} />;
