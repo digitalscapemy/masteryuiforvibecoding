@@ -5,7 +5,7 @@ import {fr, LG, mix, Svg} from './N0401Kit';
 /** Bas pesta kartun melambung ke kanan; bandar paralaks (3 lapisan, tatal kala bulat), tingkap bertukar warna ikut rentak, bebola disko, lampu jalan, nota muzik. */
 const PU = ['#1d1147', '#2f1a6a', '#45248f', '#6434b8'], LI = '#c6f24a', PK = '#ff5fc4', CY = '#5fe0ff', YE = '#ffd84a', BT = [PK, CY, YE, LI, '#ff8a4a'];
 export const N0570PartyBus: React.FC = () => {
-  const t = fr(useT()), hop = Math.abs(Math.sin(TAU * 5 * t)), by = -24 * hop, rot = 1.4 * Math.sin(TAU * 5 * t), bt = Math.floor(t * 30);
+  const t = fr(useT()), hop = Math.abs(Math.sin(TAU * 5 * t)), by = -24 * hop, rot = 1.4 * Math.sin(TAU * 5 * t), bt = Math.floor(t * 30 + 0.5) % 30;
   const city = (w: number, y: number, c: string, h0: number, sp: number, k: number) => <g transform={`translate(${-w * sp * t} 0)`}>{Array.from({length: 16 * 2}, (_, i) => { const j = i % 8, bw = w / 8, h = h0 * (0.55 + 0.45 * fr(Math.sin(j * 12.98 + k) * 437.5)), x = i * bw; return <g key={i}><path d={`M${x} ${y}V${y - h}${j % 3 === 0 ? `L${x + bw * 0.44} ${y - h - 50}L${x + bw * 0.88} ${y - h}` : `H${x + bw * 0.88}`}V${y}Z`} fill={c} />{k < 2 && Array.from({length: Math.floor(h / 62)}, (_, r) => [0.2, 0.55].map((q) => (j * 3 + r * 5 + Math.round(q * 10)) % 3 ? <rect key={`${r}${q}`} x={x + bw * q} y={y - h + 26 + r * 58} width={bw * 0.15} height={28} rx={4} fill={(j + r) % 2 ? YE : '#9a6ae0'} opacity={k ? 0.9 : 0.4} /> : null))}</g>; })}</g>;
   const BX = 430, BY = 470;
   return (

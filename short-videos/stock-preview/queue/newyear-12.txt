@@ -17,3 +17,7 @@ N0566-PinataYear
 N0567-OperaGlassesBox
 N0571-StreamerLoops
 N0572-DomeLounge
+N0563-IceBucketLabel
+N0569-FeatherBoaYear
+N0570-PartyBus
+N0574-DrinkToppers
