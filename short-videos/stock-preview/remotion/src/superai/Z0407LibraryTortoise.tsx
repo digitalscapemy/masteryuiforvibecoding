@@ -28,7 +28,7 @@ const Scene: React.FC<{bg: (c: any) => void; draw: (c: any, t: number) => void}>
 
 /** kura-kura gergasi membawa perpustakaan di cengkerang; kaki melangkah, cahaya tingkap berkelip. Teknik: ukiran kayu. */
 const K = '#17130f', P = '#f0e4c8';
-const BG = (c: any) => { fill(c, P); circ(c, 1480, 300, 170, '#c8402c'); for (let i = 0; i < 46; i++) { const r = mulberry32(i), y = 40 + i * 13; line(c, [[r() * 500, y], [900 + r() * 1400, y + r() * 4]], al(K, 0.16), 2 + r() * 2); } hatch(c, 0, 640, W, 120, -0.04, 11, al(K, 0.5), 3, 3); };
+const BG = (c: any) => { fill(c, P); circ(c, 1480, 300, 170, '#c8402c'); for (let i = 0; i < 46; i++) { const r = mulberry32(i), y = 40 + i * 13; line(c, [[r() * 500, y], [900 + r() * 1400, y + r() * 4]], al(K, 0.16), 2 + r() * 2); } hatch(c, -100, 640, W + 200, 120, -0.04, 11, al(K, 0.5), 3, 3); };
 const DR = (c: any, t: number) => {
   // tanah bergerak
   const mv = t * 960; c.fillStyle = K; c.fillRect(0, 880, W, 200); for (let i = -1; i < 3; i++) for (let j = 0; j < 46; j++) { const r = mulberry32(j + 90), x = i * 960 - (mv % 960) + r() * 960, y = 890 + r() * 180; line(c, [[x, y], [x + 30 + r() * 90, y - 3]], P, 2 + r() * 4); if (j < 16) for (let k = 0; k < 5; k++) line(c, [[x, 884], [x - 16 + k * 8, 884 - 26 - r() * 30]], K, 5); }

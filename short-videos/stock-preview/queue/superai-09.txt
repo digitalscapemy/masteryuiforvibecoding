@@ -8,3 +8,13 @@ Z0407-LibraryTortoise
 Z0408-CardCatalog
 Z0409-ShelfRetriever
 Z0410-SpiralTower
+Z0411-TranslationBridge
+Z0412-TopicIslands
+Z0413-HeronScribe
+Z0414-RotaryPress
+Z0415-CelestialIndex
+Z0416-HoneycombShelves
+Z0417-AttentionArcs
+Z0418-EmbeddingCloud
+Z0419-PaperWhale
+Z0420-KnowledgeWell
