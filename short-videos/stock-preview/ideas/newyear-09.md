@@ -1,30 +1,30 @@
 # newyear-09: pertukaran 2027 ke 2028 (N0401–N0450)
-- N0401-SplitFlapBoard: papan kepak stesen 2027 jadi 2028 | kepak jatuh bergilir | dewan berlepas gelap | depan | render gradient 3D | hitam, kuning | atas
+- N0401-LenticularCard: kad lentikular berjalur 2027 jadi 2028 | kad condong, jalur bertukar bergelombang | meja putih | depan | jalur lentikular | sian, magenta | atas
 - N0402-OdometerDash: odometer kereta klasik | gelendong angka bergolek ke 2028 | papan pemuka | makro serong | makro realistik | krom, krim | kiri
 - N0403-GiantDoor: pintu gergasi terbuka, 2028 bercahaya di dalam | daun pintu mengayun, cahaya tumpah | padang kelabu | depan rendah | surreal minimal | biru debu, emas | kiri
 - N0404-CliffBridge: papan jambatan menyambung tebing 2027 ke tebing 2028 | papan tersusun satu demi satu, kereta mainan lalu | jurang berkabus | sisi | papercut | teal, jingga | atas
-- N0405-DeskCalendarFlip: kalendar gelung meja | helaian terbalik ke 2028 | meja studio | depan | claymation | pic, ungu | kanan
-- N0406-PaintRoller: penggelek cat | menyapu 2027, tinggalkan 2028 | dinding bata | depan | flat grafik | kuning, biru laut | bawah
+- N0405-ScoreboardPlates: papan mata kayu dengan plat angka digantung | plat 7 ditanggalkan, plat 8 digantung | kelab lama | depan | kayu lukisan tangan | hijau, putih, krim | atas
+- N0406-TapePullReveal: pita pelekat ditarik dari dinding bercat meninggalkan 2028 | pita terkopek bergulung | dinding studio | depan | flat grafik | limau, ungu | bawah
 - N0407-CubeCalendar: blok kayu kalendar | blok akhir berguling 7 jadi 8 | rak ambang tingkap | 3/4 | isometrik kayu | oak, hijau sage | atas
 - N0408-TugboatBarge: bot tunda membawa angka 8 | bot masuk, ombak berulang | pelabuhan pagi | sisi | risograph | merah, biru | atas
-- N0409-CraneEight: kren menara menurunkan angka 8 | cangkuk turun, sendi berkunci | tapak bina atas bumbung | sisi | isometrik | jingga, biru langit | kiri
-- N0410-SlidingTiles: teka-teki jubin gelongsor | jubin bergerak ke susunan 2028 | dulang kayu | top-down | top-down | walnut, gading | kanan
-- N0411-RailJunction: wesel landasan beralih laluan | bilah beralih, gerabak tukar laluan | ladang salji | udara | peta grafik | putih, merah | kiri
+- N0409-PlaqueSwivel: plak enamel rumah, angka 7 terlepas dan 8 dipasang | skru pusing, angka berayun jatuh | dinding batu | depan | enamel realistik | biru kobalt, putih | kiri
+- N0410-CardDeal: kad permainan dibahagi 2-0-2-7 lalu 8 | kad meluncur dan terbalik | meja baize | top-down | kad bercorak | hijau baize, merah | atas
+- N0411-HatStandSeasons: penyangkut topi bertukar musim | topi dan payung terbang masuk keluar | lorong rumah | depan | flat Skandinavia | sawi, biru lembut | kanan
 - N0412-GoldenEgg: telur emas retak, 2028 timbul | cengkerang terbuka, sinar berputar | sarang beludru | depan | still life mewah | emas, zamrud | kiri
-- N0413-ChalkErase: papan kapur, 7 dipadam jadi 8 | pemadam menyapu, kapur menulis | bilik darjah | depan | kapur | hijau papan, putih | bawah
-- N0414-NestedBoxes: kotak dalam kotak membuka | penutup terangkat berturut, kotak baru membesar | ruang rata | atas serong | gelung zum tak terhingga | pelangi pastel | tepi
-- N0415-TypewriterPage: mesin taip menaip tahun baru | tukul naik, gerabak bergerak | meja penulis | depan | vintaj gouache | hijau botol, krim | atas
+- N0413-MagneticSlate: papan magnet kanak-kanak memadam 2027 dan melukis 2028 | gelangsar memadam, pen melukis | lantai bilik | top-down | plastik mainan | merah, kuning, kelabu | atas
+- N0414-BasculeBridge: jambatan angkat terbuka antara malam dan fajar | dua daun jambatan naik, kapal lalu | sungai bandar | depan | vektor senja | ungu, pic | atas
+- N0415-LabelEmbosser: pelabel timbul mengeluarkan jalur 2028 | roda berputar, jalur keluar | meja kerja | 3/4 | plastik retro | merah, hitam, putih | atas
 - N0416-ChrysalisWing: kepompong pecah jadi rama-rama | sayap mengembang lalu terbang | ranting | sisi | ilustrasi botani | krim, jingga raja | kanan
-- N0417-TunnelExit: keluar terowong lebuh raya ke cahaya | lampu siling melintas, mulut terowong terang | terowong | pandangan jalan | canvas perspektif | ambar, putih | tengah
-- N0418-DialPadlock: mangga kombinasi berputar ke 2028 | roda berputar, gelung terbuka | pintu pagar kayu | makro | render logam | loyang, biru | kiri
-- N0419-PaperBoatArch: bot kertas dari malam ke pagi melalui gerbang | bot hanyut, air berkilau | terusan | sisi | dakwat dan basuhan | nila, pic | atas
+- N0417-IcebreakerLead: kapal pemecah ais membuka laluan | rekahan merebak, serpih hanyut | laut beku | udara | top-down | putih biru, merah | kiri
+- N0418-BusRollBlind: papan gulung destinasi bas bertukar 2027 ke 2028 | kain tergulung, wiper, hujan | hadapan bas dua tingkat | depan | poster pertengahan abad | merah bata, krim | bawah
+- N0419-SlideProjector: projektor slaid menukar pemandangan musim | dulang pusing, cahaya berkelip | bilik gelap | sisi | retro 70-an | coklat, ambar | atas
 - N0420-TurntableStage: pentas berputar tukar set 2027 ke 2028 | pentas pusing 180 darjah | teater | depan | teater rata | merah baldu, emas | atas
 - N0421-LetterpressPlaten: mesin cetak huruf menekan 2028 | platen tutup buka, dakwat digelek | bengkel | sisi | ukiran garis | hitam, krim, merah | kanan
 - N0422-WallLadder: tangga merentas tembok dari musim sejuk ke padang cerah | belon kertas kecil panjat anak tangga | tembok panjang | sisi | surreal minimal | kelabu, hijau | atas
 - N0423-SnowmeltCrocus: salji cair, bunga krokus keluar | salji surut, kelopak buka | tanah hutan | makro rendah | cat air | ungu, putih | kanan
-- N0424-PhoenixAsh: burung api bangkit dari abu | sayap mengepak, bara naik | ruang gelap | depan | seni garis emas | hitam, api | kiri
-- N0425-BedroomCurtain: langsir bilik terbuka ke matahari terbit | kain menyisih, cahaya merebak | bilik tidur | depan | interior rata | pic, biru debu | kiri
-- N0426-ZipperReveal: zip membuka kain gelap, 2028 di bawah | pelocok zip meluncur | permukaan denim | makro | tekstil realistik | indigo, kuning | atas
+- N0424-KintsugiBowl: mangkuk pecah bercantum dengan jalur emas | serpihan berkumpul, emas mengalir | meja gelap | depan | seramik realistik | biru seladon, emas | kiri
+- N0425-BlindSlats: bidai tingkap bertukar bandar malam ke laut pagi | bilah berputar bergelombang | tingkap | depan | jalur grafik | nila, emas | penuh
+- N0426-SnowPlowReveal: jentolak salji menyodok jalan, 2028 tercat di bawah | trak lalu, salji terbang | jalan kampung | udara | top-down | putih, oren, arang | atas
 - N0427-FilmStripRoll: jalur filem bergerak dari bingkai 2027 ke 2028 | filem meluncur, lampu projektor | meja suntingan | dekat serong | filem vintaj | sepia, teal | bawah
 - N0428-WallSwitch: suis dinding dipetik, malam jadi siang | tuil bergerak, dinding bertukar warna | dinding rumah | depan | minimal flat | biru malam, kuning | kanan
 - N0429-CandlePassing: lilin lama menyalakan lilin baru | api melompat, lilin lama mengecil | meja kayu | paras mata | chiaroscuro | hitam, madu | kiri
@@ -34,18 +34,18 @@
 - N0433-TrivisionBillboard: papan iklan prisma bertukar 2027 ke 2028 | prisma menegak berputar bergelombang | lebuh raya gurun | rendah | retro 60-an | turquoise, jingga | atas
 - N0434-LiftIndicator: penunjuk lif lama berayun ke 28, pintu buka | jarum dan pintu gangsa bergerak | lobi hotel | depan | art deco | gangsa, hijau tua | kiri
 - N0435-MagnetSwap: magnet ladam menarik 7 dan membawa 8 | magnet mengayun, serbuk besi | latar grafik | sisi | komik halftone | merah, kuning | bawah
-- N0436-SoapBubbleYear: buih sabun 2028 | buih meletup lalu bentuk baru mengembang | langit taman | depan | iridesen | lilac, mint | bawah
+- N0436-PlasterCrack: plaster 2027 retak gugur, 2028 emas di bawah | retak merebak, kepingan jatuh | dinding | depan | tekstur batu | kelabu, emas | bawah
 - N0437-OldLeafNewBud: daun tua gugur, pucuk baru buka | daun melayang, pucuk mekar | dahan | sisi dekat | sumi-e | dakwat, hijau muda | kiri
 - N0438-TapeMeasure: pita ukur melepasi tanda 2027 ke 2028 | pita keluar, klik kunci | meja tukang | makro atas | produk studio | kuning, hitam | atas
 - N0439-RunwayThreshold: landasan kapal terbang bercat 2028 | bayang pesawat melintas, lampu berlari | lapangan terbang subuh | udara | fotoreal rata | kelabu, hijau, jingga | sisi
 - N0440-RubberStamp: cop getah 2028 atas 2027 pudar | cop turun naik, dakwat segar | kertas pasport | atas serong | kolaj kertas | krim, merah cop | kanan
-- N0441-CanalLock: pintu air terusan menaikkan bot | paras air naik, pintu buka | terusan batu | keratan rentas | keratan rentas | hijau lumut, biru | atas
+- N0441-SeasonDisc: cakera empat musim berputar di belakang tingkap bulat | cakera pusing 90 darjah empat kali | dinding kertas | depan | papercut | empat warna musim | kanan
 - N0442-CrtChannel: TV CRT tukar saluran | statik, garis imbas, 2028 muncul | ruang tamu retro | depan | retro 70-an | coklat, jingga, teal | kanan
 - N0443-SteppingStones: batu pijak timbul merentas kolam | batu muncul bergilir, riak | kolam berkabus | isometrik tinggi | low-poly | jed, kelabu | atas
 - N0444-HermitCrabMove: umang-umang tukar cengkerang baru | ketam keluar masuk cengkerang | pantai | sisi rendah | kartun tekstur | pasir, turquoise | kanan
-- N0445-CableCarCross: kereta kabel dari puncak kelabu ke puncak emas | kabin meluncur, awan lalu | gergasi gunung | jauh | poster pelancongan | biru, emas | atas
-- N0446-LastJigsawPiece: kepingan jigsaw akhir melengkapkan 2028 | kepingan jatuh, kilat garis | meja | top-down | corak jigsaw | coral, teal, krim | bawah
-- N0447-LighthouseSweep: rumah api menyapu malam ke subuh | pancaran berputar | tanjung berbatu | sisi | linocut | biru tua, kuning | kanan
+- N0445-CableFerry: feri tali menyeberang dari tebing luruh ke tebing bunga | rakit meluncur pada tali | sungai kabus | tinggi 3/4 | gouache | karat, merah jambu | atas
+- N0446-FoldingFanYear: kipas lipat dibuka memaparkan 2028 | rusuk mengembang dan menutup | kain sutera | depan | kertas dan buluh | nila, merah, emas | bawah
+- N0447-WeathervaneTurn: penunjuk angin ayam jantan berpaling dari ribut ke cerah | vane pusing, awan bertukar | bumbung bangsal | rendah | linocut | biru tua, kuning | kanan
 - N0448-PageCornerCurl: bucu muka surat melengkung, 2028 di bawah | lengkung kertas bergerak | kertas penuh | depan | lengkung kertas 3D | merah, putih | kiri
 - N0449-UnveilMonument: kain jatuh dari arca marmar 2028 | kain gelongsor, merpati kertas | dataran awam | rendah | arca klasik | marmar, biru royal | kiri
 - N0450-MobiusRoad: jalan jalur Mobius tanpa hujung | kereta kecil mengelilingi jalur | ruang kosong | 3/4 | 3D prosedural | putih, lavender | sudut
