@@ -1,6 +1,6 @@
 # agro-10: jentera dan teknologi pintar baru
 - G0451-AutosteerCurves: driverless tractor following curved guidance lines on a contour field | tractor drives, lines light up | hill field | aerial | contour vector | lime, soil | corner
-- G0452-CombineConvoy: staggered convoy of combines with a chaser bin crossing wheat | machines advance, stubble forms | prairie | aerial diagonal | miniature tilt look | gold, red | top left
+- G0452-CombineConvoy: three combines in staggered convoy crossing wheat | machines advance, stubble forms | prairie | aerial diagonal | miniature tilt look | gold, red | top left
 - G0453-SpotSprayBoom: camera guided boom nozzles firing only over weeds | plants scroll, single jets fire | crop row | front close | flat infographic | white, green, magenta | top
 - G0454-LaserWeeding: laser weeding implement burning tiny weeds at night | beams strike, puffs glow | carrot bed | low side | neon | red laser, black green | top
 - G0455-DroneDockStation: drone landing in a weatherproof docking box with opening lids | lids open, drone lands, leaves | field edge | isometric | isometric | white, orange, grass | left

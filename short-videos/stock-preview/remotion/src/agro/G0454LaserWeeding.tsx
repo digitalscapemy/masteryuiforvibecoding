@@ -66,8 +66,8 @@ const GY = 850;
 const BG = (c) => { c.fillStyle = LG(c, 0, 0, 0, GY, '#05070d', '#0a1420', '#10251f'); c.fillRect(0, 0, W, H); const r = mulberry32(4); N(120, () => C(c, r() * W, r() * 420, 0.8 + r() * 1.3, al('#bfffe9', 0.2 + r() * 0.5))); P(c, [[0, 640], ...N(49, (i) => [i * 41, 610 + 30 * sin(i * 0.2) + 14 * sin(i * 0.5)]), [W, H], [0, H]], '#07120f'); P(c, N(49, (i) => [i * 41, 610 + 30 * sin(i * 0.2) + 14 * sin(i * 0.5)]), null, al('#2affb0', 0.35), 2.5, true); c.fillStyle = LG(c, 0, GY, 0, H, '#150f0d', '#060404'); c.fillRect(0, GY, W, 240); N(5, (i) => L(c, 0, GY + 24 + i * i * 12, W, GY + 24 + i * i * 12, al('#2affb0', 0.1), 2)); };
 const gl = (c, f, k, w, a = 1) => { f(al(k, 0.12 * a), w * 6); f(al(k, 0.3 * a), w * 3); f(al(k, a), w * 1.2); f(al('#ffffff', 0.8 * a), w * 0.4); };
 const DRAW = (c, t) => {
-  L(c, 0, GY, W, GY, al('#2affb0', 0.5), 3); const SP = 192, mv = fr(t * 2) * SP * 2, seq = floor(t * 2 + 1e-9);
-  const HD = N(5, (i) => 620 + i * 190);
+  t = fr(t + 0.1); L(c, 0, GY, W, GY, al('#2affb0', 0.5), 3); const SP = 192, mv = fr(t * 2) * SP * 2, seq = floor(t * 2 + 1e-9);
+  const HD = N(5, (i) => 570 + i * 215);
   // lobak merah
   N(15, (i) => { const x = (i - 1) * SP - mv; gl(c, (k, w) => N(7, (q) => { const a = -PI / 2 + (q - 3) * 0.3 + 0.05 * wave(t, 2, q * 0.1 + i * 0.5), l = 120 - abs(q - 3) * 14, ex = x + cos(a) * l, ey = GY + sin(a) * l; L(c, x, GY - 4, ex, ey, k, w); if (w < 6) N(3, (m) => { const u = 0.45 + m * 0.2; [-1, 1].forEach((s) => L(c, lp(x, ex, u), lp(GY - 4, ey, u), lp(x, ex, u) + cos(a + s * 0.8) * 20, lp(GY - 4, ey, u) + sin(a + s * 0.8) * 20, k, w * 0.8)); }); }), '#2affb0', 2.4, 0.8); P(c, [[x - 20, GY + 6], [x + 20, GY + 6], [x + 3, GY + 118], [x - 3, GY + 118]], al('#ff8a3a', 0.16), '#ff8a3a', 3.5); N(3, (q) => L(c, x - 12 + q * 2, GY + 28 + q * 24, x + 4, GY + 28 + q * 24, al('#ffb47a', 0.8), 2.5)); });
   // rumpai: muncul kanan, mati bila ditembak
