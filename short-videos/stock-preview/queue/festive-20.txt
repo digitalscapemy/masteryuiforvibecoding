@@ -8,3 +8,13 @@ X0957-GoldDustWave
 X0958-BrushedGoldDiscs
 X0959-ArchRingTunnel
 X0960-ProductStageClouds
+X0961-CornerFretFrame
+X0962-OrbitCloudFrame
+X0963-LayeredCircleDepth
+X0964-RotatingSlats
+X0965-NeonOctagonTunnel
+X0966-NeonCloudGlow
+X0967-HalftoneSunburst
+X0968-SteppedJadeTowers
+X0969-PlayfulShapesCNY
+X0970-SemicircleTotems
