@@ -5,7 +5,7 @@ import {BM, cl, Cv, fr} from './N0401Kit';
 /** Pixel art petak 16 px (120x68): jam pasir mengalir berlangkah, 2028 muncul blok demi blok di kanan; kemudian jam pasir terbalik 4 rangka. 8 langkah/saat. */
 const S = 16;
 export const N0483PixelHourglass: React.FC = () => {
-  const t = fr(useT() + 0.6), st = Math.floor(t * 80), run = cl((st - 4) / 50), flip = st >= 72 ? (st - 72) / 8 : 0;
+  const t = fr(useT() + 0.74), st = Math.floor(t * 80), run = cl((st - 4) / 50), flip = st >= 72 ? (st - 72) / 8 : 0;
   return <Cv draw={(c) => {
     const px = (x: number, y: number, col: string, w = 1, h = 1) => { c.fillStyle = col; c.fillRect(Math.round(x) * S, Math.round(y) * S - 4, w * S, h * S); };
     for (let y = 0; y < 69; y++) { const k = y / 68; px(0, y, k < 0.2 ? '#1b1040' : k < 0.38 ? '#2a1658' : k < 0.54 ? '#431f74' : k < 0.68 ? '#6a2b8a' : '#8f3a92', 120); if ([13, 25, 36, 45].includes(y)) for (let x = y % 2; x < 120; x += 2) px(x, y, ['#2a1658', '#431f74', '#6a2b8a', '#8f3a92'][[13, 25, 36, 45].indexOf(y)]); }
@@ -19,7 +19,7 @@ export const N0483PixelHourglass: React.FC = () => {
     if (run > 0 && run < 1) for (let y = -1; y < 19 - sandBot; y++) if ((y + st) % 3 !== 0) P2(0, y, '#ffe066');
     for (const y of [-22, -21, 21, 22]) for (let x = -16; x <= 16; x++) P2(x, y, Math.abs(y) === 22 ? '#ff5fa8' : '#b32a78'); for (const x of [-15, 15]) for (let y = -20; y <= 20; y++) P2(x, y, y % 7 === 0 ? '#ff9ac8' : '#b32a78');
     // 2028
-    const cells: [number, number][] = []; [...'2028'].forEach((ch, n) => BM[ch].forEach((r, j) => [...r].forEach((b, i) => { if (b === '1') cells.push([56 + n * 14 + i * 2, 24 + j * 2 + 0]); }))); const order = cells.map((q, i) => [q, (i * 29) % cells.length] as [[number, number], number]), nOn = flip > 0 ? Math.round(cells.length * (1 - flip)) : Math.round(cells.length * run);
+    const cells: [number, number][] = []; [...'2028'].forEach((ch, n) => BM[ch].forEach((r, j) => [...r].forEach((b, i) => { if (b === '1') cells.push([56 + n * 14 + i * 2, 24 + j * 2 + 0]); }))); const order = cells.map((q, i) => [q, i] as [[number, number], number]), nOn = flip > 0 ? Math.round(cells.length * (1 - flip)) : Math.round(cells.length * run);
     for (const [[x, y], o] of order) { const w = (Math.floor(x / 2 + y / 2 - st / 2) % 9 + 9) % 9 === 0 && run === 1, yy = (y - 24) * 1 + 26; if (o < nOn) { px(x + 1, yy + 1, '#160b34', 2, 2); px(x, yy, w ? '#ffffff' : '#22e0d0', 2, 2); px(x, yy, w ? '#fff' : '#b8fff4', 2, 1); } else px(x, yy, '#35215f', 2, 2); }
     for (let i = 0; i < 12; i++) { const on = i < Math.round(12 * (flip > 0 ? 1 - flip : run)); px(56 + i * 4 + 3, 46, on ? '#ff5fa8' : '#35215f', 3, 2); } px(top * 0, 0, '#1b1040', 0, 0);
   }} />;

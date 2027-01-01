@@ -28,3 +28,8 @@ N0477-BambooTipper
 N0478-BehindTowerDial
 N0479-BassDrumCount
 N0480-BallStairDrop
+N0481-PaperPlaneDial
+N0482-AstronomicalDial
+N0483-PixelHourglass
+N0484-JackpotReels
+N0485-MidnightWindowsill
