@@ -38,3 +38,12 @@ N0437-OldLeafNewBud
 N0438-TapeMeasure
 N0439-RunwayThreshold
 N0440-RubberStamp
+N0441-SeasonDisc
+N0442-CrtChannel
+N0443-SteppingStones
+N0444-HermitCrabMove
+N0445-CableFerry
+N0446-FoldingFanYear
+N0447-WeathervaneTurn
+N0448-PageCornerCurl
+N0449-UnveilMonument
