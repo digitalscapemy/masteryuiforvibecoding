@@ -18,3 +18,13 @@ C0367-BrilliantCut
 C0368-SilverCloche
 C0369-PlaceSetting
 C0370-PenthouseTable
+C0371-GalaYacht
+C0372-LagoonLanterns
+C0373-DecoLimousine
+C0374-GramophonePetals
+C0375-VintageMic
+C0376-TrumpetRays
+C0377-TopHatCane
+C0378-InkMarbleGold
+C0379-JeweledEgg
+C0380-PenFlourish
