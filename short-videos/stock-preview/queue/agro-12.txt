@@ -12,3 +12,6 @@ G0562-UnderwaterBiospheres
 G0561-PhotonRain
 G0563-SkyscraperFarm
 G0564-RooftopGlasshouse
+G0567-LunarGreenhouse
+G0568-AuroraGreenhouse
+G0570-LakeGreenhouseBarge
