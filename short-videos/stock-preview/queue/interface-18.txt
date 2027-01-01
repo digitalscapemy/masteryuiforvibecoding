@@ -33,3 +33,13 @@ U0882-CoverageTiles
 U0883-MemoryLeakTap
 U0884-HeapSweeper
 U0885-CouplingMagnets
+U0886-PatternSieve
+U0887-HotReload
+U0888-MinimapScroll
+U0889-GlassManifold
+U0890-BraidedHistory
+U0891-CherryCommit
+U0892-SemaphoreArms
+U0893-FunctionMachine
+U0894-TurtlePlot
+U0895-SnapBlocks
