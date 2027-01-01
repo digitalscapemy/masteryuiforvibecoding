@@ -1,0 +1,25 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** Organik minimal: kucing calico bergulung dari atas; tompok mengalir seperti cecair atas badan. */
+export const G0117CalicoPatch: React.FC = () => {
+  const t = useT(), br = 1 + wave(t, 2) * 0.014, L = '#2b211d', CX = 760, CY = 560;
+  const bl = (r: number, a: number, s: number, ph: number, k: number) => { const q = a + t * TAU * k, x = Math.cos(q) * r, y = Math.sin(q) * r; return sm(Array.from({length: 9}, (_, i) => { const b = (i / 9) * TAU, e = s * (1 + 0.24 * Math.sin(b * 2 + ph * 6 + t * TAU) + 0.13 * Math.sin(b * 3 - t * TAU * 2 + ph * 3)); return [x + Math.cos(b) * e * 1.2, y + Math.sin(b) * e]; }).flat()); };
+  const BODY = sm([-20, -350, 150, -340, 290, -250, 360, -90, 350, 90, 260, 240, 110, 330, -70, 345, -230, 280, -330, 150, -360, -20, -310, -190, -190, -310]);
+  return (
+    <AbsoluteFill style={{background: '#f0c8a8'}}><Svg>
+      <defs>{rg('b', [[0, '#fbe0c8'], [1, '#e5ae8a']], 0.4, 0.5, 0.8)}{rg('sh', [[0, '#7a3a1f', 0.5], [0.75, '#7a3a1f', 0.3], [1, '#7a3a1f', 0]])}{rg('vl', [[0, '#fff', 0.25], [0.6, '#fff', 0], [1, '#5a2a1a', 0.24]], 0.42, 0.36, 0.66)}<clipPath id="bd"><path d={BODY} /></clipPath></defs><rect width={W} height={H} fill="url(#b)" />
+      {[0, 1, 2, 3, 4].map((i) => <path key={i} d={sm(Array.from({length: 12}, (_, j) => { const a = (j / 12) * TAU, r = 470 + i * 110 + Math.sin(a * 3 + i + t * TAU) * 24; return [CX + Math.cos(a) * r * 1.1, CY + Math.sin(a) * r]; }).flat())} fill="none" stroke="#fff" strokeWidth={13} opacity={0.3 - i * 0.05} />)}
+      <ellipse cx={CX + 24} cy={CY + 40} rx={430} ry={410} fill="url(#sh)" />
+      <g transform={`translate(${CX} ${CY}) scale(${br})`}><path d={BODY} fill="#fffaf2" /><g clipPath="url(#bd)">{[[200, 0.4, 130, 0.1, '#e8873a'], [230, 2.1, 110, 0.3, L], [210, 3.9, 140, 0.55, '#e8873a'], [250, 5.2, 100, 0.8, L], [70, 1.2, 90, 0.4, '#f2a862'], [300, 1.3, 70, 0.9, L], [300, 4.6, 80, 0.2, '#e8873a']].map(([r, a, s, p, c], i) => <path key={i} d={bl(r as number, a as number, s as number, p as number, 1)} fill={c as string} />)}<path d={BODY} fill="url(#vl)" /></g><path d={BODY} fill="none" stroke={L} strokeWidth={11} />
+        <path d="M250 -150C150 -210 40 -190 -20 -130" stroke={L} strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.5} />
+        <path d={`M300 130C330 300 120 420 -80 390C-210 370 -300 290 ${-320 + wave(t, 2) * 8} ${210 + wave(t, 2) * 10}`} stroke={L} strokeWidth={98} fill="none" strokeLinecap="round" /><path d={`M300 130C330 300 120 420 -80 390C-210 370 -300 290 ${-320 + wave(t, 2) * 8} ${210 + wave(t, 2) * 10}`} stroke="#e8873a" strokeWidth={76} fill="none" strokeLinecap="round" /><path d={`M-200 346C-270 310 -310 260 ${-320 + wave(t, 2) * 8} ${210 + wave(t, 2) * 10}`} stroke="#fffaf2" strokeWidth={76} fill="none" strokeLinecap="round" /><path d="M150 380q-30 -30 -26 -70M40 398q-20 -34 -10 -72" stroke={L} strokeWidth={22} fill="none" strokeLinecap="round" />
+        <g transform="translate(-150 130) rotate(-24)"><path d={`M-110 -70L${-130} -180L-20 -126ZM110 -70L${134 + gate(t * 2, 0.4, 0.43, 0.46, 0.55) * 14} -176L30 -128Z`} fill="#fffaf2" stroke={L} strokeWidth={11} strokeLinejoin="round" /><path d="M-98 -84L-112 -152L-48 -118Z" fill="#f3a88f" /><path d={sm([0, -140, -90, -116, -136, -40, -120, 46, -60, 96, 0, 106, 60, 96, 120, 46, 136, -40, 90, -116])} fill="#fffaf2" stroke={L} strokeWidth={11} /><path d={sm([10, -134, 90, -112, 130, -40, 110, 0, 50, -10, 20, -70])} fill={L} /><path d={sm([-20, -134, -88, -112, -128, -44, -90, -20, -40, -50])} fill="#e8873a" /><path d="M-84 6q28 24 54 0" stroke={L} strokeWidth={9} fill="none" strokeLinecap="round" /><path d="M34 6q28 24 54 0" stroke="#fffaf2" strokeWidth={9} fill="none" strokeLinecap="round" /><path d="M-15 36h30l-15 17z" fill="#ef8f86" /><path d="M0 52v10q-18 16 -36 4M0 62q18 16 36 4" stroke={L} strokeWidth={7} fill="none" strokeLinecap="round" /><path d="M-70 50l-96 -8M-70 64l-92 20M70 50l96 -8M70 64l92 20" stroke={L} strokeWidth={4} /></g>
+        <path d={sm([-290, 250, -230, 224, -150, 240, -130, 276, -180, 300, -270, 292])} fill="#fffaf2" stroke={L} strokeWidth={10} /></g>
+      {[0, 1, 2].map((i) => { const u = (t * 2 + i / 3) % 1, s = 0.5 + u; return <path key={i} transform={`translate(${1180 + u * 260 + Math.sin(u * 6) * 24} ${470 - u * 320}) scale(${s})`} d="M-24 -18H24L-24 18H24" stroke={L} strokeWidth={9} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={0} />; })}
+      {R(8, 7, (r, i) => { const q = r(), x = 1280 + r() * 540, y = 140 + r() * 800, s = 26 + r() * 60; return <path key={i} transform={`translate(${x} ${y})`} d={sm(Array.from({length: 7}, (_, j) => { const b = (j / 7) * TAU, e = s * (1 + 0.2 * Math.sin(b * 2 + q * 6 + t * TAU)); return [Math.cos(b) * e * 1.2, Math.sin(b) * e]; }).flat())} fill={[L, '#e8873a', '#fffaf2'][i % 3]} opacity={0.9} />; })}
+    </Svg></AbsoluteFill>
+  );
+};

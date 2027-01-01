@@ -1,0 +1,26 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** Scratchboard berwarna: ayam Cemani serba hitam, kilauan hijau-ungu bergerak merentas bulu. */
+const INP = (x: number, y: number, p: number[]) => { let c = false; for (let i = 0, j = p.length - 2; i < p.length; j = i, i += 2) if ((p[i + 1] > y) !== (p[j + 1] > y) && x < ((p[j] - p[i]) * (y - p[i + 1])) / (p[j + 1] - p[i + 1]) + p[i]) c = !c; return c; };
+const BD = [820, 620, 900, 520, 1060, 500, 1220, 520, 1330, 430, 1370, 330, 1440, 290, 1520, 330, 1540, 430, 1560, 560, 1540, 700, 1440, 820, 1260, 880, 1060, 860, 900, 780];
+const ST = (() => { const r = R(4, 60000, (q) => q()), o: number[][] = []; let k = 0; while (o.length < 2300 && k < 59990) { const x = 800 + r[k++] * 780, y = 280 + r[k++] * 620; if (INP(x, y, BD)) { const nk = Math.max(0, Math.min(1, (x - 1230) / 160)), a = (1 - nk) * (Math.PI + 0.25 - (y - 640) / 700) + nk * (2.1 + (x - 1450) / 400); o.push([x, y, a, 18 + r[k++] * 26, r[k++]]); } } return o; })();
+const TAIL = Array.from({length: 11}, (_, i) => i);
+const hsl = (v: number) => { const C = ['#1f5f5a', '#36d6a0', '#3a7fe0', '#8a4fe0', '#d04fc0', '#1f5f5a'], u = (((v % 1) + 1) % 1) * 5, i = Math.floor(u); return mix(C[i], C[i + 1], u - i); };
+export const G0053CemaniNight: React.FC = () => {
+  const t = useT(), bl = Math.max(0, 1 - Math.abs(((t * 2) % 1) - 0.5) / 0.02), b = wave(t, 2) * 3;
+  const G: Record<string, string> = {}; ST.forEach(([x, y, a, l, q]) => { const band = Math.round(((x * 0.0009 + y * 0.0006 - t + 4) % 1) * 24) / 24, sh = Math.pow(0.5 + 0.5 * Math.cos((x / 760 - y / 900 - t * 2) * TAU), 3), c = Math.round((0.36 + sh * 0.64) * (0.6 + q * 0.4) * 6) / 6, key = mix('#232838', hsl(band), c); (G[key] ??= ''); G[key] += `M${x.toFixed(0)} ${(y + b).toFixed(0)}q${(Math.cos(a + 0.3) * l * 0.5).toFixed(1)} ${(Math.sin(a + 0.3) * l * 0.5).toFixed(1)} ${(Math.cos(a) * l).toFixed(1)} ${(Math.sin(a) * l).toFixed(1)}`; });
+  return (
+    <AbsoluteFill style={{background: '#08090c'}}><Svg>
+      <defs>{rg('b', [[0, '#171b26'], [1, '#060709']], 0.62, 0.5, 0.7)}</defs><rect width={W} height={H} fill="url(#b)" />
+      <path d={R(7, 260, (r) => `M${r() * W} ${r() * H}l${r() * 60 - 30} ${6 + r() * 10}`).join('')} stroke="#2a3040" strokeWidth={1.5} opacity={0.5} />
+      <circle cx={1230} cy={500} r={430} fill="none" stroke="#3a4560" strokeWidth={2.5} strokeDasharray="2 14" strokeLinecap="round" transform={`rotate(${t * 60} 1230 500)`} /><circle cx={1230} cy={500} r={452} fill="none" stroke="#3a4560" strokeWidth={2} strokeDasharray="40 20" transform={`rotate(${-t * 60} 1230 500)`} />
+      {TAIL.map((i) => { const s = wave(t, 1, -i * 0.05) * 12, p = [880, 600, 760 - i * 8, 470 - i * 20, 620 - i * 6 + s, 330 + i * 26, 500 + i * 6 + s, 400 + i * 50, 450 + i * 20 + s * 1.5, 560 + i * 44]; return <g key={i}><path d={tube(p, [14, 30, 34, 26, 4])} fill="#171c2b" stroke="#5f6fa0" strokeWidth={3} />{Array.from({length: 26}, (_, j) => { const u = j / 26 * 4, a = Math.min(3, Math.floor(u)), f = u - a, x = p[a * 2] + (p[a * 2 + 2] - p[a * 2]) * f, y = p[a * 2 + 1] + (p[a * 2 + 3] - p[a * 2 + 1]) * f, dx = p[a * 2 + 2] - p[a * 2], dy = p[a * 2 + 3] - p[a * 2 + 1], m = Math.hypot(dx, dy), sh = Math.pow(0.5 + 0.5 * Math.cos((x / 760 - y / 900 - t * 2) * TAU), 2), q = 26 * Math.sin((0.15 + j / 32) * Math.PI); return <path key={j} d={`M${x - dy / m * q - dx / m * 6} ${y + dx / m * q - dy / m * 6}L${x} ${y}L${x + dy / m * q - dx / m * 6} ${y - dx / m * q - dy / m * 6}`} transform={`translate(${dx / m * 10} ${dy / m * 10})`} stroke={mix('#1a1d26', hsl(x * 0.0009 + y * 0.0006 - t + 4), 0.4 + sh * 0.6)} strokeWidth={4} fill="none" />; })}</g>; })}
+      {[[1120, 860], [1260, 870]].map(([x, y], i) => <g key={i}><path d={`M${x} ${y}L${x + 10} 990`} stroke="#22252e" strokeWidth={24} /><path d={`M${x + 10} 985L${x + 84} 1014M${x + 10} 985L${x + 46} 1026M${x + 10} 985L${x - 46} 1014`} stroke="#22252e" strokeWidth={17} strokeLinecap="round" /><path d={`M${x - 6} ${y + 30}l22 6m-20 20l22 6m-20 20l22 6m-20 20l22 6`} stroke="#5a6278" strokeWidth={3} /></g>)}
+      <path d={sm(BD)} fill="#0b0d12" /><g fill="none" strokeWidth={3} strokeLinecap="round">{Object.entries(G).map(([c, d]) => <path key={c} d={d} stroke={c} />)}</g>
+      <g transform={`translate(0 ${b})`}><path d={sm([1400, 310, 1404, 240, 1430, 262, 1444, 200, 1472, 244, 1494, 190, 1514, 246, 1540, 214, 1540, 290, 1500, 330, 1430, 330])} fill="#15171e" stroke="#a9b6da" strokeWidth={4} />{[0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M${1420 + i * 20} 300q4 -20 2 -36`} stroke="#4f5a78" strokeWidth={3} />)}<path d={tube([1532, 362, 1580, 366, 1624, 392], [25, 18, 3])} fill="#1b1e27" stroke="#a9b6da" strokeWidth={4} /><path d="M1540 380L1606 392" stroke="#a9b6da" strokeWidth={3} /><path d={sm([1500, 400, 1540, 404, 1560, 470, 1538, 520, 1508, 480])} fill="#15171e" stroke="#5f6a8a" strokeWidth={4} /><circle cx={1496} cy={348} r={19} fill="#05060a" stroke="#8f9bc0" strokeWidth={4} /><circle cx={1490} cy={341} r={6} fill="#eaf6ff" />{bl > 0.05 && <circle cx={1496} cy={348} r={20} fill="#1b1e27" opacity={bl} />}</g>
+    </Svg></AbsoluteFill>
+  );
+};

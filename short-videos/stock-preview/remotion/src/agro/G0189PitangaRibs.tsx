@@ -1,0 +1,19 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** 3D dikira sendiri: pitanga berusuk lapan berputar, warna hijau ke jingga ke merah melilit; latar pic. */
+export const G0189PitangaRibs: React.FC = () => {
+  const t = useT(), NL = 96, NJ = 20;
+  const fr = (cx: number, cy: number, R0: number, off: number, dir: number, k: number, tl: number) => { const q = dir * t * TAU / 8 * 4, F: {z: number; n: React.ReactNode}[] = []; const P = (a: number, b: number): number[] => { const rib = 1 + 0.17 * Math.cos(a * 8) * Math.cos(b) ** 0.5, r = Math.cos(b) ** 0.72 * R0 * (0.76 + 0.26 * Math.pow(Math.abs(Math.cos(a * 4)), 0.75) + rib * 0), y = Math.sin(b) * R0 * 0.8 - (1 - Math.cos(b)) * 0 , A = a + q; return [Math.sin(A) * r, y, Math.cos(A) * r]; }; const hue = (a: number) => { const u = 0.5 - 0.5 * Math.cos(((t + off) + a / TAU * 0) * TAU); return u; };
+    for (let j = 0; j < NJ; j++) for (let i = 0; i < NL; i++) { const a0 = (i / NL) * TAU, a1 = ((i + 1.06) / NL) * TAU, b0 = -1.53 + (j / NJ) * 3.06, b1 = -1.53 + ((j + 1.05) / NJ) * 3.06, A = P(a0, b0), B = P(a1, b0), C = P(a1, b1), D = P(a0, b1), z = A[2] + C[2]; const u = [B[0] - D[0], B[1] - D[1], B[2] - D[2]], v = [C[0] - A[0], C[1] - A[1], C[2] - A[2]], n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], m = Math.hypot(...n) || 1, sg = n[0] * (A[0] + C[0]) + n[1] * (A[1] + C[1]) + n[2] * (A[2] + C[2]) > 0 ? 1 : -1, nz = (n[2] / m) * sg; if (nz < -0.06) continue; const l = ((n[0] * -0.5 + n[1] * -0.62 + n[2] * 0.6) / m) * sg, h = Math.max(0, Math.min(1, hue(a0) * 1.5 - 0.25 + 0.16 * Math.sin(a0 * 4) - b0 * 0.12)), base = h < 0.5 ? mix('#5fae3a', '#ff9a2a', h * 2) : mix('#ff9a2a', '#e01a2a', h * 2 - 1), sp = Math.pow(Math.max(0, l), 22), col = mix(mix(mix(base, '#5a0a1a', 0.62), base, Math.max(0, l * 1.1 + 0.15) > 1 ? 1 : Math.max(0, l * 1.1 + 0.15)), '#fff3e0', Math.min(0.9, sp * 1.2)); F.push({z, n: <path key={j * 100 + i} d={`M${[A, B, C, D].map((p) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join('L')}Z`} fill={col} stroke={col} strokeWidth={1.4} />}); }
+    F.sort((a, b) => a.z - b.z); return <g key={k} transform={`translate(${cx} ${cy}) rotate(${tl + wave(t, 1, off) * 4} 0 ${-R0 * 1.6})`}><path d={`M0 ${-R0 * 0.72}C${-R0 * 0.1} ${-R0 * 1.1} ${R0 * 0.12} ${-R0 * 1.3} 0 ${-R0 * 1.9}`} stroke="#8a5a34" strokeWidth={R0 * 0.07} fill="none" strokeLinecap="round" />{F.map((f) => f.n)}{[-0.34, -0.12, 0.12, 0.34].map((x, i) => <path key={i} d={`M${x * R0 * 0.5} ${R0 * 0.72}Q${x * R0 * 1.3} ${R0 * 0.86} ${x * R0 * 1.5} ${R0 * 1.1}Q${x * R0 * 0.6} ${R0 * 0.98} ${x * R0 * 0.1} ${R0 * 0.76}Z`} fill="#5f8a3a" stroke="#3a5a24" strokeWidth={3} />)}</g>; };
+  return (
+    <AbsoluteFill style={{background: '#ffcfa9'}}><Svg>
+      <defs>{rg('b', [[0, '#fff0dc'], [0.55, '#ffd5b0'], [1, '#f5a982']], 0.68, 0.45, 0.85)}{rg('sh', [[0, '#b5553a', 0.45], [1, '#b5553a', 0]])}</defs><rect width={W} height={H} fill="url(#b)" /><circle cx={1300} cy={560} r={440} fill="#fff6e6" opacity={0.6} />
+      <path d={tube([1980, 30, 1640, 70, 1300, 36, 960, 90, 800, 70], [26, 22, 18, 12, 5])} fill="#8a5a34" />{[[1120, 60, 160, 1], [1180, 50, 40, 0.9], [1520, 60, 150, 1.05], [1700, 60, 50, 1], [900, 84, 120, 0.8], [1420, 46, 200, 0.85]].map(([x, y, a, s], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${a + wave(t, 1, i * 0.2) * 5}) scale(${s})`}><path d="M0 0C50 -70 170 -70 250 0C170 60 60 60 0 0Z" fill={i % 2 ? '#4f9a5a' : '#c9563f'} /><path d="M0 0Q130 -14 236 0" stroke="#fff0d0" strokeWidth={5} fill="none" opacity={0.7} /></g>)}
+      <ellipse cx={1300} cy={1010} rx={330} ry={34} fill="url(#sh)" />{fr(1700, 480, 130, 0.35, 1, 2, 0)}{fr(900, 430, 108, 0.68, -1, 3, 0)}{fr(1300, 620, 300, 0.5, 1, 1, 0)}
+    </Svg></AbsoluteFill>
+  );
+};

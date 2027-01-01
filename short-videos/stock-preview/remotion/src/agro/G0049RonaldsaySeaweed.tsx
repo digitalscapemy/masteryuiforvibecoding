@@ -1,0 +1,31 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** Gouache pesisir: biri-biri North Ronaldsay makan rumpai laut ketika ombak surut dan pasang. */
+const PB = R(5, 120, (r) => [r() * W, 850 + r() * 240, 12 + r() * 44, r(), r()]).sort((a, b) => a[1] - b[1]);
+const KL = R(7, 16, (r, i) => [60 + i * 118 + r() * 60, 880 + r() * 150, r(), r()]);
+export const G0049RonaldsaySeaweed: React.FC = () => {
+  const t = useT(), tide = 0.5 - 0.5 * Math.cos(t * TAU * 2), sy = 800 + tide * 66;
+  const surf = (y: number, a: number, k: number, ph: number) => sm(Array.from({length: 15}, (_, i) => [i * 145 - 60, y + Math.sin(i * 1.3 + ph) * a + wave(t, k, i * 0.13 + ph) * a]).flat(), false);
+  const sheep = (x: number, y: number, s: number, f: number, ph: number, c: string, d: string, hd: string) => { const g = gate(t * 2 + ph, 0.05, 0.22, 0.6, 0.8), hr = (1 - g) * -56, ch = wave(t, 16, ph) * 4, kl = (1 - g); return <g transform={`translate(${x} ${y}) scale(${s * f} ${s})`}><ellipse cy={4} rx={230} ry={18} fill="#2a3a40" opacity={0.3} />
+    {[[-130, 1], [90, 1], [-170, 0], [50, 0]].map(([X, far], i) => <path key={i} d={tube([X, -120, X - 2, -60, X + 2, 2], [24, 12, 12])} fill={far ? mix(hd, '#000000', 0.35) : hd} />)}
+    <path d={sm([-210, -210, -150, -286, -40, -300, 70, -290, 140, -230, 130, -140, 60, -96, -60, -90, -170, -100, -220, -150])} fill={c} /><path d={sm([-210, -150, -120, -110, 0, -104, 110, -140, 60, -100, -60, -92, -170, -102])} fill={d} /><path d={R(Math.round(ph * 90) + 4, 64, (r) => { const a = r() * TAU, q = Math.sqrt(r()), X = -40 + Math.cos(a) * q * 160, Y = -196 + Math.sin(a) * q * 88; return `M${X - 12} ${Y}q8 -14 20 -6q8 10 -4 16`; }).join('')} stroke={d} strokeWidth={6} fill="none" strokeLinecap="round" /><path d={sm([-200, -220, -236, -190, -230, -140, -206, -150])} fill={c} />
+    <g transform={`rotate(${hr} 110 -210)`}><path d={sm([80, -270, 150, -250, 190, -170, 210, -90, 190, -70, 140, -100, 90, -150])} fill={c} /><path d={sm([156, -164, 206, -146, 232, -80, 226, -24, 196, -10, 168, -40, 148, -100])} fill={hd} /><path d={tube([176, -160, 140, -196, 120, -150, 150, -120], [13, 13, 9, 2])} fill="#b9a27c" /><path d={sm([172, -130, 130, -118 + ch, 110, -92, 146, -92, 176, -106])} fill={hd} stroke={c} strokeWidth={3} /><circle cx={206} cy={-98} r={7} fill="#120e0c" /><circle cx={208} cy={-100} r={2.4} fill="#fff" />
+      <g transform={`translate(206 ${-16 + ch}) rotate(${-hr})`}>{[-26, 0, 24].map((a, i) => <path key={a} d={`M0 0C${a * 0.6} ${30 + kl * 20} ${a * 1.4 + wave(t, 3, i * 0.2 + ph) * 16} ${50 + kl * 30} ${a + wave(t, 3, i * 0.2 + ph) * 26} ${70 + kl * 60}`} stroke={i % 2 ? '#6b7a2c' : '#8a5a24'} strokeWidth={15} fill="none" strokeLinecap="round" />)}</g></g></g>; };
+  return (
+    <AbsoluteFill style={{background: '#dce8e2'}}><Svg>
+      <defs>{lg('s', [[0, '#8fb9c4'], [0.7, '#e6ece0'], [1, '#f3e6cf']])}{lg('se', [[0, '#5f9ca5'], [0.5, '#2f7f8c'], [1, '#1f6673']])}</defs><rect width={W} height={H} fill="url(#s)" />
+      {[0, 1, 2, 3].map((i) => <path key={i} transform={`translate(${((t + i / 4) % 1) * 2900 - 480} ${100 + i * 84})`} d="M-300 20C-220 -24 -120 -10 -70 -26C20 -56 120 -30 170 -22C240 -26 290 -4 310 20C180 36 -160 38 -300 20Z" fill="#f9f8ee" opacity={0.7} />)}
+      <path d="M0 540C120 500 260 496 420 520L520 540H0Z" fill="#7f9a86" /><g transform="translate(300 500)"><path d="M-22 14L-16 -130H16L22 14Z" fill="#fbf6ea" /><path d="M-20 -30H20L18 -66H-18Z" fill="#d9543f" /><path d="M-20 -130H20V-144H-20Z" fill="#3a4a50" /><path d="M-13 -144H13V-170H-13Z" fill="#ffe08a" /><path d="M-16 -170L0 -190L16 -170Z" fill="#d9543f" /></g>
+      <rect y={536} width={W} height={400} fill="url(#se)" />{[570, 604, 644, 690, 736].map((y, i) => <path key={i} d={surf(y, 3 + i * 2.4, 1 + (i % 2), i * 2)} stroke={i % 2 ? '#bfe0df' : '#8cc4c6'} strokeWidth={4 + i * 2} fill="none" strokeDasharray={`${140 + i * 50} ${70 + i * 26}`} strokeLinecap="round" opacity={0.75} />)}
+      <path d={`M0 790C500 770 1200 800 1920 776V1100H0Z`} fill="#b59a78" /><path d={`M0 870C500 850 1200 880 1920 856V1100H0Z`} fill="#cbb08a" />
+      <path d={surf(sy + 26, 13, 2, 1) + 'L1980 700L-60 700Z'} fill="#8a7358" opacity={0.45} /><path d={surf(sy, 14, 2, 1) + 'L1980 700L-60 700Z'} fill="#3a8c97" opacity={0.88} /><path d={surf(sy, 14, 2, 1)} stroke="#fffdf4" strokeWidth={18} fill="none" strokeLinecap="round" /><path d={surf(sy - 34, 12, 2, 2.4)} stroke="#fffdf4" strokeWidth={8} fill="none" strokeDasharray="120 50 40 30" opacity={0.85} strokeLinecap="round" />
+      {PB.map(([x, y, r, q, z], i) => <g key={i}><path d={sm([x - r, y, x - r * 0.6, y - r * 0.5, x + r * 0.3, y - r * 0.56, x + r, y - r * 0.05, x + r * 0.5, y + r * 0.34, x - r * 0.6, y + r * 0.34])} fill={['#7a8588', '#a39a8c', '#5f6b70', '#c2b49c'][Math.floor(q * 4)]} /><path d={`M${x - r * 0.5} ${y - r * 0.3}q${r * 0.5} ${-r * 0.3} ${r} ${-0.02 * r}`} stroke="#fff" strokeWidth={3} opacity={0.3 + z * 0.2} fill="none" strokeLinecap="round" /></g>)}
+      {KL.map(([x, y, q, z], i) => <g key={i} transform={`translate(${x} ${y})`}>{[0, 1, 2, 3, 4].map((j) => { const a = -60 + j * 30 + q * 30, w1 = wave(t, 2, q + j * 0.12) * 12 * (1.2 - z * 0.5); return <path key={j} d={`M0 0C${a * 0.5} ${-20} ${a} ${-26 + w1 * 0.4} ${a * 1.5} ${-12 + w1}S${a * 2} ${6} ${a * 2.3} ${w1}`} stroke={['#6b3f1c', '#8a5a24', '#6b7a2c', '#4f5f22'][(i + j) % 4]} strokeWidth={13} fill="none" strokeLinecap="round" />; })}<circle r={11} fill="#8a5a24" /></g>)}
+      {sheep(1540, 868, 0.74, -1, 0.3, '#8d8478', '#6b6258', '#3a332e')}{sheep(430, 900, 0.86, 1, 0.62, '#e9dfcb', '#c4b59a', '#5f5348')}{sheep(1010, 968, 1.24, 1, 0, '#cbb394', '#a3886a', '#4a3a30')}
+      {[0, 1, 2].map((i) => { const u = (t + i * 0.3) % 1, f = wave(t, 8, i * 0.3); return <path key={i} transform={`translate(${W + 100 - u * (W + 300)} ${240 + i * 70 + Math.sin(u * 8) * 26}) scale(${1 - i * 0.2})`} d={`M0 0Q-30 ${-30 * f - 14} -84 ${-22 * f}Q-36 ${2} 0 14Q36 2 84 ${-22 * f}Q30 ${-30 * f - 14} 0 0Z`} fill="#fff" stroke="#6f8588" strokeWidth={3} />; })}
+    </Svg></AbsoluteFill>
+  );
+};

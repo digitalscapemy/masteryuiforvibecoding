@@ -1,0 +1,52 @@
+# agro-03: anjing ladang, kucing bangsal, haiwan liar di ladang, hubungan haiwan (G0101–G0150)
+
+- G0101-BorderCollie: border collie menggiring titik-titik biri-biri | anjing mengelilingi, kawanan mengalir | bukit hijau | atas tegak | top-down minimal | hijau, putih, hitam | kanan
+- G0102-KelpieBacks: kelpie berlari atas belakang kawanan | lompat dari belakang ke belakang | kandang penuh | sisi | poster retro | merah tanah, krim | atas
+- G0103-MaremmaGuardian: anjing penjaga Maremma duduk antara kawanan tidur | nafas, telinga, kelip kelip-kelip | padang malam | depan | lukisan malam lembut | biru, putih | atas
+- G0104-CorgiHeeler: corgi mengejar tumit | kaki pendek berlari, punggung bergoyang | laluan ladang | belakang | kartun flat | jingga, hijau | atas
+- G0105-PuliMop: anjing Puli bergumpal tali | juntaian berputar mengibas air | halaman | depan | tali prosedural | hitam, kuning | kiri
+- G0106-PyreneesSnow: anjing Great Pyrenees di gunung salji | bulu ditiup, salji turun | pergunungan | profil | low-poly | putih, biru, merah kolar | kanan
+- G0107-TruckDog: anjing di tingkap trak ladang | telinga dan lidah berkibar, jalan lalu | jalan desa | sisi | flat retro | teal, mustard | kiri
+- G0108-BootPuppies: anak anjing dalam but getah | kepala muncul bergilir, ekor | beranda | depan | clay | kuning, hijau, merah | atas
+- G0109-KennelRain: anjing tidur dalam rumah anjing waktu hujan | nafas, hujan, lopak | kebun | depan | cat air | biru kelabu, merah | kanan
+- G0110-DogWhistle: wisel gembala dan gelombang bunyi | gelombang membentuk anjing berlari | abstrak | sisi | line art gelombang | hijau tua, emas | atas
+- G0111-SheepdogSilhouette: anjing atas bonet bukit dengan kawanan | berdiri, ekor, matahari besar | rabung | sisi jauh | siluet | merah, ungu | atas
+- G0112-DachshundTunnel: dachshund dalam terowong kebun | merangkak panjang melalui terowong | bawah tanah | keratan | keratan rentas lucu | coklat, oren | atas
+- G0113-MilkCanKittens: anak kucing mengelilingi pinggan susu | ekor mengibas, lidah minum | lantai bangsal | atas tegak | top-down comel | kayu, krim, belang | tepi
+- G0114-BeamCat: kucing berjalan atas alang bangsal | berjalan seimbang, habuk cahaya | bumbung bangsal | sisi | siluet cahaya | ambar, coklat | bawah
+- G0115-MouseholeCat: kucing menunggu lubang tikus | tikus intai, ekor kucing | dinding dapur ladang | sisi | papercut | hijau, kelabu, merah | atas
+- G0116-CatSeatTractor: kucing oren tidur atas tempat duduk traktor | dada naik turun, rama-rama | bangsal | sisi dekat | risograph | oren, biru | kanan
+- G0117-CalicoPatch: kucing calico dan corak tompok | tompok mengalir atas kucing bergulung | latar | atas | bentuk organik minimal | hitam, jingga, putih | kanan
+- G0118-CatSill: kucing di tingkap rumah ladang | ekor berayun, musim luar bertukar | ambang tingkap | dalam | linocut | hijau, kuning, nila | kiri
+- G0119-FoxFurrows: rubah menyusur alur ladang | berjalan, kabus, bulan | ladang dibajak | sisi | gouache malam | oren, nila | atas
+- G0120-HarvestMouse: tikus tuai atas tangkai gandum | tangkai berayun, ekor melilit | ladang gandum | makro | ilustrasi botani | emas, biru langit | kiri
+- G0121-PrairieDogs: prairie dog di padang ternak | kepala muncul dari lubang bergilir, berdiri tegak | padang kering berlubang | sisi keratan | flat grafik | ungu, hijau, merah jambu | atas
+- G0122-BadgerSett: luak di pintu lubang bawah tembok hidup | kepala keluar masuk, daun | hutan pagar | depan | engraving | hitam putih, hijau | kiri
+- G0123-BoxingHares: arnab liar bertinju | menumbuk, rumput, matahari | padang musim bunga | sisi | batik | nila, soga, krim | tepi
+- G0124-BarnSwallows: layang-layang menyuap anak di alang | burung keluar masuk, paruh buka | bangsal | bawah | flat grafik | biru, karat, krim | kanan
+- G0125-StorkChimney: bangau putih di sarang cerobong | paruh berdetap, sayap buka | bumbung kampung | sisi | seni rakyat | putih, merah, biru | kiri
+- G0126-Murmuration: kawanan jalak atas ladang | awan burung berubah bentuk | langit senja | jauh | simulasi partikel | ungu, pic | atas
+- G0127-KestrelHover: falkon berlegar | sayap bergetar, kepala pegun | atas padang | sisi | origami | karat, biru pucat | kiri
+- G0128-KingfisherDitch: raja udang dan parit | menjunam dan kembali, percik | tiang parit | sisi | stained glass | biru elektrik, oren | kanan
+- G0129-HeronReeds: pucung memburu dalam parit | leher menusuk, riak bulat | parit berbuluh | sisi | deco garis | kelabu, hijau, emas | kanan
+- G0130-OtterChase: memerang mengejar ikan keli bawah air | badan berliuk, gelembung, ikan mengelak | kolam ikan | keratan air | ilustrasi bawah air | teal, coklat | atas
+- G0131-PlatypusCreek: platipus menyelam di anak sungai ladang | mengayuh, menyudu dasar, gelembung | anak sungai | isometrik keratan | isometrik | hijau, coklat, biru | atas
+- G0132-RaccoonCorn: rakun memegang jagung | mengunyah memutar jagung, mata bersinar | ladang jagung malam | depan | neon rim | kelabu, kuning | kiri
+- G0133-StoatWall: cerpelai muncul di celah tembok batu kering | keluar masuk celah berlainan, lumut, paku pakis | tembok ladang | depan | gouache buku kanak-kanak | merah bata, kelabu, hijau | atas
+- G0134-CraneDance: dua bangau jenjang menari di sawah kering | membongkok, lompat, sayap | sawah musim sejuk | sisi | emas kertas lipat | emas, putih, hitam | atas
+- G0135-ElephantBeeFence: pagar sarang lebah menghalang gajah | peti berayun, gajah undur, lebah | tepi kebun savana | sisi | flat savana | oker, kelabu, hijau | atas
+- G0136-HornbillFig: enggang di pokok ara ladang | membaling buah ke paruh | dahan | sisi | corak tropika | hitam, kuning, hijau | kiri
+- G0137-FlyingFoxes: keluang keluar dari dusun | sayap kepak merentas bulan | dusun senja | rendah | siluet | jingga, hitam | bawah
+- G0138-GeckoLantern: cicak atas kaca lampu bangsal | cicak bergerak, kelkatu mengelilingi | dinding | bawah kaca | makro silau | hijau limau, ambar | kanan
+- G0139-ToadWateringCan: katak puru di bawah daun kebun | lidah menangkap lalat, mata berkedip | kebun sayur | dekat | buku cerita pen dan warna | hijau zaitun | atas
+- G0140-OxpeckerRide: burung oxpecker atas belakang kerbau | berjalan atas belakang, telinga mengibas | savana | dekat | bentuk besar minimal | kelabu, merah, kuning | atas
+- G0141-EgretTractor: bangau kecil ikut bajak traktor | burung melompat, tanah berguling | ladang | atas serong | isometrik | coklat, putih, merah | kiri
+- G0142-DonkeySheepPals: keldai penjaga dan biri-biri berteduh | keldai sandar, telinga gerak | bawah pokok | sisi | tampalan kain | kelabu, krim, hijau | kiri
+- G0143-HorseCatNap: kucing tidur atas belakang kuda | ekor berdua beralun, nafas | kandang | sisi | sulaman | coklat, oren, linen | atas
+- G0144-HenKittenHug: ayam betina mengeram anak kucing | kepala kucing muncul dari bulu | kotak jerami | depan | kain felt | merah, krim, kelabu | kiri
+- G0145-DuckRaftDog: itik menaiki belakang anjing berenang | dayung, riak, itik angguk | kolam | sisi | kartun flat | biru, kuning | atas
+- G0146-KangarooPaddock: kanggaru melintas padang gandum | lompat berulang, bayang | ladang Australia | sisi | poster perjalanan rata | oker, biru | atas
+- G0147-WombatBurrow: wombat di bawah pagar ladang | menggali, tanah terpelanting | bawah pagar | keratan | blok potongan kayu | coklat, teal | atas
+- G0148-ToucanPapaya: tukan dalam kebun betik | paruh membuka, daun berayun | kebun betik | dekat | poster tropika | hitam, oren, merah jambu | kiri
+- G0149-BluebirdNestbox: burung biru dan kotak sarang | keluar masuk, pintu, bunga | tiang pagar | sisi | jubin seramik | biru, putih, oren | kanan
+- G0150-RobinSpade: burung robin atas pemegang penyodok | menoleh, menyanyi, salji halus | kebun musim sejuk | sisi | flat tekstur | merah, hijau, kelabu | kanan

@@ -1,0 +1,22 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** Still life gelap: ciku dibelah, baji terbuka seperti kipas dan tertutup; cahaya tingkap bergerak. */
+export const G0158SapodillaTurn: React.FC = () => {
+  const t = useT(), op = 0.5 - 0.5 * Math.cos(t * TAU * 2), lx = wave(t, 1) * 50;
+  const skin = (x: number, y: number, r: number, k: number, id: string) => <g key={k} transform={`translate(${x} ${y})`}><ellipse cx={30} cy={r * 0.9} rx={r * 1.15} ry={r * 0.2} fill="#000" opacity={0.55} /><path d={sm([-r, 6, -r * 0.84, -r * 0.62, -r * 0.3, -r * 0.94, r * 0.3, -r * 0.94, r * 0.84, -r * 0.62, r, 6, r * 0.8, r * 0.7, r * 0.3, r * 0.94, -r * 0.3, r * 0.94, -r * 0.8, r * 0.7])} fill={`url(#${id})`} />{R(20 + k, 110, (q, i) => { const a = q() * TAU, m = Math.sqrt(q()) * r * 0.92; return <circle key={i} cx={Math.cos(a) * m} cy={Math.sin(a) * m * 0.94} r={1.6 + q() * 4} fill={i % 2 ? '#3a1f0e' : '#d9a066'} opacity={0.3} />; })}<path d={sm([-26, -r * 0.9, -44, -r * 1.06, -14, -r * 0.98, 0, -r * 1.12, 14, -r * 0.98, 44, -r * 1.06, 26, -r * 0.9, 0, -r * 0.84])} fill="#4a2c16" /><path d={`M0 ${-r}V${-r * 1.24}`} stroke="#5f3a1c" strokeWidth={13} strokeLinecap="round" /></g>;
+  const wedge = (a: number, k: number) => { const s = Math.sin(a), c = Math.cos(a); void c; return <g key={k} transform={`translate(${s * 250} ${Math.abs(s) * 30}) rotate(${s * 34})`}><path d="M0 -210C110 -200 170 -90 166 20C160 130 90 196 0 200Z" fill="#6b4020" transform={`scale(${s >= 0 ? 1 : -1} 1)`} /><path d="M0 -196C96 -186 150 -84 148 18C142 120 80 182 0 186Z" fill="url(#fl)" transform={`scale(${s >= 0 ? 1 : -1} 1)`} />{[20, 46, 72, 98, 124].map((q) => <path key={q} transform={`scale(${s >= 0 ? 1 : -1} 1)`} d={`M0 ${-196 + q * 1.1}C${q} ${-170 + q} ${150 - q * 0.6} -60 ${148 - q} 18C${140 - q} ${110 - q * 0.5} ${70 - q * 0.3} ${176 - q * 0.9} 0 ${186 - q}`} stroke="#f9c98a" strokeWidth={3} fill="none" opacity={0.28} />)}<path transform={`scale(${s >= 0 ? 1 : -1} 1)`} d={sm([12, -70, 40, -40, 44, 30, 22, 74, 8, 40, 6, -30])} fill="#120a08" /><path transform={`scale(${s >= 0 ? 1 : -1} 1)`} d="M30 -36Q38 0 28 40" stroke="#8f8078" strokeWidth={6} fill="none" strokeLinecap="round" /></g>; };
+  return (
+    <AbsoluteFill style={{background: '#17110e'}}><Svg>
+      <defs>{rg('b', [[0, '#5a4636'], [0.5, '#2a1f18'], [1, '#0e0907']], 0.62, 0.3, 0.8)}{lg('tb', [[0, '#4f4a46'], [0.1, '#33302d'], [1, '#161412']])}{rg('s1', [[0, '#d9a066'], [0.45, '#9a6436'], [0.85, '#4f2e16'], [1, '#2a170a']], 0.62, 0.28, 0.8)}{rg('fl', [[0, '#a5571f'], [0.4, '#d98a3a'], [0.85, '#e9a95a'], [1, '#b5702f']], 0, 0.5, 1)}{rg('wn', [[0, '#ffd9a0', 0.34], [1, '#ffd9a0', 0]])}</defs><rect width={W} height={H} fill="url(#b)" /><ellipse cx={1300 + lx} cy={280} rx={760} ry={480} fill="url(#wn)" />
+      <path d="M0 760H1920V1080H0Z" fill="url(#tb)" /><path d="M0 760H1920" stroke="#8a7f75" strokeWidth={4} opacity={0.6} />{R(4, 40, (r, i) => <path key={i} d={`M${r() * W} ${780 + r() * 280}q${40 + r() * 80} ${r() * 20 - 10} ${100 + r() * 120} ${r() * 14}`} stroke={i % 2 ? '#6a635c' : '#0f0d0c'} strokeWidth={2.5} opacity={0.5} fill="none" />)}
+      {skin(1620, 620, 190, 1, 's1')}{skin(870, 690, 150, 2, 's1')}
+      <ellipse cx={1260} cy={930} rx={470} ry={64} fill="#000" opacity={0.5} /><path d="M800 880C860 960 1660 960 1720 880C1700 850 820 850 800 880Z" fill="#6b6560" /><ellipse cx={1260} cy={876} rx={462} ry={46} fill="#8f8880" /><ellipse cx={1260} cy={872} rx={430} ry={38} fill="#5f5953" />
+      <g transform="translate(1260 690)">{[-1, 1].map((d) => [1, 0.62, 0.24].map((m, i) => wedge(d * (0.06 + op * m * 1.05), d * 10 + i)))}</g>
+      <g transform={`translate(${1000} 900) rotate(70)`}><path d={sm([-18, -56, 18, -46, 26, 20, 4, 62, -22, 30])} fill="#120a08" /><path d="M-6 -40Q4 0 -4 40" stroke="#a5968c" strokeWidth={6} fill="none" strokeLinecap="round" /></g><g transform={`translate(1520 924) rotate(-50)`}><path d={sm([-18, -56, 18, -46, 26, 20, 4, 62, -22, 30])} fill="#120a08" /><path d="M-6 -40Q4 0 -4 40" stroke="#a5968c" strokeWidth={6} fill="none" strokeLinecap="round" /></g>
+      {R(9, 44, (r, i) => { const u = (t + r()) % 1, q = r(); return <circle key={i} cx={700 + r() * 1100 + wave(t, 1, q) * 60} cy={900 - u * 900} r={1.5 + q * 4} fill="#ffdfae" opacity={Math.sin(u * Math.PI) * 0.55} />; })}
+    </Svg></AbsoluteFill>
+  );
+};

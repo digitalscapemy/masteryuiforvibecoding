@@ -1,0 +1,22 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** Felt: pod inga panjang terzip dari hujung, kapas putih mengembang dengan biji hitam, tertutup semula. */
+export const G0190IceCreamBean: React.FC = () => {
+  const t = useT(), N = 11, zp = (v: number) => gate(t, 0.06 + v * 0.26, 0.22 + v * 0.26, 0.6 + v * 0.18, 0.76 + v * 0.18), cy = (v: number) => 690 + Math.sin(v * Math.PI) * 70 - 20, X = (v: number) => 190 + v * 1540;
+  const F: React.FC<{d: string; f: string; s?: string; w?: number}> = ({d, f, s, w: q = 5}) => <g><path d={d} fill="#1f3a24" opacity={0.25} transform="translate(5 11)" /><path d={d} fill={f} /><path d={d} fill="url(#fz)" />{s && <path d={d} fill="none" stroke={s} strokeWidth={q} strokeDasharray="16 12" strokeLinecap="round" />}</g>;
+  const edge = (d: number) => { const a: number[] = []; for (let i = 0; i <= 22; i++) { const v = i / 22, o = zp(v), e = Math.pow(Math.sin(Math.PI * Math.min(1, Math.max(0, 0.03 + v * 0.94))), 0.35); a.push(X(v), cy(v) + d * o * 74); void e; } return a; }, outer = (d: number) => { const a: number[] = []; for (let i = 0; i <= 22; i++) { const v = i / 22, o = zp(v), e = Math.pow(Math.sin(Math.PI * Math.min(1, Math.max(0.0, 0.02 + v * 0.96))), 0.38); a.push(X(v), cy(v) + d * (o * 92 + 104 * e + Math.cos(v * N * TAU) * 7 * e)); } return a; };
+  const half = (d: number) => { const a = edge(d), b = outer(d), r: number[] = []; for (let i = b.length - 2; i >= 0; i -= 2) r.push(b[i], b[i + 1]); return sm([...a, ...r]); };
+  return (
+    <AbsoluteFill style={{background: '#f2c9a5'}}><Svg>
+      <defs><pattern id="fz" width={64} height={64} patternUnits="userSpaceOnUse"><path d={R(7, 54, (r) => `M${(r() * 62).toFixed(0)} ${(r() * 62).toFixed(0)}q${(r() * 10 - 5).toFixed(0)} ${(r() * 8 - 4).toFixed(0)} ${(r() * 16 - 8).toFixed(0)} ${(r() * 12 - 6).toFixed(0)}`).join('')} stroke="#fff" strokeOpacity={0.2} strokeWidth={1.8} fill="none" /></pattern></defs><rect width={W} height={H} fill="#f6b98f" /><rect width={W} height={H} fill="url(#fz)" />
+      {[0, 1, 2, 3, 4, 5, 6].map((i) => <circle key={i} cx={100 + i * 290} cy={170 + (i % 2) * 90 + wave(t, 1, i * 0.14) * 12} r={36} fill={i % 2 ? '#f9cfae' : '#f2a578'} stroke="#fff3e0" strokeWidth={4} strokeDasharray="12 9" />)}
+      {[[120, 1010, -30], [520, 1040, 14], [1380, 1040, -12], [1800, 1000, 26]].map(([x, y, a], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${a + wave(t, 1, i * 0.25) * 4})`}><F d="M-170 0C-90 -90 90 -90 170 0C90 80 -90 80 -170 0Z" f={i % 2 ? '#4f8a55' : '#6fa55f'} s="#dcedc0" /><path d="M-150 0H150" stroke="#dcedc0" strokeWidth={6} strokeDasharray="14 10" strokeLinecap="round" /></g>)}
+      <F d={sm([...edge(-1), ...(() => { const b = edge(1), r: number[] = []; for (let i = b.length - 2; i >= 0; i -= 2) r.push(b[i], b[i + 1]); return r; })()])} f="#d9ecb5" />
+      {Array.from({length: N}, (_, i) => { const v = (i + 0.5) / N, o = zp(v), s = o * (1 + wave(t, 3, i * 0.13) * 0.04); return o < 0.02 ? null : <g key={i} transform={`translate(${X(v)} ${cy(v)}) scale(${s})`}><g fill="#1f3a24" opacity={0.2} transform="translate(4 10)">{[[0, 0, 74], [-40, -14, 46], [40, 14, 46]].map(([a, b, r], j) => <circle key={j} cx={a} cy={b} r={r} />)}</g>{[[-44, -20, 42], [44, -20, 42], [-40, 26, 42], [42, 26, 42], [0, -40, 46], [0, 40, 44], [0, 0, 56]].map(([a, b, r], j) => <circle key={j} cx={a} cy={b} r={r} fill={j < 4 ? '#f2efe6' : '#fffdf7'} />)}<path d="M-50 -24q14 -18 30 -8M14 -46q18 -8 30 6M-30 36q16 12 32 2M30 20q16 4 22 -12" stroke="#d9d3c2" strokeWidth={5} fill="none" strokeLinecap="round" />{i % 2 === 0 && <g><ellipse cx={4} cy={4} rx={32} ry={20} transform="rotate(-20)" fill="#2a221f" /><path d="M-14 -4q12 -10 26 -8" stroke="#8a7a70" strokeWidth={5} fill="none" strokeLinecap="round" /></g>}</g>; })}
+      <F d={half(-1)} f="#5f9a4f" s="#d5ecb0" /><F d={half(1)} f="#4f8a45" s="#d5ecb0" />{Array.from({length: N - 1}, (_, i) => { const v = (i + 1) / N, o = zp(v); return [-1, 1].map((d) => <path key={i + '' + d} d={`M${X(v)} ${cy(v) + d * (o * 76 + 22)}q${8} ${d * 24} 0 ${d * 52}`} stroke="#3a6a35" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.6} />); })}<F d={tube([200, 672, 130, 650, 90, 610, 60, 620], [30, 22, 15, 15])} f="#8a5f3a" s="#e9c59a" /><F d={sm([1710, 650, 1770, 660, 1800, 676, 1764, 690, 1712, 694])} f="#4f8a45" />
+    </Svg></AbsoluteFill>
+  );
+};

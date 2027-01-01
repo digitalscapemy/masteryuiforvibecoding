@@ -1,0 +1,18 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** Surreal minimal: sitrun jari Buddha terapung, sulur membuka dan menutup seperti obor-obor; latar lilac. */
+export const G0168BuddhasHand: React.FC = () => {
+  const t = useT(), FG = R(6, 15, (r, i) => ({x: (i - 7) / 7, l: 430 + r() * 190, w: 30 + r() * 12, p: r(), b: i % 2})).sort((a, b) => b.b - a.b || Math.abs(b.x) - Math.abs(a.x)), fl = wave(t, 1) * 26;
+  const op = 0.5 + 0.5 * wave(t, 2);
+  return (
+    <AbsoluteFill style={{background: '#cbb8ea'}}><Svg>
+      <defs>{rg('b', [[0, '#e9dcfa'], [0.6, '#c9b5ea'], [1, '#a58fd0']], 0.66, 0.4, 0.85)}{lg('f0', [[0, '#fff29a'], [0.4, '#ffdc2a'], [1, '#e09a10']], 1, 0)}{lg('f1', [[0, '#f2c01f'], [1, '#c9800f']], 1, 0)}{rg('tp', [[0, '#fff6b0'], [0.5, '#ffdb2a'], [1, '#dd9c12']], 0.35, 0.28, 0.85)}{rg('sh', [[0, '#6b52a5', 0.5], [1, '#6b52a5', 0]])}</defs><rect width={W} height={H} fill="url(#b)" /><path d="M0 860H1920V1080H0Z" fill="#b8a3de" /><path d="M0 860H1920" stroke="#d9c9f2" strokeWidth={5} /><circle cx={1260} cy={430} r={380} fill="#f4ebfd" opacity={0.75} /><ellipse cx={1260} cy={980} rx={330 - fl * 2} ry={36} fill="url(#sh)" />
+      <g transform={`translate(1260 ${330 + fl})`}>{FG.map((f, i) => { const s = f.x, k = 0.34 + op * 0.66, P: number[] = [], n = 7; for (let j = 0; j <= n; j++) { const u = j / n, wv = wave(t, 2, f.p * 0.2 - u * 0.35) * 20 * u; P.push(s * 130 + s * (150 + 210 * k) * Math.sin(u * 2.1) * (0.6 + 0.4 * u) + wv - s * (1 - k) * 90 * u * u, -20 + u * f.l * (1 - 0.16 * k * Math.abs(s)) - Math.abs(s) * u * u * 120 * k); } const Wd = [f.w * 1.5, f.w * 1.25, f.w, f.w * 0.9, f.w * 0.6, 7]; return <g key={i}><path d={tube(P, Wd)} fill={f.b ? 'url(#f1)' : 'url(#f0)'} stroke="#c98a10" strokeWidth={3} />{!f.b && <path d={sm(P.map((v, j) => (j % 2 ? v : v - f.w * 0.42)).slice(0, 12), false)} stroke="#fffbd0" strokeWidth={9} fill="none" opacity={0.75} strokeLinecap="round" />}{[2, 3, 4, 5].map((j) => <path key={j} d={`M${P[j * 2] - f.w * 0.5} ${P[j * 2 + 1]}q${f.w * 0.5} 9 ${f.w} -2`} stroke="#c98a10" strokeWidth={3} opacity={0.45} fill="none" />)}</g>; })}
+        <path d={sm([-210, 40, -190, -70, -110, -160, 0, -190, 110, -160, 190, -70, 210, 40, 150, 80, 60, 50, 0, 84, -70, 50, -150, 84])} fill="url(#tp)" stroke="#c98a10" strokeWidth={3} />{[-100, -36, 34, 100].map((x) => <path key={x} d={`M${x * 0.3} -176Q${x * 1.2} -80 ${x * 1.3} 40`} stroke="#d9980f" strokeWidth={5} fill="none" opacity={0.5} />)}<path d="M-130 -30Q-110 -120 -30 -150" stroke="#fff" strokeWidth={19} opacity={0.75} fill="none" strokeLinecap="round" />{R(8, 46, (r, i) => <circle key={i} cx={(r() - 0.5) * 330} cy={-140 + r() * 180} r={2.5 + r() * 3.5} fill="#d9980f" opacity={0.5} />)}<path d="M-36 -184Q0 -214 36 -184L20 -170H-20Z" fill="#5f8a4a" /><path d="M0 -190C-6 -220 10 -240 4 -264" stroke="#5f8a4a" strokeWidth={17} fill="none" strokeLinecap="round" /><path transform={`rotate(${wave(t, 1, 0.2) * 7} 4 -240)`} d="M4 -240C60 -310 160 -310 210 -260C160 -210 70 -210 4 -240Z" fill="#7fae62" /></g>
+      {[[640, 760, 60], [860, 820, 34], [1700, 780, 76]].map(([x, y, r], i) => <g key={i}><ellipse cx={x} cy={930 + i * 12} rx={r * 0.9} ry={11} fill="url(#sh)" /><circle cx={x} cy={y + wave(t, 1, i * 0.3) * 24} r={r} fill={i === 1 ? '#ffdc2a' : '#f4ebfd'} /><path d={`M${x - r * 0.55} ${y - r * 0.2 + wave(t, 1, i * 0.3) * 24}q${r * 0.1} ${-r * 0.36} ${r * 0.45} ${-r * 0.44}`} stroke="#fff" strokeWidth={r * 0.14} fill="none" strokeLinecap="round" /></g>)}
+    </Svg></AbsoluteFill>
+  );
+};

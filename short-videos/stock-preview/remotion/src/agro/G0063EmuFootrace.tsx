@@ -1,0 +1,27 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** Makro rendah: kaki emu melangkah atas tanah merah, debu, pagar kawat dan kincir jauh. */
+const L = '#3a1a14';
+export const G0063EmuFootrace: React.FC = () => {
+  const t = useT(), k = 6, S = 560, D = (S / 0.56) * k;
+  const emu = (x0: number, sc: number, ph: number, y: number, dk: number, key: number) => { const p = t * k + ph, foot = (o: number, far: boolean) => { const [dx, dy] = gait(p + o, S, 230, 0.56), fx = dx, fy = dy - 24, hx0 = -20, hy = -760 + Math.cos(p * TAU * 2) * 16, [kx, ky] = ik(hx0, hy, fx - 40, fy - 120, 330, 380, -1), u = (((p + o) % 1) + 1) % 1, cu = u > 0.56 ? Math.sin(((u - 0.56) / 0.44) * Math.PI) : 0, A = cu * 62; const c1 = far ? '#5a3f3a' : '#8a6a5f', c2 = far ? '#3f2a28' : '#5f453f';
+    return <g key={o}><path d={tube([hx0, hy, (hx0 + kx) / 2 - 10, (hy + ky) / 2, kx, ky], [150, 96, 40])} fill={far ? '#4a2f28' : '#6b4638'} /><path d={hairs([hx0 + 120, hy + 30, kx + 50, ky - 30], 20, 60, 3, 0.2, false) + hairs([kx - 50, ky - 30, hx0 - 130, hy + 30], 20, 60, 4, -0.2, false)} stroke={far ? '#4a2f28' : '#6b4638'} strokeWidth={12} strokeLinecap="round" /><path d={tube([kx, ky, (kx + fx - 40) / 2, (ky + fy - 120) / 2, fx - 40, fy - 100, fx - 20, fy - 20], [38, 27, 27, 32])} fill={c1} stroke={L} strokeWidth={6} />{Array.from({length: 9}, (_, i) => { const q = 0.16 + i * 0.09, X = kx + (fx - 40 - kx) * q, Y = ky + (fy - 120 - ky) * q; return <path key={i} d={`M${X - 24} ${Y}q24 14 48 0`} stroke={c2} strokeWidth={6} fill="none" />; })}
+      <g transform={`translate(${fx - 20} ${fy}) rotate(${A})`}>{[[150, 10], [196, 24], [140, 40]].map(([l, v], j) => <g key={j}><path d={tube([-10, -8, l * 0.5, v - 34, l, v], [32, 25, 13])} fill={j === 1 ? c1 : mix(c1, '#2a1410', 0.2)} stroke={L} strokeWidth={6} /><path d={`M${l - 6} ${v - 13}L${l + 54} ${v + 14}L${l - 6} ${v + 13}Z`} fill="#1f1210" />{[0.35, 0.6, 0.8].map((q) => <path key={q} d={`M${l * q} ${v * q - 34 * Math.sin(q * 3)}l-6 24`} stroke={c2} strokeWidth={6} />)}</g>)}</g></g>; };
+    const bob = Math.cos(p * TAU * 2) * 16; return <g key={key} transform={`translate(${x0} ${y}) scale(${sc})`}><ellipse cx={0} cy={10} rx={380} ry={34} fill="#5a1f12" opacity={0.35} />{foot(0.5, true)}<g transform={`translate(0 ${bob})`}><path d={sm([-420, -900, -260, -1120, 40, -1180, 320, -1100, 400, -900, 260, -740, 0, -680, -280, -720])} fill={mix('#6b4638', '#2a1410', dk)} />{R(key + 3, 90, (r, i) => { const x = -400 + r() * 760, y = -1100 + r() * 380; return <path key={i} d={`M${x} ${y}q${-10 + wave(t, k, x / 800) * 10} 50 ${-34 + wave(t, k, x / 800) * 16} ${90 + r() * 60}`} stroke={r() > 0.5 ? '#8a5f4a' : '#4a2f28'} strokeWidth={11} fill="none" strokeLinecap="round" />; })}</g>{foot(0, false)}</g>; };
+  const gr = (sp: number, per: number, f: (m: number) => React.ReactNode) => { const d = D * sp, Q = d / Math.max(1, Math.round(d / per)); return <g transform={`translate(${-((t * d) % Q)} 0)`}>{Array.from({length: Math.ceil(W / Q) + 2}, (_, m) => <g key={m} transform={`translate(${m * Q} 0)`}>{f(Q)}</g>)}</g>; };
+  return (
+    <AbsoluteFill style={{background: '#5fb4d9'}}><Svg>
+      <defs>{lg('s', [[0, '#3f97cc'], [0.7, '#a9dcea'], [1, '#f6e3b8']])}{lg('g', [[0, '#d9693a'], [1, '#9c3520']])}</defs><rect width={W} height={700} fill="url(#s)" />
+      {[0, 1].map((i) => <path key={i} transform={`translate(${W + 300 - ((t + i / 2) % 1) * (W + 640)} ${150 + i * 110})`} d="M-180 30A50 50 0 0 1 -120 -40A80 80 0 0 1 36 -60A60 60 0 0 1 146 -12A26 26 0 0 1 180 30Z" fill="#fff" opacity={0.9} />)}
+      {gr(0.08, 520, (Q) => <path d={`M0 680L${Q * 0.2} 600H${Q * 0.45}L${Q * 0.6} 650L${Q * 0.8} 620L${Q} 680V720H0Z`} fill="#c9724f" />)}
+      <rect y={676} width={W} height={404} fill="url(#g)" />{gr(0.25, 700, (Q) => <g><path d="M200 690L216 520H224L240 690M206 620h28M210 570h20" stroke="#7a3a24" strokeWidth={6} fill="none" /><g transform={`translate(220 510) rotate(${t * 360 * 3})`}>{[0, 45, 90, 135, 180, 225, 270, 315].map((a) => <path key={a} transform={`rotate(${a})`} d="M-7 -12L-13 -52H13L7 -12Z" fill="#f3e0c2" stroke="#7a3a24" strokeWidth={3} />)}</g><path d={`M${Q * 0.66} 690c-60 -10 -60 -60 -20 -70c0 -40 70 -40 76 0c40 10 30 64 -16 70z`} fill="#6b7a3a" /></g>)}
+      {gr(0.5, 300, (Q) => <g><path d="M0 760V620" stroke="#5a2a1a" strokeWidth={16} /><path d={`M0 650H${Q}M0 694H${Q}M0 734H${Q}`} stroke="#7a3a24" strokeWidth={4} /></g>)}
+      <rect y={752} width={W} height={330} fill="url(#g)" />{gr(1, 420, () => <g><path d="M40 860q30 -12 60 0M240 960q50 -16 100 0M150 1040q40 -14 80 0" stroke="#7a2818" strokeWidth={11} fill="none" strokeLinecap="round" /><ellipse cx={330} cy={850} rx={24} ry={10} fill="#e99468" /><path d="M120 930q-8 -40 -26 -50m26 50q0 -44 6 -60m-6 60q12 -36 30 -44" stroke="#e2b04a" strokeWidth={8} fill="none" strokeLinecap="round" /></g>)}
+      {emu(1480, 0.62, 0.35, 900, 0.2, 1)}{emu(620, 1, 0, 1010, 0, 2)}
+      {[[620, 1010, 1, 0], [1480, 900, 0.62, 0.35]].flatMap(([x, y, s, ph], m) => [0, 0.5].map((o) => { const u = ((t * k + ph + o) % 1 + 1) % 1; return [0, 1, 2, 3].map((j) => <circle key={m + '-' + o + j} cx={x + s * (S / 2 - 60 - u * 420 - j * 44)} cy={y - s * (u * (60 + j * 34))} r={s * (30 + u * 74) * (1 - u * 0.4)} fill="#f0b48a" opacity={0.75 * (1 - u)} />); }))}
+    </Svg></AbsoluteFill>
+  );
+};
