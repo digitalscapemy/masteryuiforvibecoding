@@ -14,14 +14,14 @@
 - P0563-MosaicCourtPlaza: lantai mozek kepingan kecil gelanggang | gelombang kilau melintas kepingan | plaza | atas | mozek | turquoise, emas | penuh
 - P0564-HoopStitchedShuttle: gelung sulaman bola dijahit | jahitan bertambah, jarum masuk keluar | meja kraf | atas | sulaman | linen, merah | kanan
 - P0565-SongketCourtWeave: tenunan songket motif bola emas | benang emas berkilau menyapu, corak meluncur | kain majlis penyampaian | penuh | tenunan | maroon, emas | penuh
-- P0566-TournamentPassStub: pas masuk bertebuk dengan ilustrasi raket, tanpa tulisan | pas berputar, koyak di garis tebuk, kembali | latar warna | depan | vektor rata | limau, navy | atas
-- P0567-InvitationEnvelope: sampul terbuka mengeluarkan kad gelanggang | kelopak buka, kad naik, pop-up bola | meja | atas | papercut | krim, hijau | sisi
+- P0566-WristbandRoll: gulungan gelang tangan acara tanpa tulisan | gelang tercabut satu demi satu, gulungan berputar | kaunter masuk | depan | vektor rata | limau, navy | atas
+- P0567-MatchboxLabelDrawer: kotak mancis antik bergambar raket dengan laci bola mini | laci meluncur buka tutup | meja pengumpul | atas | label vintaj | krim, hijau, merah | sisi
 - P0568-BlankClothBanner: sepanduk kain kosong di antara dua tiang raket | kain beralun ditiup angin | padang acara | depan | 3D kain | putih, langit | tengah sepanduk
 - P0569-PastedPosterWall: dinding bata penuh poster sukan abstrak | sudut kertas terkelepet angin, bayang awan | jalan bandar | depan | kolaj jalanan | bata, pelbagai | poster kosong tengah
 - P0570-TornPaperCollage: raket dan bola daripada kertas koyak | kepingan bergeser stop-motion | meja kolaj | atas | kolaj | mustard, teal | kanan
 - P0571-CrayonCourtDoodle: lukisan krayon kanak-kanak tentang gelanggang dan matahari | garis bergetar tiga bingkai | kertas lukisan pertandingan | depan | krayon | pelbagai warna | langit
-- P0572-PavementChalkMural: lukisan kapur warna di kaki lima | habuk kapur melayang, bayang daun lalu | festival jalanan | atas | kapur | asfalt, pastel | kiri
-- P0573-SprayStencilWall: stensil semburan bola di dinding konkrit | kabus cat muncul, titis mengalir, tin bergoyang | taman urban | depan | stensil semburan | konkrit, oren | kanan
+- P0572-SandMandalaCourt: mandala pasir berwarna bertema bola | butir pasir jatuh membina lingkaran, berputar | lantai majlis pembukaan | atas | mandala pasir | saffron, nila | penuh
+- P0573-TapeArtWall: seni pita pelekat warna membentuk raket di dinding | jalur pita terbentang satu demi satu | ruang acara | depan | tape art | putih, warna terang | kanan
 - P0574-OrigamiShuttleFold: bola daripada lipatan kertas | lipatan kembang kuncup, berputar | latar kertas | tiga suku | origami | putih, koral | kiri
 - P0575-QuilledFeatherCoil: bola daripada gulungan jalur kertas | gulungan membuka menutup | bingkai hiasan | depan | quilling | pastel pelangi | kanan
 - P0576-KnittedScarfPattern: selendang peminat bermotif bola berkait | baris kait bergerak, jumbai bergoyang | tribun sejuk | penuh | kait | merah, putih | penuh
@@ -31,16 +31,16 @@
 - P0580-NailStringArt: bola daripada benang merentang antara paku | benang dipasang satu demi satu, warna mengalir | papan kayu | depan | string art | kayu gelap, putih | kanan
 - P0581-ContourReliefCourt: peta kontur berbentuk bola | garis kontur mengalir ke luar | poster minimal | atas | kontur topografi | krim, zaitun | sisi
 - P0582-OpArtFeatherPulse: garis op-art membonjol jadi bola | garis mengalir, bonjolan berdenyut | poster | depan | op-art | hitam, putih | penuh
-- P0583-RetrowaveCourtSunset: gelanggang grid ufuk dengan matahari berjalur | grid meluncur, raket berputar | dunia 80-an | satu titik | synthwave | ungu, pink, oren | atas
+- P0583-SeventiesStripeArc: jalur pelangi 70-an melengkung jadi laluan pukulan | jalur mengalir, bola meluncur di hujung | poster retro | sisi | retro 70-an | coklat, oren, krim | atas
 - P0584-SwissGridPoster: blok grid asimetri dengan bola berputar | blok bergeser mengikut grid | poster antarabangsa | depan | Swiss minimal | merah, putih | kiri
 - P0585-IsoCourtTiles: corak ulang gelanggang isometrik mini | bola melantun di setiap jubin, corak meluncur | latar | isometrik | isometrik | tiga warna | penuh
 - P0586-VersusDiagonalSplit: latar dua pihak terbelah serong | kilat di garisan belah, raket kedua-dua sisi bergetar | grafik pertembungan | depan | grafik esport | merah, biru | tengah
-- P0587-KnockoutBracketTree: carta kalah mati dengan ikon bola | cahaya mara ke pusingan seterusnya hingga piala | papan jadual | depan | infografik | navy, hijau limau | atas
+- P0587-GroupStageDials: empat cakera kumpulan dengan titik peserta bertukar tempat | cakera berputar, titik mara ke tengah | papan undian | depan | infografik | navy, hijau limau | atas
 - P0588-EventCalendarPage: kalendar dinding tanpa nombor dengan tarikh ditanda bola | helaian terangkat, tanda berdenyut | dinding pejabat | depan | pastel rata | pudina, koral | kiri
 - P0589-BroadcastFrameOverlay: bingkai grafik siaran dengan bar kosong | garis berlari keliling bingkai, bar masuk keluar | siaran | depan | grafik siaran | navy, cyan | tengah
 - P0590-TeamPennantRow: panji segi tiga generik di dinding kelab | panji berkibar bergilir | dinding kelab | depan | felt | pelbagai tanah | bawah
 - P0591-FeatherWreathFrame: bingkai bulat daripada bulu putih | bulu beralun melingkar | kad jemputan | depan | ilustrasi botanikal | krim, sage | tengah
-- P0592-DinerNeonRacket: papan neon raket dan bola di dinding bata | tiub neon menyala berturutan | bar sukan | depan | neon | merah, biru | kanan
+- P0592-MarqueeBulbSign: papan tanda teater berbentuk raket dengan mentol mengejar dan panel kosong | mentol menyala berturutan | pintu masuk acara | depan | lampu marquee | merah, krim | tengah panel
 - P0593-ScratchboardShuttle: bola digores atas papan hitam | goresan bertambah, pelangi di bawah | papan gores | dekat | scratchboard | hitam, pelangi | kiri
 - P0594-StippledRacketHead: kepala raket daripada titik pen | titik berkumpul menebal menipis | kertas | dekat | pointillisme | dakwat biru, krim | kanan
 - P0595-GoldSeamCourt: gelanggang seramik retak dicantum emas | emas cair mengalir dalam retakan | galeri | atas | kintsugi | putih, emas | sudut

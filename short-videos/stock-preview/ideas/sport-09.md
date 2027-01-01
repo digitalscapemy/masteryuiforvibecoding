@@ -2,49 +2,49 @@
 - P0401-ArenaFinalCourt: gelanggang final hijau di tengah arena gelap | empat lampu sorot menyapu lantai | arena final | kamera rendah hujung gelanggang | 3D kanvas | hijau, hitam, ambar | atas
 - P0402-NetTapeMacro: pita putih dan mata jaring dari dekat | kain beralun ditiup penghawa dingin | dewan | makro | makro bokeh | putih, teal | atas
 - P0403-KampungBulbCourt: gelanggang tanah dengan mentol bertali atas tiang buluh | mentol berayun, kelkatu mengelilingi, pokok kelapa bergoyang | kampung malam | sisi lebar | vektor rata malam | nila, kuning | langit
-- P0404-SeasideNet: jaring terpacak di pasir pantai | ombak masuk keluar, jaring ditiup angin | pantai tropika | sisi | cat air | biru pucat, pasir | langit
-- P0405-CurtainOpening: tirai baldu pentas menutup dan membuka sebuah kejohanan | tirai terbelah perlahan dan kembali, cahaya keluar | pentas | depan | teater bergradien | merah, emas | tengah
+- P0404-MangroveJettyCourt: gelanggang di hujung jeti kayu hutan bakau | air pasang surut, ketam kecil melintas, akar berbayang | muara pagi | sisi | cat air | hijau pudar, pasir | langit
+- P0405-RollerShutterRise: pintu besi bergulung naik mendedahkan gelanggang terang | bidai naik turun, cahaya melimpah | bengkel lama jadi venue | depan | teater bergradien | kelabu keluli, hijau | tengah
 - P0406-CeilingLightRows: deretan lampu siling dewan menyala satu demi satu | gelombang nyala ke arah lensa | dewan latihan | perspektif satu titik | 3D kanvas | kelabu biru | bawah
 - P0407-CourtMatUnroll: tikar gelanggang vinil tergulung dibuka di atas lantai | gulungan bergolek buka, kemudian digulung semula | persediaan venue | isometrik | isometrik | hijau, kayu | kiri
-- P0408-LinePaintRobot: robot kecil menanda garisan putih | robot bergerak mengikut garisan, garis terbentuk | lantai kosong | atas | top-down | biru tua, putih | kanan
-- P0409-TwelveCourtHall: dewan dua belas gelanggang serentak | bola tiap gelanggang ulang alik ikut rentak sendiri | hari kelayakan | drone tegak | top-down | pelbagai hijau, oren | penuh
-- P0410-UmpireHighChair: kerusi tinggi kosong di hujung net | pancaran senja bergerak, debu naik | dewan senja | sisi rendah | siluet | oren, ungu | kanan
+- P0408-CourtPuzzlePieces: gelanggang sebagai kepingan teka-teki terapung bercantum | kepingan masuk ke tempat dan berpisah | konsep perancangan acara | atas | top-down | biru tua, putih | kanan
+- P0409-HallRoofLiftOff: bumbung dewan terangkat menunjukkan tiga gelanggang di dalam | bumbung naik turun, rali mini berjalan | kompleks sukan | isometrik | isometrik | pudina, oren | kiri
+- P0410-SwallowsInRafters: burung layang berputar di kekuda dewan lama | kawanan orbit, debu senja | dewan senja | sisi rendah | siluet | oren, ungu | bawah
 - P0411-CableCameraFlight: kamera kabel merentas bumbung arena | kamera meluncur ulang alik sepanjang empat kabel | arena | bawah ke atas | vektor teknikal | biru laut, cyan | bawah
 - P0412-HangingScreenCube: kiub skrin besar tergantung di tengah stadium | skrin main animasi bulu berputar, kiub berpusing | stadium | bawah | 3D kanvas | hitam, magenta | bawah
-- P0413-FoldingSeatWave: barisan kerusi lipat kosong | tempat duduk terbuka menutup seperti ombak | tribun | depan | corak geometri | biru, kuning | penuh
+- P0413-CheeringClapperWave: kayu tepuk berangin tersusun di tempat duduk | bergoyang dan bertepuk seperti ombak | tribun | depan | corak geometri | biru, kuning | penuh
 - P0414-TeddyAudience: anak patung beruang memenuhi tribun melambai kayu cahaya | badan bergoyang ikut rentak | tribun | depan | clay | coklat, pastel | atas
-- P0415-VillageTentDay: khemah kenduri putih menaungi meja urus setia dan kerusi plastik | kain khemah beralun, bunting bergerak | padang kampung | tiga suku | papercut | merah bata, krim | langit
-- P0416-RooftopCourtDusk: gelanggang di atas bumbung bangunan bandar | tingkap bandar menyala bergilir, lampu kelip | bandar senja | isometrik tinggi | isometrik | ungu, jingga | kiri atas
+- P0415-NightFoodStalls: gerai makan malam di luar dewan kejohanan | wap periuk naik, kanopi beralun, mentol kelip | luar venue | tiga suku | papercut | merah bata, krim | langit
+- P0416-TrainStationCourt: gelanggang di tengah dewan stesen kereta api lama | kereta lalu di belakang, jam tanpa angka berputar | stesen | isometrik tinggi | isometrik | ungu, jingga | kiri atas
 - P0417-ShophouseAlleyNet: net diikat antara dua rumah kedai lama | kain ampaian dan net beralun | lorong kota lama | depan | pen dan dakwat | sepia, merah | langit tengah
 - P0418-PaddyFieldCourt: petak gelanggang rata di tengah sawah padi | padi beralun ikut angin, awan bergerak | sawah | drone condong | low-poly | hijau limau | atas
-- P0419-SnowyDomeCutaway: keratan dewan kubah hangat di tengah ribut salji | salji turun, lampu dalam hangat berdenyut, bulu melayang dalam | musim sejuk | keratan rentas | keratan rentas | biru ais, ambar | langit
-- P0420-LakePontoonCourt: pelantar gelanggang terapung di tasik gunung | pelantar naik turun, riak dan pantulan | tasik alpine | tiga suku | low-poly | teal, merah jambu | atas
+- P0419-LighthouseIslandHall: dewan kecil di pulau batu bersebelahan rumah api | sinar menyapu, ombak memecah | pulau malam | lebar | keratan rentas | biru laut, ambar | langit
+- P0420-LimestoneCaveCourt: gelanggang dalam gua batu kapur bawah lubang cahaya | pancaran bergerak, titisan stalaktit, kelawar | gua | tiga suku | low-poly | teal, emas | atas
 - P0421-SchoolHallSunbeam: dewan sekolah kayu dengan pentas kecil dan tingkap tinggi | jalur matahari menyapu lantai, debu terapung | dewan sekolah | sudut | cel anime | madu, hijau | kiri atas
 - P0422-PolishedFloorGleam: pantulan lampu atas papan lantai varnis bergaris putih | kilauan bergerak merentas papan | lantai dewan | makro rendah | makro bokeh | kayu, putih | atas
 - P0423-NetPostRatchet: tiang besi dengan engkol penegang tali net | engkol berputar, gear klik, tali menegang | tepi gelanggang | dekat | mekanikal vektor | kuning, grafit | kanan
 - P0424-LaserShowOpening: laser kipas melukis bentuk bulu tangkis di udara | sinar menyapu dan membina garis | majlis pembukaan | depan | neon | hijau, violet | bawah
-- P0425-PlayerTunnelSmoke: terowong masuk arena berasap dengan lampu jalur | asap bergulung keluar, jalur lampu mengejar | terowong | satu titik | volumetrik | biru, putih | tengah
-- P0426-LedFloorPanels: lantai panel LED berubah corak dan membentuk garisan gelanggang | piksel cahaya bergelombang | arena moden | condong atas | dot matrix | cyan, pink | penuh
+- P0425-SingleConeSpotlight: satu kon cahaya jatuh atas bola di lantai gelap | debu berputar dalam kon, kon menyempit melebar | sebelum final | sisi | volumetrik | biru, putih | kiri
+- P0426-StadiumBulbWall: dinding beribu mentol membentuk raket mengayun | mentol menyala berpola | fasad arena | depan | dot matrix | ambar, hitam | penuh
 - P0427-FlipDotScoreboard: papan mata cakera titik kuning | cakera berbalik membentuk bar mata dan bulu | dinding dewan | depan | dot matrix | hitam, kuning | bawah
 - P0428-BroadcastMixerDesk: konsol siaran dengan dinding monitor rali | fader bergerak, monitor main rali mini | bilik kawalan | depan | retro rata | teal tua, oren | atas
-- P0429-CourtsideTvCamera: kamera siaran atas tripod di tepi gelanggang | kepala kamera pan ikut bola, lampu rakam berkelip | tepi gelanggang | belakang tiga suku | vektor rata | navy, merah | kiri
+- P0429-CommentaryHeadset: set kepala dan mikrofon di meja ulasan | gelombang bunyi keluar, lampu on-air berkelip | tepi gelanggang | dekat | vektor rata | navy, merah | kiri
 - P0430-ShuttleShapedStadium: bangunan stadium berbentuk bulu tangkis gergasi | fasad cahaya berputar, kereta lalu, air pantul | tepi sungai malam | luar lebar | seni bina minimal | biru malam, emas | langit
 - P0431-VenueFloorplan: pelan lantai kompleks dewan dilukis | garisan pelan terbentuk, cahaya laluan masuk bergerak | meja pereka | atas | blueprint | biru, putih | kanan
 - P0432-SeatMapFilling: peta tempat duduk gelung arena terisi warna | petak kerusi bertukar warna berpusing | konsep tiket | atas | infografik | ungu, hijau pudina | tengah
-- P0433-OasisDuneCourt: gelanggang kecil dekat oasis antara bukit pasir | angin pasir, pelepah kurma, bayang bergerak | gurun | lebar | poster perjalanan rata | oren, turquoise | langit
+- P0433-FountainPlazaCourt: gelanggang sementara di dataran air pancut kota lama | pancutan naik turun, merpati terbang | dataran | lebar | poster perjalanan rata | oren, turquoise | langit
 - P0434-TreetopDeckCourt: dek kayu gelanggang antara pokok gergasi hutan hujan | kabus lalu, daun lapis bergerak, burung enggang melintas | kanopi hutan | sisi | papercut | hijau zamrud | atas
 - P0435-ReefFishCourt: gelanggang di dasar laut ditonton ikan | ikan berbaris berenang, buih naik, cahaya kaustik | terumbu | sisi | buku cerita | aqua, karang | atas
 - P0436-OrbitModuleCourt: gelanggang dalam modul stesen angkasa tanpa graviti | bulu dan raket terapung berpusing, bumi berputar di tingkap | orbit | dalam | sci-fi bergradien | putih, biru | kanan
 - P0437-FrozenLakeAurora: garisan gelanggang dilukis atas tasik beku | aurora beralun, salji halus, pantulan ais | kutub | rendah lebar | atmosfera bergradien | hijau aurora, nila | langit
 - P0438-TinRoofMonsoon: dewan beratap zink terbuka ketika hujan lebat | titisan tirai dari cucur atap, percik di lantai luar | musim tengkujuh | dari dalam ke luar | atmosfera bergradien | kelabu, hijau | tengah
 - P0439-RiverLampCourt: pelita kertas hanyut melepasi gelanggang tepi sungai | pelita bergerak ikut arus, pantulan | tebing sungai malam | lebar | vektor rata malam | nila, jingga | langit
-- P0440-StudioWinnersPodium: podium tiga tingkat dengan panel latar kosong | lampu lembut berpusing, konfeti perlahan | studio | depan | 3D minimal pastel | pic, putih | atas
+- P0440-ArenaTableModel: maket arena kecil atas meja putar arkitek | model berputar, lampu kecil bergilir | studio perancangan acara | depan | 3D minimal pastel | pic, putih | atas
 - P0441-PerimeterLedBoards: papan LED tepi gelanggang tanpa tulisan | gelombang warna mengalir keliling gelanggang | arena | sudut rendah | 3D kanvas | neon lembut atas hitam | atas
 - P0442-TrophyCarpetWalk: karpet biru berpagar tali ke piala atas alas | kilat kamera kecil, kilau emas menyapu | lobi majlis | satu titik | teater bergradien | biru diraja, emas | atas
 - P0443-WarmupShuttleBasket: bakul rotan penuh bulu tangkis di tepi gelanggang | bulu masuk melantun ke dalam bakul satu demi satu | pemanasan | dekat | pastel rata | pastel | kiri
 - P0444-PlayersRestBench: bangku rehat dengan tuala, botol dan kipas meja | kipas berputar, hujung tuala terangkat, titis air | selang set | depan | gouache | terracotta, hijau | atas
 - P0445-LineJudgeCorner: kerusi hakim garisan kosong di penjuru | bayang kerusi bergerak seperti jam matahari | penjuru gelanggang | atas condong | minimal bayang keras | merah karang, krim | kiri
-- P0446-LineCallReplay: ulang tayang digital tempat jatuh atas garisan | grid imbas, titik jatuh berdenyut, kamera mengelilingi | siaran | 3D dekat | hologram wireframe | cyan, hitam | kanan
+- P0446-LidarHallScan: imbasan titik awan memetakan seluruh dewan | satah imbas menyapu, titik menyala | tinjauan venue | 3D | hologram wireframe | cyan, hitam | atas
 - P0447-FloorMopSweep: mop lebar mengelap peluh di lantai | mop bergerak ulang alik meninggalkan jalur kilat | rehat permainan | atas | top-down | biru, kuning | bawah
 - P0448-GiantCeilingFan: kipas siling gergasi bawah kekuda dewan | bilah berputar memotong cahaya skylight | bumbung dewan | mendongak | seni bina minimal | putih, langit | tepi
 - P0449-HostIslandMap: peta pulau rekaan dengan pin lokasi kejohanan | laluan putus-putus berjalan, pin melompat, feri lalu | peta jelajah | atas | kartografi | pudina, karang | laut kiri
