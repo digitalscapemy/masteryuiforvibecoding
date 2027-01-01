@@ -1,0 +1,26 @@
+import React from 'react';
+import {mulberry32, TAU, useT} from '../lib';
+import {cl, Cv, ez, fr, glow, lerp} from './N0401Kit';
+
+/** Laut dalam: loceng obor-obor mengecut, mekar jadi letupan percik berbentuk loceng, tentakel percik gugur; plankton; gunung berapi bawah laut tiada. */
+const J: [number, number, number, number, string, string][] = [[0, 1330, 400, 1.25, '#ff6ad0', '#ffd2f2'], [0.28, 1040, 620, 0.78, '#6ad8ff', '#dff8ff'], [0.52, 1640, 660, 0.9, '#a88aff', '#e9dfff'], [0.76, 840, 340, 0.68, '#ff9a8a', '#ffe6dc']];
+const PL = (() => { const r = mulberry32(61); return Array.from({length: 170}, () => [r(), r(), r(), r()]); })();
+export const N0517JellyfishShells: React.FC = () => {
+  const t = fr(useT() + 0.24);
+  return <Cv draw={(c) => {
+    const g = c.createLinearGradient(0, 0, 0, 1080); g.addColorStop(0, '#0d2a5c'); g.addColorStop(0.45, '#081538'); g.addColorStop(1, '#03040f'); c.fillStyle = g; c.fillRect(0, 0, 1920, 1080); c.globalCompositeOperation = 'lighter';
+    for (let i = 0; i < 7; i++) { const x = 200 + i * 260 + 50 * Math.sin(TAU * (t + i * 0.17)), h = c.createLinearGradient(0, 0, 0, 760); h.addColorStop(0, `rgba(90,160,255,${0.1 + 0.04 * Math.sin(TAU * (t + i * 0.3))})`); h.addColorStop(1, 'rgba(90,160,255,0)'); c.fillStyle = h; c.beginPath(); c.moveTo(x, -10); c.lineTo(x + 90, -10); c.lineTo(x + 20 + (i - 3) * 60, 760); c.lineTo(x - 170 + (i - 3) * 60, 760); c.fill(); }
+    for (const [x, y, s, p] of PL) { const Y = fr(y - (1 + Math.floor(p * 2)) * t) * 1120 - 20, X = x * 1920 + 26 * Math.sin(TAU * (t + p)); c.fillStyle = `rgba(150,220,255,${0.25 + 0.3 * Math.sin(TAU * (3 * t + p * 5)) ** 2})`; c.beginPath(); c.arc(X, Y, 1 + s * 2.6, 0, TAU); c.fill(); if (s > 0.9) glow(c, X, Y, 22, '#6ad8ff', 0.5); }
+    for (const [s, x0, y0, k, col, hi] of J) {
+      const u = fr(t - s), a = ez(u, 0, 0.1) * (1 - ez(u, 0.82, 0.96)), pulse = Math.sin(TAU * 4 * u) * (1 - ez(u, 0.3, 0.4)), x = x0 + 30 * Math.sin(TAU * u), y = y0 + 90 - 130 * ez(u, 0, 0.5) + 40 * ez(u, 0.5, 1), b = ez(u, 0.34, 0.56), W = k * (135 - 20 * pulse) * (1 + 0.75 * b), H = k * (120 + 18 * pulse) * (1 + 0.55 * b); if (a < 0.01) continue; c.save(); c.translate(x, y); c.globalAlpha = a; glow(c, 0, -H * 0.3, W * 2.3, col, 0.35 + 0.4 * b * (1 - ez(u, 0.6, 0.9)));
+      // loceng lembut (pudar bila mekar)
+      const ra = a * (1 - b * 0.85); c.globalAlpha = ra; const q = c.createRadialGradient(0, -H * 0.5, 4, 0, -H * 0.2, W * 1.1); q.addColorStop(0, hi + 'aa'); q.addColorStop(0.5, col + '66'); q.addColorStop(1, col + '22'); c.fillStyle = q; c.beginPath(); c.moveTo(-W, 0); c.bezierCurveTo(-W * 1.02, -H * 1.3, W * 1.02, -H * 1.3, W, 0); for (let i = 0; i < 8; i++) { const xa = W - (i + 0.5) * W * 0.25, xb = W - (i + 1) * W * 0.25; c.quadraticCurveTo(xa, 20 * k, xb, 0); } c.fill(); c.strokeStyle = hi; c.lineWidth = 2.5; c.stroke(); for (let i = 0; i < 4; i++) { c.beginPath(); c.ellipse((i - 1.5) * W * 0.34, -H * 0.38, W * 0.13, H * 0.16, 0, 0, TAU); c.fillStyle = hi + '55'; c.fill(); }
+      // percik loceng: meridian
+      c.globalAlpha = a; for (let m = 0; m < 17; m++) { const f = (m / 16) * 2 - 1; for (let n = 0; n < 12; n++) { const v = n / 11, r = Math.sin(v * Math.PI * 0.5), px = f * W * r * (1 + 0.28 * b * v), py = -H * Math.cos(v * Math.PI * 0.5) * (1 - 0.06 * f * f) + 40 * b * v * ez(u, 0.5, 1), tw = 0.5 + 0.5 * Math.sin(TAU * (9 * u + m * 0.37 + n * 0.21)), al = (0.15 + 0.85 * b) * (0.35 + 0.65 * tw); c.fillStyle = n % 3 ? col : '#ffffff'; c.globalAlpha = a * al; c.beginPath(); c.arc(px, py, (1.6 + 2.2 * b) * k ** 0.5 * (n === 11 ? 1.6 : 1), 0, TAU); c.fill(); if (b > 0.3 && n > 0) { c.strokeStyle = col; c.globalAlpha = a * al * 0.45; c.lineWidth = 1.6; const r0 = Math.sin(((n - 1) / 11) * Math.PI * 0.5); c.beginPath(); c.moveTo(f * W * r0 * (1 + 0.28 * b * ((n - 1) / 11)), -H * Math.cos(((n - 1) / 11) * Math.PI * 0.5) * (1 - 0.06 * f * f) + 40 * b * ((n - 1) / 11) * ez(u, 0.5, 1)); c.lineTo(px, py); c.stroke(); } } }
+      // tentakel
+      for (let m = 0; m < 13; m++) { const f = (m / 12) * 2 - 1, L = k * (230 + 90 * ((m * 5) % 4) / 3) * (1 + 0.5 * b); let lx = f * W * 0.9, ly = 4; for (let n = 1; n < 22; n++) { const v = n / 21, px = f * W * (0.9 + 0.3 * b * v) + 26 * k * v * Math.sin(TAU * (2 * u - v * 1.1 + m * 0.13)), py = v * L; c.globalAlpha = a * (1 - v) * 0.6; c.strokeStyle = col; c.lineWidth = (3.4 - 2.4 * v) * k; c.beginPath(); c.moveTo(lx, ly); c.lineTo(px, py); c.stroke(); if (b > 0.05) { const w = fr(v - 3 * u + m * 0.19); c.globalAlpha = a * b * (1 - v) * w; c.fillStyle = hi; c.beginPath(); c.arc(px, py, 1.5 + 3 * w, 0, TAU); c.fill(); } lx = px; ly = py; } }
+      c.restore();
+    }
+    c.globalCompositeOperation = 'source-over'; c.fillStyle = '#02030a'; c.beginPath(); c.moveTo(0, 1080); for (let x = 0; x <= 1920; x += 24) c.lineTo(x, 1010 - 34 * Math.sin(x * 0.0041 + 1) - 14 * Math.sin(x * 0.017)); c.lineTo(1920, 1080); c.fill(); for (let i = 0; i < 46; i++) { const x = (i * 223) % 1920, y = 1030 - 34 * Math.sin(x * 0.0041 + 1), h = 40 + (i * 37) % 70; c.strokeStyle = i % 3 ? '#050a20' : '#0c2550'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); c.moveTo(x, y + 20); c.quadraticCurveTo(x + 12 * Math.sin(TAU * (t + i * 0.1)), y - h / 2, x + 26 * Math.sin(TAU * (t + i * 0.1 - 0.12)), y - h); c.stroke(); } void cl; void lerp;
+  }} />;
+};

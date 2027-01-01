@@ -8,3 +8,13 @@ N0507-WoodblockBay
 N0508-PixelLaunchpads
 N0509-SaguaroNight
 N0510-OneLineRocket
+N0511-ShellTypesChart
+N0512-DamSpillway
+N0513-IglooAurora
+N0514-LaundryLines
+N0515-AerialStreetsYear
+N0516-CastleMoat
+N0517-JellyfishShells
+N0518-ScratchArtYear
+N0519-StainedRosette
+N0520-TesseraeBurst
