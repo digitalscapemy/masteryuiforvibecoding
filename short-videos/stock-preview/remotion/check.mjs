@@ -3,14 +3,14 @@ import {renderStill, selectComposition} from '@remotion/renderer';
 import {execFileSync, spawnSync} from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import {browser, compOf, root, serve, THEME} from './common.mjs';
+import {BASE, browser, compOf, root, serve, THEME} from './common.mjs';
 
 const ids = process.argv.slice(2), out = path.join(root, 'out');
 fs.mkdirSync(out, {recursive: true});
 const raw = (f) => execFileSync('ffmpeg', ['-v', 'error', '-i', f, '-vf', 'scale=480:270:flags=area,format=rgb24', '-f', 'rawvideo', '-'], {maxBuffer: 1e7});
 const diff = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += Math.abs(a[i] - b[i]); return s / a.length; };
 const thumb = (f) => execFileSync('ffmpeg', ['-v', 'error', '-i', f, '-vf', 'scale=12:8:flags=area,format=rgb24', '-f', 'rawvideo', '-']);
-const known = spawnSync('python3', ['-I', path.join(root, '../upload.py'), '--list'], {encoding: 'utf8', maxBuffer: 1e8});
+const known = spawnSync('python3', ['-I', path.join(root, '../upload.py'), '--list', BASE[ids[0][0]] ? `${BASE[ids[0][0]] + 1}-${BASE[ids[0][0]] + (/^[PCXNZGU]/.test(ids[0]) ? 10 : 5)}` : '1-10'], {encoding: 'utf8', maxBuffer: 1e8});
 const lib = known.status === 0 ? JSON.parse(known.stdout).filter((v) => v.th) : (console.log('AMARAN: senarai R2 tak dapat dibaca:', known.stderr.slice(-200)), []);
 const serveUrl = await serve(ids), th = {};
 for (const id of ids) {

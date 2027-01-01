@@ -2,11 +2,12 @@
 
 python -I upload.py video.mp4 --meta meta/batch-01-agrofarm.json     (boleh lebih dari satu mp4)
 python -I upload.py --page                                     (kemas kini index.html sahaja)
-python -I upload.py --list                                     (JSON semua video dalam R2)
+python -I upload.py --list [31 | 31-40]                       (JSON video dalam R2, semua atau batch itu sahaja)
 
 Token: env STOCK_UPLOAD_TOKEN atau file .upload-token (di-gitignore) dalam folder ni.
 Nama mp4: <Tema>-<id>-4K60.mp4. meta.json: [{id, title, keywords[], adobe, shutterstock}]; min 20 keyword khusus, selebihnya diisi dari POOL.
 Batch ikut id: F/M 50 setiap batch (1-10); D Medical 11-15, K Aidiladha 16-20, W Finance 21-25, Y Cyber 26-30 (100 setiap batch).
+Id 4 digit, 1000 setiap tema: P Sport 31-40, C Party 41-50, X Festive 51-60 (0001-0500 Christmas, 0501-1000 CNY), N NewYear 61-70, Z SuperAI 71-80, G Agrofarm 81-90, U Interface 91-100.
 """
 import argparse, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request, zlib
 from concurrent.futures import ThreadPoolExecutor
@@ -24,6 +25,14 @@ POOL = {
     "K": ["eid al adha", "eid mubarak", "qurban", "sacrifice feast", "islamic", "hajj", "muslim", "bakra eid", "islamic holiday", "festive", "religion", "celebration", "faith", "arabic", "blessing", "sharing", "greeting", "tradition", "culture", "charity"],
     "W": ["financial crisis", "economy", "finance", "recession", "economic downturn", "business", "money", "inflation", "debt", "bankruptcy", "market crash", "loss", "risk", "investment", "banking", "economic crisis", "decline", "budget", "stock market", "crisis"],
     "Y": ["cyber security", "cyber attack", "hacking", "data breach", "malware", "network security", "technology", "data protection", "privacy", "digital", "information security", "threat", "computer", "firewall", "encryption", "internet", "protection", "cyber crime", "it security", "alert"],
+    "P": ["sport", "sports equipment", "golf", "badminton", "pickleball", "racket sport", "court", "tournament", "competition", "game", "training", "fitness", "active lifestyle", "recreation", "sports background", "leisure", "healthy lifestyle", "championship", "athletic", "outdoor"],
+    "C": ["celebration", "party", "event", "confetti", "festive", "birthday", "anniversary", "ceremony", "greeting", "congratulations", "happy", "fun", "joy", "decoration", "party background", "invitation", "surprise", "special occasion", "gala", "holiday"],
+    "X": ["christmas", "merry christmas", "xmas", "winter", "holiday season", "festive", "christmas background", "december", "holiday", "celebration", "snow", "christmas decoration", "greeting", "seasonal", "cozy", "joy", "winter holiday", "noel", "tradition", "gift"],
+    "X2": ["chinese new year", "lunar new year", "spring festival", "cny", "asian", "chinese culture", "festive", "prosperity", "good fortune", "red and gold", "tradition", "celebration", "oriental", "holiday", "greeting", "luck", "lunar calendar", "reunion", "asia", "happy new year"],
+    "N": ["new year", "happy new year", "new year eve", "2028", "new year 2028", "countdown", "celebration", "midnight", "festive", "party", "fireworks", "holiday", "january", "new beginning", "greeting", "december 31", "event", "resolution", "fresh start", "new year background"],
+    "Z": ["artificial intelligence", "superintelligence", "ai", "agi", "machine learning", "neural network", "future technology", "deep learning", "technology", "futuristic", "innovation", "digital brain", "automation", "data", "computing", "algorithm", "robot", "science", "tech background", "intelligence"],
+    "G": ["agriculture", "farm", "farming", "agro", "agribusiness", "rural", "harvest", "nature", "organic", "food production", "sustainable", "crop", "countryside", "natural", "fresh", "growth", "farmland", "eco", "environment", "industry"],
+    "U": ["user interface", "ui", "ux", "cloud computing", "hosting", "web hosting", "server", "technology", "software", "app", "dashboard", "web design", "digital", "data center", "internet", "network", "saas", "website", "cloud storage", "development"],
 }
 GENERIC = ["seamless loop", "copy space", "background", "4k", "60fps", "loop", "animation", "motion graphics", "no people", "illustration", "animated background", "motion background", "looping", "backdrop", "design", "concept",
            "creative", "video background", "uhd", "ultra hd", "stock footage", "modern", "decorative", "presentation", "social media", "banner", "calm", "smooth", "ambient", "artistic", "colorful", "scene", "graphic", "template", "wallpaper"]
@@ -57,7 +66,7 @@ def upload(mp4, metas):
     m = metas[vid]
     own = list(dict.fromkeys(k.strip().lower() for k in m["keywords"]))
     assert len(own) >= 20, f"{vid}: {len(own)} keyword khusus sahaja, perlu 20"
-    kw = list(dict.fromkeys(own + GENERIC[:5] + POOL[vid[0]] + GENERIC))
+    kw = list(dict.fromkeys(own + GENERIC[:5] + POOL["X2" if vid[0] == "X" and int(vid[1:5]) > 500 else vid[0]] + GENERIC))
     assert len(kw) >= SS_KW, f"{vid}: {len(kw)} keyword sahaja, perlu {SS_KW}"
     assert len(m["title"]) <= 200, f"{vid}: tajuk melebihi 200 aksara"
     p = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v", "-count_packets", "-show_entries", "stream=width,height,r_frame_rate,nb_read_packets", "-of", "json", mp4]))["streams"][0]
@@ -89,10 +98,10 @@ def upload(mp4, metas):
 
 
 a = argparse.ArgumentParser()
-a.add_argument("mp4", nargs="*"); a.add_argument("--meta"); a.add_argument("--page", action="store_true"); a.add_argument("--list", action="store_true")
+a.add_argument("mp4", nargs="*"); a.add_argument("--meta"); a.add_argument("--page", action="store_true"); a.add_argument("--list", nargs="?", const="")
 a = a.parse_args()
-if a.list:
-    print(json.dumps(call("POST", "list", b"")))
+if a.list is not None:
+    print(json.dumps(call("POST", "list", b"", b=a.list)))
 if a.page:
     call("PUT", "small", open(os.path.join(HERE, "index.html"), "rb").read(), "text/html; charset=utf-8", key="_app/index.html"); print("page OK")
 if a.mp4:

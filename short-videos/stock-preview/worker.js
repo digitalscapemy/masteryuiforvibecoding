@@ -17,7 +17,7 @@ async function same(a, b) {
 const base = (k) => k.split('/').pop();
 const okKey = (k) => /^(batch-\d{3}|preview)\/[\w.-]+\.(mp4|jpg)$/.test(k) || k === '_app/index.html';
 
-const MAXB = 40; // batch tertinggi yang disenaraikan
+const MAXB = 100; // batch tertinggi yang disenaraikan
 async function listBatch(env, n) {
   const out = []; let cursor;
   do {
@@ -27,7 +27,21 @@ async function listBatch(env, n) {
   } while (cursor);
   return out.sort((a, b) => base(a.key).localeCompare(base(b.key)));
 }
-const videos = async (env) => (await Promise.all(Array.from({ length: MAXB }, (_, i) => listBatch(env, i + 1)))).flat();
+// "7" atau "31-40" -> senarai batch itu sahaja; kosong = semua.
+const videos = async (env, r) => {
+  const m = /^(\d+)(?:-(\d+))?$/.exec(r || ''), a = m ? Math.max(1, +m[1]) : 1, z = m ? Math.min(MAXB, +(m[2] || m[1])) : MAXB, out = [];
+  for (let n = a; n <= z; n += 10) out.push(...(await Promise.all(Array.from({ length: Math.min(10, z - n + 1) }, (_, i) => listBatch(env, n + i)))).flat());
+  return out;
+};
+async function kira(env) {
+  const g = {}; let cursor;
+  do {
+    const r = await env.B.list({ prefix: 'batch-', cursor, limit: 1000 });
+    for (const o of r.objects) if (o.key.endsWith('.mp4')) { const b = +o.key.slice(6, 9); g[b] = (g[b] || 0) + 1; }
+    cursor = r.truncated ? r.cursor : undefined;
+  } while (cursor);
+  return Object.entries(g).map(([b, n]) => ({ b: +b, n })).sort((x, y) => x.b - y.b);
+}
 
 // Julat "bytes=a-b"; null = tiada, false = tak sah.
 function range(req, size) {
@@ -128,15 +142,16 @@ async function up(req, env, u) {
   if (op === 'create') {
     const { name, meta } = await req.json();
     if (!/^[\w.-]+\.mp4$/.test(name)) return res('Nama tak sah', 400);
-    const id = /^(Agrofarm-F|Ramadan-M|Medical-D|Aidiladha-K|Finance-W|Cyber-Y)(\d{3})-/.exec(name);
-    if (!id || +id[2] < 1 || +id[2] > 500) return res('Id tak sah', 400);
-    // Batch 1-10: 50 Agrofarm + 50 Ramadan. Batch 11-30: satu tema, 100 setiap batch.
-    const from = { D: 10, K: 15, W: 20, Y: 25 }[id[1].slice(-1)], b = from ? from + Math.ceil(+id[2] / PER) : Math.ceil(+id[2] / (PER / 2));
+    const id = /^(?:(Agrofarm-F|Ramadan-M|Medical-D|Aidiladha-K|Finance-W|Cyber-Y)(\d{3})|(Sport-P|Party-C|Festive-X|NewYear-N|SuperAI-Z|Agrofarm-G|Interface-U)(\d{4}))-/.exec(name);
+    if (id && id[3]) { id[1] = id[3]; id[2] = id[4]; }
+    if (!id || +id[2] < 1 || +id[2] > (id[3] ? 1000 : 500)) return res('Id tak sah', 400);
+    // Batch 1-10: 50 Agrofarm + 50 Ramadan. Batch 11-100: satu tema, 100 setiap batch.
+    const from = { D: 10, K: 15, W: 20, Y: 25, P: 30, C: 40, X: 50, N: 60, Z: 70, G: 80, U: 90 }[id[1].slice(-1)], b = from ? from + Math.ceil(+id[2] / PER) : Math.ceil(+id[2] / (PER / 2));
     const k = 'batch-' + String(b).padStart(3, '0') + '/' + name;
     const m = await env.B.createMultipartUpload(k, { httpMetadata: { contentType: 'video/mp4' }, customMetadata: meta });
     return json({ key: k, id: m.uploadId });
   }
-  if (op === "list") try { return json((await videos(env)).map((v) => ({ name: base(v.key), batch: v.batch, size: v.size, at: v.at, th: v.m.th }))); } catch (e) { return res(String((e && e.stack) || e), 500); }
+  if (op === "list") try { return json((await videos(env, P.get('b'))).map((v) => ({ name: base(v.key), batch: v.batch, size: v.size, at: v.at, th: v.m.th }))); } catch (e) { return res(String((e && e.stack) || e), 500); }
   if (!okKey(key)) return res('Kunci tak sah', 400);
   if (op === 'small') { await env.B.put(key, req.body, { httpMetadata: { contentType: req.headers.get('Content-Type') } }); return json({ ok: 1 }); }
   const m = env.B.resumeMultipartUpload(key, P.get('id'));
@@ -163,10 +178,7 @@ export default {
     if (!c || !(await same(c[1], T))) return p === '/' ? page(LOGIN) : res('Perlu log masuk', 401);
     if (p === '/') { const o = await env.B.get('_app/index.html'); return o ? page(o.body) : res('Page belum dimuat naik', 503); }
     if (p === '/src') return res(SRC, 200, { 'Content-Type': 'text/plain; charset=utf-8' });
-    if (p === '/api' && !u.searchParams.has('b')) {
-      const g = {}; for (const v of await videos(env)) g[v.batch] = (g[v.batch] || 0) + 1;
-      return json({ per: PER, batches: Object.entries(g).map(([b, n]) => ({ b: +b, n })) });
-    }
+    if (p === '/api' && !u.searchParams.has('b')) return json({ per: PER, batches: await kira(env) });
     if (p === '/api') return json({ per: PER, videos: (await listBatch(env, Math.min(MAXB, Math.max(1, +u.searchParams.get('b') | 0)))).map(({ key, batch, size, at, m }) => ({ key, name: base(key), batch, size, at, title: m.title, kwa: m.kwa, kws: m.kws })) });
     const z = /^\/zip\/(\d{1,3})$/.exec(p);
     if (z) return zip(req, env, ctx, +z[1]);

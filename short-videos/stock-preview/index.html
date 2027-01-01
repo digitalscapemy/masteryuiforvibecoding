@@ -13,7 +13,12 @@ button,input,a{font:inherit;color:inherit}
 header{padding:18px 20px 0;display:flex;gap:12px 20px;flex-wrap:wrap;align-items:center}
 h1{font-size:22px;margin:0;margin-right:auto}
 #cari{width:min(260px,100%);padding:9px 12px;border-radius:8px;border:1px solid var(--l);background:var(--p)}
-#tab{display:flex;gap:4px;overflow-x:auto;padding:14px 20px 0;border-bottom:1px solid var(--l);position:sticky;top:0;background:var(--bg);z-index:2}
+nav{position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--l);padding-top:14px}
+#tema,#tab{display:flex;gap:4px 8px;padding:0 20px}
+#tema{flex-wrap:wrap}
+#tema button{background:none;border:1px solid var(--l);border-radius:99px;padding:6px 14px;cursor:pointer;color:var(--m)}
+#tema [aria-pressed=true]{background:var(--t);border-color:var(--t);color:var(--bg);font-weight:600}
+#tab{gap:4px;overflow-x:auto;padding-top:6px}
 #tab button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;cursor:pointer;white-space:nowrap;color:var(--m)}
 #tab [aria-selected=true]{color:var(--t);border-color:var(--a);font-weight:600}
 #info{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding:18px 20px}
@@ -40,7 +45,7 @@ dialog video{display:block;width:100%;aspect-ratio:16/9;max-height:64dvh;backgro
 @media(max-width:560px){.btn.u{margin-left:0;width:100%;text-align:center}}
 </style>
 <header><h1>Video stok</h1><input id="cari" type="search" placeholder="Cari dalam batch ini" aria-label="Cari dalam batch ini"></header>
-<div id="tab" role="tablist" aria-label="Batch"></div>
+<nav><div id="tema" role="group" aria-label="Tema"></div><div id="tab" role="tablist" aria-label="Batch"></div></nav>
 <section id="info" hidden><p id="kira"></p><div class="bar" aria-hidden="true"><i></i></div><a class="btn u" id="zip"></a></section>
 <main id="grid"></main>
 <p id="kosong">Memuatkan…</p>
@@ -53,11 +58,17 @@ dialog video{display:block;width:100%;aspect-ratio:16/9;max-height:64dvh;backgro
 const $ = (i) => document.getElementById(i), saiz = (b) => b >= 1e9 ? (b / 1e9).toFixed(2) + ' GB' : (b / 1e6).toFixed(1) + ' MB';
 const pv = (v, e) => '/v/preview/' + v.name.replace(/\.mp4$/, e) + '?t=' + v.at;
 let D = [], T = [], per = 100, B = 1, cur, big = false;
-const NAMA = (b) => b <= 10 ? 'Agro + Ramadan' : b <= 15 ? 'Perubatan' : b <= 20 ? 'Aidiladha' : b <= 25 ? 'Krisis kewangan' : 'Krisis siber';
+const TEMA = [[10, 'Agro + Ramadan'], [15, 'Perubatan'], [20, 'Aidiladha'], [25, 'Krisis kewangan'], [30, 'Krisis siber'], [40, 'Golf, Pickleball, Badminton'], [50, 'Majlis & birthday'], [60, 'Christmas & CNY'], [70, 'Tahun Baru 2028'], [80, 'Super Intelligence'], [90, 'Agro Farm'], [100, 'UI, Hosting, Cloud']];
+const kump = (b) => TEMA.findIndex(([z]) => b <= z);
 const el = (t, p = {}, ...c) => { const e = Object.assign(document.createElement(t), p); e.append(...c); return e; };
 function lukis() {
-  $('tab').replaceChildren(...T.map(({ b, n }) => {
-    const e = el('button', { textContent: `Batch ${b} · ${NAMA(b)} (${n})`, onclick: () => pilih(b) });
+  $('tema').replaceChildren(...TEMA.flatMap(([, nama], i) => {
+    const t = T.filter((x) => kump(x.b) === i); if (!t.length) return [];
+    const e = el('button', { textContent: `${nama} (${t.reduce((n, x) => n + x.n, 0)})`, onclick: () => pilih(t[0].b) });
+    e.setAttribute('aria-pressed', kump(B) === i); return [e];
+  }));
+  $('tab').replaceChildren(...T.filter((x) => kump(x.b) === kump(B)).map(({ b, n }) => {
+    const e = el('button', { textContent: `Batch ${b} (${n})`, onclick: () => pilih(b) });
     e.setAttribute('role', 'tab'); e.setAttribute('aria-selected', b === B); return e;
   }));
   const all = D, s = $('cari').value.trim().toLowerCase();
