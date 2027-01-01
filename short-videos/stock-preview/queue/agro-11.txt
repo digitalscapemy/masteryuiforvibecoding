@@ -20,3 +20,9 @@ G0519-NashtifanWindmills
 G0520-CretanSailWindmills
 G0521-ChaffCutterWheel
 G0524-SpringShears
+G0522-HandCottonGin
+G0523-WorldSickles
+G0525-DryStoneWalling
+G0526-ClayTubeHives
+G0527-KozolecHayrack
+G0528-ToothHarrow
