@@ -28,3 +28,13 @@ G0777-ReflectiveTape
 G0778-HawkKite
 G0779-FanNozzle
 G0780-KnapsackCutaway
+G0781-NeemDrop
+G0782-GarlicSprayBottle
+G0783-PushPullField
+G0784-MarigoldGuard
+G0785-FlowerStrip
+G0786-LeafRust
+G0787-LesionScan
+G0788-PowderyMildew
+G0789-BlightZoospores
+G0790-MosaicVirusRod
