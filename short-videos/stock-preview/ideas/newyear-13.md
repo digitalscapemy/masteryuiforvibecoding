@@ -1,0 +1,51 @@
+# newyear-13: 2028 dengan haiwan dan watak comel (Y = 2028 kelihatan)
+- N0601-PenguinMarch: Y emperor penguins waddling along a 2028 shaped route | berjalan ikut laluan digit | padang ais | atas | top-down | biru ais, hitam, oren | bawah
+- N0602-GiraffeScarf: Y giraffe with very long scarf printed 2028 | selendang berkibar, mengunyah | savana | sisi | flat vector | kuning, teal | kanan
+- N0603-KittenYarn: Y kitten chasing yarn ball that writes 2028 | benang menulis dan tergulung | lantai krim | sisi | line art | krim, merah | atas
+- N0604-HedgehogLeaves: Y hedgehog carrying autumn leaves shaped 2028 on its spines | berjalan, daun bergoyang | hutan | rendah | gouache | oker, hijau tua | atas
+- N0605-OctopusJuggle: Y octopus juggling four coral digits | juggling bulatan | dasar laut | depan | flat vector | ungu, koral | tepi
+- N0606-SnailTrail: Y snail leaving silver slime trail digits on a leaf | merayap, kilau bergerak | daun embun | dekat | makro | hijau malam, perak | bawah
+- N0607-FireflyMeadow: Y fireflies gathering into glowing digits over tall grass | berkumpul dan bersurai | padang malam | luas | canvas particles | hijau gelap, kuning | atas
+- N0608-HamsterWheel: Y hamster running in wheel powering bulb sign 2028 | roda berputar, mentol menyala | bengkel | sisi | cutaway machine | merah bata, krim | atas
+- N0609-ToucanBranch: Y four toucans on a branch with digit chest feathers | menoleh, mengangguk | hutan hujan | depan | papercut | hitam, tropika | atas
+- N0610-DachshundSweater: Y stretchy dachshund in sweater knitted with digits | badan memanjang | karpet | sisi | knitted texture | merah jambu, navy | atas
+- N0611-HoneycombBees: Y honeycomb cells filling with honey into digits while bees crawl | sel terisi madu | sarang | dekat | hexagon mosaic | madu | penuh
+- N0612-ElephantBubbles: Y baby elephant blowing soap bubbles holding digits | buih naik | sungai pagi | sisi | watercolor | biru lembut, kelabu | kanan
+- N0613-OwlEyes: owl turning head, fireworks reflected in huge eyes | kepala berpusing, mata memantul | dahan malam | dekat | woodcut | hitam, emas | tepi
+- N0614-RaccoonTelescope: raccoon on rooftop looking through brass telescope | teleskop mengikut komet | bumbung | sisi | gouache | indigo, tembaga | kiri
+- N0615-SheepJump: Y counting sheep jumping a fence with digits shaved in wool | melompat pagar | bukit bulan | sisi | flat vector | lavender, putih | atas
+- N0616-AntCrumbs: Y ants hauling cookie crumb digits across picnic cloth | berbaris mengusung | kain petak | dekat | silhouette | merah, krim | atas
+- N0617-SlothSwing: sloth with party cone hat slowly swinging upside down | berayun perlahan | pokok | depan | clay look | zaitun, pic | kiri
+- N0618-TurtleFacets: Y sea turtle with faceted shell passing digit shaped coral towers | berenang, sirip mengayuh | laut dalam | sisi | low-poly | aqua, koral | atas
+- N0619-FrogPads: Y frog hopping over four lily pads marked with digits | melompat pad ke pad | kolam | sisi atas | pixel art | hijau, magenta | atas
+- N0620-GeeseFormation: Y migrating geese flock forming digits in dusk sky | mengepak, hanyut | paya senja | jauh | silhouette | jingga, biru | bawah
+- N0621-DewWeb: Y spider web with dew drop digits | labah-labah turun, embun berkilau | pagar pagi | dekat | line art | kelabu hijau, perak | tepi
+- N0622-KoalaHug: Y koalas hugging chunky digit tree stumps | memanjat, telinga bergerak | hutan eukaliptus | depan | clay look | hijau pudar, kelabu | atas
+- N0623-MolePop: Y moles popping from garden holes wearing digit helmets | timbul tenggelam | lawn keratan | sisi | flat vector | hijau, coklat | atas
+- N0624-ChameleonTongue: chameleon changing colour and catching confetti with tongue | lidah meluncur, warna bertukar | dahan | sisi | mosaic | pelangi | atas
+- N0625-SealBalls: Y seals balancing beach balls marked with digits on noses | mengimbang, bola berputar | pentas ais | depan | clay look | biru, merah | atas
+- N0626-CrabSand: Y crab drawing digits in beach sand before tide erases them | menggores pasir, ombak | pantai | atas | top-down | pasir, turkuois | bawah
+- N0627-DucklingPuddle: ducklings in rain boots splashing behind mother duck | berbaris, percikan | lorong hujan | sisi | crayon | kuning, biru | atas
+- N0628-LlamaTassel: llama with swinging tassels and mountain sun | jumbai berayun | Andes | sisi | embroidery | fuchsia, teal | kanan
+- N0629-BearDen: bear sleeping in underground den while sprout opens above the snow | bernafas, tunas terbuka | sarang bawah tanah | keratan | cross-section | coklat, putih | atas
+- N0630-SquirrelAcorns: Y squirrel arranging acorns into digits | acorn dihantar satu-satu | lantai hutan | atas | risograph | oren, hijau | atas
+- N0631-PeacockGlass: Y peacock with fan tail and digits in panels | ekor berkelip | tingkap | depan | stained glass | zamrud, biru | penuh
+- N0632-WhaleSpout: Y blue whale spouting water fountain that lifts four digits | pancutan naik turun | laut berlapis | sisi | papercut | biru, krim | tepi
+- N0633-FlamingoNeon: Y flamingo necks bent into number two beside ring and stacked loops | tiub menyala berlari | dinding bata | depan | neon | merah jambu, cyan | bawah
+- N0634-OtterRaft: pair of otters floating on backs among kelp | terapung, ombak | teluk | atas | watercolor | teal, coklat | kanan
+- N0635-WindupMouse: Y wind up tin mouse technical drawing with digit dimension plate | kunci berputar, gear | kertas pelan | sisi | blueprint | biru, putih | kanan
+- N0636-BlobMonsters: Y four gooey monsters whose bodies are digits blinking and squashing | memantul, berkelip | studio | depan | clay look | pastel terang | atas
+- N0637-CloudHaulers: little cloud creatures pulling down moon and raising the sun on ropes | bulan turun matahari naik | langit | depan | pastel gradient | pic, lilac | atas
+- N0638-StarTrampoline: star critters bouncing on crescent moon trampoline | melantun | angkasa | depan | pixel art | navy, kuning | atas
+- N0639-MushroomChoir: choir of mushrooms opening mouths and puffing spores | menyanyi bergilir | hutan lumut | rendah | gouache | merah, lumut | atas
+- N0640-CactusMaracas: cacti in sunglasses shaking maracas at desert dawn | menggoncang | gurun | depan | risograph | jingga, teal | atas
+- N0641-SockPuppets: sock puppets popping over a cardboard stage chatting | membuka mulut | pentas kotak | depan | knitted texture | belang warna | atas
+- N0642-Bookworm: Y bookworm threading through four books with digit spines | mengesot keluar masuk | rak | depan | paper collage | merah, mustard | atas
+- N0643-ZebraStripes: Y zebra stripe field bending to reveal digits | jalur mengalir | abstrak | penuh | op art | hitam putih | penuh
+- N0644-SnakeCoils: Y patterned snakes lying in digit shapes with scales sliding | corak mengalir, lidah | pasir merah | atas | top-down | hijau, merah | bawah
+- N0645-KangarooJoey: Y kangaroo hopping with joey holding digit pennants in pouch | melompat | outback | sisi | woodcut | terakota, krim | kanan
+- N0646-ChrysalisOpen: butterfly emerging from chrysalis at sunrise | kepompong dibuka, sayap kembang | ranting | dekat | makro | hijau, jingga | kanan
+- N0647-BeaverLodge: beaver tail slapping beside lodge with smoke and pond ripples | ekor menepuk, riak | kolam | sisi | folk art | merah, hijau | atas
+- N0648-HippoBath: hippo yawning in claw foot bathtub full of foam | menguap, buih | bilik mandi | sisi | flat vector | ungu, mint | atas
+- N0649-OrigamiFox: origami fox folding open with paper sun turning | lipatan bergerak | kertas | depan | origami | oren, biru | kanan
+- N0650-WindowCats: Y cats on sill watching frost digits and fireworks outside | ekor berayun, bunga api | tingkap | belakang | chalk drawing | hitam, pastel | penuh

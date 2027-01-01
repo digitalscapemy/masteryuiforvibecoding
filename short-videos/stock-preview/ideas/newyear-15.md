@@ -1,0 +1,51 @@
+# newyear-15: 2028 perniagaan
+- N0701-ColumnChart: Y column chart bars rising into digits | bar naik | studio | depan | flat vector | navy, mint | atas
+- N0702-TrendLine: Y trend line climbing and bending through digits | garis melukis | grafik | depan | line art | putih, hijau | atas
+- N0703-BullseyeZero: Y arrows hitting archery target that is the zero | panah tiba, getar | dinding | depan | flat vector | merah, krim | atas
+- N0704-LitOffices: Y office tower windows switching on as digits | tingkap menyala | bandar malam | depan | pixel art | biru, kuning | tepi
+- N0705-StickyWall: Y sticky notes fluttering into digits on wall | nota berkibar | pejabat | depan | top-down | kuning, merah jambu | tepi
+- N0706-PaperclipChain: Y paper clips linked along digit outlines | klip bergerak | meja | dekat | macro | logam, biru | bawah
+- N0707-StringPins: Y coloured string wound around push pins to form digits | tali bergerak | papan gabus | depan | paper collage | gabus, merah | tepi
+- N0708-DeskMorning: tidy desk with steaming coffee, notebook and pen as sunlight moves | wap, cahaya bergerak | pejabat | atas | top-down | kayu, hijau | kanan
+- N0709-DonutPie: Y infographic with donut ring as zero and two pies as eight | hirisan berputar | infografik | depan | flat vector | koral, teal | bawah
+- N0710-FunnelMarbles: marbles sorting through a sales funnel into cups | guli jatuh | studio | depan | 3D render look | ungu, kuning | tepi
+- N0711-GapBridge: bridge planks extending over a canyon between two cliffs | papan menyambung | jurang | sisi | papercut | teal, oren | atas
+- N0712-FilamentBulb: Y light bulb with filament bent as digits glowing | filamen menyala | gelap | dekat | 3D render look | ambar | tepi
+- N0713-StepBlocks: Y rising staircase blocks with digits and rolling ball | bola naik | studio | isometrik | isometric | biru, kuning | atas
+- N0714-PencilRocket: pencil rocket taking off from notebook page | berlepas, asap | meja | sisi | risograph | merah, biru | kanan
+- N0715-KnightMove: chess knight hopping across board in L path | melompat | papan catur | sudut | woodcut | hitam, krim | atas
+- N0716-GanttBars: Y project timeline bars sliding until they spell digits | bar meluncur | skrin | depan | flat vector | indigo, warna | atas
+- N0717-AgileBoard: task cards moving across board columns | kad bergerak | papan | depan | paper collage | pastel | atas
+- N0718-AbacusBeads: Y wooden abacus whose beads slide into digits | manik meluncur | meja | depan | woodcut | kayu, merah | atas
+- N0719-CalculatorScreen: Y desk calculator with segment display digits and keys pressing | kekunci, segmen | meja | atas | retro poster | krim, oren | tepi
+- N0720-TypewriterPage: Y typewriter hammers striking digits on paper | tukul, gandar bergerak | meja | depan | engraving | sepia | atas
+- N0721-ParcelConveyor: Y parcels stamped with digits travelling on conveyor | tali, cop | gudang | sisi | risograph | kraf, biru | atas
+- N0722-WarehouseRacks: Y forklift placing pallets in rack bays forming digits | forklift | gudang | isometrik | isometric | oren, kelabu | tepi
+- N0723-ShredderConfetti: office shredder turning old plans into confetti | kertas masuk, keluar confetti | pejabat | depan | flat vector | kelabu, pelangi | atas
+- N0724-BriefcaseGlow: Y briefcase opening with digits rising in golden light | tudung buka | gelap | depan | retro poster | coklat, emas | tepi
+- N0725-LiftShaft: Y glass lift climbing shaft past floors with digits | lif naik | bangunan | keratan | cross-section | putih, biru | kanan
+- N0726-SummitPennants: Y summit ridge with four digit pennants waving | bendera beralun, awan | gunung | luas | low-poly | ungu, pic | atas
+- N0727-ArrowSwarm: Y thousands of tiny arrows turning to point and reveal digits | anak panah berpusing | abstrak | penuh | canvas particles | putih, biru | penuh
+- N0728-DotTicker: Y dot matrix ticker tape scrolling digits and arrows | menatal | papan LED | sudut | halftone dots | hitam, ambar | tepi
+- N0729-FactoryPlan: Y factory floor plan drawn in digit halls with moving carts | garis, troli | pelan | atas | blueprint | biru, putih | tepi
+- N0730-CairnBalance: stones stacking into a balanced cairn by still water | batu bertindih, riak | tepi air | sisi | ink wash | kelabu, hijau | kanan
+- N0731-MagnetPull: horseshoe magnet attracting coloured spheres | sfera tertarik | studio | sisi | 3D render look | merah, biru | atas
+- N0732-CradleSpheres: Y cradle of hanging steel spheres engraved with digits swinging | ayunan momentum | meja | depan | 3D render look | krom, navy | atas
+- N0733-KeyBits: Y giant key with digits as teeth turning in lock light | kunci masuk, cahaya | pintu | sisi | retro poster | teal, emas | atas
+- N0734-ShopShutter: small shop shutter rolling up and awning opening at sunrise | pengadang naik | jalan | depan | papercut | merah, krim | atas
+- N0735-RoundTable: chairs gliding in around a round meeting table | kerusi bergerak | bilik mesyuarat | atas | top-down | hijau tua, kayu | tepi
+- N0736-NeonArrowSign: Y neon arrow sign running lights upward beside digits | lampu berlari | dinding | depan | neon | hijau, merah jambu | tepi
+- N0737-SheetCells: Y spreadsheet cells filling colour into digits | sel terisi | skrin | depan | grid pattern | hijau, putih | penuh
+- N0738-EnvelopeReveal: Y envelope opening and card with digits sliding out | surat keluar masuk | meja | depan | paper collage | kraf, merah | atas
+- N0739-FolderTabs: Y filing drawer with four folder tabs of digits rising | fail naik | kabinet | depan | gouache | zaitun, mustard | atas
+- N0740-WoodType: Y letterpress wooden type digits rolled with ink | roller dakwat | meja cetak | atas | macro | kayu, hitam, merah | tepi
+- N0741-TowerCranes: Y construction cranes lowering last digit onto rooftop frame | kren menurunkan | tapak | sisi | silhouette | senja | atas
+- N0742-WhiteboardSketch: Y marker sketching digits with charts around | pen melukis | papan putih | depan | chalk drawing | putih, biru, merah | tepi
+- N0743-WateringBars: watering can growing bar shaped hedges | air jatuh, pagar tumbuh | taman | sisi | gouache | hijau, terakota | atas
+- N0744-BinocularView: Y view through binoculars finding digits on horizon island | pandangan hanyut, fokus | laut | subjektif | silhouette | biru, pic | penuh
+- N0745-MazeMarble: marble rolling through tilting wooden maze to the exit | bola ikut laluan | papan | atas | top-down | kayu, biru | tepi
+- N0746-LeadedGrowth: Y stained panels showing rising leaf graph and digits | cahaya lalu | tingkap | depan | stained glass | hijau, ambar | penuh
+- N0747-StitchedBars: thread stitched bar graph growing on linen hoop | jahitan naik | ram | dekat | embroidery | linen, biru | tepi
+- N0748-TesseraArrow: Y mosaic tiles flipping into digits with upward arrow | jubin berbalik | dinding | depan | mosaic | emas, biru | penuh
+- N0749-HarbourDistrict: waterfront business skyline waking with lights at dawn | lampu, pantulan, bot | pelabuhan | luas | watercolor | pic, biru | atas
+- N0750-TapeMeasure: Y tape measure extending along digits growth plank | pita keluar masuk | bengkel | atas | 3D render look | kuning, arang | tepi

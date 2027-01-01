@@ -1,0 +1,51 @@
+# newyear-16: 2028 teknologi, angkasa, sains, masa depan
+- N0751-RoverTracks: Y lunar rover driving wheel tracks that print digits | rover bergerak, jejak | bulan | atas | top-down | kelabu, emas | bawah
+- N0752-SatelliteGrid: Y satellites flying in formation as digits above planet | orbit, panel berkilat | angkasa | luas | low-poly | biru, putih | bawah
+- N0753-RingedPlanet: Y digits orbiting as ring around striped planet | mengorbit depan belakang | angkasa | depan | 3D render look | pic, ungu | tepi
+- N0754-StarSwirl: Y spiral galaxy arms condensing into digits of stars | pusaran, kumpul | angkasa | luas | canvas particles | ungu, biru | tepi
+- N0755-MarsDome: crops and water tank under pressurised dome on red planet | kipas, tumbuh | Marikh | keratan | cross-section | merah, hijau | atas
+- N0756-PrinterLayers: Y desktop printer building digits layer by layer | nozzle bergerak, lapisan | makmal | isometrik | isometric | putih, oren | tepi
+- N0757-CircuitPulse: Y circuit board traces routing digits with pulses | nadi elektrik | papan litar | atas | line art | hijau, emas | tepi
+- N0758-HelixCode: Y double helix rotating beside base pair digits | heliks berputar | makmal | sisi | 3D render look | teal, magenta | atas
+- N0759-ElementTiles: Y periodic table tiles flipping up digits | jubin berbalik | carta | depan | flat vector | pastel sains | penuh
+- N0760-FlaskQuartet: Y four laboratory flasks bubbling with digits markings | menggelegak | bangku makmal | depan | flat vector | ungu, hijau | atas
+- N0761-PetriColonies: Y bacterial colonies growing into digits in petri dish | koloni tumbuh | makmal | atas | macro | agar, merah | tepi
+- N0762-TeslaArcs: Y tesla coil arcs striking metal digits | arka elektrik | makmal gelap | depan | line art | ungu, putih | atas
+- N0763-WaferLaser: Y laser etching digits on silicon wafer | laser mengimbas | bilik bersih | atas | macro | pelangi, hitam | tepi
+- N0764-HoloPedestal: Y hologram projector with slice scanned digits rotating | imbasan, putaran | studio | depan | wireframe | cyan | tepi
+- N0765-SynthGrid: Y chrome digits above scrolling retro grid and sun | grid mengalir | dunia maya | depan | retro poster | magenta, ungu | tepi
+- N0766-OscilloscopeTrace: Y oscilloscope beam tracing digits on round phosphor | titik cahaya menulis | makmal lama | depan | vector phosphor | hijau | tepi
+- N0767-RadarBlips: Y radar sweep lighting up digits blips | sapuan berputar | konsol | atas | vector phosphor | hijau teal | penuh
+- N0768-OrbitalClouds: electron orbital lobes morphing around nucleus | lobus bertukar | kuantum | depan | canvas particles | ungu, emas | tepi
+- N0769-IronFilings: Y iron filings turning along field lines to shape digits | serbuk berpusing | kertas | atas | canvas particles | putih, arang | penuh
+- N0770-PrismBench: white beam through prism splitting to coloured bands | prisma berpusing | meja optik | atas | gradient realism | hitam, spektrum | tepi
+- N0771-PixelLaunch: Y pixel rocket lifting off past digit clouds | roket naik | pelancaran | sisi | pixel art | biru, jingga | tepi
+- N0772-FlipDots: Y flip disc display turning digits | cakera berbalik gelombang | papan | depan | halftone dots | hitam, kuning | penuh
+- N0773-PunchedCard: Y vintage punched card with holes forming digits fed through reader | kad bergerak, lampu | pengira lama | depan | retro poster | krim, biru | atas
+- N0774-TapeReels: mainframe cabinet tape reels spinning with blinking lamps | gelendong | bilik komputer | depan | risograph | teal, oren | atas
+- N0775-SolarSail: solar sail probe unfolding and tilting near the sun | layar membuka | angkasa | sisi | origami | emas, hitam | kiri
+- N0776-AsteroidDigits: Y tumbling asteroids carved as digits with mining sparks | berguling | tali asteroid | depan | low-poly | kelabu, jingga | atas
+- N0777-StationModules: Y orbital station plan with modules in digit layout | panel berpusing, kapsul dok | pelan | atas | blueprint | biru | tepi
+- N0778-ObservatoryDome: observatory dome slit opening toward shooting stars | kubah berpusing | puncak bukit | sisi | woodcut | biru tua, kuning | kanan
+- N0779-GasGiantBands: banded gas giant clouds swirling with storm spot | jalur mengalir | angkasa | dekat | watercolor | pic, biru | kiri
+- N0780-TimeCapsule: Y buried steel capsule opening with digits inside | kapsul terbuka | tanah | keratan | cross-section | tanah, perak | atas
+- N0781-SkyGardens: floating garden towers linked by sky bridges | pod terbang, awan | bandar masa depan | luas | papercut | mint, pic | atas
+- N0782-VacuumTrain: capsule train in glass vacuum tube | kapsul meluncur | bawah laut | sisi | gradient realism | teal, putih | atas
+- N0783-ParcelDrone: quadcopter lowering parcel to balcony pad | turun, bilah | kediaman | sisi | flat vector | kuning, biru | kanan
+- N0784-HelioFlowers: solar panel flowers opening petals with sun | kelopak mengikut matahari | padang | sisi | origami | biru, kuning | atas
+- N0785-CrystalGrowth: Y mineral crystals sprouting into digits under light | kristal tumbuh | batu | depan | 3D render look | ametis, teal | atas
+- N0786-VoxelWaves: Y field of cubes rising in waves to show digits | kiub naik turun | abstrak | isometrik | isometric | ungu, pic | penuh
+- N0787-FiberTips: Y fibre optic tips glowing as digits | denyut cahaya | gelap | dekat | macro | biru, putih | tepi
+- N0788-LoadingYear: Y progress bar filling beneath outlined digits | bar penuh, digit terisi | skrin | depan | flat vector | putih, biru | atas
+- N0789-GyroRings: brass gyroscope gimbal rings turning | gelang berputar | meja | depan | engraving | tembaga, krim | kiri
+- N0790-PendulumWave: row of pendulums drifting in and out of phase | ayunan gelombang | makmal | depan | gradient realism | gelap, warna | atas
+- N0791-NanoHexes: Y hexagonal nanobots docking into digits | dok dan pisah | mikroskopik | atas | hexagon mosaic | biru, hijau | penuh
+- N0792-CosmicRoseGlass: planets and comet arranged in rose window | roda berpusing | tingkap | depan | stained glass | biru, ruby | penuh
+- N0793-MissionPatch: Y embroidered space mission patch with digits and orbit | jahitan, roket mengorbit | kain | dekat | embroidery | navy, merah | tepi
+- N0794-CometTesserae: comet crossing night sky in glass tesserae | ekor berkilau | dinding | depan | mosaic | biru, putih | penuh
+- N0795-SaucerBeam: Y cute flying saucer beam lifting digits from field | angkat turun | ladang malam | depan | flat vector | hijau limau, ungu | tepi
+- N0796-PlanetAlignment: row of planets lining up over dark hill | planet meluncur | langit | luas | ink wash | indigo, pic | bawah
+- N0797-NeonAtom: Y neon atom with electrons circling digits | elektron berlari | dinding | depan | neon | cyan, jingga | tepi
+- N0798-TeleportPad: Y particles materialising digits over teleport pad | zarah naik, terbentuk | makmal | depan | canvas particles | turkuois | tepi
+- N0799-LaunchTowerPrint: Y rocket on launch tower with digits along fuselage | wap, lengan buka | pad | sisi | risograph | merah, biru | kanan
+- N0800-WormholeTunnel: star tunnel of rings rushing toward distant light | cincin menghampiri | angkasa | dalam | canvas particles | biru, magenta | penuh
