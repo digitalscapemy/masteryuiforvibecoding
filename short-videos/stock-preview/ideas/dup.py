@@ -17,12 +17,16 @@ for r in g("for-each-ref", "--format=%(refname:short)", "refs/remotes/origin/sto
         u = os.path.basename(f)[:-3]
         if re.fullmatch(r"(sport|party|festive|newyear|superai|agro|interface)-\d\d", u) and not os.path.exists(u + ".md"): baca(u, g("show", f"{r}:{f}"))
 W = {k: {w[:6] for w in re.findall(r"[a-z]{4,}", (re.sub(r"([A-Z])", r" \1", n) + " " + s).lower())} for k, (n, s, _) in T.items()}
-df = collections.Counter(w for v in W.values() for w in v); D = lambda s: sum(math.log(len(W) / df[w]) for w in s)
+df = collections.Counter(w for v in W.values() for w in v)
 mine = [k for k in T if T[k][2] in sys.argv[1:]]; o = []
+idf = {w: math.log(len(W) / n) for w, n in df.items()}; N = {k: math.sqrt(sum(idf[w] for w in v)) or 1 for k, v in W.items()}
+idx = collections.defaultdict(list); M = set(mine)
+for k, v in W.items():
+    for w in v: idx[w].append(k)
 for a in mine:
-    for b in T:
-        if b == a or (b in mine and b < a): continue
-        z = W[a] & W[b]
-        if z and (s := D(z) / (math.sqrt(D(W[a]) * D(W[b])) or 1)) > .45: o.append((s, a, b))
+    c = collections.Counter()
+    for w in W[a]:
+        for b in idx[w]: c[b] += idf[w]
+    o += [(x / (N[a] * N[b]), a, b) for b, x in c.items() if b != a and not (b in M and b < a) and x / (N[a] * N[b]) > .45]
 print(f"{len(T)} idea dibanding, {len(mine)} milik anda, {len(o)} pasangan")
 for s, a, b in sorted(o, reverse=True)[:80]: print(f"{s:.2f} {a}-{T[a][0]} [{T[a][1][:60]}] ~ {b}-{T[b][0]} ({T[b][2]}) [{T[b][1][:60]}]")
