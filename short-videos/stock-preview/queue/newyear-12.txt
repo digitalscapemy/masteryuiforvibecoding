@@ -13,3 +13,7 @@ N0562-BalloonNetDrop
 N0564-SpoonChime
 N0565-BallroomStairs
 N0568-VinylYearLabel
+N0566-PinataYear
+N0567-OperaGlassesBox
+N0571-StreamerLoops
+N0572-DomeLounge
