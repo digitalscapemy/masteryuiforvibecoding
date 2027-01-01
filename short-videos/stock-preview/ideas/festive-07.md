@@ -25,7 +25,7 @@
 - X0323-LetterSorter: mesin menyusun surat | sampul meluncur ke petak-petak | pejabat pos kutub | depan | mekanikal retro | hijau mint, merah | atas
 - X0324-RedMailboxLetters: peti surat merah di salji | sampul terbang berpusar masuk | jalan kampung | depan | watercolor | merah, biru pucat | kanan
 - X0325-GiftParachutes: hadiah berpayung terjun | turun berayun atas lembah | lembah berkampung | jauh | riso | biru, oren | atas
-- X0326-DroneGiftFleet: dron membawa hadiah | formasi dron, kipas berputar | langit bandar malam | bawah | futuristik glow | sian, ungu | bawah
+- X0326-GooseParcelFlight: angsa liar membawa bungkusan kecil | formasi V mengepak sayap | langit senja | sisi | gradasi langit grafik | sian, ungu | bawah
 - X0327-SnowyDeliveryVan: van penghantaran sarat hadiah | roda berputar, kotak melantun di bumbung | jalan gunung | sisi | flat retro poster | kuning, teal | atas
 - X0328-ParcelSpiralChute: gelongsor lingkaran hadiah | hadiah meluncur turun berputar | pusat penghantaran | depan | ilustrasi heliks | teal, kuning | sisi
 - X0329-AirshipParcels: kapal udara penghantar hadiah | terapung, menurunkan bakul | atas awan jingga | sisi | steampunk | tembaga, peach | atas

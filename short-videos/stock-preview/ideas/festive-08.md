@@ -22,7 +22,7 @@
 - X0370-StaveChurchAurora: gereja kayu stave Norway | aurora beralun | gunung salji | bawah | linocut | hijau, hitam | atas
 - X0371-OnionDomeChurch: gereja kayu berkubah bawang | salji jatuh, kubah berkilau | pulau tasik beku | sisi | lacquer folk | hitam, merah, emas | sisi
 - X0372-RockHewnChurch: gereja batu berbentuk salib dalam lubang | bayang bergerak ikut matahari, burung terbang | tanah tinggi Ethiopia | atas isometrik | isometrik batu | terracotta, hijau | sisi
-- X0373-GoldenHarp: harpa emas bermain sendiri | tali bergetar bergilir, nota cahaya naik | pentas gelap | depan | kraf emas | emas, biru | kanan
+- X0373-ShepherdCrookLantern: tongkat gembala dengan lentera di salji | lentera berayun, cahaya menyapu, salji | bukit sunyi | depan | kraf emas | emas, biru | kanan
 - X0374-CapizStarLantern: lentera bintang kapis Filipina | warna berkejaran dari pusat | beranda malam | depan | geometri radial | magenta, hijau, kuning | sisi
 - X0375-PeaceFlameLantern: lentera api damai | nyalaan dikongsi ke lilin-lilin | salji | depan | realistik malam | amber, biru | kanan
 - X0376-SilentValley: lembah sunyi bersalji dan satu cahaya | kabus bergerak, salji perlahan | lembah alps | jauh | ink wash | kelabu, biru | atas
