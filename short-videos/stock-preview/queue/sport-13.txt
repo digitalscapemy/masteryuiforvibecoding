@@ -8,3 +8,13 @@ P0607-ForestFlags
 P0608-DesertFlags
 P0609-BeachCourse
 P0610-NightRunTunnel
+P0611-PolarLanternTrack
+P0612-CityRouteIso
+P0613-HurdlesWave
+P0614-FloodlightsOn
+P0615-PhotoFinishRig
+P0616-GantryTimer
+P0617-SummitGate
+P0618-CobbleTown
+P0619-PaddyCauseway
+P0620-HarbourDawnRun
