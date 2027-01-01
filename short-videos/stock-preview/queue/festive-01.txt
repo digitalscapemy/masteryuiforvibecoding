@@ -18,3 +18,13 @@ X0017-MelodyTree
 X0018-VoxelTree
 X0019-GlassPaneTree
 X0020-TileTree
+X0021-StitchTree
+X0022-YarnConeTrees
+X0023-LinocutFir
+X0024-RisoFirs
+X0025-TrunkRings
+X0026-BubbleTree
+X0027-LadderTree
+X0028-JarTree
+X0029-BonsaiPine
+X0030-FeatherTree
