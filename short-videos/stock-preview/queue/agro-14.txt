@@ -28,3 +28,13 @@ G0677-KeylineContours
 G0678-ClayLattice
 G0679-LimeStripes
 G0680-NutrientTriad
+G0681-FertilizerPrills
+G0682-SpreaderDiscs
+G0683-DribbleBar
+G0684-GuanoIsland
+G0685-CoffeeGrounds
+G0686-RockDust
+G0687-PeatBogPools
+G0688-PermafrostWedge
+G0689-MarramDune
+G0690-VolcanoSoil
