@@ -1,0 +1,51 @@
+# sport-02: golf, gerakan dan fizik saat penentu
+- P0051-LipOutCurl: bola mengelilingi bibir cawan lalu jatuh | pusingan mengecil lalu masuk | putt akhir | makro tinggi | gradient realistik | hijau, putih | kiri
+- P0052-HoleInOneArc: lengkung tee ke lubang dalam satu pukulan | lengkung dilukis, lantun, masuk, bar mata menyala | par tiga kejohanan | sisi | infografik | navy, kuning | atas
+- P0053-BunkerBlast: letupan pasir dengan bola keluar bunker | butir pasir memancut perlahan | bunker tepi green | sisi dekat | zarah kanvas | pasir, biru | kanan atas
+- P0054-SkimmingBall: bola melantun atas muka air seperti batu | cincin air setiap lantunan | kolam lubang 16 | sisi rendah | vektor licin | teal, jingga | atas
+- P0055-PondCrown: bola jatuh ke kolam membentuk mahkota air | mahkota naik, titis balik, gelung | hazard air | makro sisi | cecair gradient | biru tua, putih | kiri
+- P0056-MagnusStreamlines: bola berputar dalam terowong angin | garis aliran melengkung, putaran balik | makmal ujian bola | sisi | blueprint | biru, putih | bawah
+- P0057-ImpactSquash: bola termampat pada muka kayu | mampat, kembang, gelombang kejut | saat impak | makro sisi | x-ray termal | hitam, pelangi haba | kanan
+- P0058-ClubStrobe: dedahan berganda kayu besi melukis lengkung ayunan | imej strobo bergerak ikut lengkung | studio gelap | sisi | strobo cahaya | hitam, putih, emas | kiri
+- P0059-BreakContour: garis kontur putt membelok di green | titik mengalir turun cerun, laluan bola | bacaan green | top-down | topografi haba | hijau ke merah | kanan atas
+- P0060-DoglegChase: kamera dron mengekor bola sepanjang dogleg | landskap bergulung, bayang bola | fairway | top-down | peta bergulung | hijau, biru | tepi
+- P0061-TreeRicochet: bola melantun antara batang pokok | laluan zigzag bercahaya | hutan pain | isometrik | isometrik | hijau tua, merah | atas kiri
+- P0062-LadybirdNudge: bola di tepi cawan, kumbang koko hinggap lalu ia jatuh | bola condong, kumbang terbang | tepi cawan | makro | kartun comel | hijau, merah | atas
+- P0063-FlagstickClank: bola terkena tiang lalu jatuh terus | hentaman, tiang bergetar, jatuh | par tiga | hadapan | papercut | pirus, merah | kiri
+- P0064-CupUpward: pandangan dari dalam cawan ke langit, bola jatuh ke arah kamera | bola membesar menutup langit | dasar cawan | bawah ke atas | POV radial | hitam, biru langit | tengah
+- P0065-TeeShatter: tee kayu patah dan serpih berpusing ketika bola meluncur | serpih berputar 3D | kotak tee | sisi dekat | low-poly | kayu, pudina | kanan
+- P0066-FlyingDivot: kepingan rumput terbang dengan tanah | kepingan berpusing, tanah bersepah | fairway | rendah | ilustrasi makro | hijau, coklat | atas kiri
+- P0067-GolfPlanet: bola golf sebagai planet bercincin tee | bulan kecil mengorbit, cincin berputar | angkasa | jauh | angkasa kanvas | ungu, putih | kanan
+- P0068-DimpleMacro: permukaan lekuk bola dengan cahaya menyapu | bola berputar perlahan, cahaya lalu | studio makro | ekstrem dekat | 3D kanvas lorekan | putih, biru | kiri gelap
+- P0069-PendulumPutter: putter berayun seperti bandul mengetuk bola ke cawan | ayunan, bola bergolek dan kembali | ruang minimal | sisi | clay look | pic, pudina | atas
+- P0070-CradleBalls: buaian Newton dengan lima bola golf | ayunan hujung bergilir | meja | hadapan | krom realistik | kelabu, hijau | atas
+- P0071-DominoPutt: barisan domino rebah menolak bola ke cawan | gelombang rebah bangun | lantai acara | isometrik | isometrik | putih, koral, hijau | kiri bawah
+- P0072-ChainReaction: mesin rantai tanjakan, jungkat-jungkit, baldi ke cawan | bola melalui mesin | papan lukis | hadapan | blueprint | biru, putih | sudut
+- P0073-DewTrail: bola bergolek meninggalkan jejak atas embun | jejak dilukis, embun berkilau | green subuh | top-down | makro embun | hijau perak | atas
+- P0074-FrozenPond: bola meluncur atas kolam beku | geseran, retakan halus bercahaya | musim sejuk | tiga suku | kaca ais | biru ais | kiri
+- P0075-RainbowShot: lengkung bola meninggalkan pelangi atas lembah | pelangi dilukis dan pudar | lembah kartun | panorama | buku kanak-kanak | ceria | atas
+- P0076-TracerFan: puluhan jejak pukulan berkipas dari satu tee | garis cahaya terbit bergilir | fairway malam | belakang tee | neon | hitam, hijau, merah | langit
+- P0077-MeteorBall: bola berapi merentas langit | ekor api menjilat, bunga api | langit malam grandstand | sisi | api kanvas | jingga, hitam | kiri bawah
+- P0078-BounceShower: hujan bola golf melantun atas lantai | lantunan fizik berkala | studio putih | hadapan | kanvas 3D | putih, hijau | atas
+- P0079-MarbleBurrow: bola bergolek dalam terowong bawah tanah bersimpang | bola ikut terowong, arnab mengintai | bawah padang | keratan | keratan kartun | coklat, hijau | langit
+- P0080-CascadeChip: bola merentas air terjun berundur ke green | air jatuh, kabus | lembah air terjun | hadapan | cat air | biru, hijau | kiri
+- P0081-GravityFunnel: bola berpusar dalam corong graviti ke lubang | spiral mengecil | ruang matematik | tiga suku | wireframe 3D | ungu, putih | kiri atas
+- P0082-ShadowLanding: bayang membesar di green sebelum bola mendarat | bayang dan bola bertemu, tanda lekuk | green | top-down | minimal grafik | hijau muda, hitam | kanan
+- P0083-DecayBounce: laluan lantunan bola semakin rendah | strobo lantunan berulang | garis tanah | sisi | risograph | merah jambu, hijau | atas
+- P0084-LaunchMonitor: alat radar memancar gelombang ke bola terbang | cincin doppler, kipas data titik | simulator dalaman | tiga suku | hologram | sian, hitam | kanan atas
+- P0085-WindDrift: medan anak panah angin menolak laluan bola | anak panah beralun, bola hanyut | peta angin | top-down | medan vektor | navy, sian | sudut
+- P0086-PegboardDrop: bola jatuh melalui papan pin ke cawan | lantun kiri kanan, cawan menyala | permainan pesta kelab | hadapan | pastel 3D | pastel | atas
+- P0087-GrassLevelRoll: bola melintas antara helai rumput gergasi | rumput melentur bila bola lalu | aras rumput | aras tanah | makro berlapis | hijau tembus cahaya | atas
+- P0088-TumblingIron: kayu besi berpusing di udara melintasi matahari | pusingan melayang | senja padang | sisi | siluet | merah, hitam | kiri
+- P0089-BallEclipse: bola melintasi matahari membentuk gerhana | korona berdenyut, lintasan | langit | terus | astronomi kanvas | hitam, emas | tepi
+- P0090-PuttCollision: dua bola berlaga di green lalu berpisah | bergolek, laga, pantul | perlawanan match play | top-down | grafik gerak | hijau, kuning | atas
+- P0091-DuneRoll: bola turun muka bunker curam meninggalkan alur | alur terbentuk, pasir gelongsor | bunker dalam | sisi | line art | krim, coklat | atas
+- P0092-PixelPutt: bola piksel dipukul masuk dan bendera naik | langkah piksel, bintang meletus | padang piksel | sisi | pixel art | hijau, biru | langit
+- P0093-HeartbeatPutt: garis degupan jantung menjadi laluan putt | denyut bergerak ke cawan | latar gelap | hadapan | monoline | hitam, merah, hijau | atas
+- P0094-HourglassBunker: jam pasir dengan bola golf dan pasir bunker | pasir turun, bola tenggelam, jam terbalik | meja | hadapan | kaca realistik | madu, hijau | kiri
+- P0095-OrigamiBirdie: burung origami membawa bola ke cawan | sayap mengepak, bola turun | langit kertas | sisi | origami | kuning, biru | kanan
+- P0096-ThunderDriver: kepala driver disambar kilat | kilat bercabang, kilatan halftone | ribut | rendah | komik pop | ungu, kuning | kiri
+- P0097-TeeMagnetField: medan tee kecil berpaling mengikut bola yang melintas | tee berputar seperti jarum kompas | permukaan putih | top-down | kinetik abstrak | putih, merah | penuh
+- P0098-PortalShot: bola masuk portal dan keluar dari portal lain | portal berpusar, bola melintas | galeri surreal | sisi | surreal 3D | lavender, jingga | tengah atas
+- P0099-BallCoreLayers: bola terbuka menunjukkan teras, mantel dan kulit | lapisan berpisah dan bercantum berputar | paparan produk | tiga suku | exploded view | hitam, warna teras | kanan
+- P0100-LastLightPutt: putt panjang menghala matahari terbenam | bola menjauh kecil dan masuk, bayang panjang | lubang akhir | belakang bola | gradient sinematik | emas, zaitun | langit

@@ -1,0 +1,51 @@
+# sport-01: golf event, venue dan iklim
+- P0001-OpeningTeeMist: penanda tee pembukaan dan bola atas tee kayu | kabus bergolek, embun berkilau | tee pertama subuh | rendah dekat | gradient realistik | hijau embun, pic | kanan atas
+- P0002-FinalGreenStands: bendera akhir di green dikelilingi grandstand kosong ladam kuda | bendera berkibar, awan dan bayang lalu | lubang akhir kejohanan | hadapan | vektor rata | biru, hijau, putih | langit
+- P0003-LinksSurf: lubang links tepi laut dengan bunker periuk | ombak memecah pantai, rumput melentur | pantai Scotland | sisi tinggi | cat air | kelabu laut, pasir | langit
+- P0004-IslandGreen: green pulau di tasik dengan jambatan kayu | air beriak, bot kecil mengelilingi | tasik Florida | isometrik | isometrik | teal, hijau limau | kiri atas
+- P0005-SaguaroFairway: fairway hijau berliku antara kaktus saguaro | bayang awan, tumbleweed berguling | gurun Arizona | panorama | vektor rata | terakota, hijau | atas
+- P0006-ClubhouseDusk: rumah kelab berbumbung curam dengan tingkap menyala | lampu hidup satu demi satu, asap cerobong | rumah kelab Inggeris | hadapan | gradient realistik | nila, ambar | langit kiri
+- P0007-DotLeaderboard: papan kedudukan LED titik dan bar di tepi tasik | bar bertukar kedudukan, pantulan air | papan skor kejohanan | tiga suku | 3D unjuran kanvas | hitam, hijau, kuning | kiri
+- P0008-MarqueeTents: deretan khemah putih berbumbung runcing dengan panji | panji berkibar, lampu rentang berdenyut | kampung hospitaliti | hadapan | papercut | krim, hijau, merah | atas
+- P0009-StadiumParThree: lubang par tiga dikelilingi tempat duduk kosong bulat | bola terbang dari atas dengan bayang | stadium golf | top-down | top-down grafik | hijau berjalur, kelabu | sudut kiri
+- P0010-NordicSnowGolf: bola jingga atas salji dan bendera merah di green ais | salji turun, aurora beralun | padang salji Lapland | depan rendah | low-poly | biru ais, jingga | atas
+- P0011-LavaFieldHole: green hijau di tengah medan lava hitam | wap naik dari rekahan, lava berdenyut jauh | Hawaii | tiga suku | poligon berlapis | hitam, merah, hijau | atas kanan
+- P0012-SakuraHole: lubang golf berbingkai pokok sakura dan gunung salji | kelopak gugur, air mengalir | Jepun | hadapan | woodblock | merah jambu, indigo | langit
+- P0013-SavannaGolf: zirafah meragut akasia di belakang green | leher bergerak, burung lalu | Afrika Timur senja | sisi | siluet | jingga, hitam | langit
+- P0014-AlpineCableCar: fairway antara chalet dengan kereta kabel | kabin meluncur naik turun, loceng lembu tiada | Alps Switzerland | panorama | poster perjalanan | biru, hijau, merah | langit
+- P0015-BroadcastCrane: kren kamera siaran tanpa jurukamera mengimbas fairway | lengan berayun, lampu merah berkelip | menara siaran | sisi | vektor tebal | biru tua, kuning | kanan
+- P0016-BlankBlimp: kapal udara kosong terapung atas lapangan | kapal melayang, kipas berputar | langit kejohanan | sisi | retro poster | krim, teal, jingga | badan kapal dan langit
+- P0017-GalleryRopes: laluan bertali penonton menuju green | kamera mara satu period, tali berayun | laluan gallery | satu titik lenyap | perspektif kanvas | hijau, putih | langit
+- P0018-RangeDusk: petak driving range bertingkat dengan bola terbang | lengkung bola ke cincin sasaran | Korea senja | sisi | neon lembut vektor | ungu, hijau neon | atas
+- P0019-PuttingClock: dua belas bola keliling lubang bergolek masuk bergilir | bola masuk dan kembali bergilir | green latihan | top-down | minimal 3D look | hijau, putih | kiri
+- P0020-StarterClock: jam pemula tanpa angka di pondok tee | jarum berputar, bandul berayun | pondok pemula | hadapan | art deco | hijau botol, emas | kiri
+- P0021-WelcomeArch: gerbang masuk sepanduk kosong dengan belon | belon bergoyang, kertas jatuh | pintu kejohanan | hadapan | clay look | pastel hijau, karang | sepanduk kosong
+- P0022-LagoonResort: pondok bumbung rumbia atas lagun dan nyiur | nyiur melentur, air berkilau | Maldives | tinggi | gouache | turquoise, hijau | atas
+- P0023-AutumnPond: pokok maple terpantul dalam kolam tepi green | daun gugur ke air, riak bulat | taman New England | hadapan | pointillism | merah, emas | tengah langit
+- P0024-CanyonMesa: bendera atas mesa seberang jurang | helang berlegar, lapisan parallax | canyon | panorama | papercut | merah bata, ungu | atas
+- P0025-GaleForcePin: tiang bendera melengkung dalam ribut | hujan serong, rumput rebah | links Ireland | rendah | lakaran dakwat | kelabu, merah | kiri
+- P0026-RouteTable: meja peta lapangan bercahaya dengan laluan lubang | titik bola bergerak sepanjang laluan | bilik kawalan kejohanan | tiga suku | topografi bergaris | gelap, pudina | kanan
+- P0027-ArchitectModel: maket lapangan golf atas meja pusing arkitek | maket berputar 360 | studio reka lapangan | tiga suku | maket kayu 3D kanvas | kayu, hijau, putih | kiri atas
+- P0028-PennantAvenue: lapan belas tiang panji warna polos sepanjang jalan masuk | kain berkibar berombak | jalan masuk venue | perspektif | vektor rata | warna-warni, langit biru | atas
+- P0029-MediaWall: dinding skrin siaran menunjukkan pelbagai lubang | skrin bertukar sudut, pengimbas berdenyut | pusat media | hadapan | UI gelap | biru, hijau | meja bawah
+- P0030-SkyDeckSection: keratan dek hospitaliti tiga tingkat dengan sofa dan bar | lampu tingkat hidup, lif naik turun | lubang akhir | keratan rentas | keratan rentas | pasir, hijau tua | kiri
+- P0031-TimberFootbridge: jambatan kayu merentas anak sungai ke green | air mengalir, pepatung terbang | hutan | sisi | linocut | hijau tua, krim | atas
+- P0032-CypressHills: lapangan antara ladang anggur dan pokok cypress | bayang awan menyapu, belon panas melintas | Tuscany | tinggi | oil impasto sapuan | zaitun, emas | langit
+- P0033-HeatherMoor: lubang golf dalam hamparan heather ungu | kabus dan heather beralun | moor pedalaman | panorama | risograph | ungu, hijau pudar | atas
+- P0034-RooftopGreen: green atas bumbung pencakar langit | tingkap bandar berkelip, kapal terbang lalu | bandar malam | isometrik | isometrik | biru malam, hijau | kiri
+- P0035-FjordMidnight: tee di tebing fjord dengan air terjun | air terjun mengalir, matahari rendah beralun | Norway tengah malam | tinggi | gradient berlapis | ungu, emas | atas
+- P0036-JungleRuins: green di depan runtuhan batu berlumut | burung tukan melintas, cahaya serong berubah | hutan Amerika Tengah | hadapan | gouache | hijau zamrud, jingga | tengah
+- P0037-OasisBrowns: green pasir gaya gurun dengan oasis dan unta | pasir ditiup, unta mengangguk | Teluk | sisi | vektor rata | emas, turquoise | langit
+- P0038-SwanFountain: air pancut dan angsa di kolam lubang sembilan | pancutan naik turun, angsa berenang | taman | hadapan | cat air | biru muda, hijau | kiri atas
+- P0039-SkyIslands: pulau terapung setiap satu satu lubang golf | pulau naik turun, air terjun ke awan | langit fantasi | tiga suku | 3D kartun | ungu muda, hijau | bawah
+- P0040-LunarGolf: bendera dan jejak kenderaan di bulan dengan Bumi | bola melambung perlahan, Bumi berputar | bulan | rendah | sci-fi gradient | kelabu, biru | atas kiri
+- P0041-LongShadowPin: bayang bendera panjang berputar atas green seperti jam suria | bayang menyapu sehari | green playoff | top-down serong | minimal grafik | hijau, jingga | kiri
+- P0042-ChampionConfetti: confetti jatuh atas bendera dan podium kosong di green | confetti berpusing, lampu menyapu | majlis juara | hadapan | kanvas confetti | hijau tua, emas | tengah atas
+- P0043-CeremonyStage: pentas penyampaian dengan kekuda dan lampu sorot di fairway | alur lampu menyapu, asap | malam penutup | hadapan | cahaya pentas | biru, magenta | skrin pentas
+- P0044-SponsorHedge: papan penaja kosong sepanjang pagar dan trek kereta | pan sisi satu period | tepi lubang satu | sisi | grafik panel | putih, hijau | papan kosong
+- P0045-GreenCutaway: keratan green menunjukkan lapisan pasir, paip dan cawan | air meresap turun, bola masuk cawan | bawah green | keratan | diagram keratan | coklat, hijau | kiri atas
+- P0046-RainDelay: payung golf besar terbuka sendirian atas tee ketika ribut | hujan, kilat, lopak beriak | tangguh hujan | rendah | komik halftone | biru, kuning | kiri
+- P0047-GatorHazard: aligator berjemur tepi kolam dan burung bangau | rahang terbuka, ekor mengibas, bangau melangkah | Florida | sisi | kartun tebal | hijau, merah jambu | atas
+- P0048-KangarooRough: kanggaru melompat di tepi fairway berpokok eucalyptus | lompatan melintas satu period | Australia | sisi | riso gouache | jingga oker, hijau kelabu | atas
+- P0049-AegeanCliff: lapangan tebing kampung putih berkubah biru | laut berkilau, kincir berputar | Greece | hadapan | mozek | putih, biru | langit
+- P0050-SynthFairway: fairway grid retro dengan bendera dan matahari berjalur | grid mara, bendera lalu | maya tahun 80an | satu titik lenyap | neon grid | ungu, sian | langit
