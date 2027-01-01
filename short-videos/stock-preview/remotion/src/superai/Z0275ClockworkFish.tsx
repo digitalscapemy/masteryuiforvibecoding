@@ -1,0 +1,26 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const gear = (r, n, d = 10, hole = 0) => { let s = ''; for (let i = 0; i < n; i++) { const a = (i / n) * TAU, w = TAU / n; [[-0.3, r], [-0.17, r + d], [0.17, r + d], [0.3, r]].forEach(([q, R], j) => { s += `${i || j ? 'L' : 'M'}${(Math.cos(a + q * w) * R).toFixed(1)} ${(Math.sin(a + q * w) * R).toFixed(1)}`; }); } return s + 'Z' + (hole ? `M${hole} 0A${hole} ${hole} 0 1 0 ${-hole} 0A${hole} ${hole} 0 1 0 ${hole} 0Z` : ''); };
+const r = mulberry32(275), F = Array.from({length: 15}, (_, i) => ({x: (i % 5) * 460 + r() * 180, y: 200 + Math.floor(i / 5) * 290 + (r() - 0.5) * 130, s: [0.42, 0.62, 0.85][i % 3], p: r(), v: 1})).sort((a, b) => a.s - b.s), BU = Array.from({length: 40}, () => [r() * W, r(), r()]);
+const PA = '#f0e2c4', IN = '#17352f';
+const Fish = ({t, p}) => { const w = (k) => Math.sin(TAU * (t * 8 + p - k)), pts = Array.from({length: 13}, (_, i) => { const u = i / 12, x = 190 - u * 380; return [x, 16 * u * u * w(u * 0.5), 92 * Math.pow(Math.sin(Math.PI * Math.min(1, 0.06 + u * 0.95)), 0.75) * (1 - u * 0.25) + 6]; }), up = pts.map(([x, y, h]) => `${x.toFixed(1)} ${(y - h).toFixed(1)}`), dn = [...pts].reverse().map(([x, y, h]) => `${x.toFixed(1)} ${(y + h * 0.92).toFixed(1)}`), body = `M206 0L${up.join('L')}L${dn.join('L')}Z`, e = pts[12], ta = 20 * w(0.62);
+  return <g strokeLinejoin="round" strokeLinecap="round"><path d={`M${e[0] + 14} ${e[1]}L${e[0] - 120} ${e[1] - 96 + ta}Q${e[0] - 74} ${e[1] + ta * 0.6} ${e[0] - 116} ${e[1] + 92 + ta}Z`} fill={PA} stroke={IN} strokeWidth={6} />{[-3, -2, -1, 0, 1, 2, 3].map((i) => <path key={i} d={`M${e[0]} ${e[1] + i * 3}L${e[0] - 92} ${e[1] + i * 23 + ta * 0.85}`} stroke={IN} strokeWidth={2.4} />)}<path d={`M70 -84Q10 -170 -80 ${-126 + 6 * w(0.3)}L-60 -74Z`} fill={PA} stroke={IN} strokeWidth={6} />{[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M${50 - i * 24} -84L${26 - i * 24} ${-128 + Math.abs(i - 1) * 4}`} stroke={IN} strokeWidth={2.4} />)}<path d={body} fill={PA} stroke={IN} strokeWidth={7} /><g>{pts.slice(1, 12).map(([x, y, h], i) => <g key={i}><path d={`M${x} ${y + h * 0.9}q-9 ${-h * 0.34} 4 ${-h * 0.62}`} stroke={IN} strokeWidth={2.6} fill="none" /><path d={`M${x - 11} ${y + h * 0.84}q-9 ${-h * 0.2} 2 ${-h * 0.4}`} stroke={IN} strokeWidth={2} fill="none" /><path d={`M${x - 5} ${y - h * 0.94}q7 ${h * 0.14} 2 ${h * 0.26}`} stroke={IN} strokeWidth={2} fill="none" /></g>)}</g>
+    <circle cx={10} cy={2} r={62} fill="#b9662e" stroke={IN} strokeWidth={6} /><circle cx={10} cy={2} r={52} fill={IN} /><g transform={`translate(-4 10) rotate(${t * 1080})`}><path d={gear(27, 12, 7, 7)} fillRule="evenodd" fill="#d98a4a" /></g><g transform={`translate(34 -18) rotate(${-t * 1440 + 9})`}><path d={gear(17, 9, 6, 5)} fillRule="evenodd" fill={PA} /></g>{[0, 72, 144, 216, 288].map((a) => <circle key={a} cx={10 + 57 * Math.cos((a * Math.PI) / 180)} cy={2 + 57 * Math.sin((a * Math.PI) / 180)} r={3.4} fill={PA} />)}
+    <path d="M118 -66Q92 0 118 64" stroke={IN} strokeWidth={5} fill="none" /><circle cx={154} cy={-20} r={21} fill={PA} stroke={IN} strokeWidth={6} /><circle cx={157} cy={-19} r={9} fill={IN} /><path d="M204 8Q184 18 166 14" stroke={IN} strokeWidth={5} fill="none" /><path d={`M60 50Q30 ${116 + 14 * w(0.1)} -26 ${118 + 20 * w(0.1)}Q-4 70 20 56Z`} fill="#d98a4a" stroke={IN} strokeWidth={5} /></g>; };
+/** Kumpulan ikan jam berenang serentak, etsa garis tembaga. */
+export const Z0275ClockworkFish: React.FC = () => {
+  const t = useT();
+
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+<defs><radialGradient id="bg" cx="0.5" cy="0.35" r="0.9"><stop offset="0" stopColor="#f4e8cc" /><stop offset="1" stopColor="#c9ae7c" /></radialGradient></defs><rect width={W} height={H} fill="url(#bg)" />
+<g stroke={IN} fill="none">{Array.from({length: 44}, (_, i) => <path key={i} d={'M0 ' + (20 + i * 24.5) + Array.from({length: 24}, (_, j) => `L${(j + 1) * 80} ${(20 + i * 24.5 + 5 * Math.sin(TAU * ((j + 1) / 12 + t * (i % 2 ? 1 : -1) + i * 0.13))).toFixed(1)}`).join('')} strokeWidth={1.4 + (i / 44) * 1.6} opacity={0.14 + (i / 44) * 0.22} />)}</g>
+{[90, 240, 1640, 1790].map((x, i) => <path key={x} d={`M${x} 1090C${x + 40 * wave(t, 2, i * 0.2)} 960 ${x - 50 + 30 * wave(t, 2, i * 0.2 + 0.2)} 850 ${x + 20 + 60 * wave(t, 2, i * 0.2 + 0.35)} ${700 - (i % 2) * 90}C${x + 30 + 30 * wave(t, 2, i * 0.2 + 0.2)} 860 ${x + 70 + 40 * wave(t, 2, i * 0.2)} 980 ${x + 46} 1090Z`} fill={IN} opacity={0.85} />)}
+{F.map((f, i) => { const P0 = 2400, x = ((f.x + t * P0) % P0) - 240; return <g key={i} transform={`translate(${x} ${f.y + 14 * wave(t, 2, f.p)}) scale(${f.s}) rotate(${3 * wave(t, 2, f.p + 0.25)})`} opacity={0.55 + f.s * 0.53}><Fish t={t} p={f.p} /></g>; })}
+{BU.map(([x, p, s], i) => { const u = (t * (1 + Math.floor(s * 2)) + p) % 1; return <g key={i} transform={`translate(${x + 14 * wave(u, 3, p)} ${1100 - u * 1160})`}><circle r={5 + s * 13} fill="none" stroke={IN} strokeWidth={2.6} opacity={0.6} /><path d={`M${-2 - s * 7} ${-1 - s * 4}a${4 + s * 8} ${4 + s * 8} 0 0 1 ${3 + s * 5} -${3 + s * 5}`} stroke={IN} strokeWidth={2} fill="none" opacity={0.6} /></g>; })}
+    </svg></AbsoluteFill>
+  );
+};
