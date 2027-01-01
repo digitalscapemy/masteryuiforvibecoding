@@ -8,3 +8,13 @@ X0157-GatehouseLights
 X0158-GreekBoats
 X0159-LuminariaAdobe
 X0160-CandleBalcony
+X0161-QuebecStreet
+X0162-IcelandHouses
+X0163-HarborWharf
+X0164-IzbaWindow
+X0165-GasshoVillage
+X0166-IlluminatedAvenue
+X0167-HanokSnow
+X0168-VeniceSnow
+X0169-CastleTorches
+X0170-GeorgianDoors
