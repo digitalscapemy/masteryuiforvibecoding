@@ -28,3 +28,13 @@ U0577-PuzzleCampus
 U0578-CuckooHall
 U0579-BottledCampus
 U0580-TetherElevator
+U0581-MarsHabitat
+U0582-AsteroidNode
+U0583-StormHall
+U0584-RainRecycle
+U0585-RoundhouseHall
+U0586-TulipHall
+U0587-TerracedRoof
+U0588-DeepShaft
+U0589-MeterWall
+U0590-SmokeStreams
