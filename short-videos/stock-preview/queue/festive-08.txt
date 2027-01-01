@@ -8,3 +8,13 @@ X0357-LightWings
 X0358-DoveBelfryRest
 X0359-DoveGlassWindow
 X0360-SnowChapel
+X0361-CathedralNave
+X0362-FanVaultCeiling
+X0363-ChristingleOrange
+X0364-CandleRiverPath
+X0365-MoravianStar
+X0366-OrganPipesLight
+X0367-TowerBellsSwing
+X0368-HymnbookPages
+X0369-WindowCandleCottage
+X0370-StaveChurchAurora
