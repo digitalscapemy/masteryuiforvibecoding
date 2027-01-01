@@ -8,3 +8,13 @@ Z0057-SynapseFountain
 Z0058-CortexPistons
 Z0059-ContourCortex
 Z0060-SpinningTops
+Z0061-BrainBalloon
+Z0062-NeonNeuron
+Z0063-KnitCortex
+Z0064-StarfishNerves
+Z0065-CrystalCortex
+Z0066-SpikeRaster
+Z0067-TwinHemispheres
+Z0068-AstrocyteStars
+Z0069-BrainwaveDunes
+Z0070-MemoryPalace
