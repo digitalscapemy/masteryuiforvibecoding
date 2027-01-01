@@ -8,3 +8,13 @@ Z0957-WoodblockObservatory
 Z0958-DecoTower
 Z0959-TapestryUnicorn
 Z0960-IlluminatedVines
+Z0961-KineticShapes
+Z0962-DiagonalTurbine
+Z0963-PointillistLake
+Z0964-FauvistHarbor
+Z0965-CubistRooster
+Z0966-ClayCloudFactory
+Z0967-GreekVaseBull
+Z0968-SunBargeOrb
+Z0969-StoneWheels
+Z0970-FolkBirds
