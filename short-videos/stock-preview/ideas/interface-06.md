@@ -9,7 +9,7 @@
 - U0258-SoftRingGauges: tiga tolok gelang timbul | gelang mengisi dan surut berbeza fasa | panel lembut | depan | neumorphic | putih, koral, biru | bawah
 - U0259-UploadPaperCloud: dokumen naik ke awan kertas | helaian naik melalui lapisan, awan berayun | langit kertas | depan | papercut | biru, putih | kiri
 - U0260-DownloadWell: timba turun ke perigi membawa blok data | timba turun naik, tali menggulung | telaga batu | keratan | keratan rentas | batu, biru | kanan
-- U0261-TypingTrampoline: tiga bola menaip melantun di atas trampolin gelembung | bola melantun bergilir, permukaan melendut | studio | depan | 3D lembut | lilac, kuning | atas
+- U0261-TypingBubbleBalls: tiga bola menaip melompat dalam gelembung sembang getah | bola melompat bergilir, gelembung mengembang | studio | depan | 3D lembut | lilac, kuning | atas
 - U0262-PullSpringRefresh: senarai ditarik oleh spring besar dengan anak panah bulat | spring meregang, senarai kembali | panel | depan | mekanikal flat | oren, navy | kanan
 - U0263-EpicyclicLoader: pemuat gear planet loyang | gear planet beredar mengelilingi pusat | meja gelap | atas | render logam | loyang, hitam | kanan
 - U0264-CheckoutStepper: langkah pesanan sebagai platform bersambung | bola cahaya melompat langkah ke langkah | ruang putih | isometrik | isometrik | ungu, kuning | kiri
@@ -19,7 +19,7 @@
 - U0268-OwlNoResults: burung hantu dengan kanta mencari dalam laci kosong | kepala menoleh, mata berkelip, kanta bergerak | arkib | depan | doodle garis | krim, coklat | kiri
 - U0269-BadgeBerryBush: semak dengan lencana pemberitahuan sebagai beri | beri membesar, dipetik, tumbuh semula | taman | depan | botani lama | hijau, merah | kanan
 - U0270-AppTileBadge: jubin aplikasi berkilat dengan lencana titik | jubin bergetar, lencana muncul | dok kaca | makro | skeuomorphic | biru, merah | kiri
-- U0271-SleepingPhone: telefon tidur dalam katil dengan selimut | selimut naik turun, lampu malam, awan mimpi | bilik malam | condong | ilustrasi malam | navy, lavender | atas
+- U0271-FocusModeDial: dail mod fokus menukar siang bising jadi malam senyap | dail berpusing, titik pemberitahuan pudar, bintang muncul | dinding | depan | ilustrasi malam | navy, lavender | kiri
 - U0272-AuroraEqualLoader: lima palang muat cahaya aurora | palang naik turun berombak | langit utara | depan | aurora gradient | hijau, ungu | atas
 - U0273-BauhausMorphLoader: bulatan jadi segi empat jadi segi tiga | bentuk berubah sambil bergolek | poster | depan | bauhaus | merah, kuning, biru | kanan
 - U0274-InkRingLoader: gelang berus dakwat dilukis berulang | sapuan mengelilingi, dakwat meresap | kertas beras | atas | dakwat sumi | hitam, krim | tengah
@@ -40,7 +40,7 @@
 - U0289-EmptyNestBranch: sarang kosong menunggu, bulu jatuh | bulu melayang, dahan berayun | dahan | dekat | cat air | sage, coklat | atas
 - U0290-TinCanOffline: dua tin telefon tali terputus | tali bergoyang, percik di hujung putus, tin bergetar | meja kraf | sisi | kraf kadbod | kadbod, merah | atas
 - U0291-EndlessStepsBall: bola menaiki tangga bulat tanpa henti | bola melompat, anak tangga bergerak | ruang mustahil | isometrik | op art isometrik | pic, navy | sudut
-- U0292-MarbleZigzagLoader: guli bergolek di landasan berliku dan diangkat semula | guli bergolek, lif spiral | dinding kayu | depan | mainan kayu | maple, biru | kiri
+- U0292-TippingCupsLoader: cawan senget bertingkat mengisi dan menuang air | cawan terisi, terbalik, air ke cawan bawah | dinding kayu | depan | mainan kayu | maple, biru | kiri
 - U0293-KnitProgressBar: bar kemajuan dikait oleh jarum | jarum mengait, jalur bertambah | meja bulu | dekat | rajutan | mustard, nila | atas
 - U0294-TesseraeSpinner: gelang mozek menyala berputar | cahaya beredar atas jubin | dinding | depan | mozek | teal, emas | tengah
 - U0295-NeonArcLoader: tiga arka neon berputar berlawanan | arka beredar, pantulan lantai basah | bilik gelap | depan | neon | merah, biru | kiri

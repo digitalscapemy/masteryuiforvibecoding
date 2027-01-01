@@ -32,11 +32,11 @@
 - U0331-FrostPanelUI: panel ais dengan fros tumbuh mengelilingi carta | fros merebak dan cair, kilau | tasik beku | depan | ais kristal | biru ais, putih | kiri
 - U0332-MarbleReliefUI: antara muka dipahat pada marmar | cahaya menyapu relief, debu halus | dewan batu | depan | pahatan relief | marmar, emas | kanan
 - U0333-ScanlineArcade: kabinet skrin gaya arked dengan UI bercahaya neon | tiub sempadan berlari, skor titik | bilik arked | condong | neon | pink, biru | kiri
-- U0334-StickerPeelUI: pelekat komponen UI mengelupas dari helaian | sudut terangkat bergilir, kilat | helaian putih | atas | pelekat die-cut | pelbagai cerah | tepi
+- U0334-WashiTapeKit: komponen UI kertas ditampal pita corak pada buku lakaran | kad kertas berkibar di bawah pita, pita melekat | buku lakaran | atas | buku skrap | pelbagai cerah | tepi
 - U0335-ComicFrameUI: panel komik dengan komponen UI dan letupan | panel membesar, garis laju | halaman komik | depan | komik | merah, kuning, biru | bawah
 - U0336-LoomedInterface: antara muka ditenun dari benang melintang | anak torak lalu, blok warna muncul | alat tenun | depan | tenunan | indigo, terakota | atas
 - U0337-TerrazzoPanels: panel UI batu terrazzo dengan serpihan berputar | serpihan berputar, panel beranjak | lantai batu | atas | terrazzo | krim, hijau, pic | sudut
-- U0338-LavaLampUI: widget dalam tabung lampu lava | gumpalan naik turun, bertaut | rak malam | depan | gradient mesh | oren, ungu | kiri
+- U0338-MarbledInkUI: kad UI terapung atas dakwat marmar beralun | dakwat berpusar mengelilingi kad | dulang air | atas | gradient mesh | nila, merah, emas | kiri
 - U0339-LollipopControls: kawalan UI dari gula-gula dan lolipop | lolipop berputar, kilat gula | kaunter merah jambu | condong | gula-gula 3D | pink, putih, limau | atas
 - U0340-LeafShadowUI: kad UI putih dengan bayang daun palma bergerak | bayang berayun melintas kad | dinding matahari | depan | bayang semula jadi | putih, hijau sage | kiri
 - U0341-EdgeLitAcrylic: lapisan akrilik bercahaya tepi membentuk skrin | tepi menyala bergilir, lapisan naik | pelantar gelap | isometrik | akrilik lampu tepi | hijau limau, pink | atas

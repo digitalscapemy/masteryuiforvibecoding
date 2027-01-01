@@ -1,7 +1,7 @@
 # interface-05: laman web (U0201–U0250)
 - U0201-HeroDawn: tetingkap laman web dengan hero landskap fajar | matahari naik turun di belakang bukit, butang berdenyut | meja kabur | depan | flat vektor | pic, indigo | kiri
 - U0202-SectionTower: seksyen laman disusun sebagai tingkat menara, lif membawa kursor | lif naik turun, lampu tingkat menyala | langit cerah | isometrik | isometrik | biru, koral | kanan
-- U0203-CheckoutBelt: barang kedai dalam talian di tali sawat masuk kotak daftar keluar | barang bergerak dan jatuh ke kotak | kilang mini | sisi | flat vektor | kuning, teal | atas
+- U0203-PickerArmCart: lengan robot menyusun produk ke dalam troli ikon kedai web | lengan berayun mengambil dan melepaskan kotak | gudang mini | sisi | flat vektor | kuning, teal | atas
 - U0204-BlogRotary: mesin cetak rotary mengeluarkan halaman blog | silinder berputar, kertas panjang mengalir | bengkel cetak | sisi | riso | merah, biru, krim | atas
 - U0205-LayoutReflow: susun atur halaman berubah lajur bila lebar diseret | tepi ditarik, blok beralih lajur | kanvas putih | depan | swiss minimal | merah, hitam, putih | kanan
 - U0206-AccordionFaq: panel soalan lipat membuka bergilir | panel mengembang dan menguncup | permukaan lembut | depan | neumorphic | kelabu muda, biru | kiri
@@ -41,7 +41,7 @@
 - U0240-ScrollRollers: halaman panjang digulung antara dua penggelek | kertas bergerak ke atas, penggelek berputar | studio | depan | kinetik mekanikal | kuning air, hitam | kiri
 - U0241-FloristStorefront: laman kedai bunga dengan jambangan mekar | kelopak membuka, daun berayun | jendela web | depan | papercut berlapis | ros, hijau tua | kanan
 - U0242-HamburgerIcon: ikon menu tiga bar menjadi burger bertindih | lapisan jatuh menyusun dan terbuka | latar terang | depan | pop art | kuning, merah | kiri
-- U0243-NewsletterMailbox: peti surat di halaman dengan bendera naik | pintu terbuka, kad masuk, bendera naik | halaman rumput | sisi | gouache retro | merah, pudina | kanan
+- U0243-NewsletterZeppelin: kapal udara menggugurkan helaian berita dari laman web | kapal udara terapung, helaian berputar turun | langit petang | sisi | gouache retro | merah, pudina | kanan
 - U0244-SupportBubble: widget sembang di sudut laman mengeluarkan gelembung | gelembung timbul dan naik | skrin lembut | depan | gelembung 3D | biru langit, putih | kiri
 - U0245-DocsScrollspy: laman dokumentasi dengan penanda sisi | kandungan bergulir, penanda bergerak | skrin gelap | depan | dark UI | arang, hijau | kanan
 - U0246-SushiMenuGrid: laman pesanan makanan, grid piring sushi beredar | piring bergerak mengelilingi grid | kaunter | atas | top-down | nasi, salmon, hitam | tengah

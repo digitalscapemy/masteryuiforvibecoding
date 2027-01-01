@@ -10,7 +10,7 @@
 - U0359-MagneticPointer: kursor menarik grid jarum ke arahnya | jarum menoleh mengikut kursor | papan | atas | generatif garis | koral, navy | tepi
 - U0360-KeylineIcon: ikon daun dibina dari bulatan panduan | bulatan dilukis, bentuk terisi | kertas grid | depan | pembinaan geometri | hijau, kelabu | kanan
 - U0361-GlyphMorphTrio: ikon rumah jadi hati jadi bintang | bentuk berubah lancar dengan percik | latar ungu | depan | glossy 3D | ungu, kuning | kiri
-- U0362-IconStamp: cop getah menekan ikon pada kertas | cop naik turun, ikon tertinggal, kertas beralih | meja pejabat | condong | retro flat | merah, kraf | atas
+- U0362-IconCookieCutter: pemotong biskut logam membentuk ikon dari doh | pemotong turun naik, bentuk terangkat | papan tepung | condong | retro flat | doh, tembaga, biru | atas
 - U0363-BaselineBars: bar teks abstrak jatuh sejajar atas garis asas | bar melaras ke garis, lajur beralih | poster | depan | swiss minimal | hitam, oren | kiri
 - U0364-SpacingRail: blok kayu melaras jarak pada rel | blok menggelongsor rapat dan renggang | bengkel | sisi | mainan kayu | beech, biru, merah | atas
 - U0365-LeadingSprings: bar teks dipisah spring mengembang | spring memampat, bar naik turun | panel | sisi | mekanikal flat | pudina, arang | kanan
