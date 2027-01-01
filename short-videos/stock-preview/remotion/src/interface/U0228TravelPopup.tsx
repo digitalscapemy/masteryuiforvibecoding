@@ -13,7 +13,7 @@ const Sh = ({x, y, rx, ry, o = 0.3, c = '#000000'}: any) => <g fill={c} fillOpac
 const Ln = ({x, y, w, n = 3, g = 26, h = 10, f = '#ccd', k = 0}: any) => <g fill={f}>{Array.from({length: n}, (_, i) => <rect key={i} x={x} y={y + i * g} width={Math.max(0, w * [1, 0.86, 0.94, 0.62, 0.8][(i + k) % 5])} height={h} rx={h / 2} />)}</g>;
 
 const art = (t: number) => {
-const k = 0.55 + 0.45 * hold(t, 0.03, 0.3, 0.72, 0.97), a = TAU * (t * 2), px = 960 + 520 * Math.cos(a), py = 430 + 120 * Math.sin(a), fr = Math.sin(a) > 0, dir = -Math.sin(a) > 0 ? 1 : -1;
+const k = 0.55 + 0.45 * hold(t, 0.03, 0.3, 0.72, 0.97), a = TAU * (t * 2), px = 960 + 520 * Math.cos(a), py = 430 + 120 * Math.sin(a), fr = Math.sin(a) > 0, dir = cl(-Math.sin(a) * 3.5, -1, 1);
 const plane = <g transform={`translate(${px} ${py}) scale(${dir * (0.9 + 0.25 * Math.sin(a))} ${0.9 + 0.25 * Math.sin(a)}) rotate(${-8 * Math.cos(a) * dir})`}><path d="M-70 -6L-96 -46H-76L-40 -12Z" fill="#e2702f" /><path d="M-84 0C-60 -22 40 -24 78 -8C92 0 80 12 60 14H-60Z" fill="#fff" /><path d="M-10 4L-50 54H-26L34 6Z" fill="#f28b3c" /><path d="M0 -14L-26 -44H-10L30 -14Z" fill="#e2702f" />{[0, 1, 2, 3].map((i) => <circle key={i} cx={-30 + i * 22} cy={-6} r={5} fill="#3a9ec2" />)}</g>;
 const Up = ({x, y, children, s = 1}: any) => <g transform={`translate(${x} ${y}) scale(${s} ${s * k})`}>{children}</g>;
 return <><defs><LG id="bg" c={['#aee5f2', '#e6f7f5']} /><LG id="pl" c={['#ffffff', '#e8eef0']} x2={1} y2={0} /><LG id="pr" c={['#d8e3e6', '#ffffff']} x2={0.4} y2={0} /></defs><B x={0} y={0} w={W} h={H} f="url(#bg)" /><B x={0} y={860} w={W} h={220} f="#f4b066" /><B x={0} y={860} w={W} h={12} f="#ffcb8d" />

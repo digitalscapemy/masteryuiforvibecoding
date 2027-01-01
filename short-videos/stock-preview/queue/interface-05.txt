@@ -28,3 +28,13 @@ U0227-RecipeWebsite
 U0228-TravelPopup
 U0229-PropertyPixels
 U0230-FestivalLanding
+U0231-StitchedHomepage
+U0232-FoundryPour
+U0233-TabDrawer
+U0234-NestedBrowsers
+U0235-TestimonialOrbit
+U0236-DropZonePage
+U0237-DayNightSlider
+U0238-PortfolioMuseum
+U0239-BeaverSiteBuilder
+U0240-ScrollRollers
