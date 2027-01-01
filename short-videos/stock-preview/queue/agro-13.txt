@@ -8,3 +8,13 @@ G0607-RainGunReel
 G0608-MicroSpinner
 G0609-SoakerHose
 G0610-PondLiner
+G0611-RamPump
+G0612-PotChainWell
+G0613-TreadlePump
+G0614-SolarBorehole
+G0615-ArchDam
+G0616-GabionCheck
+G0617-EarthDamFlownet
+G0618-PeltonWheel
+G0619-BellmouthSpillway
+G0620-RubberDam
