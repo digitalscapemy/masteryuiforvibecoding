@@ -1,0 +1,30 @@
+// @ts-nocheck
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+const Cv = ({draw, k = 2}) => { const r = useRef(null), t = useT(); useLayoutEffect(() => { const g = r.current.getContext('2d', {willReadFrequently: true}); g.setTransform(k, 0, 0, k, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; draw(g, t); }); return <canvas ref={r} width={W * k} height={H * k} style={{position: 'absolute', width: W, height: H}} />; };
+/** Matematik 3D ringkas: putaran, unjuran perspektif, muka disusun ikut kedalaman. */
+const rX = ([x, y, z], a) => [x, y * Math.cos(a) - z * Math.sin(a), y * Math.sin(a) + z * Math.cos(a)];
+const rY = ([x, y, z], a) => [x * Math.cos(a) + z * Math.sin(a), y, -x * Math.sin(a) + z * Math.cos(a)];
+const rZ = ([x, y, z], a) => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a), z];
+const pj = ([x, y, z], f = 1800, cx = W / 2, cy = H / 2) => { const s = f / (f + z); return [cx + x * s, cy + y * s, s]; };
+const nrm = (a, b, c) => { const u = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], v = [c[0] - a[0], c[1] - a[1], c[2] - a[2]], n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], l = Math.hypot(...n) || 1; return n.map((q) => q / l); };
+const box3 = (x, y, z, w, h, d) => { const v = [[x, y, z], [x + w, y, z], [x + w, y + h, z], [x, y + h, z], [x, y, z + d], [x + w, y, z + d], [x + w, y + h, z + d], [x, y + h, z + d]]; return [[0, 1, 2, 3], [5, 4, 7, 6], [4, 0, 3, 7], [1, 5, 6, 2], [4, 5, 1, 0], [3, 2, 6, 7]].map((f) => f.map((i) => v[i])); };
+const lathe = (pr, n = 24) => { const o = []; for (let i = 0; i < pr.length - 1; i++) for (let j = 0; j < n; j++) { const a = (j / n) * TAU, b = ((j + 1) / n) * TAU, [r, y] = pr[i], [q, v] = pr[i + 1]; o.push([[r * Math.cos(a), y, r * Math.sin(a)], [r * Math.cos(b), y, r * Math.sin(b)], [q * Math.cos(b), v, q * Math.sin(b)], [q * Math.cos(a), v, q * Math.sin(a)]]); } return o; };
+const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const GA = Math.PI * (3 - Math.sqrt(5)), N = 210, PT = Array.from({length: N}, (_, i) => { const y = 1 - (2 * i + 1) / N, q = Math.sqrt(1 - y * y); return [Math.cos(i * GA) * q, y, Math.sin(i * GA) * q]; }), ED = []; PT.forEach((p, i) => PT.map((q, j) => [Math.hypot(p[0] - q[0], p[1] - q[1], p[2] - q[2]), j]).sort((a, b) => a[0] - b[0]).slice(1, 6).forEach(([d, j]) => j > i && ED.push([i, j]))); const r = mulberry32(316), ST = Array.from({length: 300}, () => [r() * W, r() * H, r() * 1.6 + 0.3, r()]);
+const draw = (g, t) => {
+  g.fillStyle = '#01030a'; g.fillRect(0, 0, W, H); const CX = 720, CY = 540; let b = g.createRadialGradient(CX, CY, 30, CX, CY, 1000); b.addColorStop(0, 'rgba(60,130,255,.4)'); b.addColorStop(0.5, 'rgba(20,40,130,.18)'); b.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = b; g.fillRect(0, 0, W, H); for (const [x, y, q, p] of ST) { g.fillStyle = `rgba(200,225,255,${0.25 + p * 0.5})`; g.fillRect(x, y, q, q); }
+  g.globalCompositeOperation = 'lighter'; g.lineCap = 'round'; const AX = (p) => rZ(rX(p, 0.3), 0.42), sp = (p) => AX(rY(p, t * TAU * 2)), P = (p) => pj(p, 1900, CX, CY);
+  // garis medan dwikutub, condong dan berpusing bersama
+  for (let k = 0; k < 10; k++) for (const L of [330, 480, 680]) { const ph = (k / 10) * TAU, pts = Array.from({length: 61}, (_, i) => { const th = 0.12 + (i / 60) * (Math.PI - 0.24), R = L * 1.5 * Math.sin(th) ** 2; return sp([R * Math.sin(th) * Math.cos(ph), R * Math.cos(th), R * Math.sin(th) * Math.sin(ph)]); }); for (let i = 0; i < 60; i++) { const A = pts[i], B = pts[i + 1], rr = Math.hypot(...A); if (rr < 196) continue; const u = i / 60, pu = Math.pow(0.5 + 0.5 * Math.cos(TAU * (u * 2 - t * 6 + k * 0.1 + L * 0.001)), 12), dp = 0.5 - A[2] / 1600, al = (0.1 + 0.75 * pu) * Math.max(0.15, Math.min(1, dp)), p = P(A), q = P(B); g.strokeStyle = `rgba(${110 + 130 * pu | 0},${170 + 80 * pu | 0},255,${al})`; g.lineWidth = 1.5 + 3 * pu; g.beginPath(); g.moveTo(p[0], p[1]); g.lineTo(q[0], q[1]); g.stroke(); } }
+  for (const s of [-1, 1]) { const A = P(sp([0, s * 200, 0])), B = P(sp([0, s * 1500, 0])), q = g.createLinearGradient(A[0], A[1], B[0], B[1]); q.addColorStop(0, 'rgba(210,240,255,.9)'); q.addColorStop(0.35, 'rgba(110,180,255,.35)'); q.addColorStop(1, 'rgba(80,120,255,0)'); const a = Math.atan2(B[1] - A[1], B[0] - A[0]) + Math.PI / 2, w = 90 + 14 * Math.sin(TAU * t * 8); g.fillStyle = q; g.beginPath(); g.moveTo(A[0] + Math.cos(a) * 15, A[1] + Math.sin(a) * 15); g.lineTo(B[0] + Math.cos(a) * w, B[1] + Math.sin(a) * w); g.lineTo(B[0] - Math.cos(a) * w, B[1] - Math.sin(a) * w); g.lineTo(A[0] - Math.cos(a) * 15, A[1] - Math.sin(a) * 15); g.fill(); }
+  g.globalCompositeOperation = 'source-over'; b = g.createRadialGradient(CX - 50, CY - 60, 10, CX, CY, 196); b.addColorStop(0, '#dff1ff'); b.addColorStop(0.4, '#6fa8ff'); b.addColorStop(0.85, '#1c3aa0'); b.addColorStop(1, '#0a1550'); g.fillStyle = b; g.beginPath(); g.arc(CX, CY, 190, 0, TAU); g.fill(); g.globalCompositeOperation = 'lighter';
+  const V = PT.map((p) => sp(p.map((v) => v * 196))); for (const [i, j] of ED) { const A = V[i], B = V[j]; if (A[2] > 10 || B[2] > 10) continue; const p = P(A), q = P(B), d = Math.min(1, -(A[2] + B[2]) / 300), w = Math.pow(0.5 + 0.5 * Math.sin(TAU * (t * 4 + PT[i][1])), 6); g.strokeStyle = `rgba(225,242,255,${(0.28 + 0.6 * w) * d + 0.1})`; g.lineWidth = 2 + 2 * w; g.beginPath(); g.moveTo(p[0], p[1]); g.lineTo(q[0], q[1]); g.stroke(); } V.forEach((A, i) => { if (A[2] > 0) return; const p = P(A); g.fillStyle = `rgba(255,255,255,${0.35 + 0.6 * -A[2] / 196})`; g.beginPath(); g.arc(p[0], p[1], 3.6, 0, TAU); g.fill(); });
+  b = g.createRadialGradient(CX, CY, 180, CX, CY, 330); b.addColorStop(0, 'rgba(130,190,255,.5)'); b.addColorStop(1, 'rgba(60,110,255,0)'); g.fillStyle = b; g.fillRect(CX - 340, CY - 340, 680, 680); g.globalCompositeOperation = 'source-over';
+};
+/** Bintang neutron berkekisi kristal berputar laju; garis medan magnet melengkung. */
+export const Z0316NeutronLattice: React.FC = () => {
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};

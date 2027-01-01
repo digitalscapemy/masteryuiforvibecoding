@@ -5,7 +5,7 @@
 - Z0304-SpiralMind: galaksi pilin berputar membawa denyut pengiraan | lengan pilin berputar, nadi dari pusat | angkasa | condong | zarah canvas 3D | biru, magenta, putih | atas
 - Z0305-PulsarMetronome: pulsar dengan dua alur radio | alur menyapu, gelung nadi | angkasa | depan | geometri minimal | krim, hitam, merah | kiri
 - Z0306-AccretionLens: lohong hitam membengkokkan cakera cahaya | cakera berpusar, cincin foton | angkasa | sisi condong | canvas filamen | jingga, putih, hitam | atas
-- Z0307-RingworldBand: dunia gelang bertanah dan laut | gelang berputar mengelilingi bintang | angkasa | dalam gelang | low-poly | hijau, biru, ungu | tengah
+- Z0307-RingworldBand: dunia gelang bertanah dan laut | gelang berputar mengelilingi bintang, lampu badan luar berkelip | angkasa | condong luar | low-poly | hijau, biru, ungu | tepi
 - Z0308-NestedShells: bola cangkerang bersarang mengira haba bintang | lapisan berputar berlainan arah | angkasa | keratan | keratan rentas | merah ke biru | kiri
 - Z0309-LunarDishCrew: robot memasang antena piring di bulan | panel dipasang, piring menoleh, Bumi terbit | bulan | sisi | poster retro | krim, oren, biru tua | kiri atas
 - Z0310-AsteroidQuarry: asteroid kristal dilombong robot | gerudi, kristal naik, asteroid beroleng | angkasa | isometrik | isometrik | ungu, sian, kelabu | kanan
