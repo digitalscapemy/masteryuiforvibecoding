@@ -12,9 +12,9 @@ export const N0461SkyTypeCount: React.FC = () => {
   return (
     <Svg bg="#3fa0dc">
       <defs><LG i="s" s={['#1d78c4', '#58b4e6@0.6', '#c4e8f4']} /><LG i="h" s={['#5fae6b', '#2f7d4a']} /></defs>
-      <rect width={1920} height={1080} fill="url(#s)" /><g transform={`translate(1660 190) rotate(${30 * t})`}>{Array.from({length: 12}, (_, i) => <path key={i} d="M-10 -118L0 -168L10 -118Z" fill="#ffe27a" transform={`rotate(${i * 30})`} />)}<circle r={96} fill="#ffe27a" /><circle r={78} fill="#fff3b8" /></g>
+      <rect width={1920} height={1080} fill="url(#s)" /><g transform={`translate(1740 170) rotate(${30 * t})`}>{Array.from({length: 12}, (_, i) => <path key={i} d="M-10 -118L0 -168L10 -118Z" fill="#ffe27a" transform={`rotate(${i * 30})`} />)}<circle r={88} fill="#ffe27a" /><circle r={78} fill="#fff3b8" /></g>
       {[0, 1, 2].map((i) => <g key={i} transform={`translate(${fr(t + i * 0.37) * 2700 - 380} ${760 + i * 54}) scale(${1.5 - i * 0.3})`} fill="#fff" opacity={0.75}><ellipse rx={180} ry={34} /><ellipse cx={-60} cy={-26} rx={80} ry={44} /><ellipse cx={50} cy={-34} rx={100} ry={54} /></g>)}
-      {pass(A, 0.0, 0.3, 470, 44, 120, 44, 0.36, 'a')}{pass(B, 0.28, 0.66, 260, 62, 220, 62, 0.58, 'b')}
+      {pass(A, 0.0, 0.3, 380, 44, 120, 44, 0.36, 'a')}{pass(B, 0.28, 0.66, 170, 58, 220, 60, 0.58, 'b')}
       <path d="M0 960Q300 860 620 930T1200 900T1920 950V1080H0Z" fill="url(#h)" /><path d="M0 1030Q500 960 1000 1020T1920 1010V1080H0Z" fill="#8fc46a" />{Array.from({length: 15}, (_, i) => <g key={i} transform={`translate(${60 + i * 132} ${985 + (i % 3) * 18}) scale(${0.7 + (i % 4) * 0.14})`}><rect x={-4} y={-20} width={8} height={30} fill="#6b4229" /><circle cy={-44} r={32} fill={i % 2 ? '#3f8f52' : '#2f7a46'} /><circle cx={-10} cy={-54} r={15} fill="#fff" opacity={0.15} /></g>)}
       <g transform="translate(1500 950)"><rect x={-60} y={-60} width={120} height={70} fill="#f6ecd2" /><path d="M-74 -56L0 -112L74 -56Z" fill="#c8342a" /><rect x={-14} y={-30} width={28} height={40} fill="#6b4229" /><path d={`M70 -110V10M70 -108Q${100 + 6 * wave(t, 5)} ${-116 + 5 * wave(t, 5)} 130 -102L128 -84Q100 -94 70 -84Z`} stroke="#4a3226" strokeWidth={4} fill="#ff8a2a" /></g>{0 * cl(0) * TAU}
     </Svg>
