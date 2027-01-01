@@ -35,3 +35,6 @@ N0584-DanceStepShoes
 N0585-KaraokeWave
 N0586-VelvetRopeEntry
 N0587-InstantPrints
+N0588-GlitterJar
+N0589-TuxedoPin
+N0590-WishStarJar
