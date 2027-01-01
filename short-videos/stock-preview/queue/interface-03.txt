@@ -18,3 +18,13 @@ U0117-FireflyScatter
 U0118-LedMatrixBars
 U0119-BarChartCity
 U0120-HexRegionMap
+U0121-SilkStreamgraph
+U0122-DeltaDendrogram
+U0123-WaffleGridChart
+U0124-CrayonHistogram
+U0125-ConcentricProgress
+U0126-KpiSparkCards
+U0127-SoftArcGauge
+U0128-ThermometerBars
+U0129-NeonRadialBars
+U0130-SurfaceMesh
