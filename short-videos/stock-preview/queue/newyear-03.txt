@@ -8,3 +8,13 @@ N0107-ForgeIron
 N0108-BrassMarble
 N0109-RivetSteel
 N0110-GoldLeafFlake
+N0111-LeadedWindow
+N0112-BlownGlass
+N0113-ChainLinks
+N0114-PearlStrand
+N0115-MintedMedal
+N0116-WireBend
+N0117-SilverFiligree
+N0118-IronFilings
+N0119-HoloFoil
+N0120-AnodizedTitanium

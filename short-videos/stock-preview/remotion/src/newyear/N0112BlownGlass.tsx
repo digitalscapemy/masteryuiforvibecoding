@@ -1,0 +1,10 @@
+import React from 'react';
+import {TAU} from '../lib';
+import {Rm, mix} from './kit0104';
+/** Kaca tiup jernih 2028 berpusar biru dan jingga atas latar putih bersih. */
+export const N0112BlownGlass: React.FC = () => <Rm font="round" thin={0.25} thick={0.25} gap={46} res={1.5} box={[2.35, 0.72, 0.3]} steps={42}
+  cam="float a=.30*sin(TAU*T);ro=vec3(sin(a)*6.,.45,cos(a)*6.);ta=vec3(0,-.02,0);F=3.05;"
+  map={`vec2 map(vec3 p){float d=num(p.xy).x+.125;return vec2(length(vec2(max(d,-.02),p.z))-.125+.004*sin(p.x*9.+p.y*7.),1);}`}
+  bg={`vec3 sw(vec3 q){vec2 v=num(q.xy);float u=v.y*9.;float a=atan(q.z,(v.x+.12)*3.);float s=sin(u*3.2+a*1.5+2.4*sin(u*1.1+q.y*3.)-TAU*2.*T);float s2=sin(u*2.1-a*2.+q.x*2.+TAU*T);vec3 c=mix(vec3(.02,.26,.86),vec3(.0,.66,.78),s2*.5+.5);c=mix(c,vec3(1.,.36,.05),smoothstep(.15,.7,s));c=mix(c,vec3(1.,.80,.25),smoothstep(.80,.97,s));return c;}
+vec3 bg(vec3 ro,vec3 rd,vec2 p){vec3 c=mix(vec3(.80,.84,.90),vec3(.97,.98,1.),smoothstep(1.7,.1,length(p-vec2(-.3,.3))));if(rd.y<-.0){vec3 w=ro+rd*((-.66-ro.y)/rd.y);float d=num(vec2(w.x-.22*(w.z+.1),-.48+.0*w.z)).x;float s=smoothstep(.34,-.14,d)*smoothstep(-.9,.0,w.z)*smoothstep(1.5,.0,w.z);vec3 tint=mix(vec3(.35,.60,.98),vec3(1.,.68,.40),.5+.5*sin(w.x*3.+1.-TAU*T));c*=mix(vec3(1.),tint,s*.62);c+=vec3(1.)*.35*exp(-pow((d+.03)*13.,2.))*smoothstep(.15,.5,w.z)*smoothstep(1.3,.5,w.z);}return c*c;}`}
+  shade={`vec3 shade(vec3 q,vec3 n,vec3 rd,float id){float nv=max(dot(n,-rd),0.);float f=pow(1.-nv,3.);vec3 r=refract(rd,n,.68);vec3 b=bg(q+r*.3,normalize(rd*.6+r*.4-vec3(n.xy*.25,0.)),vec2(q.xy*.5));vec3 s1=sw(q+r*.06),s2=sw(q+r*.19);vec3 c=mix(b,s2,.62);c=mix(c,s1,.52);c=c*c*.95+c*.16;c+=.22*c*pow(nv,2.);c*=1.-.45*smoothstep(.35,.05,nv);vec3 rf=reflect(rd,n);float w=smoothstep(.10,.06,abs(rf.x+.42))*smoothstep(.15,.35,rf.y)*smoothstep(.92,.75,rf.y)+smoothstep(.10,.06,abs(rf.x+.16))*smoothstep(.15,.35,rf.y)*smoothstep(.92,.75,rf.y);c+=w*.95+f*vec3(.75,.82,.95)*.75;c+=.9*smoothstep(.97,.99,dot(rf,normalize(vec3(.6,-.3,.7))))*.4;vec2 g=q.xy*12.;float h=h2(floor(g));c+=.45*step(.84,h)*smoothstep(.14,.05,abs(length(fract(g)-.5)-.12))*nv;return c;}`} />;
