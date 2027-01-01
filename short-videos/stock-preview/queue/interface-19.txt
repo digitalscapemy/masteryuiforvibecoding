@@ -1,2 +1,12 @@
 U0901-ServerCottage
 U0902-HotelSuites
+U0903-AllotmentPlots
+U0904-ApiaryBoxes
+U0905-AppCarriages
+U0906-Houseboats
+U0907-CliffDwellings
+U0908-StorageUnits
+U0909-StagingCamp
+U0910-BirdhouseTenants
+U0911-StreetMailboxes
+U0912-DomePods
