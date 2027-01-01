@@ -1,5 +1,5 @@
 # sport-10: badminton gerakan dan fizik, mata kejohanan tanpa pemain (P0451–P0500)
-- P0451-SmashGridDent: pukulan smash melendutkan grid ruang di bawahnya | lekuk bergerak ikut junaman, zarah terhambur | arena abstrak | sisi | cahaya zarah | hitam, oren | kiri
+- P0451-SmashShockCone: kon gelombang kejut mengiringi pukulan smash | gelang kejut mengembang di belakang gabus, percik bara | arena final gelap | sisi | cahaya zarah | hitam, oren | kiri
 - P0452-SoftDropShot: pukulan drop jatuh lembut tepat selepas jaring | lengkung perlahan, bayang mengecil bertemu | dewan pastel | sisi | cat air | lilac, hijau | atas
 - P0453-TapeSkimShave: bola menyapu bulu halus atas pita net | geseran perlahan, serpih bulu gugur | final | makro | makro bokeh | teal, putih | atas
 - P0454-AirflowStreamlines: garisan aliran melalui skirt bulu | garis mengalir, kelajuan berwarna | makmal sukan | sisi | visualisasi CFD | pelangi atas navy | atas
@@ -40,7 +40,7 @@
 - P0489-DeceptionTwoPaths: helah satu pukulan dua kemungkinan laluan | laluan bertukar antara padu dan putus-putus | papan taktik | atas | Swiss minimal | merah, putih, hitam | kanan
 - P0490-GamePointLamp: lampu meja pengadil dan bola dalam tiub terbuka sebelum mata akhir | lampu berdenyut merah, asap nipis | meja pengadil | dekat | noir | hitam, merah | kiri
 - P0491-DiveCamView: pandangan dari atas bola menjunam ke gelanggang | gelanggang berpusing mendekat dan menjauh | arena | POV | 3D kanvas | biru royal, kuning | tepi
-- P0492-PegboardPlinko: bola jatuh melantun melalui papan paku | jatuhan berulang, petak bawah menyala | arked festival sukan | depan | arked retro | ungu, oren | kanan
+- P0492-ShuttleClawMachine: mesin penyepit mengambil bola sebagai hadiah | penyepit turun, cengkam, naik dan lepas, lampu mengejar | arked festival sukan | depan | arked retro | ungu, oren | kanan
 - P0493-WoodenAutomaton: automata kayu engkol menggerakkan dua raket kecil | sesondol berputar, raket bergilir pukul | meja tukang | depan | kayu | kayu, teal | atas
 - P0494-IceSheetBreakthrough: bola menembusi kepingan ais | serpihan keluar dan bercantum semula | arena ais | sisi | kristal low-poly | biru ais | kiri
 - P0495-HallDraftRibbons: reben penunjuk arus angin penghawa dingin dewan menolak bola | reben beralun, bola teralih laluan | ujian venue | sisi | atmosfera bergradien | hijau tenang | atas

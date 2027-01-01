@@ -23,7 +23,7 @@
 - P0522-AntTeamCarry: pasukan semut mengusung bola ke podium gula | semut berbaris berjalan, bola terangguk | lantai taman | sisi | siluet | oren senja, hitam | atas
 - P0523-ButterflyGardenShuttle: rama-rama hinggap pada bola seperti bunga | sayap mengepak, putik terbuka | taman | dekat | cat air | lilac, kuning | atas
 - P0524-CatWatchingRally: kucing mengikut bola dengan mata di belakang net | kepala dan ekor bergerak ikut bola | halaman rumah | depan | kartun tebal | oren, hijau | atas
-- P0525-SealNoseShuttle: anjing laut mengimbang bola atas hidung di pentas bulat | badan beralun, bola berputar | sarkas laut acara | sisi | vektor rata | biru ais, oren | atas
+- P0525-OtterBellyBounce: memerang terapung telentang melantun bola atas perut | badan beralun, bola naik turun, riak | teluk acara air | sisi | vektor rata | biru ais, oren | atas
 - P0526-KangarooPouchRackets: kanggaru melompat membawa raket dalam kantung | lompatan, debu merah | padang merah ke kejohanan | sisi | pensel warna | oren karat, hijau | kiri atas
 - P0527-BunnyRacketPractice: arnab melantun bola di padang bunga | lompat kecil, telinga terayun | padang musim bunga | sisi | felt | pink, hijau | atas
 - P0528-GiraffeHighClear: zirafah memukul tinggi melepasi net | leher mengayun, bola ke langit | sabana kejohanan | sisi | geometri rata | kuning, coklat | kiri

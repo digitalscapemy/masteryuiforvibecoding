@@ -9,7 +9,7 @@
 - P0408-CourtPuzzlePieces: gelanggang sebagai kepingan teka-teki terapung bercantum | kepingan masuk ke tempat dan berpisah | konsep perancangan acara | atas | top-down | biru tua, putih | kanan
 - P0409-HallRoofLiftOff: bumbung dewan terangkat menunjukkan tiga gelanggang di dalam | bumbung naik turun, rali mini berjalan | kompleks sukan | isometrik | isometrik | pudina, oren | kiri
 - P0410-SwallowsInRafters: burung layang berputar di kekuda dewan lama | kawanan orbit, debu senja | dewan senja | sisi rendah | siluet | oren, ungu | bawah
-- P0411-CableCameraFlight: kamera kabel merentas bumbung arena | kamera meluncur ulang alik sepanjang empat kabel | arena | bawah ke atas | vektor teknikal | biru laut, cyan | bawah
+- P0411-CatwalkRigging: laluan besi juruteknik di atas gelanggang dengan deretan lampu bergerak | lampu kepala berpusing, sinar menyapu ke bawah | bumbung arena | tinggi | vektor teknikal | biru laut, cyan | bawah
 - P0412-HangingScreenCube: kiub skrin besar tergantung di tengah stadium | skrin main animasi bulu berputar, kiub berpusing | stadium | bawah | 3D kanvas | hitam, magenta | bawah
 - P0413-CheeringClapperWave: kayu tepuk berangin tersusun di tempat duduk | bergoyang dan bertepuk seperti ombak | tribun | depan | corak geometri | biru, kuning | penuh
 - P0414-TeddyAudience: anak patung beruang memenuhi tribun melambai kayu cahaya | badan bergoyang ikut rentak | tribun | depan | clay | coklat, pastel | atas
@@ -25,7 +25,7 @@
 - P0424-LaserShowOpening: laser kipas melukis bentuk bulu tangkis di udara | sinar menyapu dan membina garis | majlis pembukaan | depan | neon | hijau, violet | bawah
 - P0425-SingleConeSpotlight: satu kon cahaya jatuh atas bola di lantai gelap | debu berputar dalam kon, kon menyempit melebar | sebelum final | sisi | volumetrik | biru, putih | kiri
 - P0426-StadiumBulbWall: dinding beribu mentol membentuk raket mengayun | mentol menyala berpola | fasad arena | depan | dot matrix | ambar, hitam | penuh
-- P0427-FlipDotScoreboard: papan mata cakera titik kuning | cakera berbalik membentuk bar mata dan bulu | dinding dewan | depan | dot matrix | hitam, kuning | bawah
+- P0427-SlidingPegScoreboard: papan mata kayu dengan pasak gelongsor warna | pasak bergerak satu takuk bergilir | meja penjaga mata | depan | skeuomorfik | kayu, kuning | bawah
 - P0428-BroadcastMixerDesk: konsol siaran dengan dinding monitor rali | fader bergerak, monitor main rali mini | bilik kawalan | depan | retro rata | teal tua, oren | atas
 - P0429-CommentaryHeadset: set kepala dan mikrofon di meja ulasan | gelombang bunyi keluar, lampu on-air berkelip | tepi gelanggang | dekat | vektor rata | navy, merah | kiri
 - P0430-ShuttleShapedStadium: bangunan stadium berbentuk bulu tangkis gergasi | fasad cahaya berputar, kereta lalu, air pantul | tepi sungai malam | luar lebar | seni bina minimal | biru malam, emas | langit
@@ -38,7 +38,7 @@
 - P0437-FrozenLakeAurora: garisan gelanggang dilukis atas tasik beku | aurora beralun, salji halus, pantulan ais | kutub | rendah lebar | atmosfera bergradien | hijau aurora, nila | langit
 - P0438-TinRoofMonsoon: dewan beratap zink terbuka ketika hujan lebat | titisan tirai dari cucur atap, percik di lantai luar | musim tengkujuh | dari dalam ke luar | atmosfera bergradien | kelabu, hijau | tengah
 - P0439-RiverLampCourt: pelita kertas hanyut melepasi gelanggang tepi sungai | pelita bergerak ikut arus, pantulan | tebing sungai malam | lebar | vektor rata malam | nila, jingga | langit
-- P0440-ArenaTableModel: maket arena kecil atas meja putar arkitek | model berputar, lampu kecil bergilir | studio perancangan acara | depan | 3D minimal pastel | pic, putih | atas
+- P0440-EmptyPlinthRing: lingkaran alas kosong menunggu piala kejohanan | alas naik turun berputar, lampu lembut | studio majlis | depan | 3D minimal pastel | pic, putih | atas
 - P0441-PerimeterLedBoards: papan LED tepi gelanggang tanpa tulisan | gelombang warna mengalir keliling gelanggang | arena | sudut rendah | 3D kanvas | neon lembut atas hitam | atas
 - P0442-TrophyCarpetWalk: karpet biru berpagar tali ke piala atas alas | kilat kamera kecil, kilau emas menyapu | lobi majlis | satu titik | teater bergradien | biru diraja, emas | atas
 - P0443-WarmupShuttleBasket: bakul rotan penuh bulu tangkis di tepi gelanggang | bulu masuk melantun ke dalam bakul satu demi satu | pemanasan | dekat | pastel rata | pastel | kiri

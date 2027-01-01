@@ -1,5 +1,5 @@
 import React, {useLayoutEffect, useRef} from 'react';
-import {H, mulberry32, TAU, useT, W} from '../lib';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
 /** Kit badminton (unit sport-09..12): geometri betul bulu tangkis 16 bulu, raket, gelanggang 13.4 x 6.1 m, net, kamera 3D, kanvas. Gaya ditentukan dalam setiap scene. */
 export type V3 = [number, number, number];
 export const mod = (x: number, m = 1) => ((x % m) + m) % m;
@@ -8,7 +8,7 @@ export const clamp = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 export const ss = (a: number, b: number, x: number) => { const u = clamp((x - a) / (b - a)); return u * u * (3 - 2 * u); };
 /** 0 -> 1 antara a..b, kekal, balik ke 0 antara c..d. */
 export const hold = (t: number, a: number, b: number, c: number, d: number) => ss(a, b, t) - ss(c, d, t);
-const hx = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+const hx = (c: string) => { if (c.length < 7) c = '#' + [1, 2, 3].map((i) => c[i] + c[i]).join(''); return [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); };
 export const mix = (a: string, b: string, t: number) => { const A = hx(a), B = hx(b); return '#' + A.map((v, i) => Math.round(clamp(lerp(v, B[i], t), 0, 255)).toString(16).padStart(2, '0')).join(''); };
 export const rgba = (c: string, a: number) => `rgba(${hx(c).join(',')},${a})`;
 export const rnd = (seed: number) => mulberry32(seed);
@@ -268,8 +268,8 @@ export const shuttleMesh = (M: (v: V3) => V3, spin = 0, col: Partial<SPal> = {},
     o.push({p: [P(0, 10.6, th - 0.06), P(0, 10.6, th + 0.06), P(-62, R(-62) + 0.5, th + 0.018), P(-62, R(-62) + 0.5, th - 0.018)], c: p.ln, m, bias: -0.0001});
   }
   for (const a of [-13, -22]) for (let i = 0; i < 32; i++) { const q = (i / 32) * TAU, q2 = ((i + 1) / 32) * TAU, r = R(a) + 0.7; o.push({p: [P(a - 0.8, r, q), P(a - 0.8, r, q2), P(a + 0.8, r, q2), P(a + 0.8, r, q)], c: p.th, m}); }
-  const pr = [[0, 11], [0, 13], [4.5, 13], [12, 13], [17, 12], [21.5, 9], [24.3, 4.8], [25, 0.01]];
-  for (let j = 0; j < pr.length - 1; j++) for (let i = 0; i < 24; i++) { const q = (i / 24) * TAU, q2 = ((i + 1) / 24) * TAU; o.push({p: [P(pr[j][0], pr[j][1], q), P(pr[j][0], pr[j][1], q2), P(pr[j + 1][0], pr[j + 1][1], q2), P(pr[j + 1][0], pr[j + 1][1], q)], c: j === 1 ? p.band : p.cork, m: m || 2}); }
+  const pr = [[0, 11], [0, 13], [4.5, 13], [12, 13], [14.5, 12.8], [17, 12], [19.3, 10.7], [21.5, 9], [23.2, 6.9], [24.4, 4.4], [25, 0.01]];
+  for (let j = 0; j < pr.length - 1; j++) for (let i = 0; i < 36; i++) { const q = (i / 36) * TAU, q2 = ((i + 1) / 36) * TAU; o.push({p: [P(pr[j][0], pr[j][1], q), P(pr[j][0], pr[j][1], q2), P(pr[j + 1][0], pr[j + 1][1], q2), P(pr[j + 1][0], pr[j + 1][1], q)], c: j === 1 ? p.band : p.cork, m: m || 2}); }
   return o;
 };
 /** Matriks putaran ZYX + skala + pindah. */
@@ -283,3 +283,29 @@ export const racketMesh = (M: (v: V3) => V3, col: Partial<RPal> = {}, n = 14, m 
   return o;
 };
 const sc = (M: (v: V3) => V3) => Math.hypot(...sub(M([1, 0, 0]), M([0, 0, 0])));
+
+// ---------- pembantu lukisan ----------
+export const glow = (c: CanvasRenderingContext2D, x: number, y: number, r: number, col: string, a = 1, sy = 1) => { c.save(); c.translate(x, y); c.scale(1, sy); const g = c.createRadialGradient(0, 0, 0, 0, 0, r); g.addColorStop(0, rgba(col, a)); g.addColorStop(0.35, rgba(col, a * 0.42)); g.addColorStop(1, rgba(col, 0)); c.fillStyle = g; c.fillRect(-r, -r, r * 2, r * 2); c.restore(); };
+export const vig = (c: CanvasRenderingContext2D, a = 0.5, col = '#000000', r0 = 480) => { const v = c.createRadialGradient(W / 2, H / 2, r0, W / 2, H / 2, 1180); v.addColorStop(0, rgba(col, 0)); v.addColorStop(1, rgba(col, a)); c.fillStyle = v; c.fillRect(0, 0, W, H); };
+export const vgrad = (c: CanvasRenderingContext2D, s: [number, string][], y0 = 0, y1 = H) => { const g = c.createLinearGradient(0, y0, 0, y1); s.forEach((q) => g.addColorStop(q[0], q[1])); return g; };
+export const fillP = (c: CanvasRenderingContext2D, d: string, col: string | CanvasGradient) => { c.fillStyle = col; c.fill(new Path2D(d)); };
+export const strokeP = (c: CanvasRenderingContext2D, d: string, col: string | CanvasGradient, w: number) => { c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.lineJoin = 'round'; c.stroke(new Path2D(d)); };
+/** Sapuan cat air: poligon bergerigi lut cahaya berlapis. */
+export const wash = (c: CanvasRenderingContext2D, p: number[][], col: string, a = 0.5, seed = 1, j = 14, n = 5) => { const q = rnd(seed); for (let k = 0; k < n; k++) { const o: number[][] = []; p.forEach((u, i) => { const v = p[(i + 1) % p.length], m = Math.max(1, Math.round(Math.hypot(v[0] - u[0], v[1] - u[1]) / 46)); for (let b = 0; b < m; b++) o.push([lerp(u[0], v[0], b / m) + (q() - 0.5) * j * 2, lerp(u[1], v[1], b / m) + (q() - 0.5) * j * 2]); }); c.beginPath(); o.forEach((w, i) => { const x = o[(i + 1) % o.length], mx = (w[0] + x[0]) / 2, my = (w[1] + x[1]) / 2; i ? c.quadraticCurveTo(w[0], w[1], mx, my) : c.moveTo(mx, my); }); c.closePath(); c.fillStyle = rgba(col, a / n * 1.5); c.fill(); if (k === 0) { c.strokeStyle = rgba(mix(col, '#000000', 0.25), a * 0.35); c.lineWidth = 2; c.stroke(); } } };
+/** Net pandangan depan: x0..x1, pita di y, tinggi h, amp alun px. */
+export const netFront = (x0: number, x1: number, y: number, h: number, t: number, amp = 6, nx = 60, ny = 8, sag = 8) => {
+  const f = (u: number, v: number) => [lerp(x0, x1, u) + amp * 0.5 * Math.sin(Math.PI * u) * wave(t, 2, u * 2 + v), y + sag * Math.sin(Math.PI * u) + v * h + amp * Math.sin(Math.PI * u) * v * wave(t, 2, u * 1.5)];
+  let mesh = ''; for (let i = 0; i <= nx; i++) mesh += pts(arr(4, (j) => f(i / nx, 0.1 + 0.3 * j)), false); for (let j = 1; j <= ny; j++) mesh += pts(arr(25, (i) => f(i / 24, 0.1 + (0.9 * j) / ny)), false);
+  return {mesh, tape: pts([...arr(25, (i) => f(i / 24, 0)), ...arr(25, (i) => f(1 - i / 24, 0.11))])};
+};
+/** Piala generik 2D, asal = tengah tapak, tinggi ~300. */
+export const Cup: React.FC<{x: number; y: number; s: number; c?: string; d?: string; l?: string; base?: string; ln?: string; lw?: number}> = ({x, y, s, c = '#e8b23a', d = '#a8701a', l = '#fff1b8', base = '#2b2d3a', ln = 'none', lw = 0}) => (
+  <g transform={`translate(${F(x)} ${F(y)}) scale(${s})`} stroke={ln} strokeWidth={lw} strokeLinejoin="round">
+    <path d="M-86 -268C-150 -272 -150 -168 -62 -160M86 -268C150 -272 150 -168 62 -160" fill="none" stroke={ln === 'none' ? d : ln} strokeWidth={ln === 'none' ? 15 : 15 + lw * 2} /><path d="M-86 -268C-150 -272 -150 -168 -62 -160M86 -268C150 -272 150 -168 62 -160" fill="none" stroke={c} strokeWidth={11} />
+    <path d="M-92 -296H92C92 -190 62 -132 18 -118L22 -74H-22L-18 -118C-62 -132 -92 -190 -92 -296Z" fill={c} />
+    <path d="M30 -296H92C92 -190 62 -132 18 -118L22 -74H4C10 -130 34 -180 30 -296Z" fill={d} stroke="none" opacity={0.65} /><path d="M-74 -286H-48C-46 -220 -36 -176 -22 -146C-54 -170 -74 -226 -74 -286Z" fill={l} stroke="none" opacity={0.8} />
+    <ellipse cx={0} cy={-296} rx={92} ry={11} fill={l} /><path d="M-22 -74H22L46 -50H-46Z" fill={c} /><path d="M-62 -50H62V0H-62Z" fill={base} /><path d="M-36 -36H36V-16H-36Z" fill={c} stroke="none" />
+  </g>
+);
+/** Piala lathe 3D (tinggi ~1 unit). */
+export const CUP: number[][] = [[0.3, 0], [0.3, 0.07], [0.27, 0.09], [0.13, 0.13], [0.06, 0.2], [0.05, 0.3], [0.08, 0.36], [0.05, 0.4], [0.17, 0.46], [0.27, 0.56], [0.33, 0.7], [0.36, 0.86], [0.38, 1], [0.35, 1], [0.32, 0.86], [0.2, 0.55], [0.01, 0.5]];

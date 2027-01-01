@@ -31,7 +31,7 @@
 - P0580-NailStringArt: bola daripada benang merentang antara paku | benang dipasang satu demi satu, warna mengalir | papan kayu | depan | string art | kayu gelap, putih | kanan
 - P0581-ContourReliefCourt: peta kontur berbentuk bola | garis kontur mengalir ke luar | poster minimal | atas | kontur topografi | krim, zaitun | sisi
 - P0582-OpArtFeatherPulse: garis op-art membonjol jadi bola | garis mengalir, bonjolan berdenyut | poster | depan | op-art | hitam, putih | penuh
-- P0583-SeventiesStripeArc: jalur pelangi 70-an melengkung jadi laluan pukulan | jalur mengalir, bola meluncur di hujung | poster retro | sisi | retro 70-an | coklat, oren, krim | atas
+- P0583-FlowerPowerRackets: raket silang dikelilingi bunga psikedelik | bunga mekar berputar, gelung warna mengalir | poster retro | depan | retro 70-an | coklat, oren, krim | atas
 - P0584-SwissGridPoster: blok grid asimetri dengan bola berputar | blok bergeser mengikut grid | poster antarabangsa | depan | Swiss minimal | merah, putih | kiri
 - P0585-IsoCourtTiles: corak ulang gelanggang isometrik mini | bola melantun di setiap jubin, corak meluncur | latar | isometrik | isometrik | tiga warna | penuh
 - P0586-VersusDiagonalSplit: latar dua pihak terbelah serong | kilat di garisan belah, raket kedua-dua sisi bergetar | grafik pertembungan | depan | grafik esport | merah, biru | tengah
@@ -47,5 +47,5 @@
 - P0596-MarbledPaperFeathers: kertas marbling corak bulu | warna tersisir mengalir | kertas buku | penuh | marbling | teal, maroon, krim | penuh
 - P0597-KilimRugCourt: permaidani kilim bercorak gelanggang | tenunan bertambah baris demi baris, rumbai | alat tenun | atas | tenunan | karat, biru | penuh
 - P0598-LiquidGradientLines: gelanggang garis halus atas gradien cecair | warna beralir, garis berkilat | latar persembahan | condong | gradien mesh | pudina ke ungu | penuh
-- P0599-VintageStampSheet: helaian setem bergerigi motif raket, tanpa tulisan | setem terangkat bergilir, cap bulat jatuh | album | atas | ukiran vintaj | merah bata, hijau | kanan
+- P0599-WaxSealCrest: cap lilin merah berlambang bola atas kertas jemputan | lilin menitis, cap menekan dan terangkat | meja urus setia | atas | ukiran vintaj | merah bata, krim | kanan
 - P0600-FireworkShuttleFinale: bunga api berbentuk bola atas stadium | letupan membentuk skirt bulu, pantulan air | malam penutup | lebar | cahaya zarah | emas, biru malam | tengah bawah
