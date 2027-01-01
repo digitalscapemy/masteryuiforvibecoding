@@ -3,7 +3,7 @@
 - N0352-DigitSkyscrapers: empat pencakar langit berbentuk 2 0 2 8 | tingkap berkelip, awan lalu | pusat bandar senja | depan | vektor rata | koral, ungu | atas
 - N0353-RooftopSignYear: papan tanda 2028 berangka besi atas bumbung lama | lampu sorot, burung melintas | bumbung subuh | belakang rendah | siluet lapis | jingga, biru | atas
 - N0354-HedgeMazeYear: pagar hijau labirin membentuk 2028 | bayang awan bergerak, pancutan | taman istana | udara | 3D serong | hijau, pasir | tepi
-- N0355-ArchipelagoYear: empat pulau berbentuk 2028 di laut cetek | ombak tepi pantai, bot lalu | laut tropika | udara | top-down | turquoise, krim | atas
+- N0355-PierDeckYear: jeti papan kayu berbentuk 2028 atas laut cetek | ombak, bot terikat beralun, ikan lalu | laut tropika | udara | top-down | turquoise, krim | atas
 - N0356-CanalTownYear: terusan berbentuk 2028 antara rumah bumbung merah | bot bergerak di terusan | pekan lama | udara isometrik | isometrik | terracotta, biru | tepi
 - N0357-InterchangeYear: persimpangan lebuh raya melingkar jadi 2028 | kereta mengalir | ladang hijau | udara | peta grafik | kelabu, hijau, kuning | tepi
 - N0358-TerraceContourYear: teres bukit berkontur membentuk 2028 | air sawah berkilau, kabus | bukit | udara | peta kontur | hijau, emas | atas
@@ -24,7 +24,7 @@
 - N0373-PatchworkFieldYear: petak ladang musim berbeza membentuk 2028 | angin beralun, traktor bergerak | dataran | udara | kuilt grafik | kuning, hijau, coklat | tepi
 - N0374-StadiumSeatYear: kerusi stadium berwarna membentuk 2028 | gelombang kerusi berkelip | stadium kosong | dalam stadium | grid grafik | biru, putih, merah | atas
 - N0375-MonolithYear: empat monolit batu berbentuk digit sejajar matahari terbit | bayang memanjang bergerak, kabus | padang tinggi | rendah | 3D dramatik | kelabu, emas | atas
-- N0376-SkyIslandYear: pulau terapung berbentuk 2 0 2 8 dengan air terjun | pulau terapung naik turun | langit | serong | low-poly | hijau, ungu muda | atas
+- N0376-TravertineYear: kolam teres travertin bertingkat berbentuk 2028 | air melimpah antara teres, wap | bukit kapur putih | serong | low-poly | putih, turquoise, ungu muda | atas
 - N0377-PoolYear: kolam renang berbentuk 2028 dengan payung | kaustik air, pelampung hanyut | resort | atas | vektor retro 60an | aqua, merah jambu | tepi
 - N0378-SolarParkYear: panel suria membentuk 2028 di padang | panel mengikut matahari, kilau | padang | udara serong | isometrik | biru tua, hijau | atas
 - N0379-ArchGateYear: digit sebagai gerbang seni bina dengan jalan melaluinya | cahaya lantai bergerak, kabus | dataran pastel | depan | minimal arkitek | krim, terracotta | atas

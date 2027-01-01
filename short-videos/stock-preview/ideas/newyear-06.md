@@ -17,7 +17,7 @@
 - N0266-EdgeLitAcrylic: kepingan akrilik terukir 2028 menyala dari tapak | lapis demi lapis berganti warna | meja kayu gelap | serong | lut sinar berlapis | biru, magenta | kiri
 - N0267-ShadowStickYear: tiang bertaburan, bayangnya membentuk 2028 | lampu bergerak, bayang bertemu | lantai putih | serong atas | permainan bayang | krim, hitam | atas
 - N0268-SparklerTraceYear: hujung kembang api tangan dijejak ikut 2028 dengan percik | percikan bergerak | latar malam | depan | zarah percik | emas, hitam | bawah
-- N0269-FireflyYear: kelip-kelip berkumpul atas padang membentuk 2028 | kelip-kelip terbang | padang rumput malam | depan | ilustrasi dongeng | hijau kuning, biru tua | atas
+- N0269-SlopeTorchYear: barisan lampu kecil menuruni lereng ski malam membentuk 2028 | lampu mengalir ikut laluan | lereng bersalji | jauh | ilustrasi dongeng | biru tua, ambar | atas
 - N0270-TrafficTrailYear: jalan raya berbentuk 2028 dengan jejak lampu kereta | jejak merah putih mengalir | pinggir bandar malam | udara | dedahan panjang | merah, putih, hitam | tepi
 - N0271-AuroraYear: aurora melentur jadi 2028 atas tundra | tirai cahaya beralun | tundra bersalji | rendah | lukisan langit | hijau, ungu | bawah
 - N0272-PlasmaGlobeYear: bola plasma, kilat menyambung ke 2028 di tengah | arka elektrik menari | meja makmal | depan | elektrik | ungu, biru | tepi

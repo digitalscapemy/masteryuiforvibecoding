@@ -26,7 +26,7 @@
 - N0225-TiltMazeYear: labirin kayu condong dengan dinding 2028 dan bola keluli | papan condong, bola bergolek | meja kayu | serong atas | 3D vintaj | kayu, merah | tepi
 - N0226-ScissorLiftYear: empat lif gunting angkat digit | lif memanjang dan memendek | gudang | depan | vektor garis tebal | kuning amaran, biru laut | atas
 - N0227-GimbalYear: 2028 di tengah gelang gimbal giroskop | tiga gelang berputar | ruang gelap | depan | 3D gelang | emas, zamrud gelap | tepi
-- N0228-PunchTapeYear: pita kertas tebuk, lubang membentuk 2028 | pita bergulir melalui pembaca | konsol komputer lama | dekat | risograph | biru, oren riso | atas
+- N0228-AbacusYear: manik abakus meluncur membentuk 2028 | manik bergerak ke tempatnya dan kembali | rangka kayu | depan | risograph | biru, oren riso | atas
 - N0229-HydraulicPressYear: penekan hidraulik timbulkan 2028 pada plat merah | penekan turun naik | bengkel gelap | depan | emboss | merah, besi | tepi
 - N0230-PrintDrumYear: dram percetakan berputar cetak 2028 berulang atas jalur | dram dan jalur gerak | kilang cetak | sisi dekat | linocut | hitam, kuning | atas
 - N0231-GearMacroGold: gear jam emas besar dan kecil dengan debu berkilau | gear bergigi bersambung | dalam mekanisme | makro | makro bokeh | emas, hitam | kiri

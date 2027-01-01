@@ -5,7 +5,7 @@
 - N0304-ZenRakeYear: garis garu pasir mengelilingi 2028 dan batu | garu bergerak, garisan muncul | taman batu | atas | top-down | krim, kelabu | tepi
 - N0305-SnowDriftYear: digit 2028 besar di padang salji, salji menimbun atasnya | salji turun | hutan pain | depan | 3D salji | putih, biru | atas
 - N0306-BlazeYear: 2028 dijilat api | lidah api naik dari digit | latar malam | depan | api zarah | jingga, hitam | atas
-- N0307-FoundryPourYear: logam lebur dituang ke acuan pasir 2028 | aliran jatuh, alur menyala | foundri | serong atas | 3D lilin gelap | jingga, arang | atas
+- N0307-StreetSteamYear: jeriji besi jalan berlubang 2028 mengeluarkan wap bercahaya | wap bergulung naik | jalan malam hujan | serong atas | 3D lilin gelap | jingga, arang | atas
 - N0308-WaterCurtainYear: tirai air digital, titisan jatuh membentuk 2028 | titisan jatuh bercorak | pusat pameran | depan | air zarah | biru, emas | atas
 - N0309-IceBlockYear: 2028 beku dalam bongkah ais, air menitis | cahaya bergerak dalam ais, titisan | meja gelap | depan | lut sinar berlapis | biru ais | atas
 - N0310-LavaCrackYear: rekahan batu lava bercahaya berbentuk 2028 | lava berdenyut, bara naik | dataran gunung berapi | atas | tekstur prosedural | merah, hitam | tepi
@@ -41,7 +41,7 @@
 - N0340-InkDropTrio: tiga titis dakwat warna jatuh dalam air | cincin dan lentera dakwat turun | tangki putih | sisi | dakwat minimal | sian, magenta, kuning | atas
 - N0341-GlitterTubeCalm: tiub sensori berisi kerlipan logam turun perlahan dalam cecair | kerlipan berpusar turun | ambang tingkap | depan | vektor rata | ungu, perak | kanan
 - N0342-CaveDripPool: stalaktit menitis ke kolam gua turquoise | titisan dan riak cahaya | gua kapur | depan | ilustrasi lembut | turquoise, ungu | tengah
-- N0343-CloudSeaPeaks: lautan awan mengalir antara puncak subuh | awan bergerak berlapis | gunung | jauh | papercut | lavender, pic | atas
+- N0343-MistPineValley: kabus mengalir antara lapisan hutan pain | kabus bergerak berlapis, burung | lembah subuh | jauh | papercut | lavender, pic | atas
 - N0344-FireBowlTerrace: mangkuk api besi atas teres menghadap laut | api menari, bara | teres | depan | gouache | jingga, teal | kiri
 - N0345-PaintDropRipple: titisan cat warna jatuh dan riak bertindih | titisan dan riak konsentrik | permukaan cat | atas | op art | koral, biru, kuning | tiada
 - N0346-IceFallGlow: air terjun separuh beku dengan cahaya dari belakang | air mengalir di celah ais | tebing | depan | lukisan langit | biru, ungu | kanan
