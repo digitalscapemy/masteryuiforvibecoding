@@ -45,7 +45,7 @@
 - P0244-CenterConfetti: winners confetti storm over blue show court | confetti berpusar jatuh dan hilang | arena | serong | partikel canvas | biru, emas | atas
 - P0245-FoamPaddles: giant foam cheering paddles waving from empty stands | paddle busa bergoyang beralun | tribun | hadapan | pop flat | lime, pink, biru | atas
 - P0246-LakeBarge: floating barge court on misty lake with hot air balloons | tongkang terapung, belon udara naik | tasik | luas | cat air | lavender, pic | langit
-- P0247-GeodesicDome: geodesic dome court under starry sky | panel segi tiga menyala bergilir, bintang berputar | bukit malam | hadapan | wireframe | biru tua, jingga | langit
+- P0247-TensileCanopy: tensile membrane sail canopy stretched over night court | fabrik beralun, kabel tegang, bintang berputar | padang terbuka | hadapan | wireframe | biru tua, jingga | langit
 - P0248-DayCycle: time lapse of sun and shadow passing over one public court | siang ke malam dan kembali, bayang tiang berputar | taman | isometrik | diorama | berubah ikut masa | kiri
 - P0249-TourBus: vintage tournament tour bus with giant ball on roof | bas bergerak, roda berputar, latar lalu | jalan pantai | sisi | gaya 1950-an | krim, tosca, merah | langit
 - P0250-CourtsidePodium: three step podium beside net with hopping balls | tiga bola melompat bergilir, kerlipan | tepi jaring | hadapan rendah | claymation | kuning, biru, putih | atas
