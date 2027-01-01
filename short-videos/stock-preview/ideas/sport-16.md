@@ -1,0 +1,52 @@
+# sport-16: poster event, seni, infografik, abstrak kelajuan (P0751–P0800)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- P0751-SwissLanes: poster lorong melengkung grafik Swiss | lengkung bergerak ikut lorong | kanvas poster | depan | grafik Swiss | merah, putih | kiri bawah
+- P0752-LaneSwirl: lorong balapan jadi cecair | pusaran lorong mengalir | abstrak | depan | canvas medan aliran | bata, putih | tiada
+- P0753-HalftoneShoe: kasut lari titik halftone | titik mengembang mengikut gelombang | poster | sisi | pop art halftone | pink, hitam | atas
+- P0754-SpeedBurst: garisan laju manga | garis radial mencucuk | panel komik | tengah | manga hitam putih | hitam, putih, merah | tengah
+- P0755-ShapeRelay: bulatan, segi tiga, segi empat berestafet | bentuk bergolek bertukar | lorong abstrak | sisi | grafik Bauhaus | biru, merah, kuning | atas
+- P0756-IsoStadium: stadium larian mini | lampu, panji, skrin bergerak | tapak terapung | isometrik | isometrik | putih, bata, hijau | sudut
+- P0757-MarathonDistrict: poster peta bergambar daerah larian | sungai mengalir, laluan berjalan, kincir | peta ilustrasi | atas condong | peta bergambar | pudina, koral | tepi
+- P0758-PaceBars: carta bar rentak larian | bar naik turun jadi pemandangan | infografik | depan | infografik data | ungu, oren | atas
+- P0759-SplitRings: gelang masa pecahan | gelang mengisi dan berputar | infografik | tengah | infografik data | navy, neon lembut | tengah
+- P0760-TrackIllusion: balapan mustahil ala segi tiga | jalur berlari tanpa henti | ruang krim | isometrik | ilusi optik | bata, krim, navy | sudut
+- P0761-ChevronTunnel: terowong chevron arah | chevron melaju ke depan | abstrak | satu titik | grafik rata | kuning, hitam | tengah
+- P0762-MotionStreaks: jalur warna kelajuan | jalur mendatar melintas | abstrak | sisi | dedahan panjang canvas | biru, oren | bawah
+- P0763-SoleprintPattern: corak tapak kasut | petak berputar bergilir | tekstil | atas | corak ulang | koral, krim, hijau | tiada
+- P0764-FinisherFoil: kertas kerajang timbul motif pingat | kilau kerajang menyapu | kertas undangan | atas | emboss kerajang | emas, hijau tua | tengah
+- P0765-DecoGate: gerbang penamat art deco | kipas sinar berputar membuka | poster | simetri | art deco | hitam, emas, teal | tengah
+- P0766-SynthwaveRoad: jalan grid synthwave bergerbang | grid bergerak, gerbang mendekat | retro digital | satu titik | synthwave | pink, ungu | langit
+- P0767-SunRoadRiso: jalan berliku ke matahari titik | matahari berdenyut, jalan mengalir | poster | depan | risograph | oren, biru | atas
+- P0768-ValleyRouteTunnel: buku terowong kertas lembah laluan | lapisan parallax bergeser | teater kertas | depan | papercut berlapis | hijau, krim, merah | tengah
+- P0769-QuilledRunnerShoe: kasut daripada gulungan kertas | gulungan berputar | latar putih | sisi | quilling kertas | pelangi, putih | atas
+- P0770-PatchBadge: lencana kain gunung dan jalan | jahitan berjalan, tepi berkilau | denim | atas | sulaman | nila, emas | sisi
+- P0771-MosaicWingFoot: kaki bersayap jubin Rom | jubin berkilau bergelombang, sempadan berjalan | lantai | atas | mozek | terakota, biru | sisi
+- P0772-GlassLaurelSun: tingkap kaca matahari dan laurel | cahaya bergerak antara kaca | tingkap | depan | kaca warna | emas, hijau | tiada
+- P0773-StadiumBlueprint: pelan stadium dilukis | garis terlukis terpadam | kertas pelan | atas | blueprint | biru, putih | kanan
+- P0774-NeonSneakerSign: papan neon kasut | tiga kedudukan menyala bergilir | dinding bata | depan | neon | pink, biru | kiri
+- P0775-ChalkLanes: lorong dan anak panah kapur taktik | kapur melukis memadam | papan hitam | depan | lukisan kapur | hijau tua, putih | kanan
+- P0776-RaceTicket: pas masuk event berlubang | tiket terkoyak menyambung, hologram | ruang warna | tiga suku | gradient 3D lembut | oren, ungu | muka tiket
+- P0777-InviteEnvelope: sampul undangan gala larian | kad naik dari sampul, meterai lilin | meja marmar | atas | still life realistik | hijau, krim, emas | kad
+- P0778-BannerDrape: kain latar pentas event kosong | kain beralun, lampu menyapu | pentas | depan | tekstil gradient realistik | biru diraja, putih | tengah
+- P0779-PolyRoadLoop: gelung jalan atas pulau terapung | pulau berputar, awan mengorbit | langit | tiga suku | low-poly | hijau, pink | atas
+- P0780-PixelHurdler: kasut piksel melompat pagar | latar bergerak, lompat | permainan retro | sisi | pixel art | biru langit, merah | atas
+- P0781-ContourRunner: garis kontur bertukar jadi laluan | kontur beralun, titik berlari | peta gelap | atas | topografi | hitam, lime | kanan
+- P0782-BrushCircleTrack: bulatan berus balapan | sapuan berputar, percik | kertas | tengah | sapuan berus dakwat | hitam, merah | tengah
+- P0783-WoodblockRaceRoad: jalan pantai berpokok pain blok kayu | ombak jalur, layar | pantai timur | sisi | woodcut | nila, hijau, pic | langit
+- P0784-StringShoe: kasut seni tali pada paku | tali bertukar warna bergerak | papan kayu | depan | seni tali | putih, koral, kayu | atas
+- P0785-LiquidChrome: reben krom laju | pantulan mengalir | abstrak | sisi | krom cecair canvas | perak, biru | bawah
+- P0786-TapeLoops: pita penamat kinetik bergelung | gelung memintal | ruang warna | tiga suku | unjuran 3D kiraan sendiri | merah, krem | kiri
+- P0787-MobiusTrack: balapan Mobius | lorong mengalir pada jalur berpintal | ruang biru | tiga suku | unjuran 3D kiraan sendiri | bata, biru | sudut
+- P0788-ParticleRoad: jalan daripada zarah | zarah beralun ke kaki langit | digital | rendah | canvas zarah | sian, putih | atas
+- P0789-TerrazzoPodium: podium terrazzo dengan bola | bola melantun antara tingkat | studio pastel | depan | produk 3D realistik | pink, krim, hijau | atas
+- P0790-GlassStatCards: kad statistik larian kaca | kad terapung, graf bergerak | latar gradien | condong | glassmorphism | ungu, biru | kiri
+- P0791-LittlePlanetRace: planet kecil bergelung jalan | planet berputar, bangunan berlalu | langit | bulat | vektor rata tebal | biru, koral | sudut
+- P0792-CardboardCourse: diorama kadbod laluan | lif kadbod gerakkan awan, gerbang, pokok | meja | depan | diorama kadbod | kraf, putih, merah | atas
+- P0793-FlipbookShoe: buku selak kasut berlari | muka surat menyelak | meja | atas condong | lakaran pensel | kertas, grafit, biru | kiri
+- P0794-DominoFinish: domino jatuh ke garisan penamat | jatuh berantai dan bangkit | meja | tiga suku | unjuran 3D kiraan sendiri | pelangi pastel | atas
+- P0795-MarbleRaceTrack: guli berlumba lorong berliku | guli mengalir lorong kayu | gelanggang mainan | atas | still life realistik | kayu, kaca warna | sudut
+- P0796-WireStadiumMorph: stadium wireframe bernafas | tribun beralun berputar | ruang hitam | tiga suku | wireframe | hijau, hitam | atas
+- P0797-LayeredSoleDepth: tapak kasut kertas berlapis dalam | lapisan bergerak kedalaman | bingkai | atas | seni kertas kedalaman | oren ke ungu | sisi
+- P0798-VinylTrackLanes: piring hitam beralur balapan | berputar, lengan jarum | meja putar | atas | poster retro | hitam, bata | kiri
+- P0799-FeltRaceScene: pemandangan larian flanel | belon, awan, kasut flanel bergoyang | papan flanel | depan | flanel dan jahitan | pudina, kuning | atas
+- P0800-FoilConfettiFinale: panji segi tiga mozek dan confetti kemenangan | confetti jatuh, panji beralun | arena akhir | depan | art deco moden geometri | emas, navy, koral | tengah

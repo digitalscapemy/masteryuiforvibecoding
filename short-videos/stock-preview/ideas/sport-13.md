@@ -1,0 +1,52 @@
+# sport-13: larian event, venue (P0601–P0650)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- P0601-StartCorral: petak garisan mula berpagar besi kosong | panji beralun, cahaya fajar menyapu | boulevard pokok | satu titik lenyap | ilustrasi vektor berlapis | peach, biru, kelabu | langit
+- P0602-InflatableArch: gerbang penamat kembung merah | dinding udara bernafas, tali sauh tegang | tepi pantai | depan rendah | gradient 3D lembut | koral, turquoise | bawah gerbang
+- P0603-FinishTape: pita penamat satin merentang dua tiang | beralun ditiup angin, kilau bergerak | balapan kabur | makro | tekstil gradient realistik | merah, emas, hijau | atas
+- P0604-TrackBend: selekoh balapan lapan lorong | jalur cahaya lari ikut lorong | stadium | oblik tinggi | unjuran 3D kiraan sendiri | bata, putih, teal | tengah padang
+- P0605-StartingBlocks: blok permulaan pecut | lampu sorot bernafas, habuk melayang | lorong tartan gelap | sudut rendah | chiaroscuro realistik | oren, hitam | kanan
+- P0606-BridgeMarathon: jambatan gantung ditutup untuk maraton | bot lalu bawah, panji kabel berkibar | teluk | udara sisi | guas | biru laut, karat | langit
+- P0607-ForestFlags: laluan denai bertanda reben oren | reben beralun, kabus mengalir | hutan pain | dalam hutan | papercut berlapis | hijau tua, oren | tengah
+- P0608-DesertFlags: barisan bendera laluan atas rabung pasir | pasir bertiup, bendera berkibar | gurun | jauh rendah | low-poly | emas, ungu | langit
+- P0609-BeachCourse: garisan mula dilukis atas pasir pantai | ombak naik turun memadam buih | pantai | atas tegak | udara top-down | pasir, aqua | pasir kiri
+- P0610-NightRunTunnel: terowong gelang LED larian malam | gelang bergerak ke arah kamera | taman malam | satu titik lenyap | neon | magenta, sian | tengah
+- P0611-PolarLanternTrack: laluan salji bertanda tanglung ais | aurora beralun, api tanglung berkelip | kutub | tiga suku | lukisan digital lembut | hijau, indigo | langit
+- P0612-CityRouteIso: blok bandar mainan dengan jalur laluan biru | jalur mengalir keliling blok | bandar mini | isometrik | isometrik | putih, biru, kuning | bawah kiri
+- P0613-HurdlesWave: barisan pagar lompat | rebah dan bangun bergelombang | lorong pastel | isometrik dekat | isometrik | pudina, merah jambu | kiri atas
+- P0614-FloodlightsOn: menara lampu limpah stadium | deretan lampu menyala bergilir | stadium kosong senja | siluet rendah | siluet | biru malam, putih | langit
+- P0615-PhotoFinishRig: kamera foto penamat atas tripod | garis laser mengimbas lorong | garisan penamat | elevasi sisi | blueprint | biru, putih | kanan atas
+- P0616-GantryTimer: gantri garisan dengan papan titik LED | bar titik mengisi dan kosong | jalan raya | depan | pixel art | hitam, ambar | langit
+- P0617-SummitGate: gerbang kayu puncak gunung | bunting berkibar, lautan awan mengalir | puncak | tiga suku | cat air | biru pucat, merah | kiri langit
+- P0618-CobbleTown: lorong batu bandar lama berhias bunting | bunting berayun, merpati kayuh kepak | bandar pertengahan | mata jalan | linocut | hitam, krim, merah | langit sempit
+- P0619-PaddyCauseway: batas sawah dengan gerbang buluh | padi beralun, bangau terbang | kampung | tengah | poster vintaj perjalanan | hijau, kuning | langit
+- P0620-HarbourDawnRun: laluan dermaga bertanda kon | kren berpusing, bot terapung | pelabuhan | sisi panorama | risograph | merah jambu, biru | langit
+- P0621-CanyonSwitchback: jalan zigzag ngarai dengan panji batu | bayang awan merayap, debu | ngarai merah | udara | low-poly | terakota, biru | atas
+- P0622-LighthouseFinish: garisan penamat di kaki rumah api | pancaran berputar | tanjung | simetri | art deco | navy, emas | kiri
+- P0623-VineyardHalf: jalan ladang anggur dengan belon arah | jahitan laluan berjalan | lembah | atas bukit | sulaman | hijau, ungu, linen | langit linen
+- P0624-TempleStairRace: seribu anak tangga batu berobor | api obor, kabus turun | gunung purba | dari bawah | ukiyo-e | indigo, jingga | langit
+- P0625-TowerStairRun: tangga zigzag bangunan tinggi | lampu tingkat menyala naik | menara | keratan rentas | keratan rentas garis | putih, kuning, navy | kiri
+- P0626-FrozenLakeRace: laluan dibajak atas tasik beku | salji hanyut, retak berkilau | tasik beku | rendah luas | minimal gradient | biru ais | langit
+- P0627-VolcanoUltra: denai batu hitam ke kawah | lava berdenyut, abu naik | gunung berapi | jauh | lukisan digital lembut | hitam, merah | langit kiri
+- P0628-AutumnParkRun: laluan taman musim luruh berpalang mula | daun gugur berpusar | taman | satu titik | sapuan impasto canvas | emas, karat | langit
+- P0629-RainyStartLine: garisan mula basah memantul gerbang | riak hujan pada lopak | jalan malam | rendah | pantulan realistik | biru, merah lampu | atas
+- P0630-DroneWingShow: dron membentuk sayap dan gerbang atas stadium | titik berubah bentuk | langit malam | dari bawah | canvas zarah | navy, sian, emas | bawah
+- P0631-AirHornBlast: hon udara memulakan perlumbaan | hon mengembang, gelang bunyi | latar poster | sisi | pop art halftone | kuning, merah, sian | kanan
+- P0632-DuskPodium: podium tiga tingkat di padang olahraga | lampu sorot bersilang perlahan | padang senja | depan jauh | minimal gradient | ungu, oren | langit
+- P0633-GrandstandSeats: kerusi grandstand kosong melipat | gelombang kerusi turun naik | grandstand | depan tegak | corak geometri | biru, oren | tiada
+- P0634-BarrierAssembly: pagar besi menyambung sendiri | pagar meluncur masuk dan keluar | jalan kota | isometrik luas | stop-motion isometrik | kuning, kelabu | atas
+- P0635-ClayArchRise: gerbang plastisin naik dari leper | mengembung dan kempis | padang plastisin | depan | claymation | oren, hijau | langit
+- P0636-RaceVillage: kampung khemah pelari | kanopi bernafas, belon berpusing | padang | atas tegak | udara top-down | putih, merah, hijau | rumput
+- P0637-LastLapBell: loceng pusingan akhir tembaga | berayun, pemukul kena, kilau | tepi balapan | makro | still life realistik | emas, merah gelap | kiri
+- P0638-SteeplechasePool: kolam lompat air dan palang | riak dan percik berkala | balapan | tiga suku | unjuran 3D kiraan sendiri | biru, bata | atas
+- P0639-MoorlandRun: denai padang heather dengan tembok batu | kabus bergolek, kincir kecil | tanah tinggi | luas | cat air | ungu, hijau | langit
+- P0640-IslandLoopRoad: jalan keliling pulau berbendera | ombak memecah, bot pengiring berpusing | pulau karang | atas tegak | papercut berlapis | turquoise, pasir | laut
+- P0641-SaltMineRun: dewan lombong garam berlampu laluan | lampu tali berlari, kristal berkelip | bawah tanah | simetri | chiaroscuro realistik | ambar, kelabu garam | tengah
+- P0642-ViaductRun: laluan pejalan atas jejambat batu | panji berkibar, sungai mengalir | lembah | elevasi sisi | ukiran halus garis | sepia, hijau | langit
+- P0643-SaguaroHeadlamps: jejak cahaya lampu kepala antara kaktus | garis cahaya mengalir | gurun malam | luas | dedahan panjang canvas | indigo, putih, oren | langit
+- P0644-BambooGroveTrail: denai rumpun buluh berpanji | batang berayun, sinar bergerak | rumpun buluh | satu titik | lukisan dakwat | hijau dakwat, krim | tengah
+- P0645-RopeBridgeCourse: jambatan tali bertanda reben | papan beralun berayun | jurang rimba | sisi | vektor rata tebal | hijau, kuning | bawah kabus
+- P0646-TreadmillArena: lumba maya treadmill berbaris | tali berputar, skrin rupa bumi bergerak | arena dalam | tiga suku | isometrik | ungu, sian | atas
+- P0647-RooftopTrack: balapan atas bumbung pencakar langit | tingkap berkelip, lampu lorong berlari | bandar senja | isometrik tinggi | isometrik | biru senja, bata | langit
+- P0648-HelixRampRace: tanjakan heliks surreal berlorong | heliks berputar, bola cahaya naik | ruang putih | sisi | unjuran 3D kiraan sendiri | bata, krim | kiri
+- P0649-ConfettiFinishMat: tikar penamat berkotak dengan confetti | confetti ditiup berpusar | garisan penamat | atas tegak | canvas zarah | hitam putih, pelangi | tengah
+- P0650-CourseMarkers: papan jarak bulat tanpa angka sepanjang jalan bukit | papan berputar bergilir | desa | jauh beralun | kolaj kertas | hijau, merah, krim | langit

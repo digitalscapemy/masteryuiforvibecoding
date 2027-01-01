@@ -1,0 +1,52 @@
+# sport-15: pingat, podium, fun run, haiwan, musim, negara (P0701–P0750)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- P0701-FinisherMedalSpin: pingat penamat berukir laluan berputar | putaran penuh, kilau | ruang gelap | depan | produk 3D realistik | emas, biru | kiri
+- P0702-MedalPegWall: pingat tergantung pada rel kayu | berayun bergilir | dinding rumah | depan | vektor berlapis | emas, perak, pudina | bawah
+- P0703-MedalMint: mesin tempa menekan pingat | tekan, pingat keluar | kilang tempa | keratan sisi | keratan rentas | keluli, tembaga | kiri
+- P0704-RibbonLoom: alat tenun menenun reben pingat | torak ulang alik, reben memanjang | bengkel | atas | tekstil gradient realistik | merah, putih, biru | kanan
+- P0705-BlankBib: bib kosong berpin empat | kertas beralun, pin berkilau | kain jersi | makro | gradient 3D lembut | putih, biru | tengah bib
+- P0706-BibPrintLine: bib kosong keluar mesin pencetak | helaian jatuh tersusun | bilik logistik | isometrik | isometrik | putih, koral | kiri
+- P0707-PodiumRise: tiga blok podium naik turun | blok tumbuh bergilir, bintang muncul | latar geometri | depan | grafik Bauhaus | merah, kuning, biru | atas
+- P0708-LogPodium: podium batang balak berlumut | kunang-kunang, paku pakis beralun | hutan | tiga suku | lukisan digital lembut | hijau, coklat | atas
+- P0709-IcePodium: podium ukiran ais | cahaya membias dalam ais, salji | arena salji | depan | gradient kaca | biru, ungu | atas
+- P0710-ColourPowderBurst: letupan serbuk warna fun run | kepulan mengembang dan hilang | latar putih | depan | canvas zarah | pelangi | tengah
+- P0711-DyedWhiteShoe: kasut putih diwarnai serbuk | warna merebak naik, percik | lantai putih | sisi | cat air | pelangi pastel, putih | atas
+- P0712-FoamRun: lorong buih fun run | buih mengembang, gelembung naik | padang | rendah | gradient 3D lembut | pink, biru | langit
+- P0713-GlowStickArch: gerbang batang glow | warna berlari sepanjang gerbang | padang malam | depan | neon | hijau, pink | tengah
+- P0714-CharityRibbonRoad: reben amal jadi jalan | hati bergerak ikut jalan | langit lembut | udara | papercut berlapis | pink, krim | kanan
+- P0715-HeartLapTrack: balapan berbentuk hati | cahaya mengelilingi hati | padang | atas tegak | udara top-down | bata, hijau | tengah hati
+- P0716-DonationJar: balang token terisi setiap pusingan | token jatuh, aras naik | meja amal | depan | seni pastel kapur | biru, kuning | kiri
+- P0717-TortoiseHare: kura-kura mendahului arnab tidur | kura-kura berjalan, arnab bernafas | laluan desa | sisi | buku cerita pensel | hijau, krim | langit
+- P0718-CheetahSprint: cheetah memecut | kitaran lari, debu | savana | sisi | sapuan berus dakwat | hitam, oker | atas
+- P0719-SnailFinish: siput melintas pita penamat | badan beralun, tangkai mata | papan taman | makro sisi | claymation | ungu, lime | atas
+- P0720-CorgiRelay: tiga corgi estafet baton | kaki berlari, telinga melantun | taman | sisi | kawaii kartun | oren, putih, biru | langit
+- P0721-PenguinFunRun: penguin berbaris bertali leher warna | terkedek-kedek | ais | depan sisi | kolaj kertas | hitam, biru, kuning | atas
+- P0722-ZebraMassStart: kawanan zebra jadi jalur optik | jalur beralun berlari | abstrak | sisi | op art | hitam, putih, merah | tiada
+- P0723-AntsLeafRelay: semut mengusung daun di lorong | kaki berjalan, daun berpindah | lantai hutan | makro | ilustrasi entomologi vintaj | merah, hijau, krim | atas
+- P0724-HamsterWheelRace: hamster dalam roda berlumba | roda berputar, lampu kemajuan | bilik permainan | isometrik | pixel art | pastel, kuning | atas
+- P0725-SlothLastPlace: sloth perlahan di bawah dahan penamat | gerak perlahan, daun | rimba | depan | vektor rata tebal | hijau, coklat | bawah
+- P0726-FoxNightTrail: rubah berlampu leher di denai | kitaran trot, pancaran | hutan salji malam | sisi | woodcut | navy, oren | langit
+- P0727-GiraffeTape: zirafah memecah pita penamat | leher condong, pita melengkung | savana | dekat | ilustrasi potongan skandinavia | kuning, biru | kanan
+- P0728-CrabBeachDash: ketam lari mengiring | kaki menari, pasir terpercik | pantai | atas condong | risograph | merah, turquoise | atas
+- P0729-LlamaAndes: llama berlari atas tekstil gunung | langkah llama, zigzag mengalir | Andes | sisi | tenunan tekstil | merah, ungu, kuning | atas
+- P0730-UltraMoonRidge: rabung ultra di bawah bulan gergasi | awan lalu, lampu kecil mendaki | rabung | siluet luas | siluet | ungu, krim | langit kiri
+- P0731-DropBagRow: beg gantian ultra tersusun | tali reben beralun, tag berayun | khemah dataran | tiga suku | guas | kuning, biru, merah | atas
+- P0732-DayNightUltra: planet laluan 24 jam | planet berputar siang malam | angkasa | bulat tengah | kolaj kertas | biru, oren | sudut
+- P0733-UmbrellaCourse: payung warna sepanjang laluan | payung berputar, hujan | jalan basah | atas tegak | udara top-down | pelangi, kelabu | jalur jalan
+- P0734-BlossomMile: jalan ceri berbunga larian musim bunga | kelopak gugur, dahan beralun | tepi sungai | satu titik | cat air | pink, biru | langit
+- P0735-LemonadeStand: gerai lemonad musim panas tepi laluan | jag dituang, kincir angin berpusing | pinggir bandar | depan | vektor berlapis | kuning, hijau | atas kiri
+- P0736-SeasonOval: balapan oval empat musim | sektor cuaca hidup, penanda mengelilingi | balapan surreal | atas condong | diorama isometrik | empat warna | tengah
+- P0737-SnowmenCheer: orang salji bersorak dengan loceng | berayun, loceng bergoyang | laluan salji | depan | claymation | putih, merah, biru | langit
+- P0738-MedinaRun: lorong medina berwarna indigo | kain teduh beralun, kucing ekor | Maghribi | lorong | guas | indigo, terakota | atas
+- P0739-WaterfallTrail: denai di belakang air terjun | air jatuh, kabus | Iceland | dalam gua | lukisan digital lembut | hijau, biru | tengah
+- P0740-RiftValleyRoad: jalan tanah merah dataran tinggi | debu, akasia beralun, awan | Afrika Timur | satu titik | poster vintaj perjalanan | merah, hijau | langit
+- P0741-SashRelayFuji: selempang estafet berkibar depan gunung | kain beralun, awan jalur | Jepun | depan | ukiyo-e | indigo, merah | kiri
+- P0742-AncientStadium: stadium marmar purba bertiang | bayang matahari bergerak, daun zaitun | Greece | elevasi | fresco | krim, biru | langit
+- P0743-IncaTerraceRun: denai teres batu Andes | awan naik turun, bendera | Peru | udara | topografi | hijau, kelabu | atas
+- P0744-FjordRoad: jalan tepi fjord | feri, air terjun, pantulan | Norway | luas | minimal gradient | biru, putih | langit
+- P0745-KampungRun: laluan kampung rumah bertiang | bunting, ayam mematuk, kelapa | Malaysia | sisi | batik | nila, kuning | langit
+- P0746-CrystalRunnerTrophy: trofi kaca bentuk jejak lari | biasan berputar | pentas hitam | depan | gradient kaca | pelangi, hitam | kanan
+- P0747-LaurelGrow: kalungan laurel tumbuh | daun membuka keliling | ruang krim | tengah | botani vintaj | hijau, emas | tengah
+- P0748-MedalCookies: biskut bentuk pingat | aising menitis, tabur jatuh | dulang bakeri | atas tegak | still life realistik | karamel, pink | kanan
+- P0749-CheerCowbells: loceng, kelapik dan kelepak sorakan | bergoncang ikut irama | pagar laluan | depan | kartun garis tebal | merah, kuning | atas
+- P0750-MedalCabinet: almari pingat dengan laci | laci buka tutup bergilir, sarung baldu | bilik kenangan | depan | ukiran kayu marquetry | kayu, emas | atas
