@@ -38,3 +38,13 @@ C0489-BangleStack
 C0483-CordKnot
 C0484-CarvedOak
 C0490-BridalElephant
+C0491-FlowerGondola
+C0493-IceChapelArch
+C0494-CloudAltar
+C0495-LovebirdNest
+C0496-RobotNewlyweds
+C0499-NeonEverAfter
+C0500-RoseWindow
+C0492-ShellAisle
+C0497-DoilyPattern
+C0498-GlassTerrarium
