@@ -1,0 +1,52 @@
+# agro-01: baka lembu, kambing, biri-biri, kerbau (G0001–G0050)
+
+- G0001-TexasLonghorn: lembu Texas Longhorn bertanduk panjang | kepala menoleh perlahan, awan mesa bergerak | dataran mesa | depan simetri | poster retro | oren, teal, krim | langit atas
+- G0002-BeltedGalloway: lembu Belted Galloway berjalur putih | berjalan atas bukit, rumput lalu | tanah tinggi berbukit | sisi | linocut | hitam, hijau, krim | kiri atas
+- G0003-HerefordRain: lembu Hereford muka putih dalam hujan | telinga mengibas titis, lopak beriak | padang basah | depan dekat | cat air | karat, kelabu biru | kanan
+- G0004-AngusBreath: lembu Angus hitam pagi beku | nafas berwap, embun beku berkilau | padang berkabus | profil | cahaya rim realistik | biru malam, emas | kiri
+- G0005-JerseyButtercup: lembu Jersey dalam buttercup | mengunyah, bunga beralun berlapis | padang bunga | sisi rendah | papercut berlapis | kuning, hijau, coklat susu | atas
+- G0006-SimmentalClock: lembu Simmental keluar dari jam kayu alpine | pintu buka tutup, bandul, gear | dinding chalet | depan | automaton kayu | merah, kayu, hijau | kiri
+- G0007-BrownSwissPopup: Brown Swiss dalam buku timbul | halaman membuka, gunung dan lembu tegak | meja | tinggi tiga suku | buku pop-up | biru langit, coklat | tepi kiri
+- G0008-ChianinaMarble: lembu Chianina sebagai relief marmar | cahaya menyapu relief, debu halus | dinding galeri | depan | relief ukiran canvas | putih, kelabu panas | kanan
+- G0009-MaremmanaMarsh: lembu Maremmana tanduk lira di paya | buluh condong, air beriak, burung | paya pantai | sisi | woodblock | indigo, pic | kanan atas
+- G0010-HungarianGrey: lembu kelabu Hungary dan telaga galah | galah turun naik, baldi | dataran puszta | sisi jauh | line art minimal | krim, hitam, merah | atas
+- G0011-WagyuSnow: lembu Wagyu hitam ditimpa salji | salji turun, bulu beralun | ladang utara | sisi | sapuan dakwat | putih, hitam, merah | kiri
+- G0012-HanwooHanok: Hanwoo di halaman hanok | daun ginkgo gugur, ekor mengibas | halaman rumah lama | depan tiga suku | lukisan rakyat rata | okra, hijau jed | atas
+- G0013-GirOrnament: kepala lembu Gir dahi kubah dan telinga berpintal | telinga berayun, sinar corak berputar | latar hias | depan | art deco | maroon, emas | sisi
+- G0014-KankrejDunes: barisan Kankrej bertanduk bulan sabit | berjalan di kaki bukit pasir, debu | tepi gurun | sisi | miniatur rata berbingkai | merah jambu, kunyit | atas
+- G0015-NguniKraal: lembu Nguni pelbagai corak dari udara | kawanan berpusing dalam kandang bulat | kraal tanah merah | atas tegak | top-down | terakota, krim, hitam | kiri
+- G0016-NdamaBaobab: N'Dama di bawah baobab | corak lumpur bergerak, daun gugur | savana barat | sisi | kain lumpur bogolan | coklat tua, gading | kanan
+- G0017-AfrikanerRock: lembu merah Afrikaner lukisan batu gua | kawanan berlari atas batu, api berkelip | dinding gua | rata | lukisan batu | oker, hangus | atas
+- G0018-DexterChurn: lembu kecil Dexter dan tong susu | melompat, loceng, susu terpercik | dapur ladang mainan | depan | clay | hijau mint, hitam, krim | kanan
+- G0019-FjallBirch: lembu Fjäll putih dalam hutan birch | berjalan antara batang, daun kuning | hutan birch | sisi | parallax flat | kuning, putih, kelabu | atas
+- G0020-BelgianBlue: lembu Belgian Blue berotot | jejaring poligon berputar 360 | studio gelap | tiga suku | low-poly 3D kiraan sendiri | biru keluli, putih | kiri
+- G0021-CamargueSplash: lembu jantan Camargue berlari dalam air | percikan air, surai rumput | paya garam | sisi | sapuan dakwat percik | hitam, perak, jingga | kiri
+- G0022-NormandeCubist: lembu Normande bermata bertompok | satah kiub beranjak dan bercantum | latar abstrak | depan | kubisme | coklat, biru, krim | tepi
+- G0023-EnglishLonghorn: English Longhorn tanduk melengkung ke bawah | garis ukiran bergerak, daun oak gugur | taman oak | profil | engraving | sepia, hitam | kanan
+- G0024-AyrshireTartan: lembu Ayrshire ditenun atas tartan | benang tenun masuk baris demi baris | kain | rata | tenunan | merah, hijau tua, krim | kiri
+- G0025-GayalBamboo: gayal (mithun) di hutan buluh berkabus | kabus hanyut, daun buluh gugur | hutan pergunungan | depan | siluet kabus berlapis | jed, kelabu | atas
+- G0026-DzoBridge: dzo membawa muatan atas jambatan gantung | jambatan beralun, bendera doa polos | lembah Himalaya | sisi | flat geometri | biru, merah, kuning | atas
+- G0027-KedahVoxel: lembu Kedah-Kelantan antara sawit | meragut, lori buah lalu | ladang sawit campuran | isometrik | voxel isometrik | hijau, oren | atas
+- G0028-CharolaisCalves: dua anak Charolais berlaga kepala | menolak manja, debu rumput | padang musim bunga | sisi | flat ceria | krim, hijau muda | atas
+- G0029-MurrahHorn: tanduk kerbau Murrah bergulung rapat | pusaran tanduk berputar hipnotik | makro | dekat | gradient makro | hitam zaitun, tembaga | kanan
+- G0030-BongaToraja: kerbau belang bonga Toraja | corak ukiran berputar, kerbau mengangguk | depan rumah tongkonan | depan | ukiran kayu warna | merah, hitam, kuning | atas
+- G0031-MozzarellaBuffalo: kerbau Mediterranean dan keju mozarela | keju ditarik meleleh, daun selasih | kaunter tenusu | sisi | poster retro | merah tomato, hijau, putih | atas
+- G0032-CarabaoHarrow: carabao menarik penyisir lumpur kosong | melangkah, air sawah bergelora, pantulan | sawah bah | sisi | low-relief gradient senja | ungu, emas | atas
+- G0033-BoerSuprematist: kambing Boer kepala merah | bentuk geometri meluncur membentuk kambing | abstrak | sisi | suprematisme | merah, hitam, krim | kanan
+- G0034-SaanenPop: kambing Saanen mengunyah jerami | empat panel berubah warna bergilir | panel grafik | depan | pop art halftone | magenta, sian, kuning | penuh
+- G0035-AngoraRinglets: kambing Angora bulu mohair bergulung | ringlet melantun seperti spring | latar lembut | depan | garis pilin | krim, biru serbuk | kanan
+- G0036-CashmereComb: sikat kayu menyisir bulu kashmir | gentian halus terapung dan berkumpul | meja kayu | atas | partikel gentian | pasir, rose | kanan
+- G0037-GirgentanaTemple: kambing Girgentana tanduk skru | tanduk berpilin berputar, matahari turun | tiang kuil lama | depan | poster gradient | terakota, ungu | atas
+- G0038-ValaisBlackneck: kambing separuh hitam separuh putih | separuh latar bertukar arah, loceng | latar duotone | sisi | negative space | hitam, putih, kuning | kiri
+- G0039-FaintingGoats: kambing pengsan jatuh kaku bergilir | rebah seperti domino kemudian bangun | padang kartun | sisi | kartun flat | hijau, biru, perang | atas
+- G0040-GoatTower: menara bata bertangga pilin dengan kambing pygmy | kambing mengelilingi tangga, bendera kosong | halaman ladang | sisi | isometrik lembut | bata, turkuois | kiri
+- G0041-BengalTerracotta: kambing Black Bengal pada panel terakota | panel timbul berderet, cahaya bergerak | dinding kuil bata | rata | jubin terakota timbul | tanah liat merah | tengah bawah
+- G0042-MerinoCrimp: gentian bulu Merino berkeriting halus | gelombang gentian mengalir, lanolin berkilau | makro | dekat | garis gentian makro | gading, biru | bawah
+- G0043-SuffolkCounting: biri-biri Suffolk melompat pagar atas awan | lompat satu demi satu, bintang | langit malam | sisi | ilustrasi tidur lembut | nila, putih | atas
+- G0044-ValaisBlacknose: biri-biri Valais Blacknose gebu | goyang kepala, bulu berbuai | kedai permainan | depan dekat | kain felt | putih, hitam, pic | kiri
+- G0045-JacobTapestry: biri-biri Jacob empat tanduk | bunga permaidani tumbuh, angguk | taman permaidani | sisi | permaidani abad pertengahan | merah tua, hijau, emas | kiri
+- G0046-IcelandicSorting: kandang asingan bulat Iceland | biri-biri mengalir ke petak jejari | lembah hijau | atas tegak | infografik top-down | lumut, putih, kelabu | kanan
+- G0047-HerdwickSlate: biri-biri Herdwick daripada kepingan batu | kepingan bersusun dan longgar | dinding batu kering | sisi | mozek batu sabak | kelabu, lumut | kanan
+- G0048-WensleydaleQuill: biri-biri Wensleydale gulungan kertas | gulungan membuka dan menutup | papan kertas | sisi | paper quilling | putih, biru laut | kiri
+- G0049-RonaldsaySeaweed: biri-biri North Ronaldsay makan rumpai laut | ombak surut, rumpai terangkat | pantai batu | sisi | gouache pesisir | teal, karat | atas
+- G0050-FatTailCart: biri-biri ekor gemuk menarik kereta kecil untuk ekornya | roda berputar, berjalan | laluan gurun berbunga | sisi | ilustrasi manuskrip rata | biru lapis, emas | atas

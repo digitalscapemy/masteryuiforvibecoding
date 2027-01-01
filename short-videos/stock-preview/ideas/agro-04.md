@@ -1,0 +1,52 @@
+# agro-04: buah jarang (G0151–G0200)
+
+- G0151-SalakSnakefruit: salak kulit ular | sisik terkupas dan menutup | gelap | dekat | makro sisik 3D | coklat, krim | kanan
+- G0152-JabuticabaTrunk: jabuticaba berbuah pada batang | buah membesar hitam dan pulih | batang pokok | dekat | gradient berkilat | ungu hitam, hijau | kiri
+- G0153-RambaiStrings: tangkai rambai berjuntai | untaian bergoyang, buah bercahaya | bawah kanopi | rendah | cat air | kuning langsat, hijau | bawah
+- G0154-CempedakPull: isi cempedak ditarik dari teras | ulas terkeluar bergilir | kulit terbuka | atas | clay | kuning telur, hijau | kanan
+- G0155-AmbarellaSpikes: kedondong belah biji berserabut | belahan berputar, serabut bersinar | latar hijau | depan | riso | hijau limau, kuning | kiri
+- G0156-WaterAppleBells: jambu air merah jambu seperti loceng | berayun berdenting, titis embun | dahan | depan | flat Jepun moden | merah jambu, hijau | atas
+- G0157-BilimbiCauliflory: belimbing buluh pada batang | tumbuh dari bunga jadi buah | batang | dekat | ilustrasi botani | hijau pucat, maroon | kanan
+- G0158-SapodillaTurn: ciku dibelah menampakkan isi | potongan membuka dan berputar | papan batu | tiga suku | still life gelap | perang, madu | kiri
+- G0159-MiracleBerry: buah ajaib menukar masam jadi manis | gelombang warna limau bertukar | abstrak | rata | infografik rasa | merah, kuning, merah jambu | atas
+- G0160-AckeePods: ackee terbuka tiga | pod membuka, biji hitam berkilau | dahan | depan | poster tropika | merah, krim, hitam | kiri
+- G0161-BlackSapote: sapote hitam isi puding coklat | sudu mengaut pusaran | mangkuk | atas | gradient cecair | hijau, coklat gelap | kanan
+- G0162-CanistelGlow: canistel seperti titis emas | buah berputar, zarah kuning | studio | depan | low-poly 3D kiraan sendiri | kuning telur, biru | kiri
+- G0163-FeijoaCrossSection: irisan feijoa | irisan berbaris beranjak bayang | penuh bingkai | atas | corak ulang | hijau botol, krim | penuh
+- G0164-TamarilloHang: tamarillo belah dua | separuh berputar, biji berpusar | latar | depan | art deco | merah darah, jingga | atas
+- G0165-PhysalisLantern: physalis kelopak kertas | kelopak jadi rangka jala, buah menyala | gelap | dekat | line art bercahaya | jingga, hitam | kiri
+- G0166-Naranjilla: naranjilla daun berbulu ungu | daun terbuka, buah berputar | kebun Andes | atas | papercut | jingga, ungu, hijau | tepi
+- G0167-KiwanoSplit: kiwano bertanduk dibelah | biji jeli hijau berdenyut keluar | latar terang | depan | 3D-look gradient | jingga, hijau neon | kanan
+- G0168-BuddhasHand: sitrun jari Buddha | jari membuka menutup seperti sotong | latar lilac | depan | surreal minimal | kuning, lilac | kiri
+- G0169-FingerLimeCaviar: limau kaviar | mutiara terkeluar dari hujung buah | piring hitam | dekat | partikel sfera | merah jambu, hijau, hitam | kanan
+- G0170-YuzuOnsen: yuzu dalam tab kayu | terapung berputar, wap | tab hinoki | atas | woodblock | kuning, biru nila | tepi
+- G0171-MedlarFrost: medlar musim sejuk | embun beku tumbuh pada buah, daun gugur | dahan | dekat | engraving berwarna | perang, biru ais | kanan
+- G0172-QuinceBloom: kuins dengan bulu halus | bunga ke buah berputar dalam cakera | taman | rata | art nouveau | kuning pudar, hijau, pink | tepi
+- G0173-LoquatCeramic: loquat pada pinggan seramik | dahan tumbuh atas glasir, retak halus berkilau | pinggan | atas | lukisan porselin | jingga, biru putih | tepi
+- G0174-MulberryStain: mulberi jatuh meninggalkan titik warna | titisan mekar jadi corak | kain putih | atas | tompok dakwat | ungu, merah | kiri
+- G0175-JujubeString: jujube berkedut mengering | licin jadi kedut dan kembali | dulang anyaman | atas | sulaman | merah bata, jerami | tepi
+- G0176-SeaBuckthorn: sea buckthorn sarat beri | beri menyala berturutan sepanjang dahan | pantai pasir | sisi | titik pointilisme | jingga, biru perak | kiri
+- G0177-CloudberryBog: cloudberry atas paya utara | kabus, beri membengkak, pepatung | paya | rendah | gouache lembut | ambar, lumut | atas
+- G0178-GooseberryXray: gooseberry lut sinar | urat bercahaya, biji berputar di dalam | latar terang | makro | x-ray lut sinar | hijau limau, putih | kanan
+- G0179-RedcurrantChandelier: redcurrant seperti candelier | tangkai berputar memantul cahaya | ruang gelap | depan | kaca berkilat | merah delima, hitam | kiri
+- G0180-ElderberryUmbel: elderberry payung | tangkai bercabang mengembang fraktal | latar kertas | depan | cyanotype | biru prusia, putih | atas
+- G0181-PawpawRiver: pawpaw Amerika tepi sungai | buah jatuh atas air, riak | tebing sungai | sisi | flat landskap | hijau, lumpur, kuning | atas
+- G0182-AkebiaPod: akebia ungu membuka | pod terbelah tunjuk isi putih | pergola | depan | lukisan dakwat warna | ungu, putih, hijau | kanan
+- G0183-MonsteraFruit: buah monstera menanggalkan heksagon | heksagon gugur berperingkat | latar tropika | depan | heksagon geometri | hijau, krim | kiri
+- G0184-TamarindPod: polong asam jawa | kulit pecah mengelupas, pulpa | papan | atas | ukiran kayu relief | perang, karamel | kanan
+- G0185-BaobabFruit: buah baobab pecah jadi serbuk | serbuk putih tertabur, kulit terbuka | batu | depan | partikel serbuk | hijau zaitun, putih, terakota | atas
+- G0186-AcaiPalm: palma acai | tandan berayun, hujan petang, beri jatuh ke bakul | tebing Amazon | sisi | pixel art | ungu, hijau | kiri
+- G0187-CupuacuPulp: cupuacu dan pulpa putih | belahan berputar, biji bergerak | daun | atas | blueprint | biru, putih | kanan
+- G0188-GuaranaEyes: guarana seperti mata | buah membuka menunjukkan biji bulat, ikut bergilir | sulur | depan | pop grafik | merah, putih, hitam | penuh
+- G0189-PitangaRibs: pitanga berusuk | berputar 3D, warna hijau ke merah | latar pic | depan | 3D rusuk kiraan sendiri | merah, hijau | kiri
+- G0190-IceCreamBean: inga pod seperti kapas | pod panjang terzip, kapas mengembang | rata | atas | felt | hijau, putih | atas
+- G0191-BaelShell: bael kulit kayu | retak bercahaya, isi madu meleleh | meja batu | depan | keratan rentas | zaitun, ambar | kiri
+- G0192-JamunSplash: jambolan jatuh dalam air | percikan ungu, awan warna | tangki kaca | sisi | fizik percikan | ungu, putih | atas
+- G0193-KarondaPink: karonda merah putih berduri | buah bertukar putih ke merah | dahan | dekat | batik | merah jambu, hijau, nila | tepi
+- G0194-SantolCotton: sentul isi kapas | kupasan berputar membuka | latar | tiga suku | flat isometrik | kuning jingga, putih | kiri
+- G0195-LonganEye: longan mata naga | kulit terkupas, biji bersinar dalam isi | dulang hitam | dekat | lut cahaya realistik | coklat, mutiara | kanan
+- G0196-TarapSpheres: tarap Borneo isi bebola | bebola putih berombak dalam kulit | rumah panjang | atas | bentuk bulat abstrak | coklat hijau, putih | kanan
+- G0197-HalaKeys: buah pandanus hala | kunci buah tertanggal meletup radial | pantai | depan | kaleidoskop | jingga, hijau, biru | tepi
+- G0198-PricklyPear: buah kaktus berduri | buah tumbuh pada pad, bunga buka | dinding adobe | sisi | mozek | magenta, hijau, teal | kanan
+- G0199-KepelTrunk: kepel istana pada batang | buah berputar, wangi beralun | halaman jawa | dekat | wayang kertas | coklat, emas, ungu | kanan
+- G0200-BarberryThorns: barberi merah berderet | dahan melengkung, embun jatuh, burung hinggap | pagar musim luruh | sisi | garis tebal Skandinavia | merah, kuning, hitam | atas

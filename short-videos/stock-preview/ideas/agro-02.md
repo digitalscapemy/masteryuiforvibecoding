@@ -1,0 +1,52 @@
+# agro-02: unggas, arnab, lebah, ulat sutera, ternakan luar biasa (G0051–G0100)
+
+- G0051-SilkieChicken: ayam Silkie berbulu kapas | mengembang dan mengecil seperti pom-pom | latar pastel | depan | bulu prosedural lembut | putih, biru nila | kanan
+- G0052-PolishCrest: ayam Poland berjambul besar | jambul terbuai angin kipas | pentas salun | profil | kartun fesyen | hitam, emas, merah jambu | kiri
+- G0053-CemaniNight: ayam Cemani serba hitam | kilauan hijau ungu mengalir pada bulu | latar hitam | profil | scratchboard berwarna | hitam, hijau minyak | kiri
+- G0054-OnagadoriTail: ayam Onagadori ekor sangat panjang | ekor mengalir seperti air terjun | tenggeran tinggi | sisi | woodblock | hitam, putih, vermilion | kiri
+- G0055-SeramaPose: ayam Serama kecil dada tegak | bermegah, sayap getar, pentas berputar | pentas mini | sisi | clay | kuning, merah | kanan
+- G0056-SebrightLace: bulu renda Sebright bertindih | sisik bulu terangkat beralun | penuh bingkai | rata | corak sisik | perak, hitam, emas | penuh
+- G0057-FrizzleSpin: ayam Frizzle bulu melengkung ke luar | bulu berputar seperti kelopak dahlia | abstrak | atas | geometri radial | jingga, krim | tepi
+- G0058-AraucanaEggs: telur Araucana biru hijau | telur berputar dalam kotak, warna bertukar | kotak telur | atas | knolling 3D lembut | biru, zaitun, merah jambu | atas
+- G0059-RedJunglefowl: ayam hutan merah berkokok | bulu leher mengembang, daun bergerak | hutan buluh | sisi | gouache tropika | merah api, hijau tua | kiri
+- G0060-IndianRunners: itik Indian Runner tegak berbaris | berlari anak terburu-buru | lorong kebun anggur | sisi | flat ceria | krim, hijau, coklat | atas
+- G0061-MuscovyLinocut: itik serati bermuka merah | mengibas ekor, riak air | kolam kampung | sisi | linocut | hitam, merah, hijau | kanan
+- G0062-SebastopolGoose: angsa Sebastopol bulu kerinting | bulu beralun reben, mengangkat leher | latar studio | sisi | garis pilin reben | putih, lavender | kiri
+- G0063-EmuFootrace: kaki emu melangkah laju | langkah besar, debu merah | ladang tanah merah | makro rendah | flat retro | karat, biru | atas
+- G0064-RheaPampas: rhea dalam pampas grass | bulu sayap dibuka tutup, rumput berbulu | dataran pampas | sisi | cat air | kelabu, emas | atas
+- G0065-FantailPigeon: merpati ekor kipas | ekor mengipas terbuka tertutup | tingkap rumah merpati | depan | papercut | putih, kobalt | tepi
+- G0066-PigeonRelease: bakul merpati pulang dibuka | penutup bakul buka, merpati terbang keluar | bukit pagi | sisi | poster retro | biru, krim, merah | atas
+- G0067-MulberrySilkworm: ulat sutera makan daun mulberi | gigitan membuang daun, daun tumbuh semula | dulang daun | atas dekat | makro gradient | hijau, putih | kanan
+- G0068-SilkReeling: kepompong dikelupas jadi benang sutera | gelendong berputar, kokun menari dalam air | bengkel | sisi | ilustrasi teknikal hangat | emas, biru gelap | atas
+- G0069-SilkMoth: rama-rama sutera keluar dari kokun | sayap mengembang dan bergetar | ranting | dekat | line art emas | hitam, emas | kiri
+- G0070-CocoonLattice: kokun dalam rangka bulat bambu | rangka berputar, kokun menyala | rumah sutera | depan | geometri grid | kuning pucat, coklat | tepi
+- G0071-AngoraRabbit: arnab Angora seperti bola kapas | telinga bergerak, bulu ditiup, hidung kembang | rumput | depan | bulu prosedural rim | kelabu, pic | kiri
+- G0072-LopEarTeacup: arnab telinga labuh dalam cawan | telinga berayun, cawan bergoyang | meja kebun | depan | cat air | krim, rose, hijau | kanan
+- G0073-RabbitGeometry: arnab Flemish Giant daripada bulatan | bulatan binaan berputar membentuk arnab | kertas | sisi | binaan geometri | biru tua, jingga | kanan
+- G0074-ChinchillaDust: chinchilla mandi debu | berguling dalam mangkuk, debu berpusar | kandang kayu | depan | partikel lembut | kelabu biru, pasir | atas
+- G0075-BeeWaggleDance: tarian waggle lebah | lebah buat angka lapan, sudut matahari | permukaan sarang | atas | infografik | kuning, hitam | kanan
+- G0076-QueenBeeCourt: ratu lebah dan pengiring | pengiring mengelilingi berputar | sarang | atas | mozek heksagon | ambar, hitam | tepi
+- G0077-StrawSkeps: sarang lebah jerami skep dalam dinding batu | lebah keluar masuk, lavender beralun | taman biara | depan | gouache | jerami, ungu | atas
+- G0078-LangstrothExploded: peti sarang Langstroth terurai | lapisan terpisah naik dan bercantum | studio | isometrik | exploded view | putih, kuning, hijau muda | kiri
+- G0079-HoneyExtractor: pengempar madu | bingkai berputar, madu meleleh pada dinding dan keluar paip | bilik madu | keratan | keratan rentas | keluli, ambar | kanan
+- G0080-BeeSmoker: pengasap lebah tembaga | belos mengepam, asap bergulung | atas peti sarang | sisi | engraving | sepia, tembaga | kanan
+- G0081-HoneyCliff: sarang lebah gergasi pada tebing | gelombang kilauan kawanan, tangga tali | tebing gunung | rendah | flat dramatik | batu kelabu, emas | kiri
+- G0082-BeeskepHexBloom: heksagon berlilin dibina satu demi satu | sel lilin tumbuh dan terisi | abstrak | rata | abstrak geometri | putih, madu | kiri
+- G0083-ReindeerLichen: rusa kutub ternakan mengais salji | kepala turun, salji terpercik, aurora | tundra | sisi | ilustrasi malam | hijau aurora, biru | atas
+- G0084-MuskOxWind: lembu kesturi berbulu labuh | bulu labuh ditiup, salji mendatar | tundra | depan tiga suku | sapuan garis | coklat, ais | kiri
+- G0085-VicunaAltiplano: vicuna di altiplano | berlari, gunung berapi, telaga garam | dataran tinggi | sisi | low-poly | terakota, turkuois | atas
+- G0086-BisonPrairie: bison ternakan di prairie | nafas, kepala mengibas, ribut jauh | prairie | profil | risograph | coklat, kuning, biru | kanan
+- G0087-BactrianFelt: unta bakteria dua bonggol berbulu | berjalan, jumbai berayun | padang Gobi | sisi | kain felt | unta, merah, biru | atas
+- G0088-FalabellaPony: kuda miniatur Falabella lompat palang | melompat palang bunga berulang | padang | sisi | origami | kuning, biru laut | atas
+- G0089-CochinealCactus: serangga cochineal pada kaktus | titik putih merekah, warna karmin meresap | ladang nopal | dekat | reka bentuk tekstil | karmin, hijau | kiri
+- G0090-CricketFarm: ladang cengkerik dalam rak karton | cengkerik melompat, antena bergerak | rak telur kadbod | depan keratan | isometrik | kelabu, limau | atas
+- G0091-SoldierFlyCycle: kitar lalat askar hitam | sisa jadi larva jadi suapan, roda berputar | diagram | rata | infografik bulat | hijau, ungu tua | tengah
+- G0092-CapybaraBath: capybara berendam dengan limau | terapung, wap, limau berputar | kolam panas ladang | depan | kawaii flat | teal, jingga | atas
+- G0093-GuanacoContour: guanaco daripada garis kontur | garis beralun melalui badan | abstrak | profil | garis kontur | putih, hijau tua | kanan
+- G0094-HenDustBath: ayam betina mandi debu | sayap mengipas debu, lubang tanah | halaman | atas | kartun tekstur | perang, putih | kanan
+- G0095-RoosterComb: balung ayam jantan seperti gunung | balung bergoyang, mata berkedip | makro | profil dekat | bentuk besar minimal | merah, turkuois | atas
+- G0096-CochinFeet: kaki ayam Cochin berbulu | melangkah tap dance, bayang | pentas kayu | dekat rendah | vaudeville poster | kuning, merah, hitam | atas
+- G0097-HenPendulum: mainan ayam mematuk dayung kayu | ayam mematuk bergilir ditarik bandul | meja mainan | atas tiga suku | mainan kayu rakyat | merah, kayu, biru | atas
+- G0098-FeatherAnatomy: struktur bulu pelepah | barbul zip buka dan cantum | latar gelap | dekat | sains makro | biru, ungu | kanan
+- G0099-EggShadowPlay: sebutir telur seramik berdiri | bayang bertukar bentuk ayam dan itik | dinding studio | depan | still life minimal | krim, biru | kiri
+- G0100-FlockQuilt: kuilt tampal unggas | petak terbalik menunjukkan ayam, itik, angsa | kain | rata | kuilt tampalan | merah, biru, krim | penuh
