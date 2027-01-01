@@ -23,7 +23,6 @@ const PA = (c: Ctx, d: string, f?: Paint | null, s?: Paint | null, w = 2) => { c
 const ks = (g: CanvasGradient, k: string[]) => { k.forEach((v, i) => g.addColorStop(i / (k.length - 1), v)); return g; };
 const LG = (c: Ctx, x0: number, y0: number, x1: number, y1: number, ...k: string[]) => ks(c.createLinearGradient(x0, y0, x1, y1), k);
 const RG = (c: Ctx, x: number, y: number, r: number, ...k: string[]) => ks(c.createRadialGradient(x, y, 0, x, y, r), k);
-const GL = (c: Ctx, x: number, y: number, r: number, h: string, a = 0.5) => { c.fillStyle = RG(c, x, y, r, al(h, a), al(h, a * 0.35), al(h, 0)); c.fillRect(x - r, y - r, r * 2, r * 2); };
 const T = (c: Ctx, x: number, y: number, r: number, k: number, f: () => void, ky = k) => { c.save(); c.translate(x, y); c.rotate(r); c.scale(k, ky); f(); c.restore(); };
 const SH = (c: Ctx, x: number, y: number, w: number, h: number, r: number, b: number, a = 0.25, k = '#000000') => { const n = 18; for (let i = 0; i < n; i++) { const q = b * (1 - (2 * i) / (n - 1)); R(c, x - q, y - q, w + q * 2, h + q * 2, Math.max(0, r + q), al(k, (a / n) * 1.35)); } };
 const SE = (c: Ctx, x: number, y: number, a: number, b: number, o = 0.35, k = '#000000') => T(c, x, y, 0, a / 100, () => { c.fillStyle = RG(c, 0, 0, 100, al(k, o), al(k, o * 0.6), al(k, 0)); c.fillRect(-100, -100, 200, 200); }, b / 100);
@@ -45,7 +44,7 @@ const draw = (c: Ctx, t: number) => {
   c.fillStyle = RG(c, 800, 500, 1400, '#1f6b4c', '#135038', '#0a3323'); c.fillRect(0, 0, W, H); A(260, (i) => { const x = (i * 139) % 1960, y = (i * 263) % 1100; L(c, [[x, y], [x + 26, y - 9]], al(i % 2 ? '#3f9a72' : '#062619', 0.14), 5); });
   const o = kf(t, [[0.04, 0], [0.32, 1], [0.58, 1], [0.88, 0]]), X = 760, Y = 1120;
   IN.forEach((n, i) => { const a = (i - 3) * lp(0.012, 0.235, sm(o, i * 0.02, 0.84 + i * 0.02)), hv = pulse(t, 0.34 + i * 0.035, 0.022) * 54, w = 330, h = 520; T(c, X, Y, a, 1, () => { const y = -920 - hv; SH(c, -w / 2 + 10, y + 20, w, h, 30, 26, 0.5, '#03140c'); R(c, -w / 2, y, w, h, 30, LG(c, -w / 2, y, w / 2, y + h, '#fffdf7', '#efe7d6')); R(c, -w / 2 + 3, y + 3, w - 6, h - 6, 28, null, '#d9b45f', 4); R(c, -w / 2 + 24, y + 26, w - 48, 210, 20, LG(c, -w / 2, y, w / 2, y + 230, mx(KC[i], '#ffffff', 0.28), KC[i])); C(c, 0, y + 131, 62, al('#ffffff', 0.2)); IC(c, n, 0, y + 131, 36, '#ffffff'); R(c, -w / 2 + 28, y + 266, 180, 20, 10, '#4b4a45'); TX(c, -w / 2 + 28, y + 306, [250, 220, 150], '#d8cfbd', 11, 26); R(c, -w / 2 + 28, y + 430, w - 56, 54, 27, KC[i]); R(c, -50, y + 452, 100, 11, 5, '#ffffff'); }); });
-  GL(c, X, 1090, 200, '#02100a', 0.6); C(c, X, Y - 30, 0, '#d9b45f'); SE(c, 1610, 920, 150, 40, 0.5, '#03140c'); A(3, (i) => { const y = 860 - i * 16; EL(c, 1600, y + 20, 110, 40, '#8f6a22'); EL(c, 1600, y + 8, 110, 40, '#d9b45f'); EL(c, 1600, y + 8, 84, 29, null, '#a87f30', 4); }); GR(c, 0.1);
+ SE(c, 1610, 920, 150, 40, 0.5, '#03140c'); A(3, (i) => { const y = 860 - i * 16; EL(c, 1600, y + 20, 110, 40, '#8f6a22'); EL(c, 1600, y + 8, 110, 40, '#d9b45f'); EL(c, 1600, y + 8, 84, 29, null, '#a87f30', 4); }); GR(c, 0.1);
 };
 
 export const U0053CardFan: React.FC = () => {
