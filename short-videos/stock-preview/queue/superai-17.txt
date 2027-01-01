@@ -1,0 +1,10 @@
+Z0801-EraElevator
+Z0802-DuneDoorways
+Z0803-JuliaCoral
+Z0804-BirdTessellation
+Z0805-FourGravityRoom
+Z0806-DayNightCube
+Z0807-ImpossibleTriangle
+Z0808-KleinBottle
+Z0809-PageTurnWorld
+Z0810-FlatlandSphere
