@@ -18,3 +18,8 @@ P0917-SquirrelSprint
 P0918-OwlNightRide
 P0919-FlamingoPeloton
 P0920-TurtleCargo
+P0921-MonkeyBmx
+P0922-RobotMechanic
+P0923-DogTrailer
+P0924-MouseCheeseWheels
+P0925-OctopusCycle
