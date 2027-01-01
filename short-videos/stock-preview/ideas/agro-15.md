@@ -1,0 +1,51 @@
+# agro-15: akuakultur dan laut (G0701–G0750)
+- G0701-SeaCucumber: timun laut ternakan di dasar | tentakel menyapu pasir, badan beralun | dasar laut | sisi | claymation | ungu, pasir | atas
+- G0702-AbaloneShell: cangkerang abalone berkilau dalaman | kilau pelangi bergerak | batu | top-down | iridesen canvas | hijau, merah jambu | kiri
+- G0703-GeoduckTubes: tiub tanaman geoduck di pantai surut | sifon memancut bergilir | pantai lumpur | serong atas | grid grafik | kelabu, jingga | atas
+- G0704-SeahorseRope: kuda laut berpaut pada tali ternakan | sirip bergetar, melentur | tangki | sisi | cat air | koral, pirus | kiri
+- G0705-CoralNurseryTree: pokok paip semaian karang | serpihan karang berayun | terumbu | sisi | gradient bawah air | biru, merah jambu | kanan
+- G0706-SpongeLine: span mandi laut pada tali | jet air keluar dari osculum | Zanzibar | depan | pointilisme | kuning, biru | atas
+- G0707-GiantClamMantle: mantel kima raksasa | bibir beralun, bintik menyala | ladang karang | top-down makro | neon biologi | biru elektrik, ungu | atas
+- G0708-LobsterPot: perangkap udang karang dengan pelampung | udang karang keluar masuk, sesungut | dasar berbatu | keratan laut | papercut laut | merah, biru tua | langit
+- G0709-CrayfishBurrow: krayfis mengangkat sepit di liang lumpur | sepit buka tutup | tepi kolam | depan | linocut | merah, hitam | atas
+- G0710-EelPipes: belut menjenguk dari paip kolam | keluar masuk bergilir | tangki belut | depan grid | komik lucu | kuning, hijau | jalur atas
+- G0711-GrouperCleaner: kerapu dengan udang pembersih | mulut menganga, udang menari | gua karang | dekat | ilustrasi bertekstur | marun, tosca | kiri
+- G0712-TunaStreamlines: tuna sirip biru dengan garis arus | ekor memecut, pusaran | laut lepas | sisi | visual aerodinamik | biru dakwat, oren | bawah
+- G0713-TroutRaceway: laluan konkrit trout bertingkat | arus dan trout melawan arus | lembah | isometrik | isometrik | kelabu, hijau | atas kiri
+- G0714-CarpPolyculture: kolam lapisan spesies kap | tiap lapis berenang arah berlainan | kolam | keratan | papercut berlapis | hijau, emas | atas
+- G0715-FloatingHousePens: rumah terapung dengan sangkar bawah | rumah terumbang, ikan bawah | Tonle Sap | separuh air | gouache | biru pudar, merah | langit
+- G0716-FykeNetWire: pukat fyke bergelung tirus | wireframe berputar, ikan masuk | ruang | 3D | wireframe 3D | hitam, sian | tepi
+- G0717-PurseSeine: bot melingkar pukat jerut | bulatan pukat menutup dan buka | laut | udara | grafik udara minimal | biru, putih | luar bulatan
+- G0718-EchoSounder: skrin pengesan gema ikan | lengkung gema bergulir | bot | UI | UI sonar | hitam, pelangi | atas
+- G0719-FishingFloats: pelampung kaca dan gabus berwarna | terumbang di permukaan | pelabuhan | dekat | 3D glossy | pelbagai | atas
+- G0720-OutriggerShadows: perahu cadik atas air cetek jernih | bayang dan kaustik bergerak | Filipina | top-down | kaustik canvas | pirus, putih | kanan
+- G0721-TrawlerHarbor: pelabuhan pukat tunda berwarna | tiang berayun, pantulan pecah | subuh | sisi | flat pastel | merah jambu, biru | langit
+- G0722-GullsTrawler: camar mengikuti bot pukat | sayap mengepak, buih | laut kelabu | belakang | sapuan berus | kelabu, putih | langit
+- G0723-OtterClam: memerang terapung membuka kepah | mengetuk, terbuai | teluk kelp | atas | kartun comel | teal, coklat | kanan
+- G0724-PelicanPost: pelikan atas tiang jeti kolam | paruh mengembung, ikan lompat | kolam | sisi | geometri tegas | oren, putih, biru | kiri
+- G0725-CormorantDive: burung kosa menyelam mengejar ikan | menyelam gelembung | sungai | bawah air | Art Nouveau | hitam, emas, hijau | kanan
+- G0726-NoriFrames: helaian nori atas bingkai jemur | helaian beralun bergilir | Jepun | serong grid | grafik Jepun | hitam hijau, kayu | atas
+- G0727-KelpSpool: gelendong benih kelp dalam tangki | benih berbulu tumbuh, gelendong pusing | makmal | depan | produk makmal | kuning, putih | kiri
+- G0728-AgarCubes: kiub agar-agar rumpai laut bergoyang | menggigil, memantul | meja | sisi | 3D jeli | merah jambu, hijau | atas
+- G0729-TrophicFarm: ladang laut multi-trofik ikan kerang kelp | nutrien mengalir antara aras | laut | keratan | infografik rata | biru, kuning | atas
+- G0730-OffshorePlatform: pelantar ternakan gergasi semi-tenggelam | ombak besar, lampu, pelampung | laut utara | isometrik | render malam | nila, jingga | langit
+- G0731-RasLoop: sistem air kitar semula tangki penapis UV | air mengelilingi paip | dalam gudang | isometrik paip | jalur paip | putih, biru, kuning | atas
+- G0732-DrumFilter: penapis dram putar | dram berpusing, pancut balik | loji | keratan depan | mekanikal 3D | keluli, hijau | kanan
+- G0733-BioMedia: media bioreaktor roda plastik berguling | berputar dalam buih | reaktor | makro | 3D canvas | putih, aqua | penuh
+- G0734-ProteinSkimmer: lajur buih penyingkir protein | buih naik ke cawan | tangki | makro menegak | kaca akrilik | violet, putih | kiri
+- G0735-RotiferCrown: rotifer makanan hidup larva | mahkota silia berputar | titis air | mikroskop | darkfield | emas, hitam | kanan
+- G0736-ArtemiaHatch: artemia menetas dari sista | berenang berdenyut | tangki kon | makro | ilustrasi lembut | jingga, biru muda | atas
+- G0737-DiatomJewels: diatom cangkang silika bersimetri | berputar silih ganti | slaid | grid radial | kaleidoskop | emas, teal | penuh
+- G0738-JellyBloom: kawanan obor-obor dekat pukat | loceng mengembang, tentakel | laut malam | sisi | cahaya lutsinar | ungu, biru | bawah
+- G0739-PlanktonSwirl: mekar plankton dari satelit | pusaran mengalir | lautan | satelit | aliran canvas | zamrud, biru tua | penuh
+- G0740-MangroveNursery: anak bakau dalam tiub buluh | pasang surut, ketam rebab | pesisir | sisi | batik tulis | hijau, sogan | langit
+- G0741-SeagrassDugong: duyung meragut rumput laut | meragut, debu pasir | padang rumput laut | sisi | sulaman | hijau, biru | atas
+- G0742-StoneTidalWeir: empangan batu perangkap pasang | air surut dedahkan dinding berlingkar | pulau | udara | mozek batu | hitam, pirus | kanan
+- G0743-SaltPyramid: kristal garam piramid berongga | tangga kristal tumbuh, berputar | air masin | makro | geometri kristal | putih, merah jambu | kiri
+- G0744-FishOnIce: ikan segar atas ais hancur | kilau bergerak, wap sejuk | pasar | top-down | still life grafik | perak, merah | tepi
+- G0745-SardineTin: tin sardin terbuka | penutup bergulung, ikan tersusun | meja | top-down | pop art | merah, kuning, biru | kanan
+- G0746-XrayFish: ikan dalam sinar-X berenang | tulang belakang melentur | filem | sisi | x-ray | hitam, biru pucat | atas
+- G0747-CaviarTin: telur kaviar dalam tin | sudu mutiara, kilau menyapu | ais | makro atas | mewah gelap | hitam, emas | kanan
+- G0748-OysterReefFilter: terumbu cangkerang tiram menapis air | keruh jadi jernih | muara | keratan | perbandingan dua sisi | keruh, biru | atas
+- G0749-RobotFishPatrol: ikan robot memeriksa jaring | badan bersegmen, imbasan | sangkar laut | sisi | sci-fi bersih | putih, oren, biru | atas
+- G0750-FishTessellation: teselasi ikan berselang warna | ikan berenang bertentangan | abstrak | rata | teselasi | koral, nila | penuh

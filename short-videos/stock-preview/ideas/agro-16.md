@@ -1,0 +1,51 @@
+# agro-16: perosak, penyakit, perlindungan, serangga berguna (G0751–G0800)
+- G0751-LocustCloud: awan belalang juta melintasi ladang | kawanan beralun | savana | luas | canvas kawanan | kuning, hitam | bawah
+- G0752-LacewingEggs: lacewing hijau dan telur bertangkai | sayap membuka, telur bergoyang | daun | makro | garis halus lutsinar | pudina, emas | kanan
+- G0753-HoverflyYarrow: lalat bunga terapung atas yarrow | terapung, sayap kabur | tepi ladang | sisi | botani cat air | putih, kuning | kiri
+- G0754-TrichogrammaEgg: tebuan halus memparasit telur rama-rama | berjalan atas telur berjalur | daun | mikro | SEM warna palsu | ungu, emas | kiri
+- G0755-RhinoBeetle: kumbang badak pada pelepah kelapa | tanduk mengangkat, sayap buka | kelapa | atas | Art Deco | hitam, emas, hijau | tepi
+- G0756-WeevilBucket: perangkap baldi kumbang merah sawit | kumbang jatuh dalam corong | ladang sawit | keratan | keratan rata | merah, hijau | kanan
+- G0757-PheromonePlume: perangkap delta dengan jaluran feromon | rama-rama zigzag ikut bau | dusun senja | sisi | partikel asap | ungu, putih | kiri
+- G0758-StickyCards: kad melekat kuning biru dengan lalat putih | serangga terbang hinggap | rumah hijau | depan | flat grafik | kuning, biru | kanan
+- G0759-FruitFlyBait: perangkap kaca lalat buah | lalat masuk dari bawah, cecair beriak | pokok mangga | dekat | kaca vintaj | madu, hijau | kiri
+- G0760-MothMandala: mandala sayap rama-rama perosak | sayap buka tutup berputar | abstrak | radial | kaleidoskop | coklat, pic | penuh
+- G0761-LeafMinerTrail: ulat pelombong melukis jejak dalam daun | garisan memanjang dan pudar | daun | makro | satu garis | hijau, putih | kanan
+- G0762-PredatoryMite: hama pemangsa memburu hama labah | kejar berpusing | permukaan daun | mikro | permainan mikro 3D | jingga, hijau | sudut
+- G0763-AntsAphids: semut menternak kutu daun | semut memerah titis madu | batang | sisi | ukiran kayu lucu | hitam, hijau, merah | langit
+- G0764-PotatoBeetles: kumbang kentang berjalur | berjalan bersilang atas daun | corak | top-down | corak pop | kuning, hitam, hijau | penuh
+- G0765-ShieldBug: pepijat perisai bersegi | bahagian berkilau, sesungut | latar polos | atas | low-poly | zamrud, tembaga | kiri
+- G0766-StemBorer: ulat pengorek dalam batang jagung | mengorek naik, habuk keluar | batang dibelah | keratan | x-ray warna | hijau, krem | kanan
+- G0767-CutwormNight: ulat pemotong malam di pangkal anak benih | melingkar dan menjulur, bulan | batas | aras tanah | noir bayang | biru tua, perak | langit
+- G0768-InchwormTwig: ulat jengkal mengukur ranting | melengkung dan meregang | ranting | sisi | minimal | hijau limau, pic | atas
+- G0769-GrasshopperStrobe: belalang melompat berbilang imej | lengkung lompat berturutan | padang | sisi | strobo | hitam, hijau neon | atas
+- G0770-GroundBeetle: kumbang tanah logam meronda | berlari enam kaki atas tanah | batas | top-down | logam iridesen | ungu hijau, tanah | tepi
+- G0771-DragonflyPaddy: pepatung meronda atas sawah | hinggap dan berlegar | sawah | dekat | kaca warna | merah, hijau, biru | kanan
+- G0772-EarwigPot: pasu terbalik berisi jerami untuk cocopet | cocopet keluar masuk | kebun | depan | kartun comel | terakota, hijau | kanan
+- G0773-ToadTongue: katak puru menangkap siput bulan | lidah menjulur pantas | batas salad | sisi | buku cerita | coklat, hijau | atas
+- G0774-KestrelHover: helang kecil terapung mencari tikus | sayap menggeletar, ekor kipas | atas ladang | bawah | minimal langit | karat, biru | kiri
+- G0775-RatGuardStilts: cakera penghalang tikus pada tiang jelapang | tikus naik, tergelincir | kampung | sisi | komik rata | kuning, coklat | langit
+- G0776-RiceSnake: ular sawah meliuk antara rumpun | badan mengalir bersisik | sawah | top-down | batik | nila, emas | sudut
+- G0777-ReflectiveTape: pita pemantul penghalau burung | berpintal berkilau | ladang beri | sisi perspektif | holografik | perak pelangi, hijau | langit
+- G0778-HawkKite: layang-layang helang pada galah lentur | menjunam dan naik | ladang | sisi luas | siluet poster | merah, hitam | kiri
+- G0779-FanNozzle: muncung semburan kipas | titisan halus mengembang | makro gelap | sisi | partikel canvas | biru, putih | kiri kanan
+- G0780-KnapsackCutaway: penyembur galas dibelah | pam, tekanan, cecair naik hos | studio | 3/4 | exploded view | biru, kuning | kiri
+- G0781-NeemDrop: daun neem dan titis minyak | titis jatuh ke mangkuk, riak | meja batu | sisi | still life elegan | zaitun, emas | kanan
+- G0782-GarlicSprayBottle: botol sembur semulajadi bawang cili | botol menyembur lucu | dapur kebun | depan | kawaii | pic, hijau | kiri
+- G0783-PushPullField: susunan tanaman tolak tarik jagung | gelombang bau menolak dan menarik rama-rama | petak | isometrik | infografik isometrik | hijau, ungu, kuning | sudut
+- G0784-MarigoldGuard: marigold pelindung antara tomato | gelombang aroma konsentrik | batas | top-down | corak tekstil | oren, merah, hijau | penuh
+- G0785-FlowerStrip: jalur bunga liar antara gandum | bunga beralun, serangga melintas | ladang | udara serong | impresionis titik | emas, pelbagai | atas
+- G0786-LeafRust: pustul karat pada daun gandum | membuka dan melepas spora jingga | daun | makro | makro canvas | karat, hijau | atas
+- G0787-LesionScan: imbasan lesi daun padi | kotak pengesan bergerak | skrin | UI | UI diagnosis | gelap, hijau neon | kanan
+- G0788-PowderyMildew: tompok kulapuk putih atas daun timun | merebak dan surut | daun penuh | makro | stipple titik | hijau, putih | sudut
+- G0789-BlightZoospores: sporangia hawar melepas zoospora | berenang berekor dua | titis air | mikroskop | gradient mikroskop | limau, biru | kanan
+- G0790-MosaicVirusRod: batang heliks virus mosaik tembakau | subunit melingkar memasang | nano | 3D | molekul 3D canvas | ungu, jingga | atas
+- G0791-MosaicLeafTiles: daun berpenyakit mosaik dalam jubin | jubin hijau kuning bertukar | dinding | depan | mozek | hijau, kuning | kiri
+- G0792-PhageLanding: bakteriofaj mendarat atas bakteria hawar | kaki melentur, suntik DNA | permukaan sel | mikro | blueprint neon | sian, magenta | kiri
+- G0793-OakGall: puru oak tebuan dibelah | larva berdenyut dalam kebuk | dahan | keratan | ukiran berwarna | coklat, hijau | kanan
+- G0794-BananaWiltRing: keratan batang pisang layu fusarium | gelang vaskular bertukar warna | makmal | radial | keratan radial | krem, marun | tepi
+- G0795-CornSmut: tongkol jagung dengan puru hawar | puru mengembang berkilat | ladang | dekat | claymation | kelabu mutiara, kuning | kiri
+- G0796-WitchweedRoots: striga melekat pada akar sorgum | isyarat akar memanggil biji | bawah tanah | keratan | neon | merah jambu, hijau | atas
+- G0797-DodderCoil: tali putih parasit membelit batang | pilin memanjat | tepi kebun | dekat | pilin 3D | jingga, hijau | kiri kanan
+- G0798-SolarizeSheet: plastik solarisasi atas batas | plastik beralun, haba naik | ladang panas | perspektif | terma minimal | jingga, perak | langit
+- G0799-FlameWeeder: pembakar rumpai berbaris | lidah api menyapu rumpai | ladang lobak | sisi | api grafik | hitam, jingga | atas
+- G0800-LeafShield: daun dengan perisai heksagon imun | patogen melantun | konsep | depan | hologram heksagon | sian, hijau | tepi

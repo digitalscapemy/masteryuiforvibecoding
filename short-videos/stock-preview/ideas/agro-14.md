@@ -1,0 +1,51 @@
+# agro-14: tanah, mikrob, akar, kompos, baja (G0651–G0700)
+- G0651-MycorrhizaTrade: hifa mikoriza menukar gula dan fosforus dengan hujung akar | manik dua warna bergerak bertentangan | bawah tanah | makro | permata bercahaya | zamrud, ambar | kiri
+- G0652-RootHairZone: zon rambut akar menyerap ion | ion ditarik sepanjang rambut | antara butir pasir | makro | pastel sains | krim, biru | kanan
+- G0653-TaprootFibrous: akar tunjang lawan akar serabut | akar memanjang bergilir | plat botani | depan | plat botani lama | kertas, sepia | tengah
+- G0654-PrairieDeepRoots: akar rumput prairi tiga meter | angin atas, denyut air naik | prairi | keratan tinggi | line art halus | krem, hijau | kanan
+- G0655-RhizotronWindow: kotak rizotron kaca senget | akar tumbuh di belakang kaca, pengimbas | makmal | 3/4 | produk 3D makmal | putih, hitam tanah | kiri
+- G0656-SoilPoreWater: ruang liang tanah dengan selaput air dan udara | air mengalir antara agregat | mikro | keratan | sel metaball canvas | coklat, sian | sudut
+- G0657-TardigradeMoss: tardigrade berjalan atas lumut | lapan kaki melangkah | lumut kebun | sisi | claymation | persik, lumut | atas
+- G0658-SpringtailJump: kolembola melompat dengan furka | lontar dan jatuh berlengkung | lantai humus | sisi | siluet strobo | ungu, kuning | atas
+- G0659-StreptomycesCoils: rantai spora berpilin aktinomiset | pilin berputar memanjang | agar tanah | mikroskop | SEM monokrom | kelabu, biru | kiri
+- G0660-SoilAmoeba: ameba tanah menelan bakteria | pseudopod mengalir | filem air | mikroskop | lutsinar gelap | sian, magenta | kanan
+- G0661-PillbugRoll: kutu kayu bergolek jadi bola | gulung, guling, buka | bawah pasu | sisi | linocut | hitam, oren | atas
+- G0662-MillipedeWaves: gonggok dengan gelombang kaki | berjalan keliling bulatan | daun reput | top-down | felt jahitan | merah, hijau tua | tengah
+- G0663-MoleTunnel: tikus mondok menggali terowong | tanah ditolak jadi busut | bawah kebun lobak | keratan | buku cerita | coklat hangat, biru | langit
+- G0664-CicadaNymph: nimfa riang-riang bawah tanah hisap akar | merayap naik, kerdip | tanah | keratan | ukiran logam | sepia, emas | kiri
+- G0665-AntNestCast: tuangan aluminium sarang semut | berputar 360 | pameran | sisi | logam 3D | perak, hitam | kiri kanan
+- G0666-VermiTower: menara dulang vermikompos | dulang terpisah bercantum, cacing | halaman | isometrik | exploded view | hijau, hitam | kiri
+- G0667-BokashiBucket: baldi bokashi dengan pili | tekan, gelembung tapai, titis cecair | dapur | depan | flat Jepun | merah bata, krem | kanan
+- G0668-CompostBays: tiga petak kompos kayu ikut peringkat | timbunan naik turun, wap | belakang kebun | isometrik | isometrik lukisan | kayu, hijau, hitam | atas
+- G0669-WindrowTurner: jentera pembalik batas kompos | dram membaling kompos, wap | tapak kompos | sisi | industri rata | oren, kelabu | langit
+- G0670-LeafMouldSink: daun gugur tenggelam jadi humus | lapisan turun berterusan menghancur | lantai hutan | keratan | kolaj kertas | merah, coklat | kanan
+- G0671-CompostTea: pembancuh teh kompos berudara | uncang dalam balang, buih bergulung | bengkel | depan | kaca lutsinar | ambar, teal | kiri
+- G0672-RollerCrimper: penggelek rebah tanaman penutup | silinder chevron berguling atas rai | ladang | depan rendah | perspektif grafik | hijau, kuning | atas
+- G0673-TerraPreta: tanah hitam Amazon berserpih tembikar | arang berkelip, akar masuk | hutan | keratan | mozek | hitam, terakota | atas
+- G0674-SoilPigments: serbuk warna tanah dalam kuali kecil | permukaan berpusar bergilir | meja pelukis | top-down grid | knolling | oker, merah, kelabu | tepi
+- G0675-SlakeTest: ketul tanah atas jaring dalam air | satu kekal, satu hancur dan kembali | makmal | depan dua bikar | infografik kaca | biru muda, coklat | atas
+- G0676-GullyErosion: alur hakisan bercabang di cerun | air coklat mengalir bercabang | bukit gondol | isometrik blok | blok terrain | oker, karat | kiri
+- G0677-KeylineContours: bajak ikut kontur keyline | jalur beralun mengalir | bukit | udara | op-art | hijau, krem | penuh
+- G0678-ClayLattice: kepingan mineral lempung bertukar kation | ion keluar masuk antara lapisan | nano | isometrik | molekul 3D | biru, merah, kuning | kanan
+- G0679-PhLitmus: jalur litmus tanah bertukar warna | kertas dicelup, skala warna bergerak | pinggan uji | top-down | flat infografik | pelangi, putih | atas
+- G0680-NutrientTriad: tiga bola nutrien mengelilingi anak pokok | orbit dan denyut | studio | depan | 3D glossy | biru, oren, ungu | tepi
+- G0681-FertilizerPrills: butir baja berwarna bergolek | arus butir berputar | makro | atas | partikel canvas | biru, putih, merah | penuh
+- G0682-SpreaderDiscs: dua cakera penabur baja | kipas butir bertindih | ladang hijau muda | top-down | grafik udara | hijau, kuning | atas
+- G0683-DribbleBar: lengan hos titis baja cecair | jalur gelap mengalir antara baris | tanaman muda | belakang | riso dua warna | hijau, coklat | langit
+- G0684-GuanoIsland: pulau burung laut pengeluar guano | burung berpusing, ombak | Peru | sisi | woodblock | putih, biru tua | langit kanan
+- G0685-CoffeeGrounds: serbuk kopi mengelilingi pokok pasu | serbuk menabur pusaran dari penapis | meja | atas serong | doodle kapur | papan hitam, putih | kanan
+- G0686-RockDust: batu basalt jadi debu mineral | penggelek menghancur, debu berkilau | kuari ladang | sisi | 3D bersegi | basalt, kuning | kiri
+- G0687-PeatBogPools: kolam paya gambut sphagnum | kolam berkelip, kabus | tanah gambut | udara | corak organik | merah tembaga, hitam | penuh
+- G0688-PermafrostWedge: baji ais dalam tanah beku | ais berkilau, lapisan aktif cair beku | tundra | keratan | fasad kristal | biru ais, coklat | langit
+- G0689-MarramDune: rumput marram mengikat bukit pasir | angin, pasir menyapu, akar rizom | pantai | sisi keratan | lakaran pensel | kelabu, pasir | langit
+- G0690-VolcanoSoil: cerun gunung berapi subur berladang | asap, abu halus turun | pulau | poster | poster pelancongan | merah, hitam, hijau | langit
+- G0691-CaveRoots: akar menembusi bumbung gua kapur | air menitis dari hujung akar ke tasik | karst | dalam gua | chiaroscuro | biru gelap, emas | kiri
+- G0692-LivingRootBridge: jambatan akar hidup | akar berayun, sungai deras | hutan Meghalaya | sisi | gouache rimbun | hijau, zaitun | tengah bawah
+- G0693-RootOverRock: bonsai akar memeluk batu | daun bergoyang, kabus | dulang | sisi | dakwat sumi | hitam, merah cap kosong | kiri
+- G0694-DaikonHardpan: lobak putih memecah lapisan keras tanah | menolak turun, tanah retak | ladang | keratan | poster konstruktivis | merah, krem, hitam | kiri
+- G0695-NitrogenRing: kitar nitrogen udara tanah tumbuhan | atom mengelilingi gelang | konsep | depan | kertas timbul | putih, biru, hijau | tengah
+- G0696-CarbonSponge: tanah sebagai span menyedot karbon | span mengembang, gelembung masuk | studio | 3/4 | 3D lembut | coklat, pudina | kanan
+- G0697-SoilHourglass: jam pasir berisi tanah dan tunas | tanah mengalir, tunas tumbuh | studio | depan | kaca still life | coklat, hijau | kiri kanan
+- G0698-AppleEarth: epal sebagai bumi dihiris tunjuk tanah subur | hirisan terbuka tertutup berputar | konsep | depan | surreal editorial | merah, biru laut | kanan
+- G0699-MyceliumMetro: rangkaian miselium sebagai peta metro | paket bergerak atas laluan | bawah hutan | peta | peta metro | pelbagai, krem | sudut
+- G0700-HumusStrata: jalur lapisan tanah beralun | jalur mengalir | abstrak | depan | abstrak gradient | coklat ke emas | penuh

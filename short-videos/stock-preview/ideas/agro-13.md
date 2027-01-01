@@ -1,0 +1,51 @@
+# agro-13: air, pengairan, empangan, cuaca (G0601–G0650)
+- G0601-QanatShafts: terowong qanat Iran dengan deretan aci tegak | air mengalir dari bukit ke kebun | gurun | keratan panjang | papercut berlapis | pasir, turkis | langit kiri
+- G0602-BambooDrip: paip buluh bercabang Meghalaya | air berpecah ke anak paip | cerun kebun pinang | isometrik | isometrik | hijau, kuning buluh | kanan atas
+- G0603-OllaPot: tempayan tanah liat ditanam | air meresap berlapis ke akar | petak sayur | keratan tanah | cat air gradient | terakota, hijau | kiri
+- G0604-ZaiPits: lubang tanam zai Sahel | hujan mengisi lubang, tunas naik | tanah keras | top-down | gouache titik | oker, biru | sudut kanan
+- G0605-HalfMoonBunds: benteng separuh bulan di padang gersang | air bertakung bergilir | Niger | udara serong | garis generatif | pasir merah, hijau | atas
+- G0606-LinearMove: rangka pengairan gerak lurus | menara berjalan, semburan jatuh | ladang petak panjang | isometrik tinggi | vektor rata | hijau limau, putih | kiri bawah
+- G0607-RainGunReel: gegelung hos dan meriam air | jet menyapu lengkung | padang jagung | sisi | poster retro | oren, teal | langit
+- G0608-MicroSpinner: pemercik mikro berputar | titisan berlingkar keluar | bawah pokok limau | makro | partikel canvas | hijau gelap, perak | kiri
+- G0609-SoakerHose: hos rembes bergelung | titik peluh membesar dan jatuh | petak sungkupan | top-down | still life lembut | coklat, hitam getah | tengah gegelung
+- G0610-PondLiner: kolam ladang berlapik geomembran | paras naik turun, pantulan awan | lembah | udara | low-poly | biru, zaitun | kanan
+- G0611-RamPump: pam ram hidraulik | injap berdenyut, air naik paip | alur bukit | keratan mesin | teknikal rata | merah bata, biru | kanan atas
+- G0612-PotChainWell: rantai tembikar pada gear kayu saqiya | gear berputar, tembikar menuang | perigi Nil | depan keratan | ukiran kayu | sepia, biru | kiri
+- G0613-TreadlePump: pam jejak buluh dua silinder | pedal naik turun sendiri | tepi sawah | sisi | line art satu warna | putih, biru dakwat | kanan
+- G0614-SolarBorehole: panel solar dan pam telaga dalam | tenaga turun, air naik | akuifer | keratan menegak | infografik jalur | kuning, nila | kiri
+- G0615-ArchDam: empangan gerbang melengkung | air dua lubang jet berkabus | gaung | dari hadapan rendah | brutalis minimal | kelabu hangat, hijau | langit atas
+- G0616-GabionCheck: ambang gabion batu dalam alur | air meresap antara batu | parit bukit | dekat | linocut dua warna | hitam, tanah | atas
+- G0617-EarthDamFlownet: jaring aliran dalam empangan tanah | garis resapan bergerak | keratan | sisi | garis saintifik | krim, biru | atas kanan
+- G0618-PeltonWheel: roda Pelton mikrohidro ladang | sudu kilat dipukul jet | rumah kuasa | makro depan | logam 3D | keluli, gangsa | kiri
+- G0619-BellmouthSpillway: limpahan corong bulat takungan | air jatuh ke lubang bulat | tasik | top-down | canvas radial | teal, hitam | sudut
+- G0620-RubberDam: empangan getah mengembung | mengembang dan mengempis, air melimpah | sungai rata | sisi 3/4 | mainan plastik 3D | oren, biru | atas
+- G0621-ArchAqueduct: akueduk gerbang batu atas lembah | air mengalir atas, kabus bawah | lembah zaitun | sisi jauh | cat air berlapis | madu, ungu | atas
+- G0622-SubakSplitter: pembahagi air kayu bertakuk subak | arus terbelah adil | Bali | top-down | batik | nila, sogan | jalur kanan
+- G0623-CanalJunction: simpang empat terusan dengan pusaran | arus berpusing di tengah | dataran | top-down | marbling canvas | biru, jingga | sudut
+- G0624-ParshallFlume: flum ukur aliran | air menyempit dan melompat | saluran konkrit | isometrik lutsinar | blueprint | biru, putih | kanan
+- G0625-GatedPipe: paip putih berpintu kecil | tiap lubang mencurah ke alur | ladang kapas | perspektif rendah | gouache perspektif | coklat, putih | langit
+- G0626-TileDrain: paip saliran bawah tanah | air turun masuk paip berlubang | ladang basah | isometrik berlapis | exploded view | tanah, kuning | kiri
+- G0627-PolderDike: benteng laut, ladang lebih rendah dari laut | ombak pasang, parit tenang | polder | keratan panjang | kolaj kertas | biru laut, tulip | langit
+- G0628-TidalPaddy: terusan pasang surut menyirip | air pasang masuk ke anak terusan | paya Kalimantan | peta udara | peta tinta | hijau, kopi | kiri
+- G0629-RainBarrel: tong hujan comel berpili | air turun, paras naik, pili menitis | sudut rumah kebun | depan | kartun lembut | hijau pudina, oren | kanan
+- G0630-RainChain: rantai cawan tembaga kusari | air melimpah cawan ke cawan | taman | makro menegak | logam realis | tembaga, hijau gelap | kanan
+- G0631-DomedCistern: takungan berkubah dengan menara angin | angin sejuk turun, air beriak | bandar gurun | keratan | papercut bayang | pasir, biru gelap | atas kiri
+- G0632-RainGauge: tolok hujan kaca | paras naik dengan titisan | pagar kebun | makro | kaca lutsinar | biru kelabu, hijau | kiri
+- G0633-TippingBucket: tolok baldi jongkit | baldi terjungkit bergilir | keratan stesen | dekat | mekanikal rata | kuning, biru tua | kanan
+- G0634-WeatherHouse: rumah cuaca kayu mainan | matahari dan awan keluar masuk pintu | rak | depan | mainan kayu | kayu, merah | tepi
+- G0635-FarmWindsock: sarung angin berjalur | berkibar dan mengembung | bukit rumput | sisi minimal | minimal geometri | merah putih, langit | kiri
+- G0636-LouverScreen: kotak cuaca putih berbilah | pintu buka, termometer naik turun | padang rumput | 3/4 | pastel kapur | putih, hijau pucat | kanan
+- G0637-EvaporationPan: kuali sejatan dan paras air | wap naik berpilin | stesen agromet | isometrik | isometrik lembut | perak, jingga | atas
+- G0638-CloudSeeding: pesawat menabur benih awan | jejak jadi kristal dan hujan | atas ladang | sisi udara | poster 1930-an | merah, krem | kiri bawah
+- G0639-DustWall: tembok debu haboob menuju ladang | gumpalan bergulung | dataran | panorama | canvas gumpalan | jingga, coklat | langit
+- G0640-ShrinkingPond: kolam kering mengecut dengan gelang paras | pinggir surut dan kembali | kemarau | top-down | gelang kontur topografi | garam, turkis | sudut
+- G0641-FloodedOrchard: kebun terendam dengan pantulan | riak memecah pantulan | banjir musim bunga | simetri aras mata | simetri cermin | kelabu perak, merah jambu | tengah atas
+- G0642-GuttationBeads: titisan gutasi pada gigi daun | manik membesar di hujung | subuh | makro tepi daun | makro realis | zamrud, mutiara | atas
+- G0643-IcedBlossom: bunga epal disalut ais pelindung | ais menebal berkilau, titis | malam fros | makro | kristal bersegi | biru ais, merah jambu | kiri
+- G0644-FrostFan: kipas menara penghalau fros | bilah memutar, udara panas turun | kebun malam | rendah | grafik terma | nila, jingga | kanan
+- G0645-ValleyFog: lautan kabus dalam lembah anggur | kabus beralun antara rabung | subuh | tinggi | lapisan kabus dakwat | biru susu, emas | atas
+- G0646-SunDogs: halo dan matahari palsu atas salji | habuk berlian berkelip | ladang bersalji | luas | minimal cahaya | putih, biru | bawah
+- G0647-SheepUmbrella: biri-biri berkongsi payung | hujan memantul, ekor goyang | padang | depan | kartun rata tebal | kuning, kelabu | kiri
+- G0648-HailNet: jaring kalis hujan batu atas kebun | bebola ais melantun, jaring beralun | kebun pear | sisi | fizik garis | hitam putih, hijau | bawah
+- G0649-IsobarRelief: peta isobar atas relief ladang | garis tekanan berputar | rantau | atas | topografi timbul | krim, merah, biru | kanan
+- G0650-SeasonWheel: gelang ladang empat musim | roda berputar setahun | planet cincin | depan | diorama bulat | empat warna | tengah gelang
