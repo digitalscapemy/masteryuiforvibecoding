@@ -1,0 +1,29 @@
+import React from 'react';
+import {H, TAU, useT, W, wave} from '../lib';
+
+const R = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const ss = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+const mix = (a: number, b: number, k: number) => a + (b - a) * k;
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{background: bg}}>{children}</svg>;
+const G: React.FC<{id: string; c: string[]; r?: boolean; h?: boolean; u?: string}> = ({id, c, r, h, u}) => { const s = c.map((k, i) => { const [a, o, q] = k.split(' '); return <stop key={i} offset={q ?? i / (c.length - 1)} stopColor={a} stopOpacity={o ?? 1} />; }); return r ? <radialGradient id={id} cx={u?.split(' ')[0]} cy={u?.split(' ')[1]} r={u?.split(' ')[2]}>{s}</radialGradient> : <linearGradient id={id} x1="0" y1="0" x2={h ? 1 : 0} y2={h ? 0 : 1}>{s}</linearGradient>; };
+/** Pop art: penutup tergulung pada kunci bergerak kiri-kanan; titik halftone berdenyut; sardin berkilat. */
+export const G0745SardineTin: React.FC = () => {
+  const t = useT();
+  const K = '#141414', o = 0.5 - 0.5 * Math.cos(TAU * t), k = mix(0.16, 0.9, ss(0.08, 0.92, o)), TX = 190, TY = 240, TW = 1020, TH = 620, rx = TX + TW * (1 - k), rr = 30 + 42 * k;
+  const Sd = (y: number, f: number, n: number) => <g key={n} transform={`translate(${TX + TW / 2} ${y}) scale(${f} 1)`}><path d="M-440 0C-380 -50 -160 -62 60 -58C240 -54 380 -40 452 0C380 42 240 56 60 58C-160 60 -380 48 -440 0Z" fill="#dfe8ee" stroke={K} strokeWidth={9} /><path d="M-430 -6C-380 -48 -160 -60 60 -56C240 -52 380 -38 446 -4C240 -22 -200 -22 -430 -6Z" fill="#2f6fc4" /><path d="M-400 14Q0 44 380 20" stroke="#fff" strokeWidth={13} fill="none" strokeLinecap="round" />{R(13, (i) => <circle key={i} cx={-330 + i * 46} cy={-6} r={7.5} fill={K} />)}<path d="M300 -46Q272 0 300 46" stroke={K} strokeWidth={9} fill="none" /><circle cx={366} cy={-12} r={17} fill="#fff" stroke={K} strokeWidth={6} /><circle cx={368} cy={-12} r={7} fill={K} /><path d="M446 2L404 12" stroke={K} strokeWidth={7} strokeLinecap="round" /></g>;
+  return (
+    <Sv bg="#ffd21f">
+      <defs><clipPath id="in"><rect x={TX + 34} y={TY + 34} width={TW - 68} height={TH - 68} rx={110} /></clipPath><clipPath id="lc"><rect x={TX} y={TY} width={Math.max(1, rx - TX)} height={TH} /></clipPath><clipPath id="tc"><rect x={TX - 10} y={TY - 10} width={TW + 20} height={TH + 20} rx={150} /></clipPath><G id="ro" h c={['#9fb0bb', '#ffffff 1 .35', '#c9d6de 1 .6', '#6f828e']} /></defs>
+      <rect width={W} height={H} fill="#ffd21f" /><g transform="translate(700 550)">{R(20, (i) => <path key={i} d="M0 0L1700 -130L1700 130Z" fill={i % 2 ? '#ffe36a' : '#ffc400'} transform={`rotate(${i * 18 + t * 36})`} />)}</g>
+      {R(19, (i) => R(12, (j) => { const x = 1240 + i * 40 + (j % 2) * 20, y = 640 + j * 40, q = 17 * Math.max(0, Math.min(1, (x + y - 1900) / 800)) * (0.8 + 0.25 * wave(t, 2, (i + j) / 12)); return q > 1 ? <circle key={`${i}-${j}`} cx={x} cy={y} r={q} fill="#e8322c" /> : null; }))}
+      <rect x={TX + 26} y={TY + 34} width={TW} height={TH} rx={150} fill={K} />
+      <rect x={TX - 14} y={TY - 14} width={TW + 28} height={TH + 28} rx={156} fill="#e8322c" stroke={K} strokeWidth={13} /><rect x={TX + 8} y={TY + 8} width={TW - 16} height={TH - 16} rx={136} fill="#dfe8ee" stroke={K} strokeWidth={9} /><rect x={TX + 34} y={TY + 34} width={TW - 68} height={TH - 68} rx={110} fill="#f0a81c" stroke={K} strokeWidth={9} />
+      <g clipPath="url(#in)">{[0, 1, 2, 3, 4].map((i) => Sd(TY + 78 + i * 116 + 3 * wave(t, 2, i * 0.2), i % 2 ? -1 : 1, i))}{R(13, (i) => <ellipse key={i} cx={TX + 90 + ((i * 197) % 840)} cy={TY + 60 + ((i * 131) % 500) + 5 * wave(t, 1, i * 0.1)} rx={15 + (i % 3) * 8} ry={11 + (i % 3) * 6} fill="#ffdf6a" opacity={0.7} stroke="#fff" strokeWidth={4} />)}<rect x={rx} y={TY} width={100} height={TH} fill={K} opacity={0.3} /></g>
+      {/* penutup */}
+      <g clipPath="url(#lc)"><rect x={TX + 8} y={TY + 8} width={TW - 16} height={TH - 16} rx={136} fill="#1f5fd0" stroke={K} strokeWidth={9} /><rect x={TX + 48} y={TY + 48} width={TW - 96} height={TH - 96} rx={100} fill="none" stroke="#ffd21f" strokeWidth={13} /><g transform={`translate(${TX + TW / 2} ${TY + TH / 2})`}><ellipse rx={300} ry={170} fill="#fff" stroke={K} strokeWidth={9} /><path d="M-130 0L-220 -66V66Z" fill="#e8322c" stroke={K} strokeWidth={9} strokeLinejoin="round" /><path d="M-160 0C-80 -110 90 -110 210 0C90 110 -80 110 -160 0Z" fill="#e8322c" stroke={K} strokeWidth={9} /><path d="M110 -70Q70 0 110 70" stroke={K} strokeWidth={9} fill="none" /><circle cx={152} cy={-18} r={13} fill="#fff" stroke={K} strokeWidth={6} />{R(9, (i) => <circle key={i} cx={-70 + (i % 5) * 36} cy={i < 5 ? -20 : 22} r={9} fill="#ffd21f" />)}</g></g>
+      {/* gulungan + kunci */}
+      <g><rect x={rx - rr} y={TY - 20} width={rr * 2} height={TH + 40} rx={rr * 0.5} fill={K} opacity={0.35} transform="translate(17 12)" /><rect x={rx - rr} y={TY - 20} width={rr * 2} height={TH + 40} rx={rr * 0.5} fill="url(#ro)" stroke={K} strokeWidth={10} />{[-0.5, 0, 0.5].map((q) => <path key={q} d={`M${rx + q * rr} ${TY - 10}V${TY + TH + 10}`} stroke={K} strokeWidth={4} opacity={0.4} />)}<g transform={`translate(${rx} ${TY - 20})`}><path d="M0 0V-64" stroke={K} strokeWidth={26} strokeLinecap="round" /><path d="M0 0V-64" stroke="#dfe8ee" strokeWidth={11} strokeLinecap="round" /><g transform={`translate(0 -108) scale(${0.3 + 0.7 * Math.abs(Math.cos(k * 12))} 1)`}><circle r={50} fill="none" stroke={K} strokeWidth={34} /><circle r={50} fill="none" stroke="#dfe8ee" strokeWidth={16} /></g></g></g>
+      <path d={`M${TX + 60} ${TY + 130}Q${TX + 62} ${TY + 60} ${TX + 130} ${TY + 54}`} stroke="#fff" strokeWidth={15} fill="none" strokeLinecap="round" />
+    </Sv>
+  );
+};

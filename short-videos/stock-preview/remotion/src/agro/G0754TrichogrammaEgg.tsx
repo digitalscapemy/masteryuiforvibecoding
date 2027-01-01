@@ -1,0 +1,33 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+const R = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const Cv: React.FC<{d: (c: CanvasRenderingContext2D) => void}> = ({d}) => { const ref = useRef<HTMLCanvasElement>(null); useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.globalAlpha = 1; d(c); }); return <canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H, display: 'block'}} />; };
+/** SEM warna palsu: telur sfera berusuk (canvas berlorek), tebuan berjalan, sesungut mengetuk, ovipositor turun. */
+const r = mulberry32(54), EG = [[1180, 760, 250], [1600, 850, 230], [780, 930, 220], [1390, 1120, 250], [1000, 1180, 210], [1850, 560, 200], [420, 1130, 220]], HR = R(900, () => [r() * W, r() * H, r(), r()]);
+export const G0754TrichogrammaEgg: React.FC = () => {
+  const t = useT();
+  return <Cv d={(c) => {
+    const g = c.createRadialGradient(1100, 400, 50, 1000, 540, 1250); g.addColorStop(0, '#4b2a7c'); g.addColorStop(0.5, '#2a1450'); g.addColorStop(1, '#0d0520'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    for (const h of HR) { const k = 0.3 + 0.7 * h[2]; c.strokeStyle = `rgba(150,110,210,${0.1 + 0.14 * h[3]})`; c.lineWidth = 2 + 3 * k; c.beginPath(); c.moveTo(h[0], h[1]); c.quadraticCurveTo(h[0] + 10, h[1] - 20 * k, h[0] + 26 * k + 4 * Math.sin(TAU * (t + h[3])), h[1] - 34 * k); c.stroke(); }
+    const la = -2.2 + 0.25 * Math.sin(TAU * t), lx = Math.cos(la), ly = Math.sin(la);
+    for (const [x, y, q] of [...EG].sort((a, b) => a[1] - b[1])) {
+      const sh = c.createRadialGradient(x + 30, y + 50, q * 0.5, x + 30, y + 50, q * 1.35); sh.addColorStop(0, 'rgba(5,0,15,.8)'); sh.addColorStop(1, 'rgba(5,0,15,0)'); c.fillStyle = sh; c.fillRect(x - q * 1.6, y - q * 1.5, q * 3.3, q * 3.3);
+      c.save(); c.beginPath(); c.arc(x, y, q, 0, TAU); c.clip(); const b = c.createRadialGradient(x + lx * q * 0.45, y + ly * q * 0.45, q * 0.05, x, y, q); b.addColorStop(0, '#ffe9a0'); b.addColorStop(0.35, '#e8a93c'); b.addColorStop(0.75, '#9c5a1c'); b.addColorStop(0.94, '#5a2c14'); b.addColorStop(1, '#f2c26a'); c.fillStyle = b; c.fillRect(x - q, y - q, q * 2, q * 2);
+      const N = 26; for (let i = 0; i < N; i++) { const a = (i / N) * Math.PI * 2, d = Math.cos(a) * lx + Math.sin(a) * ly; for (const o of [0, 1]) { c.strokeStyle = o ? `rgba(255,236,176,${0.3 + 0.45 * Math.max(0, d)})` : 'rgba(64,26,8,.5)'; c.lineWidth = o ? q * 0.022 : q * 0.03; c.beginPath(); for (let k = 0; k <= 14; k++) { const u = k / 14, th = u * 1.5, R0 = Math.sin(th) * q * 1.01, px = x + Math.cos(a + o * 0.05) * R0, py = y - q * 0.28 * Math.cos(th) + Math.sin(a + o * 0.05) * R0 * (0.75 + 0.25 * u); k ? c.lineTo(px, py) : c.moveTo(px, py); } c.stroke(); } }
+      for (let k = 3; k < 14; k++) { const th = k / 14 * 1.5, R0 = Math.sin(th) * q; c.strokeStyle = 'rgba(255,226,160,.16)'; c.lineWidth = 3; c.beginPath(); c.ellipse(x, y - q * 0.28 * Math.cos(th), R0, R0 * (0.75 + 0.25 * k / 14), 0, 0, TAU); c.stroke(); } c.fillStyle = '#ffeebb'; c.beginPath(); c.ellipse(x, y - q * 0.28, q * 0.1, q * 0.075, 0, 0, TAU); c.fill(); c.restore(); }
+    // tebuan
+    const wk = Math.sin(TAU * t), X = 1180 + 46 * wk, Y = 470 + 9 * wk * wk, mv = Math.cos(TAU * t); c.save(); c.translate(X, Y); c.scale(1.18, 1.18); c.rotate(0.03 * wk); c.lineCap = 'round'; c.lineJoin = 'round';
+    const leg = (x: number, tx: number, ty: number, k: number, back: boolean) => { const s = Math.sin(TAU * (8 * t + k)) * Math.abs(mv), fx = tx + 15 * s, fy = ty - 12 * Math.max(0, Math.cos(TAU * (8 * t + k))) * Math.abs(mv); for (const [w, col] of [[19, '#2a1046'], [13, back ? '#6a3fa0' : '#a06be0'], [5, back ? '#8f66c4' : '#dcc0ff']] as [number, string][]) { c.strokeStyle = col; c.lineWidth = w; c.beginPath(); c.moveTo(x, 20); c.lineTo((x + fx) / 2 + (tx < x ? -34 : 34), -6 + s * 4); c.lineTo(fx, fy - 20); c.lineTo(fx + (tx < x ? -21 : 21), fy); c.stroke(); } };
+    leg(-50, -170, 120, 0.5, true); leg(10, 60, 130, 0, true); leg(60, 180, 124, 0.5, true);
+    const ball = (x: number, y: number, rx: number, ry: number, a: number, A: string, B: string, D: string) => { c.save(); c.translate(x, y); c.rotate(a); const b = c.createRadialGradient(-rx * 0.3, -ry * 0.45, 2, 0, 0, Math.max(rx, ry)); b.addColorStop(0, A); b.addColorStop(0.5, B); b.addColorStop(1, D); c.fillStyle = b; c.beginPath(); c.ellipse(0, 0, rx, ry, 0, 0, TAU); c.fill(); c.strokeStyle = 'rgba(230,206,255,.5)'; c.lineWidth = 3; c.stroke(); c.restore(); };
+    const ov = 0.5 - 0.5 * Math.cos(TAU * 4 * t); c.strokeStyle = '#ffd76a'; c.lineWidth = 7; c.beginPath(); c.moveTo(150, 60); c.lineTo(150, 96 + 34 * ov); c.stroke();
+    ball(128, 14, 104, 60, 0.24, '#f2dcff', '#a46be6', '#3f1a72'); c.strokeStyle = 'rgba(50,16,90,.6)'; c.lineWidth = 5; for (let i = 0; i < 5; i++) { c.beginPath(); c.ellipse(80 + i * 28, 8 + i * 6, 13, 48 - i * 5, 0.24, -1.4, 1.4); c.stroke(); }
+    ball(0, -18, 74, 62, -0.1, '#f2dcff', '#9a5fe0', '#3a1668'); ball(-106, -8, 58, 54, 0, '#f2dcff', '#a46be6', '#3f1a72'); ball(-124, -18, 27, 34, 0.15, '#ffc0b0', '#e0443c', '#7a1420'); for (let i = 0; i < 26; i++) { c.fillStyle = 'rgba(255,220,200,.35)'; c.beginPath(); c.arc(-136 + (i % 5) * 7, -42 + Math.floor(i / 5) * 10, 2.4, 0, TAU); c.fill(); }
+    leg(-40, -130, 150, 0, false); leg(20, 20, 158, 0.5, false); leg(50, 150, 158, 0, false);
+    for (const k of [0, 1]) { const tp = Math.sin(TAU * (8 * t + k * 0.5)); c.strokeStyle = '#2a1046'; for (const [w, col] of [[17, '#2a1046'], [11, '#e0a63c'], [4, '#fff0b8']] as [number, string][]) { c.strokeStyle = col; c.lineWidth = w; c.beginPath(); c.moveTo(-146, 6); c.lineTo(-186 - k * 9, -26 + tp * 5); c.lineTo(-222 - k * 12, 50 + tp * 15); c.stroke(); } ball(-226 - k * 12, 62 + tp * 15, 12, 27, 0.1, '#fff0b8', '#e0a63c', '#8a5a14'); }
+    // sayap berbulu
+    for (const k of [0, 1]) { c.save(); c.translate(12, -66); c.rotate(-0.34 - k * 0.24 + 0.05 * Math.sin(TAU * (6 * t + k * 0.2))); c.fillStyle = 'rgba(236,220,255,.28)'; c.strokeStyle = 'rgba(246,236,255,.9)'; c.lineWidth = 4; c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(70, -56, 220, -104, 290, -40); c.bezierCurveTo(300, 20, 120, 30, 0, 0); c.fill(); c.stroke(); c.lineWidth = 2; for (let i = 0; i < 24; i++) { const u = i / 23, a = -1.3 + u * 2.5, x = 200 + Math.cos(a) * 94, y = -34 + Math.sin(a) * 48; c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.cos(a) * 30, y + Math.sin(a) * 27); c.stroke(); } c.beginPath(); c.moveTo(0, 0); c.quadraticCurveTo(100, -46, 160, -44); c.stroke(); c.restore(); }
+    c.restore();
+  }} />;
+};

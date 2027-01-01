@@ -1,0 +1,30 @@
+import React from 'react';
+import {H, useT, W, wave} from '../lib';
+
+const R = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const wl = (x0: number, x1: number, n: number, f: (x: number) => number) => Array.from({length: n + 1}, (_, i) => { const x = x0 + ((x1 - x0) * i) / n; return `${i ? 'L' : 'M'}${x.toFixed(1)} ${f(x).toFixed(1)}`; }).join('');
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{background: bg}}>{children}</svg>;
+const G: React.FC<{id: string; c: string[]; r?: boolean; h?: boolean; u?: string}> = ({id, c, r, h, u}) => { const s = c.map((k, i) => { const [a, o, q] = k.split(' '); return <stop key={i} offset={q ?? i / (c.length - 1)} stopColor={a} stopOpacity={o ?? 1} />; }); return r ? <radialGradient id={id} cx={u?.split(' ')[0]} cy={u?.split(' ')[1]} r={u?.split(' ')[2]}>{s}</radialGradient> : <linearGradient id={id} x1="0" y1="0" x2={h ? 1 : 0} y2={h ? 0 : 1}>{s}</linearGradient>; };
+/** Flat pastel: lima bot, tiang berayun, pantulan dipotong jalur yang beralih. */
+const BT: [number, number, string, string, number][] = [[250, 0.8, '#f2857a', '#fff3e6', 0], [600, 1, '#5fa8c4', '#ffe9c9', 0.3], [980, 1.14, '#f5b75c', '#fff3e6', 0.55], [1370, 1, '#7fbfa4', '#ffe3dc', 0.8], [1720, 0.84, '#b58fc9', '#fff3e6', 0.15]], HY = 700;
+const HS = R(17, (i) => ({x: 40 + i * 118, w: 96 + ((i * 37) % 30), h: 110 + ((i * 53) % 90), c: ['#f6c3b0', '#f9dcb0', '#c9dcd0', '#e6c6d6', '#f2b79c', '#d9d0e6'][i % 6]}));
+export const G0721TrawlerHarbor: React.FC = () => {
+  const t = useT();
+  const Boat = ({c, k, p}: {c: string; k: string; p: number}) => <g><path d="M-190 -60L-176 -4Q-170 24 -130 24H130Q176 20 204 -84L150 -70H-40V-60Z" fill={c} /><path d="M-184 -34Q0 -10 196 -62L200 -84L150 -70H-40V-60H-190Z" fill="#fff" opacity={0.35} /><path d="M-176 -2Q0 18 184 -28L176 -8Q160 20 130 24H-130Q-170 24 -176 -2Z" fill="#5a4a66" opacity={0.5} /><path d="M-10 -68V-170H90L110 -68Z" fill={k} /><path d="M-24 -170H106V-188H-24Z" fill={c} /><rect x={6} y={-154} width={30} height={34} rx={5} fill="#6f8aa8" /><rect x={46} y={-154} width={34} height={34} rx={5} fill="#6f8aa8" /><path d="M-90 -62V-330M-90 -310L-170 -70M-90 -310L10 -188M-90 -250L-150 -190M140 -74V-210" stroke="#6b5a72" strokeWidth={7} strokeLinecap="round" /><path d={`M-90 -330l${46 + 5 * wave(t, 4, p)} ${13 + 5 * wave(t, 4, p + 0.2)}l-46 15z`} fill={c} />{[-150, -116, 150].map((x, i) => <circle key={i} cx={x} cy={-38 - (i === 2 ? 12 : 0)} r={12} fill="#fff" stroke="#5a4a66" strokeWidth={5} />)}<path d="M-86 -230Q-120 -150 -146 -76H-50Q-66 -150 -86 -230Z" fill="#7a9a8c" opacity={0.5} /></g>;
+  const Row = (m: number) => <g>{BT.map(([x, s, c, k, p], i) => <g key={i} transform={`translate(${x} ${HY + m * 7 * wave(t, 2, p)}) scale(${s} ${s * m}) rotate(${2.4 * wave(t, 1, p)})`}><Boat c={c} k={k} p={p} /></g>)}</g>;
+  return (
+    <Sv bg="#f9d9d0">
+      <defs><G id="sk" c={['#c9b8dc', '#f2c4cc 1 .4', '#fbdcc0 1 .75', '#fdebc8']} /><G id="wa" c={['#f6d3c0', '#d9b4c8 1 .35', '#8f9ac4']} /></defs>
+      <rect width={W} height={HY} fill="url(#sk)" /><circle cx={1180} cy={370} r={92} fill="#fff6e0" />{R(6, (i) => <rect key={i} x={120 + i * 310 + 26 * wave(t, 1, i * 0.17)} y={120 + (i % 3) * 76} width={200 + (i % 2) * 110} height={19} rx={10} fill="#fff2ec" opacity={0.6} />)}
+      <path d={wl(-10, W + 10, 50, (x) => 480 - 70 * Math.abs(Math.sin(x / 420 + 0.6)) - 16 * Math.sin(x / 90)) + `V${HY}H-10Z`} fill="#d4b3cf" />
+      {HS.map((h, i) => <g key={i}><rect x={h.x - h.w / 2} y={630 - h.h} width={h.w} height={h.h + 20} fill={h.c} /><path d={`M${h.x - h.w / 2 - 7} ${632 - h.h}L${h.x} ${592 - h.h}L${h.x + h.w / 2 + 7} ${632 - h.h}Z`} fill={i % 2 ? '#b8707a' : '#8f6f92'} />{[0, 1].map((a) => [0, 1].map((b) => <rect key={`${a}${b}`} x={h.x - 28 + a * 34} y={652 - h.h + b * 42} width={19} height={25} rx={3} fill={(i + a + b) % 3 === 0 ? '#fff0b8' : '#8f86a8'} opacity={(i + a + b) % 3 === 0 ? 0.8 + 0.2 * wave(t, 1, i * 0.13) : 0.7} />))}</g>)}
+      <g transform="translate(1840 630)"><path d="M-26 0L-17 -240H17L26 0Z" fill="#fff6ee" /><path d="M-22 -100H22L20 -150H-20ZM-25 -20H25L24 -60H-24Z" fill="#f2857a" /><rect x={-22} y={-272} width={44} height={34} fill="#ffe9a8" /><path d="M-28 -270L0 -304L28 -270Z" fill="#8f6f92" /></g>
+      <rect y={630} width={W} height={36} fill="#a88fa6" /><rect y={630} width={W} height={10} fill="#c9b0c4" />{R(13, (i) => <rect key={i} x={50 + i * 156} y={660} width={17} height={56} fill="#8a7490" />)}
+      <rect y={HY - 10} width={W} height={H} fill="url(#wa)" /><ellipse cx={1180} cy={HY + 130} rx={90} ry={160} fill="#fff6e0" opacity={0.3} />
+      {R(22, (i) => { const y = HY + i * 17; return <g key={i}><clipPath id={`r${i}`}><rect x={-60} y={y} width={W + 120} height={17.4 - i * 0.3} /></clipPath><g clipPath={`url(#r${i})`} opacity={0.62 - i * 0.02}><g transform={`translate(${(2 + i * 1.4) * wave(t, 2, i * 0.19)} 0)`}>{BT.map(([x, s, c, k, p], j) => <g key={j} transform={`translate(${x} ${HY - 7 * wave(t, 2, p)}) scale(${s} ${-s}) rotate(${2.4 * wave(t, 1, p)})`}><path d="M-190 -60L-176 -4Q-170 24 -130 24H130Q176 20 204 -84L150 -70H-40V-60Z" fill={c} /><path d="M-10 -68V-170H90L110 -68Z" fill={k} /><path d="M-90 -62V-330M-90 -310L10 -188" stroke="#6b5a72" strokeWidth={9} /></g>)}</g></g></g>; })}
+      {Row(1)}
+      {R(18, (i) => { const y = HY + 30 + i * 19; return <path key={i} d={`M${(i * 331) % W - 60 + 20 * wave(t, 1, i * 0.13)} ${y}q${70 + i * 4} -6 ${140 + i * 8} 0`} stroke="#fff6f0" strokeWidth={4 + i * 0.2} strokeLinecap="round" fill="none" opacity={0.3 + 0.2 * wave(t, 2, i * 0.27)} />; })}
+      {[[420, 260], [500, 220], [1500, 190]].map(([x, y], i) => { const w = 12 * wave(t, 4, i * 0.23), X = x + 40 * wave(t, 1, i * 0.3); return <path key={i} d={`M${X - 34} ${y - w}Q${X - 14} ${y - 15} ${X} ${y}Q${X + 14} ${y - 15} ${X + 34} ${y - w}`} stroke="#6b5a72" strokeWidth={6} fill="none" strokeLinecap="round" />; })}
+    </Sv>
+  );
+};
