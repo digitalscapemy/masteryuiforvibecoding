@@ -19,3 +19,12 @@ X0768-RuyiCloud
 X0769-KnotTying
 X0770-PixiuJade
 X0771-TreasureShip
+X0772-CoinWaterwheel
+X0773-CoinCarp
+X0774-GoldLeafSettle
+X0775-BrocadePouch
+X0776-LacquerChest
+X0777-SteelyardScale
+X0778-EnvelopeDomino
+X0779-CircleSquare
+X0780-GoldenPeaks
