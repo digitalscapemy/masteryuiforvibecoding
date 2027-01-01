@@ -1,0 +1,18 @@
+import React from 'react';
+import {H, TAU, W} from '../lib';
+import {bit, Cv, el, fillAll, mk, mod, poly, put, sm} from './C0001TissueSquares';
+
+/** Poster retro: kipas lipat gergasi terbuka dan tertutup, hembusan melontar kertas. */
+const PX = 960, PY = 985, N = 22, K = ['#f2782f', '#f8e6c0', '#1f8a8a', '#ffb648', '#c4432b'];
+const A = mk(300, 691, (r, i) => ({a: -Math.PI + Math.PI * r(), v: 0.55 + r() * 0.6, d: r() * 0.16, c: K[i % 5], k: Math.floor(r() * 4), f: 2 + Math.floor(r() * 4), s: 12 + r() * 11, q: r() * TAU, n: i % 2}));
+export const C0069HandFan: React.FC = () => <Cv d={(c, tt) => {
+  const t = tt + 0.22;
+  put(c, 'b', (k) => { fillAll(k, '#145f66'); for (let i = 7; i > 0; i--) el(k, PX, PY, 260 + i * 130, 260 + i * 130, ['#176a70', '#1d7a7d', '#258a89', '#2f9a95', '#3fa99f', '#55b8aa', '#6fc6b5'][7 - i]); k.fillStyle = '#4a2418'; k.fillRect(0, 985, W, 95); k.fillStyle = '#6b3522'; k.fillRect(0, 985, W, 14); for (let i = 0; i < 12; i++) { k.fillStyle = 'rgba(30,10,5,.35)'; k.fillRect(i * 170, 999, 4, 90); } for (const s of [0, 1]) for (let i = 0; i < 5; i++) { k.fillStyle = i % 2 ? '#c4432b' : '#a5351f'; k.beginPath(); const x0 = s ? W - i * 52 : i * 52, x1 = s ? W - (i + 1) * 52 : (i + 1) * 52; k.moveTo(x0, 0); k.lineTo(x1, 0); k.quadraticCurveTo(x1 - (s ? -1 : 1) * 24, 500, x1 - (s ? -1 : 1) * (i * 16), 986); k.lineTo(x0 - (s ? -1 : 1) * (i * 14), 986); k.fill(); } for (let i = 0; i < 8; i++) { k.beginPath(); k.ellipse(120 + i * 240, 0, 136, 88, 0, 0, Math.PI); k.fillStyle = i % 2 ? '#a5351f' : '#c4432b'; k.fill(); k.lineWidth = 9; k.strokeStyle = '#ffb648'; k.stroke(); } });
+  const q = mod(t * 2), op = 0.1 + 0.9 * (sm(0.02, 0.3, q) * (1 - sm(0.62, 0.96, q))), SP = Math.PI * 0.92 * op, R0 = 175, R1 = 640;
+  for (const o of A) { const u = (mod(t * 2 + o.n * 0) - 0.1 - o.d) / 0.78; if (u < 0 || u > 1) continue; const e = 1 - (1 - u) ** 2.3, D = 330 + 900 * e * o.v, x = PX + D * Math.cos(o.a) * 1.15, y = PY + D * Math.sin(o.a) * 0.95 + 420 * u * u; if (y > 975) continue; const fa = TAU * o.f * u + 0.4; bit(c, x + 5, y + 6, o.q + u * 4, fa, o.s, '#0c3f45', o.k, 0.5 * (1 - sm(0.85, 1, u))); bit(c, x, y, o.q + u * 4, fa, o.s, o.c, o.k, sm(0, 0.05, u) * (1 - sm(0.85, 1, u))); }
+  const A0 = -Math.PI / 2 - SP / 2, P = (i: number, R: number, z = 0) => { const a = A0 + (i / N) * SP; return [PX + R * Math.cos(a), PY - 30 + R * Math.sin(a) + z]; };
+  for (let i = 0; i < N; i++) { const zg = i % 2 ? 1 : 0, bands = [[R0 + 60, 350, '#f8e6c0', '#e2c99a'], [350, 470, '#f2782f', '#cf5b1a'], [470, 560, '#f8e6c0', '#e2c99a'], [560, R1, '#c4432b', '#9a2f1b']] as const; for (const [a, b, l, d] of bands) poly(c, [P(i, a - 3), P(i + 1.04, a - 3), P(i + 1.04, b), P(i, b)], zg ? d : l); }
+  for (let i = 1; i < N; i += 4) { const a = A0 + ((i + 1) / N) * SP, x = PX + 410 * Math.cos(a), y = PY - 30 + 410 * Math.sin(a); if (SP > 0.7) el(c, x, y, 22 * op, 30 * Math.min(1, op * 1.1), '#ffb648', a + Math.PI / 2); }
+  for (let i = 0; i <= N; i++) { const a = P(i, 20), b = P(i, R0 + 70), e = P(i, i % N ? R1 - 8 : R1 + 14); c.lineWidth = i % N ? 9 : 20; c.strokeStyle = i % N ? '#7a4526' : '#4a2418'; c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(i % N ? b[0] : e[0], i % N ? b[1] : e[1]); c.stroke(); if (i % N) { c.lineWidth = 2; c.strokeStyle = 'rgba(74,36,24,.35)'; c.beginPath(); c.moveTo(b[0], b[1]); c.lineTo(e[0], e[1]); c.stroke(); } }
+  c.lineWidth = 8; c.strokeStyle = '#ffb648'; c.beginPath(); for (let i = 0; i <= N; i++) { const p = P(i, R1); c.lineTo(p[0], p[1]); } c.stroke(); el(c, PX, PY - 30, 26, 26, '#ffb648'); el(c, PX, PY - 30, 11, 11, '#4a2418'); poly(c, [[PX - 90, 992], [PX + 90, 992], [PX + 54, 966], [PX - 54, 966]], '#3a1a10'); void H;
+}} />;

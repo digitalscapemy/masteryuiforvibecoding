@@ -8,3 +8,13 @@ C0057-MarbleBallroom
 C0058-PaperKaleidoscope
 C0059-FiberMacro
 C0060-JarShake
+C0061-ClearUmbrella
+C0062-ParadeStreet
+C0063-HandDryer
+C0064-TheaterSeats
+C0065-CeilingNet
+C0066-DeliveryDrone
+C0067-LeafBlower
+C0068-PoolFloaters
+C0069-HandFan
+C0070-ElevatorDoors
