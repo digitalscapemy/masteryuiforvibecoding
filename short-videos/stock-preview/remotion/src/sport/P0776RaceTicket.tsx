@@ -1,0 +1,27 @@
+import React from 'react';
+import {H, TAU, useT, W, wave} from '../lib';
+import {fr, G, hold, seq, Sv} from './P0601StartCorral';
+
+/** Pas masuk event larian: kupon koyak di garis tebuk lalu bersambung; jalur hologram. */
+export const P0776RaceTicket: React.FC = () => {
+  const t = useT(), o = hold(fr(t + 0.3), 0.3, 0.5, 0.78, 0.98), fl = 12 * wave(t, 1);
+  const tooth = seq(19, (i) => i), zz = (d: number) => tooth.map((i) => `L${210 + (i % 2 ? 11 : -3) * d * 0 + (i % 2 ? 9 : -5)} ${-222 + i * 24.7}`).join('');
+  const A = `M-560 -230H190A22 22 0 0 0 210 -222${zz(1)}A22 22 0 0 0 190 230H-560A26 26 0 0 1 -586 204V60A60 60 0 0 0 -586 -60V-204A26 26 0 0 1 -560 -230Z`, B = `M224 -230H560A26 26 0 0 1 586 -204V-60A60 60 0 0 0 586 60V204A26 26 0 0 1 560 230H224A22 22 0 0 1 210 222${[...tooth].reverse().map((i) => `L${210 + (i % 2 ? 9 : -5)} ${-222 + i * 24.7}`).join('')}A22 22 0 0 1 224 -230Z`;
+  const body = (d: string, id: string, el: React.ReactNode) => <g><path d={d} fill="#3a1260" opacity={0.22} transform="translate(26 46)" /><path d={d} fill="#b8401f" transform="translate(5 13)" /><path d={d} fill={`url(#${id})`} /><path d={d} fill="url(#sh)" /><path d={d} fill="none" stroke="#fff" strokeWidth={4} opacity={0.5} />{el}</g>;
+  const holo = (x: number, y: number, w: number, h: number) => <g><clipPath id={`h${x}`}><rect x={x} y={y} width={w} height={h} rx={14} /></clipPath><rect x={x} y={y} width={w} height={h} rx={14} fill="#dfe6ff" /><g clipPath={`url(#h${x})`}>{seq(14, (i) => <path key={i} d={`M${x - 320 + i * 62 + fr(t * 2) * 62 * 7} ${y - 10}h62l-110 ${h + 20}h-62Z`} fill={['#ff9fd0', '#ffd48f', '#fff6a8', '#a8f5c8', '#9fe0ff', '#b5b0ff', '#f0a8ff'][i % 7]} opacity={0.8} />)}{seq(14, (i) => <path key={i} d={`M${x - 320 + (i - 7) * 62 + fr(t * 2) * 62 * 7} ${y - 10}h62l-110 ${h + 20}h-62Z`} fill={['#ff9fd0', '#ffd48f', '#fff6a8', '#a8f5c8', '#9fe0ff', '#b5b0ff', '#f0a8ff'][i % 7]} opacity={0.8} />)}{seq(5, (i) => <path key={i} d={`M${x + 12} ${y + 14 + i * ((h - 28) / 4)}l${w / 2 - 12} -9l${w / 2 - 12} 9`} stroke="#fff" strokeWidth={4} fill="none" opacity={0.7} />)}</g></g>;
+  return (
+    <Sv>
+      <defs><G id="bg" a={[0, 0, 1, 1]} s={[[0, '#7a5cf0'], [0.55, '#b58cff'], [1, '#ffc2a0']]} /><G id="a" a={[0, 0, 1, 1]} s={[[0, '#ffb25f'], [0.5, '#ff7f45'], [1, '#f2557a']]} /><G id="b" a={[0, 0, 1, 1]} s={[[0, '#ff8f5a'], [1, '#e0406f']]} /><G id="sh" a={[0, 0, 0, 1]} s={[[0, '#fff', 0.4], [0.2, '#fff', 0], [0.8, '#5a1030', 0], [1, '#5a1030', 0.25]]} /><G id="ball" r a={[0.35, 0.3, 0.8]} s={[[0, '#ffffff'], [0.4, '#d9c2ff'], [1, '#7a4fe0']]} /><G id="ball2" r a={[0.35, 0.3, 0.8]} s={[[0, '#fff2e0'], [0.4, '#ffb58a'], [1, '#f0603f']]} /><G id="fs" r s={[[0, '#3a1a8f', 0.35], [1, '#3a1a8f', 0]]} /></defs>
+      <rect width={W} height={H} fill="url(#bg)" />{seq(4, (i) => <circle key={i} cx={960} cy={540} r={330 + i * 170 + 15 * wave(t, 1, i * 0.2)} fill="none" stroke="#fff" strokeWidth={44} opacity={0.05} />)}
+      <ellipse cx={980} cy={940} rx={720} ry={80} fill="url(#fs)" />
+      {[[240, 260, 82, 'ball', 0], [1690, 800, 110, 'ball2', 0.3], [1640, 210, 50, 'ball', 0.6], [300, 850, 58, 'ball2', 0.8]].map(([x, y, R, f, p], i) => <circle key={i} cx={x as number} cy={(y as number) + 17 * wave(t, 1, p as number)} r={R as number} fill={`url(#${f})`} />)}
+      <g transform={`translate(960 ${530 + fl}) rotate(${-9 + 1.5 * wave(t, 1, 0.25)}) skewX(-5)`}>
+        {body(A, 'a', <>{/* muka tiket kosong utk teks; ikon kiri */}<path d="M-470 -168H150V168H-470" fill="none" /><g transform="translate(-470 0)"><circle r={84} fill="#fff" opacity={0.18} /><path d="M-52 40L-14 -36L10 6L26 -18L56 40Z" fill="#fff" /><path d="M10 -36V-74L42 -62L10 -48" stroke="#fff" strokeWidth={6} fill="#fff" strokeLinejoin="round" /></g><rect x={-350} y={-170} width={500} height={250} rx={24} fill="#fff" opacity={0.16} /><rect x={-350} y={-170} width={500} height={250} rx={24} fill="none" stroke="#fff" strokeWidth={4} strokeDasharray="16 12" opacity={0.7} />{holo(-350, 110, 500, 64)}</>)}
+        <g transform={`translate(${170 * o} ${34 * o + 10 * o * wave(t, 2)}) rotate(${17 * o} 210 230)`}>{body(B, 'b', <><g transform="translate(400 -96)">{seq(5, (i) => <path key={i} d="M0 -62L14 -19H60L23 8L37 52L0 25L-37 52L-23 8L-60 -19H-14Z" fill="#fff" opacity={i ? 0 : 1} />)}</g>{seq(17, (i) => <rect key={i} x={284 + i * 14} y={18} width={[9, 4, 7, 3, 10, 5][(i * 5) % 6]} height={120} fill="#fff" />)}<rect x={284} y={160} width={232} height={14} rx={7} fill="#fff" opacity={0.6} /></>)}</g>
+        {/* serpihan kertas semasa koyak */}{seq(12, (i) => { const u = Math.min(1, o * 1.0), a = i * 1.7; return o > 0.02 && o < 0.98 ? <rect key={i} x={-5} y={-5} width={10} height={10} fill={i % 2 ? '#ffb25f' : '#fff'} opacity={Math.sin(Math.PI * u)} transform={`translate(${210 + 90 * u + Math.cos(a) * 50 * u} ${-200 + i * 36 + Math.sin(a) * 40 * u}) rotate(${u * 400 + i * 40})`} /> : null; })}
+        <g clipPath="url(#tc)"><path d={`M${-900 + fr(t) * 2200} -240h110l-170 480h-110Z`} fill="#fff" opacity={0.28} /></g><clipPath id="tc"><path d={A} /></clipPath>
+      </g>
+      {seq(18, (i) => { const u = fr(t + i * 0.618), x = fr(i * 0.377) * W; return <g key={i} transform={`translate(${x + 40 * wave(t, 1, i * 0.1)} ${u * 1180 - 50}) rotate(${u * 720 + i * 30})`}><rect x={-12} y={-6} width={24} height={12} rx={3} fill={['#fff', '#ffd27a', '#ff8fb0', '#8fe0ff'][i % 4]} opacity={0.85} /></g>; })}{fr(TAU) < 0 ? <path d="M0 0" /> : null}
+    </Sv>
+  );
+};

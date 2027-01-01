@@ -1,0 +1,26 @@
+import React from 'react';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+import {clamp, ease, fr, G, seq, Sv} from './P0601StartCorral';
+
+const r = mulberry32(1103), DU = seq(900, () => [r() * W, r() * H, r()]), SM = seq(18, () => [r() * W, r() * H, 160 + r() * 320, 30 + r() * 80, r() * 360]);
+/** Taktik lorong dilukis kapur lalu dipadam; papan hijau tua. */
+export const P0775ChalkLanes: React.FC = () => {
+  const t0 = useT(), t = fr(t0 + 0.6);
+  const ch = (d: string, a: number, c = '#f5f7ee', w = 9, L = 0.1) => { const e = ease(clamp((t - a) / L)), x = clamp((t - 0.86) / 0.11); return e > 0.002 && x < 1 ? <g key={d} opacity={1 - x} filter="url(#ck)" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d={d} pathLength={1} stroke={c} strokeWidth={w} strokeDasharray={`${e} 2`} opacity={0.9} /><path d={d} pathLength={1} stroke="#fff" strokeWidth={w * 0.35} strokeDasharray={`${e} 2`} opacity={0.5} transform="translate(-1.5 -1.5)" /></g> : null; };
+  const wob = (y: number, k: number) => `M110 ${y}C400 ${y - 5 + k} 800 ${y + 6} 1290 ${y - 2 - k}`, ER = clamp((t - 0.855) / 0.125), ex = 90 + ER * 1900, ey = 560 + 270 * Math.sin(ER * 15);
+  const tip = (() => { const st: [number, number, number, number, number][] = [[0.02, 110, 250, 1290, 250], [0.09, 110, 410, 1290, 410], [0.16, 110, 570, 1290, 570], [0.23, 110, 730, 1290, 730], [0.3, 110, 890, 1290, 890], [0.38, 220, 332, 660, 332], [0.48, 660, 332, 1190, 480], [0.56, 220, 810, 700, 810], [0.64, 700, 810, 1180, 640], [0.72, 1500, 300, 1700, 480]]; const s = st.filter((q) => t >= q[0]).pop(); if (!s || t > 0.82) return null; const u = ease(clamp((t - s[0]) / 0.1)); return [s[1] + (s[3] - s[1]) * u, s[2] + (s[4] - s[2]) * u]; })();
+  return (
+    <Sv>
+      <defs><G id="b" r a={[0.45, 0.4, 0.85]} s={[[0, '#2f6650'], [0.7, '#1f4a3a'], [1, '#143429']]} /><filter id="ck" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves={2} seed={4} result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale={7} result="d" /><feColorMatrix in="n" type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 -4.5 3.1" result="m" /><feComposite in="d" in2="m" operator="in" /></filter></defs>
+      <rect width={W} height={H} fill="url(#b)" />{SM.map(([x, y, a, b, q], i) => <ellipse key={i} cx={x} cy={y} rx={a} ry={b} fill="#dff0e4" opacity={0.03} transform={`rotate(${q * 0.2 - 30} ${x} ${y})`} />)}{DU.map(([x, y, a], i) => <circle key={i} cx={x} cy={y} r={0.8 + a * 1.4} fill="#eaf5ee" opacity={0.1 + a * 0.16} />)}
+      {seq(5, (i) => ch(wob(250 + i * 160, (i % 2) * 6), 0.02 + i * 0.07))}{ch('M190 220C194 420 186 700 192 920', 0.35, '#f5f7ee', 11)}{seq(9, (i) => ch(`M${1216 + (i % 2) * 34} ${262 + i * 70}h34v66h-34Z`, 0.36 + i * 0.006, '#f5f7ee', 6, 0.05))}
+      {/* pelari = O dan X, laluan anak panah */}
+      {ch('M250 330a28 28 0 1 0 56 -2a28 28 0 1 0 -56 2', 0.38, '#ffe27a', 9, 0.06)}{ch('M250 622l54 54M304 622l-54 54', 0.42, '#ffa98f', 9, 0.05)}{ch('M250 810a28 28 0 1 0 56 -2a28 28 0 1 0 -56 2', 0.44, '#9fe0ff', 9, 0.06)}
+      {ch('M320 330H620C760 330 800 480 940 486H1150', 0.5, '#ffe27a', 11, 0.14)}{ch('M1116 456L1156 486L1114 518', 0.63, '#ffe27a', 11, 0.03)}{ch('M320 810H640C780 808 820 656 960 650H1150', 0.58, '#9fe0ff', 11, 0.14)}{ch('M1116 620L1156 650L1116 682', 0.71, '#9fe0ff', 11, 0.03)}{ch('M320 650C420 640 480 650 560 648M600 648H680M720 648H800', 0.68, '#ffa98f', 9, 0.06)}{ch('M776 622L812 648L778 676', 0.73, '#ffa98f', 9, 0.03)}
+      {/* ikon jam randik di kiri atas */}{ch('M170 120a44 44 0 1 0 88 0a44 44 0 1 0 -88 0M214 76V58M198 56H230M214 120L236 96', 0.74, '#f5f7ee', 7, 0.06)}{ch('M300 130C380 118 460 140 560 126', 0.77, '#f5f7ee', 6, 0.04)}{ch('M300 104C400 96 430 112 480 102', 0.79, '#f5f7ee', 6, 0.03)}
+      {/* bingkai kayu + rak kapur */}<path d={`M0 0H${W}V${H}H0ZM26 26V${H - 62}H${W - 26}V26Z`} fillRule="evenodd" fill="#a8713f" /><path d={`M0 ${H - 62}H${W}V${H - 46}H0Z`} fill="#d9a468" /><path d={`M26 26H${W - 26}V34H26Z`} fill="#000" opacity={0.3} />{[[1420, '#f5f7ee'], [1500, '#ffe27a'], [1580, '#9fe0ff'], [1660, '#ffa98f']].map(([x, c], i) => <g key={i}><rect x={x as number} y={H - 78} width={64} height={18} rx={8} fill={c as string} /><rect x={x as number} y={H - 66} width={64} height={6} rx={3} fill="#000" opacity={0.14} /></g>)}
+      {tip && <g transform={`translate(${tip[0]} ${tip[1]}) rotate(-52)`}><rect x={6} y={-9} width={92} height={20} rx={9} fill="#000" opacity={0.25} transform="translate(8 14)" /><rect x={0} y={-10} width={96} height={20} rx={9} fill="#fbfcf5" /><rect x={0} y={2} width={96} height={8} rx={4} fill="#c9d3c6" />{seq(7, (i) => { const u = fr(t0 * 40 + i / 7); return <circle key={i} cx={-4 - u * 26} cy={10 * Math.sin(i * 2) - u * 12} r={3 * (1 - u)} fill="#fff" opacity={0.7} />; })}</g>}
+      {ER > 0 && ER < 1 && <g transform={`translate(${ex} ${ey}) rotate(${14 * Math.sin(ER * 15)})`}><rect x={-84} y={-46} width={180} height={104} rx={12} fill="#000" opacity={0.3} /><rect x={-90} y={-56} width={180} height={100} rx={12} fill="#c9925a" /><rect x={-90} y={10} width={180} height={34} rx={8} fill="#efe9dc" /><path d="M-70 -34H70" stroke="#e4b580" strokeWidth={9} strokeLinecap="round" /></g>}{fr(TAU) < 0 ? <path d="M0 0" /> : null}
+    </Sv>
+  );
+};

@@ -1,0 +1,52 @@
+# sport-14: kasut, alat dan data larian (P0651–P0700)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- P0651-SelfRunningShoes: sepasang kasut berlari sendiri | kitaran larian penuh | jalan event berpanji | sisi | vektor rata tebal | oren, teal | langit
+- P0652-PuddleSplashShoe: kasut mencecah lopak | mahkota percikan naik turun | jalan hujan | makro rendah | pantulan realistik | biru kelabu, lime | kanan
+- P0653-ShoreFootprints: tapak kasut muncul satu demi satu | tapak terbentuk, ombak memadam | gigi air | atas tegak | udara top-down | pasir, biru | kiri
+- P0654-GlowSteps: jubin lantai menyala ikut langkah | langkah cahaya melintas | dewan gelap | perspektif lantai | neon | lime, ungu | atas
+- P0655-PacerBalloons: belon pacer bertiang warna | terapung melantun ikut langkah | jalan kota kabur | depan | gradient 3D lembut | pelangi pastel | atas kanan
+- P0656-WaterStation: meja stesen air penuh cawan | cawan terisi bergilir, jag menuang | tepi jalan | isometrik | isometrik | biru, putih, hijau | atas
+- P0657-CupTossBin: cawan kertas terbang masuk tong | lengkung baling berulang | laluan taman | sisi | claymation | merah, biru, krim | atas kiri
+- P0658-TimingChipGate: cip masa pada tali kasut lalu tikar | gelang radio berdenyut | garisan masa | makro | garis teknikal dua warna | putih, merah | kanan
+- P0659-StopwatchGears: jam randik mekanikal terbuka | gear dan jarum berputar | meja pengadil | depan makro | ukiran halus garis | loyang, krim | kiri
+- P0660-SportsWatchRings: jam sukan dengan gelang kemajuan | gelang mengisi, garis nadi | ruang studio | tiga suku | produk 3D realistik | hitam, lime, oren | kiri
+- P0661-FoldingRouteMap: peta kertas lipat dengan laluan | lipatan membuka menutup, laluan terlukis | meja kayu | atas | origami kertas | krim, biru, merah | atas
+- P0662-ElevationProfile: graf ketinggian laluan berlapis | penanda bergerak ikut bukit | latar data | depan | infografik data | teal, kuning | atas
+- P0663-BatonFlip: baton estafet berputar di udara | putaran, lintasan hantu | stadium kabur | sisi | strobo | merah, putih | kiri atas
+- P0664-BatonRelayLanes: empat baton meluncur dan menyambung | pertukaran zon estafet | lorong estafet | atas tegak | grafik Bauhaus | biru, kuning, merah | bawah
+- P0665-HurdleShoes: kasut melompati pagar | lompatan berulang, pagar mendatang | garis tunggal | sisi | seni garis berterusan | putih, hitam, merah | atas
+- P0666-TorchParade: obor generik menyala | api menjilat, percik naik | bukit subuh | dekat | low-poly | oren, biru | kanan
+- P0667-ShoeExploded: lapisan kasut lari terpisah | lapisan membuka dan rapat | studio | sisi | exploded view | putih, koral, biru | kanan
+- P0668-TreadPress: tapak kasut menekan lumpur | tekan angkat meninggalkan corak | denai | makro sisi | keratan rentas | coklat, hijau | atas
+- P0669-LaceKnot: tali kasut mengikat reben sendiri | simpul terbentuk terurai | permukaan kasut | makro atas | tekstil gradient realistik | koral, putih | bawah
+- P0670-ShoeCarousel: kasut pameran atas pentas putar | pentas berputar, lampu berlari | ekspo pelumba | depan | produk 3D realistik | ungu, emas | atas
+- P0671-CarbonPlateFlex: plat karbon dan busa melentur | lentur memantul, tenaga bergerak | ruang gelap | sisi | wireframe | sian, hitam | atas
+- P0672-AidTableFruit: pisang, oren dan gel tersusun | berputar bergilir di tempat | meja bantuan | atas tegak | knolling | kuning, oren, pudina | jalur tengah
+- P0673-OrangeWheelRace: hirisan oren bergolek berlumba | bergolek, titis jus | lorong lucu | sisi | risograph | oren, hijau | atas
+- P0674-SpongeBucket: span jatuh dalam baldi air | jatuh, percik, terapung | stesen sejuk | keratan depan | keratan rentas | kuning, biru | kanan
+- P0675-HydrantCooldown: pili bomba menyembur jalan panas | semburan air melengkung, pelangi halus | simpang bandar | tiga suku | lukisan digital lembut | merah, biru, emas | atas
+- P0676-PulseRoad: garis nadi jadi jalan berbukit | garis mengalir jadi puncak | cakrawala | sisi jauh | grafik minimal garis | merah, krim | atas
+- P0677-PressureFootmap: peta tekanan tapak kaki kasut | haba bergerak tumit ke jari | plat sensor | atas tegak | peta haba | pelangi haba, hitam | kiri kanan
+- P0678-StrideMetronome: metronom irama langkah | bandul berayun, lorong berdetik | meja jurulatih | depan | poster retro | merah, krim, teal | kanan
+- P0679-ShoeBoxReveal: kotak kasut membuka bercahaya | penutup terangkat, kertas tisu beralun | pentas | depan | papercut berlapis | kraf, kuning | atas
+- P0680-CinderSpikes: kasut paku atas balapan abu lama | kilau bergerak, debu arang | balapan vintaj | sisi rendah | sepia vintaj | coklat, kelabu | atas
+- P0681-HeadlampClimb: garis lampu kepala mendaki gunung | sungai cahaya zigzag | gunung malam | jauh | siluet | biru, putih | langit
+- P0682-OrienteerCompass: kompas dan kawalan orienteering | jarum mencari, laluan putus berjalan | peta kontur | atas | topografi | oren, putih, hijau | kiri
+- P0683-SatelliteTrace: satelit melukis jejak GPS | orbit, jejak tumbuh | bumi melengkung | angkasa | gradient 3D lembut | biru, lime | atas kiri
+- P0684-ShoeFactory: kilang kasut automatik | penekan turun, kasut bergerak | kilang | isometrik | isometrik | kuning, biru | atas
+- P0685-SockPair: stokin kait menari sepasang | menari, jalur kait beralun | tali jemur tiada, lantai kayu | depan | tekstur kait | merah, krim, hijau | kiri
+- P0686-ReflectiveVest: ves reflektif pada penyangkut dawai | sapuan lampu kereta memantul | pintu malam | depan | pantulan cahaya gelap | lime, perak | kiri
+- P0687-MeasuringWheel: roda ukur laluan | roda bergolek, tanda cat muncul | jalan | sisi | vektor berlapis | kuning, asfalt | langit
+- P0688-OrigamiShoe: kasut origami melipat diri | helaian jadi kasut | ruang kertas | tiga suku | origami kertas | merah, putih | kiri
+- P0689-WingedSandal: sandal bersayap gaya tembikar | sayap mengepak, jalur kunci berjalan | tembikar | bulat tengah | lukisan tembikar Greek | terakota, hitam | sisi
+- P0690-ShoeTower: menara kasut bertimbun goyah | bergoyang hampir jatuh | latar terang | depan | kartun garis tebal | multi pastel | kiri
+- P0691-DustTrailShoe: kasut denai menendang debu | debu naik, batu melantun | gurun senja | sisi rendah | canvas zarah | oren, coklat | atas kiri
+- P0692-RocketShoe: kasut roket meluncur | api ekzos, bintang melintas | angkasa komik | diagonal | pop art halftone | biru, kuning, merah | bawah kanan
+- P0693-ObstacleCourse: laluan halangan tayar, dinding, jaring | tayar berayun, jaring beralun, lumpur | arena lumpur | isometrik luas | low-poly | coklat, lime | atas
+- P0694-AgilityLadder: tangga ketangkasan dengan kasut menari | corak langkah dalam petak | rumput | atas tegak | grafik rata | hijau, kuning | kanan
+- P0695-PaceLightsRail: lampu pacu LED rel dalam balapan | gelombang cahaya mengejar | stadium malam | rendah | unjuran 3D kiraan sendiri | hijau, biru, bata | atas
+- P0696-BottleXray: botol air larian lutsinar | air berkocak, buih naik | latar x-ray | depan | sinar-x | biru, putih | kanan
+- P0697-IceTubRecovery: tab ais pemulihan | ketul ais timbul, termometer turun | bilik pemulihan | keratan isometrik | gradient kaca | biru ais, oren | atas
+- P0698-LeadCarClock: kereta pendahulu elektrik dengan papan titik | roda berputar, jalan berlalu | lebuh pantai | sisi | poster retro | krim, merah, biru | langit
+- P0699-HangingSneakers: kasut tergantung pada wayar | berayun, burung hinggap | lorong kota senja | dari bawah | siluet | ungu, oren | langit
+- P0700-RhythmHeadphones: fon kepala dengan jalan gelombang bunyi | bar bunyi jadi jalan | ruang gradien | tiga suku | glassmorphism | ungu, sian | atas
