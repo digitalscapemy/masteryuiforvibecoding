@@ -18,3 +18,8 @@ X0417-SnowballFox
 X0418-NebulaWreath
 X0419-CoralFir
 X0420-NarwhalRings
+X0421-SeahorseCandy
+X0422-DiverHelmet
+X0423-JellyfishBells
+X0424-PufferOrnament
+X0425-AnglerStar
