@@ -38,3 +38,13 @@ U0387-HoopIcons
 U0388-LeadedIconPane
 U0389-NeonArrowPointer
 U0390-PaletteTesserae
+U0391-GridSpecSheet
+U0392-TangramLayouts
+U0393-PaletteSlotMachine
+U0394-SpoolPalette
+U0395-SpiroDesigner
+U0396-LaserCutIcons
+U0397-CuttingMatCollage
+U0398-InkBrayerOrnaments
+U0399-LoupeHalftone
+U0400-TransformBox
