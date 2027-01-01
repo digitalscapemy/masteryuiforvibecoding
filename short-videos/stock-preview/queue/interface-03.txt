@@ -8,3 +8,13 @@ U0107-HeatmapQuilt
 U0108-BubbleTank
 U0109-KiteRadar
 U0110-LighthouseGauge
+U0111-WaterslideFunnel
+U0112-SankeyRibbons
+U0113-TreemapFarmland
+U0114-ArcLinkDiagram
+U0115-SunburstBloom
+U0116-GanttRailway
+U0117-FireflyScatter
+U0118-LedMatrixBars
+U0119-BarChartCity
+U0120-HexRegionMap
