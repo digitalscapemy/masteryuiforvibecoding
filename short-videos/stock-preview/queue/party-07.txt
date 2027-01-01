@@ -18,3 +18,13 @@ C0317-PartySub
 C0318-SeahorseCarousel
 C0319-CrabBand
 C0320-TurtleIsland
+C0321-JellyLamps
+C0322-PirateBuntingShip
+C0323-BigTopSpots
+C0324-PoodleHoops
+C0325-TightropeBear
+C0326-FlamingoLimbo
+C0327-CircusWagons
+C0328-SafariJeep
+C0329-SlothParty
+C0330-HippoDonut

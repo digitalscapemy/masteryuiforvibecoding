@@ -1,0 +1,41 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, W, mulberry32, useT, wave} from '../lib';
+
+/** kukang bertopi bergayut di dahan | berayun perlahan, memegang peniup | hutan hujan | depan | krayon tekstur | hijau, coklat, pink | kanan */
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const ez = (v: number) => { const k = cl(v); return k * k * (3 - 2 * k); };
+/** 0 ke 1 licin antara fasa a dan b. */
+const seg = (t: number, a: number, b: number) => ez((t - a) / (b - a));
+/** Naik a-b, tahan, turun c-d. */
+const hold = (t: number, a: number, b: number, c: number, d: number) => seg(t, a, b) - seg(t, c, d);
+const many = <T,>(n: number, seed: number, f: (r: () => number, i: number) => T) => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => f(r, i)); };
+const Svg: React.FC<{children: React.ReactNode}> = ({children}) => <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>{children}</svg>;
+/** Topi parti kon: asal di tengah tapak. */
+const Hat: React.FC<{x: number; y: number; s: number; c: string; c2: string; a?: number}> = ({x, y, s, c, c2, a = 0}) => <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`}><path d="M-40 0Q0 14 40 0L3 -104Q0 -110 -3 -104Z" fill={c} /><path d="M-33 -18Q4 -4 34 -17L29 -32Q2 -20 -27 -35ZM-21 -52Q2 -40 23 -50L17 -66Q2 -58 -15 -69Z" fill={c2} /><path d="M8 11Q26 8 40 0L3 -104Z" fill="#000" opacity={0.13} /><circle cy={-108} r={15} fill={c2} /><circle cx={-4} cy={-112} r={6} fill="#fff" opacity={0.5} /></g>;
+const rgba = (c: string, a: number) => `rgba(${parseInt(c.slice(1, 3), 16)},${parseInt(c.slice(3, 5), 16)},${parseInt(c.slice(5, 7), 16)},${a})`;
+/** Cahaya lembut pada canvas. */
+const blob = (g: CanvasRenderingContext2D, x: number, y: number, r: number, c: string, a: number, k = 1) => { const q = g.createRadialGradient(0, 0, 0, 0, 0, r); q.addColorStop(0, rgba(c, a)); q.addColorStop(0.3, rgba(c, a * 0.5)); q.addColorStop(0.65, rgba(c, a * 0.12)); q.addColorStop(1, rgba(c, 0)); g.save(); g.translate(x, y); g.scale(1, k); g.fillStyle = q; g.fillRect(-r, -r, r * 2, r * 2); g.restore(); };
+/** Isi seluruh kanvas dengan gradien menegak. */
+const lin = (g: CanvasRenderingContext2D, s: [number, string][], a = [0, 0, 0, H]) => { const q = g.createLinearGradient(a[0], a[1], a[2], a[3]); s.forEach((v) => q.addColorStop(v[0], v[1])); g.fillStyle = q; g.fillRect(0, 0, W, H); };
+/** Kanvas 2D deterministik; still = lukis sekali sahaja. */
+const Cv: React.FC<{d: (g: CanvasRenderingContext2D, t: number) => void; t?: number; s?: number}> = ({d, t = 0, s = 2}) => { const ref = useRef<HTMLCanvasElement>(null); useLayoutEffect(() => { const g = ref.current!.getContext('2d', {willReadFrequently: true})!; g.setTransform(s, 0, 0, s, 0, 0); g.clearRect(0, 0, W, H); d(g, t); }, [t]); return <canvas ref={ref} width={W * s} height={H * s} style={{position: 'absolute', inset: 0, width: W, height: H}} />; };
+const jung = (g: CanvasRenderingContext2D) => { lin(g, [[0, '#dff0c8'], [1, '#8fc89a']]); const r = mulberry32(4); for (let i = 0; i < 40; i++) blob(g, r() * W, r() * H, 130 + r() * 220, ['#bfe3a8', '#6fb48a', '#f4f9d8'][Math.floor(r() * 3)], 0.3); for (let i = 0; i < 7000; i++) { g.strokeStyle = `rgba(${r() > 0.5 ? '255,255,230' : '40,90,60'},${r() * 0.15})`; g.lineWidth = 2; const x = r() * W, y = r() * H; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 14 + r() * 16, y - 9 - r() * 9); g.stroke(); } };
+
+export const C0329SlothParty: React.FC = () => {
+  const t = useT();
+const a = wave(t, 1) * 6, bl = hold(t, 0.3, 0.42, 0.56, 0.68) + hold(t, 0.84, 0.88, 0.92, 0.97) * 0.4, ey = 1 - hold(t, 0.02, 0.06, 0.22, 0.28), F = '#a88a6a', D = '#7a5f48';
+  const fur = (n: number, sd: number, f: (r: () => number) => number[]) => many(n, sd, (r) => f(r)).map((p, i) => <path key={i} d={`M${p[0]} ${p[1]}l${p[2]} ${p[3]}`} stroke={i % 2 ? '#c4a684' : '#8a6e54'} strokeWidth={5} strokeLinecap="round" opacity={0.7} />);
+  const Lf = ({x, y, s, r, c}: {x: number; y: number; s: number; r: number; c: string}) => <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}><path d="M0 0C60 -70 180 -80 250 0C180 70 60 60 0 0Z" fill={c} /><path d="M8 0H236M60 0L90 -40M60 0L90 36M110 0L144 -42M110 0L144 38M160 0L190 -32M160 0L190 28" stroke="#2a6a48" strokeWidth={5} fill="none" opacity={0.55} /></g>;
+  return <AbsoluteFill><Cv d={jung} /><Svg>
+    {[[700, 1080, 1, -70], [860, 1090, 1.2, -100], [1700, 1090, 1.3, -80], [1850, 1080, 1.1, -120]].map((l, i) => <Lf key={i} x={l[0]} y={l[1]} s={l[2]} r={l[3] + wave(t, 1, i * 0.2) * 4} c={i % 2 ? '#4fa06a' : '#6fb87a'} />)}
+    <path d="M560 250C800 190 1100 230 1400 200S1800 150 1960 170V230C1800 220 1620 250 1400 270S800 280 560 272Z" fill="#8a5f3c" /><path d="M600 244C840 206 1100 240 1400 212S1800 166 1960 184" stroke="#b08458" strokeWidth={9} fill="none" strokeLinecap="round" strokeDasharray="90 30" /><Lf x={620} y={250} s={0.8} r={150 + wave(t, 1) * 5} c="#4fa06a" /><Lf x={760} y={226} s={0.7} r={-50 + wave(t, 1, 0.3) * 5} c="#6fb87a" /><Lf x={1750} y={176} s={0.8} r={-64 + wave(t, 1, 0.5) * 5} c="#4fa06a" />
+    <g transform={`rotate(${a} 1290 230)`}>
+      {[[1060, 0], [1520, 1]].map(([x, k]) => <g key={k}><path d={k ? 'M1440 560C1530 470 1540 360 1516 236' : 'M1140 560C1050 470 1040 360 1064 246'} stroke={D} strokeWidth={84} fill="none" strokeLinecap="round" />{fur(26, 5 + k, (r) => { const u = r(); return [x + (k ? -40 : 40) * u * u * 1.4 + (r() - 0.5) * 50, 280 + u * 260, 6, 26]; })}</g>)}
+      <path d="M1130 520C1080 700 1110 880 1290 890C1470 880 1500 700 1450 520Z" fill={F} /><path d="M1190 600C1160 740 1190 850 1290 856C1390 850 1420 740 1390 600Z" fill="#d9c0a0" />{fur(70, 9, (r) => [1130 + r() * 320, 590 + r() * 270, (r() - 0.5) * 12, 26])}
+      {[[1130, 820, 30], [1450, 820, -30]].map((q, i) => <g key={i} transform={`translate(${q[0]} ${q[1]}) rotate(${q[2] + wave(t, 1, 0.3 + i * 0.5) * 7})`}><path d="M0 -40C-50 -20 -60 70 -30 120C0 140 50 130 56 90C60 30 50 -40 0 -40Z" fill={D} />{[-18, 8, 34].map((x) => <path key={x} d={`M${x} 118q-6 26 4 44`} stroke="#f4e7cf" strokeWidth={12} fill="none" strokeLinecap="round" />)}</g>)}
+      <g transform={`translate(1290 510) rotate(${-a * 0.6 + wave(t, 1, 0.2) * 4})`}><path d="M0 -150C110 -150 168 -80 160 10C152 100 90 140 0 140C-90 140 -152 100 -160 10C-168 -80 -110 -150 0 -150Z" fill={F} /><path d="M0 -96C80 -96 126 -50 122 12C116 78 70 108 0 108C-70 108 -116 78 -122 12C-126 -50 -80 -96 0 -96Z" fill="#f0dcc0" />{[-1, 1].map((k) => <path key={k} d={`M${k * 16} -14C${k * 50} -44 ${k * 112} -30 ${k * 126} 20C${k * 96} 40 ${k * 40} 30 ${k * 16} -14Z`} fill="#6a4e3a" />)}{[-62, 62].map((x) => <g key={x}><ellipse cx={x} cy={2} rx={17} ry={17 * Math.max(0.06, ey * 0.75)} fill="#1c120c" /><circle cx={x - 5} cy={-3} r={5 * ey} fill="#fff" />{ey < 0.9 && <path d={`M${x - 19} 4q19 12 38 0`} stroke="#1c120c" strokeWidth={6} fill="none" strokeLinecap="round" opacity={1 - ey} />}</g>)}<ellipse cy={34} rx={25} ry={17} fill="#3a2418" /><path d="M-44 62Q0 96 44 62" stroke="#3a2418" strokeWidth={7} fill="none" strokeLinecap="round" />{fur(34, 3, (r) => { const q = Math.PI * (1 + r()); return [Math.cos(q) * 132, Math.sin(q) * 120 - 6, Math.cos(q) * 20, Math.sin(q) * 20]; })}<Hat x={10} y={-132} s={1.15} c="#ff7a9a" c2="#ffe27a" a={6} />
+        <g transform="translate(18 82) rotate(14)"><path d="M-10 -10H-66V10H-10Z" fill="#ffcf3a" transform="scale(-1 1)" /><path d={`M66 -13L${66 + bl * 240} ${-15 - bl * 8}V${15 - bl * 8}L66 13Z`} fill="#5fc0e0" />{Array.from({length: 7}, (_, i) => bl > (i + 1) / 8 ? <path key={i} d={`M${78 + i * 32} -15h13v28h-13Z`} fill="#fff" /> : null)}<g transform={`translate(${66 + bl * 240} ${-bl * 8})`}><circle cy={8} r={28 - bl * 14} fill="#5fc0e0" /><circle cy={8} r={17 - bl * 9} fill="#fff" /><circle cy={8} r={8} fill="#5fc0e0" /></g></g></g></g>
+    {[[1044, 232], [1496, 218]].map((q, i) => <g key={i} transform={`translate(${q[0]} ${q[1]})`}>{[0, 22, 44].map((x) => <path key={x} d={`M${x} -34C${x - 6} -10 ${x - 2} 20 ${x + 6} 40`} stroke="#f4e7cf" strokeWidth={13} fill="none" strokeLinecap="round" />)}</g>)}
+  </Svg></AbsoluteFill>;
+};
