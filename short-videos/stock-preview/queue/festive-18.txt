@@ -38,3 +38,13 @@ X0887-ZitherStrings
 X0888-LuteSoundWaves
 X0889-SugarRooster
 X0890-ClayWhistleBirds
+X0891-BurntGourdArt
+X0892-DiaboloString
+X0893-CeramicPillowCloud
+X0894-StrawInlayPheasant
+X0895-StoneRubbingTap
+X0896-HundredPatchQuilt
+X0897-FoldingStoolInlay
+X0898-InnerPaintedBottle
+X0899-SilverFiligreeBoat
+X0900-FiligreeHairpin
