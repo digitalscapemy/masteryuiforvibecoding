@@ -1,0 +1,51 @@
+# festive-19: alam CNY (X0901–X0950)
+- X0901-CraneSkyFormation: kawan bangau mahkota merah terbang | sayap mengepak dalam formasi atas lautan awan | langit subuh | sisi sama aras | gouache rata | pic, putih, merah | bawah kanan
+- X0902-CranesCourtship: dua bangau menari | tunduk, lompat dan kembang sayap bergilir | padang salji | sisi rendah | dakwat minimal | putih, hitam, merah | atas
+- X0903-CraneNestPine: bangau pada pohon pain tua | dahan pain bergoyang, bangau membelai bulu | puncak batu | sederhana | porselin biru atas putih | kobalt | kiri
+- X0904-CraneMarshMist: bangau menapak di paya gelagah | langkah perlahan, cincin air | paya pagi | sisi jauh | papercut kabut berlapis | kelabu hijau | atas
+- X0905-CloudDragonCoil: naga terbentuk daripada awan | badan awan melingkar dan terurai | langit ribut emas | mendongak | partikel awan kanvas | emas, arang | penjuru
+- X0906-LeapingCarpFalls: ikan kap melompat air terjun | lompatan melepasi air terjun berperingkat | ngarai sungai | depan | ukiyo-e bergaris | biru, oren | kanan
+- X0907-KoiCirclePair: dua koi merah dan hitam membentuk bulatan | berenang mengejar ekor dalam bulatan | kolam gelap | tegak atas | grafik keseimbangan dua warna | hitam, merah, putih | tepi
+- X0908-KoiPondOverhead: kawan koi bercorak | berenang bersilang di bawah pad daun dan riak | kolam jernih | tegak atas | realis kanvas beranimasi | teal, oren, putih | tengah
+- X0909-CarpScaleShine: sisik ikan kap | gelombang kilau bergerak pada sisik | badan ikan | makro | sisik logam | merah, emas | full frame
+- X0910-FishStreamRibbon: beribu ikan kecil membentuk arus | arus ikan berliku seperti reben | sungai dalam | sisi bawah air | kawanan partikel | emas atas biru tua | atas
+- X0911-FantailGoldfish: ikan emas ekor kipas | ekor lut sinar beralun, buih naik | mangkuk porselin dalam | depan dekat | sutera lut sinar | oren, hijau air | kanan
+- X0912-KarstRaftRiver: puncak karst dan rakit buluh kosong | rakit hanyut, pantulan bergelombang | sungai Li | sisi jauh | cat air basah | biru hijau | langit
+- X0913-PillarPeaksMist: tiang batu pasir menjulang | kabus mengalir di antara tiang | hutan Hunan | udara mendatar | parallax 3D lapisan | hijau batu, putih | atas
+- X0914-GuestPineCliff: pokok pain menyambut di tebing granit | lautan awan berombak di bawah | gunung kuning | sisi | dakwat bersulam warna | kelabu, hijau pain | kanan
+- X0915-StripedRedHills: bukit belang warna | bayang awan meluncur atas jalur mineral | Danxia Gansu | udara | jalur kontur pasir | merah, kuning, biru kelabu | langit
+- X0916-AlpenglowSummit: puncak salji besar | cahaya matahari terbit menuruni puncak | pergunungan barat | telefoto | low-poly | merah jambu, biru | langit
+- X0917-CanolaKarstSpring: ladang bunga sesawi kuning sekitar bukit | angin menyapu gelombang bunga | Yunnan musim bunga | udara rendah | lukisan impasto titik | kuning, hijau, biru | langit
+- X0918-DragonEclipse: naga melingkari matahari yang gerhana | cakera gelap melintas, korona memancar | angkasa mitos | depan | ukiran emas atas hitam | emas, hitam | kiri kanan
+- X0919-MoonHaloClouds: lingkaran cahaya bulan dan awan ruyi | gelang pelangi berdenyut, awan hanyut | langit malam sejuk | mendongak | pastel kapur lembut | nila, mutiara | bawah
+- X0920-SolarTermWheel: roda 24 musim suria | petak landskap kecil berpusing melalui setahun | latar polos | depan | infografik radial | spektrum musim | sisi kiri kanan
+- X0921-HalfSnowHalfBloom: sebatang pokok separuh sejuk separuh bunga | sempadan musim bergerak merentas pokok | padang | depan | dwi panel bertukar | putih biru, merah jambu | sisi
+- X0922-IcicleSprout: tiang ais mencair di atas tunas | titisan jatuh, tunas membuka daun | cucuran bumbung | makro | makro lembut | biru ais, hijau | kanan
+- X0923-RiverIceBreakup: kepingan ais sungai pecah | kepingan hanyut dan berpusing ke hilir | sungai utara musim bunga | tegak atas | poligon rata | putih, teal gelap | tengah air
+- X0924-FirstThunderHills: guruh pertama musim bunga | kilat lembut, hujan, rumput menghijau | bukit bertingkat | jauh | riso tiga warna | ungu, hijau, kuning | langit
+- X0925-SwallowsInWillow: burung layang-layang dan dedalu | menjunam lengkung antara ranting hijau muda | tepi sungai | sisi | sulaman sutera | hijau muda, hitam, krim | kiri
+- X0926-WillowCatkinSpin: kapas dedalu terapung | gumpalan bulu berpusar dalam cahaya | taman musim bunga | dekat | bokeh lembut | kuning hijau | full
+- X0927-MandarinDuckWake: sepasang itik mandarin | berenang seiring, jejak V bersilang | tasik tenang | sisi atas | kolaj kertas bercorak | oren, ungu, teal | atas
+- X0928-MagpiesBareBranch: burung murai tiba di dahan | melompat, ekor terangkat, salji jatuh dari dahan | halaman sejuk | sisi dekat | linocut | hitam, putih, merah | kanan
+- X0929-CranePineSunDisc: cakera matahari merah besar di atas ombak awan | matahari timbul tenggelam antara awan berlingkar | laut timur | depan | jubah tekstil bersulam emas | merah, nila, emas | atas
+- X0930-FirebirdFeathers: burung api mitos | ekor berapi panjang beralun dalam gelung | langit gelap | sisi terbang | garis cahaya | jingga, emas, merah tua | kiri
+- X0931-QilinCloudWalk: qilin mitos bersisik | berjalan di atas awan, surai berapi | awan keemasan | sisi | porselin lima warna | hijau, kuning, aubergine | atas
+- X0932-IslandTurtle: kura-kura membawa gunung di belakang | berenang, hutan di belakangnya bergoyang | laut mitos | sisi | isometrik miniatur | jed, biru | atas
+- X0933-PandaSnowBranch: panda duduk mengunyah | rahang bergerak, salji turun lembut | hutan sejuk | depan | watak 2D bulat comel | hitam putih, hijau | kanan
+- X0934-RedPandaTail: panda merah tidur di dahan | ekor berbelang berayun, badan bernafas | hutan rhododendron | sisi | kain flanel | karat, hijau | kiri
+- X0935-SikaDeerPines: rusa totol antara batang pain | mengangkat kepala, telinga bergerak, kabus | hutan subuh | sisi | siluet berlapis | emas pudar, hijau | atas
+- X0936-FiveRedBats: lima kelawar bertuah | terbang dalam bulatan mengelilingi bunga awan | langit krim | depan | motif porselin merah | merah besi, krim | penjuru
+- X0937-ButterflySpiralMeadow: rama-rama keluar dari rumput | pusaran rama-rama berwarna naik | padang bunga liar | sisi rendah | vektor botani | pelbagai warna atas krim | kanan
+- X0938-LingzhiForest: cendawan lingzhi besar | topi berlapis memancarkan spora emas | lantai hutan mitos | rendah | gradient bercahaya | merah kayu, emas | atas
+- X0939-InkWaterfall: air terjun dakwat tinggi | jaluran air jatuh, kabus naik di kaki | ngarai sunyi | depan menegak | dakwat sapuan kanvas | hitam, kelabu | kanan
+- X0940-ScrollWaveOcean: ombak bergulung bergaya lama | puncak ombak bergulung bergilir | laut simbolik | sisi berlapis | garis emas atas nila | nila, emas | atas
+- X0941-GinkgoCarpetWind: daun ginkgo di tanah | angin mengangkat jalur daun seperti gelombang | laman biara musim luruh | atas serong | daun 3D kanvas | kuning emas, kelabu | tengah
+- X0942-MapleGorgeCreek: anak sungai dan pokok maple merah | daun merah hanyut melalui batu | ngarai luruh | sisi rendah | potongan kertas tisu | merah, teal | atas
+- X0943-CrescentSpringDunes: tasik sabit dalam gurun | pasir beralir di puncak bukit pasir | oasis Dunhuang | udara | gradient minimal | pasir, biru kehijauan | langit
+- X0944-YellowRiverBend: liku sungai kuning ladam | aliran keruh berpusar mengelilingi tanjung | dataran loess | tegak atas serong | peta relief tekstur | oker, hijau | penjuru
+- X0945-GrasslandYurts: khemah bulat felt dan kawan biri-biri | asap khemah, awan dan rumput beralun | padang rumput utara | jauh | felt dan bulu | hijau, putih, biru | langit
+- X0946-RimeTreesRiver: pokok bersalut rim di tepi sungai | wap sungai naik, kristal gugur berkilau | Jilin | sisi | kaca ais garis halus | putih, biru, pic | atas
+- X0947-ScholarRockMist: batu cendekiawan berlubang | kabus menyusup melalui lubang batu | dulang taman | depan | arang dan tekstur titik | kelabu, hijau lumut | kiri kanan
+- X0948-PenjingGrowth: pokok bonsai dalam dulang | batang berliku tumbuh, daun berkembang dan menguncup | meja kayu | depan | animasi pertumbuhan vektor | hijau, terakota | kiri
+- X0949-AzureDragonStars: buruj naga biru | bintang disambung garis, naga bercahaya bernafas | langit malam gunung | mendongak | peta bintang garis | biru, perak | bawah
+- X0950-SunShaftPines: sinar matahari di celah pain tinggi | jalur cahaya mengimbas kabus, serbuk bunga | hutan gunung | rendah | lapisan cahaya volumetrik | hijau tua, emas | tengah
