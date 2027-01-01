@@ -18,3 +18,13 @@ Z0017-IncubatorCube
 Z0018-VentBubbles
 Z0019-SparkFlask
 Z0020-MarbleEmerge
+Z0021-DandelionNodes
+Z0022-FractalInk
+Z0023-LoomGenesis
+Z0024-FrogspawnEyes
+Z0025-NeonSprout
+Z0026-SparkPlugPlan
+Z0027-PopUpTree
+Z0028-MoldCasting
+Z0029-PolygonCampfire
+Z0030-SignalFromNoise
