@@ -34,7 +34,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - C0931-DucklingBoots: anak itik berbut hujan melompat lopak | melompat, percikan | jalan hujan | sisi | ilustrasi lembut hujan | kuning, biru kelabu | atas
 - C0932-OtterFloat: memerang terapung berpaut membawa kek cawan | terapung lembut beralun | teluk malam | atas | noir bercahaya | biru malam, kuning | kiri
 - C0933-KoalaHugGift: koala memeluk hadiah di pokok | memeluk, telinga bergerak | eucalyptus | depan | pastel kapur | kelabu, hijau, merah | kiri
-- C0934-MantaRibbons: pari manta berenang membawa pita di ekor | sayap mengepak, pita beralun | laut | atas | quilling kertas | biru, putih, pelbagai | kanan
+- C0934-NarwhalRings: narwal menangkap gelang warna pada tanduk | timbul tenggelam, gelang jatuh ke tanduk | laut | sisi | quilling kertas | biru, putih, pelbagai | kanan
 - C0935-StreamerLion: singa dengan surai reben | surai beralun, mata berkelip | latar rata | depan | papercraft jejari | jingga, kuning, merah | kiri
 - C0936-ParrotRow: burung kakak tua mengangguk berbaris di dahan | mengangguk gelombang | hutan tropika | depan | blok warna geometri | merah, biru, kuning, hijau | atas
 - C0937-CrocodileBlower: buaya meniup peniup parti | peniup membuka dan menggulung | paya | sisi | buku bergambar linocut | hijau, kuning | atas

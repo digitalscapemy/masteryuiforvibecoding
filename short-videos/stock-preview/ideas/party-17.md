@@ -23,7 +23,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - C0820-FanStainedGlass: kipas tangan kaca warna | cahaya menyapu, kipas membuka | tingkap | depan | kaca warna | delima, ambar, biru | tiada
 - C0821-JesterMosaic: topi badut istana daripada jubin | jubin berkilau bergelombang | dinding mozek | depan | mozek | ungu, emas, hijau | kiri
 - C0822-PixelHatShop: kedai topi parti | topi bertukar di rak, lampu berkelip | kedai 8-bit | depan | pixel art | indigo, pink, kuning | atas
-- C0823-FeltBellCap: topi felt tiga bucu berloceng | bucu melenting, loceng bergoyang | meja kayu | depan | claymation felt | merah, biru, kuning | kiri
+- C0823-FeltBallGarland: rantaian bola felt warna pada tali | bola bergolek dan beratur macam ulat, jarum menarik tali | meja kayu | depan | claymation felt | merah, biru, kuning | atas
 - C0824-WoodcutCornet: hon kertas kon gergasi memancar sinar | sinar berputar, garis bunyi keluar | poster | sisi | ukiran kayu | hitam, krim, merah | kanan
 - C0825-AscotHat: topi lebar berbunga untuk parti taman | tepi beralun, kelopak gugur | latar kertas | 3/4 | cat air | ros, sage, krim | kanan
 - C0826-SombreroTop: topi jerami lebar bersulam dari atas | berputar perlahan, pompom berayun di tepi | lantai tile | atas | ilustrasi jejari | merah, turquoise, jerami | tepi

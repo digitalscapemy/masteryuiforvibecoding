@@ -18,3 +18,13 @@ C0817-HatNetBlueprint
 C0818-NeonPennants
 C0819-CrossStitchPatch
 C0820-FanStainedGlass
+C0821-JesterMosaic
+C0822-PixelHatShop
+C0823-FeltBallGarland
+C0824-WoodcutCornet
+C0825-AscotHat
+C0826-SombreroTop
+C0827-FeatherWreath
+C0828-CrownCutout
+C0829-MaypoleRibbons
+C0830-CocktailUmbrellas
