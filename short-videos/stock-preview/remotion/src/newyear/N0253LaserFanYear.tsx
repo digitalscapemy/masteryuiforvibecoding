@@ -1,0 +1,9 @@
+import {C, N, P2, TAU, W, H, Y4, add, closed, fbm, fill, fr, glow, grain, lazy, lg, line, mk, pix, poly, res, rr, sin, vig, exp, yline, cos} from './kit58';
+/** Kipas laser hijau dari satu titik melukis 2028 dalam kabus. */
+const Y = lazy(() => Y4(W / 2, 360, 420, 0.34, 0.6)), PT = lazy(() => Y().flatMap((p, k) => res(p, 130, closed(k)))), SX = 960, SY = 1000;
+export const N0253LaserFanYear = mk((c: C, t) => {
+  pix(c, 192, (x, y, o) => { const a = TAU * t, f = fbm(x * 0.0026 + 0.9 * cos(a), y * 0.005 + 0.9 * sin(a) + 4, 4), d = exp(-(((x - 960) / 900) ** 2)), v = Math.max(0, f - 0.32) * d * (0.3 + y / 1400); o[0] = 2 + 10 * v; o[1] = 8 + 150 * v; o[2] = 10 + 70 * v; });
+  const P = PT(), n = P.length, h = fr(t * 2) * n; add(c, () => { for (let i = 0; i < n; i++) { const age = fr((h - i) / n + 1), a = 0.05 + 0.5 * exp(-age * 16); line(c, [[SX, SY], [P[i][0], P[i][1]]], `rgba(40,255,120,${a})`, 1.3 + 2.2 * exp(-age * 22)); } N(18, (i) => { const a = -Math.PI / 2 + (i - 8.5) * 0.16 + 0.1 * sin(TAU * (2 * t) + i); line(c, [[SX, SY], [SX + 1500 * cos(a), SY + 1500 * sin(a)]], 'rgba(40,255,140,0.1)', 2); }); c.globalAlpha = 0.25; yline(c, Y(), '#1dff7a', 26); c.globalAlpha = 0.55; yline(c, Y(), '#2dff86', 12); }); yline(c, Y(), '#e6ffef', 5);
+  N(7, (i) => { const q = P[(Math.floor(h) - i * 3 + n) % n]; glow(c, q[0], q[1], 70 - i * 7, '#9dffc4', 0.7 - i * 0.09); }); glow(c, SX, SY, 260, '#35ff8a', 0.9); glow(c, SX, SY, 70, '#ffffff', 1);
+  rr(c, SX - 90, SY + 4, 180, 90, 12, '#0a1410'); rr(c, SX - 90, SY + 4, 180, 12, 6, '#1e3a2b'); poly(c, [[SX - 30, SY + 6], [SX + 30, SY + 6], [SX + 18, SY - 16], [SX - 18, SY - 16]] as P2[], '#16261e');
+}, (c) => fill(c, '#02080a'), (c) => { c.fillStyle = lg(c, 0, 960, 0, H, ['#02080a00', '#02080acc']); c.fillRect(0, 960, W, 120); grain(c, 0.05); vig(c, 0.45); });

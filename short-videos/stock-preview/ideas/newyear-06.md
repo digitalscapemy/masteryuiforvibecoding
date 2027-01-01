@@ -15,7 +15,7 @@
 - N0264-GlowPegYear: pasak lut sinar bercahaya dicucuk pada papan jadi 2028 | pasak bertukar warna bergilir | papan hitam | dekat | makro bokeh | sian, ungu, jingga | tepi
 - N0265-PrismYear: sinar putih masuk prisma keluar spektrum mewarna 2028 | spektrum bergeser | meja optik hitam | sisi | diagram optik | pelangi, hitam | atas
 - N0266-EdgeLitAcrylic: kepingan akrilik terukir 2028 menyala dari tapak | lapis demi lapis berganti warna | meja kayu gelap | serong | lut sinar berlapis | biru, magenta | kiri
-- N0267-ShadowStickYear: tiang bertaburan, bayangnya membentuk 2028 | lampu bergerak, bayang bertemu | lantai putih | serong atas | permainan bayang | krim, hitam | atas
+- N0267-ShadowReliefYear: angka 2028 putih atas dinding putih, hanya bayang mendedahkannya | cahaya bergerak, bayang berayun panjang | dinding studio | depan | permainan bayang | krim, biru kelabu | atas
 - N0268-SparklerTraceYear: hujung kembang api tangan dijejak ikut 2028 dengan percik | percikan bergerak | latar malam | depan | zarah percik | emas, hitam | bawah
 - N0269-SlopeTorchYear: barisan lampu kecil menuruni lereng ski malam membentuk 2028 | lampu mengalir ikut laluan | lereng bersalji | jauh | ilustrasi dongeng | biru tua, ambar | atas
 - N0270-TrafficTrailYear: jalan raya berbentuk 2028 dengan jejak lampu kereta | jejak merah putih mengalir | pinggir bandar malam | udara | dedahan panjang | merah, putih, hitam | tepi
