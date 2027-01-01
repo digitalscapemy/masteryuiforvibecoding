@@ -8,3 +8,13 @@ X0007-BottleTree
 X0008-SkylineTree
 X0009-PixelTree
 X0010-FacetTree
+X0011-StringArtTree
+X0012-NeonTree
+X0013-PineconeTree
+X0014-TreeFarm
+X0015-CarRoofTree
+X0016-UmbrellaTree
+X0017-MelodyTree
+X0018-VoxelTree
+X0019-GlassPaneTree
+X0020-TileTree
