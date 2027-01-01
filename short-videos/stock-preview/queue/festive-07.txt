@@ -38,3 +38,13 @@ X0337-SleighCoaster
 X0338-CanyonSleigh
 X0339-ReindeerGym
 X0340-WobblyHatTower
+X0341-PompomWinder
+X0342-SpectaclesAndList
+X0343-MidnightClockSleigh
+X0344-PeppermintNorthPole
+X0345-PenguinBucketBrigade
+X0346-PolarBearHauler
+X0347-GiftSnowmobile
+X0348-GondolaPresents
+X0349-ReindeerWeathervane
+X0350-NeonReindeerSign
