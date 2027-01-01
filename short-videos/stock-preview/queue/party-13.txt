@@ -28,3 +28,13 @@ C0627-BongoSand
 C0628-GuitarBolts
 C0629-RollerSkates
 C0630-StaffRibbon
+C0631-PixelClub
+C0632-CatDeejay
+C0633-FlamingoConga
+C0634-CastanetFan
+C0635-SambaFeathers
+C0636-DjembePattern
+C0637-GamelanBonang
+C0638-SitarMandala
+C0639-BagpipePuff
+C0640-PaperWaveform
