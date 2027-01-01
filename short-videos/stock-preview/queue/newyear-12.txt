@@ -9,3 +9,7 @@ N0558-SupperTopdown
 N0559-MixtapeYear
 N0560-PartyBlowers
 N0561-ConfettiSweep
+N0562-BalloonNetDrop
+N0564-SpoonChime
+N0565-BallroomStairs
+N0568-VinylYearLabel

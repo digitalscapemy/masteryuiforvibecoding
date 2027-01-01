@@ -6,7 +6,7 @@ import {cl, fr, mix, Svg} from './N0401Kit';
 const HT = [0.06, 0.16, 0.26, 0.56, 0.66, 0.76];
 export const N0564SpoonChime: React.FC = () => {
   const t = fr(useT() + 0.02), K = '#3a1420';
-  const near = Math.min(...HT.map((h) => Math.abs(fr(t - h + 0.5) - 0.5))), sw = cl(near / 0.05), since = Math.min(...HT.map((h) => fr(t - h))), rg = Math.exp(-since * 11), act = (t > 0.0 && t < 0.34) || (t > 0.5 && t < 0.84), rest = act ? 0 : 1, a = -14 - 24 * Math.sin((sw * Math.PI) / 2) - 6 * rest * 0, sl = 10 * rg * Math.sin(TAU * 26 * since), gr = 1.1 * rg * Math.sin(TAU * 40 * since);
+  const near = Math.min(...HT.map((h) => Math.abs(fr(t - h + 0.5) - 0.5))), sw = cl(near / 0.05), since = Math.min(...HT.map((h) => fr(t - h))), rg = Math.exp(-since * 11), act = (t > 0.0 && t < 0.34) || (t > 0.5 && t < 0.84), a = -14 + 22 * Math.sin((sw * Math.PI) / 2), sl = 10 * rg * Math.sin(TAU * 26 * since), gr = 1.1 * rg * Math.sin(TAU * 40 * since);
   const dab = (x: number, y: number, w: number, h: number, c: string, r: number, k: string) => <path key={k} d={`M${-w / 2} ${h * 0.1}Q${-w * 0.45} ${-h * 0.55} 0 ${-h * 0.48}T${w / 2} ${-h * 0.05}Q${w * 0.42} ${h * 0.5} 0 ${h * 0.46}T${-w / 2} ${h * 0.1}Z`} fill={c} transform={`translate(${x} ${y}) rotate(${r})`} />;
   return (
     <Svg bg="#c8324a">
