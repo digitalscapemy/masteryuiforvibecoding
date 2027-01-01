@@ -15,15 +15,15 @@
 - G0514-TipitiPress: woven tipiti tube stretching to squeeze cassava juice | tube stretches and thins, drops fall | forest house post | front | basket weave graphic | palm straw, black, red | sides
 - G0515-TwinPestles: two tall pestles pounding millet in one carved mortar | pestles alternate, grain hops | Sahel courtyard | front | African print geometric | orange, indigo, yellow | sides
 - G0516-CalabashBowls: carved calabash bowls floating and turning on water | bowls drift and bump, ripples | water jar | top down | scratch engraving | ochre, dark brown | corners
-- G0517-OliveEdgeMill: granite edge runner stones crushing olives in a round basin | stones roll around, paste turns | Mediterranean mill | high angle | isometric stone | olive, stone, terracotta | top
+- G0517-ButterWorkerTable: fluted wooden roller working fresh butter on a sloping table | roller travels and turns, buttermilk drips | dairy room | high angle | isometric wood | butter yellow, oak, blue tile | top
 - G0518-BasketWinePress: ratchet basket press squeezing grape must through staves | screw turns, press lowers, juice runs | cellar | front | woodblock poster | wine red, oak, cream | left
 - G0519-NashtifanWindmills: vertical axis mud and reed windmills turning in desert wind | sails rotate, dust flows | Khorasan ridge | wide | clay relief | sand, sky | sky
 - G0520-CretanSailWindmills: white cloth sail windpumps on a plateau | sails spin, orchards wave | Lasithi plateau | wide | flat mid century | white, cobalt, lemon | sky
-- G0521-CaneCrusherRollers: vertical wooden sugarcane crusher with juice running to a pot | rollers mesh, cane flattens, juice flows | village | close | linocut two colour | green, brown, cream | right
+- G0521-ChaffCutterWheel: iron flywheel fodder cutter slicing straw into chaff | wheel blades spin, straw feeds, chaff piles | shed | side | linocut two colour | green, brown, cream | right
 - G0522-HandCottonGin: hand roller gin separating seeds from cotton | rollers turn, fluff passes, seeds drop | veranda | macro | soft pastel | white, peach, walnut | top
 - G0523-WorldSickles: fan of harvest sickles from many lands unfolding | sickles fan out, rotate | dark cloth | top down | radial emblem | brass, oxblood | centre
 - G0524-SpringShears: wool shears snipping a curl of fleece | blades close, fleece falls in waves | studio | close | fleece canvas | cream, steel, sage | left
-- G0525-BeeSmoker: copper bee smoker puffing cool smoke | bellows press, smoke rings drift | apiary | side | vintage ad halftone | copper, cream, blue | right
+- G0525-DryStoneWalling: dry stone field wall assembling stone by stone | stones drop into place course by course then lift away | moorland pasture | front | vintage ad halftone | copper, cream, blue | sky
 - G0526-ClayTubeHives: wall of stacked Nile clay tube hives with bees | bees shuttle between tubes | mud wall | front | repeating relief | clay, gold, sky | none
 - G0527-KozolecHayrack: Slovenian double hayrack filling with hay | hay bundles slide in, clouds drift | alpine meadow | front | folk painting | green, red, brown | sky
 - G0528-ToothHarrow: wooden spike harrow combing soil into lines | harrow passes, lines form | field | top down | sand drawing | umber, sand | none

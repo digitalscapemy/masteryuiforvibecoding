@@ -24,7 +24,7 @@
 - G0423-CharcoalEmbers: coconut shell charcoal glowing and sparking | embers pulse, sparks rise | brazier | close | ember particles | black, orange | top
 - G0424-CocopeatSwell: compressed cocopeat brick swelling as water drips and a seedling stands up | brick swells and shrinks, drops fall | potting bench | side | stop motion cardboard | brown, mint | sides
 - G0425-CoconutShellButtons: coconut shell buttons sliding on a pattern | rows slide opposite, buttons rotate | flat | top down | seamless pattern | browns, blush | none, full frame
-- G0426-BambooShootRace: bamboo shoots pushing out of forest soil at different speeds | shoots rise, sheaths peel, sink | forest floor | low | ink wash | ink, sage, paper | right
+- G0426-SagoPithRasp: sago palm trunk halves being rasped into white starch mash | rasp drum spins, pith crumbs fly, starch water settles | swamp forest mill | side | ink wash | ink, sage, paper | right
 - G0427-BambooCanopyLookup: bamboo culms converging overhead with sun between leaves | culms sway, leaves drop toward camera | grove | worm's eye | radial perspective | lime, emerald | centre
 - G0428-BambooBridgeSway: long bamboo footbridge over a jungle river | bridge wave, river flows, mist | jungle gorge | wide side | two colour riso gradient | green, coral | sky
 - G0429-CulmSplitting: bamboo culm splitting radially into even strips around a star splitter | strips open like a flower and close | dark studio | end on | 3D wireframe shaded | jade, charcoal | sides

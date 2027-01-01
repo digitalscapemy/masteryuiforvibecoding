@@ -47,5 +47,5 @@
 - G0596-DrumSeeder: vacuum drum seeder dropping seed rows into passing trays | drum turns, seeds drop, trays move | seed line | side | technical flat | blue, steel, soil | top
 - G0597-CactusNursery: cute cactus nursery benches under a striped shade | cacti wiggle, flowers open | desert nursery | front | kawaii vector | pink, mint, sand | top
 - G0598-FodderMatUnroll: hydroponic barley fodder mat unrolling like a carpet | mat unrolls and rolls, grass waves | fodder room | side | felt craft | green, cream, blue | top
-- G0599-WasabiStreamTerrace: wasabi growing in gravel terraces with spring water flowing | water steps down, leaves tremble, shade moves | mountain valley | oblique | pixel art | emerald, grey, blue | sky
+- G0599-HeatingPipeLoops: greenhouse boiler sending warm water through floor pipe loops between crop rows | hot pulses travel, boiler flame flickers, snow outside | greenhouse interior cutaway | side | pixel art | emerald, red, blue | sky
 - G0600-GreenhouseSnowGlobe: tiny greenhouse inside a glass globe with leaves swirling | leaves swirl, lamps blink, globe turns | desk | front | glossy miniature | emerald, brass, blush | sides
