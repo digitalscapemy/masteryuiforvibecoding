@@ -1,0 +1,25 @@
+import React, {useLayoutEffect, useMemo, useRef} from 'react';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+const R = (n: number) => Array.from({length: n}, (_, i) => i);
+const Cv: React.FC<{draw: (g: CanvasRenderingContext2D) => void}> = ({draw}) => {
+  const r = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => { const g = r.current!.getContext('2d', {willReadFrequently: true})!; g.setTransform(2, 0, 0, 2, 0, 0); g.clearRect(0, 0, W, H); g.save(); draw(g); g.restore(); });
+  return <canvas ref={r} width={W * 2} height={H * 2} style={{position: 'absolute', left: 0, top: 0, width: W, height: H}} />;
+};
+const ball = (g: CanvasRenderingContext2D, x: number, y: number, r: number, hi: string, mid: string, lo: string) => { const q = g.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.05, x, y, r); q.addColorStop(0, hi); q.addColorStop(0.45, mid); q.addColorStop(1, lo); g.fillStyle = q; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill(); };
+
+export const G0315TeaRoller: React.FC = () => {
+  const t = useT();
+  const L = useMemo(() => { const r = mulberry32(73); return R(430).map(() => [Math.sqrt(r()), r() * TAU, r(), r()]); }, []);
+  const draw = (g: CanvasRenderingContext2D) => {
+    const cx = 700, cy = 540, b = g.createLinearGradient(0, 0, W, H); b.addColorStop(0, '#203530'); b.addColorStop(1, '#0c1816'); g.fillStyle = b; g.fillRect(0, 0, W, H); for (let i = 0; i < 13; i++) { g.strokeStyle = 'rgba(160,200,180,.05)'; g.lineWidth = 2; g.beginPath(); g.moveTo(i * 170, 0); g.lineTo(i * 170, H); g.stroke(); }
+    g.fillStyle = 'rgba(0,0,0,.5)'; g.beginPath(); g.arc(cx + 26, cy + 36, 506, 0, TAU); g.fill(); const br = g.createConicGradient(0.6, cx, cy); [0, 1, 2, 3, 4, 5, 6, 7, 8].forEach((i) => br.addColorStop(i / 8, i % 2 ? '#8a5a1a' : '#f6d98a')); g.fillStyle = br; g.beginPath(); g.arc(cx, cy, 500, 0, TAU); g.fill(); g.fillStyle = '#c9963c'; g.beginPath(); g.arc(cx, cy, 462, 0, TAU); g.fill(); g.strokeStyle = '#6b430f'; g.lineWidth = 6; g.stroke(); for (let i = 0; i < 24; i++) { const a = (i / 24) * TAU; ball(g, cx + Math.cos(a) * 481, cy + Math.sin(a) * 481, 9, '#fff3c4', '#b8832c', '#5f3c0c'); }
+    for (let i = 0; i < 20; i++) { g.save(); g.translate(cx, cy); g.rotate((i / 20) * TAU); g.beginPath(); g.moveTo(86, -4); g.bezierCurveTo(200, -60, 340, -66, 440, 8); g.bezierCurveTo(340, -32, 200, -22, 86, 9); g.closePath(); g.fillStyle = '#7a4d12'; g.fill(); g.translate(-3, -6); g.fillStyle = '#f3d27c'; g.fill(); g.restore(); } ball(g, cx, cy, 84, '#ffe9a8', '#b98428', '#5f3c0c');
+    const a0 = TAU * t * 3, ox = Math.cos(a0) * 128, oy = Math.sin(a0) * 128;
+    for (const [q, a, k, z] of L) { const ph = a + TAU * t * (k > 0.5 ? 1 : 2) * 0 + 0, rr = q * 400, X0 = cx + Math.cos(ph) * rr, Y0 = cy + Math.sin(ph) * rr, dx = X0 - cx - ox, dy = Y0 - cy - oy, d = Math.hypot(dx, dy), pu = Math.exp(-((d / 250) ** 2)), x = X0 + ox * pu * 0.5 - oy * pu * 0.32, y = Y0 + oy * pu * 0.5 + ox * pu * 0.32; g.save(); g.translate(x, y); g.rotate(z * 6 + a0 * 0 + pu * 1.6 * Math.sin(a0 + k * 6)); const s = 0.8 + k * 0.5; g.scale(s, s * (0.62 + z * 0.38)); g.fillStyle = 'rgba(50,26,0,.35)'; g.beginPath(); g.ellipse(4, 7, 34, 13, 0, 0, TAU); g.fill(); g.fillStyle = ['#3f7a34', '#5c9a3e', '#7fb54c', '#5f5a26', '#2f6230'][Math.floor(k * 5)]; g.beginPath(); g.moveTo(-36, 0); g.bezierCurveTo(-14, -20, 16, -19, 37, 0); g.bezierCurveTo(16, 17, -14, 16, -36, 0); g.fill(); g.strokeStyle = 'rgba(226,244,170,.7)'; g.lineWidth = 2.4; g.beginPath(); g.moveTo(-32, 0); g.quadraticCurveTo(0, -3, 33, 0); g.stroke(); g.restore(); }
+    const X = cx + ox, Y = cy + oy, R0 = 236; g.fillStyle = 'rgba(0,0,0,.4)'; g.beginPath(); g.arc(X + 34, Y + 48, R0, 0, TAU); g.fill(); const c = g.createConicGradient(0.9, X, Y); [0, 1, 2, 3, 4, 5, 6, 7, 8].forEach((i) => c.addColorStop(i / 8, i % 2 ? '#6f7d7c' : '#f1f6f4')); g.fillStyle = c; g.beginPath(); g.arc(X, Y, R0, 0, TAU); g.fill(); g.fillStyle = '#a9b8b6'; g.beginPath(); g.arc(X, Y, R0 - 24, 0, TAU); g.fill(); for (let i = 0; i < 15; i++) { g.strokeStyle = i % 2 ? 'rgba(255,255,255,.28)' : 'rgba(60,76,74,.22)'; g.lineWidth = 6; g.beginPath(); g.arc(X, Y, 20 + i * 13, 0, TAU); g.stroke(); } for (let i = 0; i < 12; i++) { const a = (i / 12) * TAU; ball(g, X + Math.cos(a) * (R0 - 12), Y + Math.sin(a) * (R0 - 12), 7, '#fff', '#8a9896', '#3f4c4a'); }
+    g.lineCap = 'round'; for (let i = 0; i < 3; i++) { const a = a0 * 0 + (i / 3) * TAU + 0.5; g.strokeStyle = 'rgba(20,34,32,.3)'; g.lineWidth = 46; g.beginPath(); g.moveTo(X + 9, Y + 14); g.lineTo(X + Math.cos(a) * 196 + 9, Y + Math.sin(a) * 196 + 14); g.stroke(); g.strokeStyle = '#2f5f52'; g.lineWidth = 42; g.beginPath(); g.moveTo(X, Y); g.lineTo(X + Math.cos(a) * 196, Y + Math.sin(a) * 196); g.stroke(); g.strokeStyle = '#5c9a86'; g.lineWidth = 10; g.beginPath(); g.moveTo(X - 6, Y - 8); g.lineTo(X + Math.cos(a) * 188 - 6, Y + Math.sin(a) * 188 - 8); g.stroke(); } ball(g, X, Y, 60, '#ffe9a8', '#c08a2c', '#5f3c0c'); g.fillStyle = '#6b430f'; g.beginPath(); for (let i = 0; i < 6; i++) g.lineTo(X + Math.cos(i * 1.047 + 0.3) * 27, Y + Math.sin(i * 1.047 + 0.3) * 27); g.fill();
+  };
+  return <Cv draw={draw} />;
+};

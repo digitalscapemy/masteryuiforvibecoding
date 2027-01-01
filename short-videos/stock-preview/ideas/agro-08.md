@@ -1,0 +1,52 @@
+# agro-08
+
+- G0351-PeonyUnfold: peony bud to full ruffled bloom | petals breathe open and close | rice paper | front | chinese gongbi | pink, ivory | left
+- G0352-RanunculusLayers: ranunculus with endless thin petals | petal rings rotate at different speed | peach | top macro | paper quilling | apricot, coral, cream | right
+- G0353-AnemoneWind: anemones with black centres | flowers tilt in wind | white sky | low side | ink and flat bold | black, white, red, violet | top
+- G0354-DahliaFractal: pompon dahlia geometry | florets pulse outward by spiral | dark | top | phyllotaxis canvas | burgundy, orange, black | right
+- G0355-GladiolusSword: gladiolus spikes opening upward | florets open one after another | stage | front | art deco fan | coral, teal, gold | none
+- G0356-IrisMarsh: purple irises by a marsh stream | petals flutter, water glints | marsh | side | japanese folding screen gold leaf | indigo, green, gold | top
+- G0357-DaffodilTrumpets: daffodils like a brass band | trumpets nod with sound rings | spring hill | front | playful vector | yellow, sky, green | top
+- G0358-HyacinthGlass: hyacinth bulb on forcing glass | roots extend, scented florets open | windowsill | front | cutaway realistic | violet, glass blue, cream | right
+- G0359-AmaryllisRise: amaryllis bud rising from bulb | stalk rises, four trumpets open | dark red room | front | velvet gradient | red, green, black | left
+- G0360-AnthuriumGloss: anthurium glossy heart spathes | spathes turn like mirrors with highlight sweep | pink studio | front | plastic gloss 3D | red, pink, mint | right
+- G0361-StrelitziaBird: bird of paradise flowers like cranes | crests open and heads turn | tropical teal | side | angular cubist | orange, blue, teal | left
+- G0362-ProteaCrown: king protea crown | bracts open round fuzzy core | fynbos dusk | front | low poly | pink, grey, sand | right
+- G0363-GerberaWheels: gerbera daisies as rolling wheels | roll along belts in grading line | cool packing house | front | flat industrial | hot pink, orange, grey | none
+- G0364-CarnationRuffle: carnation ruffles | fringed petal edges wave | mint tile | front | azulejo tile | blue, white, pink | none
+- G0365-SnapdragonPuppets: snapdragon flowers opening mouths | flower mouths snap in sequence | toy theatre | front | puppet theatre papercut | magenta, yellow, navy | left
+- G0366-FoxgloveBells: foxglove bells with bumblebee entering | bee moves bell to bell | woodland glade | front | art nouveau poster | mauve, green, cream | right
+- G0367-DelphiniumTower: delphinium blue towers | florets flicker like city windows | night garden | front | mosaic glow | blue, violet, navy | none
+- G0368-PoppyField: red poppy field in meadow wind | wind waves run through, petals fall | meadow hills | low | impasto dabs | red, green, blue | top
+- G0369-CornflowerGrid: blue cornflowers pressed in a grid | flowers rotate on alternating rhythm | paper | top | scandinavian print pattern | cornflower blue, cream, rust | none
+- G0370-CosmosDrift: cosmos flowers seen from below | flowers sway against passing clouds | sky | worm eye | translucent cut shapes | pink, sky blue | none
+- G0371-ZinniaPixels: zinnia bed with butterfly visit | butterflies hop between flowers | garden | front | pixel art | red, orange, pink, green | top
+- G0372-PetuniaCascade: petunia hanging cascade | flowers flow down like waterfall | balcony | front | confetti canvas shapes | purple, pink, white | left
+- G0373-FuchsiaDancers: fuchsia flowers as ballerinas | skirts twirl | dark stage | front | ballet stage gouache | fuchsia, violet, dusk | none
+- G0374-CamelliaFall: camellia flowers dropping whole on moss | flowers fall, rest and fade | temple stones | top oblique | minimal japanese flat | crimson, moss, grey | left
+- G0375-MagnoliaBranch: magnolia buds on bare branch | fuzzy buds open to cups | grey sky | front | pencil and wash | white, pink, grey | left
+- G0376-WisteriaTunnel: wisteria tunnel perspective | move through hanging racemes | pergola tunnel | one point perspective | depth canvas | lilac, violet, green | none
+- G0377-BougainvilleaWall: bougainvillea over white village wall | paper bracts flutter and blow | mediterranean lane | front | sunlit flat with shadow | magenta, white, blue | left
+- G0378-FrangipaniPool: frangipani flowers floating in stone basin | flowers turn on ripples | spa courtyard | top | ripple render canvas | white, yellow, teal | right
+- G0379-MoonflowerVine: moonflower vine opening huge white trumpets at night | spiral buds untwist, hawk moth visits | trellis moonlight | front | starlit line | white, midnight, green | right
+- G0380-YlangYlang: ylang ylang drooping yellow petals | petals curl like ribbons, oil drop | volcanic island | front | ribbon curves | yellow, plum, green | left
+- G0381-HibiscusPrint: hibiscus on tropical textile | flowers bloom across cloth in waves | fabric | flat | retro surf print | red, teal, cream | none
+- G0382-VictoriaLily: giant victoria water lily pads | pads unfurl, flower changes white to pink | dark lagoon | top | flat top view graphic | green, black water, pink | right
+- G0383-SweetPeaTrellis: sweet pea blossoms on a string trellis | butterfly shaped petals flutter | cottage garden mist | front | soft airbrush | pink, lilac, mint | right
+- G0384-FlytrapSnap: venus flytraps | traps close and open in turn, fly escapes | bog | front | cartoon bold | lime, crimson, sky | top
+- G0385-PitcherPlants: tropical pitcher plants | lids nod, liquid level glows | mossy forest | front | translucent gradient | green, wine, amber | right
+- G0386-EcheveriaRosette: echeveria succulent rosettes | rosettes open and blush | white pebble | top | pastel 3D | sage, lilac, blush | none
+- G0387-CactusCrown: barrel cactus flower crown | ribs expand, flowers ring opens | desert nursery | front | bold line vector | green, pink, sand | right
+- G0388-StringPearls: string of pearls plant | beads strings swing over pot | shelf | front | bead physics flat | green, terracotta, lilac | right
+- G0389-BonsaiSeasons: bonsai tree through four seasons | canopy changes colour and sheds | tokonoma | front | silhouette watercolor | green, red, white | right
+- G0390-TopiaryShears: topiary animals trimmed by shears | shears snip, leaves fly off, regrow | formal garden | front | toy isometric | green, white, rose | none
+- G0391-KokedamaMoss: kokedama moss balls on strings | rotate and drip | white room | front | soft fuzzy strokes canvas | moss, white, wood | left
+- G0392-AirPlantOrbs: tillandsia air plants in glass orbs | leaves breathe, mist beads | window | front | glass line minimal | silver green, blush | right
+- G0393-MonsteraUnfurl: monstera leaf unrolling | rolled leaf opens with splits | deep green | front | bold shadow graphic | emerald, black, lime | left
+- G0394-SnakePlantStripes: snake plant leaves stripes | bands travel up blades | pot row | front | geometric stripes | green, yellow, pink | none
+- G0395-CaladiumVeins: caladium leaves with coloured veins | veins pulse pink | dark shade | front | vein map glow | pink, white, green | none
+- G0396-CrotonAutumn: croton leaves multicolour | colours shift along veins | yellow wall | front | fauvist brush | red, yellow, green, purple | left
+- G0397-BabyBreathCloud: baby's breath as soft cloud | tiny flowers twinkle and float | pale blue | front | dots cloud canvas | white, pale blue | left
+- G0398-SnowdropThaw: snowdrops through melting snow | snow recedes, bells nod | late winter | side | frosted layered vector | white, ice, green | top
+- G0399-PansyFaces: pansies with face markings | pansies tilt like curious audience | flower box | front | wood inlay marquetry | violet, yellow, walnut | none
+- G0400-PassionFlowerClock: passion flower filaments like a clock | corona filaments wave, stamens rotate | lattice | top | fine radial generative | violet, white, lime | left

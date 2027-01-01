@@ -1,0 +1,27 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const mix = (a: string, b: string, k: number) => { const h = (s: string) => [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16)), p = h(a), q = h(b); return '#' + p.map((v, i) => Math.round(v + (q[i] - v) * Math.min(1, Math.max(0, k))).toString(16).padStart(2, '0')).join(''); };
+const Cv: React.FC<{draw: (g: CanvasRenderingContext2D) => void}> = ({draw}) => {
+  const r = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => { const g = r.current!.getContext('2d', {willReadFrequently: true})!; g.setTransform(2, 0, 0, 2, 0, 0); g.clearRect(0, 0, W, H); g.save(); draw(g); g.restore(); });
+  return <canvas ref={r} width={W * 2} height={H * 2} style={{position: 'absolute', left: 0, top: 0, width: W, height: H}} />;
+};
+
+export const G0338SageSmoke: React.FC = () => {
+  const t = useT();
+  const draw = (g: CanvasRenderingContext2D) => {
+    const b = g.createRadialGradient(620, 560, 30, 760, 560, 1250); b.addColorStop(0, '#3a2c52'); b.addColorStop(0.45, '#191428'); b.addColorStop(1, '#07060d'); g.fillStyle = b; g.fillRect(0, 0, W, H); const r = mulberry32(2); for (let i = 0; i < 120; i++) { g.fillStyle = `rgba(230,220,255,${0.25 + 0.25 * wave(t, 1 + (i % 3), r())})`; g.beginPath(); g.arc(r() * W, r() * 760, 0.8 + r() * 1.8, 0, TAU); g.fill(); }
+    const rib = (x0: number, sd: number, hue: number[], w: number, al: number) => { const N = 76; for (let m = 0; m < N; m++) { const q = m / (N - 1) - 0.5; g.strokeStyle = `rgba(${hue[0]},${hue[1]},${hue[2]},${al * (1 - Math.abs(q) * 1.5)})`; g.lineWidth = 2.2; g.beginPath(); for (let i = 0; i <= 54; i++) { const u = i / 54, a = Math.pow(u, 1.2), y = 760 - u * 800, sw = Math.sin(u * 7 - TAU * t * 2 + sd) * 120 * a + Math.sin(u * 12.5 - TAU * t * 3 + sd * 2) * 46 * a + Math.sin(u * 3 + TAU * t + sd) * 90 * a, tw = Math.cos(u * 8.5 - TAU * t * 2 + sd * 1.7 + q * 0.7) * w * (0.06 + a), x = x0 + sw + q * tw * 2 + u * 60; i ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); } };
+    rib(600, 0, [196, 176, 255], 130, 0.17); rib(640, 2.2, [255, 206, 232], 90, 0.12); rib(560, 4.1, [170, 216, 255], 80, 0.1);
+    const gl = g.createRadialGradient(600, 800, 4, 600, 800, 250); const e = 0.75 + 0.25 * wave(t, 3) * wave(t, 7, 0.3); gl.addColorStop(0, `rgba(255,150,70,${0.75 * e})`); gl.addColorStop(1, 'rgba(255,120,50,0)'); g.fillStyle = gl; g.fillRect(340, 540, 520, 520);
+    const bw = g.createLinearGradient(330, 0, 880, 0); bw.addColorStop(0, '#3c3a4c'); bw.addColorStop(0.3, '#8f8ca5'); bw.addColorStop(0.6, '#4a475c'); bw.addColorStop(1, '#211f2c');
+    g.fillStyle = 'rgba(0,0,0,.5)'; g.beginPath(); g.ellipse(620, 1030, 330, 30, 0, 0, TAU); g.fill(); g.fillStyle = '#15131d'; g.beginPath(); g.ellipse(600, 836, 278, 54, 0, 0, TAU); g.fill();
+    const lf = (x: number, y: number, a: number, L: number, d: number, em: number) => { g.save(); g.translate(x, y); g.rotate(a + wave(t, 1, x / 400) * 0.02); const w = L * 0.2, q = g.createLinearGradient(-w, 0, w, 0); q.addColorStop(0, mix('#cfdccb', '#2c3a36', d)); q.addColorStop(0.5, mix('#8fa894', '#22302c', d)); q.addColorStop(1, mix('#5f7a6a', '#141e1c', d)); g.fillStyle = q; g.beginPath(); g.moveTo(0, 0); g.bezierCurveTo(w * 1.3, -L * 0.2, w * 1.1, -L * 0.8, 0, -L); g.bezierCurveTo(-w * 1.1, -L * 0.8, -w * 1.3, -L * 0.2, 0, 0); g.fill(); g.strokeStyle = mix('#eef5e6', '#3f4f48', d); g.lineWidth = 3; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -L * 0.95); g.stroke(); g.lineWidth = 1.3; for (let i = 1; i < 13; i++) for (const m of [-1, 1]) { g.beginPath(); g.moveTo(0, -L * i / 14); g.quadraticCurveTo(m * w * 0.5, -L * (i / 14 + 0.03), m * w * 0.86 * Math.sin(Math.PI * (0.1 + i / 15)), -L * (i / 14 + 0.06)); g.stroke(); } if (em) { const h = g.createLinearGradient(0, -L, 0, -L * 0.72); h.addColorStop(0, `rgba(60,40,40,1)`); h.addColorStop(0.35, `rgba(255,${Math.round(110 + 80 * e)},50,${0.95 * e})`); h.addColorStop(1, 'rgba(255,120,40,0)'); g.fillStyle = h; g.beginPath(); g.moveTo(0, -L * 0.7); g.bezierCurveTo(w * 1.1, -L * 0.74, w * 1.0, -L * 0.84, 0, -L * 1.005); g.bezierCurveTo(-w, -L * 0.84, -w * 1.1, -L * 0.74, 0, -L * 0.7); g.fill(); } g.restore(); };
+    lf(470, 850, -0.9, 330, 0.45, 0); lf(740, 850, 0.95, 330, 0.5, 0); lf(520, 860, -0.5, 360, 0.25, 1); lf(690, 860, 0.5, 350, 0.3, 1); lf(600, 866, 0.03, 330, 0.1, 1); lf(430, 860, -1.25, 280, 0.15, 0); lf(780, 860, 1.28, 290, 0.2, 0); lf(560, 872, -0.24, 250, 0, 1); lf(650, 872, 0.28, 240, 0.05, 1);
+    g.fillStyle = bw; g.beginPath(); g.moveTo(322, 836); g.bezierCurveTo(330, 960, 440, 1030, 600, 1030); g.bezierCurveTo(760, 1030, 870, 960, 878, 836); g.bezierCurveTo(800, 900, 400, 900, 322, 836); g.fill(); g.strokeStyle = 'rgba(224,218,244,.55)'; g.lineWidth = 5; g.beginPath(); g.moveTo(322, 836); g.bezierCurveTo(400, 900, 800, 900, 878, 836); g.stroke(); g.strokeStyle = 'rgba(200,190,230,.25)'; g.lineWidth = 3; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(350 + i * 22, 900 + i * 30); g.bezierCurveTo(450 + i * 10, 960 + i * 24, 750 - i * 10, 960 + i * 24, 850 - i * 22, 900 + i * 30); g.stroke(); }
+    for (let i = 0; i < 26; i++) { const u = fr(t * 2 + i / 26), x = 600 + Math.sin(i * 2.7) * 90 + Math.sin(u * 9 + i) * 50 * u, y = 660 - u * 540; g.fillStyle = `rgba(255,${150 + (i % 3) * 30},80,${0.9 * (1 - u) * Math.min(1, u * 9)})`; g.beginPath(); g.arc(x, y, 1.4 + (i % 3) * 1.1, 0, TAU); g.fill(); }
+  };
+  return <Cv draw={draw} />;
+};

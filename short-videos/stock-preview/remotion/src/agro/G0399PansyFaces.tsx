@@ -1,0 +1,24 @@
+import React from 'react';
+import {H, useT, W, wave} from '../lib';
+
+const R = (n: number) => Array.from({length: n}, (_, i) => i);
+const ss = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+/** 0 -> 1 antara a..b, kekal, kembali 0 antara c..d (fasa 0..1). */
+const hold = (t: number, a: number, b: number, c: number, d: number) => { const x = ((t % 1) + 1) % 1; return ss(a, b, x) * (1 - ss(c, d, x)); };
+const leaf = (l: number, w: number) => `M0 0C${w} ${-l * 0.25} ${w * 0.85} ${-l * 0.72} 0 ${-l}C${-w * 0.85} ${-l * 0.72} ${-w} ${-l * 0.25} 0 0Z`;
+const Svg: React.FC<{children: React.ReactNode; bg?: string}> = ({children, bg}) => <svg width={W} height={H} viewBox="0 0 1920 1080" style={{position: 'absolute', left: 0, top: 0, background: bg}}>{children}</svg>;
+
+export const G0399PansyFaces: React.FC = () => {
+  const t = useT();
+  const gr = (id: string, c: string, d: string, a: number, s: number) => <pattern key={id} id={id} width={160} height={90} patternUnits="userSpaceOnUse" patternTransform={`rotate(${a}) scale(${s})`}><rect width={160} height={90} fill={c} />{R(9).map((i) => <path key={i} d={`M0 ${i * 10 + 4}C40 ${i * 10 + 4 + Math.sin(i * 2.1) * 7} 120 ${i * 10 + 4 - Math.sin(i * 2.1) * 7} 160 ${i * 10 + 4}`} stroke={d} strokeWidth={1.4 + (i % 3) * 1.1} fill="none" opacity={0.55} />)}</pattern>;
+  const V = [['v1', 'v2', 'y1'], ['y1', 'y2', 'o1'], ['w1', 'v2', 'y1'], ['r1', 'r2', 'y1'], ['b1', 'b2', 'w1']], E = '#3a2214';
+  const Pa = ({x, y, s, v, p}: {x: number; y: number; s: number; v: number; p: number}) => { const c = V[v], a = hold(t * 2 - p, 0.04, 0.2, 0.46, 0.62) * 34 - 17 + wave(t, 1, p) * 3, st = {stroke: E, strokeWidth: 4, strokeLinejoin: 'round' as const}; return <g transform={`translate(${x} ${y})`}><path d={`M0 0C6 90 -8 190 0 330`} stroke={E} strokeWidth={27 * s} fill="none" /><path d={`M0 0C6 90 -8 190 0 330`} stroke="#6f8a3c" strokeWidth={17 * s} fill="none" /><g transform={`rotate(${a} 0 60) scale(${s})`}>{[-1, 1].map((m) => <path key={m} d="M0 -6C-10 -60 -6 -134 58 -140C122 -140 128 -62 84 -26C54 -4 20 0 0 -6Z" transform={`scale(${m} 1)`} fill={`url(#${c[1]})`} {...st} />)}{[-1, 1].map((m) => <path key={m} d="M0 -4C40 -54 118 -56 128 6C130 62 66 78 30 44C12 28 2 12 0 -4Z" transform={`scale(${m} 1)`} fill={`url(#${c[0]})`} {...st} />)}<path d="M0 0C-44 20 -84 62 -58 106C-38 136 -12 124 0 114C12 124 38 136 58 106C84 62 44 20 0 0Z" fill={`url(#${c[2]})`} {...st} />{[-1, 1].map((m) => <path key={m} d="M12 2C40 -14 78 -14 92 8C76 18 66 14 60 26C48 22 40 34 30 30C22 22 14 14 12 2Z" transform={`scale(${m} 1)`} fill="url(#k1)" />)}<path d="M0 12C-20 24 -40 46 -38 70C-26 62 -22 76 -12 68C-6 84 6 84 12 68C22 76 26 62 38 70C40 46 20 24 0 12Z" fill="url(#k1)" /><path d="M-11 -2C-7 -14 7 -14 11 -2L0 20Z" fill="url(#y2)" stroke={E} strokeWidth={3} /></g></g>; };
+  const rows: [number, number, number, number][] = [[330, 0.84, 8, 0], [560, 1.0, 7, 1], [800, 1.16, 6, 2]];
+  return (
+    <Svg bg="#c99a66">
+      <defs>{gr('bg', '#dcb583', '#b98a55', 0, 2.4)}{gr('v1', '#8f6fc0', '#6a4c9c', 40, 1)}{gr('v2', '#5f3f8f', '#43296b', -30, 1)}{gr('y1', '#f0c35a', '#cf9a34', 80, 1)}{gr('y2', '#e5a53a', '#b97c20', 15, 1)}{gr('o1', '#d9793c', '#b0561f', 70, 1)}{gr('w1', '#f6e9cf', '#d9c29a', 25, 1)}{gr('r1', '#b0443c', '#842a2a', 50, 1)}{gr('r2', '#7f2c34', '#5a1a24', -40, 1)}{gr('b1', '#6f93b8', '#4c6f96', 30, 1)}{gr('b2', '#46648c', '#2f476b', -50, 1)}{gr('k1', '#2c1a1c', '#4a2c26', 60, 1)}{gr('g1', '#7f9a4a', '#5f7a34', 60, 1)}{gr('g2', '#5f7f44', '#43602f', -60, 1)}{gr('wn', '#6b4226', '#4a2c18', 0, 2)}{gr('wm', '#8a5a34', '#6b4226', 0, 2)}</defs><rect width={W} height={H} fill="url(#bg)" />{R(16).map((i) => <path key={i} d="M960 420L2400 260V580Z" transform={`rotate(${i * 22.5 + 11} 960 420)`} fill={i % 2 ? 'url(#bg)' : 'url(#y1)'} opacity={i % 2 ? 0 : 0.34} />)}
+      {rows.map(([y, s, n, o], j) => <g key={j}>{R(n * 2 + 1).map((i) => <path key={i} d={leaf(190 * s, 48 * s)} transform={`translate(${i * (1920 / n / 2) - 20} ${y + 280}) rotate(${((i * 47) % 70) - 35 + wave(t, 1, i * 0.1) * 2})`} fill={i % 2 ? 'url(#g1)' : 'url(#g2)'} stroke={E} strokeWidth={4} />)}{R(n + 1).map((i) => <Pa key={i} x={i * (1920 / n) + (o % 2 ? 130 : 20)} y={y + (i % 2) * 34} s={s} v={(i * 2 + j) % 5} p={i * 0.045 + j * 0.09} />)}</g>)}
+      <path d="M-20 976H1940V1090H-20Z" fill="url(#wn)" stroke={E} strokeWidth={6} /><path d="M-20 952H1940V990H-20Z" fill="url(#wm)" stroke={E} strokeWidth={6} />{R(16).map((i) => <path key={i} d="M0 -24L24 0L0 24L-24 0Z" transform={`translate(${i * 124 + 30} 1036)`} fill={i % 2 ? 'url(#y1)' : 'url(#w1)'} stroke={E} strokeWidth={4} />)}<path d="M0 0H1920V34H0Z" fill="url(#wn)" stroke={E} strokeWidth={6} />
+    </Svg>
+  );
+};

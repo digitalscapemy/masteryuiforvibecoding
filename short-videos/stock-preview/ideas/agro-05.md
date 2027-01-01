@@ -1,0 +1,52 @@
+# agro-05
+
+- G0201-Kohlrabi: purple and green kohlrabi bulbs hovering above leaf beams | bob and spin like tiny saucers | night garden | front | flat retro poster | violet, lime, navy | top left
+- G0202-CeleriacCarve: knobbly celeriac root with peel ribbon | peel spiral unwinds | dark kitchen slate | macro front | realistic gradient | cream, umber | right
+- G0203-SalsifyBundle: black salsify oyster root bundle tied with twine | milk sap drips, flowers open | botanical plate | front | engraving hatch | sepia, black | right
+- G0204-OcaTubers: glossy red and yellow oca tubers | roll in a slow circle | Andean woven cloth | top view | woven textile pattern | crimson, yellow, turquoise | full
+- G0205-MashuaVine: mashua tubers below orange trumpet vine | trumpets open, tubers swell | Andean slope section | side cutaway | papercut | orange, plum, teal | left
+- G0206-UllucoGems: ulluco tubers as candy coloured gems | tumble on a turntable | studio | three quarter | glossy 3D spheres canvas | magenta, lime, cream | left
+- G0207-YaconRoots: yacon storage roots radiating from crown | roots fill with sweet sap glow | underground | radial front | x-ray scan | cyan, black | right
+- G0208-JicamaSlices: jicama round being sliced into white discs | discs fan out and close | market table | side | clay look | tan, white, leaf green | top
+- G0209-SunchokeKnobs: sunchoke knobs under tall yellow flowers | flowers sway, knobs bud | garden bed | side section | linocut | ochre, black, cream | top right
+- G0210-CrosneSpirals: crosne tubers like pearly spiral shells | roll in rows along spirals | deep teal cloth | top view | pearl render | pearl, teal | full
+- G0211-SkirretBunch: skirret white root cluster with umbel | roots drawn from one line | old manuscript page | front | continuous line art | ink, parchment, gold | right
+- G0212-DaikonGiant: giant daikon radish rising from volcanic soil | pushes up, leaves flutter, drops back | island with volcano | front | ukiyo woodblock | white, indigo, vermilion | left
+- G0213-WatermelonRadish: watermelon radish slices with pink starburst centres | rotate as interlocking wheels | white marble | top view | watercolour | pink, green, white | right
+- G0214-BlackRadish: black spanish radish with snow white flesh | halves open and close | white plane | front | scratchboard | black, white | left
+- G0215-RutabagaSled: rutabaga stack on wooden sled | rocking with snowfall | nordic field winter | side | gouache storybook | purple, yellow, snow blue | top left
+- G0216-ParsnipFrost: parsnips in frozen ground turning sweet | sugar crystals grow inside | frozen soil section | cutaway | low poly | ivory, ice blue | top
+- G0217-WasabiStream: wasabi rhizomes on gravel terraces | clear water runs over gravel, leaves shade | mountain stream farm | oblique aerial | isometric | fresh green, slate, aqua | left
+- G0218-HorseradishGrater: horseradish on a steel grater | root strokes, shavings fall | wooden board | side | vintage advertising halftone | teal, cream, red | right
+- G0219-KonjacFlower: konjac corm with tall maroon spathe flower | corm breathes, leaf umbrella opens | dark shade house | front | art nouveau | maroon, olive, gold | left
+- G0220-ArrowrootPond: arrowroot starch settling in water tubs | white starch sinks and clears | island farm yard | isometric | isometric claymation | white, teal, terracotta | top
+- G0221-WaterChestnut: water chestnut corms in flooded mud | rush leaves sway, corms glow | paddy section | side section | cross stitch pixel | chestnut, jade, navy | top right
+- G0222-BambooShoot: bamboo shoots piercing the forest floor | sheaths peel upward in growth | misty bamboo grove | low front | ink wash | ink, pale green | right
+- G0223-EnsetCorm: enset false banana with fermented corm pit | giant leaves paddle, pit cover lifts | ethiopian homestead | front | bump shaded canvas | jade, terracotta, cream | left
+- G0224-SnakeGourd: snake gourds hanging and curling | gourds twist like snakes, white lace flowers | trellis against sky | low angle | mid century cutout | mint, coral, white | bottom
+- G0225-LuffaFibre: luffa fruit peeled to fibre sponge | skin slides off revealing net | bath stone | front | line network wireframe | straw, moss, cream | right
+- G0226-ChayoteFence: chayote pears with sprout on fence | vines creep along wires | highland farm | side | children's crayon | pale green, sky, wood | top
+- G0227-WinterMelonWax: winter melon with white wax bloom | frosty wax wipes on and off | bamboo stand | front | chinese blue porcelain painting | cobalt, white | left
+- G0228-TurbanSquash: turban squash like striped stacked hats | layers lift and settle | autumn shelf | front | exploded layers toy 3D | orange, cream, green | right
+- G0229-PattypanSquash: pattypan scalloped squashes | spin like tops on table | bright table | top view | memphis geometric | yellow, white, pink, black | full
+- G0230-TromboncinoArch: tromboncino squashes shaped like trombones | bounce in rhythm with sound rings | garden arch | front | jazz poster bauhaus | mustard, black, red | top left
+- G0231-RainbowChard: rainbow chard stems | colour runs up glowing stems into leaves | dark bed | front | stained glass | magenta, yellow, green | none
+- G0232-RadicchioCore: radicchio cut with white ribs | layers spread from the core | charcoal | top macro | marbling paper | wine, white | right
+- G0233-EndiveCellar: belgian endive chicons forced in the dark | pale spears rise under a moving lantern light | cellar crates | side | chiaroscuro oil | ivory, gold, black | right
+- G0234-CardoonWrap: cardoon plants wrapped for blanching | paper wraps wind around stems, thistle blooms | field dusk | front | felt applique | silver green, violet, kraft | left
+- G0235-FennelBulb: fennel bulb with feathery fronds | fronds grow as fractal branches | pale green page | front | generative line fractal | fennel green, white | left
+- G0236-CeltuceStem: celtuce stem lettuce peeled to jade core | slices drop like coins | wooden block | side | flat minimal geometry | jade, peach | right
+- G0237-SproutStalk: brussels sprouts stalk as spiral staircase | stalk rotates, sprouts pass around | pale blue studio | front | pseudo 3D spheres | green, powder blue | right
+- G0238-LacinatoKale: lacinato dinosaur kale leaves | bumpy texture ripples through leaf | charcoal board | macro | embossed copper relief | teal patina, copper | left
+- G0239-SamphireMarsh: samphire on a salt marsh | tide creeps in channels, stalks turn red | coast marsh | aerial | topographic contour layers | green, red, silver blue | right
+- G0240-IcePlantSalt: ice plant leaves covered with salt bladder crystals | crystals sparkle as light passes | black | macro | sparkle particles canvas | ice, green, black | top right
+- G0241-PurslaneCrack: purslane mat growing in paving | stems creep radially, yellow flowers open | old paving | top view | mosaic tesserae | terracotta, green, yellow | right
+- G0242-MalabarSpinach: malabar spinach vine with purple berries | twining stem climbs pole, berries stain | garden pole | front | batik wax | purple, emerald, cream | right
+- G0243-KangkungRaft: water spinach growing on floating rafts | rafts drift on canal ripples | canal farm | top view | ripple line print riso | green, blue, coral | left
+- G0244-MoringaPods: moringa drumstick pods and tiny leaves | pods swing and tap like drumsticks | dry tropic sky | low angle | shadow puppet silhouette | amber, black | left
+- G0245-LeekTrench: leeks blanched in hilled soil | soil hills up and sinks along the row | field row | side section | quilted fabric | white, green, brown | top
+- G0246-WildRamps: wild ramps on a spring forest floor | sunbeams sweep, leaves unfold | beech forest | low front | impressionist dabs | bright green, violet, brown | top
+- G0247-RhubarbForcing: rhubarb stalks forced under terracotta bells | bell lifts to show pink stalks | garden row | front | claymation | pink, terracotta, sage | left
+- G0248-TomatilloHusk: tomatillo in paper husk lanterns | husks open to green fruit | dark teal table | front | origami | lime, tan, teal | right
+- G0249-NopalPads: nopal cactus paddles farm | new pads pop from old pads | mexican desert | front | folk art painted | green, hot pink, cobalt | top left
+- G0250-PetaiPods: petai stink bean twisted pods | pods twist to show bean bumps in a helix | tropical canopy dark | front | neon tube | green, yellow, black | right
