@@ -45,3 +45,4 @@ G0491-GrainBagFiller
 G0492-FarmControlRoom
 G0499-SeedCoatingDrum
 G0500-ImplementCarousel
+G0496-TractorAssembly
