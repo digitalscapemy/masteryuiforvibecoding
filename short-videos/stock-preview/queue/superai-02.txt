@@ -18,3 +18,13 @@ Z0067-TwinHemispheres
 Z0068-AstrocyteStars
 Z0069-BrainwaveDunes
 Z0070-MemoryPalace
+Z0071-CuttlefishSkin
+Z0072-BrainJar
+Z0073-DendriteSpines
+Z0074-CrumpledCortex
+Z0075-NeuronBonsai
+Z0076-ConnectomeArcs
+Z0077-TangramShapes
+Z0078-PianolaRoll
+Z0079-MindPattern
+Z0080-GlassCortex
