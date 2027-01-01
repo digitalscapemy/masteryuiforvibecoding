@@ -14,7 +14,7 @@ const LG: any = ({id, c, h, d}: any) => <linearGradient id={id} x1="0" y1="0" x2
 
 /** robot pembersih dasar kolam | robot zigzag, jubin jadi bersih, kaustik | kolam rumah | atas | pelan infografik | aqua, putih | kanan */
 export const U0411PoolRobotMap: React.FC = () => {
-  const t = useT();
+  const t = (useT() + 0.5) % 1;
   const X0 = 150, Y0 = 170, w = 900, h = 740, n = 6, rw = w / n, L = n * (h - 130) + (n - 1) * rw;
   const pos = (s) => { let d = s * L; for (let i = 0; i < n; i++) { const dn = i % 2 === 0; if (d <= h - 130) return [X0 + rw * (i + 0.5), dn ? Y0 + 65 + d : Y0 + h - 65 - d, dn ? 180 : 0, i]; d -= h - 130; if (i < n - 1 && d <= rw) return [X0 + rw * (i + 0.5) + d, dn ? Y0 + h - 65 : Y0 + 65, 90, i + 0.5]; if (i < n - 1) d -= rw; } return [X0 + w - rw / 2, n % 2 ? Y0 + h - 65 : Y0 + 65, 0, n]; };
   const s = ss(0.02, 0.9, t) * 0.6 + cl((t - 0.02) / 0.88) * 0.4, [rx, ry, ra] = pos(s), tr = A(Math.max(2, Math.floor(s * 240)), (i) => pos(i / 240).slice(0, 2)).concat([[rx, ry]]), fade = hump(t, 0, 0.03, 0.91, 0.99), ro = Math.min(ss(0, 0.02, t), fade);

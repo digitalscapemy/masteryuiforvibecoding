@@ -14,7 +14,7 @@ const Sh: any = ({x, y, rx, ry, o = 0.35, c = '#000'}: any) => { const id = `s${
 
 /** projektor atas kepala dengan lapisan lutsinar | lapisan rekaan bergelongsor bertindih pada dinding | bilik | sisi | poster 70an | jingga, coklat | kanan */
 export const U0435TransparencyStack: React.FC = () => {
-  const t = useT();
+  const t = (useT() + 0.5) % 1;
   const e = (i) => hump(t, 0.05 + i * 0.1, 0.2 + i * 0.1, 0.76 + i * 0.04, 0.88 + i * 0.03), L = [['#e0562f', -520, 0], ['#2f7f78', 0, -420], ['#f0a21e', 520, 0], ['#5a2f1d', 0, 420]];
   const sh4 = [<rect key={0} x={-240} y={-170} width={480} height={150} />, <g key={1}><rect x={-240} y={4} width={146} height={100} /><rect x={-73} y={4} width={146} height={100} /><rect x={94} y={4} width={146} height={100} /></g>, <g key={2}><circle cx={150} cy={-96} r={56} /><rect x={-240} y={124} width={480} height={46} /></g>, <g key={3}>{[0, 1, 2].map((i) => <rect key={i} x={-210} y={-136 + i * 30} width={200 - i * 44} height={14} />)}{[0, 1, 2].map((i) => <rect key={i} x={-222 + i * 167} y={76} width={90} height={10} />)}</g>];
   const W0 = 720, CY = 380;

@@ -10,7 +10,7 @@ const LG: any = ({id, c, h, d}: any) => <linearGradient id={id} x1="0" y1="0" x2
 
 /** kiosk pesan burger sendiri | lapisan burger jatuh bertindan pada skrin | restoran | tiga suku | pop art titik | merah, kuning | kanan */
 export const U0408BurgerKiosk: React.FC = () => {
-  const t = useT();
+  const t = (useT() + 0.6) % 1;
   const L = [['bun2', 628], ['let', 600], ['pat', 556], ['che', 530], ['tom', 500], ['bun1', 470]];
   const Yk = (i) => { const a = 0.06 + i * 0.09; return (1 - ss(a, a + 0.09, t)) * -420 - 560 * 0 + ss(0.84, 0.95, t) * 0; };
   const out = ss(0.86, 0.97, t), op = (i) => cl((t - (0.06 + i * 0.09)) * 40);

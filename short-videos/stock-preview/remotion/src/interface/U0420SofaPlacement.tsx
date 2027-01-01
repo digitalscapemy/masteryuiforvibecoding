@@ -28,7 +28,7 @@ const mkIso = (ox: number, oy: number, s = 1) => {
 
 /** perabot maya diletak dalam bilik jaring | sofa turun, jaring jadi pejal | bilik kosong | isometrik | isometrik | pic, teal | kanan */
 export const U0420SofaPlacement: React.FC = () => {
-  const t = useT();
+  const t = (useT() + 0.5) % 1;
   const I = mkIso(720, 430, 1.02), {p, m, Box} = I;
   const it = (i) => { const a = 0.05 + i * 0.12, e = hump(t, a, a + 0.1, 0.84 + i * 0.02, 0.94 + i * 0.02); return {z: 260 * (1 - e), s: hump(t, a + 0.1, a + 0.15, 0.82 + i * 0.02, 0.86 + i * 0.02), o: cl(e * 3)}; };
   const obj = (i, bx, foot) => { const q = it(i); return <g opacity={q.o}>{foot && <path d={pts([p(foot[0], foot[1]), p(foot[0] + foot[2], foot[1]), p(foot[0] + foot[2], foot[1] + foot[3]), p(foot[0], foot[1] + foot[3])])} fill={q.s > 0.5 ? '#7d4a3a' : 'none'} fillOpacity={0.2} stroke="#1a9a92" strokeWidth={4} strokeDasharray="14 10" strokeOpacity={1 - q.s} />}<g opacity={1 - q.s}>{bx.map((b, k) => <Box key={k} {...b} z={(b.z ?? 0) + q.z} t="#5fd6cc22" l="#5fd6cc22" r="#5fd6cc33" st="#128f88" sw={3} />)}</g><g opacity={q.s}>{bx.map((b, k) => <Box key={k} {...b} />)}</g></g>; };
