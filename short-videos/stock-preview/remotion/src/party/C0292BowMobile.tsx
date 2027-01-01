@@ -24,6 +24,6 @@ type N = {k: 'bar'; l: number; r: number; a: N; b: N; d: number; sp: number} | {
   return <AbsoluteFill><Svg>
     <defs><Lg id="bg" s={[[0, '#eef0f3'], [0.84, '#fbfbfc'], [0.842, '#d5d8de'], [1, '#e6e8ec']]} /></defs><rect width={W} height={H} fill="url(#bg)" /><path d={pl([[1120, 0], [1920, 0], [1920, 907], [1500, 907]])} fill="#fff" opacity={0.6} />
     <rect x={150} y={640} width={330} height={268} fill="#fff" /><path d="M480 640L530 660V908H480Z" fill="#cfd3da" /><path d="M150 640L200 660H530L480 640Z" fill="#f4f5f7" />
-    <g transform="translate(150 46)" opacity={0.1}>{ren(tree, 1040, -40, 0.06, 's', true)}</g>{ren(tree, 1040, -20, 0.06, 'm', false)}
+    <g transform="translate(1330 50) scale(1.5) translate(-1040 20)" opacity={0.1}>{ren(tree, 1040, -40, 0.06, 's', true)}</g><g transform="translate(1160 -10) scale(1.5) translate(-1040 20)">{ren(tree, 1040, -20, 0.06, 'm', false)}</g>
   </Svg></AbsoluteFill>;
 };

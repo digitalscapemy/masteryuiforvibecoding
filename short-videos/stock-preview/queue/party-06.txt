@@ -38,3 +38,13 @@ C0287-NeonPresent
 C0288-LeadedGift
 C0289-GiftWaveField
 C0290-SurpriseChest
+C0291-SeesawGifts
+C0292-BowMobile
+C0293-SpotlightReveal
+C0294-QuiltedHeartBox
+C0295-RibbonSpools
+C0296-BubbleGifts
+C0297-GoldenTicket
+C0298-SurpriseDoors
+C0299-BloomingBox
+C0300-RibbonTunnel
