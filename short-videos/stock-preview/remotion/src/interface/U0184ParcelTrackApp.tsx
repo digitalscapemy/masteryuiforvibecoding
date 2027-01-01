@@ -1,0 +1,61 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+/** App jejak bungkusan, kotak atas laluan skrin panjang. Teknik: kartun industri. */
+type Ctx = CanvasRenderingContext2D;
+type Paint = string | CanvasGradient | CanvasPattern;
+type Pt = number[];
+const A = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const sn = (t: number, k = 1, ph = 0) => Math.sin(TAU * (k * t + ph));
+const lp = (a: number, b: number, u: number) => a + (b - a) * u;
+const hx = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const mx = (a: string, b: string, u: number) => { const p = hx(a), q = hx(b); return '#' + p.map((v, i) => Math.round(lp(v, q[i], cl(u))).toString(16).padStart(2, '0')).join(''); };
+const al = (h: string, a: number) => `rgba(${hx(h).join(',')},${cl(a)})`;
+const FS = (c: Ctx, f?: Paint | null, s?: Paint | null, w = 2) => { if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const P = (c: Ctx, p: Pt[], f?: Paint | null, s?: Paint | null, w = 2) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.closePath(); FS(c, f, s, w); };
+const L = (c: Ctx, p: Pt[], s: Paint, w = 2) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.strokeStyle = s; c.lineWidth = w; c.stroke(); };
+const SM = (c: Ctx, p: Pt[], closed: boolean, f?: Paint | null, s?: Paint | null, w = 2) => { const n = p.length, m = (a: Pt, b: Pt) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; c.beginPath(); if (closed) { const q = m(p[n - 1], p[0]); c.moveTo(q[0], q[1]); p.forEach((v, i) => { const e = m(v, p[(i + 1) % n]); c.quadraticCurveTo(v[0], v[1], e[0], e[1]); }); c.closePath(); } else { c.moveTo(p[0][0], p[0][1]); for (let i = 1; i < n - 1; i++) { const e = i === n - 2 ? p[n - 1] : m(p[i], p[i + 1]); c.quadraticCurveTo(p[i][0], p[i][1], e[0], e[1]); } } FS(c, f, s, w); };
+const R = (c: Ctx, x: number, y: number, w: number, h: number, r: number | number[], f?: Paint | null, s?: Paint | null, l = 2) => { c.beginPath(); c.roundRect(x, y, Math.max(0, w), Math.max(0, h), r); FS(c, f, s, l); };
+const C = (c: Ctx, x: number, y: number, r: number, f?: Paint | null, s?: Paint | null, w = 2) => { c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); FS(c, f, s, w); };
+const PA = (c: Ctx, d: string, f?: Paint | null, s?: Paint | null, w = 2) => { const p = new Path2D(d); if (f) { c.fillStyle = f; c.fill(p); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(p); } };
+const ks = (g: CanvasGradient, k: string[]) => { k.forEach((v, i) => g.addColorStop(i / (k.length - 1), v)); return g; };
+const LG = (c: Ctx, x0: number, y0: number, x1: number, y1: number, ...k: string[]) => ks(c.createLinearGradient(x0, y0, x1, y1), k);
+const RG = (c: Ctx, x: number, y: number, r: number, ...k: string[]) => ks(c.createRadialGradient(x, y, 0, x, y, r), k);
+const BG = (c: Ctx, ...k: string[]) => { c.fillStyle = k.length > 1 ? LG(c, 0, 0, 0, H, ...k) : k[0]; c.fillRect(0, 0, W, H); };
+const T = (c: Ctx, x: number, y: number, r: number, k: number, f: () => void, ky = k) => { c.save(); c.translate(x, y); c.rotate(r); c.scale(k, ky); f(); c.restore(); };
+const OP = (c: Ctx, a: number, f: () => void) => { if (a <= 0.003) return; const o = c.globalAlpha; c.globalAlpha = o * cl(a); f(); c.globalAlpha = o; };
+const SE = (c: Ctx, x: number, y: number, a: number, b: number, o = 0.35, k = '#000000') => T(c, x, y, 0, a / 100, () => { c.fillStyle = RG(c, 0, 0, 100, al(k, o), al(k, o * 0.6), al(k, 0)); c.fillRect(-100, -100, 200, 200); }, b / 100);
+let grain: HTMLCanvasElement | null = null;
+const GR = (c: Ctx, a = 0.06) => { if (!grain) { grain = document.createElement('canvas'); grain.width = grain.height = 512; const g = grain.getContext('2d')!, d = g.createImageData(512, 512), r = mulberry32(99); for (let i = 0; i < d.data.length; i += 4) { d.data[i] = d.data[i + 1] = d.data[i + 2] = r() < 0.5 ? 0 : 255; d.data[i + 3] = r() * 255; } g.putImageData(d, 0, 0); } c.save(); c.globalAlpha = a; c.fillStyle = c.createPattern(grain, 'repeat')!; c.fillRect(0, 0, W, H); c.restore(); };
+const ICD: Record<string, string> = {
+  home: 'M-9 0L0-9L9 0V9H3V3H-3V9H-9Z', heart: 'M0 9C-14-1-9-9-4.500-9C-2-9 0-7 0-5C0-7 2-9 4.500-9C9-9 14-1 0 9Z', star: 'M0-10L3-3.500L10-3L4.500 1.500L6.500 9L0 5L-6.500 9L-4.500 1.500L-10-3L-3-3.500Z',
+  bell: 'M-7 5C-5 3-6-2-5-5C-4-8 4-8 5-5C6-2 5 3 7 5ZM-2 7H2C2 9-2 9-2 7Z', play: 'M-6-9L9 0L-6 9Z', pause: 'M-7-8H-2V8H-7ZM2-8H7V8H2Z', chat: 'M-9-8H9V4H-1L-6 9V4H-9Z', pin: 'M0 10C-7 1-7-1-7-3A7 7 0 0 1 7-3C7-1 7 1 0 10ZM0-6A3 3 0 1 0 0 0A3 3 0 1 0 0-6Z',
+  cloud: 'M-6 6A5 5 0 0 1-6-3A6 6 0 0 1 5-4A5 5 0 0 1 6 6Z', bolt: 'M2-10L-6 2H-1L-3 10L6-2H1Z', leaf: 'M-8 8C-9-4-2-9 9-9C9 2 4 9-5 6Z', bag: 'M-8-4H8L9 9H-9ZM-4-4C-4-11 4-11 4-4H2C2-8-2-8-2-4Z', drop: 'M0-10C5-3 7 0 7 3A7 7 0 0 1-7 3C-7 0-5-3 0-10Z',
+  photo: 'M-10-8H10V8H-10ZM-7 5H7L2-3L-1 1L-3-1Z', note: 'M-3-9L8-9V5A3.500 3 0 1 1 5 2V-5H0V7A3.500 3 0 1 1-3 4Z', moon: 'M3-9A9 9 0 1 0 9 4A8 8 0 0 1 3-9Z', flag: 'M-7-10H-5V-8L8-5L-5 0V10H-7Z', cup: 'M-8-5H5V-3H8C10-3 10 4 5 3C4 7 2 8-1 8H-3C-7 8-8 4-8-5Z',
+  sq: 'M-8-8H8V8H-8Z', dot: 'M0-7A7 7 0 1 0 0 7A7 7 0 1 0 0-7Z', tri: 'M0-9L9 8H-9Z', plane: 'M-10 1L10-9L3 10L-1 3Z', bars: 'M-9 9V1H-5V9ZM-2 9V-9H2V9ZM5 9V-4H9V9Z', gift: 'M-9-4H9V0H-9ZM-8 1H8V9H-8ZM-1-4C-9-12-9-4-1-4C9-12 9-4 1-4Z',
+};
+const ICS: Record<string, string> = {check: 'M-8 0L-2.500 6L8-6', plus: 'M0-8V8M-8 0H8', minus: 'M-8 0H8', x: 'M-6-6L6 6M6-6L-6 6', search: 'M8 8L3.500 3.500M-1.500-7A5.500 5.500 0 1 0-1.500 4A5.500 5.500 0 1 0-1.500-7', right: 'M-3-7L4 0L-3 7', left: 'M3-7L-4 0L3 7', down: 'M-7-3L0 4L7-3', up: 'M-7 3L0-4L7 3', menu: 'M-8-6H8M-8 0H8M-8 6H8', arrow: 'M-8 0H8M2-6L8 0L2 6', sun: 'M0-4A4 4 0 1 0 0 4A4 4 0 1 0 0-4M0-9V-7M0 9V7M-9 0H-7M9 0H7M-6-6L-5-5M6 6L5 5M6-6L5-5M-6 6L-5 5', mic: 'M0-9A3 3 0 0 0-3-6V-1A3 3 0 0 0 3-1V-6A3 3 0 0 0 0-9M-6-2C-6 7 6 7 6-2M0 5V9M-4 9H4', gear: 'M0-4A4 4 0 1 0 0 4A4 4 0 1 0 0-4M0-9V-6M0 9V6M-9 0H-6M9 0H6M-6.400-6.400L-4.200-4.200M6.400 6.400L4.200 4.200M6.400-6.400L4.200-4.200M-6.400 6.400L-4.200 4.200'};
+const IC = (c: Ctx, n: string, x: number, y: number, s: number, k: Paint, w = 2.4, rot = 0) => T(c, x, y, rot, s / 10, () => (ICD[n] ? PA(c, ICD[n], k) : PA(c, ICS[n], null, k, w)));
+
+const PTH: Pt[] = [[-160, 860], [120, 860], [330, 860], [470, 800], [560, 690], [700, 640], [900, 640], [1060, 690], [1180, 800], [1320, 860], [1560, 860], [1760, 860], [2080, 860]];
+const at = (u: number): [number, number, number] => { const f = cl(u, 0, 0.9999) * (PTH.length - 1), i = Math.floor(f), w = f - i, g = (k: number) => PTH[cl(k, 0, PTH.length - 1)], cr = (k: number, v: number) => 0.5 * (2 * g(i)[k] + (g(i + 1)[k] - g(i - 1)[k]) * v + (2 * g(i - 1)[k] - 5 * g(i)[k] + 4 * g(i + 1)[k] - g(i + 2)[k]) * v * v + (3 * g(i)[k] - g(i - 1)[k] - 3 * g(i + 1)[k] + g(i + 2)[k]) * v ** 3), x = cr(0, w), y = cr(1, w), e = 0.03; return [x, y, Math.atan2(cr(1, w + e) - cr(1, w - e), cr(0, w + e) - cr(0, w - e))]; };
+const draw = (c: Ctx, t: number) => {
+  BG(c, '#bfe5f7', '#eaf7f3'); C(c, 1480, 190, 78, '#fff0a8'); A(4, (i) => { const x = fr(t + i * 0.27) * 2400 - 250, y = 120 + i * 62; [[0, 0, 44], [52, -18, 56], [112, 0, 42]].forEach((q) => C(c, x + q[0], y + q[1], q[2], '#ffffff')); R(c, x - 20, y, 152, 42, 21, '#ffffff'); }); SM(c, [[-60, 1160], [-60, 720], [300, 620], [760, 560], [1160, 590], [1560, 680], [1980, 640], [1980, 1160]], true, '#a9dba6'); SM(c, [[-60, 1160], [-60, 840], [360, 760], [760, 700], [1160, 740], [1560, 800], [1980, 790], [1980, 1160]], true, '#86c98a'); const tr = (x: number, y: number, s: number) => { R(c, x - 7 * s, y - 40 * s, 14 * s, 44 * s, 4, '#8a5f3a'); C(c, x, y - 76 * s, 46 * s, '#4fa86a'); C(c, x - 14 * s, y - 90 * s, 20 * s, '#7fcf8f'); }; tr(480, 700, 0.9); tr(1270, 690, 1); tr(1010, 590, 0.7); tr(620, 600, 0.75);
+  R(c, 60, 470, 330, 330, 10, '#f5b93a'); P(c, [[40, 480], [225, 380], [410, 480]], '#3f6fb0'); R(c, 60, 480, 330, 24, 0, al('#8a5a10', 0.25)); A(3, (i) => R(c, 88 + i * 98, 530, 74, 46, 6, '#fff3cf')); R(c, 110, 620, 230, 180, 8, '#7a4f14'); A(4, (i) => R(c, 110, 620 + i * 20 - 30 * 0, 230, 14, 2, '#a8742a')); [[130, 742, 58], [200, 752, 48], [262, 736, 64]].forEach(([x, y, s]) => { R(c, x, y, s, s, 4, '#d9a066'); R(c, x + s * 0.4, y, s * 0.2, s, 0, '#b87a3f'); }); SE(c, 810, 600, 200, 14, 0.25, '#1f4a2a'); const tb = 2.5 * sn(t, 16); T(c, 800, 590 + tb, 0, 1, () => { R(c, -180, -160, 236, 140, 14, '#3f7fd6'); R(c, -180, -160, 236, 30, [14, 14, 0, 0], '#6fa5ec'); IC(c, 'gift', -62, -78, 34, '#ffffff'); PA(c, 'M62-120H124Q142-120 152-100L176-56V-20H62Z', '#f5b93a'); PA(c, 'M84-104H122L146-60H84Z', '#dff3fb'); R(c, -190, -26, 372, 15, 6, '#2c3e50'); R(c, 160, -44, 20, 14, 5, '#fff6c0'); }); for (const x of [690, 900]) { C(c, x, 584, 30, '#2c3e50'); T(c, x, 584, t * TAU * 5, 1, () => { C(c, 0, 0, 16, '#dfe6ec'); L(c, [[-13, 0], [13, 0]], '#8fa0ae', 5); L(c, [[0, -13], [0, 13]], '#8fa0ae', 5); }); }
+  R(c, 1560, 560, 260, 240, 8, '#fff6e6'); P(c, [[1526, 572], [1690, 440], [1854, 572]], '#e8654a'); R(c, 1760, 470, 34, 76, 3, '#c94f38'); A(2, (i) => { const u = fr(t * 2 + i / 2); C(c, 1777 + 14 * Math.sin(u * 6), 450 - u * 90, 12 + u * 16, al('#ffffff', 0.7 * (1 - u))); }); R(c, 1594, 620, 70, 70, 8, '#8fd0ec'); L(c, [[1629, 620], [1629, 690]], '#ffffff', 6); L(c, [[1594, 655], [1664, 655]], '#ffffff', 6); R(c, 1710, 660, 76, 140, [38, 38, 0, 0], '#3f8a6b'); C(c, 1770, 735, 6, '#ffe08a'); A(9, (i) => PA(c, `M${1550 + i * 18} 800q6-${26 + (i % 3) * 8} 12 0z`, '#4fa86a'));
+  const P1 = A(121, (i) => at(i / 120)), bd = (o: number): Pt[] => P1.map((p) => [p[0] - Math.sin(p[2]) * o, p[1] + Math.cos(p[2]) * o]); A(13, (i) => { const p = at(0.06 + i * 0.075); R(c, p[0] - 9, p[1] + 30, 18, 1000 - p[1], 4, '#8fa3b3'); R(c, p[0] - 26, 985, 52, 15, 5, '#6b7f8f'); }); R(c, 0, 998, W, 90, 0, '#6fb87a'); L(c, bd(34).map((p) => [p[0] + 6, p[1] + 14]), al('#1f4a2a', 0.2), 44); L(c, bd(22), '#2c3e50', 46); L(c, bd(22), '#4f6475', 32); A(56, (i) => { const p = at(fr(i / 56)); const q = [p[0] - Math.sin(p[2]) * 22, p[1] + Math.cos(p[2]) * 22]; C(c, q[0], q[1], 9, '#c3d0da'); T(c, q[0], q[1], t * TAU * 8, 1, () => L(c, [[-6, 0], [6, 0]], '#6b7f8f', 3)); }); L(c, bd(-1), '#22303c', 9);
+  const bx = (u: number, k: string, s: number, ic: string) => { const o = Math.min(1, u * 14, (1 - u) * 14), p = at(u); OP(c, o, () => T(c, p[0] + Math.sin(p[2]) * 6, p[1] - Math.cos(p[2]) * 6, p[2], s, () => { R(c, -62, -104, 124, 104, 7, k); P(c, [[-62, -104], [62, -104], [74, -122], [-50, -122]], mx(k, '#ffffff', 0.35)); P(c, [[62, -104], [74, -122], [74, -18], [62, 0]], mx(k, '#3a1c04', 0.32)); R(c, -13, -104, 26, 104, 0, mx(k, '#ffffff', 0.5)); P(c, [[-13, -104], [13, -104], [25, -122], [-1, -122]], mx(k, '#ffffff', 0.65)); R(c, 22, -42, 32, 30, 3, '#fffaf0'); R(c, 26, -36, 24, 4, 2, '#8a5a2c'); R(c, 26, -28, 16, 4, 2, '#8a5a2c'); IC(c, ic, -36, -24, 11, mx(k, '#3a1c04', 0.6)); })); }; A(5, (i) => bx(fr(t + i / 5), ['#e0a868', '#d9986a', '#e8b878', '#cf9058', '#e0a868'][i], [1, 0.8, 1.1, 0.9, 0.75][i], ['heart', 'star', 'leaf', 'cup', 'home'][i]));
+  [[225, 330], [800, 350], [1690, 386]].forEach(([x, y], i) => { const g = Math.max(...A(5, (k) => { const p = at(fr(t + k / 5)); return Math.exp(-(((p[0] - x) / 110) ** 2)); })), b = -16 * g - 5 * Math.abs(sn(t, 2, i * 0.2)); T(c, x, y + b, 0, 4.6 + 0.7 * g, () => { PA(c, 'M0 10C-9-2-10-6-10-9A10 10 0 0 1 10-9C10-6 9-2 0 10Z', mx('#3f7fd6', '#2fb56f', g)); C(c, 0, -9, 6, '#ffffff'); }); IC(c, ['gift', 'plane', 'home'][i], x, y + b - 42, 15, mx('#3f7fd6', '#2fb56f', g)); }); GR(c, 0.06);
+};
+
+export const U0184ParcelTrackApp: React.FC = () => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => {
+    const c = ref.current!.getContext('2d', {willReadFrequently: true})!;
+    c.setTransform(2, 0, 0, 2, 0, 0); c.lineCap = 'round'; c.lineJoin = 'round'; c.globalAlpha = 1; c.setLineDash([]);
+    draw(c, t);
+  });
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} />;
+};

@@ -18,3 +18,13 @@ U0167-ParkingSpotApp
 U0168-HotelKeyApp
 U0169-KittenSwipeApp
 U0170-CalendarPlannerApp
+U0171-SketchNotesApp
+U0172-ViewfinderApp
+U0173-CompassTrailApp
+U0174-StarFinderApp
+U0175-TransitPassApp
+U0176-GroceryChecklistApp
+U0177-WaterIntakeApp
+U0178-PawStepsApp
+U0179-FlyingBooksApp
+U0180-VoiceMemoApp
