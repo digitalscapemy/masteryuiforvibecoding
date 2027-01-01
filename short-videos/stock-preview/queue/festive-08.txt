@@ -38,3 +38,13 @@ X0387-OliveWoodCarving
 X0388-IceChapel
 X0389-VotiveGlassRows
 X0390-StarlineConstellation
+X0391-ChristmasRoseBloom
+X0392-WinterHawthorn
+X0393-CliffMonastery
+X0394-LanternRowboat
+X0395-StarOnStaff
+X0396-RetabloBox
+X0397-EmbroideredSilentNight
+X0398-DovesFormStar
+X0399-HeavenlyCloudOpening
+X0400-OliveWreathEarth
