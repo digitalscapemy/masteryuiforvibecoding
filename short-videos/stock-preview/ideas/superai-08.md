@@ -3,7 +3,7 @@
 - Z0352-BarkCircuit: kulit kayu beralur litar | cahaya mengalir dalam rekahan | batang | makro | makro realistik | coklat, ambar | kanan
 - Z0353-HexHiveProcessor: sel sarang sebagai pemproses | sel naik turun, lebah mesin terbang | sarang | isometrik | isometrik | madu, hitam, putih | atas
 - Z0354-ThermalHawk: helang berpusar dalam lajur udara panas terkira | helang membulat naik, anak panah arus | lembah | sisi | vektor teknikal | kuning, biru tua | kanan
-- Z0355-GiantClamGlow: kima gergasi membuka mendedahkan mantel bercahaya | cangkerang buka tutup, bintik menyala | dasar laut cetek | depan | cat air | karang, aqua, ungu | atas
+- Z0355-AnemoneCatch: anemon laut menangkap titik cahaya data | sesungut beralun, titik hinggap | terumbu | depan | cat air | karang, aqua, ungu | atas
 - Z0356-GardenEels: taman belut kebun berayun sebagai antena | belut naik turun, isyarat merebak | dasar pasir | sisi | papercut | zaitun, teal, krim | atas
 - Z0357-GinkgoRouter: daun ginkgo sebagai penghala bercabang dua | paket cahaya memilih laluan | latar putih | makro rata | line art | kuning emas, putih, hijau | kiri
 - Z0358-RingReader: keratan pokok sebagai cakera rekod data | cakera berputar, lengan pembaca | meja | atas | top-down tekstur kayu | kayu, hijau, loyang | kanan
@@ -16,7 +16,7 @@
 - Z0365-FireflySync: kunang-kunang berkelip serentak | fasa menjadi serentak bergelombang | tebing bakau | sisi | siluet berlapis | hijau tua, kuning | atas
 - Z0366-MurmurationCloud: kawanan burung membentuk bentuk berfikir | awan burung berubah bentuk | langit senja | sisi | zarah canvas 3D | oren, kelabu | bawah
 - Z0367-WhaleSongContours: lagu paus menjadi kontur laut | kontur merebak, paus berenang | laut | atas | kontur topografi | biru, putih | kanan
-- Z0368-CuttlefishDisplay: kulit sotong katak sebagai paparan | corak titik bergelombang, sirip | laut | sisi | stipple titik | ungu, emas, biru | atas
+- Z0368-FlounderPattern: ikan sebelah menyamar menyalin corak lantai | gelombang corak merentas badan, sirip beralun | dasar laut berpetak | atas | stipple titik | ungu, emas, biru | atas
 - Z0369-MossMotherboard: lumut menumbuhi papan induk | lumut mengembang, titis embun, LED | papan litar | isometrik | isometrik | hijau, kelabu, tembaga | kanan
 - Z0370-VineRack: pokok menjalar memeluk rak pelayan | sulur tumbuh, bunga membuka, lampu | rumah kaca | depan | risograph | hijau, pink, kertas | kiri
 - Z0371-RaindropWorld: titis hujan di hujung daun dengan hutan terbalik | titisan membesar, jatuh, riak | daun | makro | makro realistik | hijau, putih | kiri
