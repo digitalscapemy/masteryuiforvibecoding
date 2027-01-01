@@ -30,3 +30,12 @@ C0986-UvPaintSplatter
 C0987-SunriseChevron
 C0988-PetalMandala
 C0990-PigmentClouds
+C0991-RainbowArches
+C0992-RhinestoneGrid
+C0993-ColorSandLayers
+C0995-PendulumWave
+C0996-ShapeFirecracker
+C0997-PearlescentSwirl
+C0998-AuroraMesh
+C0999-IconLinePattern
+C1000-StreamerFrame
