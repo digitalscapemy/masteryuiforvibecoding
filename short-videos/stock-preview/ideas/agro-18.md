@@ -2,7 +2,7 @@
 - G0851-AuctionDial: flower auction clock dial over tulip and rose bunches | light runs backward around dial, stops, bunch highlighted | auction hall | front | vector retro futurist | plum, coral, mint | left
 - G0852-TrolleyTrains: trains of flower trolleys moving across auction floor | tiny tugs pull carts on crossing lanes | flower hall | straight top down | miniature top down | concrete, rainbow blooms | center lane
 - G0853-HonestyStall: roadside farm stand with honesty box | coins hop into tin, sign swings blank, hens peek, sun flickers | country lane | front | watercolor | sage, peach, sky | left sky
-- G0854-MarketUmbrellas: rows of market umbrellas seen from above | umbrellas open and close in waves revealing produce tables | town square | straight top down | geometric flat | crimson, white, saffron, teal | center
+- G0854-MarketUmbrellas: rows of market umbrellas seen from above | umbrellas open and close in waves revealing produce tables | town square | straight top down | geometric flat | crimson, white, saffron, teal | none, full frame
 - G0855-FruitTricycle: fruit vendor tricycle parked and loaded | wheels turn in place along street, canopy fringe swings, scale bobs | southeast asian street | side | retro matchbox print | teal, vermilion, cream | top
 - G0856-IronMarketHall: iron and glass market hall with stalls | sunbeams slide, pigeons cross, blinds roll | old city | one point perspective | ink and wash | sepia, verdigris | center top
 - G0857-BulkShiploader: ship loader pouring grain into bulk carrier hold | spout swings, grain cone grows, ship settles, gulls pass | deep water port | side wide | geometric poster | navy, grain gold, red | top right

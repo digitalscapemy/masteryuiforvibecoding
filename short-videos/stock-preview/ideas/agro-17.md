@@ -15,7 +15,7 @@
 - G0814-KimchiLayers: napa cabbage leaves brushed with red chilli paste | brush sweeps leaf after leaf, red spreads, head folds | kitchen table | top down | risograph | red, green, cream | corner
 - G0815-KrautCrock: fermenting sauerkraut crock with water seal | bubbles rise through shredded cabbage, lid burps | pantry | front cutaway | cutaway storybook | slate blue, cream, lime | left
 - G0816-BalsamicBarrels: descending row of vinegar barrels from large to small | dark vinegar transfers barrel to barrel, levels shift | attic loft | side | amber x-ray | oak, aubergine, gold | top right
-- G0817-RiddlingRack: sparkling wine bottles neck down in riddling rack | bottles rotate by eighth turns in waves, sediment slides | chalk cellar | front | backlit glass | bottle green, gold, charcoal | bottom
+- G0817-RiddlingRack: sparkling wine bottles neck down in riddling rack | bottles rotate by eighth turns in waves, sediment slides | chalk cellar | front | backlit glass | bottle green, gold, charcoal | none, full frame
 - G0818-BladderPress: pneumatic grape press with swelling bladder | membrane inflates, grapes squeeze, juice drains, releases | winery | cross section | fluid cutaway diagram | violet, white, lime | left
 - G0819-MaltFloor: germinating barley spread on a malting floor | wooden rake draws furrow patterns, grains sprout | malt house | top down | zen line relief | honey, umber | center top
 - G0820-BrewKettles: copper brew kettles with hops falling in | steam rolls, gauge ticks, hop cones fall | brewhouse | front symmetrical | art deco | copper, emerald, black | top
@@ -35,7 +35,7 @@
 - G0834-WalnutCrack: walnut between threaded wooden nutcracker jaws | screw turns, shell cracks along seam, halves part showing kernel | studio | front | engraved hatch | walnut brown, parchment | left
 - G0835-TomatoFlume: ripe tomatoes floating down a water flume | tomatoes bob and roll with current, leaves drift | cannery intake | high diagonal | water caustics painting | tomato red, aqua | top right
 - G0836-FryCutter: potatoes shot through a water knife grid into fries | potato passes blade grid, bundle of sticks fans out | potato plant | side | speedline comic | yellow, blue, white | bottom
-- G0837-ChipBubbles: potato slices sizzling in golden oil | chips curl and drift, bubbles stream | fryer vat | top down macro | macro glossy | golden, amber | center
+- G0837-ChipBubbles: potato slices sizzling in golden oil | chips curl and drift, bubbles stream | fryer vat | top down macro | macro glossy | golden, amber | none, full frame
 - G0838-BlackGarlic: garlic bulbs aging to black in warm cabinet | cloves darken bulb by bulb, warm coil pulses | aging cabinet | front | charcoal drawing | charcoal, ember orange | right
 - G0839-AppleBrushes: apples rolling over rotating brush rollers | apples spin and gain shine, mist falls | packhouse | front perspective | vector gradient | apple red, teal, white | top
 - G0840-AtmosphereStore: apple crates in sealed low oxygen cold room | door slides, fog rolls, gas molecules thin out | cold store | one point perspective | cool volumetric | ice blue, green | center
