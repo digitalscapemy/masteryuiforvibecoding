@@ -18,7 +18,7 @@
 - C0417-TacoDance: tiga taco menari di atas pinggan | melompat bergilir, topping memantul | pentas plastisin | depan | claymation | merah jambu, kuning, biru | atas
 - C0418-SushiBelt: sushi atas tali sawat bulat | pinggan bergerak keliling kaunter | kedai sushi mini | isometrik | isometrik | salmon, putih, arang | sudut
 - C0419-CheeseBoardKnoll: papan keju, anggur dan kraker | kepingan keju menggelongsor ke tempat masing-masing | marmar | atas | knolling | krim, ungu anggur, kayu | kanan
-- C0420-FonduePot: periuk fondue dengan roti dicelup | garpu masuk keluar, keju meleleh | kabin musim sejuk | depan | gouache | merah, kuning mustard, kayu | atas
+- C0420-RacletteMelt: separuh roda keju raclette cair atas kentang | keju mencair dan mengalir turun | kabin musim sejuk | sisi | gouache | kuning mustard, kayu, merah | atas
 - C0421-ChafingBuffet: deretan bekas pemanas buffet perak | penutup roll-top terbuka bergilir, wap naik | dewan hotel | 3/4 sisi | render gradient | perak, burgundi | atas
 - C0422-CanapeCarousel: dulang kanape tiga tingkat | tingkat berputar bertentangan | lampu sorot | depan atas | 3D canvas | pic, hijau, gading | kiri
 - C0423-SatayCharcoal: cucuk satay atas bara panjang | satay berpusing, kipas mengipas asap | gerai malam | atas serong | batik | coklat soga, indigo, jingga | atas
@@ -41,10 +41,10 @@
 - C0440-ClocheReveal: serkup perak terangkat mendedah cahaya | serkup naik turun, wap berpusar | meja gelap | depan | render gradient | hitam, perak, emas | kiri
 - C0441-PlaceSetting: pinggan, sudu dan garpu menyusun diri | alatan menggelongsor ke kedudukan | linen | atas | minimalis | putih, sage, emas | kanan
 - C0442-NapkinOrigami: napkin melipat menjadi kipas dan teratai | lipatan buka tutup | pinggan | depan | origami | merah jambu lembut, putih | kiri
-- C0443-PancakeFlip: lempeng melambung ke atas timbunan | lempeng berpusing di udara, sirap menitis | dapur piksel | sisi | pixel art | mentega, sirap, biru | atas
+- C0443-MilkshakeBlender: pengisar membuat milkshake strawberi | bilah berputar, gelas terisi, ceri jatuh | diner piksel | depan | pixel art | merah jambu, mint, krim | atas
 - C0444-BentoGrid: kotak bento terisi petak demi petak | makanan muncul dalam petak bergilir | grid | atas | bauhaus geometri | merah, hitam, krim, hijau | tiada
 - C0445-KuihLapisRibbon: kuih lapis pelangi dikupas lapisan | lapisan beralun terbuka dan bercantum | daun pisang | 3/4 | 3D canvas | merah jambu, hijau pandan, putih | kanan
-- C0446-RibsGlaze: rusuk bakar disapu sos berkilat | berus menyapu, kilauan bergerak, asap | papan gelap | atas serong | lukisan minyak | mahogani, madu | atas
+- C0446-LobsterFeast: udang galah kara atas pinggan dengan lemon | wap berpusar, sesungut bergerak | meja gelap klasik | 3/4 | lukisan minyak | merah karang, arang, lemon | atas
 - C0447-StrawSpiral: penyedut minuman berjalur berputar | jalur gula berpilin naik | penuh bingkai | depan | abstrak geometri | merah, putih, turquoise | tiada
 - C0448-CitrusKaleidoscope: kaleidoskop hirisan limau, oren dan gedung | hirisan berputar simetri | penuh bingkai | atas | kaleidoskop | limau, oren, merah jambu | tiada
 - C0449-PenguinWaiter: penguin pelayan membawa dulang minuman | berjalan bergoyang, gelas bergelincir | lantai ais majlis | sisi | buku cerita | biru ais, hitam, kuning | kiri

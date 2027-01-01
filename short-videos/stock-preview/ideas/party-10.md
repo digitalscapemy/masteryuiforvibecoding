@@ -1,6 +1,6 @@
 # party-10: perkahwinan dan pertunangan tanpa orang (C0451–C0500)
 - C0451-LinkedRings: dua cincin emas bertaut | berputar perlahan dalam 3D, kilauan | studio sutera | depan | 3D canvas | emas, blush | kiri
-- C0452-BrilliantDiamond: berlian potongan brilliant berputar | faset berkelip warna spektrum | ruang gelap | 3/4 | low-poly | putih ais, spektrum, biru tua | kanan
+- C0452-SkywriterRing: pesawat dwisayap melukis cincin asap di langit | pesawat berpusing, jejak asap | langit gunung | sisi | low-poly | biru, pic, merah | kanan
 - C0453-RingBoxVelvet: kotak cincin baldu membuka | penutup terbuka, batu bersinar | meja marmar | depan | render gradient | zamrud, emas | kiri
 - C0454-PelaminMelayu: pelamin Melayu dengan kusyen dan tepak sirih | kipas dan bunga beralun, lampu berkelip | dewan rumah | depan simetri | flat vektor | kuning diraja, hijau, merah | atas
 - C0455-CliffArch: gerbang bunga di tebing laut | kain sifon berkibar, ombak | tebing Mediterranean | depan | gouache | biru laut, putih, pic | kiri
@@ -8,7 +8,7 @@
 - C0457-TinCanCar: kereta klasik menarik tin dan reben | roda berpusing, tin melantun | jalan desa | sisi | poster retro | mint, krim, karang | atas
 - C0458-HorseCarriage: kereta kuda kotak labu | kuda berderap, roda berputar | hutan bulan | sisi | siluet berlapis | biru malam, perak | atas
 - C0459-BouquetTop: jambak mawar dan eukaliptus | kelopak mengembang berpusar, reben beralun | linen | atas | top-down still life | putih, blush, sage | kanan
-- C0460-FlowerWall: dinding bunga kertas gergasi | bunga kembang kuncup dalam gelombang | penuh bingkai | depan | papercut | merah jambu, pic, putih | tiada
+- C0460-PaperWeddingBells: loceng kertas sarang lebah mengembang | loceng kembang kuncup dan berayun | latar pastel | depan | papercut | merah jambu, pic, putih | bawah
 - C0461-ChiavariRows: barisan kerusi emas bertali tulle | tulle beralun, cahaya matahari bergerak | rumput istana | perspektif | canvas 3D | emas, hijau, putih | atas
 - C0462-LaceVeil: tudung renda pengantin beralun | renda melayang dalam angin | langit lembut | sisi | line art | putih, kelabu mutiara, biru pucat | kiri
 - C0463-GownForm: gaun pengantin pada patung jahit | skirt berpusing, tompok warna merebak | atelier | depan | cat air | blush, kelabu, putih | kanan
@@ -27,7 +27,7 @@
 - C0476-RuffleCake: kek pengantin beropol lima tingkat | ropol berputar, bunga gula mekar | meja taman | depan | claymation | putih, merah jambu, hijau mint | kiri
 - C0477-FavorBoxes: kotak cenderahati tetamu atas sawat | kotak berikat reben bergerak dan membuka | bengkel mini | isometrik | isometrik | lilac, krim, emas | sudut
 - C0478-BanquetRunner: meja panjang jamuan dengan alas bunga | kamera menyusur meja tanpa henti | taman | atas | top-down still life | putih, hijau, terakota | tepi
-- C0479-CrystalChandelier: candelier kristal berputar | titis kristal berputar, pelangi kecil | siling ballroom | rendah | 3D canvas | champagne, biru kelabu | kiri
+- C0479-WisteriaPergola: pergola wisteria di laluan pengantin | juraian bunga berayun, kelopak gugur | taman | perspektif satu titik | impasto | ungu, hijau, kayu | tengah
 - C0480-FirstDanceFloor: lantai tarian kosong dengan corak cahaya | gobo bunga berputar atas parket | ballroom | atas | marquetry | walnut, madu, ungu | tengah
 - C0481-PetalHeartSwirl: kelopak ros berpusar membentuk hati | kelopak mengalir mengikut lengkung hati | ruang lembut | depan | canvas zarah | merah ros, krim | tengah
 - C0482-RingCushion: kusyen bersulam membawa cincin | benang sulaman menjahit bunga | sutera | atas | sulaman | gading, emas, biru debu | kiri

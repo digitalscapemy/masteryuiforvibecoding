@@ -1,7 +1,7 @@
 # party-11: majlis rasmi (C0501–C0550)
 - C0501-VelvetCurtainOpen: tirai baldu merah terbuka | tirai berganjak ke tepi dan kembali, cahaya menyuluh | pentas teater | depan | render gradient | merah, emas | tengah
 - C0502-LecternMics: rostrum berucap dengan mikrofon | mikrofon berayun lembut, cahaya bergerak | pentas biru | depan | render gradient | biru korporat, kayu | kiri
-- C0503-GoldenScissors: gunting emas memotong reben perasmian | bilah membuka menutup, reben terbelah | pintu baru | dekat | render gradient | merah, emas, putih | atas
+- C0503-BowedDoors: pintu emas berikat reben gergasi | simpulan terurai, pintu terbuka, cahaya keluar | bangunan baru | depan | render gradient | merah, emas, putih | tepi
 - C0504-CarpetUnroll: permaidani merah membuka gulungan di tangga | gulungan turun tangga, jumbai bergoyang | tangga marmar | 3/4 | isometrik | merah, marmar putih | sudut
 - C0505-MovingHeads: deretan lampu moving head menyapu | pancaran bersilang, warna bertukar | pentas gelap | depan rendah | volumetrik | ungu, cyan, magenta | bawah
 - C0506-RopeStanchions: tiang emas dan tali baldu beratur | kamera menyusur, tali beralun | lobi | sisi | art deco | hitam, emas, burgundi | atas
@@ -42,7 +42,7 @@
 - C0541-RoyalDais: singgahsana kosong berpayung | jumbai berayun, permata berkelip | balairung | depan | mozek | kuning diraja, emas, hijau | atas
 - C0542-GiantKeyHandover: kunci emas gergasi atas kusyen | kunci berputar, sinar berkilau | pentas | depan | 3D canvas | emas, biru laut | kanan
 - C0543-TwinPens: dua pena menandatangani perjanjian | pena bergerak serentak melukis lengkung dakwat | meja mahogani | atas serong | dakwat | hitam, krim, emas | atas
-- C0544-TimeCapsule: kapsul masa diturunkan ke dalam tanah | kapsul turun, lapisan tanah bercahaya | taman | keratan | keratan rentas | tanah, hijau, perak | kanan
+- C0544-FoundationStone: batu asas diturunkan kren ke dalam tapak | batu turun, lapisan tanah dan akar | tapak bina | keratan | keratan rentas | tanah, hijau, perak | kanan
 - C0545-LaunchLever: tuil pelancaran menghidupkan mentol | tuil ditarik, gear berputar, lampu menyala | bengkel | depan | steampunk | loyang, teal, coklat | atas
 - C0546-FountainShow: pertunjukan air pancut perasmian | jet air menari bergilir, lampu warna | kolam dataran malam | depan | canvas zarah | aqua, jingga, ungu | atas
 - C0547-FlowerStands: papan bunga tahniah tersusun | bunga mekar bergilir, reben beralun | pintu masuk pejabat | depan | risograph | merah jambu, hijau, kuning | tengah
