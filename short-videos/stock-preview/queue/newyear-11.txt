@@ -24,3 +24,7 @@ N0523-WatercolorLake
 N0524-CatherineWheel
 N0525-GerbFountains
 N0526-WaterfallGorge
+N0527-HotSpringSnow
+N0528-DesertPyramids
+N0529-RegattaSails
+N0530-BaobabSavanna
