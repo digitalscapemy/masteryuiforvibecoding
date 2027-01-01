@@ -1,0 +1,52 @@
+# party-07 (C0301–C0350): birthday kanak-kanak
+
+- C0301-RexCake: T-rex bertopi parti cuba capai kek | tangan pendek melambai, ekor ayun | padang purba | sisi | claymation-look | hijau limau, pink | kiri
+- C0302-BrontoBunting: dua brontosaurus memegang bunting antara mulut | leher mengayun, bunting beralun | lembah | sisi lebar | papercut | biru, pic, kuning | tengah atas
+- C0303-StegoCandles: stegosaurus berplat lilin | nyalaan menari, berjalan di tempat | hutan senja | sisi | ilustrasi malam | ungu, jingga | atas
+- C0304-HatchParty: telur dinosaur menetas bertopi | telur goyang, cengkerang terangkat | sarang | depan | kartun rata tebal | kuning telur, turquoise | atas
+- C0305-PteroDelivery: pterosaur membawa hadiah dalam jaring | sayap mengepak, gunung lalu | langit tebing | sisi | poster perjalanan retro | karat, hijau pudar | kiri atas
+- C0306-BuriedBirthday: lapisan tanah dengan fosil kek, tulang dan lilin | berus menyapu, tikus mondok menggali | tapak galian | keratan rentas | keratan rentas | coklat berlapis, langit | langit
+- C0307-CandyVolcano: gunung berapi meletus gula-gula | gula-gula memancut, lava aiskrim mengalir | pulau | lebar | poster pop | pink, ungu, biru | kiri
+- C0308-TriceraCart: triceratops menarik kereta belon | roda dan kaki bergerak | jalan hutan | sisi | bordir felt | hijau felt, merah | atas
+- C0309-RingStationParty: stesen angkasa gelang dengan tetamu haiwan di tingkap | gelang berputar, lampu berkelip | orbit | depan | vektor bayang isometri | putih, merah, biru malam | kanan
+- C0310-AstroBear: beruang angkasawan terapung | berpusing perlahan dengan tali, bintang lalu | orbit | depan | render lembut 3D-look | putih, jingga, nila | kiri
+- C0311-UfoCupcake: piring terbang menyedut cupcake | pancaran berdenyut, cupcake naik turun | padang malam | depan | retro sci-fi | hijau neon lembut, ungu | kiri
+- C0312-LollyPlanets: sistem suria gula-gula | planet lolipop mengorbit | angkasa | 3/4 atas | orbit canvas | navy, warna permen | sudut
+- C0313-RoverBanner: rover bulan menarik bendera kecil berjalur | roda berputar, habuk, lanskap bergulir | bulan | sisi | low-poly | kelabu, kuning, merah | atas
+- C0314-CometCats: kucing menunggang komet | komet melesat, ekor berkilau | langit malam | pepenjuru | buku cerita | biru tua, pic, krem | bawah kiri
+- C0315-OctoJuggler: sotong menjugel bola, kek dan hadiah | objek berputar antara lengan | dasar laut | depan | vektor rata | koral, aqua | atas
+- C0316-WhaleFountain: paus menyembur confetti | pancutan naik, ekor pukul air | laut pagi | sisi | cat air gradient | biru, pelangi | kanan
+- C0317-PartySub: kapal selam bertopi parti | kipas berputar, periskop menoleh, buih | laut ceria | sisi | garis tebal mid-century | jingga, teal | atas kiri
+- C0318-SeahorseCarousel: karusel kuda laut | tiang naik turun berputar | kota karang | depan | 3D lapisan SVG | pink, aqua, mutiara | kiri
+- C0319-CrabBand: tiga ketam bermain marakas dan dram | sepit menggoncang, melompat | pantai | depan | komik halftone | merah, kuning, biru | atas
+- C0320-TurtleIsland: penyu membawa pulau pesta di belakang | berenang, kepak sirip, lampu kelip | laut dari atas | atas tegak | gouache atas | hijau laut, pasir | kanan
+- C0321-JellyLamps: ubur-ubur bertopi bercahaya | mengembang kuncup naik | laut dalam | depan | cahaya gradient | nila, magenta, cyan | tengah
+- C0322-PirateBuntingShip: kapal lanun berhias bunting | berayang ombak, layar mengembang | laut kertas | sisi | teater kertas lapis | biru, merah, krem | kanan
+- C0323-BigTopSpots: khemah sarkas belang dengan lampu sorot | lampu menyapu, bendera berkibar | padang malam | depan | poster vintaj | merah, krem, nila | atas
+- C0324-PoodleHoops: pudel sarkas berpom-pom memutar gelung | gelung berputar di pinggang, pom-pom bergoyang | gelanggang | depan | retro serigraf | pink, biru, kuning pudar | kiri
+- C0325-TightropeBear: beruang atas basikal satu roda di tali | maju mundur, payung imbang | atas gelanggang | sisi | ilustrasi tekstur kasar | mustard, marun | bawah
+- C0326-FlamingoLimbo: burung flamingo melalui palang limbo | badan condong, kaki melangkah, palang turun | pantai senja | sisi | vektor rata | pink, turquoise, kuning | atas
+- C0327-CircusWagons: gerabak sarkas berhias bergerak | roda jejari berputar, pokok bergulir | jalan kampung | sisi | folk art | hijau, merah, emas | atas
+- C0328-SafariJeep: jip berisi zirafah, zebra dan singa | jip melantun, savana bergulir | savana | sisi | kolaj kertas | oker, hijau, merah | atas
+- C0329-SlothParty: kukang bertopi bergayut di dahan | berayun perlahan, memegang peniup | hutan hujan | depan | krayon tekstur | hijau, coklat, pink | kanan
+- C0330-HippoDonut: badak air dalam pelampung donat | terapung berputar, telinga berkibas | kolam | atas 3/4 | render lembut pastel | ungu, aqua, pink | kiri
+- C0331-PenguinSlide: penguin meluncur gelongsor ais | meluncur berturutan, percikan | kutub | sisi | geometri minimal | ais biru, jingga | kanan atas
+- C0332-FoxStumpParty: musang di meja tunggul dengan kek | ekor beralun, lilin berkelip, daun gugur | hutan luruh | depan | buku cerita gouache | jingga, hijau tua | atas
+- C0333-OwlRow: burung hantu beratur di dahan bertopi | berkelip, kepala berputar bergilir | malam bulan sabit | hadapan | bauhaus geometri | nila, mustard, teal | bawah
+- C0334-AnimalExpress: kereta api wap berpenumpang haiwan | roda dan batang omboh, asap, bukit bergulir | desa | sisi | papercut | merah, hijau, krem | langit
+- C0335-CakeTunnelTrain: kereta api kecil menembusi kek terowong | mengelilingi gelung melalui kek | diorama | isometrik | isometrik | pink, coklat, mint | sudut kiri
+- C0336-CandyExcavator: jengkaut mencedok gula-gula | lengan mencedok dan menuang | tapak binaan | sisi | vektor garis tebal | kuning, hitam, permen | kiri atas
+- C0337-CakeCircuit: kereta lumba mainan keliling kek | kereta berpusing trek lapan | permaidani | atas tegak | top-down flat | merah, biru, kelabu | tepi
+- C0338-PandaGlider: panda di bawah peluncur layang | terbang membelok, awan dan ladang lalu | langit petang | sisi | poster retro udara | krem, merah, biru | kiri atas
+- C0339-SockPuppets: dua boneka stoking di pentas | mulut bercakap, mengangguk | pentas boneka | depan | kolaj fabrik | belang warna, marun | atas
+- C0340-TeddyTea: dua patung beruang minum teh | cawan diangkat, wap, kepala condong | taman mini | depan | pastel lembut krayon | madu, pink, hijau | atas
+- C0341-WindUpTin: robot timah kunci pusing membawa kek | kunci berputar, berjalan goyang | meja mainan | sisi | mainan timah vintaj | merah, biru, kuning | kanan
+- C0342-YoyoFrog: katak bermain yoyo | yoyo turun naik, mata berkelip | dahan paya | depan | folk ornamen | hijau, merah, emas | atas
+- C0343-PatchElephant: gajah tampalan kain | telinga mengibas, jahitan berlari | selimut | sisi | sulaman tampalan | kain bunga pastel | kiri
+- C0344-UnicornArc: unikorn berlari atas pelangi | berlari, surai beralun, bintang | awan | sisi | vektor pastel gradien | pink, lavender, pelangi | atas
+- C0345-DragonCandle: naga kecil menyalakan lilin dengan nafas | menarik nafas, menghembus api, lilin menyala | gua | sisi | buku cerita bercahaya | hijau, ungu, jingga | kanan atas
+- C0346-TreehouseParty: rumah pokok berlampu dan buaian | buaian berayun, lampu berkelip, bendera | pokok besar senja | depan | paper pop pastel | hijau, pic, ungu | kiri
+- C0347-MushroomVillage: rumah cendawan berlampu | tingkap berkelip, pari-pari cahaya berlegar | lantai hutan malam | rendah | fantasi gradien | merah, hijau, kuning | atas
+- C0348-WobbleToys: mainan kayu goyang-goyang bentuk penguin, beruang dan arnab | bergoyang bergilir pulih tegak | lantai nurseri | depan | kayu cat vektor | kayu, warna primer | atas
+- C0349-CrayonDrawing: lukisan krayon kek dan matahari | garis dilukis bergetar, krayon bergerak | kertas | atas | lukisan kanak-kanak | krayon penuh | kanan
+- C0350-BouncyCastle: istana lompat kembung | menara bergoyang, bola melambung | taman | depan | render kembung | kuning, biru, merah | langit

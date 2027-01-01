@@ -1,0 +1,27 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, W, useT, wave} from '../lib';
+
+/** burung flamingo melalui palang limbo | badan condong, kaki melangkah, palang turun | pantai senja | sisi | vektor rata | pink, turquoise, kuning | atas */
+/** Campuran dua warna hex. */
+const mix = (a: string, b: string, k: number) => { const p = (q: string) => { const s = q.length === 4 ? q.replace(/\w/g, '$&$&') : q; return [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16)); }, A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, '0')).join(''); };
+const md = (v: number) => ((v % 1) + 1) % 1;
+const Svg: React.FC<{children: React.ReactNode}> = ({children}) => <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>{children}</svg>;
+const Lg: React.FC<{id: string; s: (string | number)[][]; a?: number[]; u?: boolean}> = ({id, s, a = [0, 0, 0, 1], u}) => <linearGradient id={id} x1={a[0]} y1={a[1]} x2={a[2]} y2={a[3]} gradientUnits={u ? 'userSpaceOnUse' : 'objectBoundingBox'}>{s.map((q, i) => <stop key={i} offset={q[0]} stopColor={q[1] as string} stopOpacity={q[2] ?? 1} />)}</linearGradient>;
+/** Laluan nyalaan: tapak di (0,0), tinggi h. */
+const flame = (t: number, ph: number, h: number, k = 1) => { const a = (wave(t, 7, ph) * 0.1 + wave(t, 11, ph * 1.7) * 0.07) * h * k, q = h * (1 + 0.06 * wave(t, 13, ph)); return `M0 0C${-h * 0.34} ${-h * 0.06} ${-h * 0.3 + a * 0.3} ${-q * 0.45} ${a} ${-q}C${h * 0.34 + a * 0.3} ${-q * 0.45} ${h * 0.32} ${-h * 0.06} 0 0Z`; };
+
+
+export const C0326FlamingoLimbo: React.FC = () => {
+  const t = useT();
+const pole = 560 + 40 * wave(t, 1);
+  const Fm = ({x, p, c, s = 1}: {x: number; p: number; c: string; s?: number}) => { const d = Math.exp(-(((x - 960) / 260) ** 2)), ln = d * 50, st = wave(t, 4, p), dk = mix(c, '#8a1a4a', 0.28), Y = 930; const fx = (k: number) => x + (k ? 1 : -1) * 20 + (k ? st : -st) * 26, hy = 640 + d * 130; return <g><ellipse cx={x} cy={Y + 6} rx={90} ry={12} fill="#b8643a" opacity={0.4} />{[1, 0].map((k) => { const lf = Math.max(0, k ? st : -st) * 24; return <path key={k} d={`M${x - ln * 0.4} ${hy + 20}L${x - 34 - d * 40 + (k ? 10 : 0)} ${(hy + Y) / 2 - lf}L${fx(k)} ${Y - lf}l34 2`} stroke={k ? '#d9587e' : '#f07a9a'} strokeWidth={11} fill="none" strokeLinejoin="round" strokeLinecap="round" />; })}
+    <g transform={`translate(${x} ${hy}) rotate(${-ln * 1.3 + st * 3}) scale(${s})`}><path d={`M-60 20C-110 0 -150 10 -170 ${30 + st * 8}C-140 44 -90 50 -50 40Z`} fill={dk} /><path d="M-90 10C-80 -50 10 -70 70 -40C100 -20 90 30 40 46C-20 60 -90 50 -90 10Z" fill={c} /><path d={`M-50 -10C-10 ${-40 - st * 8} 50 -30 66 0C30 30 -30 34 -50 -10Z`} fill={dk} /><path d="M-24 4Q10 20 46 8M-10 -8Q16 2 44 -6" stroke={c} strokeWidth={5} fill="none" /><path d={`M64 -20C130 -40 130 -110 ${80 + st * 6} -140C${40 + st * 8} -170 ${60 + st * 8} -230 ${104 + st * 8} -226`} stroke={c} strokeWidth={24} fill="none" strokeLinecap="round" /><g transform={`translate(${108 + st * 8} -226) rotate(${ln * 0.9})`}><circle r={27} fill={c} /><path d="M16 -14C50 -14 62 6 56 36C46 40 40 20 18 14Z" fill="#fff3e0" /><path d="M56 36C60 20 58 8 50 0C44 10 44 24 46 32Z" fill="#2a1a2e" /><circle cx={4} cy={-5} r={6} fill="#2a1a2e" /><circle cx={2} cy={-7} r={2} fill="#fff" />{[0, 60, 120, 180, 240, 300].map((a) => <circle key={a} cx={-14 + Math.cos(a / 57.3) * 10} cy={-26 + Math.sin(a / 57.3) * 10} r={8} fill="#ffe27a" />)}<circle cx={-14} cy={-26} r={6} fill="#ff7a4a" /></g></g></g>; };
+  const F = [0, 1, 2, 3].map((i) => ({x: md(i / 4 + t) * 2400 - 240, p: i * 0.27, c: ['#ff8fb4', '#ff7aa0', '#ffa4c0', '#ff86aa'][i]}));
+  return <AbsoluteFill><Svg>
+    <defs><Lg id="bg" s={[[0, '#2fb4c8'], [0.45, '#ffd68a'], [0.68, '#ff9a6a']]} /></defs><rect width={W} height={H} fill="url(#bg)" /><circle cx={960} cy={560} r={210} fill="#fff0b0" /><path d="M0 690H1920V880H0Z" fill="#1f8fa8" />{Array.from({length: 12}, (_, i) => { const w = 200 - i * 12 + wave(t, 2, i * 0.2) * 30; return <rect key={i} x={960 - w / 2} y={702 + i * 15} width={w} height={6} rx={3} fill="#ffe9a8" opacity={0.7} />; })}<path d="M0 820Q480 790 960 816T1920 806V1080H0Z" fill="#f5c98a" /><path d="M0 960Q600 930 1200 956T1920 950V1080H0Z" fill="#e0a868" />
+    {[[700, 1], [1220, -1]].map((q) => <g key={q[0]}><path d={`M${q[0] - 11} 950V330H${q[0] + 11}V950Z`} fill="#c98a4a" />{Array.from({length: 7}, (_, i) => <path key={i} d={`M${q[0] - 13} ${390 + i * 80}h26v11h-26Z`} fill="#8a5426" />)}<path d={flame(t, q[0], 76)} transform={`translate(${q[0]} 336)`} fill="#ff6a2a" /><path d={flame(t, q[0], 42)} transform={`translate(${q[0]} 334)`} fill="#ffe27a" /><path d={`M${q[0] - 24} 326h48l-8 30h-32Z`} fill="#8a5426" /></g>)}
+    {F.filter((f) => f.x < 960).map((f, i) => <Fm key={i} {...f} />)}<rect x={670} y={pole - 9} width={580} height={18} rx={9} fill="#ffe27a" />{Array.from({length: 9}, (_, i) => <rect key={i} x={690 + i * 64} y={pole - 9} width={24} height={18} fill="#ff5f7a" />)}{F.filter((f) => f.x >= 960).map((f, i) => <Fm key={i} {...f} />)}
+    {[[-20, 40, 20], [1940, 40, 160]].map((q, i) => <g key={i} transform={`translate(${q[0]} ${q[1]})`}>{[-36, -8, 20, 48].map((a, j) => <g key={j} transform={`rotate(${q[2] + a * (i ? -1 : 1) + wave(t, 1, j * 0.15 + i * 0.3) * 3})`}><path d="M0 0C90 -50 260 -50 360 0C260 30 100 30 0 0Z" fill={j % 2 ? '#1f9a6a' : '#28b87e'} /><path d="M10 0H340" stroke="#137a50" strokeWidth={5} /></g>)}</g>)}
+  </Svg></AbsoluteFill>;
+};

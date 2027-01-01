@@ -1,0 +1,54 @@
+# party-05 (C0201–C0250): belon
+
+- C0201-TwistedGiraffe: zirafah belon pilin | leher mengayun, ekor berpusing, badan memantul | studio pic | sisi | render lembut 3D-look | kuning, jingga, pic | kiri
+- C0202-BalloonOctopus: sotong kurita belon pilin | lapan lengan berombak | studio teal | depan | render lembut 3D-look | ungu, teal | kiri
+- C0203-SwanBalloonPool: dua angsa belon putih berkilat | meluncur dan mengangguk, pantulan beralun | kolam cermin | sisi | gradient SVG pantulan | putih, biru kelabu | atas
+- C0204-PetalBalloonField: bunga daripada belon | kuntum berputar di hujung batang belon | padang bukit | depan rendah | vektor rata | pelangi cerah, hijau | langit atas
+- C0205-SnakeBalloonKnot: satu belon panjang beruas tanpa hujung | ruas mengalir sepanjang simpulan | ruang rata | atas | geometri tebal | magenta, kuning, biru | keliling tepi
+- C0206-FringeTubes: tiub kembung berjumbai meliuk | tiup angin meliuk liar | tapak pembukaan | depan | poster pop | merah, kuning, biru langit | atas
+- C0207-HeliumStation: tangki helium mengisi belon | jarum tolok naik, belon membesar lalu dilepas | kedai parti | sisi | vektor isometri hadapan | mint, koral | kanan
+- C0208-WaterBalloonWobble: belon air jatuh melantun | memipih, bergegar, percikan mahkota | permukaan basah | makro sisi | makro gerak perlahan | merah, biru air | kanan
+- C0209-BicycleBouquet: basikal membawa gugusan belon | roda berputar, belon condong angin | lorong tepi pantai | sisi | gouache | krem, koral, toska | kiri
+- C0210-SkyRelease: ratusan belon dilepaskan dilihat dari bawah | mengecil ke langit berpusar | langit | cacing | zarah canvas | warna penuh, biru | tengah
+- C0211-NightGlowFestival: barisan belon udara tertambat menyala | api berdenyut bergilir | padang malam | depan lebar | gradient malam | jingga, indigo | langit
+- C0212-FieldShadowDrift: belon udara dilihat dari atas dengan bayangnya | petak ladang bergulir | ladang tampalan | atas tegak | kolaj kertas | hijau, kuning, merah | kanan
+- C0213-EnvelopeInside: bahagian dalam belon udara | panel jejari berputar perlahan, cahaya api berdenyut | dalam belon | bawah ke atas | geometri jejari | merah, kuning, nila | tengah
+- C0214-BalloonAnatomy: belon udara dihurai bahagian | bakul, pembakar, kain terpisah dan bercantum | kertas pelan | depan | blueprint | biru, putih | kiri
+- C0215-SpiralColumn: tiang belon berpilin | tiang berputar, jalur naik | dewan putih | depan | 3D unjuran canvas | emas, putih, hijau zamrud | kiri
+- C0216-InflateWall: dinding penuh belon bulat | membesar mengecil dalam gelombang pepenjuru | dinding | hadapan | grid kinetik | ceri, pic, krem | corak penuh
+- C0217-CeilingRibbons: belon helium memenuhi siling | berlanggar lembut, tali bergulung menjuntai | bilik senja | bawah | ilustrasi atmosfera | lavender, rose | bawah
+- C0218-ConfettiBubble: belon lutsinar berisi confetti | confetti berpusar di dalam | meja marmar | dekat | kaca lutsinar | lutsinar, emas, blush | kanan
+- C0219-FoilTwentyOne: belon foil angka dua puluh satu | digit terapung, kilauan menyapu | pentas malam | depan | foil kilat SVG | rose gold, plum | atas
+- C0220-PianoLift: piano besar diangkat belon | piano bergoyang, tuts turun naik | atas awan | sisi | surreal gradient | hitam, merah, langit pic | kiri
+- C0221-GoldfishAirship: belon udara berbentuk ikan emas | ekor dan sirip mengipas | atas bandar fajar | sisi | buku cerita | jingga, biru hijau | kiri
+- C0222-GlowGarden: belon berlampu LED atas kayu di rumput | menyala dan malap bergilir, kelip-kelip | taman malam | rendah | cahaya gradient | hijau tua, kuning, pink | atas
+- C0223-DartBoardPop: papan belon permainan dengan anak panah | anak panah kena, belon letup dan ganti | gerai pesta ria | hadapan | pop art titik | merah, kuning, cyan | kanan
+- C0224-StaticAttract: belon bercas menarik cebisan kertas | cebisan melompat melekat dan gugur | meja sains | sisi | infografik sains | kuning air, ungu | kanan
+- C0225-StringRocket: belon roket pada tali | melesat melepaskan udara, tali bergetar | halaman | sisi | komik garis laju | merah, biru pucat | bawah
+- C0226-BalloonRacer: kereta mainan berkuasa belon | roda berputar, belon menghembus | trek kadbod | sisi | claymation-look | hijau limau, ungu | atas
+- C0227-InchwormBalloon: ulat jengkal belon pilin | badan melengkung dan merayap maju | daun gergasi | sisi | render lembut 3D-look | hijau limau, biru | atas
+- C0228-NailBedTest: belon ditekan atas katil paku | papan turun, belon memipih tanpa letup | makmal | sisi | keratan teknikal | kelabu, merah jambu | kanan
+- C0229-CactusRomance: belon menghampiri kaktus | teragak-agak maju undur, kaktus condong | gurun kertas | sisi | papercut | terakota, hijau, merah | tengah
+- C0230-PixelBalloonRun: belon piksel di dunia sisi | latar menatal, belon naik turun | tingkat awan | sisi | pixel art | 16 warna retro | atas
+- C0231-MosaicBalloons: gugusan belon jubin mozek | jubin berkilau bergelombang | dinding | hadapan | mozek | nilam, emas, delima | kanan
+- C0232-StitchedBalloons: belon bersulam | benang bergerak mengisi, tali jahitan berlari | kain linen | hadapan | sulaman | linen, merah, indigo | kiri
+- C0233-MontgolfierEngraving: belon abad kelapan belas berhias | naik perlahan, awan garisan bergerak | lembah Perancis lama | sisi | ukiran garis vintaj | sepia | kanan
+- C0234-OneLineHeart: satu garis menjadi belon hati | garis mengalir tanpa putus | kertas | hadapan | line art | putih, merah | kiri
+- C0235-RisoOverlap: belon lutsinar bertindih warna | melintas dan menghasilkan warna ketiga | cetakan | hadapan | risograph | pink, biru, kuning | atas
+- C0236-BauhausBalloons: belon separuh bulatan dan garis | bentuk berputar suku pusingan | poster | hadapan | bauhaus | merah, biru, kuning, krem | kanan
+- C0237-FacetBalloon: belon berfaset | berputar, faset menangkap cahaya | ruang gradien | depan | low-poly 3D | koral ke ungu | kiri
+- C0238-NeonBunch: papan neon gugusan belon | tiub menyala bergilir | dinding bata biru | depan | neon | pink, cyan, kuning | kanan
+- C0239-TwistGuide: gambar rajah memilin belon jadi pedang dan bunga | ruas terbentuk langkah demi langkah | papan hitam | hadapan | lukisan kapur | putih, pink, kuning | kanan
+- C0240-WindowShadows: bayang belon pada dinding | bayang hanyut merentas cahaya tingkap | bilik pagi | hadapan | cahaya dan bayang | pasir, kelabu hangat | kiri
+- C0241-MarbledLatex: permukaan belon bercorak pualam | corak cat berpusar atas sfera | makro | dekat | cecair canvas | biru, putih, emas | kanan
+- C0242-KnotMacro: simpul dan leher belon gergasi | tali bergulung berayun, kilauan bergerak | makro | dekat | makro gradient | merah pekat, hitam | kiri
+- C0243-ReefTether: belon tertambat di dasar laut | beralun arus, ikan berenang antara | terumbu | sisi | ilustrasi bawah laut | biru tua, koral | atas
+- C0244-DuneBalloon: sebiji belon merah merentas gumuk | hanyut, bayang meluncur atas pasir | gurun senja | lebar | minimal landskap | merah, aprikot | kanan
+- C0245-LatexFactory: acuan belon dicelup dalam lateks | rantai bergerak, acuan turun ke tangki | kilang | sisi | keratan mesin vektor | kuning, biru, krem | atas
+- C0246-HedgehogFloat: landak terapung dengan belon, duri bersumbat gabus | terayun, kaki menendang | padang bunga | sisi | cat air gradient | hijau lembut, merah | kiri
+- C0247-RainyWindowBalloons: belon di luar tingkap hujan | titisan mengalir, belon kabur terayun | bilik petang hujan | dari dalam | kaca basah bokeh | kelabu biru, merah, kuning | kiri
+- C0248-BalloonKaleido: kaleidoskop belon | cermin berputar enam lipatan | abstrak | hadapan | kaleidoskop | permen | corak penuh
+- C0249-KamifusenBounce: belon kertas Jepun berjalur | melantun dan berputar | lantai tatami | sisi | kertas washi | merah, hijau, putih, kuning | kanan
+- C0250-BalloonRing: gelang penuh belon | torus berputar condong | ruang gelap lembut | 3/4 | 3D unjuran canvas | mutiara, emas, biru malam | tengah
+
+Teknik: render lembut 2, canvas 3D 2, 30+ teknik lain 1–2.

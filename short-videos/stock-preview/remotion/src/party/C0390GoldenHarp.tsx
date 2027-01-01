@@ -1,0 +1,32 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W, mulberry32, useT} from '../lib';
+
+/** harpa emas berukir | tali bergetar bergilir, zarah muzik terbit | dewan konsert | depan | cat minyak gradient | emas, biru petang | kanan */
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const ez = (v: number) => { const k = cl(v); return k * k * (3 - 2 * k); };
+/** 0 ke 1 licin antara fasa a dan b. */
+const seg = (t: number, a: number, b: number) => ez((t - a) / (b - a));
+const md = (v: number) => ((v % 1) + 1) % 1;
+const many = <T,>(n: number, seed: number, f: (r: () => number, i: number) => T) => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => f(r, i)); };
+const Svg: React.FC<{children: React.ReactNode}> = ({children}) => <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>{children}</svg>;
+const Lg: React.FC<{id: string; s: (string | number)[][]; a?: number[]; u?: boolean}> = ({id, s, a = [0, 0, 0, 1], u}) => <linearGradient id={id} x1={a[0]} y1={a[1]} x2={a[2]} y2={a[3]} gradientUnits={u ? 'userSpaceOnUse' : 'objectBoundingBox'}>{s.map((q, i) => <stop key={i} offset={q[0]} stopColor={q[1] as string} stopOpacity={q[2] ?? 1} />)}</linearGradient>;
+/** Cahaya lembut tanpa blur. */
+const Gl: React.FC<{x: number; y: number; r: number; c: string; o?: number; ry?: number}> = ({x, y, r, c, o = 1, ry}) => <g opacity={o}><radialGradient id={'gl' + c.slice(1)}><stop offset="0" stopColor={c} /><stop offset="0.25" stopColor={c} stopOpacity={0.55} /><stop offset="0.6" stopColor={c} stopOpacity={0.14} /><stop offset="1" stopColor={c} stopOpacity={0} /></radialGradient><ellipse cx={x} cy={y} rx={r} ry={ry ?? r} fill={`url(#gl${c.slice(1)})`} /></g>;
+/** Bayang sentuh. */
+const Sh: React.FC<{x: number; y: number; r: number; k?: number; o?: number; c?: string}> = ({x, y, r, k = 0.16, o = 0.35, c = '#000000'}) => <g opacity={o}><radialGradient id={'sh' + c.slice(1)}><stop offset="0" stopColor={c} /><stop offset="0.5" stopColor={c} stopOpacity={0.6} /><stop offset="1" stopColor={c} stopOpacity={0} /></radialGradient><ellipse cx={x} cy={y} rx={r} ry={r * k} fill={`url(#sh${c.slice(1)})`} /></g>;
+
+
+export const C0390GoldenHarp: React.FC = () => {
+  const t = useT();
+const N = 24, tp = (u: number) => [470 + u * 480, 262 + 120 * Math.sin(u * 2.9) * (1 - u) * 0.9 - u * 40 + 90 * Math.pow(1 - u, 2)], bt = (u: number) => [470 + u * 480 - (1 - u) * 16, 880 - u * 560 + u * u * 120 - 20];
+  void tp;
+  const T0 = (u: number) => [486 + u * 400, 330 + Math.sin(u * Math.PI * 1.15) * 74 - u * 84], B0 = (u: number) => [512 + u * 400, 880 - u * 540];
+  void bt;
+  return <AbsoluteFill><Svg><defs><Lg id="bg" a={[0, 0, 1, 1]} s={[[0, '#0c1a38'], [0.5, '#1c3a6a'], [1, '#0a1428']]} /><Lg id="gd" a={[0, 0, 1, 0]} s={[[0, '#7a4c10'], [0.25, '#fff2bc'], [0.5, '#dca63a'], [0.8, '#f4d080'], [1, '#6a400c']]} /><Lg id="g2" a={[0, 0, 1, 1]} s={[[0, '#fff2bc'], [0.5, '#c98a2a'], [1, '#6a400c']]} /></defs><rect width={W} height={H} fill="url(#bg)" /><Gl x={700} y={520} r={820} c="#e8a84a" o={0.38} />{Array.from({length: 7}, (_, i) => <path key={i} d={`M${i * 320 - 60} 900V330A130 130 0 0 1 ${i * 320 + 200} 330V900`} fill="#0e2348" stroke="#3a5a90" strokeWidth={5} opacity={0.55} />)}<path d="M0 900H1920V1080H0Z" fill="#0a1226" /><path d="M0 902H1920" stroke="#c8903a" strokeWidth={4} opacity={0.6} /><ellipse cx={700} cy={980} rx={520} ry={60} fill="#e8a84a" opacity={0.14} /><Sh x={680} y={976} r={330} k={0.12} o={0.7} />
+    <path d="M520 900L960 300L1000 330Q900 560 640 920Z" fill="url(#g2)" stroke="#6a400c" strokeWidth={4} /><path d="M560 890L950 350" stroke="#fff2bc" strokeWidth={6} opacity={0.6} />{Array.from({length: 6}, (_, i) => { const u = 0.15 + i * 0.13; return <ellipse key={i} cx={620 + u * 360} cy={880 - u * 500} rx={19 - i * 1.5} ry={28 - i * 2} transform={`rotate(40 ${620 + u * 360} ${880 - u * 500})`} fill="#5a340a" />; })}
+    {Array.from({length: N}, (_, i) => { const u = i / (N - 1), a = T0(u), b = B0(u * 0.94), p = md(t * 2 - u * 0.9), am = Math.exp(-p * 5) * seg(p, 0, 0.03) * seg(1 - p, 0, 0.05), x = am * Math.sin(t * TAU * 120) * 11, c = i % 7 === 0 ? '#ff8a7a' : i % 7 === 3 ? '#8ab8ff' : '#fff4d8'; return <g key={i}><path d={`M${a[0]} ${a[1]}Q${(a[0] + b[0]) / 2 + x} ${(a[1] + b[1]) / 2} ${b[0]} ${b[1]}`} stroke={c} strokeWidth={2.6 + am * 4} fill="none" opacity={0.65 + am * 0.35} />{am > 0.05 && <path d={`M${a[0]} ${a[1]}L${b[0]} ${b[1]}`} stroke="#ffe08a" strokeWidth={16} opacity={am * 0.25} />}<circle cx={a[0]} cy={a[1]} r={6} fill="#fff2bc" stroke="#6a400c" strokeWidth={2} /></g>; })}
+    <path d="M404 310C400 210 470 180 520 230C590 320 700 360 790 290C850 240 930 200 1000 250C1036 290 1010 350 960 346C930 340 930 300 956 300C900 300 860 340 820 370C710 440 560 420 470 320Z" fill="url(#g2)" stroke="#6a400c" strokeWidth={4} /><path d="M430 300C430 230 480 220 510 260C590 350 710 380 800 312C860 264 930 226 986 268" stroke="#fff2bc" strokeWidth={7} fill="none" strokeLinecap="round" opacity={0.8} />
+    <path d="M410 300H476L484 890H402Z" fill="url(#gd)" />{[-1, 0, 1].map((k) => <path key={k} d={`M${443 + k * 17} 350V850`} stroke="#7a4c10" strokeWidth={4} opacity={0.6} />)}<path d="M388 292H498L486 336H400ZM392 850H494L510 900H376Z" fill="url(#gd)" stroke="#6a400c" strokeWidth={3} /><path d="M443 292C390 260 390 190 443 150C496 190 496 260 443 292Z" fill="url(#g2)" stroke="#6a400c" strokeWidth={4} /><path d="M443 276C420 250 420 210 443 184C466 210 466 250 443 276Z" fill="#fff2bc" opacity={0.7} /><path d="M400 330C360 320 344 280 372 262C366 290 384 300 410 300ZM486 330C526 322 540 300 530 276C520 300 500 306 480 304Z" fill="url(#g2)" /><path d="M350 900H760Q800 910 800 950H330Q326 912 350 900Z" fill="url(#g2)" stroke="#6a400c" strokeWidth={4} /><path d="M330 950H800V968H330Z" fill="#8a5a16" />{[380, 750].map((x) => <circle key={x} cx={x} cy={972} r={21} fill="url(#g2)" stroke="#6a400c" strokeWidth={4} />)}<path d="M400 926C440 906 480 944 520 924S600 906 640 924S720 942 750 924" stroke="#fff2bc" strokeWidth={5} fill="none" />
+    {many(44, 5, (r) => [r(), r(), r(), 3 + r() * 8]).map((p, i) => { const u = md(p[1] + t * 1), x = 520 + p[0] * 420 + u * u * 330 + Math.sin(u * 7 + p[2] * 6) * 46, y = 720 - p[0] * 200 - u * 620; return <g key={i} opacity={Math.sin(u * Math.PI)}><circle cx={x} cy={y} r={p[3] * 3} fill="#ffd98a" opacity={0.2} /><circle cx={x} cy={y} r={p[3]} fill="#fff4cc" /></g>; })}</Svg></AbsoluteFill>;
+};

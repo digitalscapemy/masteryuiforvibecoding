@@ -1,0 +1,52 @@
+# party-06 (C0251–C0300): hadiah, kotak, reben, kad, sampul, kejutan
+
+- C0251-ExplosionBox: kotak letupan kad, empat dinding rebah terbuka berlapis | dinding jatuh dan tegak semula, hati naik | meja | atas tegak | kertas skrapbuk | kraft, merah jambu, hijau | tepi
+- C0252-CurlingStreamers: jalur kertas hadiah bergulung spring | spiral memanjang memendek | latar rata | sisi | 3D spiral canvas | pelangi metalik | tengah
+- C0253-BowPress: mesin menekan reben simpul pada kotak | sawat bergerak, omboh turun | kilang hadiah | sisi | keratan mesin flat | kuning, pink, navy | atas
+- C0254-PopUpCity: kad timbul terbuka menjadi kek dan rumah | lapisan kertas bangun dan lipat | meja | depan | pop-up kertas | koral, mint | atas
+- C0255-WingedEnvelopes: sampul bersayap terbang berkumpulan | sayap mengepak | langit pagi | sisi | buku cerita | krem, biru, pink | kiri
+- C0256-NestedBoxZoom: kotak dalam kotak tanpa henti | zum masuk melalui kotak terbuka | ruang | atas tegak | zum rekursif | pelangi bergilir | tengah
+- C0257-HatBoxTurntable: kotak bulat bertingkat | tingkat berputar berlawanan, jalur bergerak | butik | depan | art deco | hitam-putih, pink, emas | kiri
+- C0258-SunsetPresent: kotak hadiah krom di ufuk grid | grid meluncur, kotak berputar, matahari berjalur | dunia retro digital | depan | vaporwave | ungu, cyan, pink | atas
+- C0259-SnailParcel: siput dengan hadiah sebagai cangkerang | merayap, sesungut mengayun | daun lembap | sisi dekat | makro ilustrasi | hijau, kuning | atas
+- C0260-OtterRaft: memerang terapung telentang memegang hadiah | terayun ombak, riak membesar | sungai | atas 3/4 | cat air gradient | biru hijau, coklat, merah | kanan
+- C0261-BowVan: van penghantaran beriben gergasi | jalan bergulir, reben berkibar | pinggir bandar | sisi | retro poster | kuning mustard, biru | atas
+- C0262-GiftForklift: forklift mengangkat hadiah gergasi | garpu naik turun, roda berputar | gudang | isometrik | isometrik | kuning, kelabu biru, merah | kiri
+- C0263-RibbonLattice: anyaman reben grosgrain | reben bergerak atas-bawah bersilang | rata | hadapan | tekstil anyaman | hijau pain, krem, karat | corak penuh
+- C0264-BowChart: koleksi jenis simpul reben | setiap simpul mengembang dan berputar bergilir | kertas | hadapan | ilustrasi botani gaya carta | merah bata, sage | bawah
+- C0265-WandRibbon: reben pada tongkat melukis spiral udara | reben berpusar mengikut tongkat | pentas kosong | depan | reben 3D canvas | fuchsia, gelap ungu | kanan
+- C0266-TissueNest: kotak terbuka dengan kertas tisu dan cahaya | tisu beralun, bintang naik | lantai kayu | atas tegak | top-down gradient | pink pucat, emas | kiri
+- C0267-BagHop: beg kertas hadiah melompat beratur | melompat, tisu bergoyang | pentas warna | sisi | kartun garis tebal | oren, biru, hijau | atas
+- C0268-WashiRoll: gulungan pita washi membentang jalur | gulungan berputar bentangkan pita bercorak | papan putih | atas | grafik rata | pastel Jepun | kanan
+- C0269-GiftCoaster: hadiah menaiki roller coaster mini | gerabak naik turun gelung landasan | taman hiburan mainan | 3/4 | isometrik | cyan, magenta, kuning | atas
+- C0270-BoxTown: bandar daripada kotak hadiah | kereta kotak lalu, tudung terangkat seperti bumbung | bandar mini | isometrik | isometrik | pastel | kanan
+- C0271-RibbonPeak: gunung diikat reben dengan simpul di puncak | awan lalu, hujung reben berkibar | banjaran fajar | lebar | papercut berlapis | ungu, pic, merah | langit
+- C0272-WrappedPlanet: planet dibalut kertas hadiah | berputar, reben orbit beralun | angkasa | depan | 3D sfera canvas | merah, emas, navy | kiri
+- C0273-KeyReveal: kotak kecil membuka kunci emas | tudung terbuka, kunci naik berputar | pentas gelap | depan | cahaya dramatik | hitam, emas, hijau | kiri
+- C0274-CapsuleToy: kapsul mainan bulat terbuka | dua hemisfera berpisah, bintang melompat | deretan kapsul | depan | render lembut 3D-look | kuning, biru, putih | atas
+- C0275-PeekingEyes: mata mengintip dari kotak sedikit terbuka | mata berkelip dan menoleh, tudung terangkat | bilik gelap | depan | kartun minimal gelap | biru malam, kuning | atas
+- C0276-PuppyInBox: anak anjing keluar dari kotak hadiah | melompat, telinga beralun, ekor | permaidani | depan | buku cerita krayon | coklat, pic, biru | kanan
+- C0277-KittenRibbon: kucing bermain dengan gelendong reben | kaki menampar, gelendong berguling | lantai cerah | sisi | dakwat dan cucian | kelabu, merah | kiri
+- C0278-CardGarland: kad kosong tersepit pada tali | kad berayun ditiup angin | dinding kayu putih | hadapan | fotoreal gradient | krem, blush, sage | bawah
+- C0279-CardFan: kipas kad kosong warna | membuka dan menutup seperti ekor merak | meja baldu | atas | geometri gradien | spektrum | bawah
+- C0280-AccordionCard: kad akordion memanjang | lipatan zigzag membuka tutup, motif timbul | ruang putih | 3/4 | kertas lipat 3D sendiri | mint, koral, kuning | atas
+- C0281-QuilledPresent: hadiah daripada gulungan kertas quilling | gegelung memusing membuka | kertas putih | hadapan | quilling | ungu, teal, magenta | kanan
+- C0282-FuroshikiKnot: hadiah dibungkus kain furoshiki | hujung simpul beralun, corak ombak mengalir | rak zen | depan | ukiyo-e rata | indigo, putih, vermilion | kiri
+- C0283-KraftTwine: bungkusan kraft dengan tali dan daun kering | bayang daun bergerak, hujung tali mengayun | meja linen | atas | still life cahaya | kraft, zaitun | kanan
+- C0284-XrayTeddy: pengimbas menunjukkan patung beruang dalam kotak | jalur imbasan lalu-lalang | terowong imbasan | sisi | X-ray | cyan gelap, putih | atas
+- C0285-BoxNetPlan: bentangan kotak melipat jadi kubus | enam muka melipat dan membuka | pelan | aksonometrik | blueprint | biru, putih, kuning | kiri
+- C0286-PixelPresents: hadiah piksel melompat platform | platform bergerak, syiling bintang | dunia permainan | sisi | pixel art | hijau, merah, ungu | atas
+- C0287-NeonPresent: tanda neon hadiah | reben menyala bergilir, kelip | dinding konkrit hijau | depan | neon | hijau limau, pink panas | kiri
+- C0288-LeadedGift: tingkap kaca patri kotak hadiah | cahaya bergerak melalui kaca | dinding gelap | hadapan | kaca warna | delima, ambar, biru | kanan
+- C0289-GiftWaveField: lautan kubus hadiah beralun | ketinggian bergelombang | tanpa had | isometrik tinggi | 3D unjuran canvas | merah, putih, emas | corak penuh
+- C0290-SurpriseChest: peti harta memuntahkan gula-gula dan bintang | tudung terbuka, objek memancut | gua pasir | depan | cat minyak gradient | coklat, emas, turquoise | kiri
+- C0291-SeesawGifts: jongkang-jongkit hadiah besar lawan kecil | bergilir berat, memantul | taman | sisi | flat geometri | tangerin, langit, putih | atas
+- C0292-BowMobile: mobail kinetik kotak dan simpul | palang berputar seimbang | galeri | depan | arca kinetik | hitam, merah, biru, kuning | kiri bawah
+- C0293-SpotlightReveal: tirai kertas terbuka dedah hadiah besar | tirai tarik, lampu menyapu | teater mainan | depan | diorama kertas | merah marun, emas | tepi
+- C0294-QuiltedHeartBox: kotak hati satin berbantal | tudung berpusing perlahan, kilau jahitan | permukaan kaca | 3/4 atas | render satin | merah ros, champagne | kanan
+- C0295-RibbonSpools: deretan gelendong reben berputar | reben ditarik melintang | rak kedai jahit | hadapan | vektor tekstur | 8 warna tanah | bawah
+- C0296-BubbleGifts: hadiah dalam gelembung sabun | terapung, filem warna berputar | taman kabur | depan | lutsinar iridesen | hijau lembut, pelangi | kanan
+- C0297-GoldenTicket: tiket emas berukir guilloche | melengkung, kilau menyapu, corak berputar | beludru biru | dekat | guilloche | emas, biru diraja | atas
+- C0298-SurpriseDoors: dinding pintu kecil berisi kejutan | pintu terbuka bergilir dedah ikon | kabinet | hadapan | grid ilustrasi | 12 warna mid-century | corak penuh
+- C0299-BloomingBox: bunga tumbuh dari kotak hadiah | batang memanjang, kelopak mekar | meja putih | depan | gouache botani | putih, hijau, pink, kuning | kiri
+- C0300-RibbonTunnel: terowong reben berpilin | terbang melalui lilitan reben | abstrak | POV | terowong canvas | pink, putih, merah | tengah

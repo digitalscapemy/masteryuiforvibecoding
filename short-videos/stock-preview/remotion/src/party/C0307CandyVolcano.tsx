@@ -1,0 +1,25 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W, mulberry32, useT, wave} from '../lib';
+
+/** gunung berapi meletus gula-gula | gula-gula memancut, lava aiskrim mengalir | pulau | lebar | poster pop | pink, ungu, biru | kiri */
+/** Campuran dua warna hex. */
+const mix = (a: string, b: string, k: number) => { const p = (q: string) => { const s = q.length === 4 ? q.replace(/\w/g, '$&$&') : q; return [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16)); }, A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, '0')).join(''); };
+const md = (v: number) => ((v % 1) + 1) % 1;
+const many = <T,>(n: number, seed: number, f: (r: () => number, i: number) => T) => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => f(r, i)); };
+const pl = (p: number[][], z = true) => 'M' + p.map((a) => `${a[0].toFixed(1)} ${a[1].toFixed(1)}`).join('L') + (z ? 'Z' : '');
+const Svg: React.FC<{children: React.ReactNode}> = ({children}) => <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>{children}</svg>;
+const P = many(52, 21, (r, i) => ({a: -Math.PI / 2 + (r() - 0.5) * 1.5, v: 0.6 + r() * 0.5, u: r(), k: i % 4, c: ['#ffe04a', '#3fd6c6', '#ff4f8a', '#ffffff', '#8a5cf0'][Math.floor(r() * 5)], s: 0.7 + r() * 0.7}));
+
+export const C0307CandyVolcano: React.FC = () => {
+  const t = useT();
+const X = 1300;
+  return <AbsoluteFill><Svg>
+    <rect width={W} height={H} fill="#5ad1f0" />{Array.from({length: 20}, (_, i) => <path key={i} d={pl([[X, 430], [X + 2300 * Math.cos((i / 20) * TAU + t * TAU / 10), 430 + 2300 * Math.sin((i / 20) * TAU + t * TAU / 10)], [X + 2300 * Math.cos(((i + 0.5) / 20) * TAU + t * TAU / 10), 430 + 2300 * Math.sin(((i + 0.5) / 20) * TAU + t * TAU / 10)]])} fill="#7fdff7" />)}
+    <path d="M0 860H1920V1080H0Z" fill="#2f6fe0" />{[0, 1, 2].map((j) => <path key={j} d={`M-100 ${890 + j * 56}` + Array.from({length: 14}, (_, i) => `q40 ${-26} 80 0t80 0`).join('')} transform={`translate(${wave(t, 1, j * 0.3) * 50} 0)`} stroke="#7fb0ff" strokeWidth={9} fill="none" strokeLinecap="round" />)}
+    <path d="M760 930Q1000 850 1300 850T1860 930Q1300 1000 760 930Z" fill="#ffe2a0" /><path d={`M${X - 420} 900L${X - 120} 430Q${X} 470 ${X + 120} 430L${X + 420} 900Q${X} 960 ${X - 420} 900Z`} fill="#8a4fd8" /><path d={`M${X + 30} 458L${X + 120} 430L${X + 420} 900Q${X + 260} 924 ${X + 120} 928Z`} fill="#6a34b4" />{[[-210, 760], [-120, 640], [200, 720], [120, 840], [-60, 860], [280, 840]].map((p, i) => <circle key={i} cx={X + p[0]} cy={p[1]} r={24} fill="#b48af0" />)}
+    {(() => { const d = [[-128, 200], [-84, 330], [-36, 240], [14, 390], [62, 270], [108, 190]]; return <path d={`M${X - 132} 420Q${X} 470 ${X + 132} 420` + d.slice().reverse().map(([x, l], i) => { const L = l + wave(t, 2, i * 0.17) * 34; return `L${X + x + 30 + (x > 0 ? L * 0.34 : -L * 0.1)} ${430 + L}a27 27 0 0 1 -54 0L${X + x - 22} ${470}`; }).join('') + 'Z'} fill="#ff7ab4" />; })()}<path d={`M${X - 132} 420Q${X} 470 ${X + 132} 420Q${X} 390 ${X - 132} 420Z`} fill="#ffb0d4" />{many(18, 4, (r) => [X - 110 + r() * 220, 470 + r() * 130, r() * 180]).map((p, i) => <rect key={i} x={-11} y={-4} width={22} height={8} rx={4} fill={['#ffe04a', '#fff', '#3fd6c6'][i % 3]} transform={`translate(${p[0]} ${p[1]}) rotate(${p[2]})`} />)}
+    {P.map((c, i) => { const u = md(c.u + t * 2), x = X + Math.cos(c.a) * c.v * 1000 * u, y = 420 + Math.sin(c.a) * c.v * 1300 * u + 1350 * u * u, s = c.s * Math.min(1, u * 8) * Math.min(1, (1 - u) * 8); return y < 950 ? <g key={i} transform={`translate(${x} ${y}) rotate(${u * 600 + i * 50}) scale(${s})`}>{c.k === 0 ? <><rect x={-5} y={20} width={10} height={70} fill="#fff" /><circle r={36} fill={c.c === '#ffffff' ? '#ff4f8a' : c.c} /><path d="M0 0A12 12 0 0 1 18 -8A24 24 0 0 1 -8 26A30 30 0 0 1 -26 -12" stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" /></> : c.k === 1 ? <><path d="M-26 0L-58 -24V24ZM26 0L58 -24V24Z" fill={mix(c.c, '#5a1a6a', 0.2)} /><ellipse rx={33} ry={26} fill={c.c} /><path d="M-12 -22V22M8 -24V24" stroke="#fff" strokeWidth={7} opacity={0.7} /></> : c.k === 2 ? <><circle r={30} fill="#ff9f3a" /><circle r={11} fill="#5ad1f0" />{[0, 1, 2, 3].map((j) => <rect key={j} x={-3} y={-24} width={6} height={12} fill="#fff" transform={`rotate(${j * 90})`} />)}</> : <rect x={-30} y={-15} width={60} height={30} rx={15} fill={c.c} />}</g> : null; })}
+    {[[900, 940], [1740, 930]].map((p, i) => <g key={i} transform={`translate(${p[0]} ${p[1]}) scale(${i ? -1 : 1} 1)`}><path d={`M-10 0Q-4 -120 ${40 + wave(t, 2, i * 0.3) * 6} -220H${58 + wave(t, 2, i * 0.3) * 6}Q24 -120 16 0Z`} fill="#ffffff" />{[0, 1, 2, 3, 4].map((j) => <path key={j} d={`M${-6 + j * 9} ${-20 - j * 42}l26 -12l2 16l-26 12Z`} fill="#ff4f8a" />)}{[-160, -120, -60, -10, 30].map((a, j) => <path key={j} d="M0 0C40 -40 100 -34 130 4C90 -8 40 0 0 16Z" fill={j % 2 ? '#3fd68a' : '#24b46c'} transform={`translate(${50 + wave(t, 2, i * 0.3) * 6} -222) rotate(${a + wave(t, 2, j * 0.1) * 5})`} />)}</g>)}
+  </Svg></AbsoluteFill>;
+};

@@ -1,0 +1,31 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W, mulberry32, useT, wave} from '../lib';
+
+/** kapal selam bertopi parti | kipas berputar, periskop menoleh, buih | laut ceria | sisi | garis tebal mid-century | jingga, teal | atas kiri */
+const md = (v: number) => ((v % 1) + 1) % 1;
+const many = <T,>(n: number, seed: number, f: (r: () => number, i: number) => T) => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => f(r, i)); };
+const pl = (p: number[][], z = true) => 'M' + p.map((a) => `${a[0].toFixed(1)} ${a[1].toFixed(1)}`).join('L') + (z ? 'Z' : '');
+const Svg: React.FC<{children: React.ReactNode}> = ({children}) => <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>{children}</svg>;
+/** Topi parti kon: asal di tengah tapak. */
+const Hat: React.FC<{x: number; y: number; s: number; c: string; c2: string; a?: number}> = ({x, y, s, c, c2, a = 0}) => <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`}><path d="M-40 0Q0 14 40 0L3 -104Q0 -110 -3 -104Z" fill={c} /><path d="M-33 -18Q4 -4 34 -17L29 -32Q2 -20 -27 -35ZM-21 -52Q2 -40 23 -50L17 -66Q2 -58 -15 -69Z" fill={c2} /><path d="M8 11Q26 8 40 0L3 -104Z" fill="#000" opacity={0.13} /><circle cy={-108} r={15} fill={c2} /><circle cx={-4} cy={-112} r={6} fill="#fff" opacity={0.5} /></g>;
+
+
+export const C0317PartySub: React.FC = () => {
+  const t = useT();
+const by = wave(t, 2) * 16, K = '#17343c', a = wave(t, 2, 0.2) * 2, sc = (n: number) => -md(t * n) * 960;
+  return <AbsoluteFill><Svg>
+    <rect width={W} height={H} fill="#1f8f92" /><path d={`M0 0H1920V90` + Array.from({length: 12}, (_, i) => `q-80 ${60 + wave(t, 2, i * 0.2) * 10} -160 0`).join('') + 'Z'} fill="#9fe0d4" /><path d="M0 260Q480 200 960 260T1920 260V1080H0Z" fill="#187a80" /><path d="M0 520Q480 460 960 520T1920 520V1080H0Z" fill="#12656e" />
+    <g transform={`translate(${sc(1)} 0)`}>{[0, 1, 2].map((k) => <g key={k} transform={`translate(${k * 960} 0)`} fill="#0e525c"><path d="M0 1080V900Q80 760 200 880Q300 720 420 900Q560 800 660 920Q780 780 880 900L960 900V1080Z" /></g>)}</g>
+    {[[300, 320, 0.9, 1, '#ffd25a', 0], [700, 760, 1.1, 2, '#ff8f7a', 0.4], [1500, 240, 0.8, 1, '#f4efe0', 0.7], [1200, 900, 1, 2, '#ffd25a', 0.2]].map((f, i) => { const x = md((f[0] as number) / 2200 - t * (f[3] as number)) * 2200 - 140, y = (f[1] as number) + wave(t, 2, f[5] as number) * 16; return <g key={i} transform={`translate(${x} ${y}) scale(${-(f[2] as number)} ${f[2]})`} stroke={K} strokeWidth={6} strokeLinejoin="round"><path d={`M-46 0L-92 ${-32 + wave(t, 8, f[5] as number) * 9}L-80 0L-92 ${32 + wave(t, 8, f[5] as number) * 9}Z`} fill={f[4] as string} /><path d="M-56 0Q0 -58 64 0Q0 58 -56 0Z" fill={f[4] as string} /><path d="M6 -26Q22 0 6 26" fill="none" /><circle cx={34} cy={-7} r={6} fill={K} stroke="none" /></g>; })}
+    <g transform={`translate(1060 ${560 + by}) rotate(${a})`} stroke={K} strokeWidth={10} strokeLinejoin="round">
+      <path d="M-420 -12H-360V24H-420Z" fill="#f4efe0" />{[0, 1].map((i) => <ellipse key={i} cx={-426} cy={6 + (i ? 1 : -1) * 54 * Math.abs(Math.cos(TAU * t * 9 + i * 0.0))} rx={17} ry={54 * Math.abs(Math.cos(TAU * t * 9)) + 4} fill="#ffd25a" />)}
+      <path d="M-330 -60L-400 -130H-320L-250 -96ZM-330 70L-400 140H-320L-250 104Z" fill="#e8642a" /><path d="M-370 6C-370 -110 -220 -150 0 -150C220 -150 370 -90 370 6C370 102 220 162 0 162C-220 162 -370 120 -370 6Z" fill="#ff8a3a" /><path d="M-358 50C-320 130 -180 162 0 162C200 162 340 110 366 36C300 90 160 104 0 104C-160 104 -300 92 -358 50Z" fill="#e8642a" stroke="none" />
+      <path d="M-110 -144L-90 -250H90L110 -144Z" fill="#ffd25a" /><g transform="translate(150 -140)"><path d="M-14 0V-150" strokeWidth={34} /><path d="M-14 0V-150" stroke="#f4efe0" strokeWidth={17} /><g transform={`translate(-14 -160) scale(${Math.cos(TAU * t) > 0 ? Math.max(0.25, Math.cos(TAU * t)) : Math.min(-0.25, Math.cos(TAU * t))} 1)`}><path d="M-22 -24H40Q66 -24 66 0V16H-22Z" fill="#f4efe0" /><ellipse cx={64} cy={-3} rx={8} ry={19} fill="#7fd6e0" /></g></g>
+      {[-210, -50, 110].map((x, i) => <g key={i}><circle cx={x} cy={-10} r={56} fill="#f4efe0" /><circle cx={x} cy={-10} r={39} fill="#bff0ea" /><clipPath id={`p${i}`}><circle cx={x} cy={-10} r={36} /></clipPath><g clipPath={`url(#p${i})`} strokeWidth={5}><g transform={`translate(${x} ${8 + wave(t, 4, i * 0.3) * 6})`}>{i === 1 && <path d="M-22 -14L-24 -40L-4 -24ZM22 -14L24 -40L4 -24Z" fill="#8f94ac" />}{i === 0 && <><circle cx={-20} cy={-20} r={9} fill="#c98a5a" /><circle cx={20} cy={-20} r={9} fill="#c98a5a" /></>}<circle r={27} fill={['#c98a5a', '#8f94ac', '#ffe27a'][i]} /><g fill={K} stroke="none"><circle cx={-9} cy={-4} r={4} /><circle cx={9} cy={-4} r={4} /></g>{i === 2 ? <path d="M-7 5H7L0 14Z" fill="#ff8a3a" strokeWidth={3} /> : <path d="M-6 7Q0 13 6 7" fill="none" strokeWidth={3.5} />}</g></g><path d={`M${x - 24} -22Q${x - 18} -36 ${x - 4} -39`} stroke="#fff" strokeWidth={7} fill="none" strokeLinecap="round" /></g>)}
+      {[-300, -130, 30, 200, 290].map((x) => <circle key={x} cx={x} cy={88 - Math.abs(x) * 0.07} r={7} fill={K} stroke="none" />)}<circle cx={330} cy={0} r={24} fill="#fff3b0" /><path d="M-270 -60Q-180 -118 -60 -122" stroke="#ffc48a" strokeWidth={13} fill="none" strokeLinecap="round" /><g stroke="none"><Hat x={0} y={-246} s={1.35} c="#e8453e" c2="#ffffff" a={wave(t, 2) * 4} /></g></g>
+    <path d={pl([[1410, 540 + by], [1920, 440 + by], [1920, 760 + by], [1410, 590 + by]])} fill="#fff3b0" opacity={0.2} />
+    {many(20, 5, (r) => [r(), 7 + r() * 16, r()]).map((p, i) => { const u = md(p[0] + t * 3); return <circle key={i} cx={620 - u * 520} cy={566 + by - u * 260 * p[2] + Math.sin(u * 14 + i) * 16} r={p[1] * (0.5 + u)} fill="none" stroke="#dff8f2" strokeWidth={4.5} opacity={Math.sin(u * Math.PI)} />; })}
+    <g transform={`translate(${sc(3)} 0)`}>{[0, 1, 2].map((k) => <g key={k} transform={`translate(${k * 960} 0)`}>{[[120, '#ff8f7a'], [460, '#ffd25a'], [780, '#ff8f7a']].map((p, i) => <g key={i} transform={`translate(${p[0]} 1080)`}>{[-50, -18, 16, 48].map((x, j) => <path key={j} d={`M${x - 11} 10Q${x - 26} -70 ${x + wave(t, 3, j * 0.1 + i * 0.2) * 12} ${-110 - (j % 2) * 44}Q${x + 26} -70 ${x + 11} 10Z`} fill={j % 2 ? '#0a3f48' : '#35b09a'} />)}</g>)}</g>)}</g>
+  </Svg></AbsoluteFill>;
+};
