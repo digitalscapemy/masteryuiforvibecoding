@@ -1,7 +1,7 @@
 # newyear-17
 - N0801-RoadDigits: 2028 dicat pada aspal lebuh raya | garisan putus meluncur ke arah kamera | dataran luas subuh | pandangan pemandu | vektor perspektif | ungu, jingga | langit atas
 - N0802-UntangledLine: benang kusut menjadi garis lurus | simpulan terurai dari kiri ke kanan | kertas krim | depan | line art satu garis | dakwat biru, pic | bawah
-- N0803-RootYear: akar halus membentuk 2028 di bawah pucuk | akar memanjang, air meresap | keratan tanah | keratan rentas | vektor botani | coklat, hijau | langit
+- N0803-AntNestYear: terowong sarang semut membentuk 2028 di bawah bukit | semut berjalan dalam terowong, rumput bergoyang | keratan tanah | keratan rentas | vektor botani | coklat, hijau | langit
 - N0804-BlankJournal: jurnal kosong helaian bersilih | halaman terbalik satu demi satu | meja linen | atas | semi-realistik | krim, hijau zaitun | kiri
 - N0805-FourDoorways: empat pintu terbuka melimpahkan cahaya 2-0-2-8 | pintu buka berturutan | koridor biru | depan | geometri cahaya | biru laut, kuning | atas
 - N0806-TortoisePace: kura-kura menaiki bukit perlahan | kaki melangkah, rumput bergerak | lereng hijau | sisi | kartun tekstur | tanah liat, teal | langit kiri

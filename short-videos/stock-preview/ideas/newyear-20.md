@@ -5,7 +5,7 @@
 - N0954-MoonZeroYear: 2028 minimal dengan sifar sebagai bulan | fasa sifar berubah | langit kosong | depan | minimal dua ton | arang, gading | keliling
 - N0955-SliceOffsetYear: 2028 dipotong mendatar, separuh bergeser | separuh atas bergeser ulang-alik | latar polos | depan | tipografi potong | pink, oren, ungu | atas bawah
 - N0956-LongShadowYear: bayang panjang 2028 berputar | bayang menyapu seperti matahari | lantai polos | atas | bayang panjang | kuning, mustard gelap | keliling
-- N0957-CheckerWarpYear: papan dam herot menampakkan 2028 | petak berubah saiz beralun | penuh | depan | dam herot | nila, krim | tepi
+- N0957-DashTurnYear: medan sengkang berputar arah menampakkan 2028 | sengkang berpusing bergelombang | penuh | depan | medan sengkang | nila, krim | tepi
 - N0958-ContourYear: garis kontur merambat dari 2028 | kontur mengembang keluar | penuh | atas | peta kontur | hijau tua, pudina | tepi
 - N0959-FlowFieldYear: zarah mengalir mengelilingi 2028 | aliran zarah bersinar | gelap | depan | medan aliran | hitam, turquoise | tepi
 - N0960-MetalRibbonYear: pita logam terlipat jadi 2028 | kilau merambat pada pita | studio gelap | depan | pita logam | tembaga, arang | atas

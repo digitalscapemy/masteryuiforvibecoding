@@ -31,7 +31,7 @@
 - N0930-TangramYear: kepingan tangram membentuk 2028 | kepingan meluncur dan berputar masuk | meja putih | atas | tangram | warna utama lembut | bawah
 - N0931-WireMobileYear: 2028 mobil kinetik berimbang | lengan berputar perlahan | galeri | depan | arca mobil | merah, hitam, kuning | sisi
 - N0932-MarquetryYear: 2028 tatahan venir kayu | urat kayu berkilau ikut cahaya | panel kayu | depan | marquetry | walnut, maple, ceri | tepi
-- N0933-TuftedRugYear: permaidani berbulu 2028 | bulu beralun disapu angin | lantai kayu | atas | tufting | merah jambu, hijau, krim | keliling
+- N0933-BrickBondYear: bata menonjol pada dinding membentuk 2028 | bata timbul dan masuk, cahaya serong | dinding luar | depan | relief bata | terakota, krim | tepi
 - N0934-ScratchRainbow: 2028 dikikis dari papan hitam | pengikis mendedah pelangi | kertas hitam | atas | scratch art | hitam, pelangi | bawah
 - N0935-LinoPrintYear: blok lino 2028 dicetak pada kertas | blok angkat, cetakan tinggal | studio cetak | atas | linocut | hijau tua, krim | kanan
 - N0936-MisprintLayers: 2028 risograph tersasar warna | lapisan beralih dan sejajar | kertas kasar | depan | risograph | pink fluoro, biru, kuning | atas
