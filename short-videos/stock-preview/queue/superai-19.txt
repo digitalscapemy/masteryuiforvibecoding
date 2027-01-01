@@ -8,3 +8,13 @@ Z0907-ArcReadout
 Z0908-StackedPanels
 Z0909-BallGridMorph
 Z0910-EpicycleTrace
+Z0911-RippleTank
+Z0912-MarbleLogicGates
+Z0913-BraidMachine
+Z0914-SequenceCorridor
+Z0915-WindblownTree
+Z0916-FluidDial
+Z0917-OscilloscopeTrace
+Z0918-RadialEqualizer
+Z0919-LightWaterfall
+Z0920-BuoyArray
