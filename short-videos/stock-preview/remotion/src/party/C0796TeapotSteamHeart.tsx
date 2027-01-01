@@ -1,0 +1,57 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Teko berwap bentuk hati pada meja pagi. */
+type C = CanvasRenderingContext2D;
+const PI = Math.PI;
+const fr = (x: number) => x - Math.floor(x);
+const cl = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ss = (a: number, b: number, x: number) => { const k = cl((x - a) / (b - a)); return k * k * (3 - 2 * k); };
+const rgb = (h: string) => { if (h[0] === 'r') return h.match(/[\d.]+/g)!.slice(0, 3).map(Number); const s = h.length < 6 ? h.replace(/[^#]/g, '$&$&') : h; const n = parseInt(s.slice(1, 7), 16); return [n >> 16, (n >> 8) & 255, n & 255]; };
+const mix = (a: string, b: string, k: number, o = 1) => { const p = rgb(a), q = rgb(b); k = cl(k); return `rgba(${p.map((v, i) => Math.round(v + (q[i] - v) * k)).join(',')},${o})`; };
+const al = (a: string, o: number) => `rgba(${rgb(a).join(',')},${cl(o).toFixed(3)})`;
+const lg = (c: C, x0: number, y0: number, x1: number, y1: number, ...s: string[]) => { const g = c.createLinearGradient(x0, y0, x1, y1); s.forEach((v, i) => g.addColorStop(i / (s.length - 1), v)); return g; };
+const rg = (c: C, x: number, y: number, r: number, ...s: string[]) => { const g = c.createRadialGradient(x, y, 0, x, y, r); s.forEach((v, i) => g.addColorStop(i / (s.length - 1), v)); return g; };
+type Ink = string | CanvasGradient | CanvasPattern | null;
+const P = (c: C, d: string, f: Ink, s?: Ink, w = 3) => { const p = new Path2D(d); if (f) { c.fillStyle = f; c.fill(p); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(p); } };
+const el = (c: C, x: number, y: number, rx: number, ry: number, f: Ink, s?: Ink, w = 3, a = 0) => { c.beginPath(); c.ellipse(x, y, Math.abs(rx), Math.abs(ry), a, 0, TAU); if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const rr = (c: C, x: number, y: number, w: number, h: number, r: number, f: Ink, s?: Ink, lw = 3) => { c.beginPath(); c.roundRect(x, y, w, h, r); if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = lw; c.stroke(); } };
+const pl = (c: C, pts: number[][], f: Ink, s?: Ink, w = 3, close = true) => { c.beginPath(); pts.forEach((p, i) => (i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); if (close) c.closePath(); if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const at = (c: C, x: number, y: number, a: number, s: number | number[], f: () => void) => { c.save(); c.translate(x, y); if (a) c.rotate(a); if (typeof s === 'number') { if (s !== 1) c.scale(s, s); } else c.scale(s[0], s[1]); f(); c.restore(); };
+const mk = (w: number, h: number) => { const e = document.createElement('canvas'); e.width = w; e.height = h; return [e, e.getContext('2d', {willReadFrequently: true})!] as const; };
+const SPR: Record<string, HTMLCanvasElement> = {};
+/** Cahaya tambah (sprite gradien dicache). */
+const gl = (c: C, x: number, y: number, r: number, col: string, o = 1, add = true) => {
+  if (o <= 0.004 || r <= 0) return;
+  let s = SPR[col];
+  if (!s) { const [e, g] = mk(128, 128); g.fillStyle = rg(g, 64, 64, 64, al(col, 1), al(col, 0.42), al(col, 0.14), al(col, 0.03), al(col, 0)); g.fillRect(0, 0, 128, 128); s = SPR[col] = e; }
+  const a = c.globalAlpha, m = c.globalCompositeOperation; c.globalAlpha = a * cl(o); if (add) c.globalCompositeOperation = 'lighter'; c.drawImage(s, x - r, y - r, r * 2, r * 2); c.globalAlpha = a; c.globalCompositeOperation = m;
+};
+/** Lapisan kabur: dilukis pada 1/4 saiz, dikaburkan sekali, dibesarkan semula. Untuk lapisan pegun sahaja. */
+const bl = (c: C, px: number, f: (c: C) => void) => { const [e, g] = mk(W / 2, H / 2), [e2, g2] = mk(W / 2, H / 2), m = c.getTransform(); g.setTransform(m.a / 4, m.b / 4, m.c / 4, m.d / 4, m.e / 4, m.f / 4); g.lineCap = g.lineJoin = 'round'; f(g); g2.filter = `blur(${px / 2}px)`; g2.drawImage(e, 0, 0); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.imageSmoothingQuality = 'high'; c.drawImage(e2, 0, 0, W * 2, H * 2); c.restore(); };
+const ln = (c: C, x0: number, y0: number, x1: number, y1: number, s: Ink, w = 3) => { c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.strokeStyle = s as string; c.lineWidth = w; c.stroke(); };
+/** Kanvas 4K deterministik; lapisan pegun bg dilukis sekali sahaja. */
+const stage = (bg: ((c: C) => void) | null, draw: (c: C, t: number) => void): React.FC => {
+  let still: HTMLCanvasElement | null = null;
+  return () => {
+    const t = useT() % 1, ref = React.useRef<HTMLCanvasElement>(null);
+    React.useLayoutEffect(() => {
+      const c = ref.current!.getContext('2d', {willReadFrequently: true})!;
+      if (bg && !still) { const [e, g] = mk(W * 2, H * 2); g.scale(2, 2); g.lineCap = g.lineJoin = 'round'; bg(g); still = e; }
+      c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
+      if (still) c.drawImage(still, 0, 0); else c.clearRect(0, 0, W * 2, H * 2);
+      c.setTransform(2, 0, 0, 2, 0, 0); c.lineCap = c.lineJoin = 'round';
+      draw(c, t);
+    });
+    return <AbsoluteFill><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
+  };
+};
+
+const bg = (c: C) => { c.fillStyle = lg(c, 0, 0, W, 0, '#7fa4ac', '#8fb2b8', '#7ea2aa'); c.fillRect(0, 0, W, H); for (let j = 0; j < 7; j++) for (let i = 0; i < 17; i++) rr(c, i * 120 - 20 + (j % 2) * 60, 330 + j * 62, 114, 56, 5, mix('#a4c2c6', '#86a8ae', mulberry32(i * 9 + j)() * 0.8)); rr(c, 0, 300, W, 22, 0, '#d8b48a'); rr(c, 0, 322, W, 8, 0, '#b8906455'); bl(c, 20, (c) => { [[0, 0], [1, 0], [0, 1], [1, 1]].forEach(([i, j]) => pl(c, [[1000 + i * 250 - j * 110, 60 + j * 270], [1220 + i * 250 - j * 110, 60 + j * 270], [1120 + i * 250 - j * 110, 300 + j * 270], [900 + i * 250 - j * 110, 300 + j * 270]], '#fff0c044')); }); P(c, 'M0 770H1920V1080H0Z', lg(c, 0, 770, 0, H, '#e0bc90', '#d0a474', '#b88a5a')); for (let i = 0; i < 26; i++) { const r = mulberry32(i), y = 776 + r() * 300; P(c, `M0 ${y}C600 ${y + r() * 16 - 8} 1300 ${y + r() * 16 - 8} 1920 ${y}`, null, al('#8a5a30', 0.12 + r() * 0.1), 2 + r() * 3); } rr(c, 0, 764, W, 10, 0, '#f4dcb4'); P(c, 'M170 860L1180 850L1290 1010L60 1030Z', '#ffffff'); c.save(); c.clip(new Path2D('M170 860L1180 850L1290 1010L60 1030Z')); for (let i = 0; i < 30; i++) { ln(c, 190 + i * 36, 840, 60 + i * 46, 1040, '#8ab8d466', 11); } for (let j = 0; j < 5; j++) ln(c, 0, 872 + j * 38, W, 866 + j * 38, '#8ab8d466', 11); c.restore(); bl(c, 20, (c) => { el(c, 690, 944, 330, 32, '#6a4a2a88'); el(c, 1090, 944, 130, 18, '#6a4a2a77'); el(c, 250, 930, 130, 18, '#6a4a2a77'); }); };
+const draw = (c: C, t: number) => {
+  c.save(); c.globalCompositeOperation = 'lighter'; for (let i = 0; i < 4; i++) pl(c, [[1920, -60 + i * 90], [1920, 20 + i * 100], [200 + i * 160, 1080], [0 + i * 150, 1080]], lg(c, W, 0, 300, H, al('#ffe8a8', 0.09 + 0.03 * wave(t, 1, i * 0.24)), al('#ffe8a8', 0))); c.restore(); at(c, 250, 0, 0, 1, () => { for (let i = 0; i < 5; i++) { const a = (i - 2) * 0.24 + 0.03 * wave(t, 2, i * 0.15), L = 260 + (i % 2) * 50; at(c, 0, 740, a, 1, () => { P(c, `M0 0Q${(i - 2) * 6} ${-L * 0.5} 0 ${-L}`, null, '#6a9a5a', 9); P(c, `M0 ${-L * 0.3}C${i % 2 ? 50 : -50} ${-L * 0.5} ${i % 2 ? 44 : -44} ${-L * 0.8} ${i % 2 ? 26 : -26} ${-L * 0.94}C${i % 2 ? 14 : -14} ${-L * 0.7} 4 ${-L * 0.5} 0 ${-L * 0.3}Z`, '#8ab878'); at(c, 0, -L, 0, 1, () => { const q = ['#f4a890', '#fbd0a0', '#f48a8a'][i % 3]; P(c, 'M-34 4C-44 -40 -30 -74 -22 -84C-14 -74 -8 -70 0 -88C8 -70 14 -74 22 -84C30 -74 44 -40 34 4C20 24 -20 24 -34 4Z', lg(c, -36, 0, 36, 0, mix(q, '#ffffff', 0.4), q)); P(c, 'M-10 18C-24 -20 -12 -60 0 -80C12 -60 24 -20 10 18Z', mix(q, '#ffffff', 0.26)); }); }); } P(c, 'M-62 720C-80 760 -84 860 -60 920Q0 944 60 920C84 860 80 760 62 720Z', lg(c, -80, 0, 80, 0, '#fffdf6', '#f4ecdc', '#d8ccb4')); el(c, 0, 720, 62, 12, '#c8bca0'); P(c, 'M-74 800Q0 820 74 800', null, '#8ab8d4', 8); P(c, 'M-76 820Q0 840 76 820', null, '#8ab8d4', 4); });
+  const X = 690, B = '#9ccae4', BD = '#5f98bc'; at(c, X, 0, 0, 1, () => { P(c, 'M196 690C300 690 330 620 360 540L392 548C384 660 330 800 180 830Z', lg(c, 190, 560, 300, 830, '#c4e2f2', B, BD)); el(c, 377, 543, 19, 9, '#3f6a88', null, 0, 0.24); P(c, 'M-170 650C-330 600 -340 840 -176 846', null, BD, 36); P(c, 'M-170 648C-326 602 -334 832 -176 842', null, B, 24); P(c, 'M-176 644C-300 616 -318 760 -250 812', null, '#e0f2fa', 6); P(c, 'M-236 740C-236 610 -130 560 0 560C130 560 236 610 236 740C236 880 150 936 0 936C-150 936 -236 880 -236 740Z', rg(c, -80, 650, 380, '#eef9fd', '#b8dcee', B, BD)); P(c, 'M-196 700C-186 640 -130 600 -60 590', null, '#ffffff', 17); P(c, 'M180 850C206 820 216 780 216 740', null, '#dff2fb99', 9); for (let i = 0; i < 5; i++) { const a = (i - 2) * 0.36, x = Math.sin(a) * 200, y = 760 + 10 * Math.cos(a) * 0; for (let k = 0; k < 5; k++) el(c, x + Math.cos(k * TAU / 5) * 17 * Math.cos(a), y + Math.sin(k * TAU / 5) * 17, 12 * Math.cos(a), 12, '#fffdf4'); el(c, x, y, 9 * Math.cos(a), 9, '#f4b85a'); } P(c, 'M-226 800Q0 850 226 800', null, '#ffffff', 6); el(c, 0, 566, 120, 24, '#4a7c9c'); const lb = 5 * Math.max(0, wave(t, 10)) * (0.5 + 0.5 * wave(t, 1)); at(c, 0, 560 - lb, 0.02 * wave(t, 10, 0.2) * (0.5 + 0.5 * wave(t, 1)), 1, () => { P(c, 'M-120 2C-110 -46 -50 -64 0 -64C50 -64 110 -46 120 2A120 23 0 0 1 -120 2Z', rg(c, -40, -36, 170, '#eef9fd', '#b8dcee', BD)); P(c, 'M-84 -24Q-50 -46 -10 -48', null, '#ffffff', 9); el(c, 0, -80, 25, 23, rg(c, -7, -88, 36, '#fff4dc', '#e0b070', '#a87440')); }); });
+  const H2 = (x: number, y: number, s: number, o: number, a: number) => { at(c, x, y, a, s, () => { const p = 'M0 62C-30 30 -84 4 -76 -42C-68 -80 -20 -78 0 -38C20 -78 68 -80 76 -42C84 4 30 30 0 62Z'; [[30, 0.07], [20, 0.12], [11, 0.24], [5, 0.34]].forEach(([w, k]) => P(c, p, null, al('#ffffff', k * o * 2.2), w / Math.max(0.4, s) ** 0.3)); P(c, p, al('#ffffff', 0.17 * o)); }); }; for (let i = 0; i < 4; i++) { const u = fr(t * 2 + i / 4), x = X + 385 + 34 * Math.sin(u * 5 + i) + 26 * u, y = 500 - 470 * u; for (let k = 0; k < 7; k++) { const v = u - k * 0.02; if (v > 0) gl(c, X + 385 + 34 * Math.sin(v * 5 + i) + 26 * v, 520 - 470 * v, 30 + 60 * v, '#ffffff', 0.17 * Math.sin(PI * v), false); } H2(x, y, 0.28 + 1.05 * ss(0.05, 0.7, u), ss(0.08, 0.34, u) * (1 - ss(0.66, 1, u)), 0.12 * Math.sin(u * 6 + i)); } at(c, 1100, 0, 0, 1, () => { el(c, 0, 930, 130, 22, '#e8f4fa'); el(c, 0, 926, 130, 22, lg(c, -130, 0, 130, 0, '#ffffff', '#d8ecf6')); el(c, 0, 926, 70, 11, '#b8d4e4'); P(c, 'M80 826C150 810 150 890 66 892', null, B, 15); P(c, 'M-90 800C-90 880 -60 924 0 924C60 924 90 880 90 800Z', lg(c, -90, 0, 90, 0, '#eef9fd', '#b8dcee', '#8abcd8')); el(c, 0, 800, 90, 17, '#ffffff'); el(c, 0, 803, 80, 13, '#b8702e'); el(c, -20, 801, 34, 5, '#e0a460'); P(c, 'M-70 836C-64 876 -48 896 -30 904', null, '#ffffffcc', 9); for (let i = 0; i < 3; i++) { const p = Array.from({length: 14}, (_, k) => { const v = k / 13; return [-34 + i * 34 + 15 * Math.sin(v * 7 - TAU * 2 * t + i), 784 - v * 130]; }); for (let k = 0; k < 13; k++) ln(c, p[k][0], p[k][1], p[k + 1][0], p[k + 1][1], al('#ffffff', 0.5 * Math.sin(PI * (k + 0.5) / 13)), 11); } }); for (let i = 0; i < 40; i++) { const r = mulberry32(i + 60), u = fr(t + r()); gl(c, r() * W + 40 * Math.sin(u * 6 + i), 900 - u * 800, 5 + r() * 9, '#fff4c8', 0.8 * Math.sin(PI * u)); }
+};
+export const C0796TeapotSteamHeart: React.FC = stage(bg, draw);

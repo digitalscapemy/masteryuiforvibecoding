@@ -1,0 +1,51 @@
+# party-16: bayi, aqiqah, rumah baru
+- C0751-StorkBundle: bangau membawa bungkusan bayi | sayap mengibas, awan lalu | langit | sisi | buku cerita | biru bayi + putih | kiri
+- C0752-FloralPram: kereta sorong berbunga | bergoyang, kelopak jatuh | taman | sisi | cat air | merah jambu pudar + sage | kanan
+- C0753-RevealPop: belon hitam pecah serbuk | meletup merah jambu dan biru | studio | depan | slow motion serbuk | putih + pink + biru | tepi
+- C0754-RevealBox: kotak kejutan jantina | belon keluar bergilir pink dan biru | rumput | depan | 3D berkilat | krim + pink + biru | atas
+- C0755-KnitBooties: but bayi rajut | pom-pom bergoyang, benang menganyam | meja kayu putih | atas | rajutan | mint + krim | kanan
+- C0756-WoodRattle: krincing kayu | bergoncang, manik berpusing | kain linen | dekat | 3D kayu | kayu muda + pastel | kiri
+- C0757-RolyPolyToys: mainan tonggeng bulat | bergoyang kiri kanan dan tegak semula, loceng | rak bilik bayi | depan | vinil berkilat lembut | pic + hijau laut | atas
+- C0758-SpringCradle: buaian spring kain | naik turun, kelambu beralun | rumah kampung | depan | ilustrasi kampung | kuning air + hijau | kiri
+- C0759-HairTrimTray: dulang cukur jambul | gunting berreben, bunga, air beriak | kain songket | top-down | still life perak | ungu diraja + perak | tepi
+- C0760-BungaTelur: pohon bunga telur | berputar, kilau telur | meja majlis | depan | kraf kerajang | emas + hijau zamrud | kiri
+- C0761-AqiqahGoats: dua ekor kambing berbunga | mengunyah, ekor bergerak | padang | sisi | felt | hijau muda + krim | atas
+- C0762-FeastPlatter: talam nasi kenduri aqiqah | wap, pinggan kecil berputar | tikar mengkuang | top-down | top-down ilustrasi | kunyit + hijau pandan | tepi
+- C0763-GlowingKeyhole: kunci rumah dalam lubang | kunci berpusing, cahaya keluar | pintu | makro | makro logam | teal gelap + emas | kiri
+- C0764-GiftHouse: rumah dibalut reben | reben membuka dan menutup | laman | isometrik | isometrik | koral + krim | keliling
+- C0765-FrontDoorWelcome: pintu depan terbuka | daun pintu berayun, cahaya, daun | anjung | depan | flat seni bina | biru cobalt + bata | kiri
+- C0766-MovingBoxes: kotak pindah rumah | kotak membuka, barang timbul | ruang tamu kosong | depan | claymation | kadbod + hijau | atas
+- C0767-PacifierClouds: puting bayi atas awan | terapung, bintang | langit pastel | depan | 3D lembut | lavender + putih | kanan
+- C0768-DiaperCake: kek lampin bertingkat | berputar di atas pendirian | meja | depan | 3D fabrik | putih + kuning mentega | kiri
+- C0769-MilkGalaxy: botol susu galaksi | susu berpusar berbintang | angkasa | depan | galaksi | indigo + susu | kanan
+- C0770-TeddySwing: patung beruang atas buaian | berayun | dahan | depan | bulu lembut | coklat + biru lembut | kiri
+- C0771-BathtubSuds: tab mandi berkaki cakar | buih naik, itik terapung | bilik mandi jubin | sisi | vektor retro | mint + jingga kuning | atas
+- C0772-ShapeBlocks: blok kayu berbentuk | menyusun sendiri | lantai bilik | depan | 3D kayu | kayu + primer pudar | kanan
+- C0773-ElephantWatering: gajah menyiram bunga | belalai memercik, bunga tumbuh | taman | sisi | flat tekstur | kelabu biru + merah jambu | atas
+- C0774-HippoLily: anak badak air tidur di kolam teratai | bernafas, telinga bergerak, riak | kolam | depan | papercut | ungu kelabu + hijau | atas
+- C0775-FoxCubSleep: ibu musang dan anak tidur | bernafas, ekor bergerak | sarang daun | dekat | kertas berlapis | jingga + hijau tua | atas
+- C0776-PenguinEgg: telur penguin menetas | telur bergoyang, retak, anak muncul | ais | depan | claymation | biru ais + hitam | kiri
+- C0777-RevealCakeSlice: kek potong warna rahsia | hirisan keluar masuk, isi bertukar pink biru | pendirian | tiga suku | 3D makanan | putih + pink + biru | kiri
+- C0778-RevealScale: neraca pink dan biru | berayun, manik jatuh | meja pastel | depan | minimal 3D | kelabu muda + pink + biru | atas
+- C0779-InkReveal: dakwat pink dan biru dalam air | awan dakwat berpusar | akuarium | depan | dakwat air | putih + pink + biru | atas
+- C0780-RevealHydrangea: bunga hidrangea pink biru | kelopak bertukar warna berombak | pasu | depan | botani lukisan | krim + pink + biru | kiri
+- C0781-OnesieLine: baju bayi pada ampaian | berkibar | padang bunga | depan | flat Scandinavia | kelabu hijau + mustard | atas
+- C0782-BunnyMoon: arnab tidur atas bulan sabit | bulan berayun, telinga bergerak | langit malam | depan | cat minyak lembut | biru malam + krim | kiri
+- C0783-MantaLullaby: ikan pari manta dan anak | meluncur mengepak perlahan | laut cahaya | bawah | gouache | biru muda + pic | atas
+- C0784-BeeNursery: sarang lebah nurseri | bayi lebah bergoyang dalam sel | sarang | depan | kertas quilling | madu + putih | kiri
+- C0785-AcornCradles: buaian topi buah oak | biji hazel tidur berayun | dahan oak | dekat | 3D tumbuhan | hijau + coklat | atas
+- C0786-BlossomNest: sarang telur biru | telur bergerak, kelopak jatuh | dahan berbunga | dekat | lukisan Cina halus | putih + biru robin | kanan
+- C0787-BabyQuilt: selimut perca bayi | petak berombak, jahitan | atas katil | top-down | kuilt | pelbagai pastel | tiada
+- C0788-ButtonBear: butang membentuk beruang | butang berkumpul dan berputar | kain linen | atas | kraf butang | linen + koko + ros | kanan
+- C0789-FawnClearing: anak rusa dalam rimba | telinga bergerak, rama-rama | rimba | depan | papercut | hijau kabut + perang | atas
+- C0790-ToyParade: mainan kayu bertarik | gajah, itik, singa beroda bergerak | rak | sisi | poster pertengahan abad | mustard + teal + merah | atas
+- C0791-SillPlants: tumbuhan tingkap rumah baru | daun tumbuh, cahaya bergerak | ambang tingkap | depan | linocut | hijau + terakota | atas
+- C0792-HearthGlow: pendiang rumah baru | api, jam bandul | ruang tamu | depan | pixel art | bata + jingga + biru | kiri
+- C0793-DollhouseLights: rumah anak patung keratan | bilik menyala bergilir | rak | keratan | diorama keratan | merah jambu + kuning | kiri
+- C0794-PictureWall: bingkai gambar menyusun di dinding | bingkai terbang masuk dan tegak | ruang tamu baru | depan | flat grafik | hijau sage + kayu | kiri
+- C0795-NewNeighbor: rumah baru mendarat di kejiranan | rumah turun, pokok melantun | jalan | isometrik | low-poly | hijau + bumbung warna | atas
+- C0796-TeapotSteamHeart: teko rumah baru | wap membentuk hati | meja dapur | depan | still life pagi | biru muda + krim | kanan
+- C0797-StarProjector: lampu malam penayang bintang | bintang berputar di dinding | bilik bayi | depan | cahaya unjuran | ungu kelabu + kuning | atas
+- C0798-DreamcatcherNursery: penangkap mimpi | bulu berayun, manik | tingkap pagi | depan | macrame realis | krim + merah jambu | kiri
+- C0799-KoalaHug: koala dan anak | memeluk, mengunyah | dahan eukaliptus | dekat | pastel berkapur | kelabu + hijau | kanan
+- C0800-MacrameRainbow: pelangi macrame | lengkung tali beralun, pom-pom | dinding nurseri | depan | tekstil tenunan | terakota pudar + krim | kanan
