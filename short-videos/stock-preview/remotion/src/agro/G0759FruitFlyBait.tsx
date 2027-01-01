@@ -1,0 +1,36 @@
+import React from 'react';
+import {H, TAU, useT, W, wave} from '../lib';
+
+const R = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const hp = (u: number) => Math.sin(Math.PI * u);
+const ss = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+const mix = (a: number, b: number, k: number) => a + (b - a) * k;
+const wl = (x0: number, x1: number, n: number, f: (x: number) => number) => Array.from({length: n + 1}, (_, i) => { const x = x0 + ((x1 - x0) * i) / n; return `${i ? 'L' : 'M'}${x.toFixed(1)} ${f(x).toFixed(1)}`; }).join('');
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{background: bg}}>{children}</svg>;
+const G: React.FC<{id: string; c: string[]; r?: boolean; h?: boolean; u?: string}> = ({id, c, r, h, u}) => { const s = c.map((k, i) => { const [a, o, q] = k.split(' '); return <stop key={i} offset={q ?? i / (c.length - 1)} stopColor={a} stopOpacity={o ?? 1} />; }); return r ? <radialGradient id={id} cx={u?.split(' ')[0]} cy={u?.split(' ')[1]} r={u?.split(' ')[2]}>{s}</radialGradient> : <linearGradient id={id} x1="0" y1="0" x2={h ? 1 : 0} y2={h ? 0 : 1}>{s}</linearGradient>; };
+/** Kaca vintaj loceng: cecair madu beriak, lalat masuk dari lubang bawah, berlegar, kilau kaca bergerak. */
+export const G0759FruitFlyBait: React.FC = () => {
+  const t = useT();
+  const CX = 1230, sw = 2.2 * wave(t, 1), lq = (x: number) => 690 + 5 * Math.sin(TAU * (x / 170 - 2 * t)) + 4 * Math.sin(TAU * (x / 90 + 3 * t)) + sw * (x - CX) * 0.03;
+  const Fly = ({a, s = 1}: {a: number; s?: number}) => <g transform={`rotate(${a}) scale(${s})`}><path d="M4 -4C-16 -40 -50 -46 -56 -30C-50 -12 -20 0 4 -4Z" fill="#fff6dc" opacity={0.75} stroke="#8a6a34" strokeWidth={2} transform={`rotate(${16 * Math.sin(TAU * t * 50)})`} /><ellipse cx={-22} rx={24} ry={12} fill="#d98a2c" /><path d="M-34 -10v20M-24 -12v24M-14 -11v22" stroke="#5a2c10" strokeWidth={4} /><ellipse cx={6} rx={15} ry={12} fill="#6f3a18" /><path d="M0 -9q12 -2 15 6" stroke="#ffe08a" strokeWidth={4} fill="none" /><circle cx={23} r={10} fill="#a8281c" /><path d="M-8 10l-6 15M4 11l2 15M14 9l9 12" stroke="#4a2410" strokeWidth={3} /></g>;
+  return (
+    <Sv bg="#5a6a24">
+      <defs><G id="b" r c={['#f9e39a', '#b8b04a 1 .35', '#5f7430 1 .7', '#26381a']} u="0.66 0.45 0.8" /><G id="am" c={['#ffcf5a .92', '#e8912c .95 .5', '#9c4a12 .97']} /><G id="gl" h c={['#fff .5', '#fff .08 .2', '#fff .04 .75', '#fff .38']} /><G id="mg" r c={['#fff0a0', '#ffc23c 1 .4', '#f28a2c 1 .75', '#b84a1c']} u="0.36 0.34 0.8" /><G id="bo" r c={['#fff6c4 .6', '#fff6c4 0']} /><clipPath id="in"><path d={`M${CX - 46} 330C${CX - 46} 420 ${CX - 250} 470 ${CX - 260} 700C${CX - 262} 800 ${CX - 220} 850 ${CX - 130} 850C${CX - 90} 850 ${CX - 96} 760 ${CX} 760C${CX + 96} 760 ${CX + 90} 850 ${CX + 130} 850C${CX + 220} 850 ${CX + 262} 800 ${CX + 260} 700C${CX + 250} 470 ${CX + 46} 420 ${CX + 46} 330Z`} /></clipPath></defs>
+      <rect width={W} height={H} fill="url(#b)" />{R(18, (i) => <circle key={i} cx={(i * 353 + 90) % W} cy={(i * 217 + 40) % H} r={50 + (i % 5) * 24 + 7 * wave(t, 1, i * 0.17)} fill="url(#bo)" opacity={0.4 + 0.25 * wave(t, 1, i * 0.29)} />)}
+      {/* dahan + daun + mangga */}
+      <path d="M2000 20C1700 90 1400 110 1000 70C880 60 780 40 700 60" stroke="#4a3018" strokeWidth={38} fill="none" strokeLinecap="round" /><path d="M2000 10C1700 80 1400 98 1000 60" stroke="#8a6234" strokeWidth={9} fill="none" />
+      {R(17, (i) => { const x = 720 + i * 76, a = (i % 2 ? 62 : 118) + (i % 3) * 15 + 4 * wave(t, 1, i * 0.13); return <g key={i} transform={`translate(${x} ${66 + 26 * hp(i / 17)}) rotate(${a})`}><path d="M0 0C60 -44 190 -40 270 0C190 40 60 44 0 0Z" fill={['#3f7a2c', '#5a9a34', '#2c5f24'][i % 3]} /><path d="M0 0H260" stroke="#b4d46a" strokeWidth={5} opacity={0.7} /></g>; })}
+      {[[1690, 330, 1], [1810, 260, 0.84], [860, 250, 0.74]].map(([x, y, s], i) => <g key={i} transform={`rotate(${2.6 * wave(t, 1, 0.2 + i * 0.3)} ${x} 80)`}><path d={`M${x} 90V${y - 100 * s}`} stroke="#5f7a2c" strokeWidth={9} /><g transform={`translate(${x} ${y}) scale(${s})`}><path d="M0 -110C80 -116 120 -20 96 60C76 126 0 150 -50 118C-110 80 -104 -96 0 -110Z" fill="url(#mg)" /><path d="M-54 -50Q-74 0 -60 46" stroke="#fff6c4" strokeWidth={13} fill="none" strokeLinecap="round" opacity={0.7} /></g></g>)}
+      {/* perangkap */}
+      <g transform={`rotate(${sw} ${CX} 90)`}>
+        <path d={`M${CX} 90V250`} stroke="#8a6a34" strokeWidth={7} /><path d={`M${CX - 44} 330C${CX - 90} 250 ${CX + 90} 250 ${CX + 44} 330`} stroke="#8a6a34" strokeWidth={7} fill="none" />
+        <path d={`M${CX - 46} 330C${CX - 46} 420 ${CX - 250} 470 ${CX - 260} 700C${CX - 262} 800 ${CX - 220} 850 ${CX - 130} 850C${CX - 90} 850 ${CX - 96} 760 ${CX} 760C${CX + 96} 760 ${CX + 90} 850 ${CX + 130} 850C${CX + 220} 850 ${CX + 262} 800 ${CX + 260} 700C${CX + 250} 470 ${CX + 46} 420 ${CX + 46} 330Z`} fill="#fff6d3" fillOpacity={0.24} />
+        <g clipPath="url(#in)"><path d={wl(CX - 280, CX + 280, 50, lq) + `V870H${CX - 280}Z`} fill="url(#am)" /><path d={wl(CX - 280, CX + 280, 50, lq)} stroke="#fff0b0" strokeWidth={8} fill="none" />{R(13, (i) => { const u = fr(t * 2 + i * 0.381), s = i % 2 ? 1 : -1; return <circle key={i} cx={CX + s * (110 + (i % 5) * 28)} cy={840 - 140 * u} r={5 + (i % 3) * 3} fill="#ffe9a8" opacity={0.8 * hp(u)} />; })}{[[-170, 0.1], [-60, 0.5], [90, 0.3], [190, 0.8]].map(([x, p], i) => <g key={i} transform={`translate(${CX + x + 12 * wave(t, 1, p)} ${lq(CX + x) + 6})`}><Fly a={i * 70 + 12 * wave(t, 2, p)} s={0.8} /></g>)}</g>
+        {/* lalat masuk */}
+        {[0, 1, 2, 3].map((i) => { const u = fr(t + i / 4), s = i % 2 ? 1 : -1, a = ss(0, 0.4, u), v = Math.max(0, (u - 0.4) / 0.6), x = u < 0.4 ? mix(s * 480, 0, a) + 30 * Math.sin(u * 40) * (1 - a) : Math.sin(v * 11 + i) * 130 * hp(v) ** 0.6, y = u < 0.4 ? mix(900 + 60 * (i % 2), 850, a) : 800 - 260 * ss(0, 0.5, v) + 150 * ss(0.5, 1, v) + 20 * Math.sin(v * 26); return <g key={i} transform={`translate(${CX + x} ${y}) scale(${(u < 0.4 ? -s : Math.cos(v * 11 + i) >= 0 ? 1 : -1)} 1)`} opacity={Math.min(1, u * 10, (1 - u) * 14)}><Fly a={-14} s={0.95} /></g>; })}
+        <path d={`M${CX - 46} 330C${CX - 46} 420 ${CX - 250} 470 ${CX - 260} 700C${CX - 262} 800 ${CX - 220} 850 ${CX - 130} 850C${CX - 90} 850 ${CX - 96} 760 ${CX} 760C${CX + 96} 760 ${CX + 90} 850 ${CX + 130} 850C${CX + 220} 850 ${CX + 262} 800 ${CX + 260} 700C${CX + 250} 470 ${CX + 46} 420 ${CX + 46} 330Z`} fill="url(#gl)" stroke="#fffbe6" strokeWidth={8} /><rect x={CX - 62} y={296} width={124} height={44} rx={13} fill="#a8783c" stroke="#6a441c" strokeWidth={5} />{[-30, -10, 10, 30].map((q) => <path key={q} d={`M${CX + q} 304v28`} stroke="#6a441c" strokeWidth={4} />)}<path d={`M${CX - 180 + 8 * wave(t, 1)} 540Q${CX - 224} 620 ${CX - 224} 720`} stroke="#fff" strokeWidth={19} fill="none" strokeLinecap="round" opacity={0.85} /><path d={`M${CX + 200} 590Q${CX + 226} 650 ${CX + 226} 700`} stroke="#fff" strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.7} />
+      </g>
+    </Sv>
+  );
+};
