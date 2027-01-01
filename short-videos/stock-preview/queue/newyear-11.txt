@@ -18,3 +18,9 @@ N0517-JellyfishShells
 N0518-ScratchArtYear
 N0519-StainedRosette
 N0520-TesseraeBurst
+N0521-StitchedBurst
+N0522-BargeMortars
+N0523-WatercolorLake
+N0524-CatherineWheel
+N0525-GerbFountains
+N0526-WaterfallGorge
