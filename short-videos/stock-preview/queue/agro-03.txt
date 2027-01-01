@@ -38,3 +38,13 @@ G0137-FlyingFoxes
 G0138-GeckoLantern
 G0139-ToadWateringCan
 G0140-OxpeckerRide
+G0141-EgretTractor
+G0142-DonkeySheepPals
+G0143-HorseCatNap
+G0144-HenKittenHug
+G0145-DuckRaftDog
+G0146-KangarooPaddock
+G0147-WombatBurrow
+G0148-ToucanPapaya
+G0149-BluebirdNestbox
+G0150-RobinSpade
