@@ -174,3 +174,7 @@ export const along = (p: P2[], q: number, close = false): [number, number, numbe
 };
 /** sampel spline licin jadi poliline */
 export const spl = (p: P2[], n = 12, z = false): P2[] => { const N = p.length, g = (i: number) => (z ? p[(i + N) % N] : p[cl(i, 0, N - 1)]), o: P2[] = []; for (let i = 0; i < (z ? N : N - 1); i++) for (let j = 0; j < n; j++) { const t = j / n, a = g(i - 1), b = g(i), c = g(i + 1), d = g(i + 2), f = (k: 0 | 1) => 0.5 * (2 * b[k] + (c[k] - a[k]) * t + (2 * a[k] - 5 * b[k] + 4 * c[k] - d[k]) * t * t + (3 * b[k] - a[k] - 3 * c[k] + d[k]) * t * t * t); o.push([f(0), f(1)]); } if (!z) o.push(p[N - 1]); return o; };
+/** potong poligon 3D pada satah dekat zn kemudian unjur */
+export const clipP = (cm: Cam, p: P3[], zn = 40): P2[] => { const o: P2[] = []; p.forEach((a, i) => { const b = p[(i + 1) % p.length], A = cm(a), B = cm(b); if (A[3] > zn) o.push([A[0], A[1]]); if (A[3] > zn !== B[3] > zn) { const k = (zn + 0.5 - A[3]) / (B[3] - A[3]), q = cm([lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k)]); o.push([q[0], q[1]]); } }); return o; };
+/** denyut naik pantas turun perlahan, n kali setiap loop (puncak di tengah setiap kitaran), berkala */
+export const pulseSafe = (t: number, n: number, c = 0.5) => { const q = mod(t * n - c); return q < 0.06 ? sm(0, 0.06, q) : (1 - sm(0.06, 0.8, q)); };
