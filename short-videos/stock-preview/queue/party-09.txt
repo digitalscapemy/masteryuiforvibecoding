@@ -38,3 +38,13 @@ C0432-SangriaPitcher
 C0434-NeonHighball
 C0436-IceCubePlunge
 C0437-CorkPop
+C0441-PlaceSetting
+C0442-NapkinOrigami
+C0443-MilkshakeBlender
+C0444-BentoGrid
+C0445-KuihLapisRibbon
+C0446-LobsterFeast
+C0447-StrawSpiral
+C0448-CitrusKaleidoscope
+C0449-PenguinWaiter
+C0450-GlassHarp
