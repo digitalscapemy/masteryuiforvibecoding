@@ -1,0 +1,10 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {wave} from '../lib';
+import {GL, Item, lathe, M, RX, RY, RZ, S, T, tube, V} from './k13gl';
+import {ENV, ENVT} from './k16';
+import {Grain, hold, ring, Vig} from './k13';
+const KNOB = lathe([[0, 0.14], [0.12, 0.13], [0.16, 0.08], [0.16, -0.08], [0.12, -0.13], [0, -0.14]], 26), TAS = ring(9).map((i) => tube((s) => [(i - 4) * 0.018 * (1 + s), -s * 0.85, 0.02 * Math.sin(i * 2)], () => 0.014, 5, 5)), N = 11;
+const draw = (t: number) => { const it: Item[] = [], o = 0.12 + 0.88 * hold(t, 0.04, 0.4, 0.6, 0.96), piv = T(0, -1.75, 0); ring(N).forEach((i) => { const a = (i - (N - 1) / 2) * 0.268 * o + 0.02 * wave(t, 2, i * 0.07) * o; it.push({m: ENV, x: M(piv, RZ(-a), T(0, 1.72, (i - N / 2) * 0.055), RY(0.12 * o * (i - 5) / 5), S(1.12, 1.3, 1)), c: ['#d81f26', '#b9151e', '#e33a34'][i % 3], rough: 0.5, coat: 0.3, tex: 9}); }); it.push({m: KNOB, x: M(piv, T(0, 0.35, 0.5), RX(1.57)), c: '#f2b840', rough: 0.25, metal: 1}); TAS.forEach((m, i) => it.push({m, x: M(piv, T(0, 0.2, 0.5), RZ(0.14 * wave(t, 2, 0.15 - i * 0.012))), c: '#e02a2a', rough: 0.6}));
+  return {eye: [0, 0.6, 11] as V, at: [0, 0.62, 0] as V, fov: 26, light: [-0.5, 0.9, 1] as V, li: 1.45, sky: '#fff6de', gnd: '#c98a3a', amb: 0.7, sr: 4.5, sc: '#8a4a10', items: it}; }; 
+export const X0751AngpauFan: React.FC = () => (<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 60%,#fff0c4 0%,#f6d68c 50%,#dfab54 100%)'}}><svg viewBox="0 0 1920 1080" style={{position: 'absolute'}}>{ring(5).flatMap((j) => ring(14).map((i) => [1, 0.68, 0.36].map((k) => <circle key={`${i}${j}${k}`} cx={i * 150 + (j % 2) * 75} cy={1080 - j * 62} r={78 * k} fill={k === 1 ? '#f3cf82' : 'none'} stroke="#c98f35" strokeWidth={4} opacity={0.5} />))).reverse()}</svg><GL draw={draw} tex={ENVT} /><Grain o={0.05} /><Vig o={0.22} c="130,70,10" /></AbsoluteFill>);

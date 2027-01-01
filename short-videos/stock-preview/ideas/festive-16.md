@@ -1,0 +1,51 @@
+# festive-16: angpau, syiling, jongkong, kemakmuran (X0751–X0800)
+- X0751-AngpauFan: sampul merah terbuka seperti kipas | kipas mengembang dan menutup | latar emas lembut | hadapan | 3D kertas | merah, emas | atas
+- X0752-AngpauRain: sampul merah berguguran | jatuh berpusing dalam kedalaman | ruang merah | hadapan | 3D kertas | merah, emas | tengah
+- X0753-AngpauFoldUp: templat sampul dilipat dari kertas rata | kepak melipat satu satu, buka semula | meja kraf | atas | origami | merah, krim | kanan
+- X0754-EnvelopeKoi: sampul merah menjadi ikan kertas berenang | badan melentik berbaris, ombak lalu | sungai kertas | sisi | papercut berlapis | merah, oren, krim | kiri
+- X0755-CashCoinSpin: syiling purba lubang segi empat | berputar seperti gasing, kilau | meja gelap | hadapan | gangsa 3D | gangsa, hijau patina | kiri
+- X0756-CoinCord: untaian syiling pada tali merah | tersusun dan berayun | dinding kayu | hadapan | gouache | tembaga, merah | kanan
+- X0757-CoinCascade: air terjun syiling emas | mengalir jatuh dari tebing | tebing merah | hadapan | zarah kanvas | emas, merah | kiri
+- X0758-CoinSword: pedang dirangkai daripada syiling | syiling terbang masuk membentuk pedang | latar hitam | tiga suku | exploded view 3D | gangsa, merah | atas
+- X0759-CoinTreeCasting: acuan tuangan pokok syiling gangsa | logam lebur mengalir ke acuan | bengkel | sisi | keratan rentas | oren lebur, tanah | kiri
+- X0760-IngotPyramid: jongkong emas yuanbao tersusun piramid | piramid berputar, kilau | latar merah | tiga suku | emas 3D | emas, merah | kanan
+- X0761-IngotFleet: jongkong sebagai armada kapal layar | belayar atas ombak | laut | sisi | cetakan blok kayu | biru, emas | langit
+- X0762-IngotMould: emas cair dituang ke acuan jongkong | aliran emas, percikan, acuan bergerak | faundri | tiga suku | isometrik 3D | oren, kelabu gelap | atas
+- X0763-PachiraBraid: pokok pachira batang berpintal | batang memintal naik, daun membuka | ruang tamu | hadapan | vektor flat | hijau, terracotta | kiri
+- X0764-BeckoningCat: kucing bertuah generik melambai | kaki melambai, loceng bergoyang | kaunter kedai | hadapan | 3D berkilat | putih, merah, emas | kanan
+- X0765-MoneyToad: kodok emas tiga kaki dengan syiling di mulut | pipi kembung, duduk atas timbunan | batu | tiga suku | 3D emas antik | emas, hijau | kiri
+- X0766-TreasureBasin: mangkuk ajaib melimpah harta | permata dan syiling memancut | gua | hadapan | poster retro | emas, ungu | atas
+- X0767-AbacusClick: sempoa kayu | manik naik turun berirama | meja saudagar | tiga suku | 3D kayu | kayu gelap, merah | atas
+- X0768-RuyiCloud: cokmar ruyi | terapung, awan mengalir keliling | latar merah gelap | sisi | lacquer maki-e | emas, merah, hitam | atas
+- X0769-KnotTying: tali merah menyimpul sendiri jadi simpulan | tali mengalir melalui laluan | latar krim | hadapan | garis tali | merah, krim | kiri
+- X0770-PixiuJade: makhluk pixiu jed | bernafas, mata bersinar, berputar | alas batu | tiga suku | jed lut cahaya 3D | jed, emas | kanan
+- X0771-TreasureShip: kapal jong penuh khazanah | belayar, layar mengembang | laut beremas | sisi | garis emas | emas, biru tua | kanan
+- X0772-CoinWaterwheel: kincir air menceduk syiling | roda berputar, syiling tumpah | sungai kecil | isometrik | isometrik 3D | kayu, emas, biru | kiri
+- X0773-CoinCarp: ikan kap bersisik syiling | berenang melengkung | air gelap | atas | zarah kanvas | emas, teal tua | kanan
+- X0774-GoldLeafSettle: kepingan daun emas melekat ke panel | serpihan terbang, melekat dan tertanggal | panel merah | hadapan | tekstur abstrak | emas, merah | kanan
+- X0775-BrocadePouch: kantung brokat bertali | membuka, cahaya emas keluar | kusyen | hadapan | sulaman benang | ungu, emas, merah | kiri
+- X0776-LacquerChest: peti lacquer berinlay | tudung terbuka, laci keluar | lantai gelap | tiga suku | 3D lacquer | hitam, merah, emas | kanan
+- X0777-SteelyardScale: dacing kayu menimbang jongkong | lengan mengimbang, batu dacing bergerak | latar kertas | sisi | ukiran garis engraving | sepia, emas | kiri
+- X0778-EnvelopeDomino: sampul merah berdiri tumbang berantai | gelombang tumbang dan bangkit | lantai emas | atas condong | kinetik 3D | emas, merah | tengah
+- X0779-CircleSquare: bulatan dan segi empat langit bumi | bentuk bertukar antara bulat dan segi empat | abstrak | hadapan | geometri minimal | merah, emas, hitam | penuh
+- X0780-GoldenPeaks: gunung terbentuk daripada jongkong berkabus | kabus lalu, matahari terbit | landskap | panorama | dakwat cina beremas | emas, kelabu, merah | langit
+- X0781-SilverSycee: sycee perak bercap bunga | berputar, pantulan studio | latar biru kelabu | dekat | krom 3D | perak, biru | kiri
+- X0782-CoinKaleidoscope: syiling dalam kaleidoskop | segmen berputar dan berkembang | abstrak | hadapan | kaleidoskop | emas, merah, zamrud | penuh
+- X0783-MoltenGoldRiver: sungai emas cair berkelok | arus mengalir antara bukit gelap | malam | udara | cecair marmar | emas, hitam | kanan
+- X0784-BlankScrolls: pasangan skrol merah kosong di pintu | skrol membuka turun dan menggulung | pintu rumah lama | hadapan | vektor arkitektur | merah, kayu | tengah
+- X0785-WishTree: pokok besar diikat sampul merah | sampul beralun, pokok berputar | pulau terapung | tiga suku | low-poly 3D | merah, hijau, biru | kiri
+- X0786-DigitalRedPacket: telefon generik menerima sampul digital | sampul keluar dari skrin, syiling berpusing | latar gradien | hadapan | UI glassmorphism | merah, pink, emas | kiri
+- X0787-FortuneSticks: bekas kayu cim bergoncang | batang kayu naik, sebatang menonjol | altar ringkas | hadapan | claymation 3D | kayu, merah | kanan
+- X0788-JadeBiDisc: cakera bi jed berlubang | cahaya gerhana melalui lubang | ruang kosmik | hadapan | bercahaya volumetrik | jed, hitam | kiri
+- X0789-BangleRoll: gelang jed berguling | tiga gelang berguling melepasi satu sama lain | permukaan baldu | sisi | jed lut cahaya 3D | hijau, lavender, putih | atas
+- X0790-PearlWaves: mutiara di puncak ombak | ombak kipas naik turun, mutiara berpindah | laut corak | hadapan | art deco | biru, emas, putih | atas
+- X0791-RedCoralTree: karang merah dan mutiara dalam pasu | karang tumbuh bercabang | panel | hadapan | mother-of-pearl | hitam, merah, mutiara | kanan
+- X0792-SwallowNest: burung layang-layang membina sarang di cucur atap | terbang ulang-alik, anak menganga | cucur atap | sudut rendah | vektor flat | merah bata, biru | kanan
+- X0793-CoinBloom: bunga mekanikal dengan kelopak syiling | kelopak buka tutup berlapis | latar gelap | tiga suku atas | mekanikal 3D | emas, teal | kiri
+- X0794-CoinStairway: tangga syiling ke gerbang bersinar | anak tangga timbul bergilir | awan | isometrik | isometrik 3D | emas, pink, krim | kiri
+- X0795-EnvelopePinwheels: kincir angin kertas dari sampul merah | berputar, tongkat bergoyang | padang angin | hadapan | poster retro | merah, kuning, biru | atas
+- X0796-MahjongWall: jubin mahjong bulatan dan buluh | dinding jubin rebah dan bangun | meja hijau | tiga suku | 3D berkilat | hijau, gading | kanan
+- X0797-LuopanCompass: kompas luopan gelang bertingkat | gelang berputar berlawanan, jarum bergetar | lukisan teknikal | atas | blueprint | biru, putih | kanan
+- X0798-EnvelopeCity: bandar dibina daripada sampul merah | bangunan timbul dan turun | grid bandar | isometrik | isometrik papercraft | merah, emas, krim | atas
+- X0799-CoinLoom: kain songket motif syiling ditenun | lungsin dan pakan bergerak, motif terbentuk | alat tenun | dekat | tekstil anyaman | merah, emas | atas
+- X0800-AuspiciousIcons: corak ikon tuah garis | ikon melukis diri bergilir | corak | hadapan | garis emas | emas, merah | penuh

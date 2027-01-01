@@ -1,0 +1,12 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {TAU, wave} from '../lib';
+import {GL, Item, M, RX, RY, RZ, S, T, torus, V} from './k13gl';
+import {Grain, ring, ss, Vig} from './k13';
+/** tiga gelang berguling ulang-alik; sudut putaran = jarak / jejari (tanpa gelincir) */
+const B = [torus(1, 0.17, 84, 20), torus(1, 0.15, 84, 20), torus(1, 0.16, 84, 20)], CF = [['#3fa873', 1.15, -0.9, 0, 3.0], ['#b79ad8', 0.98, 0.15, 1 / 3, 3.3], ['#eef2e6', 1.24, 1.25, 2 / 3, 2.7]] as const;
+const ease = (q: number) => { const u = ((q % 1) + 1) % 1; return u < 0.5 ? ss(0.02, 0.48, u) * 2 - 1 : 1 - 2 * ss(0.52, 0.98, u); };
+const draw = (t: number) => { const it: Item[] = []; CF.forEach(([c, R, z, p, A], i) => { const x = ease(t + p) * A, k = R * 1.16, vx = ease(t + p + 0.012) - ease(t + p - 0.012), ln = -0.5 * vx * 0.6; it.push({m: B[i], x: M(T(x, k, z), RY(0.12 * wave(t, 1, p)), RZ(ln * 0.2), RZ(-x / k), RX(Math.PI / 2), S(R)), c, rough: 0.12, coat: 1, sss: 1, tex: i + 1}); });
+  return {eye: [0, 2.3, 10] as V, at: [0, 1.75, 0] as V, fov: 31, light: [-0.55, 0.9, 0.55] as V, lc: '#fffaf0', li: 1.6, sky: '#fff0ff', gnd: '#6a2a5a', amb: 0.66, rim: 0.5, floor: 0, fs: 0.5, sr: 5.4, sc: '#2a0620', items: it}; };
+export const X0789BangleRoll: React.FC = () => (<AbsoluteFill style={{background: 'linear-gradient(180deg,#6b2450 0%,#8f3a6a 52%,#b25a86 60%,#7a2a58 78%,#4f1538 100%)'}}><svg viewBox="0 0 1920 1080" style={{position: 'absolute'}}>{ring(5).map((i) => <path key={i} d={`M${-100 + i * 500} 0C${100 + i * 500} 240 ${-140 + i * 500} 420 ${60 + i * 500} 640`} stroke="#ffb8e0" strokeWidth={110} fill="none" opacity={0.05} />)}{ring(10).map((i) => <path key={`f${i}`} d={`M-20 ${700 + i * 42}C500 ${680 + i * 44} 1300 ${724 + i * 40} 1940 ${696 + i * 43}`} stroke={i % 2 ? '#ffb8e0' : '#2a0620'} strokeWidth={14} fill="none" opacity={0.07} />)}</svg>
+  <GL draw={draw} tex="float vf=fbm(p*1.7+float(id)*3.);float vn=smoothstep(.06,.0,abs(fbm(p*2.6+float(id)*5.)-.5));if(id==1){c=mix(vec3(.05,.3,.14),vec3(.4,.78,.5),smoothstep(.25,.75,vf));c=mix(c,vec3(.85,.95,.8),vn*.35);}if(id==2){c=mix(vec3(.4,.26,.62),vec3(.82,.72,.92),smoothstep(.25,.75,vf));c=mix(c,vec3(.5,.8,.62),smoothstep(.6,.75,vf)*.5);}if(id==3){c=mix(vec3(.74,.82,.72),vec3(.97,.97,.92),smoothstep(.25,.7,vf));c=mix(c,vec3(.35,.66,.42),smoothstep(.62,.8,fbm(p*1.2+2.))*.8);}if(id>0){e=.05;}" /><Grain o={0.05} /><Vig o={0.35} c="30,0,24" /></AbsoluteFill>);

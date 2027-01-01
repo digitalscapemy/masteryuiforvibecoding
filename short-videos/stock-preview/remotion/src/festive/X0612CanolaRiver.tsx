@@ -1,0 +1,27 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, wave} from '../lib';
+import {CLOUD, f1, Fibre, Grain, LG, ring, rnd, Svg, SWIRL} from './k13';
+/** satu jubin lebar P, diulang dan digerakkan tepat satu tempoh */
+const Pan: React.FC<{P: number; t: number; children: React.ReactNode}> = ({P, t, children}) => <g transform={`translate(${f1(-t * P)} 0)`}>{ring(Math.ceil(1920 / P) + 1).map((i) => <g key={i} transform={`translate(${i * P} 0)`}>{children}</g>)}</g>;
+const r = rnd(73);
+const peak = (x: number, w: number, h: number, b: number) => `M${f1(x - w)} ${b}C${f1(x - w * 0.72)} ${f1(b - h * 0.45)} ${f1(x - w * 0.52)} ${f1(b - h * 0.95)} ${f1(x - w * 0.1)} ${f1(b - h)}C${f1(x + w * 0.38)} ${f1(b - h * 1.02)} ${f1(x + w * 0.5)} ${f1(b - h * 0.62)} ${f1(x + w * 0.66)} ${f1(b - h * 0.46)}C${f1(x + w * 0.8)} ${f1(b - h * 0.3)} ${f1(x + w * 0.9)} ${f1(b - h * 0.1)} ${f1(x + w)} ${b}Z`;
+const PK = ring(4).map((i) => ({x: 120 + i * 240 + r(-30, 30), w: r(120, 170), h: r(190, 330)})), PN = ring(5).map((i) => ({x: 150 + i * 390 + r(-50, 50), w: r(170, 240), h: r(300, 470)}));
+const wv = (y: number, a: number, n: number, P: number, ph = 0) => `M-10 ${H + 10}${ring(33).map((i) => `L${f1((i / 32) * (P + 20) - 10)} ${f1(y + a * Math.sin(((i / 32) * (P + 20) - 10) / P * Math.PI * 2 * n + ph))}`).join('')}L${P + 10} ${H + 10}Z`;
+const Ridge: React.FC<{k: {x: number; w: number; h: number}; b: number; f: string}> = ({k, b, f}) => <g><path d={peak(k.x, k.w, k.h, b)} fill={`url(#${f})`} stroke="#b78a3c" strokeWidth={2} />{ring(7).map((i) => { const q = (i + 1) / 8, x = k.x - k.w * 0.62 + q * k.w * 1.1; const top = b - k.h * (0.92 - Math.abs(q - 0.45) * 1.05); return <path key={i} d={`M${f1(x)} ${f1(top)}c${f1(-6 - i)} ${f1(k.h * 0.16)} ${f1(9)} ${f1(k.h * 0.22)} ${f1(-4)} ${f1(k.h * 0.4)}`} stroke="#0e4a52" strokeWidth={2} fill="none" opacity={0.35} />; })}</g>;
+const Tree: React.FC<{x: number; y: number; s: number; t: number}> = ({x, y, s, t}) => <g transform={`translate(${x} ${y}) scale(${s}) rotate(${f1(1.5 * wave(t, 2, x / 500))})`}><path d="M-4 0C-2 -40 -14 -60 -6 -96L2 -96C0 -60 8 -40 6 0Z" fill="#4b3324" />{[[-28, -96, 30], [22, -104, 34], [-4, -132, 36]].map(([a, b, q], i) => <g key={i}><ellipse cx={a} cy={b} rx={q * 1.25} ry={q * 0.7} fill={i % 2 ? '#2c7a5c' : '#1f6650'} stroke="#c9a04e" strokeWidth={1.6} />{ring(5).map((k) => <circle key={k} cx={a + (k - 2) * q * 0.42} cy={b - 3 + (k % 2) * 8} r={3} fill="#f3a7ae" />)}</g>)}</g>;
+const FLW = ring(520).map(() => { const y = 800 + 290 * r() ** 0.8; return [r(1920), y, (1.6 + (y - 800) / 58) * r(0.7, 1.3), Math.floor(r(3))]; });
+const HS = ring(3).map((i) => [260 + i * 640, 752 + (i % 2) * 14, 0.9 + 0.2 * (i % 2)]);
+export const X0612CanolaRiver: React.FC = () => { const t = useT(); return (
+  <AbsoluteFill style={{background: '#e9d6a8'}}><Svg>
+    <defs><LG id="s" s={['#d9bf86', '#ecdbb0', '#f4e9c9']} /><LG id="p1" s={['#3f9a9c', '#7fc0ac', '#e5dcb0']} /><LG id="p2" s={['#125d79', '#2f9486', '#a8c98e']} /><LG id="rv" s={['#8cc4bd', '#3d8f9a']} /><LG id="f" s={['#f2c12c', '#eab016', '#d8930d']} /><LG id="m" s={[[0, '#f6ecd0', 0], [0.5, '#f6ecd0', 0.9], [1, '#f6ecd0', 0]]} /></defs>
+    <rect width={1920} height={H} fill="url(#s)" /><circle cx={1500} cy={210} r={70} fill="#d5452f" />
+    <Pan P={960} t={t}>{PK.map((k, i) => <Ridge key={i} k={k} b={660} f="p1" />)}</Pan><rect y={520} width={1920} height={190} fill="url(#m)" />
+    <Pan P={960} t={t}>{[[180, 330, 0.8], [690, 250, 1.05]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><path d={CLOUD} fill="#fbf3dc" stroke="#b78a3c" strokeWidth={2.4} /><path d={SWIRL} fill="none" stroke="#b78a3c" strokeWidth={2.4} /></g>)}</Pan>
+    <Pan P={1920} t={t}>{PN.map((k, i) => <Ridge key={i} k={k} b={770} f="p2" />)}<rect x={-2} y={640} width={1924} height={150} fill="url(#m)" opacity={0.8} />
+      <path d={wv(770, 16, 2, 1920)} fill="#8fae4a" stroke="#b78a3c" strokeWidth={2} />{HS.map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><rect x={-46} y={-34} width={92} height={40} fill="#f7efdb" stroke="#6b4a2c" strokeWidth={2} /><path d="M-64 -30C-44 -40 -36 -52 -30 -66H30C36 -52 44 -40 64 -30Z" fill="#3d4a50" stroke="#b78a3c" strokeWidth={2} /><rect x={-10} y={-20} width={20} height={26} fill="#a33a2a" /></g>)}{[[90, 772, 1], [470, 770, 1.25], [1130, 775, 1.1], [1390, 768, 0.9], [1780, 778, 1.3]].map(([x, y, s], i) => <Tree key={i} x={x} y={y} s={s} t={t} />)}
+      <path d={wv(800, 10, 3, 1920, 1)} fill="url(#f)" /><path d={`M-10 905C300 860 420 980 760 960S1240 850 1500 880S1800 925 1930 905V985C1700 1000 1500 950 1260 970S900 1060 640 1050S200 950 -10 985Z`} fill="url(#rv)" stroke="#c9a04e" strokeWidth={3} />
+      {ring(9).map((i) => <path key={i} d={`M${60 + i * 210} ${935 + 28 * Math.sin(i * 1.4)}q30 -10 60 0t60 0`} stroke="#eaf6ee" strokeWidth={2.5} fill="none" opacity={0.6} />)}
+      <g transform={`translate(1010 ${f1(948 + 4 * wave(t, 2))})`}><path d="M-74 -8C-40 10 40 10 78 -12C60 22 -50 24 -74 -8Z" fill="#6a3b22" stroke="#2d1a10" strokeWidth={2} /><path d="M-30 -2C-30 -40 24 -40 26 -2Z" fill="#c99a52" stroke="#6b4a2c" strokeWidth={2} /></g>
+      {FLW.map(([x, y, s, k], i) => { const w = y > 850 + 0 && Math.abs(y - (945 + 45 * Math.sin(x / 300))) < 62; return w ? null : <circle key={i} cx={f1(x)} cy={f1(y)} r={f1(s)} fill={['#ffe25a', '#fff0a0', '#a8a62a'][k]} />; })}</Pan>
+  </Svg><Fibre o={0.18} /><Grain o={0.1} dark /></AbsoluteFill>); };

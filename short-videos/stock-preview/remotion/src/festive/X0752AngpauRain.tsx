@@ -1,0 +1,10 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {TAU, wave} from '../lib';
+import {ball, GL, Item, M, RX, RY, RZ, S, T, V} from './k13gl';
+import {ENV, ENVT} from './k16';
+import {fr, Grain, ring, rnd, Vig} from './k13';
+const r = rnd(752), E = ring(46).map((i) => { const z = i < 6 ? r(2.2, 4) : r(-9, 1.5), side = i % 2 ? 1 : -1, sp = (11 - z) * 0.62; return {x: side * r(0.24 * sp + 0.35, 0.92 * sp), z, p: fr(i * 0.618), k: 1, a: [r(TAU), r(TAU), r(TAU)], n: [1 + Math.floor(r(2)), Math.floor(r(-2, 3)), 0], w: r(0.1, 0.4), c: ['#e02229', '#c4161f', '#f03c34', '#a80f1a'][Math.floor(r(4))]}; }), D = ring(70).map(() => ({x: r(-9, 9), z: r(-8, 3), p: r(), s: r(0.02, 0.05), a: r(TAU)})), DM = ball(5, 4);
+const draw = (t: number) => { const it: Item[] = []; E.forEach((e) => { const H2 = (11.5 - e.z) * 0.36 + 1.6, q = fr(t * (e.z > 1.5 ? 2 : 1) + e.p), f = Math.max(0.28, Math.min(1, 1 - (-e.z - 1) / 11)); const c = [parseInt(e.c.slice(1, 3), 16) / 255, parseInt(e.c.slice(3, 5), 16) / 255, parseInt(e.c.slice(5), 16) / 255].map((v, j) => (v ** 2.2) * f + (1 - f) * [0.34, 0.012, 0.02][j]) as V; it.push({m: ENV, x: M(T(e.x + e.w * wave(t, 1, e.p), H2 * (1 - 2 * q), e.z), RZ(e.a[2] + 0.4 * wave(t, 1, e.p)), RX(e.a[0] + TAU * t * e.n[0]), RY(e.a[1] + TAU * t * e.n[1])), c, rough: 0.5, coat: 0.3, tex: 9, noShadow: true}); }); D.forEach((d) => { const q = fr(t * 2 + d.p); it.push({m: DM, x: M(T(d.x + 0.3 * wave(t, 1, d.p), 5.5 - 11 * q, d.z), RX(d.a + TAU * t * 3), S(d.s, d.s * 0.15, d.s)), c: '#ffc94a', metal: 1, rough: 0.2, noShadow: true}); });
+  return {eye: [0, 0, 11.5] as V, at: [0, 0, 0] as V, fov: 38, light: [-0.3, 0.9, 0.8] as V, li: 1.5, sky: '#ffd9c0', gnd: '#7a0a12', amb: 0.62, sr: 8, items: it}; };
+export const X0752AngpauRain: React.FC = () => (<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%,#e5322f 0%,#b8141d 45%,#6d0812 100%)'}}><GL draw={draw} tex={ENVT} /><Grain o={0.05} /><Vig o={0.3} c="40,0,6" /></AbsoluteFill>);

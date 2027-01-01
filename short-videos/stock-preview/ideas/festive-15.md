@@ -1,0 +1,51 @@
+# festive-15: makanan CNY (X0701–X0750)
+- X0701-DumplingPleat: satu jiaozi dilipat | kulit menutup, kelim terbentuk, buka semula | meja bertepung | tiga suku | claymation 3D | krim, hijau, merah | kanan
+- X0702-DumplingBoil: jiaozi dalam periuk mendidih | timbul tenggelam, buih | dapur | atas | top-down SVG | krim, biru, putih | kiri
+- X0703-BaoBasket: pau kukus dalam bakul buluh | mengembang, penutup terangkat, wap | kaunter | hadapan | 3D lembut | putih, buluh, merah | kanan
+- X0704-YeeSangToss: yee sang dilambung penyepit | jalur sayur warna naik dan jatuh | pinggan bulat | sisi | zarah kanvas 3D | oren, hijau, ungu, merah | atas
+- X0705-GongfuPour: teko tanah liat Yixing menuang teh ke cawan | aliran teh, cawan bergilir | dulang buluh | sisi | seramik 3D | coklat, ambar | kiri
+- X0706-SteamedFish: ikan kukus halia daun bawang | wap, minyak panas dituang mendesir | pinggan bujur | atas | gouache | perak, hijau, merah | bawah
+- X0707-TwinHotpot: steamboat dua kuah | kuah mendidih, bahan berpusing | meja bulat | atas | vektor cecair | merah, putih, emas | kanan
+- X0708-NianGaoSlice: kuih bakul dihiris | hirisan rebah dan tegak semula, karamel berkilat | daun pisang | tiga suku | 3D subsurface | karamel, hijau, merah | kiri
+- X0709-PineappleTarts: tart nenas berbaris atas tali sawat | bergerak, jem ditekan | kilang mini | isometrik | isometrik 3D | kuning, emas, merah | atas
+- X0710-LoveLetterPress: kuih kapit dalam acuan besi | acuan buka tutup, kuih digulung | bara arang | sisi | gouache malam | keemasan, hitam | kanan
+- X0711-SpringRollFry: popia goreng dalam minyak | berguling, buih minyak | keratan kuali | sisi | keratan rentas | emas, ambar | atas
+- X0712-LongevityNoodles: mi panjang umur ditarik penyepit | helai naik membentuk gelombang | mangkuk merah | sisi | garis selanjar | kuning, merah | kiri kanan
+- X0713-TangyuanFloat: tangyuan pastel dalam sirap halia | terapung, hijau merah putih berputar | mangkuk lutsinar | tiga suku atas | 3D lembut | pastel, ambar | kiri
+- X0714-RoastDuckWindow: itik panggang tergantung di tingkap kedai | berayun, minyak menitis, lampu | tingkap kedai | hadapan | risograph | perang, oren, teal | bawah
+- X0715-TreasurePotLayers: poon choi lapisan laut | lapisan terangkat satu satu dan turun | latar merah | sisi | exploded view 3D | pelbagai, tanah liat | kiri
+- X0716-RadishCakePan: kuih lobak digoreng | terbalik sendiri, percikan | kuali | atas | pop art halftone | kuning, biru, merah | kanan
+- X0717-PrawnPair: sepasang udang galah merah | melentik berhadapan seperti menari | panel bulat | hadapan | gunting kertas | merah, krim | tengah
+- X0718-AbalonePearl: cangkerang abalon | kilau pelangi mengalir, mutiara berguling | dulang hitam | atas | mother-of-pearl | teal, ungu, hitam | kanan
+- X0719-TogetherTray: dulang lapan segi manisan | penutup berpusing, ruang terisi | meja | atas | 3D lacquer | merah, emas, pelbagai | kiri
+- X0720-TanghuluSticks: buah hawthorn bersalut gula | cucuk berputar, sirap berkilat mengalir | gerai salji | dekat | kaca gula 3D | merah, putih | kanan
+- X0721-EightTreasureRice: nasi lapan khazanah berbentuk kubah | mangkuk terangkat, permata buah | pinggan | hadapan | time-lapse 3D | putih, merah, ungu | kiri
+- X0722-WokFlame: kuali melambung nasi atas api | nasi berputar di udara, api menjilat | dapur gelap | sisi | komik garis tebal | oren, hitam, kuning | kiri
+- X0723-TeaLeafUnfurl: daun teh membuka dalam gelas | daun naik turun, warna merebak | gelas tinggi | makro | cat air | hijau, ambar muda | kanan
+- X0724-TeaSteamCranes: wap teh membentuk burung | wap bertukar bentuk naik | meja kayu | sisi | dakwat cina | hitam, kelabu, merah bata | kanan
+- X0725-MahuaTwist: doh pintal mahua | pintalan berputar memanjang | latar biru tua | dekat | 3D tali doh | emas, biru tua | atas
+- X0726-SesameBalls: bebola bijan jian dui | mengembang dalam minyak, bijan berputar | dekat | makro | makro 3D | emas, hitam | kanan
+- X0727-ArrowheadChips: kerepek ngaku ubi keladi cina | kepingan melengkung berputar dalam grid | corak | atas | corak geometri | kuning emas, merah | penuh
+- X0728-ShiitakeStar: cendawan shiitake berbintang | cendawan tumbuh dan berputar | balak | sisi | linocut | coklat, krim, hijau | kiri
+- X0729-RedCrabPlatter: ketam merah atas pinggan ombak | penyepit melambai, ombak bergerak | pinggan | atas | cetakan blok kayu | merah, biru | kiri
+- X0730-ChestnutRoast: berangan dipanggang dalam pasir hitam | melompat dan merekah | latar merah | sisi | pixel art | coklat, merah | atas
+- X0731-SoupDumplingCut: xiaolongbao keratan rentas berisi sup | sup berkocak, wap | sudu | sisi | keratan rentas | krim, ambar | kanan
+- X0732-ChopstickGrid: penyepit merah emas bersilang | berputar membentuk bintang dan grid | latar krim | atas | geometri minimal | merah, emas, krim | tengah
+- X0733-ReunionTable: meja makan besar keluarga dengan dulang putar | hidangan berputar, kerusi kosong | ruang makan | atas condong | isometrik 3D | kayu, merah, pelbagai | kiri
+- X0734-ClaypotCharcoal: nasi claypot atas anglo arang | api menari, penutup bergegar, wap | kaki lima malam | hadapan | poster retro | bata, oren, biru | atas
+- X0735-SoySpiral: kicap dan minyak cili berpusar | dua cecair berpilin yin yang | piring | atas | cecair marmar | coklat hitam, merah | tepi
+- X0736-RiceWineJar: tempayan arak beras bertutup kain merah | menuang ke mangkuk, riak | kedai lama | sisi | impasto lukisan minyak | tanah, merah, ambar | kiri
+- X0737-SalmonRose: hirisan salmon tersusun jadi mawar | hirisan berputar mengembang | ais | atas | 3D kelopak | salmon, hijau, ais | kanan
+- X0738-AlmondCookieTray: biskut badam di atas dulang | keperangan, merekah, dulang berputar | ketuhar | tiga suku | 3D subsurface | kuning, perang | kiri
+- X0739-NineLayerCake: kuih lapis sembilan warna | lapisan jatuh bertindan, dipotong | pinggan | sisi | vektor flat | pelangi merah pink hijau | kanan
+- X0740-WaxedSausage: lap cheong dijemur di beranda | berayun ikut angin | bumbung bandar lama | sisi | cat air gouache | merah perang, biru | kiri
+- X0741-TortoiseMould: kuih ku merah dan acuan kayu | acuan mengecap, kuih muncul | daun pisang | atas | claymation 3D | merah, hijau, kayu | kanan
+- X0742-WinterMelonTureen: labu kundur berukir jadi mangkuk sup | berputar, wap, ukiran bercahaya | alas kayu | hadapan | jed lut cahaya 3D | putih, hijau | kiri
+- X0743-PuffedRiceBlast: bertih beras meletup dari periuk tekanan | bijirin terbang, asap | jalan lama | sisi | komik garis tebal | putih, kelabu, merah | atas
+- X0744-RiceMallet: tukul kayu menumbuk pulut | tukul naik turun, doh memantul | halaman | isometrik | isometrik 3D | putih, kayu, hijau | kanan
+- X0745-WontonGoldfish: wantan berenang seperti ikan emas | ekor kulit beralun dalam sup | mangkuk | atas | cat air | krim, oren, hijau | kiri
+- X0746-BakKwaGrill: bak kwa kepingan manis atas panggangan arang | terbalik, sayu berkilat, asap | panggangan | tiga suku | toon 3D | merah perang, oren | atas
+- X0747-TeaEggMarble: telur teh bercorak retak marmar | berputar enam lipatan | papan hitam | atas | kaleidoskop | perang, krim, hitam | penuh
+- X0748-DumplingMoons: dumpling mengorbit mangkuk sup sebagai planet | orbit, buih bintang | angkasa | sisi | sci-fi surreal 3D | ungu, krim, emas | kiri
+- X0749-NightHawkerStall: gerai makanan malam beroda | wap, lampu berkelip, periuk | jalan hujan | isometrik | neon isometrik | pink, teal, kuning | kanan
+- X0750-FeastDoodle: corak doodle makanan perayaan | ikon menari di tempat, corak menatal | corak | hadapan | doodle garis | merah, krim | penuh
