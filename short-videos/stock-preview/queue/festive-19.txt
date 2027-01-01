@@ -28,3 +28,13 @@ X0927-MandarinDuckWake
 X0928-MagpiesBareBranch
 X0929-RobeSunWaves
 X0930-FirebirdFeathers
+X0931-QilinCloudWalk
+X0932-TravertinePools
+X0933-PandaSnowBranch
+X0934-RedPandaTail
+X0935-SikaDeerPines
+X0936-FiveRedBats
+X0937-YakSnowPass
+X0938-LingzhiForest
+X0939-InkWaterfall
+X0940-ScrollWaveOcean
