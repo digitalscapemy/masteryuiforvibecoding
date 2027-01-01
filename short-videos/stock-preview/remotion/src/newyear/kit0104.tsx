@@ -168,3 +168,10 @@ export const Dig: React.FC<{g: Glyph[]; w: number; c: string; dx?: number; dy?: 
   <>{g.map((q) => <path key={q.i} d={q.d} transform={`translate(${q.x + dx} ${q.y + dy}) scale(${q.s})`} fill="none" stroke={c} strokeWidth={w / q.s} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={strokeDasharray === undefined ? undefined : String(strokeDasharray).split(' ').map((v) => +v / q.s).join(' ')} strokeDashoffset={strokeDashoffset === undefined ? undefined : +strokeDashoffset / q.s} {...p} />)}</>
 );
 export const Svg: React.FC<{children: React.ReactNode}> = ({children}) => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{children}</svg>;
+/** Piksel digit: 5x7 dan 3x5; on(c,r) untuk susunan "2028" dengan jarak 1 lajur. */
+const PX5: Record<string, string[]> = {'2': ['01110', '10001', '00001', '00110', '01000', '10000', '11111'], '0': ['01110', '10001', '10001', '10001', '10001', '10001', '01110'], '8': ['01110', '10001', '10001', '01110', '10001', '10001', '01110']};
+const PX3: Record<string, string[]> = {'2': ['111', '001', '111', '100', '111'], '0': ['111', '101', '101', '101', '111'], '8': ['111', '101', '111', '101', '111']};
+const PXB: Record<string, string[]> = {'2': ['11111', '00001', '00001', '11111', '10000', '10000', '11111'], '0': ['11111', '10001', '10001', '10001', '10001', '10001', '11111'], '8': ['11111', '10001', '10001', '11111', '10001', '10001', '11111']};
+export const pix = (big: boolean | 'sq' = true, gap = 1, txt = '2028') => { const F = big === 'sq' ? PXB : big ? PX5 : PX3, w = big ? 5 : 3, h = big ? 7 : 5; return {cols: txt.length * (w + gap) - gap, rows: h, on: (c: number, r: number) => { if (c < 0 || r < 0 || r >= h) return false; const i = Math.floor(c / (w + gap)), k = c - i * (w + gap); return i < txt.length && k < w && F[txt[i]][r][k] === '1'; }}; };
+/** Kabur warna heks ke rgba. */
+export const rgba = (h: string, a: number) => `rgba(${parseInt(h.slice(1, 3), 16)},${parseInt(h.slice(3, 5), 16)},${parseInt(h.slice(5, 7), 16)},${a})`;

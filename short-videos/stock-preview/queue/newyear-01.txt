@@ -8,3 +8,13 @@ N0007-PopcornBurst
 N0008-IceBlock
 N0009-JellyWobble
 N0010-PretzelDough
+N0011-SprinkleIcing
+N0012-DonutDigits
+N0013-CoffeeBeans
+N0014-WaffleSyrup
+N0015-PizzaPepperoni
+N0016-RockCandy
+N0017-CheeseWedge
+N0018-MacaronStack
+N0019-GrapeCluster
+N0020-SourdoughScore
