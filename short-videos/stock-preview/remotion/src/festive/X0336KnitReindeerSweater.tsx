@@ -1,0 +1,19 @@
+import React, {useRef, useLayoutEffect} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W} from '../lib';
+
+const cl = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const lp = (a: number, b: number, k: number) => a + (b - a) * k;
+const mix = (a: string, b: string, k: number) => { const p = (h: string, i: number) => parseInt(h.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lp(p(a, i), p(b, i), cl(k))).toString(16).padStart(2, '0')).join(''); };
+/** Kanvas 4K deterministik; dilukis semula setiap frame, koordinat 1920x1080. */
+const Cv: React.FC<{draw: (c: CanvasRenderingContext2D) => void; style?: React.CSSProperties}> = ({draw, style}) => { const ref = useRef<HTMLCanvasElement>(null); useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); c.globalAlpha = 1; draw(c); }); return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', left: 0, top: 0, width: W, height: H, ...style}} />; };
+
+/** corak rusa pada kait bulu | piksel kait berlari | kain kait | depan | knit | merah, krim | corak penuh */
+export const X0336KnitReindeerSweater: React.FC = () => {
+  const t = useT();
+  const cw = 30, ch = 24, nx = 66, ny = 47, R2 = '#b3202c', Cc = '#f6ead2', Gg = '#1f5a46', F1 = ['...........x.x.x.', '............xxx..', '...........x.x.x.', '............xxx..', '.............xxx.', '.............xxxx', '............xxx..', '...........xxx...', '.xxxxxxxxxxxx....', 'xxxxxxxxxxxx.....', '.xxxxxxxxxxx.....', '.xx.xx...xx.x....', '.x...x...x...x...', 'x.....x.x.....x..'], F2 = ['...........x.x.x.', '............xxx..', '...........x.x.x.', '............xxx..', '.............xxx.', '.............xxxx', '............xxx..', '...........xxx...', '.xxxxxxxxxxxx....', 'xxxxxxxxxxxx.....', '.xxxxxxxxxxx.....', '..xxx....xxx.....', '...x......x......', '...xx.....xx.....'], sn = ['..x..', 'x.x.x', '.xxx.', 'x.x.x', '..x..'];
+  const st = Math.floor(t * 66), fr2 = Math.floor(t * 22) % 2;
+  const col = (i: number, j: number): string => { const m = (a: number, b: number) => ((a % b) + b) % b; if (j < 2 || (j >= 44)) return m(i + j, 2) ? Cc : Gg; if (j === 3 || j === 43) return Cc; if (j >= 5 && j < 9) return m(i + [0, 1, 2, 1][j - 5] , 4) === 0 || m(i - [0, 1, 2, 1][j - 5], 4) === 0 ? Cc : R2; if (j >= 38 && j < 42) return m(i + [0, 1, 2, 1][j - 38], 4) === 0 || m(i - [0, 1, 2, 1][j - 38], 4) === 0 ? Cc : R2; if (j === 11 || j === 36) return Gg; if (j >= 17 && j < 31) { const q = m(i - st, 22), s = (fr2 ? F1 : F2)[j - 17]; return s[q] === 'x' ? Cc : R2; } const a = j >= 12 && j < 17 ? j - 12 : j >= 31 && j < 36 ? j - 31 : -1; if (a >= 0) { const q = m(i + (j < 20 ? 0 : 6) + (j < 20 ? Math.floor(t * 12) : -Math.floor(t * 12)), 12); return q < 5 && sn[a][q] === 'x' ? '#8fd0c0' : R2; } return R2; };
+  const draw = (c: CanvasRenderingContext2D) => { c.fillStyle = '#5c0c16'; c.fillRect(0, 0, W, H); for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) { const b = col(i, j), x = i * cw - 20 + 3 * Math.sin(j * 0.3 + TAU * t), y = j * ch - 24 + 4 * Math.sin(i * 0.16 + TAU * t); for (const s of [-1, 1]) { c.save(); c.translate(x + cw / 2 + s * 6.6, y + ch / 2); c.rotate(s * -0.5); c.fillStyle = mix(b, '#000000', 0.34); c.beginPath(); c.ellipse(0, 3, 7.6, 16.5, 0, 0, TAU); c.fill(); c.fillStyle = b; c.beginPath(); c.ellipse(0, 0, 7, 16, 0, 0, TAU); c.fill(); c.fillStyle = mix(b, '#ffffff', 0.3); c.beginPath(); c.ellipse(-1.6, -2, 1.9, 11, 0, 0, TAU); c.fill(); c.restore(); } } const g = c.createRadialGradient(960, 480, 300, 960, 540, 1200); g.addColorStop(0, 'rgba(255,240,220,.12)'); g.addColorStop(1, 'rgba(40,0,10,.5)'); c.fillStyle = g; c.fillRect(0, 0, W, H); };
+  return <AbsoluteFill style={{background: '#5c0c16'}}><Cv draw={draw} /></AbsoluteFill>;
+};

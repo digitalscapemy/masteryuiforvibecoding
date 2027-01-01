@@ -1,0 +1,30 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const N = (n: number) => Array.from({length: n}, (_, i) => i);
+const cl = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const lp = (a: number, b: number, k: number) => a + (b - a) * k;
+const mix = (a: string, b: string, k: number) => { const p = (h: string, i: number) => parseInt(h.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lp(p(a, i), p(b, i), cl(k))).toString(16).padStart(2, '0')).join(''); };
+const P = (pts: number[][], z = true) => 'M' + pts.map((p) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join('L') + (z ? 'Z' : '');
+/** Senarai n nombor rawak tetap, k lajur. */
+const rnd = (s: number, n: number, k = 4) => { const r = mulberry32(s); return N(n).map(() => N(k).map(() => r())); };
+const Stops = (s: string) => s.split(',').map((q, i) => { const [o, c, a] = q.trim().split(' '); return <stop key={i} offset={o} stopColor={c} stopOpacity={a ?? 1} />; });
+/** Gradient linear: s = "offset warna [opacity], ..."; v menegak; d = "x1 y1 x2 y2". */
+const G: React.FC<{id: string; s: string; v?: boolean; d?: string; u?: boolean}> = ({id, s, v, d, u}) => { const [x1, y1, x2, y2] = d ? d.split(' ') : v ? [0, 0, 0, 1] : [0, 0, 1, 0]; return <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{Stops(s)}</linearGradient>; };
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <AbsoluteFill style={{background: bg}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>{children}</svg></AbsoluteFill>;
+
+/** giring terbang dalam ngarai batu merah | dinding ngarai bergerak lapisan | ngarai bersalji | belakang | low-poly | oren, ungu | atas */
+export const X0338CanyonSleigh: React.FC = () => {
+  const t = useT();
+  const hz = 430, pr = (x: number, y: number, z: number) => [960 + (x * 620) / z, hz + (y * 620) / z], n = 15, dz = 0.62, z0 = fr(t * 15) * dz, sh = Math.floor(t * 15), rw = React.useMemo(() => rnd(77, 15, 12), []), at = (i: number) => rw[((i % 15) + 15) % 15];
+  const sld = (i: number) => { const z = 0.55 + (i * dz - z0) + dz; return Math.max(0.1, z); }, bend = (i: number) => 0.5 * Math.sin(((i + sh) / 15) * TAU), xs = (i: number, s: number, lv: number) => { const r = at(i + sh); return s * ([0.62, 0.86, 1.05, 1.5][lv] + 0.3 * r[lv + (s > 0 ? 0 : 4)]) + bend(i) * cl((i - z0 / dz) / 6) * 0.7; }, ys = (i: number, s: number, lv: number) => { const r = at(i + sh); return [0.52, 0.12, -0.34, -0.74][lv] - (lv ? 0.22 : 0) * r[lv + (s > 0 ? 4 : 0)]; };
+  const fog = (c: string, z: number) => mix(c, '#ffb58a', cl((z - 1.2) / 7.5)), fc: {z: number; e: React.ReactNode}[] = [];
+  for (let i = -2; i < n - 1; i++) { const a = sld(i), b = sld(i + 1); if (b <= 0.1) continue; const r = at(i + sh); for (const s of [-1, 1]) for (let l = 0; l < 3; l++) { const A = pr(xs(i, s, l), ys(i, s, l), a), B = pr(xs(i + 1, s, l), ys(i + 1, s, l), b), C = pr(xs(i + 1, s, l + 1), ys(i + 1, s, l + 1), b), D = pr(xs(i, s, l + 1), ys(i, s, l + 1), a), c1 = s < 0 ? ['#a8422f', '#c9583a', '#e0764a'][l] : ['#6b2f52', '#8a3f5a', '#a8505c'][l]; fc.push({z: b, e: <g key={`${i}${s}${l}`}><path d={P([A, B, D])} fill={fog(mix(c1, '#000000', 0.16 * r[8 + l]), a)} stroke={fog(mix(c1, '#000000', 0.16 * r[8 + l]), a)} strokeWidth={1.5} /><path d={P([B, C, D])} fill={fog(mix(c1, '#ffffff', 0.12 * r[9]), a)} stroke={fog(mix(c1, '#ffffff', 0.12 * r[9]), a)} strokeWidth={1.5} />{l === 2 && <path d={P([C, D, [D[0] + (A[0] - D[0]) * 0.3, D[1] + (A[1] - D[1]) * 0.24], [lp(C[0], B[0], 0.34), lp(C[1], B[1], 0.3)]])} fill={fog('#ffffff', a)} />}</g>}); } const F = [pr(xs(i, -1, 0), 0.52, a), pr(xs(i, 1, 0), 0.52, a), pr(xs(i + 1, 1, 0), 0.52, b), pr(xs(i + 1, -1, 0), 0.52, b)]; fc.push({z: b + 0.01, e: <g key={`f${i}`}><path d={P([F[0], F[1], F[2]])} fill={fog('#e6e0f5', a)} stroke={fog('#e6e0f5', a)} strokeWidth={2} /><path d={P([F[0], F[2], F[3]])} fill={fog('#f7f3ff', a)} stroke={fog('#f7f3ff', a)} strokeWidth={2} /></g>}); }
+  const sx = 960 + 70 * wave(t, 1, 0.2), sy = 640 + 22 * wave(t, 2), rl = -7 * wave(t, 1, 0.45);
+  return <Sv bg="#ff9f6b"><defs><G id="b" v s="0 #5a3a8c, .22 #b0588f, .4 #ff9f6b, 1 #ffd0a0" /></defs><rect width={W} height={H} fill="url(#b)" /><path d="M960 250L1040 290L1060 380L1000 450L910 446L862 370L884 288Z" fill="#fff0c4" /><path d="M960 250L1040 290L1000 450L910 446Z" fill="#fff8de" />{fc.sort((p, q) => q.z - p.z).map((q) => q.e)}
+    <ellipse cx={sx} cy={900} rx={170} ry={18} fill="#8f7fc0" opacity={0.4} /><g transform={`translate(${sx} ${sy}) rotate(${rl})`}>{[-62, 62].map((x, i) => <g key={x} transform={`translate(${x} ${-92 + 7 * wave(t, 9, i / 2)})`}><path d="M-30 -10L0 -34L30 -10L24 40L0 54L-24 40Z" fill="#7a4630" /><path d="M0 -34L30 -10L24 40L0 54Z" fill="#5f3423" /><path d="M-10 54L0 34L10 54L0 66Z" fill="#f3e2c8" /><path d="M-14 -50L0 -66L14 -50L0 -30Z" fill="#8a5238" /><path d="M-8 -58L-34 -92L-30 -112M-26 -82L-46 -92M8 -58L34 -92L30 -112M26 -82L46 -92" stroke="#f0cf9a" strokeWidth={6} fill="none" /></g>)}<path d="M-62 -60L-90 40M62 -60L90 40" stroke="#f0cf9a" strokeWidth={4} /><path d="M-76 30L-50 -46L0 -60L40 -40L76 30Z" fill="#3f8f9a" /><path d="M0 -60L40 -40L76 30H10Z" fill="#2f7480" /><path d="M-56 -10L-20 -34L4 -10L-10 34H-50Z" fill="#ffcf5a" /><path d="M-20 -34L4 -10L-10 34H-26Z" fill="#e0a93a" /><path d="M-130 10L-110 120L0 142V30Z" fill="#e0343f" /><path d="M130 10L110 120L0 142V30Z" fill="#b3202f" /><path d="M-130 10L0 30L130 10L120 30L0 52L-120 30Z" fill="#ffcf5a" /><path d="M-104 120L-120 168M104 120L120 168" stroke="#ffcf5a" strokeWidth={8} /><path d="M-146 168H-96M96 168H146" stroke="#ffcf5a" strokeWidth={11} /></g>
+    {rnd(8, 60, 4).map((q, i) => { const u = fr(q[1] + t * 3), a = q[0] * TAU, d = 30 + 1300 * u * u; return <circle key={i} cx={960 + d * Math.cos(a)} cy={430 + d * Math.sin(a)} r={1 + 9 * u * u} fill="#fff" opacity={0.85 * Math.sin(u * Math.PI)} />; })}
+  </Sv>;
+};

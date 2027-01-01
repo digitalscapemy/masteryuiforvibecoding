@@ -28,3 +28,13 @@ X0327-SnowyDeliveryVan
 X0328-ParcelSpiralChute
 X0329-AirshipParcels
 X0330-HearthSnackPlate
+X0331-TracksInSnow
+X0332-ParkedRoofSleigh
+X0333-HarnessBells
+X0334-ReindeerCarouselPaper
+X0335-OrigamiReindeer
+X0336-KnitReindeerSweater
+X0337-SleighCoaster
+X0338-CanyonSleigh
+X0339-ReindeerGym
+X0340-WobblyHatTower
