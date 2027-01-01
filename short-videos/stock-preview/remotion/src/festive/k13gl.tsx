@@ -180,7 +180,7 @@ const render = (S0: St, s: Scene, w: number, h: number) => {
   const sx = Math.max(0, Math.floor(bx[0]) - 4), sy = Math.max(0, Math.floor(bx[1]) - 4), ex = Math.min(w, Math.ceil(bx[2]) + 4), ey = Math.min(h, Math.ceil(bx[3]) + 4);
   g.bindFramebuffer(g.READ_FRAMEBUFFER, S0.fb); g.bindFramebuffer(g.DRAW_FRAMEBUFFER, null); g.blitFramebuffer(0, 0, w, h, 0, 0, w, h, g.COLOR_BUFFER_BIT, g.NEAREST); g.enable(g.SCISSOR_TEST); g.scissor(sx, sy, Math.max(0, ex - sx), Math.max(0, ey - sy));
   g.bindFramebuffer(g.FRAMEBUFFER, null); g.useProgram(S0.fx); g.bindTexture(g.TEXTURE_2D, S0.ft); g.uniform2f(g.getUniformLocation(S0.fx, 'px'), 1 / w, 1 / h); g.disable(g.BLEND); g.disable(g.DEPTH_TEST); g.viewport(0, 0, w, h); g.drawArrays(g.TRIANGLES, 0, 3); g.disable(g.SCISSOR_TEST); g.depthMask(true);
-  for (const [m, c] of cache) if (m.dyn) { g.deleteVertexArray(c[0]); g.deleteBuffer(c[1]); g.deleteBuffer(c[2]); cache.delete(m); }
+  const used = new Set(s.items.map((i) => i.m)); for (const [m, c] of cache) if (m.dyn || (m !== PLANE && !used.has(m))) { g.deleteVertexArray(c[0]); g.deleteBuffer(c[1]); g.deleteBuffer(c[2]); cache.delete(m); }
 };
 /** tex: isi fungsi GLSL tex(id,p,uv,c,r,m,n,e); dipanggil bila item.tex > 0 */
 export const GL: React.FC<{draw: (t: number) => Scene; tex?: string; style?: React.CSSProperties}> = ({draw, tex = '', style}) => {
