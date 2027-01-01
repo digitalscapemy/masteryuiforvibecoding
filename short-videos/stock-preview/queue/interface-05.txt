@@ -18,3 +18,13 @@ U0217-FilterGrid
 U0218-WishlistHearts
 U0219-SearchLens
 U0220-PaginationTrain
+U0221-BookingSlots
+U0222-StoreLocator
+U0223-LandingRunway
+U0224-CorkStickyHeader
+U0225-PageWindTunnel
+U0226-HighwayBillboardHero
+U0227-RecipeWebsite
+U0228-TravelPopup
+U0229-PropertyPixels
+U0230-FestivalLanding
