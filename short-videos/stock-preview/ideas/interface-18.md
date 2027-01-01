@@ -1,0 +1,52 @@
+# interface-18: kod dan pembangunan (U0851–U0900)
+
+- U0851-BonsaiBranches: bonsai dengan dahan commit berputik nod | nod mekar di hujung dahan, daun gugur | meja batu | sisi | dakwat basuh | hitam, hijau lumut | kanan
+- U0852-MetroCommits: peta metro commit dan cabang | tren titik bergerak, stesen berdenyut | kertas peta | atas | peta transit | putih, pelbagai warna | bawah
+- U0853-EditorTyping: editor abstrak menaip baris bar berwarna | bar memanjang, kursor turun | skrin gelap | hadapan | UI flat | biru malam, pelangi lembut | kanan
+- U0854-BugJar: kumbang bercahaya dalam balang kaca | kumbang merayap, sesungut bergerak | rak bengkel | still life | lukisan gradient | ambar, hijau botol | kanan
+- U0855-NetSweep: jaring rama-rama mekanikal menangkap pepijat | jaring menyapu, pepijat berpusing masuk | taman kertas | sisi | papercut | hijau, krim, merah | kiri
+- U0856-TestBulbs: barisan mentol ujian bertukar merah ke hijau | mentol menyala bergilir | papan kayu lama | hadapan | vintan krom | gelap, hijau, merah | bawah
+- U0857-MergeZipper: zip logam menyatukan dua cabang fabrik | kepala zip meluncur, gigi bercantum | fabrik dua warna | makro | tekstil | nila, koral | tepi
+- U0858-DiffPanels: dua panel perbandingan versi kod | baris dimasukkan dan dibuang, penyambung melengkung | ruang putih | hadapan | UI flat | putih, hijau, merah pudar | bawah
+- U0859-RubberDuck: itik getah menemani papan kekunci | itik mengangguk, kekunci tertekan sendiri | meja pastel | serong | clay | kuning, biru langit | kanan
+- U0860-RefactorStack: blok berselerak disusun semula menjadi modul kemas | blok melayang ke tempat, kembali longgar | lantai putih | isometrik | isometrik | ungu, oren, putih | atas
+- U0861-SpaghettiUntangle: helai kusut menjadi garis selari | simpulan terurai dari kiri ke kanan | kanvas krem | hadapan | line art | krem, lima warna | atas
+- U0862-CompilerPress: mesin penekan menukar jalur kod menjadi kiub siap | penekan turun naik, kiub keluar | kilang | sisi | poster retro | teal, oren karat | atas
+- U0863-CombAlign: sikat gergasi meluruskan garisan berombak | sikat melintas, garis jadi kemas | kertas | atas | risograph | biru, merah jambu | bawah
+- U0864-NestedScopes: skop bingkai dalam bingkai zoom tanpa henti | zum masuk berterusan | ruang abstrak | hadapan | op art | hitam, putih, kuning | tiada
+- U0865-LoopCoaster: bola berlari pada litar gelung berterusan | bola mengelilingi angka lapan mendatar timbul | ruang kelabu | serong | 3D lembut | kelabu, merah | atas
+- U0866-PlateStack: tindanan pinggan berspring untuk tolak dan ambil | pinggan atas turun naik, spring tertekan | kaunter kafe | sisi | flat vektor | pudina, putih, tembaga | kiri
+- U0867-RecursionFern: pakis rekursif membuka gulungan | pelepah melingkar terbuka berperingkat | gelap hutan | sisi | garis generatif | hijau, hitam | kiri
+- U0868-SortingBars: bar menyusun diri mengikut tinggi | bar bertukar tempat melengkung | pentas | hadapan | 3D lembut | pelangi pastel | atas
+- U0869-AbacusSteps: sempoa kayu melangkah satu arahan demi satu | manik meluncur bergilir | meja | hadapan | kayu mainan | kayu ceri, biru | atas
+- U0870-SplitKeyboard: papan kekunci berpecah bercantum dan berpisah | dua belah meluncur, kekunci beralun | meja | atas | isometrik | kelabu arang, limau | atas
+- U0871-PhosphorCursor: monitor tiub lama dengan kursor berkelip dan baris bar | baris naik, garis imbas bergerak | bilik gelap | serong | CRT fosfor | hijau fosfor, hitam | kanan
+- U0872-PunchCardReader: kad tebuk melalui pembaca mesin | kad meluncur, cahaya melalui lubang | makmal lama | sisi | vintan gradient | manila, hijau kelabu | atas
+- U0873-JacquardLoom: alat tenun menterjemah kad corak menjadi kain | sisir turun, corak kain terbentuk | bengkel tenun | hadapan | tekstil | marun, emas | tiada
+- U0874-FlowchartRun: bola melalui carta alir dengan keputusan bercabang | bola bergerak, berlian berputar | kertas pelan | atas | blueprint | biru, putih, kuning | kanan
+- U0875-ComponentDrawers: kabinet laci kecil komponen terbuka dan tutup | laci meluncur mendedahkan bentuk | bengkel | isometrik | isometrik | kayu cerah, merah | kiri
+- U0876-LateNightDesk: meja pengaturcara malam dengan cawan berwap | wap naik, skrin menatal, hujan di tingkap | bilik | hadapan | flat vektor | nila, jingga lampu | atas
+- U0877-VersionStrata: lapisan sejarah versi seperti strata batu | lapisan baru mendap di atas, fosil kod | tebing | keratan rentas | keratan rentas | oker, maroon, teal | atas
+- U0878-TapeRewind: gelendong pita berundur untuk pulih versi | gelendong berputar balik, pita berlari | konsol | hadapan | vintan krom | krem, perang, merah | bawah
+- U0879-TokenRain: kepingan token berwarna jatuh membentuk baris | zarah jatuh tersusun kemudian larut | gelap | hadapan | canvas zarah | hitam, neon pastel | kanan
+- U0880-ReviewLens: kanta pembesar meneliti baris kod bar | kanta bergerak, bar membesar dalam kanta | kertas | atas | papercut | putih, biru, kuning | bawah
+- U0881-TestPyramid: piramid lapisan ujian dibina dan berputar | lapisan jatuh ke tempat | padang pasir geometri | serong | low-poly | pasir, turquoise | kanan
+- U0882-CoverageTiles: jubin litupan memenuhi lantai | jubin berbalik daripada tanah liat ke seramik | lantai | atas | mozek | terakota, biru | tiada
+- U0883-MemoryLeakTap: paip pada modul memori menitis | titisan jatuh ke baldi berisi cahaya | dinding jubin | sisi | risograph | oren, biru | kiri
+- U0884-HeapSweeper: robot kecil menyapu blok memori usang | robot berjalan, blok hilang | lantai memori | sisi | pixel art | hijau, ungu | atas
+- U0885-DewWeb: sarang labah berembun sebagai kebergantungan pakej | embun bergetar dan berkilau | subuh | makro | canvas cahaya | kelabu hijau, perak | kiri
+- U0886-PatternSieve: ayakan menapis bentuk yang sepadan | ayak bergoyang, bentuk kecil jatuh | dapur pastel | sisi | clay | pic, biru | kanan
+- U0887-HotReload: kad antara muka berubah serta-merta apabila baris diedit | bar berubah, kad bertukar warna bentuk | skrin terbelah | hadapan | glassmorphism | ungu, biru | bawah
+- U0888-MinimapScroll: peta mini kod panjang menatal di tepi | tingkap kecil meluncur, lajur bergerak | skrin | hadapan | UI flat | putih gading, nila | kiri
+- U0889-SyntaxChandelier: pokok sintaks sebagai candelier kristal | kristal berayun dan berkilau | dewan gelap | bawah | kaca telus | hitam, champagne | bawah
+- U0890-BraidedHistory: jalinan tali cabang menjadi satu tali tebal | jalinan mengalir berterusan | latar linen | sisi | tekstil | krem, merah, biru | atas
+- U0891-CherryCommit: ceri dipetik dari satu dahan dan dicantum ke dahan lain | ceri melayang melengkung | kertas | sisi | cat air | merah, hijau, putih | bawah
+- U0892-BitCurtain: tirai manik dua warna membentuk gelombang bit | manik berbalik bergelombang | ambang pintu | hadapan | bauhaus | hitam, kuning air | tiada
+- U0893-FunctionMachine: mesin kotak menerima bentuk dan mengeluarkan bentuk lain | bentuk masuk, mesin bergetar, keluar | bilik mainan | sisi | kartun flat | oren, hijau, putih | atas
+- U0894-TurtlePlot: kura-kura robot melukis corak geometri | kura-kura bergerak, garis terhasil lalu pudar | papan lukis | atas | kapur | hijau papan, putih | kanan
+- U0895-SnapBlocks: bongkah arahan visual bercantum menjadi aturcara | bongkah meluncur masuk, berklik, terpisah | kanvas bertitik | hadapan | flat vektor | ungu muda, hijau, oren | kanan
+- U0896-PatchStitch: tampalan kain dijahit menutup lubang pepijat | jarum menjahit keliling, benang menegang | denim | makro | bordir | denim, kuning | kiri
+- U0897-TorchHunt: pancaran lampu suluh mencari kumbang tersembunyi | bulatan cahaya menyapu, kumbang lari | dinding gelap | hadapan | scratchboard | hitam, kuning pucat | kiri
+- U0898-TypeMoulds: acuan bentuk menerima hanya kepingan yang betul | kepingan turun masuk lubang sepadan | meja putar | isometrik | isometrik | biru langit, kuning, putih | atas
+- U0899-ParallelThreads: tugas selari berjalan pada lorong masa | bar bergerak, titik segerak bertemu | panel | hadapan | neon | hitam, sian, magenta | atas
+- U0900-PenPlotter: pen plotter melukis rajah litar | gantri bergerak, pen turun melukis | meja mesin | atas | line art | kertas putih, dakwat biru | kanan

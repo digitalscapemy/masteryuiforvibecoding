@@ -1,0 +1,52 @@
+# interface-17: skala, auto-scaling, beban, trafik, imbangan, uptime (U0801–U0850)
+
+- U0801-LoadSeesaw: jungkat-jungkit membawa blok pelayan dan bola beban | condong kiri kanan, blok bergelongsor mencari imbang | pentas warna rata | sisi | flat vektor | krim, jingga, biru tua | atas
+- U0802-AccordionRack: rak pelayan berlipat seperti akordion | badan mengembang bila beban naik, mengecut semula | studio lembut | hadapan | clay | merah jambu, ungu | kanan
+- U0803-MarbleSplitter: guli trafik dibahagi sama rata oleh lidah pembahagi kayu | guli bergolek ke tiga laluan bergilir | papan mainan | hadapan | kayu mainan | kayu, hijau pudina | kanan
+- U0804-ReplicaMitosis: sel teknologi membelah jadi replika | satu jadi dua jadi empat kemudian bergabung | cecair kultur | mikroskop | gradient biologi | teal gelap, kuning | kiri
+- U0805-ElasticMesh: jaring getah elastik meregang mengikut beban | titik tekan bergerak, jaring melentur | ruang putih | serong | wireframe 3D | putih, biru nila | atas
+- U0806-UptimeArcs: gelang segmen status masa operasi | segmen menyala mengelilingi pusat | papan kaca | hadapan | glassmorphism | hijau, biru malam | kanan
+- U0807-UptimeMetronome: metronom kayu mengetik denyut pelayan | lengan berayun, lampu tik bergilir | meja | still life | lukisan gradient | walnut, ambar | kiri
+- U0808-AutoscaleStaircase: lajur kiub kapasiti menimbun mengikut garis permintaan | kiub ditambah dan dibuang | lantai grid | isometrik | isometrik | biru, limau, putih | atas
+- U0809-SluiceGates: pintu air membahagi arus permintaan ke tiga parit | pintu naik turun bergilir, air mengalir | dataran tanah | atas | cat air | biru air, pasir | kanan
+- U0810-RailPoints: wesel landasan menukar laluan gerabak data | bilah wesel beralih, gerabak ke laluan berlainan | limbungan rel | atas | poster retro | merah bata, krim | kiri
+- U0811-ElevatorPool: empat lif berkongsi penumpang kotak | lif naik turun berlainan rentak | bangunan belahan | keratan rentas | keratan rentas | kuning, kelabu batu | kiri
+- U0812-TelescopeTower: menara teleskop menambah tingkat | tiub memanjang dan menutup | dataran malam | low angle | low-poly | ungu, koral | kanan
+- U0813-NestedUpgrade: bekas bersaiz makin besar terbuka satu dalam satu | kulit terangkat mendedahkan yang lebih kecil | ruang kosong | isometrik | exploded view | putih, jingga | kiri
+- U0814-FailoverBridges: dua jambatan angkat bertukar giliran | satu terangkat, satu turun, trak mainan menyeberang | sungai | sisi | papercut | biru, kuning mustard | atas
+- U0815-PendulumLoads: barisan bandul beban bergelombang | bandul berayun dengan frekuensi berbeza | galeri gelap | hadapan | 3D lembut | tembaga, hitam | bawah
+- U0816-ThresholdDial: tombol ambang auto-scale | tombol berpusing, cincin lampu mengikut | panel putih | atas | neumorphic | putih gading, jingga | kanan
+- U0817-TollLanes: plaza tol membuka lorong tambahan | palang naik, kenderaan kotak lalu | lebuh raya | atas serong | isometrik | asfalt, kuning | atas
+- U0818-CheckoutBelts: kaunter tali sawat dibuka bila barisan panjang | barangan bergerak, lampu kaunter menyala | pasar raya | hadapan | flat vektor | hijau, merah ceri | atas
+- U0819-CommunicatingVessels: bejana berhubung menyamakan aras | cecair naik turun lalu sama aras | makmal | hadapan | kaca telus | biru firus, putih | atas
+- U0820-LoadHeatWeek: petak haba beban mingguan berdenyut | gelombang warna merentas petak | skrin | hadapan | mozek UI | hitam, magenta ke kuning | bawah
+- U0821-AntRelay: semut mengangkut paket melalui laluan bercabang | barisan semut berjalan, berpecah | batang kayu | sisi | woodcut | hitam, krim, merah | atas
+- U0822-InflatablePod: pod pelayan kembung bernafas mengikut trafik | badan mengembang, injap berdesis | kolam bola | hadapan | vinil kembung | kuning, merah jambu | kanan
+- U0823-GearboxRatio: kotak gear menukar nisbah kapasiti | gear besar kecil berputar serentak | kertas pelan | sisi | blueprint | biru, putih | kiri
+- U0824-CoilSpringLoad: gegelung spring menanggung pemberat bertimbun | spring tertekan dan melantun | lantai konkrit | sisi | 3D lembut | keluli, oren | kanan
+- U0825-OctopusPlates: sotong kurita memutar pinggan permintaan atas batang | lapan lengan beralun, pinggan berputar | dasar laut ceria | hadapan | kartun flat | ungu, aqua | atas
+- U0826-RollingUpdate: barisan kapsul dikemas kini satu demi satu | kapsul berbalik warna bergilir | rel panel | hadapan | UI flat | lavender, hijau | atas
+- U0827-SpareRotor: dron enam kipas terus terbang walau satu kipas berhenti | kipas berputar, satu perlahan kemudian hidup semula | langit lukisan | atas serong | ukiran garis | sepia, biru | bawah
+- U0828-QueueSerpent: barisan titik berliku memendek dan memanjang | titik bergerak melalui liku ke pintu | kanvas kosong | atas | minimal geometri | putih, hitam, satu merah | kiri
+- U0829-BubbleCapacity: silinder kaca kapasiti penuh buih | aras naik turun, buih naik | studio gelap | hadapan | kaca telus | hijau neon lembut, hitam | kanan
+- U0830-SurgeBreaker: ombak lonjakan trafik mengangkat pelampung pelayan | ombak bergulung, pelampung naik turun | laut | sisi | ukiyo-e | indigo, krim | atas
+- U0831-CubeMultiply: satu kiub berganda menjadi grid kiub | kiub berpisah keluar dan bergabung | ruang lembut | isometrik | isometrik | pic, teal | tepi
+- U0832-FollowTheSun: beban berpindah mengikut siang pada glob titik | glob berputar, kawasan terang menyala | angkasa | hadapan | canvas zarah | biru malam, emas | kiri
+- U0833-CanaryFlock: seekor kenari terbang dahulu sebelum kawanan | burung hinggap lalu kawanan menyusul pada wayar | langit pagi | hadapan | papercut | kuning, biru pucat | atas
+- U0834-CalderMobile: arca mobile seimbang bentuk instance | lengan berputar perlahan mengimbang | galeri putih | hadapan | line art | putih, merah, hitam | bawah
+- U0835-LoadGauges: tiga meter jarum beban gaya papan pemuka kereta klasik | jarum naik turun berlainan rentak | papan krom | makro | vintan krom | hijau zaitun, krom | atas
+- U0836-TidePoolReserve: kolam pasang surut menyimpan kapasiti | air pasang memenuhi kolam lalu surut | pantai batu | atas | cat air | turquoise, pasir | kiri
+- U0837-ParachuteScaleDown: kotak pelayan turun dengan payung terjun | kotak berayun turun, mendarat hilang | langit senja | hadapan | poster retro | oren, teal | kanan
+- U0838-BreakerLever: tuil pemutus litar membuka dan menutup arus | bilah tembaga terangkat, aliran titik terhenti | panel bakelit | hadapan | industri gradient | hitam, tembaga | kanan
+- U0839-BumperTraffic: bola permintaan melantun antara bumper pelayan | bola melantun, bumper menyala | meja arked generik | atas | neon | ungu gelap, sian | kanan
+- U0840-ActivePassive: dua teras bertukar peranan aktif dan siaga | orb berkitar, cahaya berpindah | kabus | hadapan | gradient mesh | biru, pic | tengah bawah
+- U0841-RobotPyramid: robot kotak bertimbun menyokong beban | robot bergoyang, yang atas melambung bola | gimnasium | hadapan | kartun flat | mustard, biru | kiri
+- U0842-TokenBucket: baldi token diisi titisan dan diambil permintaan | token jatuh, keluar mengikut kadar | papan infografik | hadapan | risograph | merah jambu, hijau | kanan
+- U0843-StatusQuilt: selimut tampal petak status harian | jahitan berjalan, petak berkilau | kain | hadapan | bordir | hijau sage, krem | tiada
+- U0844-LoadContours: peta kontur beban berubah bentuk | puncak bergerak, garisan mengalir | peta | atas | kontur topografi | hijau gelap, emas | kiri
+- U0845-LaneWidening: jalan dua lorong melebar menjadi enam | lorong tambahan terbentang, kereta memenuhi | padang hijau | isometrik | isometrik | hijau, kelabu | atas
+- U0846-FlashSaleSpike: troli melonjak atas pancang carta | carta memancut, troli melantun | latar komik | sisi | pop art halftone | merah, kuning, sian | kiri
+- U0847-CraneModules: kren menambah modul pada bangunan kapasiti | cangkuk angkat modul, letak bertingkat | tapak bina | sisi | line art | putih, biru tua, oren | kiri
+- U0848-GrowthRings: gelung pokok kapasiti bertambah dari pusat | gelung mengembang keluar | keratan kayu | makro atas | ukiran garis | coklat, krim | kanan
+- U0849-JugglingArm: dua lengan mekanikal menjugel bola permintaan | bola melengkung antara lengan | pentas gelap | hadapan | scratchboard | hitam, garis putih, oren | atas
+- U0850-BalancedStones: batu pelayan bertimbun seimbang | batu bergoyang halus, riak air di kaki | tasik kabus | sisi | dakwat basuh | kelabu, merah samar | kanan
