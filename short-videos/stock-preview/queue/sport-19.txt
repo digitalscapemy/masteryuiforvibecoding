@@ -9,3 +9,12 @@ P0908-BottleConveyor
 P0909-BikePodium
 P0910-PodiumFizz
 P0911-FoxTandem
+P0912-FrogPenny
+P0913-SnailSprint
+P0914-BearCruiser
+P0915-PenguinIceBike
+P0916-CatBasket
+P0917-SquirrelSprint
+P0918-OwlNightRide
+P0919-FlamingoPeloton
+P0920-TurtleCargo
