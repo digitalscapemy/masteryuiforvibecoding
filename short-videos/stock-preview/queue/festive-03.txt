@@ -38,3 +38,13 @@ X0137-DormouseNest
 X0138-IceSkates
 X0139-MuskOxRing
 X0140-LynxWalk
+X0141-ContourPeaks
+X0142-PancakeIce
+X0143-EmbroideredPeaks
+X0144-StainedSwans
+X0145-PixelIgloo
+X0146-ChairliftSlope
+X0147-NeonPeaks
+X0148-TitFeeder
+X0149-IceLattice
+X0150-SolsticeStones
