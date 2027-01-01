@@ -38,3 +38,13 @@ C0687-GlacierBurst
 C0688-CactusDesert
 C0689-RiverBarge
 C0690-PorcelainBurst
+C0691-OrbitBursts
+C0692-OwlAudience
+C0693-HedgehogSparks
+C0694-ClayPotAnar
+C0695-GroundSpinner
+C0696-AerialBurst
+C0697-PeacockBurst
+C0698-KaleidoSparks
+C0699-StringArtBurst
+C0700-FinaleBarrage
