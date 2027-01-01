@@ -22,3 +22,11 @@ C0977-SquiggleDance
 C0978-TerrazzoDrift
 C0979-ScallopScales
 C0980-PleatedRainbow
+C0981-PixelCascade
+C0982-NeedleCompassField
+C0984-FlutedGlassGlow
+C0985-PinArtBoard
+C0986-UvPaintSplatter
+C0987-SunriseChevron
+C0988-PetalMandala
+C0990-PigmentClouds
