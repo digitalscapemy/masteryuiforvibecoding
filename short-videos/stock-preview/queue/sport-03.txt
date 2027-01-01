@@ -8,3 +8,13 @@ P0107-PersimmonLathe
 P0108-CartParade
 P0109-HeadlightCart
 P0110-MowerStripes
+P0111-ZenBunker
+P0112-CupCutter
+P0113-StimpRamp
+P0114-FlagSewing
+P0115-BallWasher
+P0116-GlowBallRoll
+P0117-LedRingCup
+P0118-WindmillMini
+P0119-CastleMini
+P0120-LoopMini
