@@ -1,0 +1,52 @@
+# interface-15 (U0701–U0750): domain, DNS, CDN, peta edge, kelajuan
+
+- U0701-CrossroadSignpost: tiang tanda arah kosong berputar di simpang | papan berpusing, awan | simpang bukit | hadapan | buku cerita | hijau, kuning, biru | kiri
+- U0702-ServerCompass: kompas loyang yang jarumnya mencari pelayan | jarum berayun, cincin | peta meja | atas dekat | logam macro | loyang, biru laut | kanan
+- U0703-PlugSwitchboard: papan suis telefon lama, plag bersambung sendiri | plag masuk keluar, mentol | bilik operator kosong | hadapan | retro 50-an | walnut, krim, merah | kiri
+- U0704-RotaryCardFile: fail kad berputar mencari alamat yang betul | kad terbalik | meja | sisi | minimal mid-century | mustard, hijau tua | kanan
+- U0705-EdgeDotGlobe: glob titik dengan lengkung ke nod tepi | putaran, lengkung mengalir | angkasa | hadapan | zarah canvas 3D | biru gelap, sian, ambar | kiri
+- U0706-HexTileRegions: wilayah jubin heksagon menyala dari nod ke nod | gelombang cahaya, jubin naik | kosong | isometrik | hex isometrik | teal, pasir | atas
+- U0707-BeaconMountains: menara unggun api menghantar isyarat merentas gunung | api menyala berturutan | banjaran malam | sisi | low-poly | ungu, oren | atas
+- U0708-PigeonholeSort: rak pos kayu dengan surat terbang ke petak betul | surat melengkung masuk | pejabat pos | hadapan | kayu lukisan | perang, krim, biru | kiri
+- U0709-IndexDrawers: kabinet indeks perpustakaan, laci betul terbuka | laci bergerak, kad naik | perpustakaan | hadapan | ukiran tembaga | sepia, hijau | kanan
+- U0710-RootHierarchyTree: akar pokok kertas bercabang ke nod nama | denyut dari akar ke daun | tanah kertas | keratan | papercut | coklat, hijau, kuning | atas kiri
+- U0711-SiteSpeedGauge: tolok laju laman dengan jarum menyapu | jarum, bar menyala | papan pemuka | hadapan | neumorfik gelap | arang, hijau, merah | kanan
+- U0712-CheetahWindow: citah berlari membawa tetingkap pelayar | kitaran larian, habuk | savana | sisi | line art dinamik | oker, hitam, krim | atas kiri
+- U0713-JetSnail: siput dengan enjin jet pada cangkerang | getar, api, garis laju | daun | sisi | kartun 3D lembut | hijau, ungu, oren | kiri atas
+- U0714-PacketLanes: lorong lumba paket dengan kelajuan berbeza | paket meluncur | trek | atas | top-down rata | merah trek, putih | kiri
+- U0715-BulletTrainRice: kereta api laju merentas sawah dengan gunung | gerabak berlalu | sawah | sisi | cetakan blok Jepun | nila, hijau, krim | atas
+- U0716-StreakTunnel: terowong jalur cahaya laju | jalur meluru | terowong | tengah | zarah canvas | hitam, magenta, biru | tengah
+- U0717-LighthouseRelay: rantaian rumah api menyampaikan cahaya sepanjang pantai | sinar berputar berturutan | pantai malam | sisi | papercut malam | biru tua, kuning | atas
+- U0718-KioskNeighborhoods: gudang pusat menghantar stok ke kiosk setiap kejiranan | van bergerak, kiosk isi | bandar | isometrik | isometrik | pic, biru, hijau | kanan atas
+- U0719-SquirrelAcornCache: tupai menyimpan buah oak data dalam lubang pokok berdekatan | tupai, buah bergolek | hutan musim luruh | sisi | felt | oren, perang | kiri
+- U0720-HomingPigeonCot: merpati pos pulang ke rumah burung yang betul | terbang masuk, pintu | bumbung | sisi | potongan kayu | biru, krim, bata | kiri atas
+- U0721-SkippingStone: batu melantun di atas tasik meninggalkan riak setiap lompatan | batu melompat, riak | tasik berkabus | rendah | dakwat | kelabu, putih, merah kecil | atas
+- U0722-FrogLilyHops: katak melompat antara teratai bercahaya | lompat, riak, teratai bergoyang | kolam | atas | top-down gouache | hijau tua, merah jambu | kiri
+- U0723-PinRoutePath: garis laluan dilukis antara pin lokasi | garis mengalir, pin melantun | peta bandar generik | serong | UI peta | krim, hijau, biru | kiri
+- U0724-BlankNameplates: deretan rumah dengan papan nama kosong bertukar warna | papan terbalik, lampu tingkap | jalan kecil | hadapan | flat geometri | terakota, biru, kuning | atas
+- U0725-GavelAddressBar: tukul lelong mengetuk blok bar alamat | tukul hayun, gelombang | meja lelong | dekat | render lembut | mahoni, hijau, emas | kiri
+- U0726-TypewriterAddress: mesin taip menaip blok bar alamat | kunci turun, gandar bergerak | meja | hadapan | retro pastel | pudina, merah jambu | atas
+- U0727-PlanetAddressRing: bar alamat kapsul dengan planet kecil mengorbit | orbit, kursor berkelip | angkasa pastel | hadapan | clay render | lilac, kuning | atas
+- U0728-DomainSwingTags: tag harga gantung tanpa tulisan pada rel | tag berayun, berputar | kedai butik | hadapan | foto studio gradien | krim, tan, hijau | kiri bawah
+- U0729-ParkedWindowsLot: tempat letak kereta berisi tetingkap pelayar beroda | satu keluar, satu masuk | lot parkir | isometrik | isometrik line | kelabu, kuning | kiri atas
+- U0730-PlanetoidMarker: penanda bendera kosong pada planet kecil yang berputar | planet berputar, bendera kibar | angkasa | hadapan | low-poly | teal, karang, ungu | kiri
+- U0731-PlotSurveyField: petak tanah dengan papan bar alamat dipacak | papan naik, garisan ukur | ladang | atas | peta ilustrasi | hijau, kuning | tiada, bingkai penuh
+- U0732-LaserRedirect: cermin berputar mengubah arah sinar ke sasaran baru | cermin pusing, sinar | meja optik | atas | render gelap | hitam, merah, sian | kanan
+- U0733-TurntableReroute: meja putar landasan menghala gerabak ke laluan lain | meja pusing, gerabak masuk | depoh | atas | seni vektor tekstur | bata, kelabu, teal | kanan
+- U0734-WideningHighway: lebuh raya malam bertambah lorong dengan jejak lampu | lampu mengalir | pinggir bandar | serong atas | cahaya dedahan panjang | nila, merah, putih | atas
+- U0735-FiberBundleGlow: berkas gentian kaca dengan hujung menyala | denyut cahaya, ayunan | studio gelap | makro | makro optik | hitam, biru, merah jambu | kiri
+- U0736-DandelionAnycast: biji dandelion terbang ke beberapa pulau | biji melayang, tangkai | padang dan laut | sisi | cat air | hijau pucat, putih | kanan
+- U0737-ExpiringCards: timbunan kad rekod dengan cincin masa menyusut dan diganti | cincin, kad bertukar | UI | hadapan | glassmorphism terang | putih, ungu, biru | kiri
+- U0738-IslandRipples: riak perubahan merebak antara kepulauan | riak, pulau menyala | laut | isometrik | isometrik low detail | akua, pasir | kiri
+- U0739-SplitFlapTiles: papan jubin terbalik bertukar warna berombak | jubin terbalik | dinding | hadapan | split-flap | hitam, ambar, krim | tiada, bingkai penuh
+- U0740-PingRallyServers: bola ping pong melantun antara dua pelayan berbat | bola, pelayan condong | meja | sisi | flat ceria | hijau, merah, putih | atas
+- U0741-DolphinPing: ikan lumba-lumba menghantar gelombang ping ke pelampung | berenang, cincin bunyi | laut dalam | sisi | gradien laut | biru, putih | kiri atas
+- U0742-NestedEggNames: telur bertingkat terbuka mendedahkan telur lebih kecil | kulit buka tutup | meja | hadapan | seni rakyat | merah, kuning, hijau | kanan
+- U0743-TurbofanBrowser: enjin turbofan dengan laman disedut dan dihembus laju | kipas berputar, aliran | pelan | sisi keratan | blueprint | biru, putih, oren | atas
+- U0744-SkateWindow: tetingkap pelayar atas papan selaju di grid senja | roda, grid meluru | jalan grid | sisi | vaporwave | magenta, ungu, sian | atas
+- U0745-CanPhoneString: dua tin bertali menghantar bentuk gelombang | tali bergetar, tin bergoyang | dua tingkap | hadapan | krayon | putih kertas, merah, biru | atas
+- U0746-DayNightNodes: jalur siang malam melintasi peta nod, nod bangun tidur | terminator bergerak | peta titik generik | atas | peta titik | nila, kuning | bawah
+- U0747-ObservatoryFinder: teleskop mencari bintang berbentuk tetingkap | teleskop pusing, bintang | bukit malam | sisi | art deco | biru tua, emas | kanan
+- U0748-StarChartLookup: carta bintang disambung menjadi anak panah kursor | garis melukis, planisfera pusing | carta | atas | carta bintang antik | biru, emas, krim | kanan
+- U0749-RapidsKayak: kayak kosong membawa bungkusan melalui jeram | kayak beralun, air laju | sungai | serong atas | poster taman negara | hijau, oren, biru | atas
+- U0750-LoomNetwork: alat tenun menjalin benang rangkaian antara kota | torak ulang-alik, kain maju | bengkel | hadapan | tenunan | merah, nila, krim | bawah
