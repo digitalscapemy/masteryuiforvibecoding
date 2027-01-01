@@ -1,0 +1,27 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+const R = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const hp = (u: number) => Math.sin(Math.PI * u);
+const Cv: React.FC<{d: (c: CanvasRenderingContext2D) => void}> = ({d}) => { const ref = useRef<HTMLCanvasElement>(null); useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.globalAlpha = 1; d(c); }); return <canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H, display: 'block'}} />; };
+/** Canvas: lembaran cecair beriak pecah jadi ligamen lalu titisan; partikel dipercepat; kabus cahaya belakang. */
+const r = mulberry32(79), DR = R(2600, () => [r(), (r() + r() + r()) / 1.5 - 1, r(), 2 + Math.floor(r() * 3), r()]), LG = R(70, (i) => [i / 69 * 2 - 1, r(), r()]);
+export const G0779FanNozzle: React.FC = () => {
+  const t = useT();
+  const CX = 960, CY = 262;
+  return <Cv d={(c) => {
+    const g = c.createRadialGradient(CX, 640, 20, CX, 560, 1150); g.addColorStop(0, '#2f7fd0'); g.addColorStop(0.3, '#15468f'); g.addColorStop(0.7, '#081f48'); g.addColorStop(1, '#020a1c'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    for (let i = 0; i < 24; i++) { const u = fr(i * 0.381 + t), a = ((i * 7) % 24) / 23 * 1.7 - 0.85, q = 300 + 800 * u, x = CX + Math.sin(a) * q, y = CY + Math.cos(a) * q * 0.95, R0 = 130 + 170 * u, h = c.createRadialGradient(x, y, 4, x, y, R0); h.addColorStop(0, `rgba(150,205,255,${0.13 * hp(u)})`); h.addColorStop(1, 'rgba(150,205,255,0)'); c.fillStyle = h; c.fillRect(x - R0, y - R0, R0 * 2, R0 * 2); }
+    // lembaran
+    const SP = 0.88, ed = (v: number) => 300 + 26 * Math.sin(v * 19 + TAU * 4 * t) + 17 * Math.sin(v * 43 - TAU * 6 * t); c.beginPath(); c.moveTo(CX, CY); for (let i = 0; i <= 90; i++) { const v = i / 90 * 2 - 1, a = v * SP, q = ed(v); c.lineTo(CX + Math.sin(a) * q * 1.1, CY + Math.cos(a) * q); } c.closePath(); const s = c.createRadialGradient(CX, CY, 10, CX, CY, 330); s.addColorStop(0, 'rgba(255,255,255,.95)'); s.addColorStop(0.4, 'rgba(190,226,255,.6)'); s.addColorStop(1, 'rgba(150,205,255,.24)'); c.fillStyle = s; c.fill(); c.lineWidth = 3;
+    for (let k = 0; k < 9; k++) { const u = fr(k / 9 + t * 4), q = 40 + 270 * u; c.strokeStyle = `rgba(255,255,255,${0.6 * hp(u)})`; c.beginPath(); for (let i = 0; i <= 50; i++) { const v = i / 50 * 2 - 1, a = v * SP * 0.97, w = q + 7 * Math.sin(v * 13 + k * 2) * u; i ? c.lineTo(CX + Math.sin(a) * w * 1.1, CY + Math.cos(a) * w) : c.moveTo(CX + Math.sin(a) * w * 1.1, CY + Math.cos(a) * w); } c.stroke(); }
+    c.lineCap = 'round'; for (const l of LG) { const a = l[0] * SP, q0 = ed(l[0]) - 20, L = 40 + 70 * (0.5 + 0.5 * Math.sin(TAU * (6 * t + l[1]))); c.strokeStyle = `rgba(226,244,255,${0.45 + 0.4 * l[2]})`; c.lineWidth = 3 + 4 * l[2]; c.beginPath(); c.moveTo(CX + Math.sin(a) * q0 * 1.1, CY + Math.cos(a) * q0); c.lineTo(CX + Math.sin(a) * (q0 + L) * 1.1, CY + Math.cos(a) * (q0 + L)); c.stroke(); }
+    for (const e of [-1, 1]) { c.strokeStyle = 'rgba(255,255,255,.85)'; c.lineWidth = 7; c.beginPath(); c.moveTo(CX, CY); c.lineTo(CX + e * Math.sin(SP) * ed(e) * 1.1, CY + Math.cos(SP) * ed(e)); c.stroke(); }
+    for (const d of DR) { const u = fr(t * d[3] + d[0]), a = d[1] * SP * 1.05, q = 270 + 760 * u ** 0.85 * (0.8 + 0.3 * d[4]), x = CX + Math.sin(a) * q * 1.1 + 12 * u * Math.sin(d[2] * 40), y = CY + Math.cos(a) * q + 70 * u * u, z = 1.3 + 5.5 * d[2] ** 4 * (1 + u * 0.5), al = Math.min(1, u * 8) * (1 - u) ** 0.7; c.fillStyle = `rgba(${d[2] > 0.6 ? '255,255,255' : '170,216,255'},${al})`; c.beginPath(); c.ellipse(x, y, z, z * 1.35, -a, 0, TAU); c.fill(); if (z > 5) { c.fillStyle = `rgba(20,70,150,${al * 0.5})`; c.beginPath(); c.arc(x + z * 0.2, y + z * 0.3, z * 0.5, 0, TAU); c.fill(); } }
+    // muncung
+    const bx = (x: number, y: number, w: number, h: number, q: number, a: string, b: string, d: string) => { const m = c.createLinearGradient(x, 0, x + w, 0); m.addColorStop(0, d); m.addColorStop(0.25, a); m.addColorStop(0.5, b); m.addColorStop(1, d); c.fillStyle = m; c.beginPath(); c.roundRect(x, y, w, h, q); c.fill(); };
+    const pi = c.createLinearGradient(0, -10, 0, 70); pi.addColorStop(0, '#4a5a70'); pi.addColorStop(0.3, '#dfe9f5'); pi.addColorStop(1, '#1a2536'); c.fillStyle = pi; c.fillRect(0, 0, W, 62); bx(CX - 76, 40, 152, 76, 15, '#f2f7fc', '#a9bccf', '#3a4a5f'); bx(CX - 92, 108, 184, 66, 19, '#ffb54a', '#f2801f', '#8a3c0a'); for (let i = 0; i < 9; i++) { c.fillStyle = 'rgba(90,36,4,.45)'; c.fillRect(CX - 80 + i * 19, 114, 7, 54); } bx(CX - 56, 172, 112, 44, 9, '#f2f7fc', '#8fa6bd', '#2c3a4d'); c.fillStyle = '#3f8ff0'; c.beginPath(); c.moveTo(CX - 46, 214); c.lineTo(CX + 46, 214); c.lineTo(CX + 30, 258); c.quadraticCurveTo(CX, 270, CX - 30, 258); c.closePath(); c.fill(); c.fillStyle = '#9fd0ff'; c.beginPath(); c.moveTo(CX - 40, 216); c.lineTo(CX - 20, 216); c.lineTo(CX - 14, 258); c.lineTo(CX - 26, 256); c.closePath(); c.fill(); c.fillStyle = '#06142c'; c.beginPath(); c.ellipse(CX, 261, 21, 5, 0, 0, TAU); c.fill();
+    for (const x of [-620, 620]) { bx(CX + x - 50, 44, 100, 54, 10, '#8fa6bd', '#4a5f78', '#16202e'); bx(CX + x - 60, 92, 120, 46, 13, '#c9782c', '#8f4a14', '#3a1c06'); bx(CX + x - 30, 136, 60, 40, 8, '#5f86b8', '#2c5590', '#0e1f38'); }
+  }} />;
+};

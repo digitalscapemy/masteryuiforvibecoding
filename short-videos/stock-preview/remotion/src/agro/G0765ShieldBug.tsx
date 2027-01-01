@@ -1,0 +1,28 @@
+import React from 'react';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const R = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const pa = (p: number[][], z = 'Z') => 'M' + p.map((q) => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join('L') + z;
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{background: bg}}>{children}</svg>;
+const G: React.FC<{id: string; c: string[]; r?: boolean; h?: boolean; u?: string}> = ({id, c, r, h, u}) => { const s = c.map((k, i) => { const [a, o, q] = k.split(' '); return <stop key={i} offset={q ?? i / (c.length - 1)} stopColor={a} stopOpacity={o ?? 1} />; }); return r ? <radialGradient id={id} cx={u?.split(' ')[0]} cy={u?.split(' ')[1]} r={u?.split(' ')[2]}>{s}</radialGradient> : <linearGradient id={id} x1="0" y1="0" x2={h ? 1 : 0} y2={h ? 0 : 1}>{s}</linearGradient>; };
+/** Low-poly: bahagian segi tiga simetri, pencahayaan berputar mengilaukan setiap faset; sesungut & kaki bergerak. */
+const r = mulberry32(65), OUT = [[0, -300], [70, -285], [110, -230], [286, -188], [296, -140], [226, -66], [214, 60], [156, 190], [74, 300], [0, 350]], MID = [[0, -235], [0, -165], [0, -60], [0, 60], [0, 180], [0, 270], [58, -235], [74, -165], [150, -130], [84, -60], [150, -20], [70, 50], [140, 90], [60, 170], [112, 190], [44, 260]].map(([x, y]) => [x ? x + (r() - 0.5) * 16 : 0, y + (x ? (r() - 0.5) * 16 : 0)]);
+const PT = [...OUT, ...MID]; const TR: number[][] = []; for (let a = 0; a < PT.length; a++) for (let b = a + 1; b < PT.length; b++) for (let c = b + 1; c < PT.length; c++) { const [ax, ay] = PT[a], [bx, by] = PT[b], [cx, cy] = PT[c], d = 2 * (ax * (by - cy) + bx * (cy - ay) + cx * (ay - by)); if (Math.abs(d) < 900) continue; const ux = ((ax * ax + ay * ay) * (by - cy) + (bx * bx + by * by) * (cy - ay) + (cx * cx + cy * cy) * (ay - by)) / d, uy = ((ax * ax + ay * ay) * (cx - bx) + (bx * bx + by * by) * (ax - cx) + (cx * cx + cy * cy) * (bx - ax)) / d, q = (ux - ax) ** 2 + (uy - ay) ** 2; if (PT.every((p, i) => i === a || i === b || i === c || (p[0] - ux) ** 2 + (p[1] - uy) ** 2 >= q - 0.01)) TR.push([a, b, c, r()]); }
+const hz = (p: number[]) => 150 * Math.sqrt(Math.max(0, 1 - (p[0] / 270) ** 2 - (p[1] / 400) ** 2));
+export const G0765ShieldBug: React.FC = () => {
+  const t = useT();
+  const la = TAU * t, lg = [Math.cos(la) * 0.7, Math.sin(la) * 0.7 - 0.2, 0.75];
+  const tri = (T: number[], s: number, k: number) => { const P = [PT[T[0]], PT[T[1]], PT[T[2]]].map((p) => [p[0] * s, p[1], hz(p)]), u = [0, 1, 2].map((i) => P[1][i] - P[0][i]), v = [0, 1, 2].map((i) => P[2][i] - P[0][i]); let n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]]; const l = Math.hypot(n[0], n[1], n[2]); n = n.map((q) => q / l * (n[2] < 0 ? -1 : 1)); const d = Math.max(0, n[0] * lg[0] + n[1] * lg[1] + n[2] * lg[2]), sp = d ** 7, my = (P[0][1] + P[1][1] + P[2][1]) / 3, mx = Math.abs(P[0][0] + P[1][0] + P[2][0]) / 3, cu = my > 110 || mx > 165 || (my < -215 && my > -400), L = 15 + 44 * d + 24 * sp + T[3] * 7; return <path key={k} d={pa(P.map((p) => [p[0], p[1]]))} fill={`hsl(${cu ? 20 + T[3] * 12 : 150 + T[3] * 22},${cu ? 68 : 62}%,${Math.min(92, L)}%)`} stroke={`hsl(${cu ? 24 : 156},50%,${Math.min(90, L + 5)}%)`} strokeWidth={1.6} strokeLinejoin="round" />; };
+  const J = (x0: number, y0: number, x1: number, y1: number, x2: number, y2: number, s: number, k: number, w = 1) => <g key={`${s}${k}`}><path d={pa([[s * x0, y0 - 11 * w], [s * x1, y1 - 13 * w], [s * (x1 + 9), y1 + 9 * w], [s * x0, y0 + 11 * w]])} fill="#8a4a24" /><path d={pa([[s * x0, y0], [s * x1, y1], [s * (x1 + 9), y1 + 9 * w], [s * x0, y0 + 11 * w]])} fill="#5a2c14" /><path d={pa([[s * (x1 - 7), y1 - 9 * w], [s * (x1 + 11), y1 + 4], [s * x2, y2]])} fill="#c97a44" /></g>;
+  return (
+    <Sv bg="#f2ede2">
+      <defs><G id="b" c={['#f9f6ee', '#e6e2d3 1 .6', '#c9d3c0']} /><G id="sh" r c={['#3a4a3a .45', '#3a4a3a 0']} /></defs>
+      <rect width={W} height={H} fill="url(#b)" />{R(14, (i) => { const x = (i * 331) % W, y = (i * 227) % H, q = 110 + (i % 4) * 70; return <path key={i} d={pa([[x, y - q], [x + q * 0.9, y + q * 0.5], [x - q * 0.8, y + q * 0.6]])} fill={i % 2 ? '#fff' : '#b8c9b0'} opacity={0.14 + 0.12 * wave(t, 1, i * 0.17)} />; })}
+      <g transform={`translate(${1290} ${590 + 6 * wave(t, 2)}) rotate(${12 + 2 * wave(t, 1)}) scale(1.02)`}><ellipse cx={26} cy={60} rx={330} ry={360} fill="url(#sh)" />
+        {[-1, 1].map((s) => { const q = (k: number) => 12 * Math.sin(TAU * (3 * t + k + (s > 0 ? 0.5 : 0))); return <g key={s}>{J(150, -130, 300, -230 + q(0), 340, -350 + q(0), s, 0)}{J(180, -10, 340, 10 + q(0.33), 410, 110 + q(0.33), s, 1)}{J(150, 130, 290, 230 + q(0.66), 320, 380 + q(0.66), s, 2)}{(() => { const a = 15 * wave(t, 2, s > 0 ? 0.2 : 0); return <g>{[[34, -280, 74, -350], [74, -350, 130, -400], [130, -400, 150, -470]].map(([a0, b0, c0, d0], i) => <path key={i} d={`M${s * (a0 + a * i * 0.2)} ${b0}L${s * (c0 + a * (i + 1) * 0.3)} ${d0}`} stroke={['#c97a44', '#f2e0c4', '#8a4a24'][i]} strokeWidth={11 - i * 2} strokeLinecap="round" />)}</g>; })()}</g>; })}
+        {TR.map((T, i) => tri(T, 1, i))}{TR.map((T, i) => tri(T, -1, i + 999))}
+        <path d={pa([[-74, -62], [74, -62], [0, 130]])} fill="#eafff2" opacity={0.1 + 0.16 * wave(t, 2)} /><path d="M-215 -60H215M-84 -60L0 190L84 -60" stroke="#0c3a2c" strokeWidth={4} fill="none" opacity={0.5} />{[-1, 1].map((s) => <path key={s} d={pa([[s * 74, -268], [s * 96, -250], [s * 88, -228], [s * 66, -240]])} fill="#2c120a" />)}
+      </g>
+    </Sv>
+  );
+};

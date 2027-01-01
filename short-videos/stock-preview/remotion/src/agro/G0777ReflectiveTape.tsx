@@ -1,0 +1,28 @@
+import React from 'react';
+import {H, TAU, useT, W, wave} from '../lib';
+
+const R = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const mix = (a: number, b: number, k: number) => a + (b - a) * k;
+const wl = (x0: number, x1: number, n: number, f: (x: number) => number) => Array.from({length: n + 1}, (_, i) => { const x = x0 + ((x1 - x0) * i) / n; return `${i ? 'L' : 'M'}${x.toFixed(1)} ${f(x).toFixed(1)}`; }).join('');
+const pa = (p: number[][], z = 'Z') => 'M' + p.map((q) => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join('L') + z;
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{background: bg}}>{children}</svg>;
+const G: React.FC<{id: string; c: string[]; r?: boolean; h?: boolean; u?: string}> = ({id, c, r, h, u}) => { const s = c.map((k, i) => { const [a, o, q] = k.split(' '); return <stop key={i} offset={q ?? i / (c.length - 1)} stopColor={a} stopOpacity={o ?? 1} />; }); return r ? <radialGradient id={id} cx={u?.split(' ')[0]} cy={u?.split(' ')[1]} r={u?.split(' ')[2]}>{s}</radialGradient> : <linearGradient id={id} x1="0" y1="0" x2={h ? 1 : 0} y2={h ? 0 : 1}>{s}</linearGradient>; };
+/** Perspektif: tiga pita berpintal antara tiang; setiap ruas kecerahan ikut sudut pintal; kilat pelangi. */
+export const G0777ReflectiveTape: React.FC = () => {
+  const t = useT();
+  const VP = [960, 470], pr = (x: number, z: number, y: number) => { const s = 1 / z; return [VP[0] + x * s, VP[1] + (330 - y) * s]; };
+  const Tape = ({a, b, sag, n, w, p}: {a: number[]; b: number[]; sag: number; n: number; w: number[]; p: number}) => { const N3 = 110, pt = (u: number) => [mix(a[0], b[0], u), mix(a[1], b[1], u) + sag * 4 * u * (1 - u) + sag * 0.24 * Math.sin(TAU * (2 * t - u * 2 + p))], el = R(N3, (i) => { const u0 = i / N3, u1 = (i + 1) / N3, th = (u: number) => TAU * (u * n - 3 * t + p) * 1 + 0.7 * Math.sin(TAU * (t + u * 2)), A = pt(u0), B = pt(u1), d = Math.hypot(b[0] - a[0], b[1] - a[1]), nx = -(b[1] - a[1]) / d, ny = (b[0] - a[0]) / d, h0 = Math.cos(th(u0) / 2) * mix(w[0], w[1], u0), h1 = Math.cos(th(u1) / 2) * mix(w[0], w[1], u1), sh = Math.abs(Math.sin(th(u0) / 2 + 0.6)), L = 36 + 62 * sh ** 3, hu = (th(u0) * 57.29578 + u0 * 900 + t * 720) % 360; return <path key={i} d={pa([[A[0] + nx * h0, A[1] + ny * h0], [B[0] + nx * h1, B[1] + ny * h1], [B[0] - nx * h1, B[1] - ny * h1], [A[0] - nx * h0, A[1] - ny * h0]])} fill={`hsl(${hu},${92 - 60 * sh ** 8}%,${Math.min(98, L)}%)`} stroke={`hsl(${hu},80%,${Math.min(96, L)}%)`} strokeWidth={1.2} />; }); const gl = R(6, (k) => { const u = (k + 0.5) / 6, P = pt(u), s = Math.max(0, wave(t, 3, k * 0.37 + p)) ** 5 * mix(w[0], w[1], u) * 3; return <path key={`g${k}`} d={`M${P[0]} ${P[1] - s}Q${P[0]} ${P[1]} ${P[0] + s} ${P[1]}Q${P[0]} ${P[1]} ${P[0]} ${P[1] + s}Q${P[0]} ${P[1]} ${P[0] - s} ${P[1]}Q${P[0]} ${P[1]} ${P[0]} ${P[1] - s}Z`} fill="#fff" />; }); return <g>{el}{gl}</g>; };
+  return (
+    <Sv bg="#8fd3f5">
+      <defs><G id="b" c={['#3fa0e6', '#9fdcf7 1 .7', '#f2fbe6']} /><G id="g" c={['#8fbf5a', '#5f9a3c']} /></defs>
+      <rect width={W} height={540} fill="url(#b)" />{[[330, 150, 1], [1280, 110, 0.8], [1720, 240, 0.7]].map(([x, y, s], i) => <path key={i} transform={`translate(${x + 30 * wave(t, 1, i * 0.3)} ${y}) scale(${s})`} d="M-150 44Q-186 44 -174 8Q-158 -22 -116 -10Q-96 -74 -26 -60Q36 -92 80 -30Q146 -36 152 12Q160 44 124 44Z" fill="#fff" opacity={0.85} />)}
+      <path d={wl(-10, W + 10, 80, (x) => 490 - 40 * Math.abs(Math.sin(x / 260)) - 10 * Math.sin(x / 60)) + 'V560H-10Z'} fill="#6fa86a" /><rect y={512} width={W} height={580} fill="url(#g)" />
+      {/* batas */}
+      {R(11, (k) => { const x = (k - 5) * 330, a = pr(x - 90, 0.5, 0), b = pr(x + 90, 0.5, 0), c = pr(x + 90, 8, 0), d = pr(x - 90, 8, 0); return <g key={k}><path d={pa([pr(x + 90, 0.5, 0), pr(x + 240, 0.5, 0), pr(x + 240, 8, 0), pr(x + 90, 8, 0)])} fill="#d9b070" /><path d={pa([a, b, c, d])} fill="#6f4a2c" /></g>; })}
+      {R(11, (jj) => { const j = 10 - jj, z = 0.56 + j * 0.16 + j * j * 0.035, s = 1 / z; return <g key={j}>{R(9, (k) => { const x = (k - 4) * 330, p = pr(x, z, 0); if (p[0] < -200 || p[0] > W + 200) return null; return <g key={k} transform={`translate(${p[0]} ${p[1]}) scale(${s * 0.9}) rotate(${2 * wave(t, 2, k * 0.2 + j * 0.1)})`}>{[[-62, -24, 48], [62, -24, 48], [-26, -60, 54], [30, -58, 54], [0, -24, 58]].map(([a, b, q], i) => <circle key={i} cx={a} cy={b} r={q} fill={['#2f7a38', '#3a8a40', '#4a9f48', '#419445', '#57ae50'][i]} />)}{j < 7 && [[-66, -6], [-30, -40], [12, -12], [46, -44], [76, -10], [-8, -76]].map(([a, b], i) => <g key={`b${i}`}><path d={`M${a - 14} ${b - 8}Q${a} ${b - 21} ${a + 14} ${b - 8}Q${a + 13} ${b + 12} ${a} ${b + 23}Q${a - 13} ${b + 12} ${a - 14} ${b - 8}Z`} fill="#e8283c" /><path d={`M${a - 12} ${b - 10}l12 6l12 -6l-5 -7h-14z`} fill="#8fd45f" /><circle cx={a - 5} cy={b} r={3} fill="#ffd0c0" /></g>)}</g>; })}</g>; })}
+      {/* tiang + pita */}
+      {[[-330, 1.9], [330, 1.9], [-330, 0.72], [330, 0.72]].map(([x, z], i) => { const a = pr(x, z, 0), b = pr(x, z, 330); return <g key={i}><path d={`M${a}L${b}`} stroke="#6f4a2c" strokeWidth={26 / z} strokeLinecap="round" /><path d={`M${a[0] - 5 / z} ${a[1]}L${b[0] - 5 / z} ${b[1]}`} stroke="#b98a5a" strokeWidth={7 / z} strokeLinecap="round" /></g>; })}
+      <Tape a={pr(-330, 1.9, 310)} b={pr(330, 1.9, 310)} sag={26} n={6} w={[13, 13]} p={0.2} /><Tape a={pr(-330, 0.72, 310)} b={pr(-330, 1.9, 310)} sag={30} n={5} w={[34, 13]} p={0.5} /><Tape a={pr(330, 0.72, 310)} b={pr(330, 1.9, 310)} sag={30} n={5} w={[34, 13]} p={0.8} /><Tape a={pr(-330, 0.72, 300)} b={pr(330, 0.72, 300)} sag={80} n={7} w={[36, 36]} p={0} />
+    </Sv>
+  );
+};
