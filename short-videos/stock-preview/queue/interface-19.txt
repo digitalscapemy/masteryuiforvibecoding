@@ -21,3 +21,14 @@ U0920-WindmillTiles
 U0921-OrbitalHotel
 U0922-TrunkApartment
 U0923-BackpackBear
+U0924-HouseTrailer
+U0925-SharedTerrace
+U0926-PrivateVilla
+U0927-ReceptionKeys
+U0928-BarrelCellar
+U0929-JukeboxSlots
+U0930-CloudGondolas
+U0931-BootHouses
+U0932-StiltVillage
+U0933-RoadsideMotel
+U0934-PotteryWheels
