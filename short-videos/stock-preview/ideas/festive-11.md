@@ -41,7 +41,7 @@
 - X0539-CatInLantern: bayang kucing dalam tanglung besar | kucing meregang, ekor | beranda | dekat | buku cerita | oren biru | kanan
 - X0540-GroveFireflies: tanglung terbaring melepaskan kelip-kelip | kelip-kelip berpusar keluar | hutan buluh | rendah | zarah canvas | hijau emas | atas
 - X0541-ViaductTrain: kereta api bergerabak tanglung atas jejambat | merentas | lembah malam | sisi | flat malam | biru merah | langit
-- X0542-TrishawLamps: beca roda tiga membawa tanglung bertimbun | roda berputar | jalan bandar lama | sisi | risograph | merah teal | atas
+- X0542-WheelbarrowLamps: kereta sorong kayu satu roda membawa tanglung | roda berputar, goyang | jalan tanah | sisi | risograph | merah teal | atas
 - X0543-JunkHarbor: kapal jong berlampu di pelabuhan | belayar terangguk | pelabuhan | sisi | engraving | sepia merah | kiri
 - X0544-SatinStitchLantern: tanglung sulaman satin | benang berkilau, jahitan mengisi | sutera | dekat | sulaman | merah biru | kanan
 - X0545-WireLantern: tanglung rangka digital bertitik | berputar, imbasan | grid | mata | wireframe | cyan merah | kiri
