@@ -1,7 +1,7 @@
 # party-19: watak haiwan dan objek meraikan (C0901–C0950)
 subjek | gerakan | tempat | sudut | teknik | palet | copy space
 
-- C0901-PenguinSlide: penguin meluncur atas perut di gelongsor ais | meluncur tanpa henti, pita di belakang | ais | sisi | vektor rata dingin | biru, putih, merah | atas
+- C0901-PuffinTapDance: burung puffin menari tap di tebing | kaki mengetuk bergilir, kepala berpusing | tebing laut | sisi | vektor rata dingin | biru, putih, oren | atas
 - C0902-BadgerBanjo: luak memetik banjo | petikan, kaki mengetuk | padang cendawan | depan | cat air | coklat, kuning, hijau | kiri
 - C0903-CactusMaracas: kaktus berpasu menari dengan marakas | goyang pinggul | tingkap gurun | depan | clay 3D | hijau, terakota | kanan
 - C0904-OctopusJuggler: sotong kurita melambung bola parti | bola berputar antara lengan | dasar laut | depan | gouache laut | ungu, teal | atas
@@ -16,9 +16,9 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - C0913-GiraffeGarland: zirafah berleher panjang berlilit lampu | leher beralun, lampu kejar | savana senja | depan | gradien senja | jingga, ungu | tengah
 - C0914-AntPicnicParade: semut berarak membawa strawberi dan keju | berarak berbaris, kaki melangkah | daun dan rumput | sisi makro | gouache makro | hijau, merah, kuning | atas
 - C0915-OwlTambourine: burung hantu menggoncang rebana kecil | goncang ikut rentak, bulu mengembang | dahan malam | depan | ukiran kayu | hitam, krim, kuning | atas
-- C0916-SeahorseParade: kuda laut bertopi kon membawa pita | terapung naik turun berbaris | terumbu | depan | bergradien bawah laut | kuning, biru | kanan
+- C0916-AxolotlBubbles: axolotl bertopi parti meniup gelembung | insang beralun, gelembung naik | akuarium | depan | bergradien bawah air | pink, biru | kanan
 - C0917-StarfishJumps: tapak sulaiman bersenam lompat bintang | membuka menutup lengan, melompat | pantai | depan | cetakan skrin | merah, pasir, aqua | atas
-- C0918-AlarmClockJig: jam loceng berkaki menari | loceng berdering, kaki melompat | meja sisi katil | depan | retro 50-an | mint, merah, krim | kiri
+- C0918-RadioBop: radio retro berkaki menari | pembesar berdenyut, kaki melompat | rak dapur | depan | retro 50-an | mint, merah, krim | kiri
 - C0919-TeapotWaltz: teko dan cawan berdansa waltz | berputar mengelilingi satu sama lain | meja bilik teh | 3/4 | porselin biru putih | biru kobalt, putih | tepi
 - C0920-CheeseMice: tikus mengelilingi roda keju berlilin | melompat ikut giliran | bawah lantai | sisi | buku cerita | kuning, kelabu | atas
 - C0921-DancingSocks: stoking berjalan menari tap | melompat berpasangan | lantai kayu | sisi | tekstil kait | merah, hijau, navy | atas
@@ -26,7 +26,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - C0923-PineappleHeadphones: nanas berfon kepala | mengangguk, gelombang bunyi | latar halftone | depan | pop art | kuning, magenta, sian | kanan
 - C0924-CloudConfetti: awan tersenyum menurunkan pita kecil | terapung, menurunkan pita warna | langit pastel | depan | kawaii 3D lembut | pastel | bawah
 - C0925-TrafficLightDisco: lampu isyarat menari | membengkok, lampu bertukar ikut rentak | simpang malam | depan | vektor malam bercahaya | merah, kuning, hijau, navy | kanan
-- C0926-RollerSkateDuo: sepasang kasut roda menari sendiri | melukis laluan angka lapan berwarna | gelanggang | atas | ilustrasi atas 70-an | pink, kuning, teal | tengah
+- C0926-PaintRollerPals: dua roller cat berwajah melukis jalur pelangi | bergolek naik turun meninggalkan jalur | dinding | depan | ilustrasi 70-an | pink, kuning, teal | tengah
 - C0927-UmbrellaBallet: payung berkaki berputar balet | berputar dan melompat | pentas hujan | depan | art nouveau | biru, emas, merah | tengah
 - C0928-PencilBand: pensel warna berarak dengan dram | berbaris, hentak dram | buku nota | sisi | krayon | pelangi, kertas | atas
 - C0929-LaundryJive: mesin basuh bergoyang penuh stoking | dram berputar, badan melompat | dobi | depan | 3D rata berkilat | putih, aqua, kuning | kiri
@@ -34,7 +34,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - C0931-DucklingBoots: anak itik berbut hujan melompat lopak | melompat, percikan | jalan hujan | sisi | ilustrasi lembut hujan | kuning, biru kelabu | atas
 - C0932-OtterFloat: memerang terapung berpaut membawa kek cawan | terapung lembut beralun | teluk malam | atas | noir bercahaya | biru malam, kuning | kiri
 - C0933-KoalaHugGift: koala memeluk hadiah di pokok | memeluk, telinga bergerak | eucalyptus | depan | pastel kapur | kelabu, hijau, merah | kiri
-- C0934-NarwhalRings: narwal menangkap gelang warna pada tanduk | timbul tenggelam, gelang jatuh ke tanduk | laut | sisi | quilling kertas | biru, putih, pelbagai | kanan
+- C0934-MantaRibbons: pari manta berenang membawa pita di ekor | sayap mengepak, pita beralun | laut | atas | quilling kertas | biru, putih, pelbagai | kanan
 - C0935-StreamerLion: singa dengan surai reben | surai beralun, mata berkelip | latar rata | depan | papercraft jejari | jingga, kuning, merah | kiri
 - C0936-ParrotRow: burung kakak tua mengangguk berbaris di dahan | mengangguk gelombang | hutan tropika | depan | blok warna geometri | merah, biru, kuning, hijau | atas
 - C0937-CrocodileBlower: buaya meniup peniup parti | peniup membuka dan menggulung | paya | sisi | buku bergambar linocut | hijau, kuning | atas

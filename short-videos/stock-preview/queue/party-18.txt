@@ -18,3 +18,13 @@ C0867-SilkScarves
 C0868-CardFan
 C0869-ThreeCups
 C0870-LinkingRings
+C0871-VanishCabinet
+C0872-PuppetBooth
+C0873-FoxMarionette
+C0874-AnimalShadowPlay
+C0875-NestingElephants
+C0876-WindupChicks
+C0877-CongkakSeeds
+C0878-MikadoSticks
+C0879-EggSpoonRow
+C0880-TugRope

@@ -25,7 +25,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - C0972-MoireSuns: dua set bulatan sepusat bertindih | bergerak menghasilkan moire | penuh | depan | op art | hitam, putih, merah | tiada
 - C0973-IsoCubeFlip: kiub ilusi berubah arah | muka bertukar warna bergelombang | penuh | isometrik | ilusi kiub | oren, pink, maroon | tiada
 - C0974-GlassPearls: sfera kaca warna terapung | naik dan berlegar perlahan | studio lembut | depan | sfera kaca 3D | pic, lilac, biru | kiri
-- C0975-SquareSpiralZoom: segi empat bersarang berpusing | zum tanpa henti ke pusat | tengah | titik lenyap | terowong vektor | kuning, ungu, pink | tengah
+- C0975-IrisZoom: bilah iris bersarang membuka | bilah berputar dan zum tanpa henti | tengah | titik lenyap | terowong vektor | kuning, ungu, pink | tengah
 - C0976-DotGlobePulse: sfera titik berdenyut | berputar dan pecah halus | gelap | depan | awan titik 3D | emas, biru | tepi
 - C0977-SquiggleDance: garis keriting tebal | menggeliang bergerak | penuh | depan | garis tebal moden | lilac, hijau, oren | tiada
 - C0978-TerrazzoDrift: kepingan terrazzo | hanyut dan berputar perlahan | penuh | atas | terrazzo | putih, terakota, sage | tiada
