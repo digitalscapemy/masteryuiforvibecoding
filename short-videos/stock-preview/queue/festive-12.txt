@@ -38,3 +38,13 @@ X0597-ParadeFloat
 X0598-NianBeast
 X0599-LionMaskMosaic
 X0600-DrumStars
+X0571-BarrelDrum
+X0572-DrumDust
+X0573-DrumRank
+X0574-WaistDrums
+X0575-DrumSection
+X0576-BronzeGong
+X0577-GongRipple
+X0578-CymbalClash
+X0579-SuonaMelody
+X0580-CrackerString
