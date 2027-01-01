@@ -28,3 +28,13 @@ C0577-MarbleRunBell
 C0578-PixelFrogClimb
 C0579-StarStamp
 C0580-GuillocheCertificate
+C0581-AwardEnvelope
+C0582-TrophyCabinet
+C0583-KintsugiCup
+C0584-TrophyTopiary
+C0585-TrophyExploded
+C0586-StarNetDock
+C0587-CapBalloon
+C0588-BookSeaBoat
+C0589-StreamerBus
+C0590-LockerPop
