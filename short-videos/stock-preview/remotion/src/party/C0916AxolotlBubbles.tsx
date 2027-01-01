@@ -1,0 +1,54 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, pulse, TAU, useT, W, wave} from '../lib';
+
+type C2 = CanvasRenderingContext2D;
+/** Canvas deterministik, unit lukisan 1920x1080. */
+const Cv: React.FC<{draw: (c: C2) => void}> = ({draw}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null), q = typeof window === 'undefined' ? 1 : Math.min(2, window.devicePixelRatio);
+  React.useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(q, 0, 0, q, 0, 0); c.clearRect(0, 0, W, H); c.save(); c.lineCap = c.lineJoin = 'round'; draw(c); c.restore(); });
+  return <canvas ref={ref} width={W * q} height={H * q} style={{position: 'absolute', width: W, height: H}} />;
+};
+type V3 = [number, number, number];
+const mod = (a: number, b = 1) => ((a % b) + b) % b;
+const clamp = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+/** Smoothstep dari a ke b. */
+const sm = (a: number, b: number, x: number) => { const u = clamp((x - a) / (b - a)); return u * u * (3 - 2 * u); };
+const arr = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+const rgb = (h: string) => { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; };
+const mix = (a: string, b: string, u: number) => { const p = rgb(a), q = rgb(b), v = clamp(u); return '#' + p.map((x, i) => Math.round(x + (q[i] - x) * v).toString(16).padStart(2, '0')).join(''); };
+const al = (h: string, a: number) => { const p = rgb(h); return `rgba(${p[0]},${p[1]},${p[2]},${clamp(a).toFixed(3)})`; };
+const stops = (g: CanvasGradient, s: string) => { s.split(',').forEach((q) => { const [o, k, a] = q.trim().split(' '); g.addColorStop(+o, a ? al(k, +a) : k); }); return g; };
+const lg = (c: C2, x0: number, y0: number, x1: number, y1: number, s: string) => stops(c.createLinearGradient(x0, y0, x1, y1), s);
+const rg = (c: C2, x: number, y: number, r: number, s: string, fx = x, fy = y) => stops(c.createRadialGradient(fx, fy, 0, x, y, r), s);
+/** Lukis laluan SVG. */
+const P = (c: C2, d: string, f?: string | CanvasGradient | CanvasPattern | null, s?: string | CanvasGradient, w = 2) => { const p = new Path2D(d); if (f) { c.fillStyle = f; c.fill(p); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(p); } };
+const E = (c: C2, x: number, y: number, rx: number, ry: number, f?: string | CanvasGradient | null, s?: string | CanvasGradient, w = 2, rot = 0) => { c.beginPath(); c.ellipse(x, y, Math.abs(rx), Math.abs(ry), rot, 0, TAU); if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const L = (c: C2, p: number[][], s: string | CanvasGradient, w: number, close = false, f?: string | CanvasGradient) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); if (close) c.closePath(); if (f) { c.fillStyle = f; c.fill(); } if (w) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const at = (c: C2, x: number, y: number, rot: number, sx: number, sy: number, f: () => void) => { c.save(); c.translate(x, y); c.rotate(rot); c.scale(sx, sy); f(); c.restore(); };
+const full = (c: C2, f: string | CanvasGradient | CanvasPattern) => { c.fillStyle = f; c.fillRect(0, 0, W, H); };
+const shadow = (c: C2, x: number, y: number, rx: number, ry: number, a = 0.35, k = '#000000') => at(c, x, y, 0, 1, ry / rx, () => { c.fillStyle = rg(c, 0, 0, rx, `0 ${k} ${a},0.45 ${k} ${a * 0.62},1 ${k} 0`); c.fillRect(-rx, -rx, rx * 2, rx * 2); });
+/** Lukis f pada resolusi rendah + kabur, kemudian besarkan: glow / bayang / fokus lembut yang murah. */
+const soft = (c: C2, f: (o: C2) => void, blur = 3, q = 4, op: GlobalCompositeOperation = 'source-over', a = 1) => {
+  const o = document.createElement('canvas'); o.width = W / q; o.height = H / q; const x = o.getContext('2d', {willReadFrequently: true})!; x.scale(1 / q, 1 / q); x.lineCap = x.lineJoin = 'round'; f(x);
+  c.save(); c.globalCompositeOperation = op; c.globalAlpha = a; c.imageSmoothingQuality = 'high';
+  if (blur) { const b = document.createElement('canvas'); b.width = o.width; b.height = o.height; const y = b.getContext('2d', {willReadFrequently: true})!; y.filter = `blur(${blur}px)`; y.drawImage(o, 0, 0); c.drawImage(b, 0, 0, W, H); } else c.drawImage(o, 0, 0, W, H);
+  c.restore();
+};
+/** Tekstur bintik halus yang pegun. */
+const grain = (() => { let o: HTMLCanvasElement | null = null; return (c: C2, a: number, s = 1) => { if (!o) { o = document.createElement('canvas'); o.width = o.height = 256; const g = o.getContext('2d')!, d = g.createImageData(256, 256), r = mulberry32(99); for (let i = 0; i < d.data.length; i += 4) { const v = r() > 0.5 ? 255 : 0; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = r() * 255; } g.putImageData(d, 0, 0); } c.save(); c.globalAlpha = a; const p = c.createPattern(o, 'repeat')!; c.scale(s, s); c.fillStyle = p; c.fillRect(0, 0, W / s, H / s); c.restore(); }; })();
+const rx = (a: number) => (p: V3): V3 => { const s = Math.sin(a), k = Math.cos(a); return [p[0], p[1] * k - p[2] * s, p[1] * s + p[2] * k]; };
+const ry = (a: number) => (p: V3): V3 => { const s = Math.sin(a), k = Math.cos(a); return [p[0] * k + p[2] * s, p[1], -p[0] * s + p[2] * k]; };
+
+/** axolotl bertopi parti meniup gelembung; insang beralun, gelembung naik */
+
+export const C0916AxolotlBubbles: React.FC = () => {
+  const t = useT();
+  const draw = (c: C2) => {
+    full(c, lg(c, 0, 0, 0, H, '0 #bff0f2,0.4 #6fcfe6,1 #2a6fb8')); for (let i = 0; i < 8; i++) { const x = i * 270 - 100 + 50 * wave(t, 1, i / 8); P(c, `M${x} -10H${x + 100}L${x + 320} 1080H${x + 90}Z`, lg(c, 0, 0, 0, 950, '0 #ffffff 0.26,1 #ffffff 0')); } soft(c, (o) => { for (let i = 0; i < 9; i++) { const x = 900 + i * 130, h = 260 + (i * 97) % 300; for (let j = 0; j < 10; j++) E(o, x + 26 * Math.sin(TAU * (j / 9 - t + i * 0.2)) * (j / 9), 1000 - j * h / 10, 24, 34, '#2f8fa8'); } }, 4, 5, 'source-over', 0.5); P(c, 'M0 940C400 900 900 960 1300 920S1760 900 1920 930V1080H0Z', lg(c, 0, 900, 0, 1080, '0 #f7e2bc,1 #d9b080')); const r0 = mulberry32(8); for (let i = 0; i < 46; i++) { const x = r0() * W, y = 965 + r0() * 100, q = 7 + r0() * 19; E(c, x, y, q * 1.3, q, ['#e8c79a', '#c99a6a', '#ffffff', '#ffb3c0'][i % 4]); } const weed = (x: number, h: number, k: string, p: number, n: number) => { for (let q = 0; q < n; q++) { const a = arr(14, (i) => [x + (q - n / 2) * 26 + (26 + q * 4) * (i / 13) * Math.sin(TAU * (i / 11 - t * 2 + p + q * 0.1)), 980 - (h * (0.7 + (q % 3) * 0.16) * i) / 13]), w = (i: number) => 15 * Math.sin(Math.PI * (0.25 + (0.75 * i) / 13)); L(c, [...a.map((z, i) => [z[0] - w(i), z[1]]), ...a.map((z, i) => [z[0] + w(i), z[1]]).reverse()], '', 0, true, lg(c, 0, 980 - h, 0, 980, `0 ${mix(k, '#ffffff', 0.35)},1 ${k}`)); } }; weed(130, 520, '#2f9a78', 0, 5); weed(1790, 440, '#3fa86a', 0.4, 5); weed(1560, 240, '#e0708f', 0.7, 4);
+    const X = 680, Y = 590 + 26 * wave(t, 2), bw = Math.max(0, wave(t, 3)), ts = wave(t, 2, 0.2); shadow(c, X, 1000, 330, 34, 0.3, '#5a3a1a'); const body = (d: string, x0: number, y0: number, x1: number, y1: number) => P(c, d, lg(c, x0, y0, x1, y1, '0 #ffd9e2,0.5 #ffb0c4,1 #ec86a6')); P(c, `M${X - 150} ${Y + 90}C${X - 330} ${Y + 80 + 40 * ts} ${X - 430} ${Y - 20 + 70 * ts} ${X - 520} ${Y - 70 + 100 * ts}C${X - 500} ${Y + 90 + 60 * ts} ${X - 380} ${Y + 210 + 20 * ts} ${X - 130} ${Y + 190}Z`, lg(c, X - 500, 0, X - 120, 0, '0 #ffe3ea 0.7,0.6 #ffb8ca,1 #f59ab4')); P(c, `M${X - 150} ${Y + 130}C${X - 300} ${Y + 130 + 40 * ts} ${X - 400} ${Y + 50 + 70 * ts} ${X - 500} ${Y - 50 + 100 * ts}`, null, '#ffffff66', 12); for (const [lx, p] of [[-120, 0.3], [90, 0]]) at(c, X + lx, Y + 190, 0.28 * wave(t, 2, p) + (lx < 0 ? 0.4 : -0.2), 1, 1, () => { body('M-32 -20C-40 40 -44 80 -20 96C10 104 34 70 32 -20Z', -30, 0, 30, 90); for (let i = 0; i < 4; i++) E(c, -32 + i * 19, 98 + (i % 3 ? 7 : 0), 11, 14, '#ffc4d2'); }); body(`M${X - 190} ${Y + 110}C${X - 190} ${Y + 20} ${X - 60} ${Y - 10} ${X + 60} ${Y + 20}C${X + 190} ${Y + 50} ${X + 200} ${Y + 180} ${X + 100} ${Y + 214}C${X - 10} ${Y + 240} ${X - 190} ${Y + 230} ${X - 190} ${Y + 110}Z`, X, Y, X, Y + 230); P(c, `M${X - 100} ${Y + 200}C${X - 20} ${Y + 226} ${X + 70} ${Y + 216} ${X + 110} ${Y + 180}C${X + 60} ${Y + 170} ${X - 40} ${Y + 170} ${X - 100} ${Y + 200}Z`, '#fff0f4aa');
+    at(c, X + 60, Y - 40, 0.05 * wave(t, 2, 0.1) - 0.06 * bw, 1, 1, () => { for (const s of [-1, 1]) for (let i = 0; i < 3; i++) { const a = (s > 0 ? 0 : Math.PI) + s * (-0.62 + i * 0.46) + s * 0.09 * wave(t, 3, i * 0.12 + (s > 0 ? 0 : 0.2)); at(c, s * 196, -10 + i * 30, a, 1, 1, () => { for (let j = 0; j < 13; j++) { const u = j / 12, x = u * 150, h = 38 * Math.sin(Math.PI * (0.2 + u * 0.8)); for (const q of [-1, 1]) P(c, `M${x} ${q * 5}Q${x + 14} ${q * h * 0.7} ${x + 26} ${q * h + 5 * wave(t, 4, u + i * 0.1)}`, null, mix('#e8507f', '#ff9ab8', u), 9); } L(c, [[0, 0], [158, 0]], '#d9406f', 17); L(c, [[0, -3], [150, -3]], '#ff8fae', 6); }); } P(c, 'M0 -150C150 -150 230 -80 226 10C222 110 120 140 0 140C-120 140 -222 110 -226 10C-230 -80 -150 -150 0 -150Z', rg(c, 0, 0, 270, '0 #ffe6ec,0.55 #ffc0d0,1 #f290ae', -50, -80)); for (const s of [-1, 1]) { const b = 1 - pulse(t, 0.42, 0.013); E(c, s * 128, -6, 21, 24 * b + 2, '#2a1a34'); E(c, s * 128 + 6, -14, 8, 8 * b, '#fff'); E(c, s * 128 - 5, 4, 4, 4 * b, '#ffffffaa'); E(c, s * 150, 54, 32, 20, '#ff7a9a66'); } for (let i = 0; i < 6; i++) E(c, -60 + i * 24, -100 + (i % 2) * 17, 5, 4, '#e8708f88'); if (bw > 0.12) E(c, 0, 62, 15 + 9 * bw, 15 + 11 * bw, '#8a2a4a'); else P(c, 'M-70 46Q0 96 70 46', null, '#8a2a4a', 8); at(c, -30, -138, -0.13 + 0.03 * wave(t, 2, 0.3), 1, 1, () => { P(c, 'M-70 14L0 -150L70 14Q0 38 -70 14Z', lg(c, -70, 0, 70, 0, '0 #ffe08a,0.5 #ffc22e,1 #e8982a')); P(c, 'M-50 -32L-22 -98L46 -44L60 -8Z', '#3f9fe0'); P(c, 'M-10 -126L0 -150L26 -90L20 -96Z', '#3f9fe0'); E(c, 0, -154, 23, 23, rg(c, 0, -154, 24, '0 #ffffff,1 #ff8fae')); }); });
+    for (let i = 0; i < 30; i++) { const r = mulberry32(i + 20), u = mod(t * (i < 18 ? 3 : 1) + (i < 18 ? 0.1 + (i % 6) * 0.06 : r())), big = i < 18, q = (big ? 14 + r() * 40 : 5 + r() * 12) * sm(0, 0.12, u), sx = big ? X + 84 : r() * W, x = sx + (big ? u * (300 + r() * 700) : 0) + 20 * Math.sin(u * 10 + i), y = (big ? Y + 20 : 980) - (big ? Math.pow(u, 0.8) * (420 + r() * 250) : u * 980), a = 1 - sm(0.82, 1, u); if (q < 1) continue; c.globalAlpha = a; E(c, x, y, q, q, rg(c, x, y, q, '0 #ffffff 0.05,0.75 #ffffff 0.12,1 #ffffff 0.6'), '#ffffffcc', 2.5); E(c, x - q * 0.36, y - q * 0.4, q * 0.24, q * 0.16, '#ffffff', undefined, 0, -0.6); P(c, `M${x + q * 0.3} ${y + q * 0.62}A${q * 0.7} ${q * 0.7} 0 0 0 ${x + q * 0.66} ${y + q * 0.2}`, null, '#ffc0e0aa', q * 0.1); c.globalAlpha = 1; } grain(c, 0.04);
+  };
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};

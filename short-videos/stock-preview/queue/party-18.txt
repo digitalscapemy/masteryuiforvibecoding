@@ -38,3 +38,13 @@ C0887-SkeeRamp
 C0888-BowlingStrike
 C0889-MagnetFishing
 C0890-DuckDunkTank
+C0891-FishbowlToss
+C0892-FunhouseMirror
+C0893-SwanBoatTunnel
+C0894-OctopusRide
+C0895-PirateSwingShip
+C0896-WaterRingToy
+C0897-HelterSkelter
+C0898-FortuneOrb
+C0899-PaperFortune
+C0900-TangramMorph
