@@ -1,0 +1,9 @@
+import React from 'react';
+import {Rm} from './kit0104';
+/** Agar-agar 2028 menggeletar bergilir atas pinggan pastel. */
+export const N0009JellyWobble: React.FC = () => <Rm res={1.5} font="round" thin={0.27} thick={0.27} box={[2.4, 0.86, 0.6]} k={0.8}
+  cam="ro=vec3(.0,1.5,5.4);ta=vec3(0,.12,0);F=3.05;"
+  map={`vec2 map(vec3 p){float y=p.y+.62;float i=floor((p.x+2.)/1.);float ph=clamp(p.x*.25,-1.,1.);float w=sin(TAU*(3.*T-ph*.6))*pow(.5+.5*sin(TAU*(T-ph*.5)),2.);p.x+=w*.11*y*y;p.z+=.06*cos(TAU*(3.*T-ph*.6))*y*y;p.y*=1.+.05*w;float d=num(p.xy).x;return vec2(ext(d+.1,p.z,.16)-.1,1);}`}
+  bg={`vec3 bg(vec3 ro,vec3 rd,vec2 p){if(rd.y<-.02){vec3 w=ro+rd*((-.63-ro.y)/rd.y);float r=length(w.xz*vec2(.62,1.15));vec3 c=mix(vec3(.55,.86,.78),vec3(.70,.93,.86),smoothstep(6.,1.,length(w.xz)));float k=step(.5,fract((w.x+w.z)*.55));c*=.97+.05*k;c*=1.-.3*smoothstep(1.95,1.55,length((w.xz-vec2(.1,-.08))*vec2(.62,1.15)));
+vec3 pl=vec3(1.,.97,.95)*(.88+.14*smoothstep(1.3,1.65,r));pl=mix(pl,vec3(1.,.72,.76),smoothstep(.02,.01,abs(r-1.5)));float d=num(vec2(w.x,-.5)).x;float s=smoothstep(.45,-.1,d)*smoothstep(.75,.1,abs(w.z+.02));pl=mix(pl,vec3(1.,.42,.55),s*.75);return mix(c,pl,smoothstep(1.66,1.65,r));}return vec3(.70,.93,.86);}`}
+  shade={`vec3 shade(vec3 q,vec3 n,vec3 rd,float id){vec3 l=normalize(vec3(-.5,.9,.6));float th=sat(-num(q.xy).x/.13);float k=q.x/2.;vec3 b=mix(vec3(1.,.16,.34),vec3(1.,.45,.12),smoothstep(-.9,.9,k));vec3 deep=b*b*vec3(.85,.5,.6);vec3 c=mix(b*1.15,deep,th*.55*max(n.z,0.));float tr=pow(sat(dot(rd,-l)*.5+.5),2.);c+=b*.55*smoothstep(-.6,.5,-q.y)*.6;c+=b*.5*pow(1.-abs(dot(n,rd)),2.);vec3 r=reflect(rd,n);c+=stu(r,vec3(0.),vec3(.35))*(.12+.4*pow(1.-max(dot(n,-rd),0.),4.));c+=1.3*smoothstep(.95,.975,dot(r,l));vec2 g=q.xy*9.;vec2 i=floor(g);float h=h2(i);c+=.3*step(.8,h)*smoothstep(.2,.12,length(fract(g)-.5))*smoothstep(.3,.9,n.z);return c;}`} />;

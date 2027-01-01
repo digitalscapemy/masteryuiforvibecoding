@@ -1,0 +1,12 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {rgba, Cv, put, sprite, word} from './kit0104';
+/** Dinding sukulen: roset merah jambu menulis 2028 antara roset hijau pudina. */
+const r0 = mulberry32(68), P: {x: number; y: number; r: number; v: number; ph: number}[] = [];
+for (let j = 0; j < 13; j++) for (let i = 0; i < 22; i++) P.push({x: i * 92 + (j % 2) * 46 - 10 + r0() * 26, y: j * 88 + r0() * 26, r: 50 + r0() * 20, v: Math.floor(r0() * 4), ph: r0()});
+P.sort((a, b) => a.ph - b.ph);
+const Q = word({y: 280, h: 500, font: 'geo', gap: 24}).flatMap((g) => g.pts(41).flatMap((p) => [-0.5, 0.5].map((k) => ({x: p.x - Math.sin(p.a) * k * 52 + (r0() - 0.5) * 10, y: p.y + Math.cos(p.a) * k * 52 + (r0() - 0.5) * 10, r: 36 + r0() * 9, v: 4 + Math.floor(r0() * 2), ph: r0()})))).sort((a, b) => a.ph - b.ph); P.push(...Q);
+const C = [['#dff5e6', '#8ccbb0', '#3c8a78'], ['#e9f7c9', '#a5cf7c', '#4f8a47'], ['#d5eef2', '#86b9c9', '#3f7389'], ['#e4ead0', '#9fb58a', '#566f52'], ['#ffe3ea', '#f5738f', '#a81f4c'], ['#ffd9cf', '#ef5b6d', '#8f1640']];
+const ros = (v: number) => sprite('su' + v, 150, 150, (c) => { c.translate(75, 75); const g0 = c.createRadialGradient(4, 8, 30, 4, 8, 72); g0.addColorStop(0, 'rgba(0,20,15,.6)'); g0.addColorStop(1, 'rgba(0,20,15,0)'); c.fillStyle = g0; c.fillRect(-75, -75, 150, 150); for (let L = 0; L < 6; L++) { const n = 10 - L, R = 64 - L * 10; for (let i = 0; i < n; i++) { c.save(); c.rotate((i / n) * TAU + L * 0.33 + v); const g = c.createLinearGradient(0, 0, R, 0); g.addColorStop(0, C[v][2]); g.addColorStop(0.6, C[v][1]); g.addColorStop(1, C[v][0]); c.fillStyle = g; c.beginPath(); c.moveTo(2, 0); c.bezierCurveTo(R * 0.4, -R * 0.36, R * 0.82, -R * 0.34, R, 0); c.bezierCurveTo(R * 0.82, R * 0.34, R * 0.4, R * 0.36, 2, 0); c.fill(); c.strokeStyle = rgba(C[v][2], 0.5); c.lineWidth = 1.5; c.stroke(); c.restore(); } } });
+const draw = (c: CanvasRenderingContext2D, t: number) => { c.fillStyle = '#16302a'; c.fillRect(0, 0, W, H); for (const p of P) { const w = wave(t, 1, -(p.x + p.y * 0.5) / 2000), k = (p.r / 62) * (1 + 0.075 * w + (p.v > 3 ? 0.03 * wave(t, 2, p.ph) : 0)); put(c, ros(p.v), p.x, p.y, p.ph * 6 + 0.16 * w, k); } const g = c.createLinearGradient(0, 0, W, H); g.addColorStop(0, 'rgba(255,250,220,.17)'); g.addColorStop(0.55, 'rgba(255,250,220,0)'); g.addColorStop(1, 'rgba(5,25,25,.4)'); c.fillStyle = g; c.fillRect(0, 0, W, H); };
+export const N0068SucculentPack: React.FC = () => <Cv draw={draw} />;

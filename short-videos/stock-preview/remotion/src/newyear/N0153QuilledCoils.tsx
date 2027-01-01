@@ -1,0 +1,14 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {rgba, Cv, word} from './kit0104';
+/** Quilling: gulungan jalur kertas pelbagai saiz mengisi 2028, setiap lingkaran berputar. */
+const G = word({y: 262, h: 472, font: 'round', gap: 40}), r0 = mulberry32(153), C = [['#ff6b6b', '#c93c44'], ['#ffb347', '#d17f12'], ['#ffe066', '#cfa51e'], ['#63d297', '#2a9560'], ['#5bb8f5', '#2078b8'], ['#a48bf0', '#6a4dc0'], ['#ff9ecb', '#d15a92']], Q: {x: number; y: number; r: number; c: number; d: number; ph: number}[] = [];
+for (const [R, n] of [[40, 900], [27, 2500], [17, 5000], [10, 7000]]) for (let i = 0; i < n; i++) { const g = G[Math.floor(r0() * 4)], a = g.pts(5), p = a[Math.floor(r0() * a.length)], k = (r0() - 0.5) * 2 * (49 - R), x = p.x - Math.sin(p.a) * k, y = p.y + Math.cos(p.a) * k; if (Q.every((q) => Math.hypot(q.x - x, q.y - y) > q.r + R + 1)) Q.push({x, y, r: R, c: Math.floor(r0() * 7), d: r0() > 0.5 ? 1 : -1, ph: r0() * TAU}); }
+const coil = (c: CanvasRenderingContext2D, r: number, k: number, w: number) => { const n = Math.ceil((r / w) * 20), go = (dx: number, dy: number, f: string, lw: number) => { c.strokeStyle = f; c.lineWidth = lw; c.beginPath(); for (let i = 0; i <= n; i++) { const a = i * 0.34, q = (r - lw / 2) * (1 - (i / n) * 0.94); c.lineTo(Math.cos(a) * q + dx, Math.sin(a) * q + dy); } c.stroke(); }; go(0, 0, C[k][1], w * 0.62); go(-0.8, -1, C[k][0], w * 0.42); };
+const draw = (c: CanvasRenderingContext2D, t: number) => {
+  const g = c.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#fdfcf8'); g.addColorStop(1, '#ece7dc'); c.fillStyle = g; c.fillRect(0, 0, W, H); c.lineCap = c.lineJoin = 'round';
+  for (const q of Q) { c.fillStyle = 'rgba(90,70,50,.20)'; c.beginPath(); c.arc(q.x + 7, q.y + 11, q.r, 0, TAU); c.fill(); } for (const q of Q) { const w = wave(t, 1, -q.x / 1920), k = 1 + 0.035 * w; c.save(); c.translate(q.x, q.y); c.rotate(q.ph + q.d * TAU * t); c.scale(k, k); coil(c, q.r, q.c, q.r > 20 ? 6.4 : 5); c.restore(); }
+  for (const g1 of G) for (const s of [-1, 1]) { const P = g1.pts(6).map((p) => ({x: p.x - Math.sin(p.a) * 53 * s, y: p.y + Math.cos(p.a) * 53 * s})); for (const [dx, w, f] of [[6, 8, 'rgba(90,70,50,.18)'], [0, 7.5, '#b9ad9a'], [-1, 4.5, '#ffffff']] as [number, number, string][]) { c.strokeStyle = f; c.lineWidth = w; c.beginPath(); P.forEach((p) => c.lineTo(p.x + dx, p.y + dx * 1.5)); c.stroke(); } }
+  for (let i = 0; i < 14; i++) { const x = 80 + i * 136, y = (i % 2 ? 985 : 1010), s = i % 3; c.save(); c.translate(x, y); c.rotate(0.12 * wave(t, 1, i * 0.1)); for (let k = 0; k < 6; k++) { c.save(); c.rotate((k / 6) * TAU); c.translate(24, 0); c.scale(1, 0.55); c.rotate(TAU * t * (k % 2 ? 1 : -1)); coil(c, 15, (i * 2 + s) % 7, 5); c.restore(); } coil(c, 11, 2, 4.5); c.restore(); }
+};
+export const N0153QuilledCoils: React.FC = () => <Cv draw={draw} />;

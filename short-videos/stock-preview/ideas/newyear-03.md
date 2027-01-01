@@ -1,0 +1,52 @@
+# newyear-03 (N0101-N0150)
+
+- N0101-GoldPolish: emas pejal berkilat 2028 | ayunan kamera, pantulan lalu | studio gelap | depan | 3D raymarch emas | emas, hitam ungu | atas
+- N0102-CopperPipes: paip tembaga bersambung jadi 2028 | wap, tolok bergerak | dinding bata | depan | steampunk vektor | tembaga, teal | atas
+- N0103-ChromeDesert: krom cermin 2028 di gurun senja | langit terpantul bergerak | gurun retro | rendah | 3D krom Y2K | magenta, oren | langit
+- N0104-DiamondPave: berlian rapat bertatah 2028 | kilau berkelip | baldu hitam | depan | shader faset | putih, hitam | tepi
+- N0105-EmeraldFacet: zamrud berfaset 2028 | biasan bergerak | sutera hijau | tiga suku | 3D permata biasan | zamrud | atas
+- N0106-QuartzGrowth: hablur kuarza tumbuh dari 2028 | hablur memanjang dan surut | gua | depan | poligon hablur | ungu, merah jambu | atas
+- N0107-ForgeIron: besi merah menyala 2028 atas andas | tukul menghentak, percikan | bengkel besi | sisi | cukil kayu dua warna | hitam, oren | atas
+- N0108-BrassMarble: loyang berus 2028 atas marmar | bayang matahari berpusing | dinding marmar | depan | 3D bayang lembut | loyang, putih | bawah
+- N0109-RivetSteel: plat keluli berpaku 2028 | api kimpalan merayap tepi | limbungan | depan | industri grunge | kelabu, kuning | atas
+- N0110-GoldLeafFlake: kerajang emas mengelupas dedah 2028 | serpihan terbang | dinding hitam | depan | canvas serpihan | emas, hitam | bawah
+- N0111-LeadedWindow: tingkap kaca warna 2028 | cahaya pagi beralih | bilik gelap | depan | kaca warna | pelangi, hitam | tiada, bingkai penuh
+- N0112-BlownGlass: kaca tiup berpusar warna 2028 | warna mengalir dalam kaca | latar putih | depan | 3D kaca jernih | biru, oren | atas
+- N0113-ChainLinks: rantai emas diletak jadi 2028 | kilau bergerak sepanjang rantai | satin merah | atas | ilustrasi perhiasan | emas, burgundi | bawah
+- N0114-PearlStrand: mutiara sebaris membentuk 2028 | mutiara bergolek ikut garis | sutera | atas | 3D sfera lembut | mutiara, biru pudar | tepi
+- N0115-MintedMedal: medalion timbul 2028 ditekan mesin | penekan turun, medal berputar | mesin | sisi | ukiran garis | perak, biru tua | kiri
+- N0116-WireBend: dawai dibengkok sendiri jadi 2028 | dawai memanjang dan membengkok | latar merah | depan | line art 3D | merah, perak | bawah
+- N0117-SilverFiligree: filigri perak berlingkar 2028 | lingkaran berputar halus | baldu biru | depan | ornamen lingkaran | perak, biru | tepi
+- N0118-IronFilings: serbuk besi ikut medan magnet 2028 | garis medan berputar | kertas putih | atas | garis medan | hitam, putih, merah | tepi
+- N0119-HoloFoil: kerajang hologram 2028 | warna pelangi beralih | kertas lilac | depan | shader iridesen | pelangi, lilac | tepi
+- N0120-AnodizedTitanium: titanium teranodai 2028 bergradien | warna mengalir pada logam | makmal | depan | gradien logam | ungu, biru, emas | bawah
+- N0121-GlassMarbles: guli kaca mengisi alur 2028 | guli bergolek berpusing | dulang kayu | atas | canvas sfera kaca | pelangi, kayu | tepi
+- N0122-OpalInlay: opal ditatah 2028 atas kayu hitam | api opal bergerak | kotak perhiasan | atas | shader opal | pelangi pastel, hitam | tepi
+- N0123-GemScatter: pelbagai batu permata potongan berbeza jadi 2028 | permata berputar berkelip | latar krim | atas | permata vektor rata | warna permata | tepi
+- N0124-GoldCasting: emas lebur dituang ke acuan 2028 | mengalir, menyejuk | foundri | atas serong | aliran cecair digit | oren, arang | atas
+- N0125-FrostedPane: kaca fros 2028 depan bokeh bandar | bokeh hanyut | tingkap pejabat | depan | shader fros | biru, emas | tepi
+- N0126-DamascusSteel: keluli Damascus beralun 2028 | corak mengalir, kilau | kulit | depan | shader corak logam | kelabu, perang | bawah
+- N0127-NutsBolts: nat, bolt dan sesendal disusun 2028 | nat berputar | meja kerja | atas | flat lay vektor | kelabu, kuning | tepi
+- N0128-MirrorShards: serpihan cermin bercantum jadi 2028 | pecah perlahan dan cantum | ruang ungu | depan | poligon serpihan | perak, ungu | tepi
+- N0129-AmberResin: ambar lut cahaya 2028 dengan serangga purba | cahaya belakang berdenyut | batu laut | dekat | 3D lut dalam | ambar, perang | atas
+- N0130-PatinaMonument: tugu gangsa 2028 bertukar hijau patina | patina merebak dan dibersih | dataran bandar | rendah | ilustrasi tekstur | hijau karat, langit | langit
+- N0131-GemBurst: batu permata meletus radial dari tengah | permata berputar keluar | langit malam | depan | low-poly 3D | biru, rubi, emas | tepi
+- N0132-GyroRings: giroskop loyang bergelang tiga | gelang berputar tiga paksi | meja kapten | dekat | 3D loyang mekanik | loyang, hijau tua | kiri
+- N0133-TypewriterKeys: kekunci mesin taip bulat berangka 2028 | kekunci ditekan bergilir | mesin antik | tiga suku | vintaj foto-rata | hitam, nikel | atas
+- N0134-PaperclipChain: klip kertas krom disusun jadi 2028 | klip mengalir ikut garis | meja biru | atas | vektor bersih | krom, kobalt | bawah
+- N0135-ChandelierDrops: lampu kandil kristal dari bawah | titisan berkilau, putar | dewan tari | bawah | simetri radial | emas pudar, biru | tepi
+- N0136-CharmBracelet: gelang azimat bintang, bulan, semanggi | azimat berayun | kulit baldu | depan | ilustrasi perhiasan pastel | emas ros, krim | bawah
+- N0137-FoilPress: kerajang aluminium renyuk ditekan atas 2028 | cahaya menyapu kedutan | dapur foil | depan | shader timbulan | perak, ungu | tepi
+- N0138-CrystalClink: dua gelas kristal berlaga menghasil gelombang | laga, gelang bunyi | gelap mewah | sisi | garis cahaya | perak, emas | atas
+- N0139-BronzeBell: loceng kuil gangsa dengan gelombang bunyi | balak memukul, gelombang | menara salji | depan | cetakan kayu Jepun | hijau gangsa, merah | kanan
+- N0140-TinPouring: timah lebur dituang ke air jadi bentuk aneh | titis beku, wap | mangkuk air | sisi keratan | storyboard dakwat | perak, biru | kanan
+- N0141-MessageBottle: botol kaca dengan gulungan kertas 2028 terapung | terumbang-ambing ombak | laut senja | sisi | ilustrasi lautan | hijau kaca, jingga | langit
+- N0142-GeodeHalves: geod terbelah menampakkan hablur | dua belah buka tutup, kilau | pasir | atas | cat air geod | ungu, emas | tepi
+- N0143-DecoSunburst: panel logam art deco memancar | sinar logam bergilir | lobi | depan | art deco | emas, hitam, teal | bawah
+- N0144-GlassFloats: pelampung kaca nelayan terapung waktu fajar | naik turun ombak | laut tenang | aras air | ilustrasi gradien | hijau botol, peach | langit
+- N0145-TiaraSparkle: tiara berlian berputar | putaran, kilau | kusyen baldu | depan | 3D dawai perhiasan | perak, merah | atas
+- N0146-SingingBowl: air menari dalam mangkuk logam | riak berdiri, titis | kain jingga | atas | shader gelombang | loyang, biru | tepi
+- N0147-DecanterCaustics: dekanter kaca potong melontar kaustik | kaustik menari di meja | petang | sisi | cahaya kaustik | ambar, putih | kiri
+- N0148-GlassFurnace: gumpalan kaca lebur berputar pada paip | berputar, mengembang | relau | dekat | 3D pijar | oren, arang | kanan
+- N0149-SpringCoils: spring logam membentuk 2028 | memantul dan meregang | meja kilang | depan | garis heliks | perak, merah | atas
+- N0150-GemKaleido: kaleidoskop permata | cermin berputar | bulat | depan | kaleidoskop | magenta, teal, emas | tiada, bingkai penuh
