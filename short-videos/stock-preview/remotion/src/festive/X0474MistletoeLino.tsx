@@ -5,7 +5,7 @@ import {H, mulberry32, TAU, useT, W, wave} from '../lib';
 const mod = (v: number, m = 1) => ((v % m) + m) % m;
 const rng = (seed: number, n: number, fn: (r: () => number, i: number) => any): any[] => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => fn(r, i)); };
 const ar = (n: number, fn: (i: number) => any): any[] => Array.from({length: n}, (_, i) => fn(i));
-const f1 = (n: number) => Math.round(n * 10) / 10;
+const f1 = (n: number) => Math.round(n * 100) / 100;
 /** Hablur salji enam lengan (garis). */
 const flake = (x: number, y: number, r: number, a = 0) => ar(6, (i) => { const q = a + (i * TAU) / 6, c = Math.cos(q), s = Math.sin(q), P = (u: number, v: number) => `${f1(x + (c * u - s * v) * r)} ${f1(y + (s * u + c * v) * r)}`; return `M${P(0, 0)}L${P(1, 0)}M${P(0.45, 0)}L${P(0.68, 0.2)}M${P(0.45, 0)}L${P(0.68, -0.2)}M${P(0.7, 0)}L${P(0.88, 0.15)}M${P(0.7, 0)}L${P(0.88, -0.15)}`; }).join('');
 const Svg: React.FC<{bg?: string; children?: React.ReactNode}> = ({bg, children}) => (
