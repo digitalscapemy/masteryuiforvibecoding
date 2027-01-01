@@ -13,3 +13,8 @@ X0412-RingStation
 X0413-RocketFir
 X0414-LunarRover
 X0415-AlienAntenna
+X0416-SaturnPenguin
+X0417-SnowballFox
+X0418-NebulaWreath
+X0419-CoralFir
+X0420-NarwhalRings
