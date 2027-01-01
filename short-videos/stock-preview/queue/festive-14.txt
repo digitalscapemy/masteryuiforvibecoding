@@ -2,3 +2,15 @@ X0651-MonkeySwing
 X0652-MonkeyDrum
 X0653-MonkeyTeaCliff
 X0654-MonkeyCloudRide
+X0655-MonkeyMoonChain
+X0656-MonkeyClimbPixel
+X0657-MonkeyWindup
+X0658-MonkeyConstellation
+X0659-MonkeyKite
+X0660-MonkeyGoldStatue
+X0661-MonkeyBalance
+X0662-MonkeyPeachTile
+X0663-RatLamp
+X0664-RatProcession
+X0665-RatCheekRice
+X0666-OxBlossomHill

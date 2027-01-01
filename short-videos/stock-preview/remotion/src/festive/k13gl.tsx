@@ -112,10 +112,10 @@ void main(){
  float nl=dot(n,ld),s=nl>-sss?shad(max(nl,0.)):0.;vec3 h=normalize(ld+v);
  if((mode&8)!=0){float k=smoothstep(.02,.06,nl*s)*.55+smoothstep(.55,.6,nl*s)*.2+.35;vec3 q=c*(k*lcol+amb*sky*.5)+vec3(.5)*smoothstep(.965,.975,dot(n,h))*s*(1.-r)+rim*.35*c*smoothstep(.7,.75,1.-dot(n,v));q+=c*e;o=vec4(pow(clamp(q*ex,0.,1.),vec3(.4545))*al,al);return;}
  float w=sss*.55,df=max(0.,(nl+w)/(1.+w))*mix(1.,s,1.-sss*.55);float a=r*r+.002;float nh=max(dot(n,h),0.),D=a*a/(3.1416*pow(nh*nh*(a*a-1.)+1.,2.));
- float fr=pow(1.-max(dot(n,v),0.),5.);vec3 f0=mix(vec3(.04),c,m),F=f0+(1.-f0)*fr*(1.-r*.7);
+ float fr=pow(1.-max(dot(n,v),0.),5.);vec3 f0=mix(vec3(.04),c,m),F=f0+(1.-f0)*fr*(1.-r*.7)*mix(.6,1.,m);
  vec3 am=mix(gnd,sky,n.y*.5+.5)*amb;vec3 dif=c*(1.-m)*(df*lcol+am);
  vec3 spc=F*min(D*.25/(.25+.75*a),14.)*max(nl,0.)*s*lcol+F*env(reflect(-v,n),r)*(1.-r*.6)*(.45+.55*m);
- if(coat>0.){float cf=.04+.96*fr;spc+=coat*(cf*env(reflect(-v,n),.04)+smoothstep(.9965,.998,nh)*s*lcol*1.3);}
+ if(coat>0.){float cf=.04+.6*fr;spc+=coat*(cf*env(reflect(-v,n),.04)+smoothstep(.9965,.998,nh)*s*lcol*1.3);}
  vec3 tr=sss*c*(pow(max(dot(-v,ld)*.5+.5,0.),2.)*.5+.45*pow(1.-max(dot(n,v),0.),1.5))*lcol;
  vec3 q=dif+spc+tr+c*e+rim*pow(1.-max(dot(n,v),0.),3.)*sky*.6;q*=ex;{float mx=max(max(q.r,q.g),max(q.b,1e-4)),t=mx<.55?mx:.55+.45*(1.-exp(-(mx-.55)/.45));vec3 hp=q*t/mx,pc=1.-exp(-q*1.25);q=mix(hp,pc,.22)+vec3(.35)*max(0.,mx-1.1)*.18;}
  o=vec4(pow(clamp(q,0.,1.),vec3(.4545))*al,al);}`;
