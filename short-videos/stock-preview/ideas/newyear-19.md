@@ -1,0 +1,51 @@
+# newyear-19
+- N0901-DiscoStripe: 2028 jalur pelangi tahun tujuh puluhan | jalur mengalir sepanjang digit | latar coklat | depan | retro 70an | coklat, oren, krim | bawah
+- N0902-DecoFanYear: 2028 art deco emas dengan kipas | kipas berputar terbuka | latar hitam | simetri | art deco | hitam, emas | bawah
+- N0903-BauhausBlocks: 2028 dibina bulatan dan segi empat | bentuk berputar suku pusingan | grid | depan | Bauhaus | merah, biru, kuning | tepi
+- N0904-SwissDiagonal: 2028 poster Swiss senget | jalur merah meluncur silang | kertas | depan | tipografi Swiss | merah, putih, hitam | kiri
+- N0905-PixelTitleYear: 2028 tajuk permainan piksel | berkelip, bintang piksel menatal | angkasa piksel | depan | piksel 8-bit | ungu, sian | bawah
+- N0906-PixelSnowTown: pekan piksel bersalji dengan 2028 di bukit | salji piksel, asap serombong | lembah | sisi | piksel 16-bit | biru, kuning | langit
+- N0907-BulbMatrix: papan mentol dot-matrix menatal 2028 | mentol menyala menatal | papan stadium generik | depan | dot matrix | ambar, hitam | penuh
+- N0908-DiscFlipYear: papan cakera flip-dot 2028 | cakera terbalik bergelombang | dinding | depan sudut | flip-dot | kuning, hitam | tepi
+- N0909-GlowTubes: tiub nixie dengan filamen 2028 | filamen berkelip, pantulan | meja walnut | depan | tiub kaca | oren, tembaga | atas
+- N0910-LcdCalculator: paparan LCD tujuh segmen 2028 pada mesin kira | segmen hidup mati | meja warna | atas | produk 80an | kelabu, hijau LCD | kanan
+- N0911-TapeTracking: 2028 dengan herotan pita video | jalur tracking bergerak, warna terpisah | skrin tiub | depan | VHS | magenta, sian | atas
+- N0912-ChromeGrid: 2028 krom atas grid synthwave | grid mendekat, kilau melintas | ufuk digital | rendah | synthwave | ungu, merah jambu | atas
+- N0913-HalftoneBurst: 2028 letupan pop art | sinar berdenyut, titik membesar | panel komik | depan | pop art | kuning, merah, sian | sudut
+- N0914-StripeShift: 2028 muncul daripada anjakan jalur | jalur beralun | penuh | depan | op art | hitam, putih | penuh
+- N0915-CubistFacets: 2028 berpecah gaya kubisme | faset beralih sudut | latar coklat | depan | kubisme | oker, kelabu, biru | tepi
+- N0916-GridPrimaries: 2028 dalam grid garis hitam warna utama | petak bertukar warna | kanvas | depan | De Stijl | primer | penuh
+- N0917-TiltedPlanes: 2028 komposisi suprematis | satah meluncur senget | ruang putih | depan | suprematisme | merah, hitam, zaitun | kiri
+- N0918-SquiggleParty: 2028 gaya Memphis lapan puluhan | bentuk menari, corak bergerak | latar pudina | depan | Memphis | pudina, pink, kuning | sudut
+- N0919-LiquidPoster: 2028 psikedelik enam puluhan | garis sepusat meleleh | poster | depan | psikedelik | oren, ungu, hijau | penuh
+- N0920-WoodblockWave: ombak ukiyo membawa 2028 | ombak menggulung, buih cakar | laut | sisi | cetakan blok kayu | biru prusia, krim | langit
+- N0921-TesseraYear: mozek Rom 2028 dengan bingkai meander | jubin berkilau bergilir | lantai vila | atas | mozek batu | terakota, biru | bingkai
+- N0922-BrokenTileYear: 2028 trencadis jubin pecah | serpihan jatuh ke tempat | bangku lengkung | depan | trencadis | warna pelbagai, putih | tepi
+- N0923-LeadGlassYear: 2028 pada tingkap kaca berwarna | cahaya bergerak di belakang | tingkap bulat | depan | kaca warna | delima, biru, ambar | sisi
+- N0924-WoodTypeInk: blok huruf kayu 2028 digelek dakwat | penggelek lalu, blok mengilat | meja cetak | atas | letterpress | kayu, merah dakwat | atas
+- N0925-TypebarStrike: tukul mesin taip mencetak 2028 | bar mengetuk bergilir, kertas beralih | mesin taip | dekat | mekanikal vintaj | hitam, krim | atas
+- N0926-SprayStencil: stensil 2028 disembur pada bata | tin semburan lalu, kabus cat | dinding bata | depan | stensil | bata, putih, toska | kiri
+- N0927-BubbleTag: 2028 grafiti belon menitis | huruf kembang, titis turun | dinding konkrit | depan | grafiti | magenta, sian, kuning | atas
+- N0928-DraftedNumerals: 2028 pelan binaan jangka dan pembaris | jangka melukis lengkung | kertas biru | atas | blueprint | biru, putih | tepi
+- N0929-PenroseYear: 2028 blok mustahil | jalur cahaya merayap di sisi | ruang polos | isometrik | isometrik mustahil | tiga ton ungu, kuning | atas
+- N0930-SlicedDiscYear: 2028 hirisan berputar yang sejajar | hirisan berputar lalu bertemu | latar polos | depan | anamorfik hirisan | jingga, biru gelap | bawah
+- N0931-WireMobileYear: 2028 mobil kinetik berimbang | lengan berputar perlahan | galeri | depan | arca mobil | merah, hitam, kuning | sisi
+- N0932-NailStringYear: 2028 seni paku dan benang | benang ditarik paku ke paku | papan kayu | depan | string art | kayu, putih, toska | bawah
+- N0933-CrossStitchYear: 2028 jahitan silang berbunga | jahitan muncul baris demi baris | kain aida | atas | sulaman silang | merah, hijau, putih | keliling
+- N0934-ScratchRainbow: 2028 dikikis dari papan hitam | pengikis mendedah pelangi | kertas hitam | atas | scratch art | hitam, pelangi | bawah
+- N0935-LinoPrintYear: blok lino 2028 dicetak pada kertas | blok angkat, cetakan tinggal | studio cetak | atas | linocut | hijau tua, krim | kanan
+- N0936-MisprintLayers: 2028 risograph tersasar warna | lapisan beralih dan sejajar | kertas kasar | depan | risograph | pink fluoro, biru, kuning | atas
+- N0937-SunprintFern: 2028 dikelilingi paku pakis sianotip | biru menjadi pekat kemudian pudar | kertas cetakan matahari | atas | sianotip | biru prusia, putih | tepi
+- N0938-FilmReelYear: 2028 pada bingkai filem lama | bingkai berjalan, calar dan habuk | projektor | depan | filem sepia | sepia, hitam | sisi
+- N0939-GrooveRecord: piring hitam dengan 2028 pada label | piring berputar, jarum turun naik | pemain rekod | atas | produk retro | hitam, oren | kanan
+- N0940-RibbonCassette: pita kaset membentuk 2028 | pita mengalir keluar, gelendong berputar | latar warna | depan | flat retro 80an | coklat pita, pastel | atas
+- N0941-MatchboxLabel: kotak mancis antik berlabel 2028 | laci terbuka, mancis menyala | meja | depan | label antik | merah bata, krim | kanan
+- N0942-StampSheet: helaian setem 2028 berperforasi | satu setem tercabut dan kembali | meja | atas | ukiran setem | hijau, karmin | kiri
+- N0943-MarqueeChase: papan 2028 bermentol gaya sarkas | mentol berlari, kilau | langit senja | bawah | papan marquee | merah, krim, ambar | sekeliling
+- N0944-BumperYear: bola pinball melantun antara bumper 2028 | bola melantun, bumper menyala | meja pinball generik | atas | arked elektromekanik | pirus, merah | atas
+- N0945-ColorBarYear: 2028 pada TV jalur warna | jalur beralih, statik | bilik retro | depan | televisyen lama | jalur warna, kayu | sisi
+- N0946-OutlineRows: baris 2028 bergaris luar menatal poster | baris menatal berlawanan arah | penuh | depan | tipografi kinetik | limau, hitam | penuh
+- N0947-SwirlNightYear: 2028 dalam langit sapuan berpusar | sapuan mengalir keliling digit | langit malam kampung | depan | pasca-impresionis | biru, kuning | langit
+- N0948-PaperCutoutYear: 2028 potongan kertas warna gaya kolaj daun | bentuk organik menari | latar polos | depan | potongan kertas | kobalt, koral, hijau | tepi
+- N0949-WaxCantingYear: canting melukis 2028 batik | lilin mengalir, warna meresap | kain | atas | batik | indigo, soga | bawah
+- N0950-GoldSeamYear: 2028 seramik retak disambung emas | retak bercantum, emas mengalir | latar kelabu | depan | kintsugi | putih susu, emas, arang | bawah
