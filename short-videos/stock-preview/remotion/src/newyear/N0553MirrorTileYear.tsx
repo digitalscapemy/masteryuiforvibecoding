@@ -1,0 +1,22 @@
+import React from 'react';
+import {mulberry32, TAU, useT, wave} from '../lib';
+import {along, cl, Cv, fr, glow, row, mix} from './N0401Kit';
+
+/** 2028 bersalut jubin cermin (grid dipotong ikut jarak ke laluan), setiap jubin memantul cahaya ikut normal yang berputar; bintik cahaya menari di dinding baldu ungu. */
+const G = row('R', '2028', 960, 290, 230, 400, 120), SZ = 19, R = mulberry32(12);
+const near = (d: string) => { const p = along(d, 160); return (x: number, y: number) => { let b = 1e9, q = p[0]; for (const a of p) { const e = (a[0] - x) ** 2 + (a[1] - y) ** 2; if (e < b) { b = e; q = a; } } b = Math.sqrt(b) || 1; return [b, (x - q[0]) / b, (y - q[1]) / b]; }; };
+type T = [number, number, number, number, number, number];
+const TL: T[] = (() => { const o: T[] = []; for (const g of G) { const m = near(g.d); for (let y = 230; y < 760; y += SZ) for (let x = Math.floor((g.x - 60) / SZ) * SZ; x < g.x + g.w + 60; x += SZ) { const [d, nx, ny] = m(x + SZ / 2, y + SZ / 2); if (d < 50) o.push([x, y, (d / 50) * nx, (d / 50) * ny, R(), g.i]); } } return o; })();
+const SP = Array.from({length: 120}, () => [R(), R(), R(), R()]);
+export const N0553MirrorTileYear: React.FC = () => {
+  const t = fr(useT());
+  return <Cv draw={(c) => {
+    const g = c.createRadialGradient(960, 420, 60, 960, 500, 1250); g.addColorStop(0, '#5a2a9a'); g.addColorStop(0.5, '#33155f'); g.addColorStop(1, '#14072c'); c.fillStyle = g; c.fillRect(0, 0, 1920, 1080); for (let i = 0; i < 33; i++) { const x = i * 60 + 14 * Math.sin(TAU * (t + i * 0.09)), q = c.createLinearGradient(x, 0, x + 60, 0); q.addColorStop(0, 'rgba(10,2,26,.42)'); q.addColorStop(0.5, 'rgba(190,130,255,.13)'); q.addColorStop(1, 'rgba(10,2,26,.42)'); c.fillStyle = q; c.fillRect(x, 0, 61, 900); }
+    c.globalCompositeOperation = 'lighter'; for (const [a, b, d, e] of SP) { const an = TAU * t * (e > 0.5 ? 1 : -1) * 0 + a * TAU, sw = fr(a + t * (e > 0.5 ? 1 : -1)), x = -120 + 2160 * sw, y = 80 + b * 860 + 70 * Math.sin(Math.PI * sw) * (b - 0.5) * 2, al = (0.25 + 0.5 * d) * Math.sin(Math.PI * sw), s = 9 + 13 * d; c.save(); c.translate(x, y); c.rotate((x - 960) * 0.0004 + 0.1); c.scale(1 + Math.abs(x - 960) / 900, 1); c.globalAlpha = al; c.fillStyle = e > 0.75 ? '#ffb0f0' : e > 0.4 ? '#e6dcff' : '#b8d4ff'; c.fillRect(-s, -s * 0.8, 2 * s, 1.6 * s); c.restore(); glow(c, x, y, 42, '#c8a0ff', al * 0.4); void an; } c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
+    // lantai
+    const f = c.createLinearGradient(0, 880, 0, 1080); f.addColorStop(0, '#2a1150'); f.addColorStop(1, '#0d041e'); c.fillStyle = f; c.fillRect(0, 880, 1920, 200); c.fillStyle = 'rgba(220,180,255,.35)'; c.fillRect(0, 878, 1920, 3);
+    const tile = (x: number, y: number, nx: number, ny: number, r: number, m: number, al: number) => { const sg = Math.cos(TAU * t) , a = TAU * t, lx = Math.cos(a), ly = Math.sin(a) * 0.7 - 0.35, n2 = nx * 0.9 + (r - 0.5) * 0.55, m2 = ny * 0.9 + (fr(r * 7.3) - 0.5) * 0.55, h = cl(n2 * lx + m2 * ly + 0.42), sp = Math.max(0, Math.cos(TAU * (t * (2 + (m % 2)) + r + nx * 0.4))) ** 26, e = fr(r * 13.7), b = e > 0.82 ? '#b46af0' : e > 0.66 ? '#6a9af0' : e > 0.56 ? '#f08ad8' : '#9aa0bc'; c.globalAlpha = al; c.fillStyle = mix(mix('#1e1a38', b, cl(h * 1.15)), '#ffffff', cl(h * h * 0.55 + sp)); c.fillRect(x + 1, y + 1, SZ - 2.2, SZ - 2.2); c.fillStyle = `rgba(255,255,255,${0.12 + 0.3 * h})`; c.fillRect(x + 1, y + 1, SZ - 2.2, 2); void sg; return sp; };
+    for (const [x, y, nx, ny, r, i] of TL) { const Y = 880 + (760 - y) * 0.42 + 24; if (Y < 1080) { c.save(); c.translate(0, Y); c.scale(1, 0.42); tile(x, 0, nx, ny, r, i, 0.3 * (1 - (Y - 880) / 220)); c.restore(); } } c.globalAlpha = 1;
+    for (const q of G) { const p = new Path2D(q.d); c.lineCap = 'round'; c.lineJoin = 'round'; c.strokeStyle = 'rgba(8,2,20,.55)'; c.lineWidth = 104; c.save(); c.translate(15, 18); c.stroke(p); c.restore(); c.strokeStyle = '#1a1433'; c.lineWidth = 104; c.stroke(p); } const fl: number[][] = []; for (const [x, y, nx, ny, r, i] of TL) { const s = tile(x, y, nx, ny, r, i, 1); if (s > 0.9 && r > 0.55) fl.push([x + SZ / 2, y + SZ / 2, s]); } c.globalAlpha = 1; c.globalCompositeOperation = 'lighter'; for (const [x, y, s] of fl.slice(0, 60)) { const k = (s - 0.9) * 10; glow(c, x, y, 46, '#ffffff', 0.7 * k); c.strokeStyle = `rgba(255,255,255,${k})`; c.lineWidth = 2; c.beginPath(); c.moveTo(x - 34 * k, y); c.lineTo(x + 34 * k, y); c.moveTo(x, y - 34 * k); c.lineTo(x, y + 34 * k); c.stroke(); } c.globalCompositeOperation = 'source-over'; void wave;
+  }} />;
+};

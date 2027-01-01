@@ -45,3 +45,5 @@ N0544-RadialBarBurst
 N0545-RaysPoster
 N0546-TrailArcs
 N0547-ClayPlanetoid
+N0549-AirshipPanel
+N0550-LanceworkFrame
