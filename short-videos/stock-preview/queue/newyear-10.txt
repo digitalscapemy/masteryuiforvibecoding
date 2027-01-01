@@ -17,3 +17,9 @@ N0466-ThawingClock
 N0467-FoilCountdown
 N0468-GoboSpotlight
 N0469-RadarSweepYear
+N0471-InkCountdown
+N0472-MoonDialSky
+N0473-OwlWallClock
+N0474-FuseScript
+N0475-SpinnerBoard
+N0470-MidnightMeridian
