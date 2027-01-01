@@ -39,3 +39,12 @@ X0538-LanternBalloon
 X0539-CatInLantern
 X0540-GroveFireflies
 X0541-ViaductTrain
+X0542-WheelbarrowLamps
+X0543-JunkHarbor
+X0544-SatinStitchLantern
+X0545-WireLantern
+X0546-PopUpCard
+X0547-LanternCascade
+X0548-LanternCorners
+X0549-WatermelonLamp
+X0550-ToadstoolGarden
