@@ -1,0 +1,20 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, fr, lp, P, rng, ss} from './U0801LoadSeesaw';
+const r = rng(809), TUFT = Array.from({length: 90}, () => [r() * 1920, r() * 1080, r(), r()]), BL = Array.from({length: 26}, () => [r() * 1920, r() * 1080, 120 + r() * 260, r()]);
+const CH = [[760, 150, 1960, 120], [800, 540, 1960, 540], [760, 930, 1960, 960]];
+const cen = (l: number, u: number): [number, number] => { const e = ss(0, 0.45, u), ty = [200, 540, 880][l]; return [lp(560, 1980, u), lp(540, ty, e) + Math.sin(u * 7 + l * 2) * 22 * ss(0.3, 0.7, u)]; };
+const open = (t: number, l: number) => 0.18 + 0.82 * ss(-0.5, 0.55, wave(t, 1, -l / 3));
+const draw = (p: P, t: number) => {
+  p.bg('#efe2bd'); BL.forEach(([x, y, R, c]) => p.glow(x, y, R, c > 0.5 ? '#c9c07a' : '#e3b778', 0.32));
+  p.glow(1500, 360, 420, '#a9bf72', 0.45); p.glow(1350, 720, 420, '#9db86d', 0.45);
+  TUFT.forEach(([x, y, a, b]) => { for (let k = -1; k < 2; k++) p.curve([[x, y], [x + k * 7, y - 14], [x + k * 14 + wave(t, 1, a) * 5, y - 24 - b * 14]], null, al(b > 0.5 ? '#6d8a3b' : '#8c9a45', 0.6), 3.5); });
+  const bank = (pts: any, w: number) => { p.line(pts, al('#a8763f', 0.28), w + 54); p.line(pts, al('#8d5d2f', 0.35), w + 26); p.line(pts, '#bfe3ea', w); p.line(pts, al('#5fb3cc', 0.55), w - 10); p.line(pts, al('#3c93b8', 0.35), w * 0.6); };
+  const main: any = []; for (let i = 0; i <= 20; i++) main.push([-60 + i * 33, 540 + Math.sin(i * 0.5) * 16]);
+  const chs = [0, 1, 2].map((l) => Array.from({length: 41}, (_, i) => cen(l, i / 40)));
+  chs.forEach((c, l) => bank(c, 66 + 44 * open(t, l))); bank(main, 190);
+  const flow = (f: (u: number) => [number, number], w: number, n: number, sp: number, k: number, s0: number) => { const q = rng(s0); for (let i = 0; i < n; i++) { const off = (q() - 0.5) * w * 0.78, ph = q(), u = fr(t * sp + ph), al0 = Math.sin(Math.PI * u) * k; const A: any = []; for (let j = 0; j < 6; j++) { const v = Math.min(1, u + j * 0.011), [x, y] = f(v); A.push([x, y + off + Math.sin(v * 30 + i) * 4]); } p.curve(A, null, al('#ffffff', 0.75 * al0), 4.5); } };
+  flow((u) => [lp(-40, 640, u), 540 + Math.sin(u * 10) * 16], 180, 34, 2, 1, 1); [0, 1, 2].forEach((l) => flow((u) => cen(l, 0.06 + u * 0.94), 66 + 44 * open(t, l), 30, 2, 0.25 + 0.75 * open(t, l), 9 + l));
+  [0, 1, 2].forEach((l) => { const [x, y] = cen(l, 0.2), [x2, y2] = cen(l, 0.23), a = Math.atan2(y2 - y, x2 - x), o = open(t, l); p.at(x, y, a, 1, () => { p.a(0.25, () => p.rect(-10, -96, 60, 210, 12, '#4a2f12')); p.rect(-24, -112, 48, 224, 10, '#c29a63', '#7c5730', 5); p.rect(-34, -112, 68, 34, 8, '#a87b45', '#7c5730', 5); p.rect(-34, 78, 68, 34, 8, '#a87b45', '#7c5730', 5); const g = 74 * (1 - o); [-1, 1].forEach((s) => p.rect(-13, s > 0 ? 78 - g : -78, 26, g, 3, '#cf5b3c', '#8d3620', 4)); p.at(0, -95, o * TAU, 1, () => { p.circ(0, 0, 22, null, '#5b4024', 6); p.line([[-20, 0], [20, 0]], '#5b4024', 5); p.line([[0, -20], [0, 20]], '#5b4024', 5); }); }); });
+  p.grain(0.1, 320, 5); void CH;
+};
+export const U0809SluiceGates = () => <Cv draw={draw} />;
