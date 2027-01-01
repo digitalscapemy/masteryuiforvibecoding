@@ -9,7 +9,7 @@
 - U0757-ReplicaFountains: tiga kolam bertingkat menerima salinan air dari kolam utama | air mengalir, riak | taman | isometrik | isometrik | marmar, akua | kanan atas
 - U0758-ArchiveSubmersible: kapal selam kecil dengan lengan mengutip blok dari dasar telaga data | turun naik, lengan, gelembung | telaga dalam | keratan | buku cerita | teal tua, kuning | kanan
 - U0759-DataWellBucket: baldi ditarik dari perigi mengandungi kiub data | tali, engkol, baldi | halaman | sisi | potongan kayu | hitam, krim, biru | kiri
-- U0760-DewGraphWeb: sarang labah-labah berembun sebagai graf hubungan | embun berkilau, denyut pada benang | taman subuh | makro | makro gradien | hijau gelap, perak | kanan
+- U0760-TensegrityGraph: struktur rod terapung disambung dawai sebagai graf | struktur berputar, dawai berdenyut | studio | hadapan | garis 3D | hijau gelap, perak | kanan
 - U0761-KeyLockerWall: dinding loker, satu demi satu terbuka menunjuk objek | pintu berayun | koridor | hadapan | flat vektor | teal, kuning, pic | kiri
 - U0762-MarbleColumnStore: tiang kuil marmar naik turun sebagai lajur data | tiang bergerak, cahaya | kuil | hadapan | neoklasik minimal | marmar, biru, emas | atas
 - U0763-TimeRingsLog: gelang pokok bertambah sebagai siri masa | gelang merebak, jarum | keratan kayu | atas | tekstur kayu | perang, oren | kanan
@@ -17,20 +17,20 @@
 - U0765-PlugSocketSpark: plag gergasi dan soket bertemu dengan cahaya | rapat, renggang, percikan | kosong | sisi | flat tebal | kuning, hitam, putih | atas
 - U0766-WaiterRobotApi: robot pelayan membawa dulang data dari tingkap dapur ke meja | robot bergerak, dulang | restoran | sisi | retro diner | merah, akua, krim | atas
 - U0767-AdapterStack: penyesuai palam pelbagai bentuk bercantum jadi satu | bahagian bercantum terurai | kosong | isometrik | exploded view | putih, oren, kelabu | kiri
-- U0768-DrawbridgeLink: jambatan angkat turun menyambung dua menara platform | jambatan turun naik, kereta kiub | parit | sisi | papercut | ungu, hijau, pic | atas
-- U0769-GatewayTollPlaza: plaza tol dengan palang dan kenderaan paket | palang, kenderaan mengalir | lebuh raya | isometrik | isometrik | biru, putih, kuning | kiri bawah
+- U0768-SteppingStoneModules: batu pijak naik dari sungai menyambung dua tebing platform | batu timbul berturutan, air | sungai | serong | papercut | ungu, hijau, pic | atas
+- U0769-GatewayScannerBelt: mesin pengimbas bungkusan di pintu masuk perkhidmatan | tali sawat, tirai, lampu | terminal | isometrik | isometrik | biru, putih, kuning | kiri bawah
 - U0770-DripRateValve: paip menitis pada kadar tetap ke dulang | titis, riak, injap | bilik putih | dekat | minimal realistik | putih, krom, biru | kiri
-- U0771-SushiBeltFields: tali sawat sushi membawa medan data dipilih | pinggan beredar | bar sushi | atas | top-down gouache | kayu, hitam, merah | tengah
+- U0771-SpiceTrayFields: sudu memilih rempah dari dulang berpetak sebagai medan data | sudu bergerak, butir jatuh | dapur | atas | top-down gouache | kayu, kunyit, merah | kanan
 - U0772-TangleToTidy: kabel kusut menjadi tersusun lurus | denyut mengalir dari kusut ke tersusun | kosong | atas | garis tebal geometri | merah, biru, kuning, krim | atas bawah
-- U0773-PatchPanelCascade: panel tampal dengan kabel melengkung berwarna | kabel dipalam, LED | rak | hadapan | render teknikal | grafit, pelangi lembut | bawah
-- U0774-InkCableSerpent: kabel bergerak seperti ular dakwat dengan kepala palam | badan beralun | kertas | atas | dakwat | hitam, krim, merah | atas kanan
+- U0773-MixingConsoleApi: meja pengadun bunyi dengan pelaras setiap perkhidmatan | pelaras bergerak, meter bar | studio | hadapan serong | render teknikal | grafit, hijau, ambar | atas
+- U0774-InkPlugElephant: gajah dakwat dengan belalai kabel dan palam | belalai berayun, telinga, ekor | kertas | sisi | dakwat | hitam, krim, merah | kiri atas
 - U0775-HubOctopus: sotong hab menyambung banyak peranti | lengan beralun, peranti menyala | laut | hadapan | cat air | ungu, teal | atas
 - U0776-SocketGarden: bunga palam tumbuh di soket bumi | bunga bergoyang, kelopak buka | taman kertas | sisi | papercut lapis | hijau, merah jambu, kuning | atas
 - U0777-CableKnotwork: simpulan kabel bersilang tanpa hujung | denyut mengalir atas bawah | kosong | hadapan | knotwork | hijau tua, emas | tiada, bingkai penuh
-- U0778-RainbowRibbonCable: kabel reben berlapis warna beralun | gelombang, lipatan | kosong | serong | abstrak 3D garis | pelangi, kelabu muda | bawah
+- U0778-CoiledCordStretch: wayar gegelung meregang dan mengecut | gegelung merambat gelombang | kosong | hadapan | abstrak 3D garis | pastel, kelabu muda | atas bawah
 - U0779-AppIconOrrery: ikon app pada lengan orreri mekanikal mengelilingi teras | lengan berputar berlainan kelajuan | meja | serong | logam dan enamel | loyang, enamel warna | kanan
 - U0780-ZipperedApps: zip mencantum dua kain antara muka app | penarik naik turun, gigi bercantum | kain | dekat | tekstil makro | denim, kanvas oren | kiri
-- U0781-SewingAppTiles: mesin jahit mencantum jubin app | jarum, kain bergerak | meja jahit | sisi | sulaman vintaj | pudina, merah, krim | kanan atas
+- U0781-StaplerAppCards: pengokot mencantum kad app bertindih | rahang menekan, kad maju | meja | sisi | kolaj vintaj | pudina, merah, krim | atas
 - U0782-ChainReactionBell: reaksi berantai bola, engsel dan tuil membunyikan loceng | bola jatuh, tuil, loceng | dinding | hadapan | satu garis warna | putih, hitam, merah | kanan
 - U0783-EventMagnetArm: lengan magnet mengambil bola peristiwa dan menjatuhkan ke corong | lengan bergerak, bola | arked | hadapan | neon | gelap, hijau, oren | kanan
 - U0784-EventBusCity: bas bertingkat membawa bungkusan peristiwa berhenti di hentian | bas berjalan, bungkusan naik | jalan kota | sisi | flat vektor tekstur | merah bata, pudina, biru | atas
@@ -39,14 +39,14 @@
 - U0787-FloatingServiceIsles: pulau terapung setiap satu fungsi bersambung jambatan | terapung, kiub menyeberang | langit | isometrik | isometrik low-poly | hijau, lilac | atas
 - U0788-MonolithSplitCubes: monolit berpecah jadi kiub kecil dan bercantum semula | kiub renggang berputar | kosong | isometrik | 3D monokrom | putih, hitam, merah | kiri
 - U0789-ElasticMeshSheet: helaian jaring elastik dengan nod melambung | gelombang, pesanan bergerak | kosong | serong | wireframe canvas | putih, biru elektrik | atas
-- U0790-SelfPlayingEnsemble: alat muzik bermain sendiri serentak | penggesek, dram, garis bunyi | pentas | hadapan | art deco | emas, hitam, merah | atas
+- U0790-CarillonServices: menara loceng dengan setiap loceng berirama sendiri | loceng berayun, gelombang bunyi | menara | hadapan | art deco | emas, hitam, merah | kiri
 - U0791-JugglingServiceBot: robot melambung kubus perkhidmatan | bola berputar lengkung | sarkas kosong | hadapan | mainan timah | kuning, merah, biru | kiri
 - U0792-FireflyDiscovery: kelip-kelip saling menjawab cahaya antara rumpun | kelip berturutan, garis | paya malam | sisi | gradien malam | hijau tua, kuning | atas
 - U0793-BreakerPanelTrip: panel pemutus litar, satu suis jatuh dan pulih | suis, lampu, denyut | dinding | hadapan | realistik industri | kelabu, merah, hijau | kanan
 - U0794-CopperStillTransform: penyuling tembaga menukar cecair keruh jadi titis jernih | gelembung, titis, api | makmal | sisi | ukiran tembaga | tembaga, krim, hijau | kanan
 - U0795-AntTileMigration: semut membawa jubin data dari satu sarang ke sarang lain | berbaris berjalan | tanah | sisi keratan | line art | oker, hitam, merah | atas
 - U0796-SchemaLinkCards: kad jadual skema bersambung garis hubungan | garis mengalir, kad beralih | kertas grid | hadapan | blueprint | biru tua, putih | kiri bawah
-- U0797-AbacusAggregate: sempoa mengira dengan manik beralih | manik meluncur | meja | hadapan | kayu lukisan | rosewood, hijau jed | kanan
-- U0798-TapeLibraryArm: robot pita sandaran bergerak di lorong kartrij | lengan naik turun, ambil kartrij | pustaka pita | hadapan | render gelap | arang, hijau neon lembut | kiri
+- U0797-ScaleSumCubes: penimbang dapur menjumlahkan kiub data | kiub jatuh, dulang turun, jarum | meja | hadapan | kayu lukisan | krim, hijau jed | kanan
+- U0798-JukeboxSnapshot: kotak muzik memilih piring hitam sebagai salinan sandaran | lengan mengangkat piring, berputar | bar malam | hadapan | render gelap | arang, ambar, hijau | kiri
 - U0799-ColorMarbleSorter: mesin pengisih guli ikut warna ke balang | guli jatuh, pintu, balang isi | dinding | hadapan | mainan kayu | birch, merah, biru, kuning | kanan
 - U0800-WaterMillWebhook: titis hujan memenuhi buluh berengsel yang mengetuk batu | buluh terjungkit, air | taman | sisi | minimal zen | hijau buluh, batu, krim | kiri

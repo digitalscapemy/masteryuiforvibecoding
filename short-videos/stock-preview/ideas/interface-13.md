@@ -16,27 +16,27 @@
 - U0614-FoldingCloud: helaian kertas terlipat jadi awan kemudian terbuka semula | lipatan muka bergerak | meja | atas | origami | putih, biru, kelabu | kiri
 - U0615-FileVendor: mesin layan diri awan mengeluarkan fail | gegelung berputar, fail jatuh | lorong malam | hadapan | pixel art | ungu, hijau, merah jambu | kiri
 - U0616-CanopyCloudTree: pokok besar bermahkotakan awan dengan pondok pelayan | buaian, lampu, daun gugur | bukit | sisi | buku cerita | hijau, ungu senja | kiri
-- U0617-CloudWhaleBack: paus awan berenang di langit membawa kotak pelayan | ekor berayun, zarah awan | langit malam berbintang | sisi | dakwat cat air | biru tua, perak | atas kiri
+- U0617-CloudJellyfish: ubur-ubur awan dengan tentakel data berjuntai | kembang kuncup, tentakel beralun | langit malam | hadapan | dakwat cat air | biru tua, perak, merah jambu | kiri
 - U0618-WoollySheepCloud: biri-biri berbulu awan mengunyah fail di padang | mengunyah, ekor, bulu beralun | padang felt | sisi | felt | hijau lumut, putih | kiri atas
 - U0619-TeapotSteamCloud: teko yang wapnya jadi awan berisi folder | wap naik berpusar, folder terapung | meja minum petang | sisi | ukiran tembaga | sepia, hijau botol | kiri
 - U0620-CloudIsobars: kontur topografi membentuk awan bertingkat | garis kontur mengalir keluar | kosong | atas | peta kontur | arang, tembaga | kanan
 - U0621-CloudEngineDraft: pelan enjin awan dengan gear dan omboh | gear berputar, omboh bergerak | kertas pelan | ortografik | blueprint | biru pelan, putih | kanan
-- U0622-SyncArrowsSign: papan neon awan dengan anak panah segerak berputar | anak panah mengejar, kerlip | dinding bata | hadapan | neon | merah jambu, sian | kanan
+- U0622-NeonCloudTrio: tiga awan neon menghantar cahaya mentol berderet | mentol mengejar dari awan ke awan | dinding gelap | hadapan | neon | merah jambu, sian | bawah
 - U0623-VoxelCloudBuild: awan dibina kiub demi kiub | kiub terbang masuk dan pergi | pelantar | isometrik | voxel | putih, lilac, langit | kiri
 - U0624-ColdStorageGlacier: glasier dengan blok arkib dalam lapisan ais | glasier pecah, blok berdenyut | fiord | sisi | low-poly | biru ais, oren | atas
-- U0625-NailStringCloud: papan paku dengan benang membentuk awan | benang ditarik dari paku ke paku | papan kayu gelap | hadapan | string art | walnut, putih, sian | kanan
+- U0625-PinArtCloud: mainan paku timbul membentuk awan | paku keluar masuk berombak | rangka hitam | hadapan | pin art canvas | perak, biru | kanan
 - U0626-MarbleCloudRun: guli keluar dari awan menuruni landasan ke komputer riba | guli bergolek | dinding mainan | hadapan | mainan kayu | kuning, merah, biru | kanan atas
-- U0627-ParachuteDrop: payung terjun menurunkan kiub app dari awan | payung turun berayun | lembah | hadapan | risograph | merah jambu fluoro, biru | kiri bawah
+- U0627-MapleSeedApps: biji maple berputar turun membawa kiub app dari awan | helikopter biji berpusing jatuh | lembah | hadapan | risograph | merah jambu fluoro, biru | kiri bawah
 - U0628-CloudKiteString: layang-layang berbentuk awan ditambat pada komputer riba di bukit | layang meliuk, tali melengkung | bukit berangin | sisi | krayon | hijau, kuning, biru | kanan
 - U0629-BrassCloudworks: awan daripada gear loyang dengan injap wap | gear bersirat, wap | bengkel | hadapan | steampunk | loyang, hijau gelap | kiri
 - U0630-JigsawCloudFinish: susun suai awan dengan kepingan terakhir masuk | kepingan jatuh masuk, berputar | meja | atas | gaya poster Swiss | merah, putih, biru | kanan
 - U0631-CloudOrganPipes: awan yang meniup fail melalui corong gramofon | corong berdenyut, fail keluar | pentas | sisi | potongan kayu | hitam, krim, merah bata | kanan
 - U0632-LeadedCloudPane: tingkap kaca berwarna awan dengan sinar | cahaya merentas kaca | dinding batu | hadapan | kaca warna | biru nila, ambar | kiri
-- U0633-RakedCloudGarden: garu melukis corak awan pada pasir mengelilingi batu pelayan | garu bergerak, alur berubah | taman zen | atas | pasir | pasir, kelabu, hijau | kiri bawah
-- U0634-FolderEscalator: folder menaiki eskalator masuk ke awan | tangga bergerak, folder naik | atrium | sisi | flat isometrik lembut | lavender, putih, oren | kiri atas
+- U0633-PendulumInkCloud: bandul dakwat melukis awan lengkung harmonograf | bandul berayun, garis bertambah | meja lukis | atas | garis harmonograf | biru malam, putih | kanan
+- U0634-PogoFolders: folder melompat dengan kayu pogo menaiki anak awan | lompat, spring mampat | langit | sisi | flat lembut | lavender, putih, oren | kiri atas
 - U0635-AlpineGondolas: kereta kabel membawa cakera keras ke puncak awan | gondola naik turun | pergunungan | sisi | poster pelancongan | hijau pain, pic, merah | atas kiri
-- U0636-BubbleWandFiles: gelung buih meniup gelembung berisi ikon fail | gelembung naik dan berkilau | taman pagi | dekat | kilat realistik | hijau lembut, pelangi | kanan
-- U0637-CloudPendulumBalls: ayunan Newton dengan lima awan kecil | hentakan berselang | meja studio | hadapan | clay render | krim, pic, biru | atas
+- U0636-CloudHumidifier: pelembap udara meniup kabus menjadi awan di atas pelayan mini | kabus naik berpusar, lampu | meja malam | dekat | kilat realistik | putih, teal | kanan
+- U0637-CloudSeesawLoad: jongkang-jongkit antara awan dan komputer riba | papan mengimbang, kiub beralih | studio | hadapan | clay render | krim, pic, biru | atas
 - U0638-FlipDotCloud: dinding cakera flip-dot memaparkan awan dan anak panah naik | cakera berpusing beralun | dinding stesen | hadapan | flip-dot | hitam, kuning lemon | tiada, bingkai penuh
 - U0639-VolumetricPuff: awan isi padu daripada ribuan zarah berputar | putaran 3D, denyut | angkasa gelap | hadapan | zarah canvas 3D | hitam, sian, putih | kiri
 - U0640-WeatherDeskMap: peta cuaca dengan awan data bergerak antara nod | awan hanyut, garis tekanan | peta generik | atas | infografik peta | krim, biru, merah | kanan
@@ -48,5 +48,5 @@
 - U0646-CloudFerryDock: feri kecil ulang-alik membawa kiub antara dua dermaga awan | feri bergerak, ombak awan | laut awan subuh | sisi | gradien minimal | merah jambu, biru | atas
 - U0647-FolderDryCleaner: folder bergantung pada rel penghantar kedai dobi | pakaian folder berputar pada rel | kedai dobi | hadapan | art deco | hijau zamrud, emas | kiri
 - U0648-CloudSpongePress: span awan diperah mengeluarkan titis data ke kiub ais | span termampat, titis | dapur studio | dekat | komik halftone | kuning, sian, hitam | kanan
-- U0649-StorageCoral: terumbu karang berbentuk tingkat storan di bawah laut awan | karang beralun, ikan kotak | laut | sisi | gouache | teal, karang, ungu | atas
+- U0649-TieredWineCellar: gudang bawah tanah tiga tingkat suhu dengan tong arkib | tong bergolek, termometer | gudang dibelah | keratan | gouache | oren, teal, biru | atas
 - U0650-CloudWindowBlocks: kotak kayu berlubang bentuk, blok awan masuk ke lubang awan | blok jatuh masuk | bilik mainan | isometrik dekat | kayu dicat | birch, biru, kuning | kanan
