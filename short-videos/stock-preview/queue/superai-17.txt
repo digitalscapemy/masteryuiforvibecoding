@@ -38,3 +38,13 @@ Z0837-CubeUnfold
 Z0838-TimeCrystal
 Z0839-UpwardRain
 Z0840-TeacupRewind
+Z0841-ExponentialPillars
+Z0842-OrbitalRingGate
+Z0843-TimeLoaf
+Z0844-CosmicCoffee
+Z0845-NewtonBasins
+Z0846-HyperbolicTiles
+Z0847-ParallelRooms
+Z0848-PortalTrain
+Z0849-TunnelBook
+Z0850-VoxelImplosion
