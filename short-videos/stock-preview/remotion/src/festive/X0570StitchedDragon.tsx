@@ -1,0 +1,43 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W} from '../lib';
+
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const mod = (v: number, m = 1) => ((v % m) + m) % m;
+const ar = (n: number, fn: (i: number) => any): any[] => Array.from({length: n}, (_, i) => fn(i));
+const mix = (a: string, b: string, k: number) => { const p = (c: string, i: number) => c.length < 5 ? parseInt(c[1 + i] + c[1 + i], 16) : parseInt(c.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lerp(p(a, i), p(b, i), clamp(k))).toString(16).padStart(2, '0')).join(''); };
+const Cv: React.FC<{d: (c: CanvasRenderingContext2D, t: number) => void; bg?: string}> = ({d, bg}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null), t = useT();
+  React.useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); d(c, t); }, [t]);
+  return <AbsoluteFill style={{background: bg}}><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
+};
+const dot = (c: CanvasRenderingContext2D, x: number, y: number, r: number, f: string | CanvasGradient) => { c.fillStyle = f; c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); c.fill(); };
+const lin = (c: CanvasRenderingContext2D, x0: number, y0: number, x1: number, y1: number, s: [number, string][]) => { const g = c.createLinearGradient(x0, y0, x1, y1); s.forEach(([o, k]) => g.addColorStop(o, k)); return g; };
+/** Kepala naga pandang sisi (hadap kanan), asal di tengkuk; ~300 x 260. */
+const DH = {
+  skull: 'M-84 44C-112 -30 -70 -84 -6 -88C26 -104 62 -96 82 -66C112 -72 158 -74 180 -48C196 -26 184 0 152 4C118 10 86 6 60 18C20 34 -40 56 -84 44Z',
+  jaw: 'M-34 30C10 34 60 24 96 30C118 34 140 30 152 26C158 52 118 72 76 72C30 78 -30 74 -56 42Z',
+  mouth: 'M-20 34C20 14 90 6 156 4L150 30C100 36 40 30 -20 34Z',
+  horn: 'M-40 -78C-60 -120 -110 -140 -150 -136C-130 -150 -104 -152 -84 -146C-96 -172 -124 -186 -140 -188C-100 -192 -66 -168 -52 -130C-40 -116 -24 -100 -14 -88Z',
+  ear: 'M-58 -40C-100 -66 -140 -58 -158 -36C-130 -34 -96 -16 -66 -10Z',
+  brow: 'M14 -62C34 -88 76 -84 92 -58C66 -66 40 -60 22 -44Z',
+  teeth: 'M150 4l-8 22l-12 -20ZM112 8l-7 15l-11 -14ZM78 12l-7 13l-9 -11ZM128 32l-8 -18l-10 19Z',
+  beard: 'M60 70C56 100 30 124 4 130C14 112 8 96 2 76C-20 110 -50 118 -76 112C-56 98 -50 72 -56 44Z',
+  nose: 'M150 -58C164 -80 188 -74 186 -52C182 -40 166 -42 160 -50Z',
+};
+
+const draw = (c: CanvasRenderingContext2D, t: number) => {
+  c.fillStyle = lin(c, 0, 0, W, H, [[0, '#14418c'], [0.5, '#0e2f6c'], [1, '#081c48']]); c.fillRect(0, 0, W, H); c.lineWidth = 1.3; for (let i = -H; i < W; i += 7) { c.strokeStyle = 'rgba(140,180,255,0.05)'; c.beginPath(); c.moveTo(i, 0); c.lineTo(i + H, H); c.stroke(); } const gx = mod(t) * (W + 1400) - 700; c.fillStyle = lin(c, gx - 500, 0, gx + 500, 300, [[0, 'rgba(140,190,255,0)'], [0.5, 'rgba(140,190,255,0.12)'], [1, 'rgba(140,190,255,0)']]); c.fillRect(0, 0, W, H); c.lineCap = 'round';
+  const th = (x0: number, y0: number, x1: number, y1: number, col: string, w: number, s: number) => { const q = Math.pow(0.5 + 0.5 * Math.sin(TAU * (t * 2 - s)), 7); c.strokeStyle = 'rgba(4,10,34,0.5)'; c.lineWidth = w + 1.6; c.beginPath(); c.moveTo(x0 + 1.5, y0 + 2); c.lineTo(x1 + 1.5, y1 + 2); c.stroke(); c.strokeStyle = mix(mix(col, '#1a0c00', 0.1), '#fffbe8', q * 0.85); c.lineWidth = w; c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.stroke(); };
+  const line = (d: string, col: string, w: number, s0: number, L = 15, rows = 1) => { const e = document.createElementNS('http://www.w3.org/2000/svg', 'path'); e.setAttribute('d', d); const T = e.getTotalLength(), n = Math.max(2, Math.round(T / L)); for (let k = 0; k < rows; k++) for (let i = 0; i < n; i++) { const a = e.getPointAtLength((i / n) * T), b = e.getPointAtLength(((i + 0.86) / n) * T), h = Math.atan2(b.y - a.y, b.x - a.x), o = (k - (rows - 1) / 2) * w * 1.1; th(a.x - Math.sin(h) * o, a.y + Math.cos(h) * o, b.x - Math.sin(h) * o, b.y + Math.cos(h) * o, col, w, s0 + ((i / n) * T) / 1500 + k * 0.03); } };
+  const fill = (d: string, col: string, col2: string, ang: number, s0: number) => { const p = new Path2D(d); c.save(); c.clip(p); c.fillStyle = mix(col, '#0a0600', 0.45); c.fill(p); const ca = Math.cos(ang), sa = Math.sin(ang); for (let v = -260; v < 260; v += 6) for (let u = -260; u < 260; u += 30) { const o = Math.round(v / 6) % 2 ? 15 : 0, x = u + o, X = x * ca - v * sa, Y = x * sa + v * ca; if (X < -190 || X > 270 || Y < -200 || Y > 190) continue; th(X, Y, X + ca * 27, Y + sa * 27, mix(col, col2, clamp((v + 120) / 240)), 4.6, s0 + (X + Y) / 900); } c.restore(); line(d, '#ffe9a0', 5, s0, 12); };
+  const Q = (u: number) => { const a = u * 5.4 - 0.5; return [1130 + Math.cos(a) * (400 - u * 40) + u * 90, 590 + Math.sin(a * 1.02) * (310 - u * 80) - u * 20]; }, N = 150, wd = (u: number) => u > 0.55 ? lerp(66, 12, (u - 0.55) / 0.45) : lerp(54, 66, Math.min(1, u * 5)), P = ar(N + 1, (i) => Q(i / N)), A = (i: number) => Math.atan2(P[Math.min(N, i + 1)][1] - P[Math.max(0, i - 1)][1], P[Math.min(N, i + 1)][0] - P[Math.max(0, i - 1)][0]);
+  const cl = (x: number, y: number, s: number, k: number) => { c.save(); c.translate(x, y); c.scale(s, s); ['M-150 40C-200 40 -200 -26 -148 -28C-150 -90 -60 -96 -40 -40C-10 -84 70 -70 66 -10C110 -20 130 40 90 40Z', 'M-130 22C-116 -10 -76 0 -88 24M-20 24C-30 -20 30 -24 26 8C22 24 0 20 4 6'].forEach((d, i) => line(d, i ? '#8fd0e8' : '#e8f4fa', 6, k, 14, i ? 1 : 2)); c.restore(); }; cl(1700, 210, 0.9, 0.1); cl(560, 930, 0.95, 0.5); cl(1740, 930, 1, 0.8); cl(560, 190, 0.6, 0.3);
+  for (let i = N; i >= 0; i--) { const u = i / N, w = wd(u), a = A(i), nx = -Math.sin(a), ny = Math.cos(a); if (i % 2 === 0) { th(P[i][0] - nx * w * 0.9, P[i][1] - ny * w * 0.9, P[i][0] - nx * (w + 27) + Math.cos(a) * 15, P[i][1] - ny * (w + 27) + Math.sin(a) * 15, '#e8583c', 7, u * 1.2); } for (let m = 0; m < 2; m++) { const q = (i + m * 0.5) / N, [x, y] = Q(q), ww = wd(q); th(x - nx * ww, y - ny * ww, x + nx * ww * 0.5, y + ny * ww * 0.5, '#d99a2c', 4.6, q * 1.2); th(x + nx * ww * 0.55, y + ny * ww * 0.55, x + nx * ww, y + ny * ww, '#fff0c8', 4.6, q * 1.2); } }
+  for (let i = N - 4; i >= 4; i -= 4) { const u = i / N, w = wd(u), a = A(i); for (let s = 0; s < 4; s++) { const o = -w * 0.82 + s * w * 0.42 + ((i / 4) % 2) * w * 0.2; if (o > w * 0.44) continue; const X = P[i][0] - Math.sin(a) * o, Y = P[i][1] + Math.cos(a) * o, R = w * 0.25; for (let k = 0; k < 5; k++) { const b0 = a - 1.5 + k * 0.6 + Math.PI, b1 = b0 + 0.55; th(X + Math.cos(b0) * R, Y + Math.sin(b0) * R, X + Math.cos(b1) * R, Y + Math.sin(b1) * R, '#ffe08a', 4, u * 1.2 + 0.1); } } }
+  const e = P[N], ea = A(N); for (let k = -3; k <= 3; k++) for (let j = 0; j < 7; j++) { const b = ea + k * 0.2 * (1 + j * 0.05), b2 = ea + k * 0.2 * (1 + (j + 1) * 0.05); th(e[0] + Math.cos(b) * j * 17, e[1] + Math.sin(b) * j * 17, e[0] + Math.cos(b2) * (j + 1) * 17, e[1] + Math.sin(b2) * (j + 1) * 17, k % 2 ? '#e8583c' : '#f2b43c', 7, 1.2 + j * 0.02); }
+  [[0.2, 1], [0.66, -1]].forEach(([u, s]) => { const [x, y] = Q(u); c.save(); c.translate(x, y); c.rotate(A(Math.round(u * N)) + (s > 0 ? -1.3 : 1.2)); line('M0 0C30 50 90 40 110 90', '#e0a038', 9, u, 13, 4); [-34, 0, 34].forEach((g) => line(`M110 90Q${130 + g * 0.3} ${110 + g * 0.3} ${146 - Math.abs(g) * 0.2 + (g < 0 ? 24 : 0)} ${120 + g}`, '#fff0c8', 7, u, 11)); c.restore(); });
+  const h = P[0], ha = A(0) + Math.PI; c.save(); c.translate(h[0], h[1]); c.rotate(ha + 0.25); c.scale(1.2, Math.cos(ha) < 0 ? -1.2 : 1.2); for (let i = 0; i < 9; i++) { const b = 1.9 + i * 0.36, x = -30 + Math.cos(b) * 74, y = -8 + Math.sin(b) * 74; line(`M${x} ${y}q${Math.cos(b) * 40} ${Math.sin(b) * 40} ${Math.cos(b) * 96 - 24} ${Math.sin(b) * 74}`, i % 2 ? '#e8583c' : '#3fb89a', 7, i * 0.05, 13, 3); } fill(DH.beard, '#3fb89a', '#2a8a74', 1.2, 0.3); fill(DH.jaw, '#f6d48a', '#e0a038', 0.1, 0.2); fill(DH.mouth, '#c8283c', '#8a1428', 0, 0.2); fill(DH.horn, '#fff0c8', '#e0b86a', 0.8, 0.1); fill(DH.ear, '#f6d48a', '#e0a038', 0.3, 0.1); fill(DH.skull, '#f2b43c', '#c9861c', -0.1, 0); fill(DH.nose, '#e8583c', '#c8283c', 0.5, 0); dot(c, 52, -42, 23, '#1a0c14'); dot(c, 52, -42, 19, '#fff8e6'); dot(c, 58, -40, 10, '#1a0c14'); fill(DH.brow, '#3fb89a', '#2a8a74', -0.2, 0); line(DH.teeth, '#fffdf4', 5, 0, 9); line('M170 -30C230 -60 250 20 226 60S200 130 244 160', '#ffe08a', 6, 0, 12, 2); c.restore();
+};
+export const X0570StitchedDragon: React.FC = () => <Cv d={draw} />;

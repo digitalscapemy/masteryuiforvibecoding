@@ -1,0 +1,29 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const ss = (a: number, b: number, v: number) => { const k = clamp((v - a) / (b - a)); return k * k * (3 - 2 * k); };
+const mod = (v: number, m = 1) => ((v % m) + m) % m;
+const rng = (seed: number, n: number, fn: (r: () => number, i: number) => any): any[] => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => fn(r, i)); };
+const mix = (a: string, b: string, k: number) => { const p = (c: string, i: number) => c.length < 5 ? parseInt(c[1 + i] + c[1 + i], 16) : parseInt(c.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lerp(p(a, i), p(b, i), clamp(k))).toString(16).padStart(2, '0')).join(''); };
+const Cv: React.FC<{d: (c: CanvasRenderingContext2D, t: number) => void; bg?: string}> = ({d, bg}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null), t = useT();
+  React.useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); d(c, t); }, [t]);
+  return <AbsoluteFill style={{background: bg}}><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
+};
+const dot = (c: CanvasRenderingContext2D, x: number, y: number, r: number, f: string | CanvasGradient) => { c.fillStyle = f; c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); c.fill(); };
+const rad = (c: CanvasRenderingContext2D, x: number, y: number, r: number, s: [number, string][], r0 = 0) => { const g = c.createRadialGradient(x, y, r0, x, y, r); s.forEach(([o, k]) => g.addColorStop(o, k)); return g; };
+const lin = (c: CanvasRenderingContext2D, x0: number, y0: number, x1: number, y1: number, s: [number, string][]) => { const g = c.createLinearGradient(x0, y0, x1, y1); s.forEach(([o, k]) => g.addColorStop(o, k)); return g; };
+const rgba = (h: string, a: number) => `rgba(${parseInt(h.slice(1, 3), 16)},${parseInt(h.slice(3, 5), 16)},${parseInt(h.slice(5, 7), 16)},${Math.max(0, a).toFixed(3)})`;
+
+const draw = (c: CanvasRenderingContext2D, t: number) => {
+  c.fillStyle = rad(c, 620, 560, 1400, [[0, '#2a1a18'], [0.5, '#140d10'], [1, '#060408']]); c.fillRect(0, 0, W, H); const r0 = mulberry32(3); for (let i = 0; i < 900; i++) { c.fillStyle = `rgba(255,220,190,${r0() * 0.05})`; c.fillRect(r0() * W, r0() * H, 2 + r0() * 26, 1.6); }
+  const P = (u: number) => { const a = u * TAU, R = 330 + 60 * Math.sin(a * 3); return [660 + Math.cos(a) * R * 1.18 + Math.sin(a * 2) * 70, 550 + Math.sin(a) * R * 0.98]; }, N = 640, hd = t, Z = (i: number) => mod(hd - i / N), B = (i: number) => { const u = Z(i), p = P(u), q = P(u + 0.002); return [p[0], p[1], Math.atan2(q[1] - p[1], q[0] - p[0])]; };
+  const fl = P(hd), fk = 0.9 + 0.07 * wave(t, 23) + 0.05 * wave(t, 37, 0.2); c.globalCompositeOperation = 'lighter'; dot(c, fl[0], fl[1], 760, rad(c, fl[0], fl[1], 760, [[0, `rgba(255,150,60,${0.5 * fk})`], [0.3, `rgba(255,100,30,${0.18 * fk})`], [1, 'rgba(255,80,20,0)']])); c.globalCompositeOperation = 'source-over'; c.lineCap = 'round';
+  for (let i = N - 1; i >= 0; i--) { const b = B(i), a = i / N, ash = a < 0.3 ? 1 - ss(0.22, 0.3, a) : 0, d = Math.hypot(b[0] - fl[0], b[1] - fl[1]), li = clamp(1 - d / 620) ** 1.4, w = 21; if (a < 0.3) { const s = lerp(15, 6, a / 0.3); dot(c, b[0] + 4, b[1] + 8, s, `rgba(0,0,0,${0.2 * ash})`); c.fillStyle = rgba(mix(mix('#3a3436', '#8a7a74', li), '#ff7a2c', clamp(1 - a * 22)), ash * 0.85); c.beginPath(); c.ellipse(b[0], b[1], 4, s, b[2], 0, TAU); c.fill(); continue; } const tw = Math.sin(Z(i) * TAU * 90); dot(c, b[0] + 7, b[1] + 12, w, 'rgba(0,0,0,0.16)'); c.save(); c.translate(b[0], b[1]); c.rotate(b[2]); c.fillStyle = lin(c, 0, -w, 0, w, [[0, mix('#1c120e', '#8a5a34', li)], [0.35, mix('#4a3428', '#ffd9a0', li)], [0.7, mix('#33221a', '#b8743c', li)], [1, mix('#0f0908', '#5a3018', li)]]); c.fillRect(-4, -w, 8, w * 2); c.restore(); if (i % 8 === 0) { c.save(); c.translate(b[0], b[1]); c.rotate(b[2] + 0.95); c.strokeStyle = rgba(mix('#1c100a', '#5a2c12', li), 0.9); c.lineWidth = 4.5; c.beginPath(); c.moveTo(-w * 1.1, 0); c.lineTo(w * 1.1, 0); c.stroke(); c.strokeStyle = rgba(mix('#6a4c38', '#fff0c8', li), 0.35); c.lineWidth = 2; c.beginPath(); c.moveTo(-w, 4 + tw); c.lineTo(w, 4 + tw); c.stroke(); c.restore(); } }
+  c.globalCompositeOperation = 'lighter'; for (let i = 0; i < 200; i++) { const r = mulberry32(i * 31 + 7), k = mod(r() + t * (14 + Math.floor(r() * 10))), src = P(hd - k * 0.012), a = r() * TAU, v = 70 + r() * 300, x = src[0] + Math.cos(a) * v * k, y = src[1] + Math.sin(a) * v * k - 50 * k + 130 * k * k, l = (10 + r() * 30) * (1 - k); c.strokeStyle = `rgba(255,${180 + Math.floor(r() * 70)},${90 + Math.floor(r() * 90)},${(1 - k) * 0.95})`; c.lineWidth = 1.5 + r() * 2.4; c.beginPath(); c.moveTo(x, y); c.lineTo(x - Math.cos(a) * l, y - Math.sin(a) * l); c.stroke(); if (i % 9 === 0) { c.beginPath(); for (let q = 0; q < 4; q++) { const b = q * 1.57 + r(); c.moveTo(x, y); c.lineTo(x + Math.cos(b) * 15 * (1 - k), y + Math.sin(b) * 15 * (1 - k)); } c.stroke(); } } [[150, 0.55], [64, 0.9], [27, 1]].forEach(([R, o]) => dot(c, fl[0], fl[1], R * fk, rad(c, fl[0], fl[1], R * fk, [[0, `rgba(255,252,230,${o})`], [0.3, `rgba(255,214,120,${o * 0.7})`], [1, 'rgba(255,110,30,0)']]))); c.globalCompositeOperation = 'source-over';
+  rng(51, 30, (r) => { const k = mod(r() + t * 2), s0 = P(hd - k * 0.5 / 2), x = s0[0] + (r() - 0.5) * 60 + k * 90 + wave(t, 2, r()) * 20, y = s0[1] - 30 - k * 330, s = 26 + k * 130; dot(c, x, y, s, rad(c, x, y, s, [[0, `rgba(190,170,165,${0.11 * Math.sin(Math.PI * k)})`], [1, 'rgba(190,170,165,0)']])); });
+};
+export const X0581BurningFuse: React.FC = () => <Cv d={draw} />;

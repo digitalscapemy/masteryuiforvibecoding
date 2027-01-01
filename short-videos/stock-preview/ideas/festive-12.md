@@ -1,0 +1,52 @@
+# festive-12
+
+- X0551-LionFace: kepala singa selatan pandang depan | mata berkelip, telinga, mulut | latar merah | depan | vektor tegas | merah emas | sisi
+- X0552-LionStilts: singa melompat antara tiang besi | lompatan lengkung | gelanggang | sisi | flat geometri | kuning biru | atas
+- X0553-LionLettuce: singa menyambar sayur hijau | mengangkat kepala, daun berterbangan | depan kedai | sisi | kartun | hijau merah | kiri
+- X0554-TwinLions: dua singa bertentang bermain bola sulam | bola berpusing, badan membongkok | panggung | simetri | papercut | merah emas | atas
+- X0555-LionCub: anak singa comel menggoyang badan | lenggok, ekor | studio | mata | claymation | oren pudina | kiri
+- X0556-ShaggyLion: singa utara berbulu atas bola gergasi | bola bergolek | lantai merah | sisi | felt | emas merah | kanan
+- X0557-LionEye: mata singa dengan bulu dan cermin | kelopak berkelip, bulu beralun | dekat | makro | makro | merah putih | kiri
+- X0558-LionFrame: rangka buluh kepala singa dan lapisan hiasan | lapisan bercerai bercantum | bengkel | serong | exploded view | buluh merah | kanan
+- X0559-LionFolds: kepala singa kertas lipat | lipatan berdenyut, rahang | studio | depan | origami | merah kuning | sisi
+- X0560-LionRiso: singa menari dalam cetakan dua warna | hentakan, bingkai berlangkah | poster | sisi | risograph | pink biru | atas
+- X0561-LionSprite: singa pixel di atas bumbung | berlari tatal | bumbung | sisi | pixel art | merah nila | langit
+- X0562-DragonPearl: naga berbadan panjang mengejar mutiara | badan melingkar 3D | awan | serong | render 3D canvas | emas biru | sudut
+- X0563-DragonPlaza: naga panjang bertongkat beralun di dataran | ombak badan, tiada pemegang | dataran | isometrik | isometrik | hijau merah | atas
+- X0564-DragonCoil: naga melingkar pilin dilihat dari atas | pilin berputar | lantai batu | top-down | top-down | merah emas | sudut
+- X0565-DragonGlow: naga berpendar dalam gelap | lengkung cahaya menari | pentas gelap | depan | neon | hijau pink | atas
+- X0566-ScaleWave: sisik naga bertindih | gelombang sisik terangkat | dekat | makro | corak relief | zamrud emas | corak penuh
+- X0567-PaperDragonToy: naga kertas akordion bertangkai | badan meregang kuncup | meja | sisi | papercraft | merah kuning | atas
+- X0568-IncenseDragon: naga jerami berduri colok menyala | beralun, percik | jalan malam | sisi | zarah canvas | oren hitam | atas
+- X0569-DragonProfile: kepala naga bermisai dengan awan nafas | misai beralun, asap | awan | profil | cetak blok kayu | indigo merah | kanan
+- X0570-StitchedDragon: naga sulaman benang emas | benang berkilau berjalan | sutera biru | dekat | sulaman | biru emas | kiri
+- X0571-BarrelDrum: gendang tong merah dipukul kayu sendiri | kayu memukul, habuk | pentas | depan | realis gradient | merah kayu | atas
+- X0572-DrumDust: kulit gendang dengan habuk bergetar membentuk corak | corak Chladni bertukar | dekat | top-down | top-down fizik | krim merah | sudut
+- X0573-DrumRank: barisan gendang mengecil ke ufuk | pukulan bergilir | dataran | satu titik | poster konstruktivis | merah hitam krim | langit
+- X0574-WaistDrums: gendang pinggang merah bereben terbang | berpusing, reben melukis | dataran loess | sisi | gouache | kuning merah | atas
+- X0575-DrumSection: ruang dalam gendang dan gelombang bunyi | gelombang memantul | rajah | keratan rentas | keratan rentas | krim biru | kanan
+- X0576-BronzeGong: gong gangsa pada rangka kayu | pukul, kilau bergetar | dewan | depan | render logam | emas hitam | kiri
+- X0577-GongRipple: gelombang bunyi gong sebagai gelang | gelang mengembang | abstrak | depan | abstrak garis | emas maroon | tengah
+- X0578-CymbalClash: sepasang simbal berumbai | bertembung, percik garis | udara | dekat | line art | merah krim | atas
+- X0579-SuonaMelody: trompet suona memancar reben muzik | reben mengalir | latar | sisi | art deco | hitam emas | kanan
+- X0580-CrackerString: untaian mercun merah meletup | percikan naik untaian, serpihan | pintu | dekat | realis gradient | merah emas | kiri
+- X0581-BurningFuse: sumbu menyala berlingkar | api bergerak ikut sumbu | permukaan gelap | makro | makro | oren hitam | kanan
+- X0582-RedScrapSteps: serpihan kertas merah atas tangga salji | angin mengangkat serpihan | tangga rumah | top-down | kolaj | merah putih | atas
+- X0583-CrackerDisc: gulungan mercun bulat terbuka | gulungan berputar | jubin | top-down | flat | merah kuning | kanan
+- X0584-CrackerAnatomy: bahagian dalam mercun berlabel garis | lapisan terbuka | pelan | sisi | blueprint | biru putih | kanan
+- X0585-RedShredFall: helaian kertas merah melayang | jatuh berpusing | latar putih | depan | slow motion canvas | merah krim | tengah
+- X0586-BambooPop: ruas buluh meletup dalam unggun purba | ruas pecah, bara | halaman kuno | rendah | dakwat | hitam merah | atas
+- X0587-CrackerPals: watak mercun comel menari | melompat bergilir | bilik | depan | kawaii | merah pastel | atas
+- X0588-PagodaFireworks: letusan bunga api atas pagoda tasik | letus bergilir, pantulan | tasik | luas | lukisan malam | nila emas | tengah
+- X0589-PeonyBurst: letusan membentuk kelopak peoni | kelopak cahaya berkembang | langit | depan | zarah canvas | merah jambu emas | sisi
+- X0590-FireworkBattery: kotak bateri bunga api bertiub dengan keratan | tiub melancar bergilir | tanah | isometrik | isometrik keratan | emas biru | sisi
+- X0591-BambooClappers: kepingan buluh kuaiban berumbai diketuk | buka dan mengetuk | latar sutera | dekat | vektor lembut | buluh merah | kanan
+- X0592-DragonKite: layang-layang naga bersegmen | beralun dalam angin | langit bukit | luas | poster perjalanan | biru merah | bawah
+- X0593-PaperFireworks: bunga api potongan kertas berlapis | lapisan mengembang | bukit kertas | depan | papercut | nila merah | bawah
+- X0594-InkBursts: letusan dakwat di kertas beras | dakwat merebak | kertas | depan | dakwat | hitam merah | tengah
+- X0595-DroneFan: formasi dron membentuk kipas dan ikan | titik bertukar bentuk | langit bandar | luas | titik cahaya | cyan merah | bawah
+- X0596-SparklerCloud: batang percik melukis awan keberuntungan | jejak cahaya dilukis | malam | dekat | jejak cahaya | emas biru | kanan
+- X0597-ParadeFloat: kereta hias dengan gendang dan singa kecil | roda berputar, goyang | jalan | isometrik | isometrik | merah kuning | atas
+- X0598-NianBeast: makhluk Nian lari dari cahaya merah | lari, api ikut | kampung salji | sisi | buku cerita | ungu merah | atas
+- X0599-LionMaskMosaic: topeng singa daripada tesera | tesera berkilau | dinding | depan | mozek | merah turquoise | sisi
+- X0600-DrumStars: kulit gendang sebagai bulan di langit | bulan berdenyut, bintang melantun | langit bukit | luas | mid-century | biru kuning | atas

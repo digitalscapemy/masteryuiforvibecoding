@@ -1,0 +1,24 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const mod = (v: number, m = 1) => ((v % m) + m) % m;
+const rng = (seed: number, n: number, fn: (r: () => number, i: number) => any): any[] => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => fn(r, i)); };
+const mix = (a: string, b: string, k: number) => { const p = (c: string, i: number) => c.length < 5 ? parseInt(c[1 + i] + c[1 + i], 16) : parseInt(c.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lerp(p(a, i), p(b, i), clamp(k))).toString(16).padStart(2, '0')).join(''); };
+const Cv: React.FC<{d: (c: CanvasRenderingContext2D, t: number) => void; bg?: string}> = ({d, bg}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null), t = useT();
+  React.useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); d(c, t); }, [t]);
+  return <AbsoluteFill style={{background: bg}}><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
+};
+
+const SH: [string, string[]][] = [['M960 150L1000 300C960 320 930 360 930 400L1010 430Z', ['#8f1a26', '#b3222f']]];
+const draw = (c: CanvasRenderingContext2D, t: number) => {
+  c.fillStyle = '#d9d2c4'; c.fillRect(0, 0, W, H); const hd = wave(t, 1) * 9, R = (P: Path2D, x: number, y: number) => c.isPointInPath(P, x, y); c.save(); c.setTransform(1, 0, 0, 1, 0, 0);
+  const body = new Path2D('M1180 420C1290 400 1370 470 1400 560C1430 650 1400 750 1320 800C1250 830 1170 800 1130 730C1090 650 1090 480 1180 420Z'), head = new Path2D(), m = new DOMMatrix().translateSelf(1180, 480).rotateSelf(hd).translateSelf(-1180, -480); head.addPath(new Path2D('M1100 400C1090 320 1140 260 1200 250C1230 200 1290 150 1340 130C1330 200 1310 260 1300 300C1320 360 1300 440 1250 470C1190 500 1110 470 1100 400Z'), m); const mask = new Path2D(); mask.addPath(new Path2D('M1096 380C1100 330 1140 320 1170 340C1190 370 1190 420 1160 450C1130 460 1096 440 1096 380Z'), m); const beak = new Path2D(); beak.addPath(new Path2D('M1110 350L1020 392L1108 430C1130 410 1130 370 1110 350Z'), m); const eye = m.transformPoint(new DOMPoint(1196, 346));
+  const tail = new Path2D('M1350 730L1560 1010L1500 1040L1440 1010L1290 800Z'), wing = new Path2D('M1230 520C1320 500 1400 580 1430 680C1440 740 1430 800 1400 830C1330 800 1250 740 1220 660C1200 600 1200 540 1230 520Z'), br = new Path2D('M0 905C300 850 700 880 1000 830C1300 800 1600 860 1920 790V850C1600 925 1300 872 1010 896C700 940 300 912 0 965Z'), tw = new Path2D('M700 868C640 780 560 720 470 690L486 664C590 696 690 770 750 860Z'), sn = new Path2D('M0 880C300 826 700 852 1000 806C1300 776 1600 832 1920 764V806C1600 876 1300 818 1000 848C700 892 300 866 0 920Z');
+  c.restore(); const S = 26; rng(7, Math.ceil(H / S + 2) * Math.ceil(W / S + 2), (r, n) => { const w = Math.ceil(W / S + 2), i = n % w, j = Math.floor(n / w), x = i * S + (r() - 0.5) * 7 - 8, y = j * S + (r() - 0.5) * 7 - 8, q = r(), a = (r() - 0.5) * 0.4, p = r(); let col: string[]; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); col = R(beak, x, y) ? ['#f0862e', '#ffb04d'] : Math.hypot(x - eye.x, y - eye.y) < 15 ? ['#fffdf2', '#fffdf2'] : R(mask, x, y) ? ['#1a1418', '#33262c'] : R(head, x, y) ? ['#c8202e', '#ea4a4e'] : R(wing, x, y) ? [(x + y * 0.6) % 90 < 34 ? '#6f121e' : '#9c1c2a', '#b82a36'] : R(body, x, y) ? ['#cf2a34', '#f0605a'] : R(tail, x, y) ? ['#7d1522', '#a8222f'] : R(sn, x, y) ? ['#f4f8ff', '#ffffff'] : R(br, x, y) || R(tw, x, y) ? ['#5a3a28', '#7d5438'] : y > 920 + 20 * Math.sin(x / 200) ? ['#dce8f4', '#f4f9ff'] : [mix('#3f86b8', '#a8d4e8', clamp(y / 900 + 0.2 * Math.sin(Math.hypot(x - 1250, y - 480) / 60))), '#cfe8f2']; c.restore(); const sh = Math.exp(-(((mod((x + y * 0.7) / 2600 - t + p * 0.03) - 0.5) / 0.07) ** 2)), f = mix(mix(col[0], col[1], q), '#ffffff', sh * 0.45 * (0.4 + p * 0.6)); c.save(); c.translate(x, y); c.rotate(a); c.fillStyle = 'rgba(60,50,40,0.28)'; c.fillRect(-10.5, -10, 23, 23); c.fillStyle = f; c.fillRect(-11.5, -11.5, 23, 23); c.fillStyle = 'rgba(255,255,255,0.3)'; c.fillRect(-11.5, -11.5, 23, 3); c.fillStyle = 'rgba(0,0,0,0.13)'; c.fillRect(-11.5, 8.5, 23, 3); c.restore(); });
+  rng(9, 42, (r, i) => { const x = Math.round((r() * W) / S) * S + wave(t, 1, r()) * 20, y = mod(r() + t * (1 + (i % 2))) * (H + 60) - 30, s = 9 + r() * 8; c.save(); c.translate(x, y); c.rotate(r() * 2 + t * TAU * (i % 2 ? 1 : -1)); c.fillStyle = 'rgba(40,70,100,0.25)'; c.fillRect(-s / 2 + 2, -s / 2 + 3, s, s); c.fillStyle = '#ffffff'; c.fillRect(-s / 2, -s / 2, s, s); c.restore(); });
+};
+export const X0477MosaicCardinal: React.FC = () => <Cv d={draw} />;

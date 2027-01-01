@@ -1,0 +1,36 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const ss = (a: number, b: number, v: number) => { const k = clamp((v - a) / (b - a)); return k * k * (3 - 2 * k); };
+const mod = (v: number, m = 1) => ((v % m) + m) % m;
+const rng = (seed: number, n: number, fn: (r: () => number, i: number) => any): any[] => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => fn(r, i)); };
+const mix = (a: string, b: string, k: number) => { const p = (c: string, i: number) => c.length < 5 ? parseInt(c[1 + i] + c[1 + i], 16) : parseInt(c.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lerp(p(a, i), p(b, i), clamp(k))).toString(16).padStart(2, '0')).join(''); };
+const Cv: React.FC<{d: (c: CanvasRenderingContext2D, t: number) => void; bg?: string}> = ({d, bg}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null), t = useT();
+  React.useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); d(c, t); }, [t]);
+  return <AbsoluteFill style={{background: bg}}><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
+};
+const dot = (c: CanvasRenderingContext2D, x: number, y: number, r: number, f: string | CanvasGradient) => { c.fillStyle = f; c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); c.fill(); };
+const rad = (c: CanvasRenderingContext2D, x: number, y: number, r: number, s: [number, string][], r0 = 0) => { const g = c.createRadialGradient(x, y, r0, x, y, r); s.forEach(([o, k]) => g.addColorStop(o, k)); return g; };
+const lin = (c: CanvasRenderingContext2D, x0: number, y0: number, x1: number, y1: number, s: [number, string][]) => { const g = c.createLinearGradient(x0, y0, x1, y1); s.forEach(([o, k]) => g.addColorStop(o, k)); return g; };
+const rgba = (h: string, a: number) => `rgba(${parseInt(h.slice(1, 3), 16)},${parseInt(h.slice(3, 5), 16)},${parseInt(h.slice(5, 7), 16)},${Math.max(0, a).toFixed(3)})`;
+
+const draw = (c: CanvasRenderingContext2D, t: number) => {
+  c.fillStyle = lin(c, 0, 0, W, H, [[0, '#0f1f3f'], [0.55, '#1f3a68'], [1, '#0a1328']]); c.fillRect(0, 0, W, H); const X = 1260, Y = 520, g = 0.86 + 0.07 * wave(t, 4) + 0.05 * wave(t, 9); dot(c, X, Y, 760, rad(c, X, Y, 760, [[0, `rgba(255,190,110,${0.5 * g})`], [1, 'rgba(255,190,110,0)']]));
+  for (let i = 0; i < 60; i++) { const a = (i / 60) * TAU + (t * TAU) / 12, z = Math.cos(a); if (z > 0) continue; const x = X + Math.sin(a) * 900, y = 110 + ((i % 5) * 197) % 560; c.save(); c.translate(x, y); c.scale(Math.max(0.15, -z), 1); dot(c, 0, 0, 30, `rgba(255,205,130,${0.13 * g * -z})`); c.restore(); }
+  c.fillStyle = lin(c, 0, 850, 0, H, [[0, '#5c1418'], [0.14, '#8a2420'], [1, '#1f0608']]); c.fillRect(0, 850, W, 230); c.fillStyle = 'rgba(255,210,150,0.5)'; c.fillRect(0, 850, W, 3); c.save(); c.translate(X, 930); c.scale(1, 0.16); dot(c, 0, 0, 620, rad(c, 0, 0, 620, [[0, `rgba(255,190,110,${0.6 * g})`], [1, 'rgba(255,190,110,0)']])); c.restore();
+  const prof = (v: number) => { const P = [[0, 120], [0.06, 130], [0.1, 104], [0.18, 190], [0.3, 282], [0.44, 322], [0.58, 306], [0.72, 236], [0.84, 156], [0.9, 120], [0.94, 166], [1, 176]]; let i = 0; while (i < P.length - 2 && v > P[i + 1][0]) i++; const k = ss(P[i][0], P[i + 1][0], v); return lerp(P[i][1], P[i + 1][1], k); }, y0 = Y - 330, HH = 690, rt = (t * TAU) / 12;
+  const pt = (a: number, v: number) => { const r = prof(v); return [X + Math.sin(a) * r, y0 + v * HH + Math.cos(a) * r * 0.1, Math.cos(a)]; };
+  c.beginPath(); for (let i = 0; i <= 60; i++) { const v = i / 60; c.lineTo(X - prof(v), y0 + v * HH); } for (let i = 60; i >= 0; i--) { const v = i / 60; c.lineTo(X + prof(v), y0 + v * HH); } c.closePath(); c.save(); c.fillStyle = lin(c, X - 320, 0, X + 320, 0, [[0, '#a9bcd6'], [0.25, '#f6faff'], [0.5, '#fff6e6'], [0.75, '#e2eaf4'], [1, '#8297b8']]); c.fill(); c.clip(); dot(c, X, Y + 20, 330, rad(c, X, Y + 20, 330, [[0, `rgba(255,205,130,${0.5 * g})`], [1, 'rgba(255,205,130,0)']]));
+  const N = 12, line = (f: (u: number) => number[], n: number, w: number, col: string) => { c.strokeStyle = col; c.lineWidth = w; let on = false; c.beginPath(); for (let i = 0; i <= n; i++) { const p = f(i / n); if (p[2] > -0.02) { on ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]); on = true; } else on = false; } c.stroke(); }; c.lineCap = c.lineJoin = 'round';
+  for (let s = 0; s < N * 2; s++) for (let r = 0; r < 7; r++) { const a = ((s + (r % 2) * 0.5) / (N * 2)) * TAU + rt, v = 0.26 + r * 0.062, hw = 0.5 / (N * 2) * TAU * 0.78, hv = 0.05, P = [[0, -1], [1, 0], [0, 1], [-1, 0]].map(([p, q]) => pt(a + p * hw, v + q * hv)); if (P[0][2] < 0.06) continue; const path = (k: number) => { const m = [0, 1].map((e) => P.reduce((z, q) => z + q[e], 0) / 4); c.beginPath(); P.forEach((q, i) => i ? c.lineTo(lerp(m[0], q[0], k), lerp(m[1], q[1], k)) : c.moveTo(lerp(m[0], q[0], k), lerp(m[1], q[1], k))); c.closePath(); }; path(0.92); c.fillStyle = '#1f4fa8'; c.fill(); path(0.7); const tw = 0.85 + 0.15 * wave(t, 3, ((s + 2 * t) / (N * 2)) * 2 + r * 0.1); c.fillStyle = mix('#e9852c', '#fff3c0', tw * g); c.fill(); }
+  for (const [v, w] of [[0.045, 7], [0.115, 5], [0.205, 9], [0.7, 9], [0.865, 5], [0.915, 7]] as number[][]) line((u) => pt(-1.6 + u * 3.2, v), 40, w, '#1c4696');
+  for (let s = 0; s < N; s++) { const a = (s / N) * TAU + rt, da = TAU / N; line((u) => pt(a + u * da, 0.158 + 0.02 * Math.sin(u * TAU)), 14, 6, '#2f66c4'); const p = pt(a + da * 0.5, 0.155); if (p[2] > 0.05) { c.save(); c.translate(p[0], p[1]); c.scale(p[2], 1); for (let k = 0; k < 6; k++) { c.save(); c.rotate((k / 6) * TAU); c.fillStyle = k % 2 ? '#2f66c4' : '#5a8ae0'; c.beginPath(); c.ellipse(0, -11, 6, 11, 0, 0, TAU); c.fill(); c.restore(); } dot(c, 0, 0, 5, '#fff'); c.restore(); } for (let k = 0; k < 3; k++) line((u) => pt(a + da * (0.5 + (u - 0.5) * (0.92 - k * 0.27)), 0.84 - Math.sin(u * Math.PI) * (0.1 - k * 0.028)), 16, 7 - k * 1.4, ['#1c4696', '#2f66c4', '#5a8ae0'][k]); line((u) => pt(a + da * u, 0.965), 6, 9, '#2f66c4'); }
+  c.fillStyle = lin(c, X - 320, 0, X + 320, 0, [[0, 'rgba(10,25,60,0.5)'], [0.2, 'rgba(255,255,255,0)'], [0.28, 'rgba(255,255,255,0.5)'], [0.34, 'rgba(255,255,255,0)'], [0.8, 'rgba(10,25,60,0)'], [1, 'rgba(10,25,60,0.6)']]); c.fillRect(X - 340, y0, 680, HH); c.restore();
+  c.fillStyle = lin(c, X - 120, 0, X + 120, 0, [[0, '#a9bcd6'], [0.4, '#ffffff'], [1, '#8297b8']]); c.beginPath(); c.ellipse(X, y0, 120, 22, 0, 0, TAU); c.fill(); dot(c, X, y0, 90, 'rgba(0,0,0,0)'); c.fillStyle = `rgba(255,214,140,${g})`; c.beginPath(); c.ellipse(X, y0, 98, 15, 0, 0, TAU); c.fill(); c.fillStyle = lin(c, 0, 0, 0, y0, [[0, 'rgba(255,214,140,0)'], [1, `rgba(255,214,140,${0.34 * g})`]]); c.beginPath(); c.moveTo(X - 95, y0); c.lineTo(X - 230, 0); c.lineTo(X + 230, 0); c.lineTo(X + 95, y0); c.fill();
+  rng(6, 50, (r, i) => { const k = mod(r() + t), x = r() * W, y = H - k * H; dot(c, x + wave(t, 1, r()) * 26, y, 1.2 + r() * 2.6, `rgba(255,220,160,${0.5 * Math.sin(Math.PI * k)})`); });
+};
+export const X0513PorcelainGlow: React.FC = () => <Cv d={draw} />;

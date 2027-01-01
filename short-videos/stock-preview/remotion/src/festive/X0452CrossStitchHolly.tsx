@@ -1,0 +1,32 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const rng = (seed: number, n: number, fn: (r: () => number, i: number) => any): any[] => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => fn(r, i)); };
+const mix = (a: string, b: string, k: number) => { const p = (c: string, i: number) => c.length < 5 ? parseInt(c[1 + i] + c[1 + i], 16) : parseInt(c.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lerp(p(a, i), p(b, i), clamp(k))).toString(16).padStart(2, '0')).join(''); };
+const Cv: React.FC<{d: (c: CanvasRenderingContext2D, t: number) => void; bg?: string}> = ({d, bg}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null), t = useT();
+  React.useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); d(c, t); }, [t]);
+  return <AbsoluteFill style={{background: bg}}><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
+};
+const dot = (c: CanvasRenderingContext2D, x: number, y: number, r: number, f: string | CanvasGradient) => { c.fillStyle = f; c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); c.fill(); };
+const rad = (c: CanvasRenderingContext2D, x: number, y: number, r: number, s: [number, string][], r0 = 0) => { const g = c.createRadialGradient(x, y, r0, x, y, r); s.forEach(([o, k]) => g.addColorStop(o, k)); return g; };
+const lin = (c: CanvasRenderingContext2D, x0: number, y0: number, x1: number, y1: number, s: [number, string][]) => { const g = c.createLinearGradient(x0, y0, x1, y1); s.forEach(([o, k]) => g.addColorStop(o, k)); return g; };
+const rgba = (h: string, a: number) => `rgba(${parseInt(h.slice(1, 3), 16)},${parseInt(h.slice(3, 5), 16)},${parseInt(h.slice(5, 7), 16)},${Math.max(0, a).toFixed(3)})`;
+
+const G = ['...............gg...........', '.............ggGg...........', '..gg........gGGgg...gg......', '..gGg.ggg..ggGgg..ggGg......', '...gGGgGGgggGGggggGGgg......', '...ggGGGGGgGGggGGGGGg.......', '....gGggGGGGGgGGGgggg.......', '...ggGGgggGGggGggGGggg......', '..gGGGGGGGgGrrrgGGGGGGg.....', '..ggggGGggrrRRrrrgGGggg.....', '.....ggg..rRWRrRRr.gg.......', '..........rRRRrRWRr.........', '..........rrRrrRRRr.........', '...........rrRRrrr..........', '...........rRWRRr...........', '...........rRRRRr...........', '............rrrr............'], KC: Record<string, string> = {g: '#2f8a57', G: '#1c5f43', r: '#a81f30', R: '#e03a48', W: '#ffd9d4'};
+const CELLS = G.flatMap((l, j) => [...l].map((ch, i) => ({ch, i, j}))).filter((c) => c.ch !== '.').sort((a, b) => a.j - b.j || (a.j % 2 ? b.i - a.i : a.i - b.i));
+const draw = (c: CanvasRenderingContext2D, t: number) => {
+  c.fillStyle = lin(c, 0, 0, W, H, [[0, '#dcb98e'], [1, '#a8784c']]); c.fillRect(0, 0, W, H); rng(3, 50, (r) => { const y = r() * H; c.strokeStyle = `rgba(90,50,25,${0.06 + r() * 0.12})`; c.lineWidth = 1 + r() * 4; c.beginPath(); c.moveTo(0, y); for (let x = 0; x <= W; x += 120) c.lineTo(x, y + Math.sin(x / 260 + y) * 7); c.stroke(); });
+  const X = 1270, Y = 540, R = 455; dot(c, X + 22, Y + 34, R + 40, rad(c, X + 22, Y + 34, R + 40, [[0.86, 'rgba(50,25,10,0.5)'], [1, 'rgba(50,25,10,0)']]));
+  c.save(); c.beginPath(); c.arc(X, Y, R, 0, TAU); c.clip(); c.fillStyle = '#f6eede'; c.fillRect(X - R, Y - R, R * 2, R * 2); for (let i = 0; i < 84; i++) { c.fillStyle = 'rgba(160,130,95,0.16)'; c.fillRect(X - R + i * 11 + 8, Y - R, 3, R * 2); c.fillRect(X - R, Y - R + i * 11 + 8, R * 2, 3); }
+  const s = 27, ox = X - 14 * s + 26, oy = Y - 8.5 * s, n = CELLS.length, k = clamp((t < 0.5 ? t / 0.42 : 1 - (t - 0.58) / 0.42)) * n;
+  CELLS.forEach((q, i) => { const u = clamp(k - i); if (u <= 0) return; const x = ox + q.i * s, y = oy + q.j * s, col = KC[q.ch]; [[0, 0, 1, 1, Math.min(1, u * 2)], [1, 0, 0, 1, clamp(u * 2 - 1)]].forEach(([a, b, d, e, v], m) => { if (v <= 0) return; const x0 = x + 3 + a * (s - 6), y0 = y + 3 + b * (s - 6), x1 = lerp(x0, x + 3 + d * (s - 6), v), y1 = lerp(y0, y + 3 + e * (s - 6), v); c.lineCap = 'round'; c.strokeStyle = mix(col, '#1a0a10', 0.5); c.lineWidth = 10; c.beginPath(); c.moveTo(x0 + 1, y0 + 2); c.lineTo(x1 + 1, y1 + 2); c.stroke(); c.strokeStyle = m ? mix(col, '#ffffff', 0.12) : col; c.lineWidth = 7.6; c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.stroke(); c.strokeStyle = 'rgba(255,255,255,0.3)'; c.lineWidth = 1.6; c.beginPath(); c.moveTo(x0 - 1, y0 - 1); c.lineTo(x1 - 1, y1 - 1); c.stroke(); }); });
+  c.restore();
+  const q = CELLS[Math.min(n - 1, Math.floor(k))], nx = ox + q.i * s + 14, ny = oy + q.j * s + 14, dip = Math.abs(wave(t, 40)) * 12, tip = [nx + 4, ny + 4 - dip], col = KC[q.ch]; c.strokeStyle = col; c.lineWidth = 5; c.beginPath(); c.moveTo(nx, ny); c.bezierCurveTo(nx - 60, ny + 70, nx + 20, ny + 150, tip[0] + 152, tip[1] - 150); c.stroke(); c.save(); c.translate(tip[0], tip[1]); c.rotate(-0.78); c.fillStyle = 'rgba(40,20,10,0.25)'; c.beginPath(); c.ellipse(112, 16, 112, 6, 0, 0, TAU); c.fill(); c.fillStyle = lin(c, 0, -7, 0, 7, [[0, '#ffffff'], [0.5, '#b9c3cf'], [1, '#6a7684']]); c.beginPath(); c.moveTo(0, 0); c.quadraticCurveTo(50, -8, 220, -8); c.quadraticCurveTo(236, 0, 220, 8); c.quadraticCurveTo(50, 8, 0, 0); c.fill(); c.fillStyle = '#5a4634'; c.beginPath(); c.ellipse(208, 0, 13, 2.6, 0, 0, TAU); c.fill(); c.restore();
+  [[R + 14, 40, '#8f5a30', '#e2b47c'], [R + 24, 12, '#6e4222', '#c99256']].forEach(([r, w, a, b]: any) => { c.strokeStyle = lin(c, X - R, Y - R, X + R, Y + R, [[0, b], [0.5, mix(a, b, 0.5)], [1, a]]); c.lineWidth = w; c.beginPath(); c.arc(X, Y, r, 0, TAU); c.stroke(); }); c.fillStyle = lin(c, X - 40, 0, X + 40, 0, [[0, '#f4dc98'], [1, '#a87a2c']]); c.beginPath(); c.roundRect(X - 46, Y - R - 64, 92, 36, 8); c.fill(); c.beginPath(); c.roundRect(X + 46, Y - R - 58, 34, 24, 6); c.fill();
+  [[190, 830, '#e03a48'], [360, 920, '#2f8a57'], [150, 970, '#f0b94a']].forEach(([x, y, f]: any, i) => { dot(c, x + 8, y + 14, 74, 'rgba(50,25,10,0.3)'); dot(c, x, y, 72, f); for (let a = 0; a < 26; a++) { c.strokeStyle = a % 2 ? 'rgba(0,0,0,0.16)' : 'rgba(255,255,255,0.22)'; c.lineWidth = 3; c.beginPath(); c.arc(x, y, 30 + a * 1.6, a * 0.7, a * 0.7 + 2.4); c.stroke(); } dot(c, x, y, 27, '#e8cfa4'); dot(c, x, y, 9, '#7a5232'); });
+};
+export const X0452CrossStitchHolly: React.FC = () => <Cv d={draw} />;
