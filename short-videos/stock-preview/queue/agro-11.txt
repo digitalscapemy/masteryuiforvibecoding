@@ -9,3 +9,6 @@ G0509-CrankWinnower
 G0506-FlailRhythm
 G0513-MetateGrinding
 G0515-TwinPestles
+G0510-PersianWheel
+G0511-DragonBonePump
+G0512-LoyLazyBeds
