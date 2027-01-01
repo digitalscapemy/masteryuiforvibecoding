@@ -8,3 +8,13 @@ C0107-MilleCrepeStack
 C0108-CheesecakeRing
 C0109-SwissRollSpin
 C0110-LapisSarawak
+C0111-PandanChiffon
+C0112-BlackForestCherry
+C0113-MeringueTorch
+C0114-Croquembouche
+C0115-MarzipanDome
+C0116-OvenRise
+C0117-MixerWhisk
+C0118-PipingNozzle
+C0119-CakeAssemblyLine
+C0120-CakeLayersExploded
