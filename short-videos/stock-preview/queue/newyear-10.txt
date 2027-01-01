@@ -23,3 +23,8 @@ N0473-OwlWallClock
 N0474-FuseScript
 N0475-SpinnerBoard
 N0470-MidnightMeridian
+N0476-ThermometerRise
+N0477-BambooTipper
+N0478-BehindTowerDial
+N0479-BassDrumCount
+N0480-BallStairDrop
