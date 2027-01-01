@@ -21,3 +21,15 @@ U0870-SplitKeyboard
 U0871-PhosphorCursor
 U0872-StepSequencer
 U0873-MacrameKnots
+U0874-FlowchartRun
+U0875-CantileverToolbox
+U0876-LateNightDesk
+U0877-WallpaperLayers
+U0878-TapeRewind
+U0879-TokenRain
+U0880-ReviewLens
+U0881-TestPyramid
+U0882-CoverageTiles
+U0883-MemoryLeakTap
+U0884-HeapSweeper
+U0885-CouplingMagnets

@@ -1,0 +1,14 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, fr, P, ss} from './U0801LoadSeesaw';
+const O = '#ff6b35', B = '#21409a', K = '#f8f0df';
+const draw = (p: P, t: number) => {
+  p.bg(K); for (let y = 0; y < 9; y++) for (let x = 0; x < 15; x++) { const q = (x * 5 + y * 3) % 6; p.rect(x * 136 - 20, y * 128 - 20, 128, 120, 6, q === 0 ? al(O, 0.3) : q === 3 ? al(B, 0.14) : al(B, 0.05)); } for (let y = 0; y < 30; y++) for (let x = 0; x < 52; x++) p.circ(x * 38 + (y % 2) * 19, 560 + y * 19, Math.max(0, (y / 30) * 8 - 1), al(O, 0.35));
+  const X = 1130; // modul memori sebagai kotak dinding dengan paip
+  p.at(10, 10, 0, 1, () => p.rect(X - 400, 120, 800, 260, 20, al(O, 0.8))); p.rect(X - 400, 120, 800, 260, 20, K, B, 11); for (let k = 0; k < 6; k++) { const lk = k === 3, h = lk ? 0.55 + 0.35 * wave(t, 1) : 1; p.rect(X - 360 + k * 122, 160, 104, 130, 8, B); p.rect(X - 350 + k * 122, 170 + 110 * (1 - h), 84, 110 * h, 4, lk ? O : '#4c6bd0'); [0, 1, 2].forEach((q) => p.rect(X - 340 + k * 122, 188 + q * 30, 60 - q * 12, 9, 4, al(K, 0.9))); } for (let k = 0; k < 22; k++) p.rect(X - 372 + k * 34, 330, 20, 50, 3, O, B, 5);
+  p.rect(X - 26, 380, 52, 90, 0, K, B, 11); p.rect(X - 52, 430, 104, 40, 10, O, B, 10); p.path(`M${X - 40} 470 H${X + 40} V560 Q${X + 40} 590 ${X + 70} 590 H${X + 110} V690 H${X + 40} V650 Q${X - 40} 650 ${X - 40} 560 Z`, K, B, 11); p.rect(X + 30, 680, 92, 28, 7, O, B, 9); p.at(X - 66, 530, wave(t, 2) * 0.08, 1, () => { p.rect(-46, -12, 60, 24, 6, K, B, 8); p.rect(-70, -56, 34, 112, 16, O, B, 9); });
+  // titisan
+  const DX = X + 76, n = 4; for (let k = 0; k < n; k++) { const u = fr(t * 4 + k / n * 0), v = k === 0 ? u : -1; if (v < 0) continue; const g = ss(0, 0.45, v), f = v > 0.45 ? (v - 0.45) / 0.37 : 0, y = 712 + g * 20 + f * f * 130, s = v < 0.82 ? g : 0; if (s > 0) { p.path(`M${DX} ${y - 30 * s} Q${DX + 30 * s} ${y + 14 * s} ${DX} ${y + 32 * s} Q${DX - 30 * s} ${y + 14 * s} ${DX} ${y - 30 * s} Z`, O, B, 8); p.circ(DX - 7 * s, y + 10 * s, 5 * s, K); } }
+  // baldi
+  const sp = fr(t * 4), hit = sp > 0.8 ? (sp - 0.8) / 0.5 : sp < 0.3 ? (sp + 0.2) / 0.5 : 1; p.at(12, 12, 0, 1, () => p.poly([[DX - 170, 850], [DX + 170, 850], [DX + 130, 1040], [DX - 130, 1040]], al(O, 0.8))); p.poly([[DX - 170, 850], [DX + 170, 850], [DX + 130, 1040], [DX - 130, 1040]], K, B, 11); p.ell(DX, 850, 170, 30, 0, B, B, 11); p.ell(DX, 856, 148, 21, 0, O); p.a(1 - hit, () => p.ell(DX, 856, 20 + hit * 116, 4 + hit * 15, 0, null, K, 5)); for (let k = -2; k < 3; k++) if (hit < 1) p.circ(DX + k * 34 * hit * 1.4, 846 - Math.sin(Math.PI * hit) * (70 - Math.abs(k) * 18), 8 * (1 - hit), O, B, 4); for (let k = 0; k < 8; k++) p.line([[DX + 70 + k * 8, 890 + k * 3], [DX + 50 + k * 7, 1026 - k * 8]], al(B, 0.5), 4); p.rect(0, 1040, 1920, 12, 0, B); p.circ(DX - 60, 950, 20, O, B, 8); p.rect(DX - 20, 942, 54, 14, 7, B); p.grain(0.1, 300, 83); void TAU;
+};
+export const U0883MemoryLeakTap = () => <Cv draw={draw} />;
