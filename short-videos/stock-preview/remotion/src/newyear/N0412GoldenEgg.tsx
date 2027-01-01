@@ -27,8 +27,8 @@ export const N0412GoldenEgg: React.FC = () => {
       </g>
       {row('F', '2028', CX, lerp(620, 250, up), lerp(60, 190, up), lerp(90, 300, up), lerp(6, 22, up)).map((g) => <g key={g.i} fillRule="evenodd" opacity={Math.min(1, up * 4)}>{[12, 9, 6, 3].map((k) => <path key={k} d={g.d} fill="#8a5206" transform={`translate(${k * 0.5} ${k})`} />)}<path d={g.d} fill="url(#au)" stroke="#fff9dc" strokeWidth={2} /></g>)}
       <g transform={`translate(${CX} ${CY}) rotate(${sk} 0 260)`}>
-        <path d={bot} fill="url(#eg2)" /><path d={zz} stroke="#fff6cf" strokeWidth={7} fill="none" opacity={o} /><path d="M-190 60Q-170 190 -70 244" stroke="#fff3c0" strokeWidth={16} strokeLinecap="round" fill="none" opacity={0.5} />
-        <g transform={`translate(${o * 330} ${-o * 100 + o * o * 190}) rotate(${o * 104} ${RX * 0.6} 0)`}><path d={top} fill="url(#eg)" /><ellipse cx={-80} cy={-230} rx={54} ry={84} fill="#fff" opacity={0.55} transform="rotate(28 -80 -230)" /><path d={zz} stroke="#8a5a10" strokeWidth={6} fill="none" opacity={0.8} /></g>
+        <path d={bot} fill="url(#eg2)" /><path d={zz} stroke="#fff6cf" strokeWidth={7} fill="none" opacity={o} /><path d="M-196 66Q-182 140 -138 186" stroke="#fff3c0" strokeWidth={16} strokeLinecap="round" fill="none" opacity={0.5} />
+        <g transform={`translate(${o * 262} ${-o * 100 + o * o * 190}) rotate(${o * 104} ${RX * 0.6} 0)`}><path d={top} fill="url(#eg)" /><ellipse cx={-80} cy={-230} rx={54} ry={84} fill="#fff" opacity={0.55} transform="rotate(28 -80 -230)" /><path d={zz} stroke="#8a5a10" strokeWidth={6} fill="none" opacity={0.8} /></g>
         {o < 0.02 && <path d={zz} pathLength={1} strokeDasharray={`${cr} 2`} stroke="#fff6cf" strokeWidth={9} fill="none" />}
       </g>
       {SP.map(([a, r, p, k, s], i) => { const u = fr(p + t * k), R0 = 120 + 620 * r * u; return <path key={i} d={`M0 ${-s * 2.4}L${s * 0.5} ${-s * 0.5}L${s * 2.4} 0L${s * 0.5} ${s * 0.5}L0 ${s * 2.4}L${-s * 0.5} ${s * 0.5}L${-s * 2.4} 0L${-s * 0.5} ${-s * 0.5}Z`} transform={`translate(${CX + R0 * Math.cos(a)} ${560 + R0 * Math.sin(a) * 0.8 - 60 * u})`} fill="#fff0b0" opacity={o * Math.sin(Math.PI * u)} />; })}

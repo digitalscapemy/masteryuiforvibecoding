@@ -11,3 +11,10 @@ N0410-CardDeal
 N0411-HatStandSeasons
 N0413-MagneticSlate
 N0415-LabelEmbosser
+N0412-GoldenEgg
+N0414-BasculeBridge
+N0416-ChrysalisWing
+N0417-IcebreakerLead
+N0418-BusRollBlind
+N0419-SlideProjector
+N0420-TurntableStage

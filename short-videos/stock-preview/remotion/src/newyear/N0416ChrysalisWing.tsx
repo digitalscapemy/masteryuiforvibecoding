@@ -1,0 +1,30 @@
+import React from 'react';
+import {TAU, useT, wave} from '../lib';
+import {ez, fr, hold, LG, lerp, Svg} from './N0401Kit';
+
+/** Plat botani: kepompong bergetar, pecah, sayap mengembang, rama-rama terbang keluar bingkai, kepompong baru terbentuk. */
+const UW = 'M0 0C60 -150 190 -230 290 -190C330 -150 270 -40 180 10C110 44 40 30 0 0Z', LW = 'M0 6C80 30 190 40 220 110C236 190 150 230 90 180C50 140 20 70 0 6Z';
+export const N0416ChrysalisWing: React.FC = () => {
+  const t = fr(useT() + 0.36), sh = ez(t, 0.02, 0.08) * (1 - ez(t, 0.12, 0.16)) * 3 * wave(t, 30), sp = hold(t, 0.13, 0.22, 0.86, 0.96), ex = ez(t, 0.18, 0.42), fly = ez(t, 0.6, 0.86), back = ez(t, 0.87, 0.99);
+  const fl = fly > 0 ? 0.3 + 0.7 * Math.abs(Math.cos(TAU * 7 * t)) : 1 - 0.22 * (0.5 - 0.5 * Math.cos(TAU * 6 * t)) * ez(t, 0.42, 0.46);
+  const bx = lerp(1180, 620, fly) + 160 * Math.sin(Math.PI * fly), by = lerp(560, -260, fly) + 60 * Math.sin(TAU * fly), sc = lerp(0.18, 1, ex);
+  const leaf = (x: number, y: number, r: number, s: number, c: string, k: number) => <g key={k} transform={`translate(${x} ${y}) rotate(${r + 2 * wave(t, 1, k * 0.21)}) scale(${s})`}><path d="M0 0C60 -70 180 -80 270 0C180 70 60 64 0 0Z" fill={c} stroke="#3d5a34" strokeWidth={3} /><path d="M0 0H262M50 -4L90 -40M50 4L92 36M110 -2L156 -46M110 4L156 40M170 0L208 -30M170 2L208 28" stroke="#3d5a34" strokeWidth={2.4} fill="none" opacity={0.7} /></g>;
+  const wing = (s: number) => <g transform={`scale(${s * fl} 1)`}>
+    <path d={LW} fill="url(#lw)" stroke="#2a1710" strokeWidth={9} /><path d="M30 40C90 90 120 130 130 190M40 34C110 70 170 90 210 120" stroke="#2a1710" strokeWidth={4} fill="none" />{[[196, 150], [172, 190], [136, 206]].map(([x, y]) => <circle key={x} cx={x} cy={y} r={8} fill="#fff7e2" />)}
+    <path d={UW} fill="url(#uw)" stroke="#2a1710" strokeWidth={10} /><path d="M6 -4C90 -70 170 -140 262 -182M10 0C100 -40 190 -60 268 -104M10 4C90 0 140 0 196 -10" stroke="#2a1710" strokeWidth={5} fill="none" /><path d="M210 -214C280 -236 330 -190 308 -130C290 -90 262 -60 240 -40C262 -100 262 -160 210 -214Z" fill="#2a1710" />{[[268, -196], [292, -170], [294, -138], [276, -104], [256, -74]].map(([x, y]) => <circle key={y} cx={x} cy={y} r={8} fill="#fff7e2" />)}</g>;
+  return (
+    <Svg bg="#f5ecd6">
+      <defs><LG i="uw" s={['#ffb52e', '#f07d16@0.6', '#c8480c']} v={[0, 1, 1, 0]} /><LG i="lw" s={['#ffca55', '#ee8519']} /><LG i="cr" s={['#d9f0b8', '#8fc06a@0.45', '#4f7f45']} v={[0, 0, 1, 0]} /><LG i="tr" s={['#f3ead0/0.9', '#d8c79a/0.55']} v={[0, 0, 1, 0]} /><LG i="br" s={['#8a6a48', '#5a4029']} /><pattern id="pp" width={120} height={120} patternUnits="userSpaceOnUse"><path d="M10 20h3M60 74h2M98 30h3M30 100h2M84 108h3" stroke="#b79f6a" strokeWidth={2} opacity={0.5} /></pattern></defs>
+      <rect width={1920} height={1080} fill="url(#pp)" /><rect x={44} y={44} width={1832} height={992} fill="none" stroke="#b79f6a" strokeWidth={3} /><rect x={58} y={58} width={1804} height={964} fill="none" stroke="#b79f6a" strokeWidth={1.5} />
+      <g opacity={0.55}><path d="M1660 980C1690 760 1640 620 1700 420" stroke="#6b7f4a" strokeWidth={9} fill="none" />{[[1672, 800, -30, 0.7], [1664, 660, 200, 0.7], [1680, 540, -40, 0.6]].map(([x, y, r, s], i) => leaf(x, y, r, s, '#a9bd7e', 20 + i))}{Array.from({length: 9}, (_, i) => <ellipse key={i} cx={1700} cy={366} rx={16} ry={54} fill="#e7a0a8" stroke="#a8606c" strokeWidth={2.5} transform={`rotate(${i * 40 + 3 * wave(t, 1)} 1700 410)`} />)}<circle cx={1700} cy={410} r={20} fill="#e5b33c" /></g>
+      <g><path d="M560 250C820 180 1080 260 1420 170C1560 136 1680 150 1790 110" stroke="url(#br)" strokeWidth={30} fill="none" strokeLinecap="round" /><path d="M600 238C840 176 1080 250 1410 162" stroke="#b18d63" strokeWidth={5} fill="none" />{leaf(760, 212, -50, 0.9, '#7fa65a', 1)}{leaf(900, 222, 38, 0.8, '#5f8a48', 2)}{leaf(1420, 172, -66, 1, '#8fb566', 3)}{leaf(1560, 150, 46, 0.95, '#5f8a48', 4)}{leaf(620, 236, 150, 0.75, '#9dbd70', 5)}</g>
+      <path d="M1180 214V300" stroke="#8a6a48" strokeWidth={8} />
+      <g transform={`rotate(${sh + 1.2 * wave(t, 2)} 1180 220)`}>
+        <g opacity={sp > 0.5 ? 1 : sp * 2}>{[-1, 1].map((s) => <path key={s} d="M0 290C60 300 92 380 84 460C76 530 40 580 0 600C24 500 10 380 0 290Z" fill="url(#tr)" stroke="#a58a54" strokeWidth={4} transform={`translate(${1180 + s * 6} 0) scale(${s} 1) rotate(${-14 * sp} 0 290)`} />)}</g>
+        <g opacity={1 - ez(sp, 0.1, 0.5)}><path d="M1180 290C1260 300 1284 390 1272 460C1262 530 1210 590 1180 606C1150 590 1098 530 1088 460C1076 390 1100 300 1180 290Z" fill="url(#cr)" stroke="#3d5a34" strokeWidth={5} /><path d="M1096 400Q1180 436 1264 400M1094 450Q1180 490 1266 450M1108 500Q1180 536 1252 500M1130 546Q1180 570 1230 546" stroke="#3d5a34" strokeWidth={4} fill="none" opacity={0.6} /><path d="M1092 382Q1180 414 1268 382" stroke="#e5b33c" strokeWidth={9} strokeDasharray="4 15" strokeLinecap="round" fill="none" /><path d="M1180 300V600" pathLength={1} strokeDasharray={`${ez(t, 0.06, 0.13)} 2`} stroke="#fff7e2" strokeWidth={6} /></g>
+      </g>
+      {ex > 0.001 && back === 0 && <g transform={`translate(${bx} ${by}) rotate(${fly * -28}) scale(${sc})`}>{wing(1)}{wing(-1)}<path d="M-8 -60Q-40 -130 -74 -150M8 -60Q40 -130 74 -150" stroke="#2a1710" strokeWidth={6} fill="none" /><circle cx={-74} cy={-152} r={8} fill="#2a1710" /><circle cx={74} cy={-152} r={8} fill="#2a1710" /><ellipse rx={17} ry={58} cy={-6} fill="#3a2015" /><ellipse rx={12} ry={74} cy={90} fill="#3a2015" /><circle cy={-64} r={19} fill="#3a2015" />{[50, 78, 106, 134].map((y) => <path key={y} d={`M-10 ${y}H10`} stroke="#c98a3c" strokeWidth={4} />)}</g>}
+      {[0, 1, 2].map((i) => { const u = fr(t + i * 0.33); return <g key={i} transform={`translate(${300 + i * 120 + 60 * Math.sin(TAU * u)} ${1040 - 300 * u}) scale(${0.16 + i * 0.03})`} opacity={Math.sin(Math.PI * u) * 0.5}>{[-1, 1].map((s) => <path key={s} d={UW} transform={`scale(${s * (0.3 + 0.7 * Math.abs(Math.cos(TAU * 5 * (t + i * 0.1))))} 1)`} fill="#8fb0c0" />)}</g>; })}
+    </Svg>
+  );
+};
