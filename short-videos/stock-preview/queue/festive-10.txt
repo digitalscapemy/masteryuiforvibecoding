@@ -28,3 +28,13 @@ X0477-MosaicCardinal
 X0478-BerryWindow
 X0479-BoxWave
 X0480-EmbossedDrift
+X0481-PenFlourish
+X0482-TornStrata
+X0483-ChalkWreathSketch
+X0484-OrigamiSquirrel
+X0485-QuilledScrolls
+X0486-KaleidoBerries
+X0487-StringArtFlake
+X0488-FrostFern
+X0489-FuseBeads
+X0490-SequinWave
