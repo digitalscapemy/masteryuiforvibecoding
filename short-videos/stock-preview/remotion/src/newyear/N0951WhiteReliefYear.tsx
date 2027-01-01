@@ -1,0 +1,64 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W} from '../lib';
+
+/** 2028 timbul putih atas putih: cahaya mengelilingi, bayang bergerak. */
+type Pt = [number, number];
+/** Rangka digit dalam kotak w x h (asal kiri atas). n = kepetakan, top = bahagian atas angka 8. */
+const dig = (d: string, w: number, h: number, n = 2, top = 0.46): Pt[][] => {
+  const se = (cx: number, cy: number, a: number, b: number, k: number, a0: number, a1: number): Pt[] => Array.from({length: k + 1}, (_, i) => {
+    const q = a0 + ((a1 - a0) * i) / k, c = Math.cos(q), s = Math.sin(q);
+    return [cx + a * Math.sign(c) * Math.abs(c) ** (2 / n), cy + b * Math.sign(s) * Math.abs(s) ** (2 / n)] as Pt;
+  });
+  const P = Math.PI;
+  const sb = (l: Pt[]): Pt[] => [...l, l[1], l[2]];
+  if (d === '0') return [sb(se(w / 2, h / 2, w / 2, h / 2, 64, -P / 2, 1.5 * P))];
+  if (d === '8') { const a = (h * top) / 2, b = (h - 2 * a) / 2; return [sb(se(w / 2, a, w * 0.43, a, 44, P / 2, 2.5 * P)), sb(se(w / 2, 2 * a + b, w / 2, b, 52, -P / 2, 1.5 * P))]; }
+  const b = Math.min(w / 2, h * 0.3), arc = se(w / 2, b, w / 2, b, 34, -P * 0.97, P * (n > 3 ? 0.1 : 0.17)), e = arc[arc.length - 1];
+  const di: Pt[] = Array.from({length: 14}, (_, i) => { const q = (i + 1) / 14, m = 1 - q; return [m * m * e[0] + 2 * m * q * (e[0] - w * 0.1) + q * q * 0, m * m * e[1] + 2 * m * q * (e[1] + h * 0.16) + q * q * h] as Pt; });
+  return [[...arc, ...di, ...Array.from({length: 8}, (_, i) => [((i + 1) / 8) * w, h] as Pt)]];
+};
+/** 2028 berpusat di x, atas di y: satu senarai garis setiap digit. */
+const yr = (x: number, y: number, w: number, h: number, gap: number, n = 2, top = 0.46): Pt[][][] =>
+  ['2', '0', '2', '8'].map((d, i) => dig(d, w, h, n, top).map((l) => l.map((p) => [p[0] + x - (4 * w + 3 * gap) / 2 + i * (w + gap), p[1] + y] as Pt)));
+const Cv: React.FC<{d: (c: CanvasRenderingContext2D) => void}> = ({d}) => {
+  const r = React.useRef<HTMLCanvasElement>(null);
+  React.useLayoutEffect(() => {
+    const c = r.current!.getContext('2d', {willReadFrequently: true})!;
+    c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); c.save(); d(c); c.restore();
+  });
+  return <canvas ref={r} width={W * 2} height={H * 2} style={{position: 'absolute', left: 0, top: 0, width: W, height: H}} />;
+};
+const tr = (c: CanvasRenderingContext2D, ls: Pt[][], w: number, k: string | CanvasGradient, cap: CanvasLineCap = 'round', dx = 0, dy = 0) => {
+  c.lineWidth = w; c.strokeStyle = k; c.lineCap = cap; c.lineJoin = cap === 'round' ? 'round' : 'miter'; c.beginPath();
+  for (const l of ls) l.forEach((p, i) => (i ? c.lineTo(p[0] + dx, p[1] + dy) : c.moveTo(p[0] + dx, p[1] + dy)));
+  c.stroke();
+};
+const bg = (c: CanvasRenderingContext2D, s: string[], a = 90) => {
+  const q = (a * Math.PI) / 180, g = c.createLinearGradient(W / 2 - Math.cos(q) * W / 2, H / 2 - Math.sin(q) * H / 2, W / 2 + Math.cos(q) * W / 2, H / 2 + Math.sin(q) * H / 2);
+  s.forEach((k, i) => g.addColorStop(i / (s.length - 1), k)); c.fillStyle = g; c.fillRect(0, 0, W, H);
+};
+const rg = (c: CanvasRenderingContext2D, x: number, y: number, r: number, s: [number, string][]) => { const g = c.createRadialGradient(x, y, 0, x, y, r); s.forEach((e) => g.addColorStop(e[0], e[1])); c.fillStyle = g; c.fillRect(x - r, y - r, r * 2, r * 2); };
+const L = yr(960, 330, 250, 400, 90).flat();
+
+export const N0951WhiteReliefYear: React.FC = () => {
+  const t = useT();
+
+  return (
+    <AbsoluteFill style={{background: '#efece6'}}>
+      <Cv d={(c) => {
+const q = TAU * t, lx = Math.cos(q), ly = Math.sin(q);
+bg(c, ['#f6f3ee', '#e9e5dd']);
+rg(c, 960 - lx * 520, 520 - ly * 300, 1300, [[0, 'rgba(255,255,255,.95)'], [1, 'rgba(255,255,255,0)']]);
+rg(c, 960 + lx * 900, 540 + ly * 560, 1000, [[0, 'rgba(150,136,118,.28)'], [1, 'rgba(150,136,118,0)']]);
+for (let i = 26; i > 0; i--) tr(c, L, 92 + i * 1.1, 'rgba(118,104,88,.034)', 'round', lx * i * 1.9, ly * i * 1.9);
+for (let i = 10; i > 0; i--) tr(c, L, 94, 'rgba(255,255,255,.16)', 'round', -lx * i * 0.9, -ly * i * 0.9);
+const g = c.createLinearGradient(960 - lx * 700, 530 - ly * 300, 960 + lx * 700, 530 + ly * 300);
+g.addColorStop(0, '#fffefb'); g.addColorStop(1, '#ebe7df');
+tr(c, L, 90, g);
+tr(c, L, 52, 'rgba(160,148,130,.16)', 'round', -lx * 2.4, -ly * 2.4);
+tr(c, L, 50, '#f4f1eb');
+      }} />
+    </AbsoluteFill>
+  );
+};
