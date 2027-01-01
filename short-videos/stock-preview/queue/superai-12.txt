@@ -16,3 +16,15 @@ Z0567-SchoolAsOne
 Z0568-SatelliteRelay
 Z0569-TunnelDrills
 Z0570-SphereBallet
+Z0556-SelfOrchestra
+Z0564-DroneMosaic
+Z0571-HexReconfigure
+Z0572-BarterStalls
+Z0573-DroneShepherds
+Z0574-RaftLinkup
+Z0575-DomeWeavers
+Z0576-RailYard
+Z0577-PollinatorBots
+Z0578-LightBuckets
+Z0579-MetronomeConsensus
+Z0580-PuzzleWalkers

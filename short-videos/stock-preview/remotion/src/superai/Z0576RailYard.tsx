@@ -1,0 +1,42 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W, mulberry32, useT} from '../lib';
+
+const RGB = (h: string) => { const s = h.slice(1), f = s.length === 3 ? s.replace(/./g, '$&$&') : s; return [0, 2, 4].map((i) => parseInt(f.slice(i, i + 2), 16)); };
+const clamp = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const ss = (a: number, b: number, x: number) => { const k = clamp((x - a) / (b - a)); return k * k * (3 - 2 * k); };
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const mix = (a: string, b: string, k: number) => { const p = RGB(a), q = RGB(b), j = clamp(k); return '#' + p.map((v, i) => Math.round(v + (q[i] - v) * j).toString(16).padStart(2, '0')).join(''); };
+const al = (h: string, a: number) => `rgba(${RGB(h).join(',')},${clamp(a)})`;
+const stops = (g: any, s: any[]) => { s.forEach((v, i) => (Array.isArray(v) ? g.addColorStop(v[0], v[1]) : g.addColorStop(i / (s.length - 1), v))); return g; };
+const rad = (c: any, x: number, y: number, r: number, ...s: any[]) => stops(c.createRadialGradient(x, y, 0, x, y, r), s);
+const fill = (c: any, f: any) => { c.fillStyle = f; c.fillRect(0, 0, W, H); };
+const paint = (c: any, f?: any, s?: any, w = 2) => { if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const line = (c: any, p: any[], s: any, w = 2) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); paint(c, null, s, w); };
+const circ = (c: any, x: number, y: number, r: number, f?: any, s?: any, w?: number) => { c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); paint(c, f, s, w); };
+const ell = (c: any, x: number, y: number, rx: number, ry: number, a = 0, f?: any, s?: any, w?: number) => { c.beginPath(); c.ellipse(x, y, Math.max(0, rx), Math.max(0, ry), a, 0, TAU); paint(c, f, s, w); };
+const arc = (c: any, x: number, y: number, r: number, a: number, b: number, s: any, w = 2) => { c.beginPath(); c.arc(x, y, Math.max(0, r), a, b); paint(c, null, s, w); };
+const rr = (c: any, x: number, y: number, w: number, h: number, r: number, f?: any, s?: any, lw?: number) => { c.beginPath(); c.roundRect(x, y, w, h, r); paint(c, f, s, lw); };
+const at = (c: any, x: number, y: number, r: number, s: any, fn: () => void) => { c.save(); c.translate(x, y); if (r) c.rotate(r); if (Array.isArray(s)) c.scale(s[0], s[1]); else if (s !== 1) c.scale(s, s); fn(); c.restore(); };
+const glow = (c: any, x: number, y: number, r: number, h: string, a = 1) => { c.fillStyle = rad(c, x, y, r, al(h, a), [0.25, al(h, a * 0.5)], [0.55, al(h, a * 0.14)], al(h, 0)); c.fillRect(x - r, y - r, r * 2, r * 2); };
+const along = (p: any[], k: number) => { let L = 0; const s: number[] = []; for (let i = 1; i < p.length; i++) { L += Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]); s.push(L); } const d = clamp(k) * L; let i = s.findIndex((v) => v >= d); if (i < 0) i = s.length - 1; const a = p[i], b = p[i + 1], q = s[i] - (i ? s[i - 1] : 0), u = q ? (d - (i ? s[i - 1] : 0)) / q : 0; return [lerp(a[0], b[0], u), lerp(a[1], b[1], u), Math.atan2(b[1] - a[1], b[0] - a[0])]; };
+const bez = (a: any, b: any, e: any, d: any, n = 40) => Array.from({length: n + 1}, (_, i) => { const u = i / n, v = 1 - u; return [0, 1].map((j) => v * v * v * a[j] + 3 * v * v * u * b[j] + 3 * v * u * u * e[j] + u * u * u * d[j]); });
+const Scene: React.FC<{bg: (c: any) => void; draw: (c: any, t: number) => void}> = ({bg, draw}) => {
+  const t = useT(), a = useRef<HTMLCanvasElement>(null), b = useRef<HTMLCanvasElement>(null);
+  const begin = (r: any) => { const c = r.current.getContext('2d', {willReadFrequently: true}); c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); c.lineJoin = 'round'; c.lineCap = 'round'; return c; };
+  useLayoutEffect(() => bg(begin(a)), [bg]);
+  useLayoutEffect(() => draw(begin(b), t), [draw, t]);
+  return <AbsoluteFill>{[a, b].map((r, i) => <canvas key={i} ref={r} width={W * 2} height={H * 2} style={{position: 'absolute', width: W, height: H}} />)}</AbsoluteFill>;
+};
+
+/** gerabak bercantum sendiri di limbungan kereta api; gerabak bergerak antara landasan. Teknik: model miniatur. */
+const TY = [200, 340, 480, 620, 760, 900];
+const trk = (c: any, d: (w: number) => void) => d(0);
+const BG = (c: any) => { void trk; fill(c, '#a8aaa4'); const r = mulberry32(4); for (let i = 0; i < 5200; i++) circ(c, r() * W, r() * H, 1.5 + r() * 3.4, al(['#8a8c86', '#c4c6c0', '#77796f', '#d8d8d0'][i % 4], 0.6)); const rail = (p: any[]) => { const A: any[] = []; for (let i = 0; i < p.length - 1; i++) { const a = Math.atan2(p[i + 1][1] - p[i][1], p[i + 1][0] - p[i][0]), L = Math.hypot(p[i + 1][0] - p[i][0], p[i + 1][1] - p[i][1]); for (let s = 0; s < L; s += 23) at(c, p[i][0] + Math.cos(a) * s, p[i][1] + Math.sin(a) * s, a, 1, () => { rr(c, -6, -31, 14, 66, 2, 'rgba(30,26,20,0.3)'); rr(c, -7, -33, 13, 64, 2, '#6a4f38'); }); A.push([a]); } for (const o of [-19, 19]) { const q = p.map((v, i) => { const a = A[Math.min(i, A.length - 1)][0]; return [v[0] - Math.sin(a) * o, v[1] + Math.cos(a) * o]; }); line(c, q.map((v) => [v[0] + 2, v[1] + 4]), 'rgba(30,26,20,0.4)', 8); line(c, q, '#5a5e62', 8); line(c, q, '#d8dde0', 3.5); } }; TY.forEach((y, i) => { if (i !== 2) rail([...bez([330, 480], [520, 480], [520, y], [740, y], 24)]); }); rail([[-30, 480], [330, 480], [W + 30, 480]]); TY.forEach((y, i) => i !== 2 && rail([[738, y], [W + 30, y]])); for (const [x, y, w, h] of [[30, 640, 250, 380], [40, 40, 300, 250]]) { rr(c, x + 16, y + 20, w, h, 6, 'rgba(30,26,20,0.35)'); rr(c, x, y, w, h, 6, '#4f8a5a'); rr(c, x, y, w, h / 2, 6, '#67a472'); for (let i = 1; i < w / 24; i++) line(c, [[x + i * 24, y + 3], [x + i * 24, y + h - 3]], al('#2f5a3a', 0.35), 3); rr(c, x + w * 0.3, y + h * 0.42, w * 0.4, h * 0.16, 4, '#c8d8e0', '#3a5a48', 4); } for (let i = 0; i < 16; i++) { const x = 380 + r() * 60 + (i % 2) * 20, y = i < 8 ? 40 + r() * 190 : 780 + r() * 260; ell(c, x + 9, y + 13, 32, 29, 0, 'rgba(30,26,20,0.3)'); for (let q = 0; q < 9; q++) circ(c, x + (r() - 0.5) * 40, y + (r() - 0.5) * 36, 11 + r() * 7, mix('#3f7a42', '#8ab85a', r())); } };
+const wg = (c: any, x: number, y: number, a: number, k: number, lit: number) => at(c, x, y, a, 1, () => { rr(c, -86, -24, 182, 66, 7, 'rgba(25,22,18,0.38)'); rr(c, -100, -5, 200, 10, 3, '#2a2e32'); const K = ['#b8382f', '#4f8a5a', '#8a9298', '#c8923a', '#4a5a6a'][k % 5]; rr(c, -90, -33, 180, 66, 6, K); rr(c, -90, -33, 180, 20, 6, mix(K, '#ffffff', 0.25)); if (k % 5 === 1) { rr(c, -80, -23, 160, 46, 3, '#3a2e24'); for (let i = 0; i < 26; i++) { const r = mulberry32(i + k); circ(c, -70 + r() * 140, -14 + r() * 28, 6 + r() * 5, mix('#4a3a2c', '#8a7258', r())); } } else if (k % 5 === 2) { for (const s of [-1, 1]) circ(c, s * 42, 0, 20, '#a8b2b8', '#5a646c', 4); rr(c, -90, -7, 180, 14, 6, al('#ffffff', 0.25)); } else { for (let i = 0; i < 8; i++) line(c, [[-76 + i * 22, -29], [-76 + i * 22, 29]], al('#000000', 0.16), 4); line(c, [[-88, 0], [88, 0]], al('#ffffff', 0.35), 5); } circ(c, 98, 0, 7 + 4 * lit, mix('#5a646c', '#ffe08a', lit)); glow(c, 98, 0, 60, '#ffe08a', lit); });
+const DR = (c: any, t: number) => {
+  // setiap landasan: gerabak masuk dari kiri, bercantum dengan rangkaian, kemudian rangkaian keluar kanan; ofset
+  TY.forEach((y, i) => { const u = fr(t + i * 0.37), L = (x: number) => { if (x > 740) return [x, y, 0]; if (x < 330) return [x, 480, 0]; const P = i === 2 ? null : along(bez([330, 480], [520, 480], [520, y], [740, y], 30), (x - 330) / 410); return P ? [P[0], P[1], P[2]] : [x, 480, 0]; }; const n = 3, leave = ss(0.72, 1, u) ** 1.6 * 1600; for (let m = 0; m < n; m++) { const a = 0.02 + m * 0.2, e = 1 - (1 - clamp((u - a) / 0.24)) ** 2.2, tx = 1760 - m * 214 - 30, x0 = -140, hit = Math.exp(-Math.max(0, u - a - 0.22) * 40) * (u > a + 0.22 ? 1 : 0), x = lerp(x0, tx, e) + leave + (m === 0 ? 0 : 0) - 0; if (x < -130 || x > W + 130) continue; const p = L(x); wg(c, p[0], p[1], p[2], i * 2 + m, hit * (1 - ss(0.7, 0.75, u))); } }); for (let i = 0; i < 6; i++) { const on = fr(t + i * 0.37) < 0.66 ? 1 : 0, x = 770, y = TY[i] - 50; rr(c, x - 12, y - 12, 28, 28, 6, 'rgba(25,22,18,0.35)'); rr(c, x - 14, y - 15, 28, 28, 6, '#2a2e32'); circ(c, x, y - 1, 9, on ? '#5af08a' : '#ff5a4a'); glow(c, x, y - 1, 40, on ? '#5af08a' : '#ff5a4a', 0.6); }
+};
+export const Z0576RailYard: React.FC = () => <Scene bg={BG} draw={DR} />;
