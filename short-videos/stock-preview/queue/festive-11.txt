@@ -1,0 +1,10 @@
+X0501-PalaceLantern
+X0502-LotusRiver
+X0503-SkyLanternPeaks
+X0504-RevolvingHorses
+X0505-RabbitCart
+X0506-CarpLantern
+X0507-BambooRibs
+X0508-PaperPanels
+X0509-LanternAlley
+X0510-CanalTown
