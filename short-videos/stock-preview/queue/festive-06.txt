@@ -28,3 +28,13 @@ X0277-WaxSealParcel
 X0278-GearDrawingToy
 X0279-ToyFactoryNight
 X0280-ToyPaintBrushes
+X0281-WoodShavingPlane
+X0282-OverflowSack
+X0283-RampWalkerElephant
+X0284-ToyXylophone
+X0285-TinDrumRoll
+X0286-PondToyYacht
+X0287-WoodenYoyo
+X0288-ToySnowplow
+X0289-JackBoxBlueprint
+X0290-ShadowGifts
