@@ -18,3 +18,13 @@ P0217-RainSqueegee
 P0218-LanternGarden
 P0219-BallroomCourt
 P0220-VineyardCourt
+P0221-AlpineCourt
+P0222-LoftSkylight
+P0223-MallAtrium
+P0224-UnderpassCourt
+P0225-BambooPavilion
+P0226-ChalkDriveway
+P0227-LedGlassFloor
+P0228-PoolsideCourt
+P0229-AutumnCourt
+P0230-AirshipView
