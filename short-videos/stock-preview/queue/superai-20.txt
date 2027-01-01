@@ -38,3 +38,13 @@ Z0987-CharcoalMill
 Z0988-BatikCircuit
 Z0989-HoopRocket
 Z0990-FeltRadioHill
+Z0991-MosaicDolphins
+Z0992-LeadedBee
+Z0993-CardboardMoonbase
+Z0994-TinPeckingBird
+Z0995-CraneReactor
+Z0996-TurtleCity
+Z0997-InkWashGears
+Z0998-TarotEye
+Z0999-CathedralEtching
+Z1000-PopupKingdom
