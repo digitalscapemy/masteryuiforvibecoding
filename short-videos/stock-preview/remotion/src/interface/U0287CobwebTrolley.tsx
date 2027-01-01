@@ -1,0 +1,16 @@
+import {H, TAU, wave, useT, W} from '../lib';
+const mod = (a: number, n = 1) => ((a % n) + n) % n;
+const pol = (x: number, y: number, r: number, a: number): [number, number] => [x + r * Math.cos(TAU * a), y + r * Math.sin(TAU * a)];
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+
+const art = (t: number) => {
+const S = {fill: 'none', stroke: '#1a1a1a', strokeWidth: 9, strokeLinecap: 'round', strokeLinejoin: 'round'} as any, W2 = {...S, strokeWidth: 3.5, stroke: '#6a6a6a'} as any, dy = 120 * (0.5 - 0.5 * Math.cos(TAU * t)) + 10 * wave(t, 3), sx = 1200 + 12 * wave(t, 2), sy = 430 + dy, br = 5 * wave(t, 2), lg = 5 * wave(t, 8);
+return <><B x={0} y={0} w={W} h={H} f="#ffffff" /><circle cx={1290} cy={540} r={380} fill="#ffd83a" /><path d="M860 904H1780M760 904H800M1820 904H1850" {...S} strokeWidth={7} />
+<path d="M920 330H1006L1096 740H1560L1660 440H1032" {...S} strokeWidth={13} fill="none" /><path d="M1032 440H1660L1560 740H1096Z" fill="#fff" opacity={0.55} /><path d="M1050 520H1634M1066 596H1608M1082 670H1584M1130 440L1180 740M1230 440L1262 740M1330 440L1342 740M1430 440L1422 740M1530 440L1500 740" {...S} strokeWidth={5} /><path d="M1096 740L1120 810H1560" {...S} strokeWidth={13} /><circle cx={1170} cy={862} r={40} {...S} fill="#fff" /><circle cx={1500} cy={862} r={40} {...S} fill="#fff" /><circle cx={1170} cy={862} r={9} fill="#1a1a1a" /><circle cx={1500} cy={862} r={9} fill="#1a1a1a" />
+<g>{[0, 1, 2, 3, 4].map((i) => { const a = 0.02 + i * 0.058, p = pol(1036, 444, 250 - i * 6, a); return <path key={i} d={`M1036 444L${p}`} {...W2} />; })}{[60, 115, 170, 225].map((r, j) => <path key={r} d={'M' + [0, 1, 2, 3, 4].map((i) => { const p = pol(1036, 444, r, 0.02 + i * 0.058); if (!i) return p.join(' '); const q = pol(1036, 444, r - 16 - j * 3 + br * 0.5, 0.02 + (i - 0.5) * 0.058); return `Q${q.join(' ')} ${p.join(' ')}`; }).join('')} {...W2} />)}</g>
+<g>{[0, 1, 2, 3].map((i) => <path key={i} d={`M1656 444L${pol(1656, 444, 190, 0.3 + i * 0.066)}`} {...W2} />)}{[60, 110, 160].map((r, j) => <path key={r} d={'M' + [0, 1, 2, 3].map((i) => { const p = pol(1656, 444, r, 0.3 + i * 0.066); if (!i) return p.join(' '); const q = pol(1656, 444, r - 15 - j * 3 - br * 0.5, 0.3 + (i - 0.5) * 0.066); return `Q${q.join(' ')} ${p.join(' ')}`; }).join('')} {...W2} />)}</g>
+<path d={`M1200 440L${sx} ${sy - 24}`} {...W2} /><g transform={`translate(${sx} ${sy}) rotate(${3 * wave(t, 2, 0.1)})`}>{[-1, 1].map((s) => [0, 1, 2, 3].map((i) => <path key={s + '' + i} d={`M${s * 18} ${-6 + i * 7}Q${s * (48 + i * 4)} ${-44 + i * 20 + lg * (i % 2 ? 1 : -1)} ${s * (60 + (i % 2) * 6)} ${-6 + i * 20 + lg * (i % 2 ? 1 : -1)}`} {...S} strokeWidth={5} />))}<circle r={29} fill="#1a1a1a" /><circle cx={-10} cy={4} r={8} fill="#fff" /><circle cx={11} cy={4} r={8} fill="#fff" /><circle cx={-9} cy={6} r={3.5} fill="#1a1a1a" /><circle cx={12} cy={6} r={3.5} fill="#1a1a1a" /></g>
+{[0, 1, 2].map((i) => { const p = mod(t + i / 3); return <path key={i} d={`M${820 + i * 40} ${880 - p * 30}q12 -14 24 0`} {...S} strokeWidth={4} opacity={0} />; })}</>;
+};
+
+export const U0287CobwebTrolley = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;

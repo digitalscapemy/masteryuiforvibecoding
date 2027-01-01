@@ -28,3 +28,13 @@ U0277-BambooMeter
 U0278-HexCellLoader
 U0279-LatteLoader
 U0280-RingTrackTrain
+U0281-SyncArrowsGlass
+U0282-FireflyProgress
+U0283-PlaceholderPolaroid
+U0284-SkippingPings
+U0285-LocationPulse
+U0286-SwipeDismissCards
+U0287-CobwebTrolley
+U0288-LoneLemonFridge
+U0289-EmptyNestBranch
+U0290-TinCanOffline
