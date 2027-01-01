@@ -65,7 +65,7 @@ const Scene = ({bg, d, fg}) => {
 const ST = '#e3bd76', BK = '#241a16', RD = '#b5382a', CR = '#f7ecd2';
 const BG = (c) => { c.fillStyle = '#eddcb4'; c.fillRect(0, 0, W, H); for (let j = 0; j < 28; j++) for (let i = 0; i < 49; i++) { const x = i * 40, y = j * 40, h = (i + j) % 2; R(c, x + 2, y + 2, 36, 36, h ? '#e6d2a2' : '#f2e4c2', 4); N(3, (q) => h ? L(c, x + 5, y + 10 + q * 10, x + 35, y + 10 + q * 10, al('#c9a862', 0.35), 2) : L(c, x + 10 + q * 10, y + 5, x + 10 + q * 10, y + 35, al('#c9a862', 0.35), 2)); } [0, W - 210].forEach((x0) => { c.fillStyle = BK; c.fillRect(x0, 0, 210, H); for (let j = 0; j < 9; j++) { const y = j * 120 + 60, x = x0 + 105; for (let q = 4; q > 0; q--) P(c, [[x - q * 22, y], [x, y - q * 14], [x + q * 22, y], [x, y + q * 14]], [CR, RD, ST, BK][4 - q]); } R(c, x0 ? x0 : 198, 0, 12, H, RD); }); };
 const DRAW = (c, t) => {
-  const e = 0.5 - 0.5 * cos(TAU * t), s = e * e * (3 - 2 * e), X = 960, y0 = 190, ln = lp(420, 590, s), wd = (u) => lp(118, 68, s) * pow(sin(PI * (0.08 + 0.84 * u)), 0.32); 
+  const e = 0.5 - 0.5 * cos(TAU * t), s = e * e * (3 - 2 * e), X = 960, y0 = 190, ln = lp(430, 540, s), wd = (u) => lp(118, 68, s) * pow(sin(PI * (0.08 + 0.84 * u)), 0.32); 
   // palang dan tuas
   R(c, 480, 60, 960, 44, BK, 12); R(c, 492, 68, 936, 12, ST, 6); [560, 1360].forEach((x) => { R(c, x - 22, 40, 44, 1060, BK, 8); R(c, x - 12, 40, 9, 1060, ST, 4); N(8, (i) => R(c, x - 26, 150 + i * 120, 52, 12, RD, 4)); });
   c.beginPath(); c.moveTo(X - 46, y0 + 20); c.quadraticCurveTo(X - 60, 60, X, 54); c.quadraticCurveTo(X + 60, 60, X + 46, y0 + 20); pt(c, null, BK, 22); c.beginPath(); c.moveTo(X - 46, y0 + 20); c.quadraticCurveTo(X - 60, 60, X, 54); c.quadraticCurveTo(X + 60, 60, X + 46, y0 + 20); pt(c, null, ST, 11);

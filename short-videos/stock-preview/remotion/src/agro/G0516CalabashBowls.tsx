@@ -72,4 +72,4 @@ const DRAW = (c, t) => {
   ps.forEach(([x, y, r, a], i) => { glow(c, x + 26, y + 40, r * 1.32, '#02090c', 0.85); at(c, x, y, a, 1, () => c.drawImage(SPR[i][0], -SPR[i][1], -SPR[i][1], SPR[i][1] * 2, SPR[i][1] * 2)); c.beginPath(); c.arc(x, y, r - 7, 3.5, 4.7); pt(c, null, al('#fff0cf', 0.6), 8); c.beginPath(); c.arc(x, y, r * 0.3, 0.3, 1.7); pt(c, null, al('#fff0cf', 0.3), 5); });
   N(24, (i) => { const k = pow(max(0, wave(t, 2, i * 0.37)), 10), x = (i * 397) % W, y = (i * 251) % H; if (k > 0.03) { L(c, x - 13 * k, y, x + 13 * k, y, al('#e6fffa', k * 0.8), 3); L(c, x, y - 13 * k, x, y + 13 * k, al('#e6fffa', k * 0.8), 3); } });
 };
-export const G0516CalabashBowls = () => <Scene d={DRAW} />;
+export const G0516CalabashBowls = () => <Scene bg={BG} d={DRAW} />;

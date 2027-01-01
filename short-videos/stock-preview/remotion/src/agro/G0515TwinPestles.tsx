@@ -65,7 +65,7 @@ const Scene = ({bg, d, fg}) => {
 const IN = '#23306a', OR = '#f0812c', YL = '#f8c83c', CR = '#fbf0d6', RD = '#c9362c', BK = '#1c1624';
 const BG = (c) => { c.fillStyle = OR; c.fillRect(0, 0, W, H); for (let j = 0; j < 6; j++) for (let i = 0; i < 10; i++) { const x = i * 216 + (j % 2) * 108 - 20, y = j * 200 + 40, k = (i + j) % 2; N(5, (q) => { const r = 96 - q * 19; C(c, x, y, r, [YL, IN, OR, CR, RD][(q + k) % 5]); }); N(16, (q) => at(c, x, y, q * TAU / 16, 1, () => P(c, [[60, -5], [88, 0], [60, 5]], k ? CR : BK))); } for (let j = 0; j < 7; j++) for (let i = 0; i < 11; i++) { const x = i * 216 + (j % 2 ? 0 : 108) - 20, y = j * 200 - 60; P(c, [[x, y - 40], [x + 40, y], [x, y + 40], [x - 40, y]], IN); P(c, [[x, y - 20], [x + 20, y], [x, y + 20], [x - 20, y]], YL); } C(c, 960, 500, 620, CR); N(48, (i) => at(c, 960, 500, i * TAU / 48, 1, () => P(c, [[620, -30], [682, 0], [620, 30]], i % 2 ? RD : IN))); C(c, 960, 500, 604, null, IN, 12); C(c, 960, 500, 574, null, OR, 7); };
 const DRAW = (c, t) => {
-  const n = 4, X = 960, MY = 660, P1 = [fr(n * t), fr(n * t + 0.5)], yy = (f) => { const u = f < 0.6 ? sin(PI / 2 * ss(0, 0.6, f)) : 1 - pow((f - 0.6) / 0.4, 2); return -330 * u; }, hits = P1.map((f) => f);
+  t = fr(t + 0.04); const n = 4, X = 960, MY = 660, P1 = [fr(n * t), fr(n * t + 0.5)], yy = (f) => { const u = f < 0.6 ? sin(PI / 2 * ss(0, 0.6, f)) : 1 - pow((f - 0.6) / 0.4, 2); return -330 * u; }, hits = P1.map((f) => f);
   c.beginPath(); c.ellipse(X, 985, 430, 46, 0, 0, TAU); pt(c, IN); N(20, (i) => P(c, [[X - 380 + i * 40, 985], [X - 360 + i * 40, 966], [X - 340 + i * 40, 985], [X - 360 + i * 40, 1004]], i % 2 ? YL : RD));
   const near = min(...P1.map((f) => min(f, 1 - f))), sh3 = 1 - 0.012 * Math.exp(-near * 30);
   // dalam lesung

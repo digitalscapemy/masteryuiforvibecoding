@@ -6,3 +6,6 @@ G0507-ThousandToothThresher
 G0508-DeerScarerFountain
 G0502-TajakSwing
 G0509-CrankWinnower
+G0506-FlailRhythm
+G0513-MetateGrinding
+G0515-TwinPestles
