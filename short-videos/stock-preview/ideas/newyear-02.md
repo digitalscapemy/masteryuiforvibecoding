@@ -1,0 +1,52 @@
+# newyear-02 (N0051-N0100)
+
+- N0051-RoseBed: bunga ros merah padat membentuk 2028 | ros mekar bergilir | dinding daun | depan | canvas lapisan kelopak | merah, hijau tua | tepi
+- N0052-MossStone: lumut hijau timbul 2028 atas batu | embun berkilau, cahaya hutan lalu | batu sungai | rendah | 3D tekstur bulu | hijau lumut, kelabu | atas
+- N0053-SproutSoil: tunas cambah tumbuh ikut garisan 2028 | tumbuh, bergoyang, kembali | petak tanah | atas serong | timelapse vektor | hijau muda, tanah | atas
+- N0054-TulipAerial: ladang tulip berjalur dengan 2028 | angin melalui barisan | Belanda | udara serong | perspektif canvas | merah, kuning, ungu | langit
+- N0055-VineTrellis: pokok menjalar membentuk 2028 atas kekisi | sulur memanjang, daun buka | dinding putih | depan | botani vintaj | hijau, krim | bawah
+- N0056-TopiaryGarden: pagar hijau dipangkas 2028 | rama terbang, kamera ayun | taman istana | tiga suku | 3D taman | hijau, pasir | langit
+- N0057-WheatCircle: lingkaran tanaman gandum membentuk 2028 | gandum rebah dan bangun | ladang emas | atas | shader ladang | emas, hijau | tepi
+- N0058-SunflowerZero: bunga matahari besar sebagai sifar dalam 2028 | menoleh ikut cahaya | ladang senja | depan | gaya Van Gogh sapuan | kuning, biru | atas
+- N0059-CactusPots: empat kaktus berbentuk 2028 dalam pasu | bunga kaktus mekar, melentik | rak tingkap | depan | vektor comel | hijau, terracotta | atas
+- N0060-BlossomBranch: dahan bengkok 2028 berbunga putih | kelopak gugur | langit kabus | depan | dakwat sumi | hitam, merah jambu | bawah
+- N0061-PebbleTide: batu pantai disusun 2028 disentuh ombak | ombak datang pergi | pantai | atas | foto-real shader pasir | pasir, teal | bawah
+- N0062-BarkCarving: 2028 diukir pada batang pokok | cahaya dedaun, tupai kayu lalu | hutan | depan | cukil kayu | perang, oren | kanan
+- N0063-PressedLeaves: daun kering herbarium disusun 2028 | daun bergetar, bayang lalu | kertas lama | atas | herbarium kolaj | karat, mustard | tepi
+- N0064-DandelionDrift: biji dandelion terbang jadi 2028 | hanyut, berkumpul, pergi | padang senja | depan | zarah canvas | emas, ungu | bawah
+- N0065-GlowMushrooms: cendawan bercahaya tumbuh ikut 2028 | denyut cahaya, spora | hutan malam | rendah | cahaya biolum | teal, ungu | atas
+- N0066-LilyPads: daun teratai air tersusun 2028 | riak, katak lompat | kolam | atas | gouache rata | hijau, biru gelap | tepi
+- N0067-FernFiddle: pucuk paku-pakis melingkar 2028 | lingkaran membuka | latar krim | depan | line art | hijau tua, krim | tepi
+- N0068-SucculentPack: sukulen roset padat dengan 2028 | roset mengembang | kotak taman | atas | geometri roset | hijau pudina, merah jambu | tiada, bingkai penuh
+- N0069-CoralReef: terumbu karang membentuk 2028 | polip bergoyang, ikan lalu | dasar laut | depan | ilustrasi bawah air | karang, biru | atas
+- N0070-TreeRings: gegelang pokok membengkok keliling 2028 | gegelang mengembang keluar | potongan kayu | atas | shader kontur | kayu, perang | tepi
+- N0071-RiverDelta: sungai berliku membentuk 2028 | air mengalir berkilau | hutan hujan | udara | peta satelit | hijau, perak | tepi
+- N0072-IslandChain: empat pulau berbentuk 2028 | ombak dan awan lalu | laut tropika | atas | shader laut | turquoise, pasir | sekeliling
+- N0073-PetalPond: kelopak terapung berpusar membentuk 2028 | pusar dan berkumpul | air gelap | atas | aliran zarah | putih, merah jambu, hitam | tepi
+- N0074-BambooCulms: batang buluh diikat jadi 2028 | daun bergoyang, kabus | rumpun | depan | cetakan blok | hijau, nila | atas
+- N0075-WindGrass: rumput tinggi bentuk 2028 ditiup angin | gelombang angin | padang | rendah | canvas bilah | hijau, emas pagi | langit
+- N0076-DewLeaf: titis embun membentuk 2028 atas daun | titis bergetar, membias | daun besar | makro | shader kanta | hijau | bawah
+- N0077-TerrariumJars: empat balang terarium dengan digit 2028 | tumbuhan tumbuh, kabut | meja kayu | depan | line dan wash | hijau, biru lembut | atas
+- N0078-CloudDigits: awan gebu membentuk 2028 | awan bergerak, burung | langit biru | depan | shader awan | biru, putih | bawah
+- N0079-StarAnimals: buruj bintang membentuk 2028 atas pokok pain | bintang berkelip, garis disambung | malam hutan | bawah ke atas | carta bintang | nila, perak | bawah
+- N0080-JungleHibiscus: daun tropika dan bunga raya membingkai 2028 | daun melambai, bunga buka | rimba | depan | gouache tropika | merah, zamrud | tepi
+- N0081-AcornOak: buah oak berakar jadi pokok | akar turun, pokok naik, musim | bawah dan atas tanah | keratan | keratan rentas | tanah, hijau | langit
+- N0082-AlliumBurst: bunga allium bulat mekar seperti percikan | kuntum kecil mengembang | taman malam | rendah | titik radial | ungu, nila | atas
+- N0083-SnowdropRise: bunga snowdrop menolak salji | muncul, angguk | hutan Januari | rendah | cat air | putih, hijau lembut | atas
+- N0084-AmaryllisBulb: ubi amaryllis mekar di ambang tingkap | batang naik, kelopak buka | tingkap bersalji | sisi | poster pertengahan abad | merah, teal | kiri
+- N0085-NightCereus: bunga kaktus malam mekar bawah bulan | kelopak buka tutup | gurun malam | sisi | art nouveau | perak, biru gelap | kanan
+- N0086-CloverLuck: daun semanggi empat helai antara tiga helai | bergoyang, satu bersinar | padang | atas | corak vektor | hijau, emas | tiada, bingkai penuh
+- N0087-GinkgoRain: daun ginkgo emas gugur seperti hujan | berpusing jatuh | jalan batu | depan | stensil lapis | emas, arang | kiri
+- N0088-FireflyMeadow: kelip-kelip menyala serentak atas padang | gelombang cahaya | tepi hutan | lebar | siluet lapis | hijau gelap, kuning | atas
+- N0089-FrostFlowers: bunga fros tumbuh atas tasik beku | hablur mengembang | tasik fajar | rendah | fraktal hablur | biru, merah jambu | atas
+- N0090-RainbowFalls: air terjun dengan pelangi kabus | air jatuh, kabus | tebing hutan | lebar | low-poly | teal, pelangi | kiri
+- N0091-CloudSeaPeak: puncak gunung atas lautan awan | awan mengalir | subuh | lebar | shader lapisan kabus | peach, ungu | atas
+- N0092-PoppyPod: kapsul bunga popi menabur biji jadi bintang | goyang, biji naik | malam ladang | sisi | cukilan stipple | hitam, krim | kanan
+- N0093-FrostedBerries: beri merah bersalut ais | ais berkilau, titis | dahan | makro | makro realis canvas | merah, putih | kiri
+- N0094-SeasonWheel: satu pokok dalam roda empat musim | roda berputar | lingkaran | depan | infografik bulat | empat warna musim | tepi
+- N0095-GlowShore: ombak biolum tengah malam | ombak pecah biru | pantai | tinggi serong | shader ombak | biru elektrik, hitam | langit
+- N0096-FloralClock: jam taman daripada bunga tanpa angka | jarum bergerak, bunga beralun | taman awam | atas | mozek bunga | merah, kuning, hijau | sudut
+- N0097-MarigoldStrings: rentangan bunga tahi ayam berbaris | hayun gelombang | dinding biru | depan | corak tekstil | oren, biru | tiada, bingkai penuh
+- N0098-JacarandaAvenue: deretan jakaranda ungu musim panas | kelopak gugur | jalan hemisfera selatan | perspektif satu titik | impresionis titik | ungu, krim | tengah
+- N0099-PohutukawaCoast: pokok berbunga merah tepi laut musim panas | ombak, dahan goyang | pantai New Zealand | lebar | poster perjalanan | merah, aqua | langit
+- N0100-OrchidMoon: orkid dengan bulan besar | angguk, rama cahaya | teres malam | sisi | siluet berlapis | magenta, perak | kiri

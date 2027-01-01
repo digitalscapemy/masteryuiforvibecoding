@@ -1,0 +1,52 @@
+# newyear-04 (N0151-N0200)
+
+- N0151-LayeredCutout: terowong kertas berlapis 2028 | lapisan bernafas, bayang beralih | dalam kotak kertas | depan | papercut dalam | biru ke peach | tepi
+- N0152-FoldedRibbon: jalur kertas dilipat jadi 2028 | lipatan dibuka bergilir | latar kuning | depan | origami geometri | merah, kuning | bawah
+- N0153-QuilledCoils: lingkaran quilling kertas mengisi 2028 | lingkaran berputar | kad putih | depan | quilling | pelangi lembut | tepi
+- N0154-EmbroideryHoop: sulaman benang 2028 dalam gelung kayu | jarum menjahit, benang mengikut | linen | depan | sulaman satin | merah, biru, linen | sudut
+- N0155-CrossStitch: jahitan silang 2028 dengan bingkai bunga | silang muncul baris demi baris | kain aida | depan | jahitan silang | merah, hijau | tepi
+- N0156-KnitJersey: rajutan berpola 2028 | gelung rajut beralun | sweater | dekat | rajut | nila, putih, merah | tiada, bingkai penuh
+- N0157-StringNails: seni benang dan paku 2028 | benang direntang bergilir | papan gelap | depan | garis rentang | kuning, teal, kayu | tepi
+- N0158-PatchQuilt: kuilt tampalan dengan 2028 | petak timbul bergelombang | katil | depan | blok kuilt | pastel, merah | tiada, bingkai penuh
+- N0159-FeltApplique: felt berjahit 2028 dengan butang | digit melantun lembut | latar felt | depan | stop-motion felt | mustard, hijau | atas
+- N0160-SatinRibbon: sehelai reben satin melukis 2028 bersambung | reben mengalir, kilau | ruang pastel | depan | gradien satin | merah ceri, krim | bawah
+- N0161-YarnUnwind: bebola benang bergolek melukis 2028 | bebola menggulung dan membuka | lantai kayu | atas | benang berpilin | hijau, oren | bawah
+- N0162-DenimPatch: tampalan kulit 2028 pada denim | jahitan berjalan, jalur cahaya | poket jeans | dekat | tekstil realis | denim, tan | tepi
+- N0163-PopupBook: buku timbul 2028 terbuka | buku buka tutup, menara naik | meja | depan | pop-up 3D SVG | merah, biru, krim | atas
+- N0164-EdgePaper: jalur kertas berdiri melengkung 2028 | cahaya berputar, bayang panjang | kertas putih | atas | 3D kertas | putih, karang | tepi
+- N0165-HolePunch: lubang tebuk membentuk 2028 | bulatan kertas jatuh dan kembali | kertas dua lapis | depan | dot matrix | hitam, neon pudar | bawah
+- N0166-TornReveal: kertas koyak berlapis dedah 2028 | tepi koyak terbuka | kolaj | depan | kertas koyak | merah, biru, krim | tepi
+- N0167-CardboardCity: kadbod beralun 2028 dengan pita | kotak terangkat, lori kadbod lalu | lantai gudang | isometrik | isometrik kadbod | kadbod, hijau | atas
+- N0168-HoneycombTissue: kertas tisu sarang lebah 2028 mengembang | mengembang seperti kipas | latar aqua | depan | sel berulang | merah jambu, aqua | tepi
+- N0169-MacrameRope: tali makrame bersimpul 2028 | jumbai berayun | kayu apung | depan | tali pilin | krim, terracotta | bawah
+- N0170-LaceDoily: renda halus 2028 | corak renda berputar belakang | satin | depan | renda | putih, biru debu | tepi
+- N0171-LoomWeave: alat tenun menenun 2028 | torak lalu, baris naik | bengkel tenun | depan | tenunan grid | merah, kuning air | tepi
+- N0172-SilkBanner: kain sutera 2028 berkibar | gelombang kain | langit cerah | depan | shader kain | merah delima, emas | tepi
+- N0173-PlaneTrail: kapal terbang kertas melukis 2028 | terbang, jejak putus | langit biru | depan | ilustrasi buku kanak | biru, putih | bawah
+- N0174-FoldedBook: lipatan muka buku membentuk 2028 | helaian berkipas | rak kayu | depan | jalur halaman | krim, hijau | atas
+- N0175-PostageStamp: setem bergerigi 2028 pada sampul | cop pos menekan, setem goyang | meja | atas | vintaj dua warna | biru, merah | kanan
+- N0176-FlipSequin: labuci boleh balik mendedah 2028 | labuci terbalik gelombang | kusyen | depan | sisik canvas | perak, magenta | tiada, bingkai penuh
+- N0177-PompomFluff: pompom benang gebu membentuk 2028 | pompom melantun | latar peach | depan | claymation gebu | warna gula | atas
+- N0178-ZipperReveal: zip terbuka mendedah 2028 | zip turun naik | jaket | depan | ilustrasi fesyen | kuning, hitam | tepi
+- N0179-ButtonSort: butang jahit disusun 2028 | butang berputar | kain kotak | atas | memphis | warna campur, krim | tepi
+- N0180-StickyNotes: nota lekat di dinding membentuk 2028 | nota berkibar gelombang | pejabat | depan | piksel kertas | kuning, merah jambu | tepi
+- N0181-PaperFireworks: percikan kertas dalam diorama kota | cakera kertas mengembang | kotak bayang | depan | diorama papercut | biru tua, emas | atas
+- N0182-ThreadSpools: gelendong benang berputar dari atas | benang memancar ke tengah | meja tukang jahit | atas | radial garis | pelangi, putih | tengah
+- N0183-LetterFuture: sampul surat terbuka melepaskan bintang | penutup buka, bintang naik | meja malam | depan | vektor malam | nila, kuning | atas
+- N0184-TuxedoBow: tali leher kupu-kupu dan kemeja formal | simpulan mengemas, kilau | dekat dada baju kosong | depan | minimal hitam putih | hitam, putih | kiri
+- N0185-TulleSwirl: lapisan kain tule berpusar | putaran lembut | pentas | atas | lut sinar berlapis | lilac, perak | tengah
+- N0186-OrigamiCranes: burung bangau origami terbang berkumpulan | kepak sayap | awan kertas | sisi | low-poly kertas | merah, putih | kiri
+- N0187-PinwheelField: kincir kertas di padang berputar | putaran ikut angin | bukit | depan | poster Skandinavia | primer lembut | langit
+- N0188-PaperBoats: bot kertas dengan lilin di sungai | hanyut, pantulan | sungai bandar lama | tinggi | cat air malam | nila, jingga | atas
+- N0189-WishingTree: pokok dengan reben hajat | reben berkibar | bukit angin | sisi | naif folk | merah, hijau | kanan
+- N0190-ResolutionNotebook: buku nota dengan senarai semak kosong | tanda semak dilukis, pen bergerak | meja pagi | atas | doodle pen | biru, kertas | kanan
+- N0191-PaperClock: jam kolaj kertas menuju tengah malam | jarum berdetik, sinar kertas | dinding | depan | konstruktivis | merah, hitam, krim | kiri
+- N0192-JacquardStars: fabrik jacquard bintang berputar arah | corak bintang beralih | kain | depan | corak ulang | hijau, emas | tiada, bingkai penuh
+- N0193-BatikBurst: motif batik memancar seperti percikan | lilin mengembang | kain | depan | batik | soga, nila | tiada, bingkai penuh
+- N0194-ShiboriIndigo: pewarna indigo merebak pada kain | kembang dan kuncup | air | atas | shader celup ikat | indigo, putih | tiada, bingkai penuh
+- N0195-PaperMoonStage: pentas teater kertas dengan bulan sabit | awan bergerak tali, bulan ayun | teater mainan | depan | teater vintaj | merah baldu, biru | tengah
+- N0196-PaperKites: layang-layang kertas menari | ekor beralun | langit pagi | bawah | ukiran warna rata | oren, biru | bawah
+- N0197-MarbledPaper: kertas marmar suminagashi | dakwat berpusar | takung air | atas | shader marbling | teal, emas, krim | tiada, bingkai penuh
+- N0198-FeltMountains: landskap gunung felt dengan matahari butang | matahari naik turun, awan kapas | dunia felt | lebar | felt lapis | ungu, oren | langit
+- N0199-ScarfRoad: selendang rajut jadi jalan merentas bukit salji | jalan mengalir, kereta kayu | bukit | lebar | isometrik lembut | merah, putih | atas
+- N0200-EventTickets: tiket masuk kosong berterbangan | berpusing melayang | lampu pentas | depan | kitsch retro | kuning, merah, teal | tengah

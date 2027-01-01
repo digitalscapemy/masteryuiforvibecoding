@@ -1,0 +1,52 @@
+# newyear-01 (N0001-N0050)
+
+- N0001-ChocolateBar: coklat gelap berkilat berbentuk 2028 | cahaya sapu, blok berputar perlahan | meja studio | rendah depan | 3D raymarch | coklat, krim | atas
+- N0002-HoneyFill: acuan kayu 2028 diisi madu cair | madu naik dan surut berkilat | papan kayu | atas | shader cecair | ambar, kayu | bawah
+- N0003-PancakeBatter: adunan lempeng 2028 atas kuali | gelembung pecah, tepi keperangan | kuali besi | atas | ilustrasi rata | kuning mentega, hitam | kanan atas
+- N0004-LatteFoam: buih susu 2028 dalam kopi | susu berpusar mengelilingi digit | cawan kafe | atas | cat air | coklat susu, biru | kiri kanan
+- N0005-SushiMaki: gulungan maki disusun jadi 2028 | gulungan berputar bergilir | papan batu | atas | vektor bertekstur | hitam, salmon, wasabi | bawah
+- N0006-RamenStrand: sehelai mi panjang membentuk 2028 | mi beralun dalam sup | mangkuk | atas | gouache | merah, kuning | tepi
+- N0007-PopcornBurst: bertih jagung melompat jadi 2028 | letup, jatuh, susun | latar merah jalur | depan | canvas zarah | merah, krim | atas
+- N0008-IceBlock: ais berukir 2028 lut sinar | biasan cahaya, buih naik | bar biru gelap | depan | 3D kaca biasan | biru ais | atas
+- N0009-JellyWobble: agar-agar 2028 kenyal | menggeletar bergilir | pinggan pastel | tiga suku | 3D lut cahaya | merah jambu, pudina | atas
+- N0010-PretzelDough: pretzel bergaram 2028 | doh mengembang dibakar, garam jatuh | loyang | atas | claymation | perang, biru | bawah
+- N0011-SprinkleIcing: manik gula warna berkumpul jadi 2028 | taburan berpusar dan susun | aising merah jambu | atas | canvas instans | pelangi, merah jambu | tepi
+- N0012-DonutDigits: donat dan eclair glasir membentuk 2028 | setiap satu berputar | latar pastel | depan | 3D torus | strawberi, kuning | atas
+- N0013-CoffeeBeans: biji kopi panggang membentuk 2028 | biji bergetar, asap aroma | guni | atas | makro tekstur | perang gelap | bawah
+- N0014-WaffleSyrup: petak wafel diisi sirap jadi 2028 | sirap mengalir petak ke petak | dapur | atas | grid piksel | emas, maple | tepi
+- N0015-PizzaPepperoni: piza dengan hirisan tomato 2028 | keju menggelegak, daun basil bergoyang | batu ketuhar | atas | kartun tebal | merah, kuning | kiri
+- N0016-RockCandy: hirisan gula batang bercorak digit 2028 | silinder bergolek ke tempat | kaunter gula | depan | 3D silinder | merah jambu, putih | atas
+- N0017-CheeseWedge: blok keju berlubang 2028 | cahaya melalui lubang, kamera ayun | papan | tiga suku | 3D potongan boolean | kuning keju, hijau | kanan
+- N0018-MacaronStack: macaron bertimbun isometrik jadi 2028 | naik turun gelombang | lantai pastel | isometrik | isometrik | ungu, pistachio | tepi
+- N0019-GrapeCluster: buah anggur ungu membentuk 2028 | embun berkilau, buah membesar | dinding ladang anggur | depan | 3D sfera canvas | ungu, hijau | bawah
+- N0020-SourdoughScore: roti masam dikelar 2028 | kelar terbuka, wap, tepung | ketuhar batu | atas | ukiran pena | perang, hitam | tepi
+- N0021-SodaBubbles: buih soda mengelak bentuk 2028 | buih naik bersambung | dalam gelas merah ceri | makro | canvas gelembung | merah ceri, putih | atas
+- N0022-BentoBox: nasi dan rumput laut 2028 dalam kotak bekal | lauk melantun bergilir | kain corak | atas | vektor Jepun | merah, hijau, putih | tepi
+- N0023-IcingPipe: muncung aising melukis 2028 atas biskut | garis ditulis, mengering, hilang | meja tepung | atas | lukisan garis | biru pastel, krim | bawah
+- N0024-CitrusPrint: hirisan oren, limau dan gedang jadi 2028 | hirisan berputar | kertas | depan | risograph | oren, hijau neon pudar | tepi
+- N0025-SpicePowder: serbuk rempah kunyit dan paprika 2028 | butir hanyut dan kembali | batu gelap | atas | pointillism | kunyit, paprika | bawah
+- N0026-ChalkMenu: papan hitam kafe dengan 2028 dan cawan kapur | garis kapur bergetar, wap | dinding kafe | depan | kapur | hitam, putih, kuning | bawah
+- N0027-PopsicleRow: empat aiskrim batang berbentuk digit 2028 | cair menitik dan beku semula | latar pantai pastel | depan | papercut | oren, biru laut | atas
+- N0028-CerealMilk: bijirin gelung terapung 2028 dalam susu | riak, terapung | mangkuk biru | atas | halftone pop art | biru, kuning | tepi
+- N0029-CottonCandy: gula kapas berbulu 2028 | benang gula berpusing | langit senja karnival | depan | zarah bulu | merah jambu, biru | bawah
+- N0030-SugarCubes: kiub gula bertingkat 2028 | kiub naik satu-satu | meja teh | isometrik tinggi | voxel 3D | putih, teal | tepi
+- N0031-TwelveGrapes: dua belas biji anggur keliling muka jam tanpa angka | jarum ke tengah malam, anggur melantun | pinggan Sepanyol | atas | seramik lukis | hijau, biru kobalt | tengah
+- N0032-LentilPot: periuk sup kacang dal dengan keping emas | menggelegak, wap berpusar | dapur batu Itali | depan | cat minyak impasto | perang, tembaga | atas
+- N0033-SobaBowl: mi soba malam tahun baru dengan daun bawang | wap dan mi ditarik penyepit sendiri | kedai kayu bersalji | sisi | ukiyo-e | nila, krim | kanan
+- N0034-CorkStrobe: gabus botol meletup dalam siri strobo | lintasan berulang, semburan | gelap studio | sisi | strobo foto | hitam, emas | kanan
+- N0035-CutleryClock: sudu garpu sebagai jarum jam atas pinggan | berdetik ke tengah malam | meja marmar hijau | atas | minimal editorial | hijau tua, emas | kiri
+- N0036-PomegranateBurst: delima pecah menabur biji permata | biji terbang radial dan kembali | lantai rumah Greek | atas | low-poly | delima, putih | sudut
+- N0037-CoinPie: pai tradisi dengan syiling tersembunyi | hirisan keluar mendedahkan syiling | meja biru Mediterranean | isometrik | keratan rentas | biru, kuning | atas
+- N0038-SugarDoughnutBalls: bebola doh goreng ditabur gula halus | gula jatuh, bebola bergolek | gerai malam Belanda | sisi | pensel warna | oren, biru malam | atas
+- N0039-PunchBowl: mangkuk punch kristal dengan gelang ais buah | gelang ais berputar, senduk | meja pesta retro | tiga suku | retro 70an | merah, oren, perang | atas
+- N0040-OysterPearl: tiram terbuka atas ais dengan mutiara | cangkerang buka tutup | dulang ais | atas | art nouveau | kelabu perak, teal | tepi
+- N0041-FonduePot: periuk fondue keju dengan garpu berputar | roti berpusar, keju menitis | kabin Alps | sisi | linocut | merah, krim | kiri
+- N0042-CanapeTrays: dulang kanape bergerak bersilang | tali sawat dua arah | jamuan | atas | corak Bauhaus | primer, krim | tiada, bingkai penuh
+- N0043-CaviarSpoon: telur ikan berkilat dalam sudu mutiara | mutiara bergolek, kilau | latar hitam | makro | 3D makro | hitam, mutiara | kanan
+- N0044-EggSunrise: telur mata naik seperti matahari atas bukit bakon | kuning telur terbit dan terbenam | landskap sarapan | depan | kolaj kertas | kuning, merah jambu | atas
+- N0045-GreenSmoothie: pengisar jus hijau berpusar | pusaran, buah jatuh | dapur pagi | keratan sisi | infografik rata | hijau, kuning | kanan
+- N0046-TeaFireworks: wap teh pagi bertukar bunga percikan | wap naik mekar | beranda berkabus | sisi | dakwat sumi | kelabu, merah | atas
+- N0047-FruitFireworks: buah-buahan meletup radial seperti bunga api | hirisan keluar berputar | langit gelap | depan | maksimalis vektor | pelangi, ungu gelap | bawah
+- N0048-CocktailPlan: pelan teknikal gelas koktel berlapis | garis dilukis, lapisan terisi | kertas pelan | ortografik | blueprint | biru, putih | kanan
+- N0049-SpoonReflection: sudu perak memantulkan bunga api | pantulan mekar dalam cekung | meja linen gelap | dekat | 3D pantulan | perak, nila | kiri
+- N0050-LazySusan: meja bulat penuh hidangan berputar | meja berputar, lilin berkelip | jamuan malam | atas | flat lay kraf | merah bata, hijau | sudut
