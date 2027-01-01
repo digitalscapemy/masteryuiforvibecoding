@@ -1,0 +1,51 @@
+# interface-07: gaya UI (U0301–U0350)
+- U0301-FrostedCards: kad papan pemuka kaca beku di atas gumpalan warna | gumpalan bergerak, kad terapung | ruang abstrak | depan | glassmorphism | ungu, oren | kiri
+- U0302-SoftKnobPanel: panel kawalan lembut dengan tombol dan gelangsar | tombol berputar, gelangsar bergerak | dinding putih | condong | neumorphic | putih, pudina | atas
+- U0303-BrutalSlabs: blok UI bersempadan tebal menghentak susunan | blok melompat masuk, bayang keras | kanvas kuning | depan | neo-brutalist | kuning, hitam, pink | kanan
+- U0304-BentoLunchGrid: grid bento sebagai kotak makan sebenar berisi widget | petak terangkat bergilir | tikar buluh | atas | top-down | merah lacquer, nasi | tepi
+- U0305-AuroraDashboard: kad minimal di atas tirai warna aurora | tirai warna mengalir, graf bergerak | langit abstrak | depan | aurora gradient | hijau, biru, ungu | kanan
+- U0306-ClayWidgetSet: widget cuaca, muzik dan carta daripada tanah liat | widget memicit dan melantun | meja pastel | condong | claymation | pastel | atas
+- U0307-ChromeBubbleUI: gumpalan krom dan butang gelembung gaya milenium | krom cair berubah, bintang berkilau | latar biru perak | depan | krom Y2K | perak, biru, lilac | kanan
+- U0308-SunsetGridPanels: panel retro atas grid senja elektronik dengan pokok palma | grid maju, panel bergoyang | ufuk digital | satu titik | synthwave | magenta, sian | atas
+- U0309-PhosphorConsole: antara muka monitor fosfor hijau dengan blok dan bar | garis imbas, kursor blok, bar berubah | meja gelap | depan | CRT retro | hijau, hitam | kiri
+- U0310-LeatherPlannerApp: aplikasi perancang kulit berjahit dengan gelang logam | halaman terselak, loceng logam berkilat | meja kulit | atas | skeuomorphic | tan, loyang | kanan
+- U0311-PaperSheetUI: helaian kertas warna berlapis membentuk UI | helaian meluncur, bayang berubah | permukaan rata | depan | lapisan kertas | teal, koral, putih | kiri
+- U0312-SquiggleUI: komponen UI dengan corak coret dan zigzag | bentuk bergolek dan bergetar | latar pudina | depan | memphis | pudina, pink, hitam | kiri
+- U0313-RedCirclePoster: poster antara muka grid ketat dengan cakera merah | cakera meluncur ikut grid, bar beralih | kertas putih | depan | swiss minimal | merah, hitam | kanan
+- U0314-GildedDecoUI: panel antara muka emas kipas dan garis geometri | garis emas melukis, kipas membuka | dewan gelap | depan | art deco | emas, hijau zamrud | tengah
+- U0315-WhiplashFrameUI: bingkai aplikasi berlengkung bunga liuk | sulur tumbuh, bunga membuka | dinding krim | depan | art nouveau | zaitun, emas, ros | tengah
+- U0316-PrimaryBlocksUI: antara muka dibina daripada bulatan, separuh dan segi | bentuk berputar suku langkah | grid | depan | bauhaus | merah, biru, kuning | sudut
+- U0317-InventoryPixels: menu inventori permainan piksel dengan item | pemilih melompat petak, item melantun | gua piksel | depan | pixel art | coklat, hijau, emas | kanan
+- U0318-MercuryToggle: suis raksasa logam cair | titisan raksa mengalir kiri kanan | permukaan hitam | makro | logam cair | perak, hitam, merah | atas
+- U0319-IridescentPass: kad foil pelangi condong perlahan | kad mengayun, warna foil bergeser | ruang gelap | depan | foil holografik | pelangi, hitam | kiri
+- U0320-PuffyButtons: butang dan ikon kembung seperti tiub renang | kembung mengempis, terapung di air | kolam | atas | inflatable 3D | merah jambu, biru air | tepi
+- U0321-FeltCraftApp: antara muka kain felt berjahit dengan butang baju | butang berputar, awan felt bergerak | papan felt | depan | kraf felt | nila, mustard | kanan
+- U0322-MarquetryUI: panel tatahan kayu berbeza warna membentuk UI | kepingan kayu meluncur masuk lubang | meja kayu | atas | tatahan kayu | walnut, maple, ceri | kiri
+- U0323-GlazedTileUI: jubin seramik licau dengan ikon UI timbul | jubin berputar mendedah ikon | dinding dapur | depan | seramik licau | biru kobalt, putih | tiada
+- U0324-MonolineMorph: satu set skrin garis tunggal berubah jadi peranti | garis berubah telefon ke tablet ke komputer | ruang putih | depan | line art | hitam, ungu | kiri
+- U0325-DuotoneDotsUI: antara muka dibina dari titik cetakan dua warna | titik membesar mengecil membentuk kad | kertas | depan | halftone pop | biru, oren | atas
+- U0326-ReceiptRollUI: pencetak terma mengeluarkan resit panjang berisi komponen UI | kertas keluar, lampu berkelip | kaunter | depan | riso | pink fluoro, biru | kanan
+- U0327-BrassConsoleUI: konsol berpaip wap dengan tolok dan tuas | jarum bergerak, tuas, wap | bilik enjin | depan | steampunk | tembaga, hijau | atas
+- U0328-AtomicAgeConsole: konsol televisyen kaki condong zaman atom | dail berputar, bintang atom berkelip | ruang tamu lima puluhan | depan | mid-century | teal, mustard, oren | kanan
+- U0329-ShojiScreenUI: panel gelangsar kertas Jepun sebagai kad UI | panel meluncur, bayang dahan bergerak, lampu hangat | bilik tatami | depan | minimal hangat | kayu gelap, kertas | tengah
+- U0330-JellyControls: butang dan suis agar-agar lut sinar | bergetar lepas ditekan, cahaya dalam | pinggan putih | condong | jeli lut sinar | strawberi, limau | kanan
+- U0331-FrostPanelUI: panel ais dengan fros tumbuh mengelilingi carta | fros merebak dan cair, kilau | tasik beku | depan | ais kristal | biru ais, putih | kiri
+- U0332-MarbleReliefUI: antara muka dipahat pada marmar | cahaya menyapu relief, debu halus | dewan batu | depan | pahatan relief | marmar, emas | kanan
+- U0333-ScanlineArcade: kabinet skrin gaya arked dengan UI bercahaya neon | tiub sempadan berlari, skor titik | bilik arked | condong | neon | pink, biru | kiri
+- U0334-BlisterPackUI: komponen UI mainan dalam pek lepuh plastik | kilau plastik melintas, kawalan bergerak dalam pek | dinding kedai mainan | depan | kemasan mainan | pelbagai cerah | tepi
+- U0335-ComicFrameUI: panel komik dengan komponen UI dan letupan | panel membesar, garis laju | halaman komik | depan | komik | merah, kuning, biru | bawah
+- U0336-LoomedInterface: antara muka ditenun dari benang melintang | anak torak lalu, blok warna muncul | alat tenun | depan | tenunan | indigo, terakota | atas
+- U0337-LinocutControls: kawalan UI ukiran lino bercetak | pisau mengukir alur, cetakan terangkat | meja kraf | depan | cetak lino | hijau tua, krim | kanan
+- U0338-CloisonneUI: panel enamel berdawai loyang membentuk UI | warna enamel beralun, kilau mengikut dawai | dinding gelap | depan | enamel cloisonne | nila, merah, emas | kiri
+- U0339-MacaronControls: makaron sebagai suis dan gelangsar | makaron meluncur, krim memicit | kaunter merah jambu | condong | gula-gula 3D | pink, pistachio, krim | atas
+- U0340-LeafShadowUI: kad UI putih dengan bayang daun palma bergerak | bayang berayun melintas kad | dinding matahari | depan | bayang semula jadi | putih, hijau sage | kiri
+- U0341-EdgeLitAcrylic: lapisan akrilik bercahaya tepi membentuk skrin | tepi menyala bergilir, lapisan naik | pelantar gelap | isometrik | akrilik lampu tepi | hijau limau, pink | atas
+- U0342-QuilledInterface: gulungan kertas halus membentuk ikon dan kad | gulungan berputar membuka | kertas putih | dekat | quilling | pelangi lembut | kanan
+- U0343-ChalkWireframe: lakaran rangka UI dengan kapur | garis kapur dilukis, habuk jatuh | papan hijau | depan | kapur | hijau papan, putih | kiri
+- U0344-WashPaintedUI: kad UI daripada sapuan cat air | warna meresap mengembang | kertas cat | depan | cat air | biru, magenta, kuning | kanan
+- U0345-AxonometricSpec: pelan aksonometri komponen butang berlapis | lapisan terpisah, garis ukur bergerak | kertas grid | isometrik | blueprint | biru pelan, putih | kanan
+- U0346-ObsidianGoldUI: panel obsidian bertepi emas untuk aplikasi mewah | kilau emas mengalir, dail halus | ruang hitam | condong | mewah gelap | hitam, emas | kiri
+- U0347-MoireInterface: kad UI terbentuk dari garis beralun optik | garis beralih fasa | kanvas | depan | op art | hitam, putih | tiada
+- U0348-GemFacetUI: widget berbentuk permata berfaset | faset memantul cahaya berputar | pelantar | depan | low-poly | zamrud, rubi, nilam | atas
+- U0349-BlindEmbossUI: antara muka timbul kosong pada kertas putih | cahaya beredar, tekanan naik turun | kertas kapas | atas | emboss | putih, kelabu hangat | tengah
+- U0350-CelestialCardUI: kad aplikasi gaya cakerawala bergaris emas | cincin bintang berputar, fasa bulan | langit indigo | depan | ilustrasi mistik | indigo, emas | kiri

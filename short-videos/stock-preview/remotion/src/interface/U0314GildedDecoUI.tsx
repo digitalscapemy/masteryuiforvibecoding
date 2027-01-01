@@ -1,0 +1,21 @@
+import {H, pulse, TAU, wave, useT, W} from '../lib';
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const hx = (h0: string) => { const h = h0.length === 4 ? '#' + [...h0.slice(1)].map((c) => c + c).join('') : h0; return [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)); };
+const mix = (a: string, b: string, k: number) => { const A = hx(a), C = hx(b); return '#' + A.map((v, i) => Math.round(lerp(v, C[i], cl(k))).toString(16).padStart(2, '0')).join(''); };
+const pol = (x: number, y: number, r: number, a: number): [number, number] => [x + r * Math.cos(TAU * a), y + r * Math.sin(TAU * a)];
+const arc = (x: number, y: number, r: number, a: number, b: number) => { const n = Math.max(2, Math.ceil(Math.abs(b - a) * 90)); return 'M' + Array.from({length: n + 1}, (_, i) => pol(x, y, r, lerp(a, b, i / n)).map((v) => v.toFixed(1)).join(' ')).join('L'); };
+const wedge = (x: number, y: number, r0: number, r1: number, a: number, b: number) => arc(x, y, r1, a, b) + 'L' + arc(x, y, r0, b, a).slice(1) + 'Z';
+const LG = ({id, c, x1 = 0, y1 = 0, x2 = 0, y2 = 1, u}: any) => <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const RG = ({id, c, x = 0.5, y = 0.5, r = 0.5}: any) => <radialGradient id={id} cx={x} cy={y} r={r}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+
+const art = (t: number) => {
+const sw = (a: number, w = 0.06) => pulse(t * 2, a, w), G = (k: number) => mix('#b98a34', '#fff3c0', k), HS = () => <g>{[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M${60 + i * 26} ${300 + i * 20}V${60 + i * 26}H${420 - i * 10}`} fill="none" stroke={G(sw(0.1 + i * 0.05))} strokeWidth={i === 0 ? 7 : 3.5} />)}<g transform="translate(60 60)">{Array.from({length: 9}, (_, i) => <path key={i} d={wedge(0, 0, 40, 200 - (i % 2) * 24, i * 0.0278, i * 0.0278 + 0.0278)} fill={i % 2 ? '#0c3a2e' : '#14523f'} stroke={G(sw(0.1 + i * 0.03))} strokeWidth={3.5} />)}<path d={wedge(0, 0, 0, 40, 0, 0.25)} fill={G(0.2 + 0.5 * sw(0.1))} /></g></g>;
+return <><defs><RG id="bg" r={0.8} c={['#136350', '#0c4336', '#062720']} /><LG id="go" x2={1} c={['#8f6420', '#f6dc8f', '#b98a34', '#fff0b8', '#a5762a']} /></defs><B x={0} y={0} w={W} h={H} f="url(#bg)" />{Array.from({length: 25}, (_, i) => <path key={i} d={`M960 ${1080}L${pol(960, 1080, 1500, 0.5 + i / 48)}`} stroke="#1d7a62" strokeWidth={3} opacity={0.35} />)}
+{['', 'translate(1920 0) scale(-1 1)', 'translate(0 1080) scale(1 -1)', 'translate(1920 1080) scale(-1 -1)'].map((q) => <g key={q} transform={q}><HS /></g>)}<path d="M420 60H760L800 100H1120L1160 60H1500M420 1020H760L800 980H1120L1160 1020H1500M60 300V460L96 500V580L60 620V780M1860 300V460L1824 500V580L1860 620V780" stroke="url(#go)" strokeWidth={6} fill="none" />
+<g transform="translate(960 250)">{Array.from({length: 13}, (_, i) => { const o = 0.7 + 0.3 * wave(t, 1), a = -0.25 + (i - 6) * 0.034 * o, L = 150 - Math.abs(i - 6) * 9; return <g key={i}><path d={`M${pol(0, 90, 56, a)}L${pol(0, 90, L + 40, a)}`} stroke={G(0.15 + sw(0.3 + i * 0.03))} strokeWidth={10 - Math.abs(i - 6) * 0.7} /><circle cx={pol(0, 90, L + 56, a)[0]} cy={pol(0, 90, L + 56, a)[1]} r={6} fill={G(sw(0.34 + i * 0.03))} /></g>; })}<path d={wedge(0, 90, 0, 44, 0.5, 1)} fill="url(#go)" /><path d="M-240 104H240M-180 120H180" stroke="url(#go)" strokeWidth={5} /></g>
+<path d="M620 500H1300M700 740H1220" stroke="#b98a34" strokeWidth={2.5} opacity={0} /><g transform="translate(960 850)">{[-3, -2, -1, 0, 1, 2, 3].map((i) => <path key={i} d={`M${i * 62} ${-26 + Math.abs(i) * 5}L${i * 62 + 18} 0L${i * 62} ${26 - Math.abs(i) * 5}L${i * 62 - 18} 0Z`} fill={G(0.1 + sw(0.5 + i * 0.05))} />)}<path d="M-330 0H-214M214 0H330" stroke="url(#go)" strokeWidth={5} /></g></>;
+};
+
+export const U0314GildedDecoUI = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;

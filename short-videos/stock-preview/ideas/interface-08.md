@@ -1,0 +1,51 @@
+# interface-08: warna, tipografi tanpa huruf, ikon, grid, pen tool, kursor (U0351–U0400)
+- U0351-HarmonyWheel: roda warna dengan segi tiga harmoni berputar | segi tiga berputar, swatch berubah | kanvas | depan | flat vektor | spektrum, krim | kanan
+- U0352-PaintChipWave: dinding kad cip cat beralun | kad mengangkat berombak | dinding kedai cat | condong | 3D canvas | gradasi pelangi | sudut
+- U0353-HuePicker: petak pemilih warna dengan pemegang bulat | pemegang bergerak, warna petak bertukar | panel | depan | dark UI | pelbagai, arang | kanan
+- U0354-EyedropperSample: penitis mengambil warna dari buah dan menitis ke petak | penitis bergerak, titisan jatuh, petak mengisi | meja | sisi | gouache retro | oren, hijau, pink | atas
+- U0355-PenToolCurve: pen tool melukis lengkung dengan pemegang titik | nib bergerak ikut laluan, pemegang berputar | kanvas gelap | depan | line art | sian, oren | atas
+- U0356-AnchorPathSwan: angsa dari laluan vektor dengan titik sauh | garis dilukis, leher bergerak, titik berkilau | tasik minimal | sisi | vektor garis isi | putih, biru | kanan
+- U0357-CursorMurmuration: kawanan anak panah kursor terbang bersama | kawanan berpusar mengembang | langit senja | luas | partikel canvas | oren, hitam | bawah
+- U0358-RibbonPointer: kursor besar menarik reben warna | kursor melingkar, reben beralun | ruang putih | depan | 3D reben | pelangi, putih | sudut
+- U0359-CursorSlalom: kursor bermain ski menuruni cerun meninggalkan jejak | kursor berliku antara tiang, salji terpercik | gunung salji | atas | flat musim sejuk | putih, koral, navy | tepi
+- U0360-KeylineIcon: ikon daun dibina dari bulatan panduan | bulatan dilukis, bentuk terisi | kertas grid | depan | pembinaan geometri | hijau, kelabu | kanan
+- U0361-GlyphMorphTrio: ikon rumah jadi hati jadi bintang | bentuk berubah lancar dengan percik | latar ungu | depan | glossy 3D | ungu, kuning | kiri
+- U0362-IconCookieCutter: pemotong biskut logam membentuk ikon dari doh | pemotong turun naik, bentuk terangkat | papan tepung | condong | retro flat | doh, tembaga, biru | atas
+- U0363-BaselineBars: bar teks abstrak jatuh sejajar atas garis asas | bar melaras ke garis, lajur beralih | poster | depan | swiss minimal | hitam, oren | kiri
+- U0364-SpacingRail: blok kayu melaras jarak pada rel | blok menggelongsor rapat dan renggang | bengkel | sisi | mainan kayu | beech, biru, merah | atas
+- U0365-LeadingSprings: bar teks dipisah spring mengembang | spring memampat, bar naik turun | panel | sisi | mekanikal flat | pudina, arang | kanan
+- U0366-MarginMeadow: jidar halaman sebagai pagar, kambing biri-biri blok kandungan di dalam | biri-biri melompat masuk, pagar beralih | padang | depan | buku cerita | hijau, putih | atas
+- U0367-RuleOfThirds: bingkai sepertiga di atas pemandangan laut dengan perahu layar | bingkai meluncur, perahu beralun, titik fokus menyala | laut | depan | lukisan klasik | sepia, emas, biru | kiri
+- U0368-TypeScaleStairs: bar tajuk bersaiz menaik sebagai tangga, bola turun | bola melompat tangga, bar menyala | pentas | isometrik | isometrik | kuning, ungu | kiri
+- U0369-PaintTubeSqueeze: tiub cat memerah jalur warna selari | tiub mengempis, jalur memanjang | kanvas | atas | lukisan minyak | primer, putih | kanan
+- U0370-InkOverlapCircles: tiga cakera dakwat bertindih menghasilkan warna | cakera beredar bertindih | kertas | depan | riso | sian, magenta, kuning | sudut
+- U0371-PlateRegistration: plat cetak warna bergerak sejajar membentuk tukan | plat beralih dan bertemu | kertas cetak | depan | halftone pop | sian, magenta, kuning, hitam | kiri
+- U0372-SqueegeePull: penyapu skrin sutera menarik dakwat membentuk corak | penyapu turun naik, corak muncul | meja cetak | atas | cetak skrin | biru, oren | kanan
+- U0373-OpacityVeils: tirai lut sinar bertindih di atas bunga teratai | tirai meluncur, kelegapan berubah | ruang lembut | depan | lapisan lut sinar | lilac, oren, teal | kanan
+- U0374-BooleanOverlap: dua bentuk bersilang, gabung, tolak | bentuk bergerak, kawasan silang bertukar | kanvas | depan | bauhaus | merah, biru, krim | bawah
+- U0375-MaskWindowReveal: bentuk topeng bergerak mendedahkan hutan tropika | topeng bulat bergerak, daun berayun | dinding putih | depan | papercut | putih, hijau | tepi
+- U0376-SnapMagnet: magnet ladam menarik bentuk melekat pada titik grid | magnet bergerak, bentuk melompat ke grid | papan logam | depan | render logam | merah, keluli | atas
+- U0377-CompassDrafts: jangka lukis melukis bulatan ikon | jangka berputar, arka muncul | kertas | condong | lakaran pensel | grafit, merah | kanan
+- U0378-EraserClears: pemadam dan pensel melukis serta memadam bentuk | pemadam melintas, habuk jatuh, garis semula | kertas bergaris | atas | lakaran pensel | pink, grafit | bawah
+- U0379-PigmentBowls: mangkuk serbuk pigmen dengan penapis bergoyang | serbuk jatuh membentuk gunung kecil | bengkel pigmen | condong | studio gradient | oker, ultramarin, merah | atas
+- U0380-ContrastDiscs: cakera atas skala gelap ke cerah menguji kontras | cakera meluncur, warnanya bertukar | jalur tona | depan | minimal hangat | hitam ke putih, merah | atas
+- U0381-MacawSwatches: burung macaw dengan bulu sayap sebagai swatch | sayap membuka, kepala menoleh | dahan | depan | ilustrasi tropika | merah, biru, kuning | kiri
+- U0382-GradientBrushstroke: berus lebar menyapu jalur gradien | berus bergerak, cat berkilat tebal | dinding kanvas | depan | lukisan minyak | pink, oren, biru | atas
+- U0383-HandleTheHills: lengkung bukit disunting oleh pemegang titik | bukit berubah bentuk ikut pemegang | landskap minimal | sisi | flat vektor | hijau, pic | atas
+- U0384-SkyGradientStrips: jalur swatch gradien langit dari subuh ke malam | jalur beralun, matahari merentas | dinding | depan | gradien bersih | biru, jingga, ungu | atas
+- U0385-IconTownBlocks: bandar dengan bangunan berbentuk ikon | ikon naik turun, kereta titik bergerak | bandar mini | isometrik | isometrik | biru muda, merah | kiri
+- U0386-PixelSprouting: editor piksel melukis ikon pokok bunga petak demi petak | petak terisi, kursor piksel | grid | depan | pixel art | hijau, pink, kelabu | kanan
+- U0387-HoopIcons: gelung sulaman dengan ikon UI dijahit | jarum masuk keluar, benang tertarik | meja linen | atas | sulaman | linen, biru, merah | kanan
+- U0388-LeadedIconPane: tingkap kaca warna corak ikon alat reka bentuk | cahaya bergerak di belakang kaca | dinding batu | depan | kaca warna | biru, ambar, hijau | kiri
+- U0389-NeonArrowPointer: papan neon anak panah kursor dengan gelombang klik | klik berdenyut, tiub berkelip | dinding konkrit | depan | neon | putih, merah | kanan
+- U0390-PaletteTesserae: palet pelukis dari mozek batu | jubin warna bertukar beralun | lantai | atas | mozek | batu, pelbagai | tepi
+- U0391-GridSpecSheet: pelan grid ikon dengan jejari sudut dan ukuran | garis ukuran bergerak, ikon dilukis | kertas pelan | depan | blueprint | biru, putih | kiri
+- U0392-TangramLayouts: kepingan tangram menyusun dari segi empat ke kucing | kepingan meluncur berputar | meja | atas | kraf kadbod | pelbagai matte | kanan
+- U0393-PaletteSlotMachine: mesin slot menjana palet warna | gelendong berpusing, tuas ditarik, lima warna sejajar | kaunter | depan | ilustrasi malam retro | hijau tua, ambar | atas
+- U0394-SpoolPalette: rak gelendong benang sebagai palet warna | gelendong berputar, benang ditarik ke jarum | dinding studio | depan | kraf tekstil | pelangi matte | kanan
+- U0395-SpiroDesigner: gear pelukis corak roda menghasilkan roset | gear bergolek dalam gelang, garis terbentuk | kertas | atas | generatif garis | biru, merah, kertas | kanan
+- U0396-LaserCutIcons: pemotong laser memotong ikon dari papan lapis | kepala laser bergerak, percik, kepingan jatuh | mesin | condong | render studio | papan lapis, merah | atas
+- U0397-CuttingMatCollage: pisau kraf memotong bentuk kertas atas alas grid | pisau bergerak, kepingan beralih | alas hijau | atas | kolaj | hijau, kertas warna | kanan
+- U0398-InkBrayerOrnaments: penggelek dakwat melintas blok hiasan kayu | penggelek bergolek, blok bertukar basah | bengkel cetak | condong | ukiran kayu | hitam, merah, kayu | atas
+- U0399-LoupeHalftone: lup pencetak meluncur atas gambar titik | lup bergerak, titik membesar | helaian cetak | atas | makro cetakan | sian, magenta, kuning | sudut
+- U0400-TransformBox: kotak pemilihan memutar dan menskala bentuk bunga | pemegang ditarik, bunga berputar | kanvas | depan | claymation | lilac, merah | kiri

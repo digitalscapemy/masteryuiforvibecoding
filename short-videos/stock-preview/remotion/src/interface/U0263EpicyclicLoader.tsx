@@ -1,0 +1,24 @@
+import {H, pulse, TAU, useT, W} from '../lib';
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const hx = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const mix = (a: string, b: string, k: number) => { const A = hx(a), C = hx(b); return '#' + A.map((v, i) => Math.round(lerp(v, C[i], cl(k))).toString(16).padStart(2, '0')).join(''); };
+const pol = (x: number, y: number, r: number, a: number): [number, number] => [x + r * Math.cos(TAU * a), y + r * Math.sin(TAU * a)];
+const arc = (x: number, y: number, r: number, a: number, b: number) => { const n = Math.max(2, Math.ceil(Math.abs(b - a) * 90)); return 'M' + Array.from({length: n + 1}, (_, i) => pol(x, y, r, lerp(a, b, i / n)).map((v) => v.toFixed(1)).join(' ')).join('L'); };
+const LG = ({id, c, x1 = 0, y1 = 0, x2 = 0, y2 = 1, u}: any) => <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const RG = ({id, c, x = 0.5, y = 0.5, r = 0.5}: any) => <radialGradient id={id} cx={x} cy={y} r={r}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+const Sh = ({x, y, rx, ry, o = 0.3, c = '#000000'}: any) => <g fill={c} fillOpacity={o / 13}>{[1, 0.94, 0.88, 0.82, 0.76, 0.7, 0.64, 0.57, 0.5, 0.42, 0.34, 0.25, 0.15].map((k) => <ellipse key={k} cx={x} cy={y} rx={rx * k} ry={ry * k} />)}</g>;
+
+const gear = (n: number, m: number, inn = false) => { const R = n * m / 2, p: number[][] = []; for (let i = 0; i < n; i++) { const a = i / n, d = 1 / n; const o = inn ? [-1.15, 0.9] : [1, -1.2]; p.push(pol(0, 0, R + o[1] * m, a - d * 0.3), pol(0, 0, R + o[0] * m, a - d * 0.12), pol(0, 0, R + o[0] * m, a + d * 0.12), pol(0, 0, R + o[1] * m, a + d * 0.3)); } return 'M' + p.map((q) => q.map((v) => v.toFixed(2)).join(' ')).join('L') + 'Z'; };
+const m = 13, S = 24, P = 18, Rg = 60, gs = gear(S, m), gp = gear(P, m), gr = gear(Rg, m, true), CR = (S + P) * m / 2;
+const art = (t: number) => {
+const c = t / 3 * 1, sun = c * (1 + Rg / S), pl = c * (1 - Rg / P), cx = 700, cy = 540;
+const Mt = ({d, x, y, r, R, f, hub}: any) => <g transform={`translate(${x} ${y})`}><g transform={`translate(8 14) rotate(${r})`}><path d={d} fill="#000" opacity={0.45} /></g><g transform={`rotate(${r})`}><path d={d} fill={f[0]} stroke={f[2]} strokeWidth={3} /></g><circle r={R * 0.84} fill={`url(#${f[3]})`} /><circle r={R * 0.84} fill="none" stroke={f[2]} strokeWidth={3} /><g transform={`rotate(${r})`}>{Array.from({length: hub}, (_, i) => { const q = pol(0, 0, R * 0.54, i / hub); return <g key={i}><circle cx={q[0]} cy={q[1]} r={R * 0.19} fill="#14110d" /><path d={arc(q[0], q[1], R * 0.19, 0.05, 0.45)} stroke={f[1]} strokeWidth={3} fill="none" /></g>; })}</g><circle r={R * 0.24} fill={f[1]} /><circle r={R * 0.15} fill={f[2]} /><circle cx={-R * 0.04} cy={-R * 0.05} r={R * 0.08} fill="#fff3cf" /></g>;
+return <><defs><RG id="bg" x={0.37} y={0.45} r={0.8} c={['#3a3128', '#1c1814', '#0b0a08']} /><LG id="br" x2={1} c={['#ffe9a8', '#c9922e', '#7a5013', '#e2b352']} /><LG id="st" x2={1} c={['#f2f4f6', '#9aa4ad', '#5a646d', '#c9d1d7']} /><LG id="cp" x2={1} c={['#ffcfae', '#c4693a', '#7a351a', '#e39a6b']} /></defs><B x={0} y={0} w={W} h={H} f="url(#bg)" />{Array.from({length: 40}, (_, i) => <path key={i} d={`M0 ${i * 28}H1920`} stroke="#fff" strokeOpacity={0.018} strokeWidth={6} />)}
+<Sh x={cx + 16} y={cy + 40} rx={520} ry={510} o={0.6} /><g transform={`translate(${cx} ${cy})`}><circle r={476} fill="url(#br)" stroke="#5a3a0c" strokeWidth={4} /><circle r={452} fill="none" stroke="#5a3a0c" strokeWidth={3} opacity={0.6} /><path d={gr} fill="#12100d" stroke="#5a3a0c" strokeWidth={4} />{Array.from({length: 12}, (_, i) => { const q = pol(0, 0, 452, i / 12 + 1 / 24), on = pulse(t * 1, i / 12, 0.07); return <g key={i}><circle cx={q[0]} cy={q[1]} r={13} fill="#5a3a0c" /><circle cx={q[0]} cy={q[1]} r={9} fill={mix('#c9922e', '#fff6d0', on)} /></g>; })}</g>
+<g transform={`translate(${cx} ${cy}) rotate(${c * 360})`}>{[0, 1, 2].map((i) => <path key={i} d={`M0 0L${pol(0, 0, CR, i / 3)}`} stroke="#4d3f30" strokeWidth={56} strokeLinecap="round" />)}</g>
+<Mt d={gs} x={cx} y={cy} r={sun * 360} R={S * m / 2} f={['#a3adb6', '#e6ebef', '#4d565e', 'st']} hub={6} />{[0, 1, 2].map((i) => { const q = pol(cx, cy, CR, c + i / 3); return <Mt key={i} d={gp} x={q[0]} y={q[1]} r={pl * 360 + 10 + i * 120 * 0} R={P * m / 2} f={['#cf7a48', '#ffc9a0', '#5e2a14', 'cp']} hub={9} />; })}</>;
+};
+
+export const U0263EpicyclicLoader = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;

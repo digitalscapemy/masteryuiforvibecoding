@@ -1,0 +1,23 @@
+import {H, TAU, useT, W} from '../lib';
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mod = (a: number, n = 1) => ((a % n) + n) % n;
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const hx = (h0: string) => { const h = h0.length === 4 ? '#' + [...h0.slice(1)].map((c) => c + c).join('') : h0; return [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)); };
+const mix = (a: string, b: string, k: number) => { const A = hx(a), C = hx(b); return '#' + A.map((v, i) => Math.round(lerp(v, C[i], cl(k))).toString(16).padStart(2, '0')).join(''); };
+const ramp = (c: string[], k: number) => { const u = cl(k) * (c.length - 1), i = Math.min(c.length - 2, Math.floor(u)); return mix(c[i], c[i + 1], u - i); };
+const loopc = (c: string[], k: number) => ramp([...c, c[0]], mod(k));
+const pol = (x: number, y: number, r: number, a: number): [number, number] => [x + r * Math.cos(TAU * a), y + r * Math.sin(TAU * a)];
+const pts = (a: number[][]) => a.map((p) => `${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(' ');
+const RG = ({id, c, x = 0.5, y = 0.5, r = 0.5}: any) => <radialGradient id={id} cx={x} cy={y} r={r}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+const Sh = ({x, y, rx, ry, o = 0.3, c = '#000000'}: any) => <g fill={c} fillOpacity={o / 13}>{[1, 0.94, 0.88, 0.82, 0.76, 0.7, 0.64, 0.57, 0.5, 0.42, 0.34, 0.25, 0.15].map((k) => <ellipse key={k} cx={x} cy={y} rx={rx * k} ry={ry * k} />)}</g>;
+
+const art = (t: number) => {
+const a = 0.55 * Math.sin(TAU * t), b = 0.3 * Math.sin(TAU * (t + 0.25)), w = 330, h = 210, P = (x: number, y: number) => { const X = x * Math.cos(a), z = x * Math.sin(a), Y = y * Math.cos(b) - z * Math.sin(b) * 0.3, z2 = z + y * Math.sin(b), s = 1500 / (1500 + z2 * 1.5) * 1.35; return [1250 + X * s, 540 + Y * s + x * 0.06]; }, Q = (x: number, y: number, W2: number, H2: number, f: string, o = 1, k?: any) => <polygon key={k} points={pts([P(x, y), P(x + W2, y), P(x + W2, y + H2), P(x, y + H2)])} fill={f} opacity={o} />, rd = (ins = 0) => pts(Array.from({length: 48}, (_, i) => { const q = Math.floor(i / 12), an = (i % 12) / 11 * 0.25 + q * 0.25 + 0.5, cx = (q === 0 || q === 3 ? -1 : 1) * (w - 34), cy = (q < 2 ? -1 : 1) * (h - 34), p = pol(cx, cy, 34 - ins, an); return P(p[0], p[1]); }));
+const hue = (k: number) => loopc(['#ff6bd6', '#8a7bff', '#43d9ff', '#5dffb0', '#fff06b', '#ff9a5c'], k), N = 44;
+return <><defs><RG id="bg" x={0.65} r={0.7} c={['#26222e', '#100e14', '#050407']} /><RG id="gl" c={[hue(t) + 'aa', hue(t + 0.2) + '22', '#00000000']} /><clipPath id="c"><polygon points={rd()} /></clipPath></defs><B x={0} y={0} w={W} h={H} f="url(#bg)" /><ellipse cx={1250} cy={560} rx={760} ry={520} fill="url(#gl)" opacity={0.4} /><Sh x={1250} y={950} rx={430} ry={36} o={0.8} />
+<polygon points={rd()} fill="#3a3744" transform="translate(6 9)" /><g clipPath="url(#c)"><polygon points={rd()} fill="#c9c6d6" />{Array.from({length: N}, (_, i) => { const x0 = -w * 1.7 + i / N * w * 3.4, x1 = x0 + w * 3.4 / N + 1.5, sk = 190; return <polygon key={i} points={pts([P(x0 + sk, -h), P(x1 + sk, -h), P(x1 - sk, h), P(x0 - sk, h)])} fill={hue(i / N * 2 + a * 0.9 + b * 0.5)} opacity={0.82} />; })}{Array.from({length: 9}, (_, i) => Array.from({length: 6}, (_, j) => { const x = -300 + i * 75 + (j % 2) * 37, y = -190 + j * 76, k = 0.5 + 0.5 * Math.sin(TAU * (i * 0.13 + j * 0.21 + a * 1.6)), c = [0, 1, 2, 3, 4, 5].map((q) => P(x + 34 * Math.cos(q * TAU / 6), y + 34 * Math.sin(q * TAU / 6))); return <polygon key={i + '-' + j} points={pts(c)} fill="none" stroke="#fff" strokeWidth={3} opacity={0.15 + 0.6 * k} />; }))}<polygon points={pts([P(-500 + a * 900 + 260, -h), P(-380 + a * 900 + 400, -h), P(-580 + a * 900 + 400, h), P(-700 + a * 900 + 260, h)])} fill="#fff" opacity={0.5} /></g>
+<polygon points={rd(2)} fill="none" stroke="#fff" strokeWidth={4} opacity={0.85} />{Q(-286, -164, 66, 50, '#16131d', 0.85)}{Q(-270, -139, 34, 5, '#fff', 0.5)}{Q(-286, 60, 300, 22, '#16131d', 0.85)}{Q(-286, 100, 190, 14, '#16131d', 0.55)}{Q(-286, 128, 130, 14, '#16131d', 0.55)}<polygon points={pts(Array.from({length: 10}, (_, i) => { const p = pol(222, -128, i % 2 ? 20 : 44, -0.25 + i / 10); return P(p[0], p[1]); }))} fill="#16131d" opacity={0.85} />{[0, 1, 2].map((i) => Q(190 + i * 34, 128, 20, 20, '#16131d', 0.8, i))}</>;
+};
+
+export const U0319IridescentPass = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;

@@ -1,0 +1,51 @@
+# interface-06: loading, progress, pemberitahuan, empty state (U0251–U0300)
+- U0251-CometSpinner: pemuat bulat komet di atas kolam gelap | komet berputar, pantulan air beriak | kolam malam | condong | 3D canvas | biru ais, hitam | atas
+- U0252-CanalProgress: bar kemajuan sebagai terusan, bot kecil bergerak bersama air | air mengisi, bot belayar, air surut | keratan tanah | sisi | keratan rentas | biru, tanah liat | atas
+- U0253-SkeletonShimmer: kad rangka kelabu bertukar jadi kandungan | kilau menyapu, isi muncul dan hilang | skrin | condong | minimal UI | kelabu, lembayung | kanan
+- U0254-ClayBellBadge: loceng tanah liat berlencana bulat | loceng berayun, lencana melompat | latar kuning | depan | claymation | kuning, merah | kiri
+- U0255-SnackbarStack: bar pemberitahuan naik bertindih dari bawah | bar masuk, menolak, keluar | skrin | depan | flat UI terang | hijau tua, pic | atas
+- U0256-TumbleweedInbox: dulang masuk kosong di gurun dengan rumput berguling | rumput bergolek, debu | gurun | sisi | flat gurun | oren, merah bata | atas
+- U0257-SnailLoader: siput membawa bar muat di belakang | siput merangkak, bar mengisi | daun taman | sisi | buku cerita | hijau lumut, krim | atas
+- U0258-SoftRingGauges: tiga tolok gelang timbul | gelang mengisi dan surut berbeza fasa | panel lembut | depan | neumorphic | putih, koral, biru | bawah
+- U0259-UploadPaperCloud: dokumen naik ke awan kertas | helaian naik melalui lapisan, awan berayun | langit kertas | depan | papercut | biru, putih | kiri
+- U0260-DownloadWell: timba turun ke perigi membawa blok data | timba turun naik, tali menggulung | telaga batu | keratan | keratan rentas | batu, biru | kanan
+- U0261-TypingBubbleBalls: tiga bola menaip melompat dalam gelembung sembang getah | bola melompat bergilir, gelembung mengembang | studio | depan | 3D lembut | lilac, kuning | atas
+- U0262-RetryYoyo: yoyo turun dan naik semula sebagai cuba semula | yoyo berputar pada tali, butang muat semula berputar | panel | depan | mekanikal flat | oren, navy | kiri
+- U0263-EpicyclicLoader: pemuat gear planet loyang | gear planet beredar mengelilingi pusat | meja gelap | atas | render logam | loyang, hitam | kanan
+- U0264-CheckoutStepper: langkah pesanan sebagai platform bersambung | bola cahaya melompat langkah ke langkah | ruang putih | isometrik | isometrik | ungu, kuning | kiri
+- U0265-PixelCatLoader: kucing piksel berlari atas bar muat berketul | bar bertambah, kucing berlari | bumbung malam piksel | sisi | pixel art | nila, jingga | atas
+- U0266-SuccessTick: tanda semak berkilat dalam cakera | tanda dilukis, gelang mengembang | latar bersih | depan | glossy 3D | hijau, putih | kiri
+- U0267-LostPageIsland: pulau sunyi dengan papan tanda kosong dan halaman tersadai | ombak mengelilingi, papan bergoyang, camar | laut | condong | low-poly | turquoise, pasir | atas
+- U0268-OwlNoResults: burung hantu dengan kanta mencari dalam laci kosong | kepala menoleh, mata berkelip, kanta bergerak | arkib | depan | doodle garis | krim, coklat | kiri
+- U0269-BadgeBerryBush: semak dengan lencana pemberitahuan sebagai beri | beri membesar, dipetik, tumbuh semula | taman | depan | botani lama | hijau, merah | kanan
+- U0270-AppTileBadge: jubin aplikasi berkilat dengan lencana titik | jubin bergetar, lencana muncul | dok kaca | makro | skeuomorphic | biru, merah | kiri
+- U0271-FocusModeDial: dail mod fokus menukar siang bising jadi malam senyap | dail berpusing, titik pemberitahuan pudar, bintang muncul | dinding | depan | ilustrasi malam | navy, lavender | kiri
+- U0272-AuroraEqualLoader: lima palang muat cahaya aurora | palang naik turun berombak | langit utara | depan | aurora gradient | hijau, ungu | atas
+- U0273-BauhausMorphLoader: bulatan jadi segi empat jadi segi tiga | bentuk berubah sambil bergolek | poster | depan | bauhaus | merah, kuning, biru | kanan
+- U0274-InkRingLoader: gelang berus dakwat dilukis berulang | sapuan mengelilingi, dakwat meresap | kertas beras | atas | dakwat sumi | hitam, krim | tengah
+- U0275-CradleLoader: lima bola keluli berayun sebagai pemuat | bola hujung berayun bergilir | studio | depan | render studio | keluli, teal | atas
+- U0276-CaterpillarBar: ulat berjalan di sepanjang bar hingga penuh | ulat beralun, ruas bertambah | ranting | sisi | kraf kanak-kanak | hijau, oren | atas
+- U0277-BambooMeter: batang buluh tumbuh sebagai meter menegak | ruas tumbuh, daun berayun | kabus gunung | depan | blok kayu | hijau, indigo | kanan
+- U0278-HexCellLoader: sel heksagon menyala mengikut pusaran | sel mengisi dan kosong | permukaan gelap | atas | gradient mesh | ambar, ungu | tepi
+- U0279-LatteLoader: cawan kopi terisi sebagai pemuat | cecair naik, buih berpusar, wap | kaunter | keratan | flat hangat | coklat, krim | kanan
+- U0280-RingTrackTrain: kereta api kecil melengkapkan trek bulat kemajuan | kereta api berputar, trek menyala di belakang | taman mini | isometrik | diorama | hijau, merah | tengah
+- U0281-SyncArrowsGlass: dua anak panah segerak kaca saling mengejar | anak panah berputar, kilau bergerak | ruang lembut | depan | glassmorphism | sian, pic | kanan
+- U0282-FireflyProgress: balang terisi kelip-kelip sebagai meter | kelip-kelip masuk satu demi satu lalu terbang | padang senja | depan | ilustrasi malam | hijau tua, kuning | kiri
+- U0283-PlaceholderPolaroid: ruang gambar kelabu muncul jadi foto landskap | imej timbul dan pudar, foto bergoyang | meja studio | atas | analog foto | kelabu, teal | kanan
+- U0284-SkippingPings: batu melantun atas tasik menghasilkan gelang notifikasi | batu melompat, gelang mengembang | tasik senja | sisi | papercut berlapis | navy, koral | atas
+- U0285-LocationPulse: titik lokasi berdenyut atas grid jalan | gelang denyut, kon arah berputar | peta kosong | atas | minimal | hijau pucat, biru | sudut
+- U0286-SwipeDismissCards: kad pemberitahuan kaca diseret keluar dari timbunan | kad teratas meluncur, yang lain naik | wallpaper kabur | condong | glassmorphism | merah jambu, ungu | kiri
+- U0287-CobwebTrolley: troli beli-belah kosong dengan sarang labah-labah | labah-labah turun naik, sarang bergoyang | lantai kosong | sisi | line art | hitam, kuning | kiri
+- U0288-LoneLemonFridge: peti sejuk kosong dengan sebiji lemon | pintu terbuka tutup, lampu menyala, lemon bergolek | dapur | depan | retro flat | pudina, kuning | kanan
+- U0289-EmptyNestBranch: sarang kosong menunggu, bulu jatuh | bulu melayang, dahan berayun | dahan | dekat | cat air | sage, coklat | atas
+- U0290-TinCanOffline: dua tin telefon tali terputus | tali bergoyang, percik di hujung putus, tin bergetar | meja kraf | sisi | kraf kadbod | kadbod, merah | atas
+- U0291-EndlessStepsBall: bola menaiki tangga bulat tanpa henti | bola melompat, anak tangga bergerak | ruang mustahil | isometrik | op art isometrik | pic, navy | sudut
+- U0292-TippingCupsLoader: cawan senget bertingkat mengisi dan menuang air | cawan terisi, terbalik, air ke cawan bawah | dinding kayu | depan | mainan kayu | maple, biru | kiri
+- U0293-KnitProgressBar: bar kemajuan dikait oleh jarum | jarum mengait, jalur bertambah | meja bulu | dekat | rajutan | mustard, nila | atas
+- U0294-TesseraeSpinner: gelang mozek menyala berputar | cahaya beredar atas jubin | dinding | depan | mozek | teal, emas | tengah
+- U0295-NeonArcLoader: tiga arka neon berputar berlawanan | arka beredar, pantulan lantai basah | bilik gelap | depan | neon | merah, biru | kiri
+- U0296-GaugeDraftPlan: pelan dail muat dengan tanda ukuran | jarum menyapu, garis dilukis | kertas pelan | depan | blueprint | biru, putih | kiri
+- U0297-RosetteLoader: roset kaca warna mengisi sektor demi sektor | sektor menyala beredar, sinar lantai | dinding gelap | depan | kaca warna | rubi, kobalt, emas | kanan
+- U0298-AlertBuoy: pelampung amaran segi tiga di laut | pelampung beralun, lampu berkelip | laut biru | sisi | vektor berlapis | oren, biru laut | atas
+- U0299-FoldedAlert: kertas terlipat membuka jadi loceng origami | lipatan membuka, sayap bergerak | latar lembut | depan | origami | merah, putih | kiri
+- U0300-DuckQueue: itik getah beratur sebagai barisan menunggu muat | itik maju satu langkah, satu masuk pintu | lantai studio | condong | 3D canvas | kuning, biru | atas

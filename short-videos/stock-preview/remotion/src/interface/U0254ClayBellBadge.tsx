@@ -1,0 +1,19 @@
+import {H, pulse, TAU, wave, useT, W} from '../lib';
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mod = (a: number, n = 1) => ((a % n) + n) % n;
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const pol = (x: number, y: number, r: number, a: number): [number, number] => [x + r * Math.cos(TAU * a), y + r * Math.sin(TAU * a)];
+const arc = (x: number, y: number, r: number, a: number, b: number) => { const n = Math.max(2, Math.ceil(Math.abs(b - a) * 90)); return 'M' + Array.from({length: n + 1}, (_, i) => pol(x, y, r, lerp(a, b, i / n)).map((v) => v.toFixed(1)).join(' ')).join('L'); };
+const RG = ({id, c, x = 0.5, y = 0.5, r = 0.5}: any) => <radialGradient id={id} cx={x} cy={y} r={r}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+const Sh = ({x, y, rx, ry, o = 0.3, c = '#000000'}: any) => <g fill={c} fillOpacity={o / 13}>{[1, 0.94, 0.88, 0.82, 0.76, 0.7, 0.64, 0.57, 0.5, 0.42, 0.34, 0.25, 0.15].map((k) => <ellipse key={k} cx={x} cy={y} rx={rx * k} ry={ry * k} />)}</g>;
+
+const art = (t: number) => {
+const env = 0.35 + 0.65 * (pulse(t, 0.2, 0.12) + pulse(t, 0.7, 0.12)), a = 22 * env * wave(t, 8), cl2 = -18 * env * Math.sin(TAU * (8 * t - 0.12)), bd = pulse(t, 0.25, 0.03) + pulse(t, 0.75, 0.03), q = mod(t * 8);
+return <><defs><RG id="bg" x={0.68} y={0.45} r={0.8} c={['#ffdd66', '#ffc62e', '#f5ab12']} /><radialGradient id="b" cx={0.33} cy={0.25} r={0.95}><stop offset={0} stopColor="#fff2b8" /><stop offset={0.3} stopColor="#ffd24a" /><stop offset={0.75} stopColor="#f2a01f" /><stop offset={1} stopColor="#c8740c" /></radialGradient><RG id="r" x={0.35} y={0.28} r={0.8} c={['#ff9a86', '#f0452f', '#b3200f']} /></defs><B x={0} y={0} w={W} h={H} f="url(#bg)" /><Sh x={1290} y={950} rx={360} ry={44} o={0.4} c="#8a4b00" />
+{[0, 1, 2].map((i) => [-1, 1].map((s) => <path key={i + '_' + s} d={arc(1290, 470, 420 + i * 70, s > 0 ? -0.09 : 0.41, s > 0 ? 0.09 : 0.59)} fill="none" stroke="#fff6d0" strokeWidth={26} strokeLinecap="round" opacity={cl(env * 1.3 - 0.5) * (0.35 + 0.65 * pulse(q, 0.2 + i * 0.25, 0.2))} />))}
+<g transform={`rotate(${a} 1290 170)`}><circle cx={1290} cy={170} r={62} fill="none" stroke="#c8740c" strokeWidth={46} /><circle cx={1287} cy={166} r={62} fill="none" stroke="#f6b22e" strokeWidth={34} /><g transform={`rotate(${cl2} 1290 560)`}><circle cx={1290} cy={830} r={74} fill="url(#r)" /><ellipse cx={1266} cy={804} rx={20} ry={13} fill="#fff" opacity={0.5} /></g><path d="M1290 200C1120 200 1060 330 1050 480C1042 610 1010 660 976 706C950 744 970 780 1010 780H1570C1610 780 1630 744 1604 706C1570 660 1538 610 1530 480C1520 330 1460 200 1290 200Z" fill="url(#b)" /><path d="M980 700C1120 740 1460 740 1600 700C1632 744 1612 782 1570 782H1010C968 782 948 744 980 700Z" fill="#e8951a" opacity={0.6} /><path d="M1150 300C1110 360 1100 440 1098 520" stroke="#fff8d8" strokeWidth={34} strokeLinecap="round" fill="none" opacity={0.75} />{[[1400, 420, 20], [1440, 560, 14], [1230, 640, 16], [1340, 300, 12]].map(([x, y, r]) => <ellipse key={x} cx={x} cy={y} rx={r * 1.4} ry={r} fill="#c8740c" opacity={0.16} transform={`rotate(-20 ${x} ${y})`} />)}
+<g transform={`translate(1500 300) scale(${1 + 0.22 * bd} ${1 + 0.22 * bd}) rotate(${-a})`}><circle cx={6} cy={10} r={108} fill="#8a4b00" opacity={0.25} /><circle r={104} fill="url(#r)" /><ellipse cx={-34} cy={-46} rx={32} ry={19} fill="#fff" opacity={0.6} transform="rotate(-30 -34 -46)" /><circle r={26} fill="#fff4ee" /></g></g></>;
+};
+
+export const U0254ClayBellBadge = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;

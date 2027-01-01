@@ -1,0 +1,26 @@
+import {useLayoutEffect, useRef} from 'react';
+import {H, mulberry32, TAU, wave, useT, W} from '../lib';
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mod = (a: number, n = 1) => ((a % n) + n) % n;
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const hx = (h0: string) => { const h = h0.length === 4 ? '#' + [...h0.slice(1)].map((c) => c + c).join('') : h0; return [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)); };
+const mix = (a: string, b: string, k: number) => { const A = hx(a), C = hx(b); return '#' + A.map((v, i) => Math.round(lerp(v, C[i], cl(k))).toString(16).padStart(2, '0')).join(''); };
+const sh = (h: string, k: number) => mix(h, k > 0 ? '#ffffff' : '#000000', Math.abs(k));
+
+const r0 = mulberry32(19), PD = Array.from({length: 420}, () => [r0(), r0(), r0(), r0()]), SPK = Array.from({length: 900}, () => [r0(), r0(), r0()]);
+const draw = (c: any, t: number) => {
+let g: any = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#f3e4d3'); g.addColorStop(0.6, '#e6cfb6'); g.addColorStop(0.61, '#d3b595'); g.addColorStop(1, '#b8946f'); c.fillStyle = g; c.fillRect(0, 0, W, H); g = c.createRadialGradient(500, 120, 50, 500, 120, 1100); g.addColorStop(0, 'rgba(255,255,255,.6)'); g.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+const BW = [[330, 800, 230, '#d99a1f'], [960, 850, 270, '#2338c9'], [1590, 800, 230, '#cf2f2a'], [660, 690, 150, '#1f8f74'], [1270, 690, 150, '#d94a8f']] as any[], od = [3, 4, 0, 2, 1]; for (const bi of od) { const [x, y, r, col] = BW[bi], A = hx(col), sw = 24 * wave(t, 6, bi * 0.17), sy = 210 + (bi > 2 ? 40 : 0), top = y - r * 0.5;
+for (let i = 9; i > 0; i--) { c.fillStyle = 'rgba(70,40,15,.045)'; c.beginPath(); c.ellipse(x + 24, y + r * 0.44, r * (0.78 + i * 0.045), r * (0.12 + i * 0.016), 0, 0, TAU); c.fill(); } c.fillStyle = '#4a3a30'; c.beginPath(); c.ellipse(x, y - r * 0.1, r * 1.04, r * 0.28, 0, 0, TAU); c.fill(); const hp = r * 0.62 + 7 * wave(t, 1, bi / 5); g = c.createLinearGradient(x - r * 0.7, 0, x + r * 0.8, 0); g.addColorStop(0, sh(col, 0.28)); g.addColorStop(0.45, col); g.addColorStop(1, sh(col, -0.42)); c.fillStyle = g; c.beginPath(); c.moveTo(x - r * 0.97, y - r * 0.08); c.bezierCurveTo(x - r * 0.5, y - r * 0.16, x - r * 0.2, y - hp, x, y - hp); c.bezierCurveTo(x + r * 0.2, y - hp, x + r * 0.5, y - r * 0.16, x + r * 0.97, y - r * 0.08); c.bezierCurveTo(x + r * 0.7, y + r * 0.2, x - r * 0.7, y + r * 0.2, x - r * 0.97, y - r * 0.08); c.fill();
+c.save(); c.clip(); for (let i = 0; i < 180; i++) { const q = SPK[(i + bi * 180) % 900], X = x + (q[0] - 0.5) * 2 * r, Y = y - hp + q[1] * r * 0.9; c.fillStyle = q[2] > 0.5 ? 'rgba(255,255,255,.24)' : 'rgba(0,0,0,.2)'; c.fillRect(X, Y, 3, 3); } c.restore();
+g = c.createLinearGradient(x - r, 0, x + r, 0); g.addColorStop(0, '#fffaf2'); g.addColorStop(0.4, '#efe4d6'); g.addColorStop(1, '#b8a592'); c.fillStyle = g; c.beginPath(); c.moveTo(x - r * 1.05, y - r * 0.1); c.bezierCurveTo(x - r, y + r * 0.34, x - r * 0.5, y + r * 0.5, x, y + r * 0.5); c.bezierCurveTo(x + r * 0.5, y + r * 0.5, x + r, y + r * 0.34, x + r * 1.05, y - r * 0.1); c.bezierCurveTo(x + r * 0.7, y + r * 0.24, x - r * 0.7, y + r * 0.24, x - r * 1.05, y - r * 0.1); c.fill(); c.strokeStyle = 'rgba(255,255,255,.8)'; c.lineWidth = 6; c.beginPath(); c.moveTo(x - r * 0.84, y + r * 0.13); c.bezierCurveTo(x - r * 0.74, y + r * 0.3, x - r * 0.5, y + r * 0.4, x - r * 0.3, y + r * 0.42); c.stroke();
+if (bi === 3 || bi === 4) continue; for (let i = 0; i < 420; i++) { const q = PD[i], p = mod(t * (3 + Math.floor(q[2] * 3)) + q[0]), X = x + sw * (1 - p) + (q[1] - 0.5) * r * (0.9 - 0.55 * p * (1 - p)) * (0.5 + 0.5 * (1 - p)), lim = y - hp + Math.abs(X - x) * 0.62, Y = lerp(sy + 26, lim, p * p * 0.55 + p * 0.45); c.fillStyle = `rgba(${A.map((v: number) => Math.round(lerp(v, 255, q[3] * 0.25)))},${0.85 - 0.3 * p})`; const s = 2 + q[3] * 3.4; c.fillRect(X, Y, s, s); } for (let i = 0; i < 7; i++) { const e = mod(t * 2 + i / 7), X = x + (i - 3) * r * 0.2 + 30 * Math.sin(e * 5 + i), Y = y - hp + 20 - e * 90, R = 30 + e * 70; g = c.createRadialGradient(X, Y, 0, X, Y, R); g.addColorStop(0, `rgba(${A},${0.2 * (1 - e)})`); g.addColorStop(1, `rgba(${A},0)`); c.fillStyle = g; c.fillRect(X - R, Y - R, 2 * R, 2 * R); }
+const w = r * 0.62; c.fillStyle = '#6b4a2f'; c.beginPath(); c.roundRect(x + sw - w, sy - 34, 2 * w, 60, 14); c.fill(); c.fillStyle = '#a3754c'; c.beginPath(); c.roundRect(x + sw - w, sy - 34, 2 * w, 22, 11); c.fill(); c.fillStyle = '#e3d9c8'; c.beginPath(); c.ellipse(x + sw, sy + 26, w * 0.95, 11, 0, 0, TAU); c.fill(); c.fillStyle = col; c.beginPath(); c.ellipse(x + sw, sy - 32, w * 0.8, 17, 0, Math.PI, TAU); c.fill(); }
+};
+const Canvas = ({t}: {t: number}) => {
+  const ref = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true}) as any; c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); draw(c, t); }, [t]);
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', inset: 0, width: W, height: H}} />;
+};
+
+export const U0379PigmentBowls = () => { const t = useT(); return <><Canvas t={t} /></>; };

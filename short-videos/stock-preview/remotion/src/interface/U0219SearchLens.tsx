@@ -1,0 +1,18 @@
+import {H, TAU, wave, useT, W} from '../lib';
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const pol = (x: number, y: number, r: number, a: number): [number, number] => [x + r * Math.cos(TAU * a), y + r * Math.sin(TAU * a)];
+const arc = (x: number, y: number, r: number, a: number, b: number) => { const n = Math.max(2, Math.ceil(Math.abs(b - a) * 90)); return 'M' + Array.from({length: n + 1}, (_, i) => pol(x, y, r, lerp(a, b, i / n)).map((v) => v.toFixed(1)).join(' ')).join('L'); };
+const star = (x: number, y: number, R: number, r: number, n = 5, rot = -0.25) => 'M' + Array.from({length: n * 2}, (_, i) => pol(x, y, i % 2 ? r : R, rot + i / n / 2).map((v) => v.toFixed(1)).join(' ')).join('L') + 'Z';
+const heart = (x: number, y: number, s: number) => `M${x} ${y + s * 0.9}C${x - s * 1.5} ${y - s * 0.1} ${x - s * 0.9} ${y - s * 1.1} ${x} ${y - s * 0.35}C${x + s * 0.9} ${y - s * 1.1} ${x + s * 1.5} ${y - s * 0.1} ${x} ${y + s * 0.9}Z`;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+const Ln = ({x, y, w, n = 3, g = 26, h = 10, f = '#ccd', k = 0}: any) => <g fill={f}>{Array.from({length: n}, (_, i) => <rect key={i} x={x} y={y + i * g} width={Math.max(0, w * [1, 0.86, 0.94, 0.62, 0.8][(i + k) % 5])} height={h} rx={h / 2} />)}</g>;
+
+const Pg = () => <g><B x={520} y={110} w={1120} h={1100} f="#fff" stroke="#111" strokeWidth={12} /><B x={580} y={170} w={760} h={90} r={45} f="#fff" stroke="#111" strokeWidth={9} /><B x={630} y={204} w={330} h={22} r={11} f="#00b8e6" /><circle cx={1440} cy={215} r={44} fill="#ff3d7f" stroke="#111" strokeWidth={9} />{[0, 1, 2, 3, 4].map((i) => <g key={i} transform={`translate(580 ${320 + i * 170})`}><B x={0} y={0} w={150} h={120} f={['#ffd400', '#00b8e6', '#ff3d7f'][i % 3]} stroke="#111" strokeWidth={8} />{i % 3 === 0 && <path d={star(75, 60, 42, 18, 5)} fill="#111" />}{i % 3 === 1 && <path d={heart(75, 58, 30)} fill="#111" />}{i % 3 === 2 && <circle cx={75} cy={60} r={32} fill="#111" />}<B x={190} y={8} w={[520, 430, 560, 470, 500][i]} h={28} f="#111" /><Ln x={190} y={56} w={720} n={2} g={30} h={14} f="#9ad9ea" k={i} /></g>)}</g>;
+const art = (t: number) => {
+const a = TAU * t, x = 1080 + 380 * Math.sin(a), y = 560 + 230 * Math.sin(2 * a), z = 1.7;
+return <><B x={0} y={0} w={W} h={H} f="#ffd400" />{Array.from({length: 30}, (_, j) => Array.from({length: 12}, (_, i) => <circle key={i + '_' + j} cx={j * 66 + (i % 2) * 33} cy={1080 - i * 46} r={Math.max(0, 21 - i * 1.7 + 2.4 * wave(t, 1, (i + j) / 12))} fill="#ff9d00" />))}<B x={560} y={150} w={1120} h={1100} f="#111" /><Pg />
+<circle cx={x + 22} cy={y + 26} r={228} fill="#111" opacity={0.35} /><clipPath id="l"><circle cx={x} cy={y} r={206} /></clipPath><g clipPath="url(#l)"><B x={x - 210} y={y - 210} w={420} h={420} f="#ffd400" /><g transform={`translate(${x} ${y}) scale(${z}) translate(${-x} ${-y})`}><Pg /></g><circle cx={x} cy={y} r={206} fill="#00b8e6" opacity={0.13} /></g>
+<g transform={`translate(${x} ${y}) rotate(${42 + 8 * wave(t, 1, 0.1)})`}><B x={216} y={-20} w={60} h={40} f="#fff" stroke="#111" strokeWidth={10} /><B x={270} y={-38} w={300} h={76} r={38} f="#ff3d7f" stroke="#111" strokeWidth={12} /><B x={310} y={-20} w={200} h={14} r={7} f="#ff9dc0" /></g><circle cx={x} cy={y} r={212} fill="none" stroke="#111" strokeWidth={40} /><circle cx={x} cy={y} r={212} fill="none" stroke="#fff" strokeWidth={18} /><path d={arc(x, y, 168, 0.55, 0.68)} fill="none" stroke="#fff" strokeWidth={18} strokeLinecap="round" /></>;
+};
+
+export const U0219SearchLens = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;
