@@ -1,0 +1,35 @@
+import React, {useLayoutEffect, useMemo, useRef} from 'react';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+type C = CanvasRenderingContext2D;
+const mk = (f: (c: C) => void, w = W, h = H, s = 2) => { const k = document.createElement('canvas'); k.width = w * s; k.height = h * s; const c = k.getContext('2d', {willReadFrequently: true})!; c.scale(s, s); f(c); return k; };
+const Cv: React.FC<{draw: (c: C, t: number) => void; bg?: (c: C) => void}> = ({draw, bg}) => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null), base = useMemo(() => (bg ? mk(bg) : null), [bg]);
+  useLayoutEffect(() => {
+    const c = ref.current!.getContext('2d', {willReadFrequently: true, alpha: false})! as C;
+    c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
+    if (base) c.drawImage(base, 0, 0);
+    c.setTransform(2, 0, 0, 2, 0, 0); c.lineCap = 'round'; c.lineJoin = 'round'; c.save(); draw(c, t); c.restore();
+  });
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', width: W, height: H}} />;
+};
+const full = (c: C, f: string | CanvasGradient) => { c.fillStyle = f; c.fillRect(0, 0, W, H); };
+const pf = (c: C, d: string, f: string | CanvasGradient) => { c.fillStyle = f; c.fill(new Path2D(d)); };
+const ps = (c: C, d: string, s: string | CanvasGradient, w: number) => { c.strokeStyle = s; c.lineWidth = w; c.stroke(new Path2D(d)); };
+const es = (c: C, x: number, y: number, rx: number, ry: number, s: string | CanvasGradient, w: number, rot = 0, a0 = 0, a1 = TAU) => { c.strokeStyle = s; c.lineWidth = w; c.beginPath(); c.ellipse(x, y, Math.max(0, rx), Math.max(0, ry), rot, a0, a1); c.stroke(); };
+const ln = (c: C, p: number[][], s: string | CanvasGradient, w: number) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.strokeStyle = s; c.lineWidth = w; c.stroke(); };
+const at = (c: C, x: number, y: number, rot: number, s: number | [number, number], f: () => void) => { c.save(); c.translate(x, y); c.rotate(rot); if (typeof s === 'number') c.scale(s, s); else c.scale(s[0], s[1]); f(); c.restore(); };
+const sm = (a: number, b: number, x: number) => { const k = Math.max(0, Math.min(1, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const arr = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const star = (c: C, x: number, y: number, r: number, k: number, n: number, rot: number, f: string | CanvasGradient) => { c.beginPath(); for (let i = 0; i < n * 2; i++) { const a = rot - Math.PI / 2 + (i * Math.PI) / n, q = i % 2 ? r * k : r; c.lineTo(x + Math.cos(a) * q, y + Math.sin(a) * q); } c.closePath(); c.fillStyle = f; c.fill(); };
+const leaf = (c: C, x: number, y: number, rot: number, l: number, w: number, f: string | CanvasGradient, v?: string) => at(c, x, y, rot, 1, () => { c.fillStyle = f; c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(l * 0.25, -w, l * 0.7, -w * 0.8, l, 0); c.bezierCurveTo(l * 0.7, w * 0.8, l * 0.25, w, 0, 0); c.fill(); if (v) { c.strokeStyle = v; c.lineWidth = Math.max(1, w * 0.07); c.beginPath(); c.moveTo(0, 0); c.lineTo(l * 0.92, 0); c.stroke(); } });
+
+/** Line art: biji oak bertunas dan tumbuh menjadi pokok ilmu berdaunkan buku emas. */
+const G = '#1f4a38', GD = '#c9962e'; const BR = (() => { const r = mulberry32(23), o: {p: number[][]; d: number; w: number; a: number; e: boolean}[] = []; const go = (x: number, y: number, a: number, l: number, w: number, d: number) => { const n = 9, p = [[x, y]]; let q = a; for (let i = 0; i < n; i++) { q += (r() - 0.5) * 0.17; x += Math.cos(q) * l / n; y += Math.sin(q) * l / n; p.push([x, y]); } o.push({p, d, w, a: q, e: d >= 4}); if (d < 4) { const k = d === 0 ? 3 : 2 + (r() > 0.55 ? 1 : 0); for (let i = 0; i < k; i++) go(x, y, q + (i - (k - 1) / 2) * (d === 0 ? 0.72 : 0.66) + (r() - 0.5) * 0.25, l * (d === 0 ? 0.66 : 0.76), w * 0.62, d + 1); } }; go(1320, 850, -Math.PI / 2, 250, 24, 0); return o; })();
+const bg = (c: C) => { full(c, '#f8f3e4'); for (let i = 0; i < 9; i++) es(c, 1320, 480, 130 + i * 90, 130 + i * 90, 'rgba(201,150,46,.11)', 2.4); pf(c, 'M0 900C500 850 900 880 1320 850C1600 832 1800 850 1920 870L1920 1080L0 1080Z', '#eef0d8'); ps(c, 'M0 900C500 850 900 880 1320 850C1600 832 1800 850 1920 870', G, 5); for (let i = 0; i < 60; i++) { const x = (i * 337) % W, y = 910 + ((i * 61) % 150); ps(c, `M${x} ${y}l-5 -17M${x} ${y}l5 -20`, 'rgba(31,74,56,.32)', 3); } };
+const draw = (c: C, t0: number) => {
+  const t = fr(t0 + 0.55), g = sm(0.04, 0.46, t) * 5.6, back = sm(0.74, 0.98, t), L = 5.6 * (1 - back), k = Math.min(g, L); BR.forEach((b) => { const u = Math.max(0, Math.min(1, k - b.d)); if (u <= 0) return; const sw = (d: number) => 5 * d * wave(t, 2, d * 0.1), n = b.p.length, m = Math.max(1, Math.ceil(u * (n - 1))), P = b.p.slice(0, m + 1).map((p, i) => [p[0] + sw(Math.max(0, b.d - 1 + i / n)) * 0.8, p[1]]); ln(c, P, G, b.w * (0.35 + 0.65 * Math.min(1, (k - b.d) / 2))); if (b.d < 2) ln(c, P.map((p) => [p[0] - b.w * 0.2, p[1]]), '#4f8a6a', b.w * 0.16); }); BR.forEach((b, i) => { if (b.d < 2) return; const u = sm(b.d + 0.35, b.d + 1.15, k), e = b.p[b.p.length - 1], sw = 5 * b.d * wave(t, 2, b.d * 0.1) * 0.8; if (u <= 0) return; if (b.e || i % 3 === 0) { const s = (i % 3 === 0 ? 1.06 : 0.86) * u, f = 0.16 * wave(t, 4, i * 0.17); at(c, e[0] + sw, e[1], b.a + Math.PI / 2 + 0.1 * wave(t, 2, i * 0.13), s, () => { for (const d of [-1, 1]) { pf(c, `M0 0C${d * 12} -9 ${d * 28} -8 ${d * 38} ${-2 - 20 * f}L${d * 38} ${-50 - 20 * f}C${d * 28} -58 ${d * 12} -58 0 -48Z`, i % 2 ? '#fbf0cc' : '#f0c75a'); ps(c, `M0 0C${d * 12} -9 ${d * 28} -8 ${d * 38} ${-2 - 20 * f}L${d * 38} ${-50 - 20 * f}C${d * 28} -58 ${d * 12} -58 0 -48Z`, i % 2 ? GD : G, 3.6); for (let m = 0; m < 2; m++) ln(c, [[d * 9, -18 - m * 15], [d * 29, -20 - m * 15 - 10 * f]], i % 2 ? GD : G, 2.4); } }); } else { for (const d of [-1, 1]) leaf(c, e[0] + sw, e[1], b.a + d * 0.8, 36 * u, 12, '#7ab08a', G); } });
+  const ac = 1 - sm(0.3, 1.6, k), rt = Math.min(1, k); for (const [d, l] of [[-1, 1], [1, 1], [-0.4, 1.3], [0.5, 1.2]]) { const P = arr(Math.max(2, Math.round(14 * rt)), (i) => [1320 + d * i * 13 * l + 5 * Math.sin(i), 858 + i * (11 - Math.abs(d) * 5) * l]); if (rt > 0.05) ln(c, P, 'rgba(31,74,56,.6)', 5); } at(c, 1320, 852, 0.06 * wave(t, 4) * ac, 0.55 + 0.75 * ac, () => { c.globalAlpha = Math.min(1, ac * 2.5); pf(c, 'M-44 -40C-44 10 -16 34 0 48C16 34 44 10 44 -40Z', '#e8b95a'); ps(c, 'M-44 -40C-44 10 -16 34 0 48C16 34 44 10 44 -40Z', G, 6); pf(c, 'M-56 -36C-56 -86 56 -86 56 -36Z', '#b9823a'); ps(c, 'M-56 -36C-56 -86 56 -86 56 -36ZM-30 -38L-12 -70M0 -38L16 -72M28 -38L40 -62M-10 -38L-32 -66M18 -38L-2 -72', G, 5); if (k < 0.3) ps(c, 'M0 -74Q-4 -92 8 -102', G, 7); c.globalAlpha = 1; }); for (let i = 0; i < 16; i++) { const u = fr(t * 2 + i * i * 0.137), on = sm(4.5, 5.6, k); if (on > 0) star(c, 980 + ((i * 97) % 680), 760 - 640 * u, 13 * Math.sin(Math.PI * u) * on, 0.35, 4, 0, GD); }
+};
+export const C0574AcornScholar: React.FC = () => <Cv draw={draw} bg={bg} />;

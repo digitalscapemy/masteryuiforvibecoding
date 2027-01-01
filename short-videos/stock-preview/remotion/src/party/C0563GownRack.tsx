@@ -1,0 +1,39 @@
+import React, {useLayoutEffect, useMemo, useRef} from 'react';
+import {H, TAU, useT, W, wave} from '../lib';
+
+type C = CanvasRenderingContext2D;
+const mk = (f: (c: C) => void, w = W, h = H, s = 2) => { const k = document.createElement('canvas'); k.width = w * s; k.height = h * s; const c = k.getContext('2d', {willReadFrequently: true})!; c.scale(s, s); f(c); return k; };
+const Cv: React.FC<{draw: (c: C, t: number) => void; bg?: (c: C) => void}> = ({draw, bg}) => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null), base = useMemo(() => (bg ? mk(bg) : null), [bg]);
+  useLayoutEffect(() => {
+    const c = ref.current!.getContext('2d', {willReadFrequently: true, alpha: false})! as C;
+    c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
+    if (base) c.drawImage(base, 0, 0);
+    c.setTransform(2, 0, 0, 2, 0, 0); c.lineCap = 'round'; c.lineJoin = 'round'; c.save(); draw(c, t); c.restore();
+  });
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', width: W, height: H}} />;
+};
+type Stop = string | [number, string];
+const st = (g: CanvasGradient, s: Stop[]) => { s.forEach((q, i) => (typeof q === 'string' ? g.addColorStop(s.length > 1 ? i / (s.length - 1) : 0, q) : g.addColorStop(q[0], q[1]))); return g; };
+const lg = (c: C, x0: number, y0: number, x1: number, y1: number, ...s: Stop[]) => st(c.createLinearGradient(x0, y0, x1, y1), s);
+const full = (c: C, f: string | CanvasGradient) => { c.fillStyle = f; c.fillRect(0, 0, W, H); };
+const pf = (c: C, d: string, f: string | CanvasGradient) => { c.fillStyle = f; c.fill(new Path2D(d)); };
+const ps = (c: C, d: string, s: string | CanvasGradient, w: number) => { c.strokeStyle = s; c.lineWidth = w; c.stroke(new Path2D(d)); };
+const el = (c: C, x: number, y: number, rx: number, ry: number, f: string | CanvasGradient, rot = 0) => { c.fillStyle = f; c.beginPath(); c.ellipse(x, y, Math.max(0, rx), Math.max(0, ry), rot, 0, TAU); c.fill(); };
+const rr = (c: C, x: number, y: number, w: number, h: number, r: number | number[], f: string | CanvasGradient) => { c.fillStyle = f; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); };
+const pg = (c: C, p: number[][], f: string | CanvasGradient, s?: string, w = 1) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.closePath(); c.fillStyle = f; c.fill(); if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const ln = (c: C, p: number[][], s: string | CanvasGradient, w: number) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.strokeStyle = s; c.lineWidth = w; c.stroke(); };
+const at = (c: C, x: number, y: number, rot: number, s: number | [number, number], f: () => void) => { c.save(); c.translate(x, y); c.rotate(rot); if (typeof s === 'number') c.scale(s, s); else c.scale(s[0], s[1]); f(); c.restore(); };
+const ca = (h: string, a: number) => { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${Math.max(0, Math.min(1, a)).toFixed(5)})`; };
+const mx = (a: string, b: string, k0: number) => { const k = Math.max(0, Math.min(1, k0)), p = parseInt(a.slice(1), 16), q = parseInt(b.slice(1), 16), f = (s: number) => Math.round(((p >> s) & 255) * (1 - k) + ((q >> s) & 255) * k); return '#' + ((1 << 24) | (f(16) << 16) | (f(8) << 8) | f(0)).toString(16).slice(1); };
+const vig = (c: C, a: number, h = '#000000') => { c.fillStyle = st(c.createRadialGradient(W / 2, H / 2, H * 0.45, W / 2, H / 2, W * 0.62), [ca(h, 0), ca(h, a)]); c.fillRect(0, 0, W, H); };
+const SILV: Stop[] = [[0, '#3b434d'], [0.13, '#9aa5b0'], [0.27, '#ffffff'], [0.38, '#bcc6cf'], [0.56, '#5d6873'], [0.73, '#aab5bf'], [0.85, '#f4f8fb'], [0.94, '#87929d'], [1, '#2f363f']];
+
+/** Tekstil: rak beroda dengan jubah graduasi maroon, navy dan zaitun berayun pada penyangkut. */
+const bg = (c: C) => { full(c, '#e9dfd0'); for (let i = 0; i < 480; i++) { c.fillStyle = `rgba(${i % 2 ? '255,255,255' : '150,120,90'},${i % 2 ? 0.22 : 0.07})`; c.fillRect(i * 4, 0, 2, 900); } for (let i = 0; i < 225; i++) { c.fillStyle = 'rgba(150,120,90,.07)'; c.fillRect(0, i * 4, W, 2); } for (let i = 0; i < 12; i++) for (let j = 0; j < 6; j++) { const x = 80 + i * 160, y = 80 + j * 150; ln(c, [[x - 11, y - 11], [x + 11, y + 11]], '#c9a98a', 4); ln(c, [[x + 11, y - 11], [x - 11, y + 11]], '#b98f70', 4); } rr(c, 0, 900, W, 180, 0, lg(c, 0, 900, 0, H, '#b8906a', '#8a6444')); for (let i = 0; i < 9; i++) ln(c, [[0, 912 + i * 20], [W, 912 + i * 20]], 'rgba(90,54,30,.2)', 3); rr(c, 0, 892, W, 14, 0, '#f6eee2'); };
+const draw = (c: C, t: number) => {
+  const o = 46 * wave(t, 1), vel = Math.cos(TAU * t); el(c, 960 + o, 1006, 800, 24, 'rgba(60,30,14,.35)'); for (const x of [240, 1680]) { rr(c, x + o - 11, 150, 22, 820, 8, lg(c, x + o - 11, 0, x + o + 11, 0, ...SILV)); rr(c, x + o - 90, 956, 180, 17, 8, lg(c, 0, 956, 0, 973, '#ffffff', '#87929d')); for (const d of [-72, 72]) { el(c, x + o + d, 992, 20, 20, '#2a2a30'); at(c, x + o + d, 992, o / 20, 1, () => { el(c, 0, 0, 10, 10, '#c9ced6'); ln(c, [[-15, 0], [15, 0]], '#6a7078', 4); }); } } rr(c, 220 + o, 880, 1480, 15, 7, lg(c, 0, 880, 0, 895, '#ffffff', '#87929d')); rr(c, 200 + o, 142, 1520, 24, 12, lg(c, 0, 142, 0, 166, '#ffffff', '#c9d0d8', '#6d7782'));
+  for (let i = 0; i < 4; i++) { const x = 400 + i * 375 + o, sw = 8 * vel + 5 * wave(t, 2, i * 0.2); pf(c, `M${x - 46} 100L${x - 44} 138Q${x} 152 ${x + 44} 138L${x + 46} 100Z`, '#1d1d28'); pg(c, [[x, 66], [x + 92, 94], [x, 122], [x - 92, 94]], '#33333f', '#4a4a58', 3); el(c, x, 93, 7, 4, '#f0c766'); ps(c, `M${x} 93Q${x + 44} 96 ${x + 66} 102L${x + 68 + sw * 0.5} 130`, '#f0c766', 5); pf(c, `M${x + 62 + sw * 0.5} 128L${x + 57 + sw} 160L${x + 80 + sw} 160L${x + 74 + sw * 0.5} 128Z`, '#e0a93f'); }
+  const CO2 = [['#8a2438', '#f0c766'], ['#25366e', '#e8e2d2'], ['#6f7a3a', '#f0c766'], ['#8a2438', '#e8e2d2'], ['#25366e', '#f0c766'], ['#6f7a3a', '#e8e2d2'], ['#8a2438', '#f0c766']]; for (let i = 0; i < 7; i++) { const x = 330 + i * 210 + o, a = -0.075 * vel * Math.cos(0) + 0.05 * wave(t, 2, i * 0.11) + 0.018 * wave(t, 3, i * 0.2), [h, g] = CO2[i], ww = (k: number) => 15 * wave(t, 2, i * 0.11 - 0.12 - k * 0.06); at(c, x, 154, a, 1, () => { ps(c, 'M0 -4C-18 -24 20 -34 14 -8C10 10 0 12 0 34', '#6d7782', 6); ps(c, 'M0 34L-76 72M0 34L76 72', '#a87548', 15); for (const s of [1, 0]) { c.save(); if (s) c.translate(14, 14); const f = (k: string) => (s ? 'rgba(70,40,20,.2)' : k); for (const d of [-1, 1]) pf(c, `M${d * 60} 62C${d * 116} 80 ${d * 128} 190 ${d * 132 + ww(0.4)} 420C${d * 120 + ww(0.4)} 446 ${d * 90 + ww(0.3)} 440 ${d * 76 + ww(0.3)} 424L${d * 58} 200Z`, f(mx(h, '#000000', 0.25))); let d0 = 'M-26 50C-60 60 -84 70 -88 96L' + `${-98 + ww(0.3)} 400L${-112 + ww(1)} 690`; for (let k = 0; k < 6; k++) { const xa = -112 + k * 37.3; d0 += `Q${xa + 18 + ww(1)} ${706 + 7 * (k % 2)} ${xa + 37.3 + ww(1)} 690`; } d0 += `L${98 + ww(0.3)} 400L88 96C84 70 60 60 26 50L0 120Z`; pf(c, d0, s ? f('') : lg(c, -110, 0, 110, 0, mx(h, '#000000', 0.25), mx(h, '#ffffff', 0.16), h, mx(h, '#ffffff', 0.12), mx(h, '#000000', 0.35))); if (!s) { for (let k = 0; k < 6; k++) { const u = -80 + k * 32; ps(c, `M${u * 0.7} 130C${u * 0.8} 300 ${u + ww(0.5)} 480 ${u * 1.18 + ww(1)} 686`, k % 2 ? 'rgba(255,255,255,.13)' : 'rgba(0,0,0,.22)', 9); } for (let k = 0; k < 46; k++) ln(c, [[-92 + ww(k / 46), 120 + k * 12.3], [92 + ww(k / 46), 120 + k * 12.3]], 'rgba(255,255,255,.045)', 2); for (const e of [-1, 1]) { ps(c, `M${e * 30} 56L${e * 15} 124C${e * 15} 300 ${e * 18 + ww(0.5)} 480 ${e * 20 + ww(1)} 690`, g, 15); ps(c, `M${e * 34} 56L${e * 23} 124C${e * 23} 300 ${e * 26 + ww(0.5)} 480 ${e * 28 + ww(1)} 690`, 'rgba(0,0,0,.25)', 2.4); } ps(c, 'M-30 54Q0 76 30 54', mx(h, '#000000', 0.4), 10); } c.restore(); } }); } vig(c, 0.22, '#5a3418');
+};
+export const C0563GownRack: React.FC = () => <Cv draw={draw} bg={bg} />;

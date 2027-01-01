@@ -1,0 +1,45 @@
+import React, {useLayoutEffect, useMemo, useRef} from 'react';
+import {H, mulberry32, pulse, TAU, useT, W, wave} from '../lib';
+
+type C = CanvasRenderingContext2D;
+const mk = (f: (c: C) => void, w = W, h = H, s = 2) => { const k = document.createElement('canvas'); k.width = w * s; k.height = h * s; const c = k.getContext('2d', {willReadFrequently: true})!; c.scale(s, s); f(c); return k; };
+const Cv: React.FC<{draw: (c: C, t: number) => void; bg?: (c: C) => void}> = ({draw, bg}) => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null), base = useMemo(() => (bg ? mk(bg) : null), [bg]);
+  useLayoutEffect(() => {
+    const c = ref.current!.getContext('2d', {willReadFrequently: true, alpha: false})! as C;
+    c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
+    if (base) c.drawImage(base, 0, 0);
+    c.setTransform(2, 0, 0, 2, 0, 0); c.lineCap = 'round'; c.lineJoin = 'round'; c.save(); draw(c, t); c.restore();
+  });
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', width: W, height: H}} />;
+};
+type Stop = string | [number, string];
+const st = (g: CanvasGradient, s: Stop[]) => { s.forEach((q, i) => (typeof q === 'string' ? g.addColorStop(s.length > 1 ? i / (s.length - 1) : 0, q) : g.addColorStop(q[0], q[1]))); return g; };
+const lg = (c: C, x0: number, y0: number, x1: number, y1: number, ...s: Stop[]) => st(c.createLinearGradient(x0, y0, x1, y1), s);
+const rg = (c: C, x: number, y: number, r: number, ...s: Stop[]) => st(c.createRadialGradient(x, y, 0, x, y, r), s);
+const full = (c: C, f: string | CanvasGradient) => { c.fillStyle = f; c.fillRect(0, 0, W, H); };
+const el = (c: C, x: number, y: number, rx: number, ry: number, f: string | CanvasGradient, rot = 0) => { c.fillStyle = f; c.beginPath(); c.ellipse(x, y, Math.max(0, rx), Math.max(0, ry), rot, 0, TAU); c.fill(); };
+const rr = (c: C, x: number, y: number, w: number, h: number, r: number | number[], f: string | CanvasGradient) => { c.fillStyle = f; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); };
+const pg = (c: C, p: number[][], f: string | CanvasGradient, s?: string, w = 1) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.closePath(); c.fillStyle = f; c.fill(); if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const ca = (h: string, a: number) => { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${Math.max(0, Math.min(1, a)).toFixed(5)})`; };
+const mx = (a: string, b: string, k0: number) => { const k = Math.max(0, Math.min(1, k0)), p = parseInt(a.slice(1), 16), q = parseInt(b.slice(1), 16), f = (s: number) => Math.round(((p >> s) & 255) * (1 - k) + ((q >> s) & 255) * k); return '#' + ((1 << 24) | (f(16) << 16) | (f(8) << 8) | f(0)).toString(16).slice(1); };
+const glow = (c: C, x: number, y: number, r: number, h: string, a: number, add = true) => { if (a <= 0 || r <= 0) return; const o = c.globalCompositeOperation; if (add) c.globalCompositeOperation = 'lighter'; c.fillStyle = rg(c, x, y, r, ca(h, a), [0.35, ca(h, a * 0.4)], [1, ca(h, 0)]); c.fillRect(x - r, y - r, 2 * r, 2 * r); c.globalCompositeOperation = o; };
+const vig = (c: C, a: number, h = '#000000') => { c.fillStyle = st(c.createRadialGradient(W / 2, H / 2, H * 0.45, W / 2, H / 2, W * 0.62), [ca(h, 0), ca(h, a)]); c.fillRect(0, 0, W, H); };
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const arr = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const star = (c: C, x: number, y: number, r: number, k: number, n: number, rot: number, f: string | CanvasGradient) => { c.beginPath(); for (let i = 0; i < n * 2; i++) { const a = rot - Math.PI / 2 + (i * Math.PI) / n, q = i % 2 ? r * k : r; c.lineTo(x + Math.cos(a) * q, y + Math.sin(a) * q); } c.closePath(); c.fillStyle = f; c.fill(); };
+const spk = (c: C, x: number, y: number, r: number, h: string, a: number) => { if (a <= 0.01) return; glow(c, x, y, r * 0.7, h, a * 0.5); c.fillStyle = ca('#ffffff', a); c.beginPath(); for (let i = 0; i < 8; i++) { const q = i % 2 ? r * 0.07 : i % 4 ? r * 0.62 : r, b = (i * Math.PI) / 4 - Math.PI / 2; c.lineTo(x + Math.cos(b) * q, y + Math.sin(b) * q); } c.fill(); };
+/** Kamera 3D: yaw, pitch, jarak, fokus, pusat skrin → [x, y, skala, kedalaman]. */
+const cam = (yaw: number, pitch: number, dist: number, f: number, cx: number, cy: number) => { const a = Math.cos(yaw), b = Math.sin(yaw), p = Math.cos(pitch), q = Math.sin(pitch); return (x: number, y: number, z: number) => { const X = a * x + b * z, Z = -b * x + a * z, Y = p * y - q * Z, D = q * y + p * Z + dist, s = f / D; return [cx + X * s, cy - Y * s, s, D]; }; };
+
+/** Isometrik: ballroom gala dengan meja bulat berputar perlahan, lilin berkelip dan pentas kecil. */
+const P = cam(0, -0.62, 2300, 2100, 1090, 560); const bg = (c: C) => { full(c, rg(c, 1090, 520, 1300, '#1c2a5e', '#101a40', '#070b20')); const r = mulberry32(3); for (let i = 0; i < 70; i++) el(c, r() * W, r() * H, 1 + r() * 2, 1 + r() * 2, `rgba(255,220,150,${0.1 + r() * 0.3})`); };
+const disc = (c: C, x: number, y: number, z: number, r: number, f: string | CanvasGradient, s?: string, w = 2) => { const Q = arr(33, (i) => P(x + Math.cos((i / 32) * TAU) * r, y, z + Math.sin((i / 32) * TAU) * r)); pg(c, Q, f, s, w); };
+const cyl = (c: C, x: number, y0: number, y1: number, z: number, r: number, top: string, side: string, sd2: string) => { const a = P(x - r, y0, z), b = P(x + r, y0, z), k = P(x, y0, z - r), d = P(x - r, y1, z), m = P(x, y1, z - r); const ry = k[1] - a[1], ry2 = m[1] - d[1]; c.beginPath(); c.ellipse((a[0] + b[0]) / 2, a[1], (b[0] - a[0]) / 2, Math.max(1, ry), 0, 0, Math.PI); c.lineTo(d[0], d[1]); c.ellipse((a[0] + b[0]) / 2, d[1], (b[0] - a[0]) / 2, Math.max(1, ry2), 0, Math.PI, 0, true); c.closePath(); c.fillStyle = lg(c, a[0], 0, b[0], 0, sd2, side, mx(side, '#ffffff', 0.25), sd2); c.fill(); disc(c, x, y1, z, r, top); };
+const draw = (c: C, t: number) => {
+  disc(c, 0, -22, 0, 760, '#0a1130'); disc(c, 0, 0, 0, 740, '#22326e', '#c9983a', 5); for (let i = 0; i < 24; i++) { const a = (i / 24) * TAU, b = a + TAU / 48; pg(c, [P(Math.cos(a) * 250, 1, Math.sin(a) * 250), P(Math.cos(a) * 730, 1, Math.sin(a) * 730), P(Math.cos(b) * 730, 1, Math.sin(b) * 730), P(Math.cos(b) * 250, 1, Math.sin(b) * 250)], 'rgba(255,255,255,.035)'); } disc(c, 0, 1, 0, 236, 'rgba(0,0,0,0)', '#c9983a', 4); disc(c, 0, 1, 0, 700, 'rgba(0,0,0,0)', 'rgba(201,152,58,.5)', 2.5);
+  const it: {z: number; d: () => void}[] = [{z: 0, d: () => { cyl(c, 0, 0, 44, 0, 200, '#e9c26a', '#a8741e', '#5f3f0e'); disc(c, 0, 45, 0, 184, '#8f1f34'); disc(c, 0, 45, 0, 150, 'rgba(0,0,0,0)', '#e9c26a', 3); const q = P(0, 46, 0); glow(c, q[0], q[1], 300, '#ffd98a', 0.45 + 0.05 * wave(t, 2)); cyl(c, 0, 46, 100, 0, 44, '#fff3d6', '#e9c26a', '#8f5e14'); const s = P(0, 190, 0); star(c, s[0], s[1], 54 * s[2] * (0.94 + 0.06 * wave(t, 2)), 0.42, 5, 0.25 * wave(t, 1), '#ffe08a'); star(c, s[0], s[1], 30 * s[2], 0.42, 5, 0.25 * wave(t, 1), '#fff6d0'); spk(c, s[0] - 12, s[1] - 16, 60, '#fff6d0', 0.4 + 0.5 * pulse(fr(t * 2), 0.5, 0.1)); }}];
+  const tb = (R: number, n: number, dir: number, o: number) => { for (let i = 0; i < n; i++) { const a = (i / n + (dir * t * 2) / n + o) * TAU, x = Math.cos(a) * R, z = Math.sin(a) * R; for (let k = 0; k < 8; k++) { const b = (k / 8) * TAU + a, cx = x + Math.cos(b) * 88, cz = z + Math.sin(b) * 88; it.push({z: cz, d: () => { cyl(c, cx, 24, 40, cz, 17, '#f4e6c8', '#c9983a', '#7a5214'); const bx = cx + Math.cos(b) * 15, bz = cz + Math.sin(b) * 15, p0 = P(bx, 40, bz), p1 = P(bx, 84, bz), nx = -Math.sin(b) * 15, nz = Math.cos(b) * 15; pg(c, [P(bx - nx, 40, bz - nz), P(bx + nx, 40, bz + nz), P(bx + nx, 86, bz + nz), P(bx - nx, 86, bz - nz)], Math.sin(b) < 0 ? '#e9bd5a' : '#fff3d6', '#a8741e', 1.4); void p0; void p1; }}); } it.push({z, d: () => { cyl(c, x, 3, 58, z, 66, '#fffdf8', '#e6e0ee', '#a9a4c4'); disc(c, x, 59, z, 48, 'rgba(0,0,0,0)', '#e9c26a', 2); for (let k = 0; k < 8; k++) { const b = (k / 8) * TAU + a; disc(c, x + Math.cos(b) * 46, 60, z + Math.sin(b) * 46, 11, '#ffffff', '#c9983a', 1.6); } const p = P(x, 60, z), m = p[2]; for (let k = 0; k < 7; k++) { const b = (k / 7) * TAU + a; el(c, p[0] + Math.cos(b) * 15 * m, p[1] - 12 * m + Math.sin(b) * 8 * m, 10 * m, 9 * m, k % 2 ? '#ffffff' : '#f2a0b0'); } rr(c, p[0] - 4 * m, p[1] - 54 * m, 8 * m, 38 * m, 2, '#fff6dc'); const fl = 0.85 + 0.15 * wave(t, 5 + (i % 3), i * 0.27); glow(c, p[0], p[1] - 62 * m, 96 * m, '#ffc45a', 0.75 * fl); el(c, p[0], p[1] - 62 * m, 4.5 * m, 9 * m * fl, '#fff6d0'); }}); } }; tb(390, 6, 1, 0); tb(620, 10, -1, 0.03);
+  it.sort((a, b) => b.z - a.z).forEach((i) => i.d()); for (let i = 0; i < 26; i++) { const u = fr(t + i * 0.618), a = i * 2.4, p = P(Math.cos(a) * 650 * ((i * 0.377) % 1), 40 + 420 * u, Math.sin(a) * 650 * ((i * 0.377) % 1)); glow(c, p[0], p[1], 15, '#ffdf9a', 0.7 * Math.sin(Math.PI * u)); } vig(c, 0.3, '#04071a');
+};
+export const C0519GalaTables: React.FC = () => <Cv draw={draw} bg={bg} />;

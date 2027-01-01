@@ -1,0 +1,51 @@
+# party-11: majlis rasmi (C0501–C0550)
+- C0501-VelvetCurtainOpen: tirai baldu merah terbuka | tirai berganjak ke tepi dan kembali, cahaya menyuluh | pentas teater | depan | render gradient | merah, emas | tengah
+- C0502-LecternMics: rostrum berucap dengan mikrofon | mikrofon berayun lembut, cahaya bergerak | pentas biru | depan | render gradient | biru korporat, kayu | kiri
+- C0503-BowedDoors: pintu emas berikat reben gergasi | simpulan terurai, pintu terbuka, cahaya keluar | bangunan baru | depan | render gradient | merah, emas, putih | tepi
+- C0504-CarpetUnroll: permaidani merah membuka gulungan di tangga | gulungan turun tangga, jumbai bergoyang | tangga marmar | 3/4 | isometrik | merah, marmar putih | sudut
+- C0505-MovingHeads: deretan lampu moving head menyapu | pancaran bersilang, warna bertukar | pentas gelap | depan rendah | volumetrik | ungu, cyan, magenta | bawah
+- C0506-RopeStanchions: tiang emas dan tali baldu beratur | kamera menyusur, tali beralun | lobi | sisi | art deco | hitam, emas, burgundi | atas
+- C0507-FoldingSeats: kerusi auditorium melipat seperti gelombang | tempat duduk turun naik mengikut gelombang | auditorium | depan | flat geometri | merah bata, biru laut | tiada
+- C0508-LedWallStage: dinding LED pentas pelancaran | visual piksel mengalir, pantulan lantai | arena | depan | LED piksel | elektrik biru, jingga | tengah
+- C0509-TrussRig: kekuda pentas dipasang | modul naik dan bercantum, lampu dipasang | kertas pelan | depan | blueprint | biru pelan, putih | kanan
+- C0510-RibbonMic: mikrofon vintaj krom | berputar perlahan, kilauan krom | latar asap | dekat | fotorealistik gradient | krom, teal tua | kiri
+- C0511-FlashTripods: barisan kamera tripod memancar kilat | kilat bergilir, lensa fokus | dinding sepanduk kosong | depan | kartun garis tebal | kuning, hitam, biru | atas
+- C0512-CameraJib: kren kamera siaran berayun | lengan kren menyapu, lampu merah | dewan siaran | sisi | siluet berlapis | jingga, ungu gelap | atas
+- C0513-HeadTable: meja utama VIP dengan gubahan bunga | langsir belakang beralun, bunga bergoyang | dewan rasmi | depan | flat vektor | hijau botol, krim, emas | atas
+- C0514-CeremonialGong: gong perasmian dipalu | pemukul berayun, gong bergetar, gelombang bunyi | pendopo | depan | ukiran kayu | gangsa, coklat, merah | kiri
+- C0515-PlaqueUnveil: kain satin jatuh mendedah plak kosong | kain tergelincir dan naik kembali | dinding batu | depan | 3D kain | biru diraja, loyang | kiri
+- C0516-GoldShovels: penyodok emas pecah tanah | penyodok mencedok pasir, pasir memercik | tapak projek | depan | papercut | emas, pasir, langit | atas
+- C0517-LaunchOrb: orb pelancaran plasma atas pedestal | kilat plasma bergerak, cincin berputar | dewan gelap | depan | canvas zarah | violet, biru elektrik | kiri
+- C0518-PlainPennants: deretan tiang bendera polos | kain berkibar dalam gelombang | dataran | rendah | tekstil | karang, putih, teal, mustard | bawah
+- C0519-GalaTables: meja bulat gala dalam ballroom | bilik berputar, lilin berkelip | ballroom | isometrik | isometrik | biru malam, emas | sudut
+- C0520-SummitTable: meja rundingan bulat dengan mikrofon | mikrofon menyala bergilir, garis dialog | bilik sidang | atas | top-down geometri | kelabu hangat, hijau zaitun | tengah
+- C0521-LanyardBadges: lencana lanyard kosong tergantung | berayun dan berpusing | dinding pastel | depan | flat vektor | koral, mint, kuning | bawah
+- C0522-GuestBookQuill: buku tetamu dengan pena bulu | halaman membelek, pena menari | meja antik | 3/4 | ukiran vintaj | sepia, burgundi | atas
+- C0523-ChairStackers: kerusi banquet menyusun diri | kerusi melompat membentuk baris | dewan kosong | isometrik | isometrik | oren, kelabu | atas
+- C0524-MusicStands: rak nota orkestra kosong dengan baton terapung | baton mengira irama, halaman melambai | pentas | depan | komik | kayu madu, hitam, merah | atas
+- C0525-CarpetStarsPath: laluan karpet dengan bintang cahaya di lantai | kamera maju, bintang menyala | koridor malam | perspektif satu titik | canvas 3D | merah delima, emas | atas
+- C0526-LowFogStage: kabus rendah mengalir atas pentas | kabus bergulung, cahaya belakang | pentas kosong | depan | volumetrik | biru kelabu, putih | atas
+- C0527-SilkProductReveal: kain sutera terangkat dari kiub misteri | kain melayang beralun di atas kiub | studio | depan | 3D kain | merah jambu, ungu | kanan
+- C0528-OperaBalconies: balkoni teater berhias emas | lampu balkoni malap dan terang bergilir | rumah opera | depan | line art | emas, merah gelap | bawah
+- C0529-PaperProscenium: pentas kertas mini dengan set bertukar | awan, bukit dan ombak kertas bergerak | kotak teater | depan | papercut | biru, kuning, merah | tengah
+- C0530-ClapperTakes: papan klap filem kosong | mengetuk berulang, percikan memancar, jalur filem bergerak | studio gelap | depan | wireframe bercahaya | ambar, teal | kiri
+- C0531-SatinPleats: lipatan satin langsir penuh bingkai | kilauan beralun merentas lipatan | penuh bingkai | depan | tekstil | champagne, tembaga | penuh
+- C0532-ShellFootlights: lampu kaki pentas bentuk cengkerang | menyala bergilir, bayang tirai | teater lama | rendah | art nouveau | emas tua, hijau, merah | atas
+- C0533-BlankMarquee: papan marquee kosong bermentol | mentol mengejar keliling bingkai | fasad teater | depan rendah | poster retro | merah, krim, kuning | tengah
+- C0534-ProjectorDust: pancaran projektor dalam dewan gelap | habuk berkilau, gelendong berputar | bilik tayangan | sisi | fotorealistik gradient | sepia gelap, putih | kanan
+- C0535-PremiereSearchlights: lampu pencari malam tayangan perdana | pancaran menyapu langit bandar | bandar | jauh | art deco | navy, emas, gading | atas
+- C0536-LimousineArrival: limousin tiba di permaidani merah | roda berputar, lampu jalan lalu | bulevar malam | sisi | flat vektor | hitam, ungu, merah | atas
+- C0537-UmbrellaSalute: payung diraja kuning dibuka serentak | payung membuka dan berputar dalam corak | dataran | atas | corak geometri | kuning, putih, hijau | tiada
+- C0538-SaberArch: gerbang pedang istiadat | pedang turun naik bersilang, kilauan | laluan berumput | perspektif satu titik | gouache | biru, perak, hijau | tengah
+- C0539-ParadeDrums: dram perarakan bermain sendiri | kayu dram mengetuk, kulit bergetar | jalan perarakan | sisi | claymation | merah, putih, biru | atas
+- C0540-HeraldTrumpets: trompet panjang dengan panji kosong | panji berkibar, nada berbentuk cincin | menara istana | sisi | kaca warna | merah delima, biru, emas | tiada
+- C0541-RoyalDais: singgahsana kosong berpayung | jumbai berayun, permata berkelip | balairung | depan | mozek | kuning diraja, emas, hijau | atas
+- C0542-GiantKeyHandover: kunci emas gergasi atas kusyen | kunci berputar, sinar berkilau | pentas | depan | 3D canvas | emas, biru laut | kanan
+- C0543-TwinPens: dua pena menandatangani perjanjian | pena bergerak serentak melukis lengkung dakwat | meja mahogani | atas serong | dakwat | hitam, krim, emas | atas
+- C0544-FoundationStone: batu asas diturunkan kren ke dalam tapak | batu turun, lapisan tanah dan akar | tapak bina | keratan | keratan rentas | tanah, hijau, perak | kanan
+- C0545-LaunchLever: tuil pelancaran menghidupkan mentol | tuil ditarik, gear berputar, lampu menyala | bengkel | depan | steampunk | loyang, teal, coklat | atas
+- C0546-FountainShow: pertunjukan air pancut perasmian | jet air menari bergilir, lampu warna | kolam dataran malam | depan | canvas zarah | aqua, jingga, ungu | atas
+- C0547-FlowerStands: papan bunga tahniah tersusun | bunga mekar bergilir, reben beralun | pintu masuk pejabat | depan | risograph | merah jambu, hijau, kuning | tengah
+- C0548-OwlOration: burung hantu berucap kepada haiwan hutan | paruh bergerak, telinga bergoyang, kunang-kunang | hutan malam | depan | buku cerita | indigo, kuning lembut, hijau | atas
+- C0549-MixingConsole: konsol bunyi belakang pentas | fader bergerak, meter LED menari | bilik kawalan | atas serong | isometrik gelap | arang, hijau, jingga | atas
+- C0550-SeatingChart: pelan tempat duduk terisi | titik kerusi berwarna mengalir ke tempat | latar putih | atas | infografik | biru, koral, kelabu | tengah

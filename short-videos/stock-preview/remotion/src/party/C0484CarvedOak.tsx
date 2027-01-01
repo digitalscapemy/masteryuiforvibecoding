@@ -1,0 +1,45 @@
+import React, {useLayoutEffect, useMemo, useRef} from 'react';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+type C = CanvasRenderingContext2D;
+const mk = (f: (c: C) => void, w = W, h = H, s = 2) => { const k = document.createElement('canvas'); k.width = w * s; k.height = h * s; const c = k.getContext('2d', {willReadFrequently: true})!; c.scale(s, s); f(c); return k; };
+const Cv: React.FC<{draw: (c: C, t: number) => void; bg?: (c: C) => void}> = ({draw, bg}) => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null), base = useMemo(() => (bg ? mk(bg) : null), [bg]);
+  useLayoutEffect(() => {
+    const c = ref.current!.getContext('2d', {willReadFrequently: true, alpha: false})! as C;
+    c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
+    if (base) c.drawImage(base, 0, 0);
+    c.setTransform(2, 0, 0, 2, 0, 0); c.lineCap = 'round'; c.lineJoin = 'round'; c.save(); draw(c, t); c.restore();
+  });
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', width: W, height: H}} />;
+};
+type Stop = string | [number, string];
+const st = (g: CanvasGradient, s: Stop[]) => { s.forEach((q, i) => (typeof q === 'string' ? g.addColorStop(s.length > 1 ? i / (s.length - 1) : 0, q) : g.addColorStop(q[0], q[1]))); return g; };
+const rg = (c: C, x: number, y: number, r: number, ...s: Stop[]) => st(c.createRadialGradient(x, y, 0, x, y, r), s);
+const pf = (c: C, d: string, f: string | CanvasGradient) => { c.fillStyle = f; c.fill(new Path2D(d)); };
+const ps = (c: C, d: string, s: string | CanvasGradient, w: number) => { c.strokeStyle = s; c.lineWidth = w; c.stroke(new Path2D(d)); };
+const pg = (c: C, p: number[][], f: string | CanvasGradient, s?: string, w = 1) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.closePath(); c.fillStyle = f; c.fill(); if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const at = (c: C, x: number, y: number, rot: number, s: number | [number, number], f: () => void) => { c.save(); c.translate(x, y); c.rotate(rot); if (typeof s === 'number') c.scale(s, s); else c.scale(s[0], s[1]); f(); c.restore(); };
+const ca = (h: string, a: number) => { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${Math.max(0, Math.min(1, a)).toFixed(5)})`; };
+const mx = (a: string, b: string, k0: number) => { const k = Math.max(0, Math.min(1, k0)), p = parseInt(a.slice(1), 16), q = parseInt(b.slice(1), 16), f = (s: number) => Math.round(((p >> s) & 255) * (1 - k) + ((q >> s) & 255) * k); return '#' + ((1 << 24) | (f(16) << 16) | (f(8) << 8) | f(0)).toString(16).slice(1); };
+const sh = (c: C, x: number, y: number, rx: number, ry: number, a: number, h = '#000000') => { c.save(); c.translate(x, y); c.scale(1, ry / rx); c.fillStyle = rg(c, 0, 0, rx, ca(h, a), [0.5, ca(h, a * 0.55)], [1, ca(h, 0)]); c.fillRect(-rx, -rx, 2 * rx, 2 * rx); c.restore(); };
+const sm = (a: number, b: number, x: number) => { const k = Math.max(0, Math.min(1, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const arr = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+/** Jaring segi tiga berjitter: [[x,y]×3, hingar, cx, cy]. */
+const tris = (x0: number, y0: number, w: number, h: number, nx: number, ny: number, seed: number) => { const r = mulberry32(seed), P = arr((nx + 1) * (ny + 1), (i) => { const a = i % (nx + 1), b = Math.floor(i / (nx + 1)); return [x0 + ((a + (b % 2) * 0.5 + (r() - 0.5) * 0.55) * w) / nx, y0 + ((b + (r() - 0.5) * 0.55) * h) / ny]; }), o: {p: number[][]; n: number; x: number; y: number}[] = []; for (let b = 0; b < ny; b++) for (let a = 0; a < nx; a++) { const i = b * (nx + 1) + a, q = [P[i], P[i + 1], P[i + nx + 1], P[i + nx + 2]]; for (const p of b % 2 ? [[q[0], q[1], q[3]], [q[0], q[3], q[2]]] : [[q[0], q[1], q[2]], [q[1], q[3], q[2]]]) o.push({p, n: r(), x: (p[0][0] + p[1][0] + p[2][0]) / 3, y: (p[0][1] + p[1][1] + p[2][1]) / 3}); } return o; };
+
+/** Low-poly: pokok oak berukir hati melalui empat musim, daun bertukar warna dan gugur. */
+const X = 1230, GY = 860; const SKY = tris(-400, -200, 2700, 1300, 14, 8, 5), GR2 = tris(-400, 720, 2700, 560, 20, 6, 8), LF = (() => { const o: {p: number[][]; n: number; x: number; y: number}[] = []; for (const [x, y, r, s] of [[-250, -470, 190, 1], [230, -480, 200, 2], [0, -640, 220, 3], [-130, -560, 190, 4], [140, -590, 190, 5], [-330, -380, 130, 6], [340, -390, 140, 7], [0, -450, 170, 8]]) tris(X + x - r, GY + y - r, 2 * r, 2 * r, 6, 6, s * 11).forEach((q) => { if (Math.hypot(q.x - X - x, q.y - GY - y) < r * 0.95) o.push(q); }); return o; })();
+const SE = {sky: [['#8fd0f0', '#fbe3ea'], ['#4fb0ea', '#dff4e6'], ['#e8a25f', '#fbe6bd'], ['#9fb4d0', '#eef3fa']], gr: ['#7fc45a', '#4f9f3c', '#c98f3f', '#eef4fb'], lf: [['#ffb3cc', '#ffe0ea', '#e8809f'], ['#3f9a3a', '#8fd05a', '#256a30'], ['#e8641f', '#ffc12e', '#b5371a'], ['#dfe9f5', '#ffffff', '#b9c9dd']]};
+const TK = 'M-62 0C-40 -80 -44 -170 -50 -250C-90 -330 -170 -370 -240 -420L-214 -446C-150 -410 -90 -380 -54 -330C-60 -420 -90 -500 -120 -560L-88 -570C-50 -500 -24 -440 -10 -380C0 -460 20 -560 30 -640L64 -634C56 -540 46 -440 50 -350C90 -400 150 -440 210 -490L236 -462C170 -400 90 -340 52 -240C46 -160 44 -80 70 0Z', TT = tris(X - 250, GY - 660, 500, 680, 12, 16, 9);
+const draw = (c: C, t0: number) => {
+  const q4 = fr(t0 + 0.28) * 4, s0 = Math.floor(q4) % 4, s1 = (s0 + 1) % 4, m = sm(0.55, 1, q4 - Math.floor(q4)), L = (a: string, b: string) => mx(a, b, m), wt = (s0 === 3 ? 1 - m : 0) + (s1 === 3 ? m : 0);
+  SKY.forEach((q) => pg(c, q.p, mx(mx(L(SE.sky[s0][0], SE.sky[s1][0]), L(SE.sky[s0][1], SE.sky[s1][1]), Math.min(1, Math.max(0, q.y / 800))), '#ffffff', q.n * 0.18))); const sx = 330, sy = 250; for (let i = 0; i < 12; i++) { const a = (i / 12 + t0 / 12) * TAU; pg(c, [[sx, sy], [sx + Math.cos(a) * 92, sy + Math.sin(a) * 92], [sx + Math.cos(a + TAU / 12) * 92, sy + Math.sin(a + TAU / 12) * 92]], mx('#fff0b8', '#ffffff', 0.3 + 0.3 * Math.sin(a * 3))); }
+  for (const [o, h, d] of [[0, 130, 0.45], [700, 90, 0.2]]) { c.save(); c.beginPath(); c.moveTo(0, H); for (let x = 0; x <= W; x += 60) c.lineTo(x, 800 - h * (0.5 + 0.5 * Math.sin(x * 0.0036 + o)) + (o ? 40 : 0)); c.lineTo(W, H); c.clip(); GR2.forEach((q) => pg(c, q.p.map((p) => [p[0], p[1] - 90]), mx(mx(L(SE.gr[s0], SE.gr[s1]), '#8fb4d9', d), '#ffffff', q.n * 0.14))); c.restore(); } c.save(); c.beginPath(); c.moveTo(0, H); for (let x = 0; x <= W; x += 60) c.lineTo(x, 905 - 60 * Math.exp(-(((x - X) / 520) ** 2)) + 12 * Math.sin(x * 0.01)); c.lineTo(W, H); c.clip(); GR2.forEach((q) => pg(c, q.p, mx(mx(L(SE.gr[s0], SE.gr[s1]), '#1f3a2a', q.n * 0.24), '#ffffff', (q.y < 900 ? 0.12 : 0) + q.n * 0.05))); c.restore(); sh(c, X + 20, GY + 24, 380, 34, 0.35, '#1f2f20');
+  const sw = (y: number) => ((GY - y) / 700) ** 2 * 10 * wave(t0, 2); c.save(); c.translate(X, GY + 30); c.scale(0.87, 0.87); c.translate(-X, -GY); c.save(); c.translate(X, GY); c.clip(new Path2D(TK)); c.translate(-X, -GY); TT.forEach((q) => pg(c, q.p, mx(mx('#6a4630', '#b98a5c', 0.5 - (q.x - X) / 190 + (q.n - 0.5) * 0.5), '#ffffff', wt * 0.22))); c.restore();
+  at(c, X - 2, GY - 140, -0.05, 0.62, () => { const d = 'M0 48C-88 -12 -58 -84 0 -38C58 -84 88 -12 0 48Z'; pf(c, d, '#e9c59a'); ps(c, d, '#4a2c1c', 9); }); LF.forEach((q, i) => { const ds = s0 === 2 && m > 0 ? 1 - sm(q.n * 0.6, q.n * 0.6 + 0.4, m) * 0.999 : 1, C0 = SE.lf[s0], C1 = SE.lf[s1], up = s0 === 2 ? m : 0; void up; const l = Math.max(0, Math.min(1, 0.55 - (q.x - X) / 900 - (q.y - GY + 520) / 620)), col = L(mx(C0[2], mx(C0[0], C0[1], q.n), 0.25 + 0.75 * l), mx(C1[2], mx(C1[0], C1[1], q.n), 0.25 + 0.75 * l)), dx = sw(q.y) + 3 * wave(t0, 3, q.n), sn = s0 === 2 ? 1 - m : s1 === 3 ? 1 : 1; void sn; const z = ds < 0.05 ? 0.05 : ds; const thin = (s0 === 3 ? 1 - m : s1 === 3 ? m : 0), hide = thin > q.n * 1.3 + 0.28 ? 0 : 1; if (!hide) return; pg(c, q.p.map((p) => [q.x + (p[0] - q.x) * (0.3 + 0.7 * z) * 1.02 + dx, q.y + (p[1] - q.y) * (0.3 + 0.7 * z) * 1.02]), mx(col, '#ffffff', 0.12 * (0.5 + 0.5 * wave(t0, 2, i * 0.37)))); });
+  c.restore();
+  for (let i = 0; i < 70; i++) { const u = fr(t0 * 2 + i * 0.618), sea = Math.floor(fr(t0 + 0.28 - 0.0) * 4) % 4, x = X - 420 + ((i * 137) % 860) + 70 * Math.sin(u * 6 + i) - 130 * u, y = GY - 620 + 690 * u, a = Math.sin(Math.PI * Math.min(1, u * 1.02)), act = sea === 2 ? 1 : sea === 0 ? 0.5 : sea === 3 ? 0 : 0.12; const w0 = (k: number) => (s0 === k ? 1 - m : 0) + (s1 === k ? m : 0); void act; const pr = w0(2) + 0.55 * w0(0) + 0.06 * w0(1); if ((i * 0.377) % 1 < pr && a > 0) at(c, x, y, u * 9 + i, a, () => pg(c, [[-13, 0], [0, -8], [14, 0], [0, 8]], L(SE.lf[s0][i % 3], SE.lf[s1][i % 3]))); } for (let i = 0; i < 130; i++) { if ((i * 0.377) % 1 > wt) continue; const u = fr(t0 * (1 + (i % 2)) + i * 0.618), q = 3 + (i % 4), x = ((i * 281) % W) + 30 * Math.sin(u * 7 + i), y = -20 + 1120 * u; pg(c, [[x, y - q], [x + q, y], [x, y + q], [x - q, y]], '#ffffff'); }
+};
+export const C0484CarvedOak: React.FC = () => <Cv draw={draw} />;
