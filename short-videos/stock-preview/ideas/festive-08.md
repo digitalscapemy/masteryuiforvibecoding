@@ -1,0 +1,52 @@
+# festive-08: Christmas: suasana agama dan damai (X0351–X0400)
+
+- X0351-BethlehemStarTown: bintang bersinar atas pekan Bethlehem | sinar berdenyut, lampu rumah hidup | padang pasir malam | jauh | papercut berlapis | indigo, emas | kiri
+- X0352-StrawManger: palungan kosong berjerami bercahaya | cahaya bernafas, habuk emas naik | kandang | depan | cahaya chiaroscuro | emas, coklat tua | kiri
+- X0353-StableAnimals: lembu dan keldai berbaring dalam kandang | bernafas, telinga bergerak, lentera | kandang batu | depan | felt diorama | hangat | atas
+- X0354-StarfollowCamels: tiga unta bermuatan tanpa penunggang | berjalan di puncak gumuk mengikut bintang | gurun | sisi | siluet gradient | ungu, emas | atas
+- X0355-ThreeKingsGifts: emas, kemenyan dan mur dalam bekas | asap berpusar, kilau bergerak | kain baldu | depan | still life | emas, zamrud, ungu | atas
+- X0356-HillsideFlock: biri-biri berehat di bukit bawah bintang | bernafas, bintang berputar perlahan | bukit | jauh | pastel kapur | biru, krim | atas
+- X0357-LightWings: sepasang sayap cahaya | bulu mengembang dan melipat | ruang gelap | depan | garis cahaya | putih emas, biru | sisi
+- X0358-DoveBelfryRest: sepasang merpati bertenggek di lengkung menara | mengangguk, mengembang bulu, salji turun | menara loceng | depan | flat elegan | putih, biru, batu | kanan
+- X0359-DoveGlassWindow: merpati dalam tingkap kaca bertingkat | cahaya matahari menyapu panel | gereja | depan | kaca warna | biru, rubi | sisi
+- X0360-SnowChapel: gereja kecil di padang salji | tingkap bercahaya, salji turun | padang | jauh | minimal | putih, kelabu, amber | kiri
+- X0361-CathedralNave: dewan katedral gothik | alur cahaya bergerak, habuk | dalam katedral | satu titik | lukisan perspektif | batu, emas | tengah
+- X0362-FanVaultCeiling: siling kekubah kipas gereja Inggeris | riak cahaya merebak sepanjang rusuk | dalam gereja | dongak | geometri batu simetri | batu krim, emas | corak penuh
+- X0363-ChristingleOrange: oren christingle berlilin, reben merah dan gula-gula | nyalaan, oren berputar perlahan | ambang gereja | depan | gouache | oren, merah, biru | kiri
+- X0364-CandleRiverPath: ribuan lilin kecil menuju gereja | aliran titik cahaya mendaki bukit | bukit malam | jauh | canvas partikel | hitam, amber | atas
+- X0365-MoravianStar: bintang Moravia banyak bucu | berputar 3D bercahaya | beranda | depan | polihedron 3D | putih hangat, biru | kiri
+- X0366-OrganPipesLight: paip organ gereja | gelombang cahaya naik ikut nada | galeri organ | depan | grafik berirama | emas, burgundi | atas
+- X0367-TowerBellsSwing: loceng besar menara | berayun berlawanan, pendakap kayu | menara batu | depan | ukiran etching | gangsa, langit | atas
+- X0368-HymnbookPages: buku nyanyian terbuka dan lilin | halaman kosong menyelak | bangku gereja | depan serong | realistik lembut | krim, kayu | atas
+- X0369-WindowCandleCottage: sebatang lilin di tingkap pondok Ireland | nyalaan berkelip, bayang bingkai di salji | desa senja | depan | flat senja | ungu, amber | kanan
+- X0370-StaveChurchAurora: gereja kayu stave Norway | aurora beralun | gunung salji | bawah | linocut | hijau, hitam | atas
+- X0371-OnionDomeChurch: gereja kayu berkubah bawang | salji jatuh, kubah berkilau | pulau tasik beku | sisi | lacquer folk | hitam, merah, emas | sisi
+- X0372-RockHewnChurch: gereja batu berbentuk salib dalam lubang | bayang bergerak ikut matahari, burung terbang | tanah tinggi Ethiopia | atas isometrik | isometrik batu | terracotta, hijau | sisi
+- X0373-ShepherdCrookLantern: tongkat gembala dengan lentera di salji | lentera berayun, cahaya menyapu, salji | bukit sunyi | depan | kraf emas | emas, biru | kanan
+- X0374-CapizStarLantern: lentera bintang kapis Filipina | warna berkejaran dari pusat | beranda malam | depan | geometri radial | magenta, hijau, kuning | sisi
+- X0375-PeaceFlameLantern: lentera api damai | nyalaan dikongsi ke lilin-lilin | salji | depan | realistik malam | amber, biru | kanan
+- X0376-SilentValley: lembah sunyi bersalji dan satu cahaya | kabus bergerak, salji perlahan | lembah alps | jauh | ink wash | kelabu, biru | atas
+- X0377-DesertWellDawn: telaga batu di gurun fajar | timba turun naik, langit bertukar | gurun | sisi | low-poly | peach, ungu | atas
+- X0378-AncientOliveGrove: pokok zaitun purba | daun bergerak, cahaya emas melalui dahan | bukit Judea | depan | impasto titik | hijau perak, emas | kanan
+- X0379-HilltopCross: salib kayu ringkas di bukit salji | matahari terbit di belakang, kabus | bukit | jauh | minimal gradient | peach, putih | kiri
+- X0380-WaysideShrine: pondok doa kecil tepi laluan gunung | lilin berkelip, salji jatuh dari bumbung | laluan Alps senja | depan | kontras grafik | biru, emas | kiri
+- X0381-SwingingCenser: pedupaan kemenyan berayun | asap mengekor ayunan | ruang gelap | depan | benda bergantung logam | perak, biru asap | sisi
+- X0382-SleepingLamb: anak biri-biri tidur di jerami | bernafas perlahan, lentera berayun | kandang | dekat | cat air lembut | krim, emas | atas
+- X0383-DonkeyToBethlehem: keldai berpelana kosong berjalan | melalui jalan berbatu, parallax bukit | jalan Judea senja | sisi | kolaj kertas koyak | oker, biru | atas
+- X0384-ByzantineStarMosaic: bintang mozek emas | jubin berkilau berombak | apsis | depan | mozek | emas, lapis | corak penuh
+- X0385-GildedManuscript: sempadan manuskrip bersulur dan haiwan | sulur tumbuh, daun emas berkilat | kertas kulit | atas | iluminasi | ultramarin, emas | tengah
+- X0386-WoodcutNativityBarn: kandang dan bintang dalam ukiran kayu | sinar bintang berputar, salji garis | desa | depan | woodcut | hitam, krim, merah | atas
+- X0387-OliveWoodCarving: ukiran bintang daripada kayu zaitun | pahat bergerak, serpihan jatuh | bengkel Bethlehem | atas | tekstur kayu | madu, coklat | kanan
+- X0388-IceChapel: kapel ais lutsinar | cahaya berubah melalui blok ais | Lapland | depan | kaca ais | biru, ungu | atas
+- X0389-VotiveGlassRows: barisan lilin gelas merah | api berkelip berombak | gereja gelap | depan | bokeh realistik | rubi, hitam | atas
+- X0390-StarlineConstellation: buruj membentuk kandang dan palungan | garis bintang bersambung | langit | depan | line art bintang | navy, putih | sisi
+- X0391-ChristmasRoseBloom: bunga hellebore putih di salji | kelopak membuka | salji hutan | dekat | botani | putih, hijau | kiri
+- X0392-WinterHawthorn: dahan hawthorn berbunga pada musim salji | kuntum membuka, salji jatuh | bukit Glastonbury | dekat | papercut 3D | putih, merah, kelabu | kiri
+- X0393-CliffMonastery: biara di tebing atas lautan kabus | kabus mengalir, loceng kecil, burung | tebing | jauh | lukisan asia-eropah gouache | ungu, emas | kiri
+- X0394-LanternRowboat: perahu kayu kecil berlentera menuju kapel pulau | perahu hanyut perlahan, pantulan beriak | tasik malam | serong | pantulan gradient | biru tua, emas | atas
+- X0395-StarOnStaff: bintang kertas berputar atas tongkat | bintang dan rumbai berpusing | jalan kampung Romania | depan | folk kertas | merah, kuning, biru | kanan
+- X0396-RetabloBox: kotak retablo Andes | pintu berbunga terbuka, llama dan bintang bergerak | dinding putih | depan | folk Peru | magenta, turquoise | sisi
+- X0397-EmbroideredSilentNight: pemandangan kandang dalam jahitan | benang menjahit bintang, kilau | gelung sulam | depan | sulaman | navy, krim | kanan
+- X0398-DovesFormStar: kawanan merpati membentuk bintang | berpusar dari bulatan ke bintang | langit | jauh | canvas kawanan | biru, putih | tepi
+- X0399-HeavenlyCloudOpening: awan barok terbuka dengan sinar | cincin awan berputar perlahan, sinar | langit | bawah ke atas | ukiran barok | emas, peach | tengah
+- X0400-OliveWreathEarth: bumi dalam lingkaran daun zaitun | bumi berputar, daun bernafas | ruang putih | depan | flat bersih | hijau, biru | kiri

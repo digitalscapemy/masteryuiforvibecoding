@@ -1,0 +1,52 @@
+# festive-07: Christmas: giring, rusa kutub, cerobong, topi dan but merah, penghantaran (X0301–X0350)
+
+- X0301-SleighAcrossMoon: giring dan rusa melintasi bulan purnama | rusa berlari di udara | langit malam atas pekan | jauh | siluet | biru, kuning pucat | atas
+- X0302-OrnateSleighForest: giring merah berukir meluncur | melalui hutan bersalji dengan parallax | hutan siang | sisi | ilustrasi klasik | merah, putih, emas | atas
+- X0303-ReindeerPortrait: kepala rusa kutub dengan tanduk berlampu | bernafas wap, mengelip, telinga bergerak | latar biru | depan | potret geometri | coklat, biru | sisi
+- X0304-ReindeerMigration: kawanan rusa kutub dari udara | kawanan mengalir melintasi tundra | tundra | tepat atas | top-down minimal | putih, kelabu | kanan
+- X0305-RunwayTakeoff: landasan salji berlampu untuk giring | lampu berlari, giring terapung berlepas | lapangan kutub | belakang perspektif | perspektif sintesis | ungu, jingga | atas
+- X0306-ReindeerStalls: kandang rusa kutub berpintu belah | rusa menjenguk dan mengunyah bergilir | kandang kayu | depan | kartun hangat | kayu, hijau | atas
+- X0307-SkatingReindeer: rusa berluncur ais | melukis angka lapan, kesan bilah | tasik beku | atas serong | storybook | aqua, coklat | kiri
+- X0308-RooftopGiftDrop: barisan cerobong menerima hadiah | hadiah jatuh ke cerobong, asap letus | bumbung bandar | sisi | flat malam | navy, bata | atas
+- X0309-ChimneyShaftLookup: dalam cerobong dilihat ke atas | hadiah berpayung turun, langit bintang | lorong bata | bawah ke atas | perspektif satu titik | bata, biru | tengah
+- X0310-HatOnHook: topi merah bulu putih di penyangkut | pompom berayun, salji luar | koridor kayu | depan | lukisan lembut | merah, hijau tua | kiri
+- X0311-HoppingHats: topi merah melompat sendiri | berbaris melompat meninggalkan lekuk | bukit salji | sisi | kartun ceria | merah, putih | atas
+- X0312-WalkingBoots: sepasang but hitam berjalan sendiri | melangkah, tapak tertinggal | salji petang | sisi | papercut bayang | ungu senja, hitam | atas
+- X0313-BootPolish: but hitam digilap dua berus | berus bergosok, kilau menyapu, buih | bangku kayu | sisi | cahaya hangat vektor | jingga, hitam | kanan
+- X0314-WoodenClogsCarrot: terompah kayu Belanda berisi lobak merah | lobak terhidu hidung rusa, jerami bergerak | ambang pintu | sisi | jubin lukisan | kuning, biru | atas
+- X0315-VelvetBeltBuckle: kain baldu merah dengan tali pinggang hitam | baldu beralun, gesper berkilat | makro kain | makro | tekstil gradient | merah, hitam, emas | corak penuh
+- X0316-MittensClothesline: sarung tangan bulu berkait pada tali | berayun ditiup angin | halaman salji | sisi | benda bergantung knit | merah, putih, biru | bawah
+- X0317-OverloadedSled: kereta luncur kecil dengan timbunan tinggi | timbunan hadiah meliuk ketika meluncur | cerun | sisi | komik lucu | coklat, biru | atas
+- X0318-SleighCockpit: papan pemuka giring dari tempat duduk | tali kekang, kompas berputar, awan bergerak | atas awan | sudut pertama | dieselpunk | loyang, biru malam | atas
+- X0319-SleighPitStop: bengkel giring | giring diangkat, robot mengganti luncur | garaj | isometrik | isometrik | merah, kelabu | atas
+- X0320-SleighBlueprint: pelan teknikal giring | garis terlukis, ukuran bergerak | kertas pelan | tiga pandangan | blueprint | biru, putih | kanan
+- X0321-OrbitGiftTrail: jejak berkilau mengelilingi bumi | ekor cahaya mengorbit glob bertitik | angkasa | jauh | titik 3D canvas | biru, emas | kiri
+- X0322-CompassNorthStar: kompas loyang atas salji | jarum mencari bintang utara, penutup berkilat | salji malam | atas | peta vintaj loyang | sepia, biru | kiri
+- X0323-LetterSorter: mesin menyusun surat | sampul meluncur ke petak-petak | pejabat pos kutub | depan | mekanikal retro | hijau mint, merah | atas
+- X0324-RedMailboxLetters: peti surat merah di salji | sampul terbang berpusar masuk | jalan kampung | depan | watercolor | merah, biru pucat | kanan
+- X0325-GiftParachutes: hadiah berpayung terjun | turun berayun atas lembah | lembah berkampung | jauh | riso | biru, oren | atas
+- X0326-GooseParcelFlight: angsa liar membawa bungkusan kecil | formasi V mengepak sayap | langit senja | sisi | gradasi langit grafik | sian, ungu | bawah
+- X0327-SnowyDeliveryVan: van penghantaran sarat hadiah | roda berputar, kotak melantun di bumbung | jalan gunung | sisi | flat retro poster | kuning, teal | atas
+- X0328-ParcelSpiralChute: gelongsor lingkaran hadiah | hadiah meluncur turun berputar | pusat penghantaran | depan | ilustrasi heliks | teal, kuning | sisi
+- X0329-AirshipParcels: kapal udara penghantar hadiah | terapung, menurunkan bakul | atas awan jingga | sisi | steampunk | tembaga, peach | atas
+- X0330-HearthSnackPlate: pinggan biskut, susu dan lobak di perapian | gigitan berkurang dan penuh semula | tepi perapian | depan dekat | lukisan malam | hangat, biru | atas
+- X0331-TracksInSnow: kesan kuku dan luncur giring | tapak muncul satu demi satu | salji bulan | tepat atas | top-down bertekstur | biru, putih | kanan
+- X0332-ParkedRoofSleigh: giring parkir atas bumbung | rusa menunggu, lampu tingkap, salji jatuh | bumbung pondok | depan | woodblock malam | indigo, kuning | atas
+- X0333-HarnessBells: tali kulit berloceng giring | loceng bergetar berturut-turut | latar gelap | makro | logam realistik | loyang, merah | atas
+- X0334-ReindeerCarouselPaper: lampion silinder dengan rusa berputar | siluet rusa berlari di dinding kertas | bilik gelap | depan | lampion bayang | amber, hitam | kiri
+- X0335-OrigamiReindeer: helaian kertas melipat jadi rusa | facet melipat dan terbuka | latar lembut | depan | origami | teal, putih | kanan
+- X0336-KnitReindeerSweater: corak rusa pada kait bulu | piksel kait berlari | kain kait | depan | knit | merah, krim | corak penuh
+- X0337-SleighCoaster: landasan roller coaster giring | giring meluncur gelung | taman salji | sisi | line art tebal | merah jambu, biru | atas
+- X0338-CanyonSleigh: giring terbang dalam ngarai batu merah | dinding ngarai bergerak lapisan | ngarai bersalji | belakang | low-poly | oren, ungu | atas
+- X0339-ReindeerGym: rusa berlatih di treadmill | berlari, dumbel, titisan peluh | gim | sisi | kartun lucu | biru, koral | kanan
+- X0340-WobblyHatTower: menara topi merah bertindan | bergoyang dan mengimbang | studio | depan | minimal 3D-look | merah, peach | sisi
+- X0341-PompomWinder: mesin pelilit benang membuat pompom topi | benang melilit, pompom mengembang | bengkel | sisi | line art vintaj | merah, hitam, krim | atas
+- X0342-SpectaclesAndList: cermin mata bulat, senarai panjang dan pena bulu | pena menanda, gulungan bergerak, lilin | meja tulis | atas serong | still life | emas, kayu | kanan
+- X0343-MidnightClockSleigh: menara jam tengah malam | jarum bergerak, giring kecil mengitari | dataran | depan | siluet kertas | navy, emas | sisi
+- X0344-PeppermintNorthPole: tiang kutub berjalur berputar | jalur memutar, bintang kutub, beruang duduk | kutub utara | depan | minimal geometri | merah, putih, teal | kiri
+- X0345-PenguinBucketBrigade: barisan penguin menghulur hadiah | hadiah berpindah dari penguin ke penguin | tebing ais | sisi | flat comel | biru, hitam, oren | atas
+- X0346-PolarBearHauler: beruang kutub menarik kereta muatan hadiah | berjalan berat, muatan bergoyang | padang ais | sisi | lukisan kaki langit | ungu, putih | atas
+- X0347-GiftSnowmobile: motosalji menarik treler hadiah | trek berputar, melompat bukit | bukit salji | sisi | speed-line anime | biru elektrik, merah | atas
+- X0348-GondolaPresents: kereta kabel mengangkut hadiah | gondola bergerak sepanjang kabel | gunung Alps | jauh | poster pelancongan | biru, merah | atas
+- X0349-ReindeerWeathervane: penunjuk angin bentuk rusa | berputar oleh angin, awan bergerak | puncak bumbung | bawah | siluet tembaga | hijau tembaga, senja | kiri
+- X0350-NeonReindeerSign: papan neon rusa melompat | tiub menyala bergilir tiga pose | dinding bata | depan | neon | merah jambu, biru | kiri

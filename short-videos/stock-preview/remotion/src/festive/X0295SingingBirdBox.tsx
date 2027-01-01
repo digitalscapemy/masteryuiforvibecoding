@@ -1,0 +1,35 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+
+const N = (n: number) => Array.from({length: n}, (_, i) => i);
+const cl = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const fr = (v: number) => ((v % 1) + 1) % 1;
+/** Peralihan licin 0..1 dari a ke b. */
+const seg = (t: number, a: number, b: number) => { const k = cl((t - a) / (b - a)); return k * k * (3 - 2 * k); };
+/** Naik a..b, tahan, turun c..d. */
+const win = (t: number, a: number, b: number, c: number, d: number) => seg(t, a, b) - seg(t, c, d);
+const lp = (a: number, b: number, k: number) => a + (b - a) * k;
+const Stops = (s: string) => s.split(',').map((q, i) => { const [o, c, a] = q.trim().split(' '); return <stop key={i} offset={o} stopColor={c} stopOpacity={a ?? 1} />; });
+/** Gradient linear: s = "offset warna [opacity], ..."; v menegak; d = "x1 y1 x2 y2". */
+const G: React.FC<{id: string; s: string; v?: boolean; d?: string; u?: boolean}> = ({id, s, v, d, u}) => { const [x1, y1, x2, y2] = d ? d.split(' ') : v ? [0, 0, 0, 1] : [0, 0, 1, 0]; return <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{Stops(s)}</linearGradient>; };
+const R: React.FC<{id: string; s: string; x?: number; y?: number; r?: number; u?: boolean}> = ({id, s, x = 0.5, y = 0.5, r = 0.5, u}) => <radialGradient id={id} cx={x} cy={y} r={r} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{Stops(s)}</radialGradient>;
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <AbsoluteFill style={{background: bg}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>{children}</svg></AbsoluteFill>;
+const rot = (a: number, x = 0, y = 0) => `rotate(${a.toFixed(2)} ${x} ${y})`;
+const tr = (x: number, y: number, s = 1, r = 0) => `translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${r.toFixed(2)}) scale(${s.toFixed(4)})`;
+
+/** kotak burung mekanikal berenamel | penutup terbuka, burung kecil berputar mengepak | meja solek | depan | enamel hiasan | hijau sage, emas | sisi */
+export const X0295SingingBirdBox: React.FC = () => {
+  const t = useT();
+  const o = win(t, 0.06, 0.22, 0.76, 0.94), cx = 960, by = 850, ty = 600, a = Math.sin(TAU * 3 * t) * 0.9, fl = wave(t, 16), fx = Math.cos(a) >= 0 ? 1 : -1, lh = o * 1.75, rise = seg(o, 0.45, 1), hd = 9 * wave(t, 8);
+  const sc = (x: number, y: number, s: number, f: number) => <g transform={`translate(${x} ${y}) scale(${s * f} ${s})`} fill="none" stroke="url(#go)" strokeWidth={8} strokeLinecap="round"><path d="M0 0Q50 -60 110 -30Q140 10 100 26Q70 24 80 2M10 6Q60 30 56 76Q36 104 14 84M110 -30Q160 -50 190 -14" /><path d="M150 -34q14 -26 38 -22q-6 26 -38 22z" fill="#e9bd58" stroke="none" /></g>;
+  return <Sv bg="#dfe6d2"><defs><R id="b" y={0.5} r={0.8} s="0 #fbfbf0, .55 #e0e8d2, 1 #9db093" /><G id="go" d="0 0 1 1" s="0 #fff3c0, .45 #d9a83c, 1 #8f6414" /><G id="en" v s="0 #8fb59a, .5 #5f8f78, 1 #38604f" /><R id="in" s="0 #c98a3a, 1 #5c3a12" /><R id="bd" x={0.4} y={0.3} r={0.8} s="0 #8fe0d8, .5 #2f9fa8, 1 #1a5a78" /></defs><rect width={W} height={H} fill="url(#b)" />{N(13).map((i) => <path key={i} d={`M${i * 160} 0Q${i * 160 + 50} 270 ${i * 160} 540T${i * 160} 1080`} stroke="#fff" strokeWidth={5} fill="none" opacity={0.35} />)}
+    <rect y={900} width={W} height={180} fill="#b7c4a6" /><rect y={900} width={W} height={10} fill="#eef2e2" /><ellipse cx={cx} cy={916} rx={470} ry={34} fill="#4f5f48" opacity={0.4} />
+    {[[-330, 1], [330, -1], [-180, 1], [180, -1]].map(([x, s], i) => <path key={i} d={`M${cx + x} 840Q${cx + x - 26 * s} 880 ${cx + x - 50 * s} 904Q${cx + x} 916 ${cx + x + 26 * s} 850Z`} fill="url(#go)" />)}
+    <path d={`M${cx - 400} ${ty + 20}H${cx + 400}Q${cx + 420} 760 ${cx + 370} ${by}H${cx - 370}Q${cx - 420} 760 ${cx - 400} ${ty + 20}Z`} fill="url(#en)" stroke="url(#go)" strokeWidth={12} />{sc(cx + 40, 740, 1.25, 1)}{sc(cx - 40, 740, 1.25, -1)}<ellipse cx={cx} cy={740} rx={60} ry={70} fill="#fffaf0" stroke="url(#go)" strokeWidth={8} /><g transform={tr(cx, 742)}>{N(6).map((i) => <ellipse key={i} cy={-20} rx={12} ry={19} fill="#e59aa8" transform={rot(i * 60)} />)}<circle r={9} fill="#e9bd58" /></g><path d={`M${cx - 420} ${ty - 8}H${cx + 420}V${ty + 30}H${cx - 420}ZM${cx - 386} ${by - 14}H${cx + 386}V${by + 12}H${cx - 386}Z`} fill="url(#go)" />
+    <ellipse cx={cx} cy={ty - 4} rx={400} ry={62} fill="#6d9a82" stroke="url(#go)" strokeWidth={9} />{N(20).map((i) => { const q = (i / 20) * TAU; return <circle key={i} cx={cx + 340 * Math.cos(q)} cy={ty - 4 + 50 * Math.sin(q)} r={6} fill="#fff3c0" />; })}<ellipse cx={cx} cy={ty - 6} rx={215} ry={36} fill="url(#in)" stroke="url(#go)" strokeWidth={8} />
+    {(() => { const c = Math.cos(lh), hy = ty - 36, ry = Math.max(6, Math.abs(Math.sin(lh)) * 190 + Math.abs(c) * 32), top = lh > 0.02; return <g><ellipse cx={cx} cy={lp(ty - 10, hy - ry, o)} rx={214} ry={lp(34, ry, o)} fill={o > 0.5 ? '#e9d8a8' : '#5f8f78'} stroke="url(#go)" strokeWidth={10} />{o > 0.5 && <ellipse cx={cx} cy={hy - ry} rx={180} ry={ry - 22} fill="#f6ecd0" stroke="#d9a83c" strokeWidth={4} opacity={(o - 0.5) * 2} />}{top && null}</g>; })()}
+    {rise > 0.01 && <g transform={`translate(${cx} ${ty + 20 - 74 * rise}) scale(${0.4 + 0.6 * rise})`}><path d="M0 60V-24" stroke="url(#go)" strokeWidth={9} /><g transform={`translate(0 ${-50 + 3 * wave(t, 8)}) scale(${fx * (0.45 + 0.55 * Math.abs(Math.cos(a)))} 1)`}><path d="M-60 14Q-140 24 -186 70Q-120 74 -46 44Z" fill="#1a5a78" /><path d="M-58 22Q-130 44 -168 92Q-96 82 -40 46Z" fill="#e0b04a" /><path d="M-76 10Q-70 -56 10 -54Q66 -54 70 -6Q56 54 -10 54Q-60 50 -76 10Z" fill="url(#bd)" /><path d="M10 46Q60 40 68 -4Q40 20 -6 24Z" fill="#f2c9a0" /><g transform={rot(-hd, 50, -40)}><circle cx={56} cy={-56} r={40} fill="url(#bd)" /><path d={`M90 -66L132 ${-60 - 5 * Math.max(0, wave(t, 16))}L90 -52Z`} fill="#e0b04a" /><path d={`M90 -52L128 ${-52 + 9 * Math.max(0, wave(t, 16))}L88 -44Z`} fill="#b9842a" /><circle cx={66} cy={-62} r={8} fill="#1c1420" /><circle cx={64} cy={-65} r={3} fill="#fff" /><path d="M36 -90Q28 -120 46 -126Q44 -106 54 -94Z" fill="#e59aa8" /></g><g transform={`translate(-10 -20) rotate(${-26 + 44 * fl})`}><path d="M0 0Q-30 -110 -120 -132Q-110 -60 -40 14Z" fill="#2f9fa8" /><path d="M-10 -10Q-40 -80 -96 -104M-20 0Q-50 -50 -96 -66" stroke="#d9f5f0" strokeWidth={6} fill="none" strokeLinecap="round" /><path d="M0 0Q-20 -60 -60 -80Q-60 -30 -30 10Z" fill="#e0b04a" /></g></g></g>}
+    {N(8).map((i) => { const k = fr(i / 8 + t * 2); return <g key={i} transform={tr(cx + (i % 2 ? 1 : -1) * (150 + 260 * k), 430 - 230 * k + 30 * Math.sin(k * 8 + i), 0.9, 14 * Math.sin(k * 9))} opacity={rise * Math.sin(k * Math.PI)}><ellipse rx={15} ry={11} fill="#b9842a" transform="rotate(-20)" /><path d={i % 3 ? 'M13 -3V-60Q34 -50 30 -26' : 'M13 -3V-60H50V-10'} stroke="#b9842a" strokeWidth={6} fill="none" />{i % 3 ? null : <ellipse cx={37} cy={-8} rx={15} ry={11} fill="#b9842a" transform="rotate(-20 37 -8)" />}</g>; })}
+  </Sv>;
+};

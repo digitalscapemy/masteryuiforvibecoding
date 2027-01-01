@@ -1,0 +1,23 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W, wave} from '../lib';
+
+const N = (n: number) => Array.from({length: n}, (_, i) => i);
+const P = (pts: number[][], z = true) => 'M' + pts.map((p) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join('L') + (z ? 'Z' : '');
+const Stops = (s: string) => s.split(',').map((q, i) => { const [o, c, a] = q.trim().split(' '); return <stop key={i} offset={o} stopColor={c} stopOpacity={a ?? 1} />; });
+const R: React.FC<{id: string; s: string; x?: number; y?: number; r?: number; u?: boolean}> = ({id, s, x = 0.5, y = 0.5, r = 0.5, u}) => <radialGradient id={id} cx={x} cy={y} r={r} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{Stops(s)}</radialGradient>;
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <AbsoluteFill style={{background: bg}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>{children}</svg></AbsoluteFill>;
+
+/** mainan tumbler beruang, ayam dan landak | bergoyang dan tegak semula | lantai | sisi | geometri Bauhaus | primer lembut | atas */
+export const X0270TumblerToys: React.FC = () => {
+  const t = useT();
+  const Tb = (x: number, R0: number, a: number, c: string, body: React.ReactNode, k: number) => <g key={k}><ellipse cx={x + a * 1.4} cy={906} rx={R0 * 0.86} ry={17} fill="#7a5a3a" opacity={0.35} /><g transform={`translate(${x + (a * Math.PI * R0) / 180} ${900 - R0}) rotate(${a})`}><clipPath id={`t${k}`}><circle r={R0} /></clipPath><circle r={R0} fill={c} /><g clipPath={`url(#t${k})`}><path d={`M0 ${-R0}H${R0}V${R0}H0Z`} fill="#000" opacity={0.1} /><rect x={-R0} y={R0 * 0.34} width={2 * R0} height={R0} fill="#fbf0d8" /><rect x={-R0} y={R0 * 0.34} width={2 * R0} height={18} fill="#1f2a3c" />{N(6).map((i) => <circle key={i} cx={-R0 * 0.75 + i * R0 * 0.3} cy={R0 * 0.62} r={R0 * 0.07} fill={i % 2 ? '#e5483a' : '#2f6fb0'} />)}</g>{body}</g></g>;
+  const Ey = (x: number, y: number, r = 11) => <><circle cx={-x} cy={y} r={r} fill="#1f2a3c" /><circle cx={x} cy={y} r={r} fill="#1f2a3c" /></>;
+  return <Sv bg="#f6e6c6"><defs><R id="b" y={0.5} r={0.85} s="0 #fff6e2, .6 #f7e6c4, 1 #e0bd88" /></defs><rect width={W} height={H} fill="url(#b)" />
+    <circle cx={300} cy={260} r={150} fill="#2f6fb0" opacity={0.16} /><path d="M1500 100H1780V380Z" fill="#e5483a" opacity={0.16} /><path d="M860 60A200 200 0 0 1 1260 60Z" fill="#f2b632" opacity={0.3} />{N(5).map((i) => <path key={i} d={`M1100 ${330 + i * 26}H1400`} stroke="#1f2a3c" strokeWidth={6} opacity={0.12} />)}<path d="M80 480l60 60l60 -60l60 60" stroke="#e5483a" strokeWidth={14} fill="none" opacity={0.25} />
+    <rect y={900} width={W} height={180} fill="#e0a868" /><rect y={900} width={W} height={10} fill="#f5cd96" />{N(4).map((i) => <path key={i} d={`M0 ${940 + i * 40}H1920`} stroke="#c48a4c" strokeWidth={4} />)}
+    {Tb(360, 180, 19 * wave(t, 2), '#c9783a', <g><circle cy={-240} r={116} fill="#d98c4a" /><path d="M0 -356A116 116 0 0 1 0 -124Z" fill="#c9783a" />{[-1, 1].map((s) => <g key={s}><circle cx={s * 88} cy={-330} r={38} fill="#c9783a" /><circle cx={s * 88} cy={-330} r={19} fill="#fbe2b8" /></g>)}<ellipse cy={-206} rx={48} ry={38} fill="#fbe2b8" /><path d="M-17 -224H17L0 -202Z" fill="#1f2a3c" />{Ey(44, -258)}<path d="M-18 -190Q0 -174 18 -190" stroke="#1f2a3c" strokeWidth={6} fill="none" strokeLinecap="round" /><path d="M-90 -140H90L70 -112H-70Z" fill="#e5483a" /></g>, 0)}
+    {Tb(950, 200, 23 * wave(t, 2, 0.3), '#f2b632', <g><path d="M-196 -40Q-320 -120 -290 -280Q-230 -200 -150 -150Z" fill="#2f6fb0" /><path d="M-180 -80Q-260 -190 -200 -310Q-150 -220 -110 -170Z" fill="#e5483a" /><path d="M-130 -130L-60 -330Q0 -420 80 -330L120 -130Z" fill="#fff3da" /><path d="M0 -370Q60 -380 80 -330L120 -130H0Z" fill="#000" opacity={0.07} /><path d="M-50 -350Q-70 -430 -14 -410Q0 -460 36 -414Q84 -430 76 -344Z" fill="#e5483a" /><path d="M86 -316L160 -288L88 -262Z" fill="#f08a2c" /><path d="M76 -256Q100 -200 70 -196Q46 -206 60 -256Z" fill="#e5483a" /><circle cx={44} cy={-310} r={14} fill="#1f2a3c" /><path d="M-60 -60A80 80 0 0 0 60 -20L-20 -110Z" fill="#2f6fb0" /></g>, 1)}
+    {Tb(1600, 172, 17 * wave(t, 3, 0.15), '#2f8f7a', <g><path d={P([...N(19).map((i) => { const a = Math.PI * (1.08 + (i / 18) * 0.84), r = i % 2 ? 190 : 140; return [r * Math.cos(a), -170 + r * Math.sin(a)]; }), [110, -110], [-110, -110]])} fill="#6b4630" /><circle cy={-180} r={108} fill="#f5d8a8" /><path d="M0 -288A108 108 0 0 1 0 -72Z" fill="#e8c48c" /><circle cy={-166} r={20} fill="#1f2a3c" />{Ey(46, -206)}<circle cx={-70} cy={-160} r={17} fill="#f29a8a" /><circle cx={70} cy={-160} r={17} fill="#f29a8a" /><path d="M-20 -128Q0 -110 20 -128" stroke="#1f2a3c" strokeWidth={6} fill="none" strokeLinecap="round" /></g>, 2)}
+  </Sv>;
+};

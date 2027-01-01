@@ -1,0 +1,34 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, useT, W, wave} from '../lib';
+
+const N = (n: number) => Array.from({length: n}, (_, i) => i);
+const cl = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const fr = (v: number) => ((v % 1) + 1) % 1;
+/** Peralihan licin 0..1 dari a ke b. */
+const seg = (t: number, a: number, b: number) => { const k = cl((t - a) / (b - a)); return k * k * (3 - 2 * k); };
+const lp = (a: number, b: number, k: number) => a + (b - a) * k;
+const mix = (a: string, b: string, k: number) => { const p = (h: string, i: number) => parseInt(h.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lp(p(a, i), p(b, i), cl(k))).toString(16).padStart(2, '0')).join(''); };
+/** Senarai n nombor rawak tetap, k lajur. */
+const rnd = (s: number, n: number, k = 4) => { const r = mulberry32(s); return N(n).map(() => N(k).map(() => r())); };
+const Stops = (s: string) => s.split(',').map((q, i) => { const [o, c, a] = q.trim().split(' '); return <stop key={i} offset={o} stopColor={c} stopOpacity={a ?? 1} />; });
+/** Gradient linear: s = "offset warna [opacity], ..."; v menegak; d = "x1 y1 x2 y2". */
+const G: React.FC<{id: string; s: string; v?: boolean; d?: string; u?: boolean}> = ({id, s, v, d, u}) => { const [x1, y1, x2, y2] = d ? d.split(' ') : v ? [0, 0, 0, 1] : [0, 0, 1, 0]; return <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{Stops(s)}</linearGradient>; };
+const R: React.FC<{id: string; s: string; x?: number; y?: number; r?: number; u?: boolean}> = ({id, s, x = 0.5, y = 0.5, r = 0.5, u}) => <radialGradient id={id} cx={x} cy={y} r={r} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{Stops(s)}</radialGradient>;
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <AbsoluteFill style={{background: bg}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>{children}</svg></AbsoluteFill>;
+
+/** buku nyanyian terbuka dan lilin | halaman kosong menyelak | bangku gereja | depan serong | realistik lembut | krim, kayu | atas */
+export const X0368HymnbookPages: React.FC = () => {
+  const t = useT();
+  const cx = 830, by = 800, wd = 470, pg = (a: number) => { const ex = cx + wd * Math.cos(a), ey = by - 30 - 400 * Math.sin(a), bend = 90 * Math.sin(a), e2 = ex + 70 - 0; void e2; return {ex, ey, bend}; };
+  const Pg: React.FC<{k: number}> = ({k}) => { const a = k * Math.PI, {ex, ey, bend} = pg(a), dx = 84, dy = -230, q1 = cx + wd * 0.5 * Math.cos(a) - bend * 0.9, q2 = by - 40 - 250 * Math.sin(a) - 46; const f = k < 0.5; return <g opacity={Math.min(1, k * 60, (1 - k) * 60)}><path d={`M${cx} ${by - 4}Q${q1} ${q2} ${ex} ${ey}L${ex + dx} ${ey + dy}Q${q1 + dx} ${q2 + dy} ${cx + dx} ${by - 4 + dy}Z`} fill={mix(f ? '#fff6e2' : '#f0dfc0', '#c9ac80', 0.55 * Math.sin(a) * (f ? 0.6 : 1))} stroke="#c9ac80" strokeWidth={2.5} />{N(7).map((i) => { const u = 0.16 + i * 0.11; return <path key={i} d={`M${lp(cx, cx + dx, u) + (ex - cx) * 0.1} ${lp(by - 4, by - 4 + dy, u) + (ey - by) * 0.1 - 10 * (1 - Math.sin(a))}Q${q1 + dx * u} ${q2 + dy * u + 8} ${ex + dx * u - (ex - cx) * 0.08} ${ey + dy * u - (ey - by) * 0.08}`} stroke="#d9c39a" strokeWidth={3} fill="none" opacity={0.6} />; })}</g>; };
+  const fk = 0.05 * wave(t, 7) + 0.04 * wave(t, 12, 0.3);
+  return <Sv bg="#2b1a10"><defs><R id="b" u x={1480} y={470} r={1250} s="0 #a8703a, .3 #6b4222, .7 #331d10, 1 #1a0e08" /><G id="w" v s="0 #a86a38, .15 #8a5228, 1 #4a2812" /><R id="g" s="0 #fff6d0 .95, .1 #ffe09a .6, .4 #ffbf5a .18, 1 #ffb040 0" /><G id="c" s="0 #d9c39a, .35 #fffaf0, 1 #c9ac80" /><G id="pl" s="0 #f3e3c4, .7 #fff8ea, 1 #d9c39a" /><G id="pr" s="0 #d3bb8e, .2 #fff8ea, 1 #f6e7c9" /></defs><rect width={W} height={H} fill="url(#b)" />
+    {N(7).map((i) => <g key={i}><path d={`M${i * 320 - 30} 620V250Q${i * 320 - 30} 196 ${i * 320 + 110} 170Q${i * 320 + 250} 196 ${i * 320 + 250} 250V620Z`} fill="none" stroke="#1f1009" strokeWidth={11} opacity={0.45} transform="translate(0 20)" /></g>)}<path d="M0 560H1920V640H0Z" fill="#3a2010" /><path d="M0 560H1920V572H0Z" fill="#c98a4a" opacity={0.6} /><path d="M0 640H1920V1080H0Z" fill="url(#w)" />{rnd(5, 34, 4).map((q, i) => <path key={i} d={`M${q[0] * 1700 - 100} ${660 + q[1] * 400}q200 ${(q[2] - 0.5) * 30} ${400 + q[3] * 400} 0`} stroke={i % 2 ? '#3a1e0c' : '#c98a4a'} strokeWidth={4} fill="none" opacity={0.3} />)}
+    <circle cx={1480} cy={440} r={720} fill="url(#g)" opacity={0.8 + fk} /><ellipse cx={870} cy={846} rx={600} ry={46} fill="#1a0c05" opacity={0.6} />
+    <path d={`M${cx - wd - 30} 826L${cx - wd + 54} 560H${cx + wd + 114}L${cx + wd + 30} 826Q${cx} 870 ${cx - wd - 30} 826Z`} fill="#6b1624" stroke="#3a0a12" strokeWidth={5} />{N(5).map((i) => <path key={i} d={`M${cx - wd - 6 + i * 3} ${820 - i * 7}Q${cx - 200} ${790 - i * 7} ${cx} ${826 - i * 5}Q${cx + 200} ${790 - i * 7} ${cx + wd + 6 - i * 3} ${820 - i * 7}`} stroke={i % 2 ? '#c9ac80' : '#f3e3c4'} strokeWidth={8} fill="none" />)}
+    <path d={`M${cx} ${by - 4}Q${cx - 240} ${by - 80} ${cx - wd} ${by - 30}L${cx - wd + 84} ${by - 260}Q${cx - 156} ${by - 310} ${cx + 84} ${by - 234}Z`} fill="url(#pl)" /><path d={`M${cx} ${by - 4}Q${cx + 240} ${by - 80} ${cx + wd} ${by - 30}L${cx + wd + 84} ${by - 260}Q${cx + 324} ${by - 310} ${cx + 84} ${by - 234}Z`} fill="url(#pr)" />{[-1, 1].map((s) => N(7).map((i) => { const u = 0.14 + i * 0.115, x = cx + 84 * u, y = by - 4 - 230 * u; return <path key={`${s}${i}`} d={`M${x + s * 46} ${y - 16}Q${x + s * 240} ${y - 74} ${x + s * 424} ${y - 34}`} stroke="#d9c39a" strokeWidth={3.5} fill="none" opacity={0.7} />; }))}
+    {[0, 0.5].map((o) => { const k = fr(t + o), q = seg(k, 0.1, 0.8); return q > 0 && q < 1 ? <Pg key={o} k={q} /> : null; })}<path d={`M${cx + 4} ${by + 4}L${cx + 84} ${by - 234}`} stroke="#a88a5c" strokeWidth={4} opacity={0.6} /><path d={`M${cx + 30} ${by - 60}Q${cx + 26} ${by + 30} ${cx - 10} ${by + 120 + 4 * wave(t, 2)}L${cx + 14} ${by + 112 + 4 * wave(t, 2)}L${cx + 34} ${by + 128 + 4 * wave(t, 2)}Q${cx + 54} ${by + 30} ${cx + 50} ${by - 90}Z`} fill="#c9973a" />
+    <ellipse cx={1480} cy={842} rx={150} ry={26} fill="#1a0c05" opacity={0.55} /><path d="M1360 800Q1480 850 1600 800L1584 832Q1480 868 1376 832Z" fill="#b9862e" /><ellipse cx={1480} cy={800} rx={120} ry={22} fill="#e9bd5a" /><rect x={1432} y={530} width={96} height={272} rx={10} fill="url(#c)" /><ellipse cx={1480} cy={532} rx={48} ry={12} fill="#ffe7b0" /><path d="M1434 536Q1440 620 1452 640Q1464 620 1462 560ZM1510 540Q1516 590 1524 600L1528 540Z" fill="#fffdf4" /><path d="M1480 532V506" stroke="#2b1a10" strokeWidth={6} /><g transform={`translate(1480 514) rotate(${3 * wave(t, 3)}) scale(${1 + fk} ${1.15 - fk * 2})`}><path d="M0 0Q-38 -36 0 -128Q38 -36 0 0Z" fill="#ffab2e" /><path d="M0 -4Q-22 -32 0 -90Q22 -32 0 -4Z" fill="#fff6c0" /></g>
+  </Sv>;
+};

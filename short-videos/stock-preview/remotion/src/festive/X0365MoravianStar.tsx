@@ -1,0 +1,30 @@
+import React, {useRef, useLayoutEffect} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const N = (n: number) => Array.from({length: n}, (_, i) => i);
+const cl = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const lp = (a: number, b: number, k: number) => a + (b - a) * k;
+const mix = (a: string, b: string, k: number) => { const p = (h: string, i: number) => parseInt(h.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lp(p(a, i), p(b, i), cl(k))).toString(16).padStart(2, '0')).join(''); };
+/** Senarai n nombor rawak tetap, k lajur. */
+const rnd = (s: number, n: number, k = 4) => { const r = mulberry32(s); return N(n).map(() => N(k).map(() => r())); };
+/** Kanvas 4K deterministik; dilukis semula setiap frame, koordinat 1920x1080. */
+const Cv: React.FC<{draw: (c: CanvasRenderingContext2D) => void; style?: React.CSSProperties}> = ({draw, style}) => { const ref = useRef<HTMLCanvasElement>(null); useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); c.globalAlpha = 1; draw(c); }); return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', left: 0, top: 0, width: W, height: H, ...style}} />; };
+/** Salji/zarah: [x, y, saiz, opacity] jatuh berkala n butir. */
+const fall = (t: number, s: number, n: number, x0 = 0, x1 = 1920, y0 = -20, y1 = 1100, sway = 30) => rnd(s, n, 5).map(([a, b, c, d, e]) => { const k = fr(b + t * (1 + Math.floor(d * 2))), q = Math.min(1, k * 8, (1 - k) * 8); return [lp(x0, x1, a) + sway * Math.sin(TAU * (t * (1 + Math.floor(e * 2)) + c)), lp(y0, y1, k), 1.5 + c * 4, q]; });
+
+/** bintang Moravia banyak bucu | berputar 3D bercahaya | beranda | depan | polihedron 3D | putih hangat, biru | kiri */
+export const X0365MoravianStar: React.FC = () => {
+  const t = useT();
+  const draw = (c: CanvasRenderingContext2D) => { let g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#0f1c44'); g.addColorStop(1, '#2f4f8c'); c.fillStyle = g; c.fillRect(0, 0, W, H); const cx = 1340, cy = 530;
+    c.fillStyle = '#e9eef8'; c.fillRect(0, 940, W, 140); c.fillStyle = '#1f3468'; for (let i = 0; i < 14; i++) { const x = i * 150 - 20, h = 110 + ((i * 67) % 120); c.beginPath(); c.moveTo(x, 944); c.lineTo(x + 75, 944 - h); c.lineTo(x + 150, 944); c.fill(); } c.fillStyle = '#dfe8f8'; c.beginPath(); c.moveTo(0, 950); c.quadraticCurveTo(480, 900, 960, 944); c.quadraticCurveTo(1440, 980, W, 926); c.lineTo(W, H); c.lineTo(0, H); c.fill();
+    fall(t, 5, 130).forEach((q) => { c.globalAlpha = q[3] * 0.8; c.fillStyle = '#fff'; c.beginPath(); c.arc(q[0], q[1], q[2], 0, TAU); c.fill(); }); c.globalAlpha = 1;
+    c.fillStyle = '#3f2c22'; c.fillRect(0, 0, W, 74); c.fillStyle = '#5c4232'; for (let i = 0; i < 16; i++) c.fillRect(i * 122, 0, 114, 62); c.fillStyle = '#f3f7ff'; c.beginPath(); c.moveTo(0, 0); for (let i = 0; i <= 24; i++) c.lineTo(i * 80, 12 + ((i * 29) % 17)); c.lineTo(W, 0); c.fill(); c.fillStyle = '#4a3428'; c.fillRect(1790, 60, 74, 900); c.fillStyle = '#6b4e3c'; c.fillRect(1800, 60, 22, 900);
+    const b = 0.9 + 0.1 * wave(t, 2); g = c.createRadialGradient(cx, cy, 40, cx, cy, 660); g.addColorStop(0, `rgba(255,232,170,${0.75 * b})`); g.addColorStop(0.4, `rgba(255,210,130,${0.25 * b})`); g.addColorStop(1, 'rgba(255,200,110,0)'); c.fillStyle = g; c.fillRect(cx - 660, 0, W, H); c.strokeStyle = '#1a1420'; c.lineWidth = 5; c.beginPath(); c.moveTo(cx, 70); c.lineTo(cx, cy - 60); c.stroke();
+    const th = t * TAU, ry = (v: number[]) => { const [x, y, z] = v, X = x * Math.cos(th) + z * Math.sin(th), Z = -x * Math.sin(th) + z * Math.cos(th), a = 0.3; return [X, y * Math.cos(a) - Z * Math.sin(a), y * Math.sin(a) + Z * Math.cos(a)]; }, nm = (v: number[]) => { const l = Math.hypot(...v); return v.map((q) => q / l); }, cr = (a: number[], d: number[]) => [a[1] * d[2] - a[2] * d[1], a[2] * d[0] - a[0] * d[2], a[0] * d[1] - a[1] * d[0]]; const F: {p: number[][]; z: number; s: number; tip: number}[] = [];
+    for (const X of [-1, 0, 1]) for (const Y of [-1, 0, 1]) for (const Z of [-1, 0, 1]) { const m = Math.abs(X) + Math.abs(Y) + Math.abs(Z); if (!m) continue; const d = nm([X, Y, Z]), up = Math.abs(d[1]) > 0.9 ? [1, 0, 0] : [0, 1, 0], u = nm(cr(up, d)), v = cr(d, u), n = m === 3 ? 3 : 4, rb = m === 3 ? 48 : 58, len = m === 1 ? 372 : m === 2 ? 318 : 290, tip = ry(d.map((q) => q * len)), base = N(n).map((k) => { const a = (k / n) * TAU + Math.PI / n; return ry([0, 1, 2].map((i) => d[i] * 112 + (u[i] * Math.cos(a) + v[i] * Math.sin(a)) * rb)); }); base.forEach((p, k) => { const q = base[(k + 1) % n], e1 = [q[0] - p[0], q[1] - p[1], q[2] - p[2]], e2 = [tip[0] - p[0], tip[1] - p[1], tip[2] - p[2]], nn = nm(cr(e1, e2)); if (nn[2] < 0) return; F.push({p: [p, q, tip], z: p[2] + q[2] + tip[2], s: nn[0] * -0.35 + nn[1] * -0.45 + nn[2] * 0.6, tip: tip[2]}); }); }
+    F.sort((a, d) => a.z - d.z).forEach((f) => { const k = 900, pj = f.p.map((p) => [cx + (p[0] * k) / (k - p[2]), cy + (p[1] * k) / (k - p[2])]), bm = [(pj[0][0] + pj[1][0]) / 2, (pj[0][1] + pj[1][1]) / 2], sh = cl(0.5 + f.s * 0.5), gr = c.createLinearGradient(bm[0], bm[1], pj[2][0], pj[2][1]); gr.addColorStop(0, mix('#ffd27a', '#fff8de', sh)); gr.addColorStop(1, mix('#d8a86a', '#fffdf4', sh)); c.fillStyle = gr; c.strokeStyle = 'rgba(168,110,40,.55)'; c.lineWidth = 2; c.lineJoin = 'round'; c.beginPath(); pj.forEach((p, i) => (i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); c.fill(); c.stroke(); });
+    g = c.createRadialGradient(cx, 960, 0, cx, 960, 420); g.addColorStop(0, `rgba(255,214,130,${0.5 * b})`); g.addColorStop(1, 'rgba(255,214,130,0)'); c.save(); c.translate(0, 800); c.scale(1, 0.2); c.translate(0, -200); c.fillStyle = g; c.fillRect(cx - 420, 540, 840, 840); c.restore(); };
+  return <AbsoluteFill style={{background: '#0f1c44'}}><Cv draw={draw} /></AbsoluteFill>;
+};

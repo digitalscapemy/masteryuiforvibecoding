@@ -1,0 +1,34 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+const N = (n: number) => Array.from({length: n}, (_, i) => i);
+const cl = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const lp = (a: number, b: number, k: number) => a + (b - a) * k;
+const P = (pts: number[][], z = true) => 'M' + pts.map((p) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join('L') + (z ? 'Z' : '');
+/** Senarai n nombor rawak tetap, k lajur. */
+const rnd = (s: number, n: number, k = 4) => { const r = mulberry32(s); return N(n).map(() => N(k).map(() => r())); };
+const Stops = (s: string) => s.split(',').map((q, i) => { const [o, c, a] = q.trim().split(' '); return <stop key={i} offset={o} stopColor={c} stopOpacity={a ?? 1} />; });
+/** Gradient linear: s = "offset warna [opacity], ..."; v menegak; d = "x1 y1 x2 y2". */
+const G: React.FC<{id: string; s: string; v?: boolean; d?: string; u?: boolean}> = ({id, s, v, d, u}) => { const [x1, y1, x2, y2] = d ? d.split(' ') : v ? [0, 0, 0, 1] : [0, 0, 1, 0]; return <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{Stops(s)}</linearGradient>; };
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <AbsoluteFill style={{background: bg}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>{children}</svg></AbsoluteFill>;
+const rot = (a: number, x = 0, y = 0) => `rotate(${a.toFixed(2)} ${x} ${y})`;
+const tr = (x: number, y: number, s = 1, r = 0) => `translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${r.toFixed(2)}) scale(${s.toFixed(4)})`;
+/** Salji/zarah: [x, y, saiz, opacity] jatuh berkala n butir. */
+const fall = (t: number, s: number, n: number, x0 = 0, x1 = 1920, y0 = -20, y1 = 1100, sway = 30) => rnd(s, n, 5).map(([a, b, c, d, e]) => { const k = fr(b + t * (1 + Math.floor(d * 2))), q = Math.min(1, k * 8, (1 - k) * 8); return [lp(x0, x1, a) + sway * Math.sin(TAU * (t * (1 + Math.floor(e * 2)) + c)), lp(y0, y1, k), 1.5 + c * 4, q]; });
+const Snow: React.FC<{p: number[][]; c?: string; k?: number; o?: number}> = ({p, c = '#fff', k = 1, o = 0.9}) => <g fill={c}>{p.map((q, i) => <circle key={i} cx={q[0].toFixed(1)} cy={q[1].toFixed(1)} r={(q[2] * k).toFixed(2)} opacity={(q[3] * o).toFixed(2)} />)}</g>;
+
+/** landasan roller coaster giring | giring meluncur gelung | taman salji | sisi | line art tebal | merah jambu, biru | atas */
+export const X0337SleighCoaster: React.FC = () => {
+  const t = useT();
+  const Pp = React.useMemo(() => { const o: number[][] = []; const ad = (f: (u: number) => number[], n: number) => { for (let i = 0; i < n; i++) o.push(f(i / n)); }; ad((u) => [-200 + 700 * u, 330 + 470 * (u * u * (3 - 2 * u))], 90); ad((u) => [500 + 330 * u, 800 + 20 * Math.sin(u * Math.PI)], 40); ad((u) => { const a = Math.PI / 2 - u * TAU; return [830 + 200 * Math.cos(a) + 120 * u, 590 + 210 * Math.sin(a)]; }, 130); ad((u) => [950 + 480 * u, 800 - 270 * (u * u * (3 - 2 * u))], 60); ad((u) => [1430 + 320 * u, 530 + 200 * Math.sin(u * Math.PI)], 46); ad((u) => [1750 + 420 * u, 530 - 260 * (u * u * (3 - 2 * u))], 50); const L = [0]; for (let i = 1; i < o.length; i++) L.push(L[i - 1] + Math.hypot(o[i][0] - o[i - 1][0], o[i][1] - o[i - 1][1])); return {o, L}; }, []);
+  const at = (d: number) => { const {o, L} = Pp; const T = L[L.length - 1], q = cl(d, 0, T - 1); let i = 1; while (i < L.length - 1 && L[i] < q) i++; const f = (q - L[i - 1]) / (L[i] - L[i - 1] || 1), a = o[i - 1], b = o[i]; return [lp(a[0], b[0], f), lp(a[1], b[1], f), (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI, d]; }, T = Pp.L[Pp.L.length - 1], ink = '#1f2a66';
+  return <Sv bg="#ffc2d8"><defs><G id="b" v s="0 #ff9fc4, .6 #ffd3e0, 1 #fff0f4" /></defs><rect width={W} height={H} fill="url(#b)" /><circle cx={360} cy={260} r={110} fill="#fff4c9" stroke={ink} strokeWidth={8} />{[[0.2, 190, 1], [0.65, 130, 0.8]].map(([p, y, s], i) => <path key={i} d="M-150 30Q-190 -6 -126 -28Q-110 -86 -40 -66Q16 -118 72 -60Q146 -60 144 -8Q176 30 130 30Z" fill="#fff" stroke={ink} strokeWidth={8} transform={tr(-260 + fr(p + t) * 2440, y, s)} />)}
+    <g stroke={ink} strokeWidth={8} strokeLinejoin="round"><g transform="translate(1560 860)"><path d="M0 0L-70 -10L0 -230L70 -10Z" fill="none" /><g transform={`translate(0 -230) ${rot(360 * t)}`}><circle r={170} fill="none" /><circle r={140} fill="none" strokeWidth={5} />{N(8).map((i) => <g key={i} transform={rot(i * 45)}><path d="M0 0V-170" strokeWidth={5} /></g>)}</g>{N(8).map((i) => { const a = TAU * (i / 8 + t); return <g key={i} transform={`translate(${170 * Math.sin(a)} ${-230 - 170 * Math.cos(a)})`}><path d="M-22 0H22L16 34H-16Z" fill={['#6fc3f0', '#fff4c9', '#ff6f9c'][i % 3]} strokeWidth={6} /></g>; })}</g>{[[90, 0.9], [240, 0.7], [1180, 0.8], [1290, 1], [1840, 1]].map(([x, s], i) => <g key={i} transform={tr(x, 880, s)}><path d="M0 -260L56 -160H30L84 -60H38L100 40H-100L-38 -60H-84L-30 -160H-56Z" fill="#6fc3f0" /><path d="M0 -260L36 -196L0 -210L-36 -196Z" fill="#fff" /></g>)}</g><path d="M0 880Q480 840 960 886T1920 870V1080H0Z" fill="#fff" stroke={ink} strokeWidth={8} />
+    {N(24).map((i) => { const p = at((i + 0.5) * (T / 24)), lp0 = p[3] > 1080 && p[3] < 2400 && p[1] < 780 && p[0] > 620 && p[0] < 1060; return lp0 ? null : <g key={i} stroke={ink} strokeWidth={6}><path d={`M${p[0]} ${p[1] + 10}V900`} /></g>; })}<path d="M760 900L840 806M960 900L890 806" stroke={ink} strokeWidth={6} />
+    <path d={P(Pp.o, false)} stroke={ink} strokeWidth={30} fill="none" strokeLinejoin="round" /><path d={P(Pp.o, false)} stroke="#ff6f9c" strokeWidth={15} fill="none" strokeLinejoin="round" />{N(90).map((i) => { const p = at((i * T) / 90); return <path key={i} d="M0 -18V18" stroke={ink} strokeWidth={5} transform={`translate(${p[0]} ${p[1]}) rotate(${p[2]})`} />; })}
+    {[0, 1].map((q) => N(4).map((i) => { const d = fr(t * 2 + 0.52) * (T + 700) - i * 128 + (q ? -9999 : 0); if (q || d < 0 || d > T - 4) return null; const p = at(d); return <g key={`${q}${i}`} transform={`translate(${p[0]} ${p[1]}) rotate(${p[2]})`} stroke={ink} strokeWidth={7} strokeLinejoin="round"><circle cx={-32} cy={-14} r={10} fill="#fff4c9" /><circle cx={32} cy={-14} r={10} fill="#fff4c9" /><path d="M-62 -84Q-38 -92 -36 -62H24Q34 -80 56 -76Q62 -24 36 -22H-36Q-62 -24 -62 -84Z" fill="#e5344a" /><path d="M-26 -62V-100H2V-62Z" fill={['#6fc3f0', '#fff4c9', '#8f6fe0', '#6fd0a8'][i]} /><path d="M-12 -100V-62" /><path d="M-50 -40H44" stroke="#ffd76b" strokeWidth={6} />{i === 0 && <g><path d="M56 -76Q80 -96 104 -84L116 -76L100 -66Q84 -60 66 -40Z" fill="#c9814a" /><path d="M84 -90L76 -120M80 -106L64 -112M94 -90L100 -118" strokeWidth={6} fill="none" /><circle cx={98} cy={-78} r={2.5} fill={ink} strokeWidth={2} /></g>}</g>; }))}
+    <Snow p={fall(t, 7, 70)} k={1.5} />
+  </Sv>;
+};

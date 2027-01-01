@@ -1,0 +1,31 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, useT, W, wave} from '../lib';
+
+const N = (n: number) => Array.from({length: n}, (_, i) => i);
+const cl = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const lp = (a: number, b: number, k: number) => a + (b - a) * k;
+const mix = (a: string, b: string, k: number) => { const p = (h: string, i: number) => parseInt(h.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lp(p(a, i), p(b, i), cl(k))).toString(16).padStart(2, '0')).join(''); };
+const P = (pts: number[][], z = true) => 'M' + pts.map((p) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join('L') + (z ? 'Z' : '');
+/** Senarai n nombor rawak tetap, k lajur. */
+const rnd = (s: number, n: number, k = 4) => { const r = mulberry32(s); return N(n).map(() => N(k).map(() => r())); };
+const Stops = (s: string) => s.split(',').map((q, i) => { const [o, c, a] = q.trim().split(' '); return <stop key={i} offset={o} stopColor={c} stopOpacity={a ?? 1} />; });
+/** Gradient linear: s = "offset warna [opacity], ..."; v menegak; d = "x1 y1 x2 y2". */
+const G: React.FC<{id: string; s: string; v?: boolean; d?: string; u?: boolean}> = ({id, s, v, d, u}) => { const [x1, y1, x2, y2] = d ? d.split(' ') : v ? [0, 0, 0, 1] : [0, 0, 1, 0]; return <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{Stops(s)}</linearGradient>; };
+const Sv: React.FC<{bg: string; children: React.ReactNode}> = ({bg, children}) => <AbsoluteFill style={{background: bg}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>{children}</svg></AbsoluteFill>;
+const rot = (a: number, x = 0, y = 0) => `rotate(${a.toFixed(2)} ${x} ${y})`;
+const tr = (x: number, y: number, s = 1, r = 0) => `translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${r.toFixed(2)}) scale(${s.toFixed(4)})`;
+
+/** sarung tangan bulu berkait pada tali | berayun ditiup angin | halaman salji | sisi | benda bergantung knit | merah, putih, biru | bawah */
+export const X0316MittensClothesline: React.FC = () => {
+  const t = useT();
+  const ln = (x: number) => 210 + 90 * Math.sin((x / 1920) * Math.PI) + 5 * wave(t, 2, x / 1920), it = [[190, 'm', '#d8383f'], [440, 's', '#2f6fa0'], [700, 'h', '#f0f0ea'], [960, 'm', '#2f8a78'], [1220, 's', '#d8383f'], [1470, 'm', '#e0a43a'], [1720, 'h', '#2f6fa0']] as [number, string, string][];
+  const pat = (w: number, y: number, c: string, k: number) => <g fill={c}>{k === 0 ? N(Math.floor(w / 26)).map((i) => <path key={i} d={`M${-w / 2 + 13 + i * 26} ${y - 15}l12 15l-12 15l-12 -15z`} />) : k === 1 ? N(Math.floor(w / 22)).map((i) => <rect key={i} x={-w / 2 + 4 + i * 22} y={y + (i % 2 ? 0 : 10)} width={11} height={11} />) : N(Math.floor(w / 52)).map((i) => <g key={i} transform={`translate(${-w / 2 + 28 + i * 52} ${y})`}>{[0, 45, 90, 135].map((a) => <rect key={a} x={-3.5} y={-20} width={7} height={40} transform={rot(a)} />)}</g>)}</g>;
+  const G2 = (k: string, c: string) => { const l = c === '#f0f0ea' ? '#d8383f' : '#fff6e6'; return k === 'm' ? <g><path d="M70 130Q130 90 138 150Q136 210 70 240Z" fill={mix(c, '#000000', 0.15)} /><path d="M-74 0H74V190Q74 300 0 304Q-74 300 -74 190Z" fill={c} /><path d="M-82 -6H82V60H-82Z" fill={l} />{N(9).map((i) => <path key={i} d={`M${-72 + i * 18} -2V56`} stroke={mix(l, '#000000', 0.16)} strokeWidth={5} />)}{pat(140, 98, l, 0)}{pat(140, 160, l, 2)}{pat(130, 210, l, 1)}</g> : k === 's' ? <g><path d="M-62 0H62V190Q60 220 110 246Q156 272 130 312Q110 334 60 320L-30 284Q-66 266 -62 220Z" fill={c} /><path d="M-70 -6H70V54H-70Z" fill={l} />{N(8).map((i) => <path key={i} d={`M${-62 + i * 18} -2V50`} stroke={mix(l, '#000000', 0.16)} strokeWidth={5} />)}<path d="M110 246Q156 272 130 312Q118 326 96 326Q86 280 110 246Z" fill={l} />{pat(120, 90, l, 1)}{pat(120, 140, l, 0)}{pat(110, 196, l, 2)}</g> : <g><path d="M-110 170Q-116 20 0 14Q116 20 110 170Z" fill={c} /><circle cy={4} r={42} fill={l} />{N(10).map((i) => <circle key={i} cx={38 * Math.cos(i * 0.628)} cy={4 + 38 * Math.sin(i * 0.628)} r={11} fill={l} />)}<path d="M-120 150H120V214H-120Z" fill={l} />{N(13).map((i) => <path key={i} d={`M${-112 + i * 18.6} 154V210`} stroke={mix(l, '#000000', 0.16)} strokeWidth={5} />)}{pat(170, 84, l, 0)}{pat(190, 126, l, 1)}</g>; };
+  return <Sv bg="#cfe6f4"><defs><G id="b" v s="0 #a5d2ee, .6 #e6f4fb, 1 #fff" /></defs><rect width={W} height={H} fill="url(#b)" /><path d="M0 720Q480 660 960 720T1920 700V1080H0Z" fill="#dfeef7" /><g transform="translate(1480 690)"><path d="M-180 0V-120H180V0Z" fill="#b5443a" /><path d="M-210 -112L-130 -210H130L210 -112Z" fill="#fff" /><rect x={-30} y={-90} width={60} height={90} fill="#fff" /><path d="M-130 -84h60v50h-60zM70 -84h60v50h-60z" fill="#ffe09a" stroke="#fff" strokeWidth={8} /></g>{N(9).map((i) => { const x = 40 + i * 150; return <path key={i} d="M0 -170L44 -90H22L62 -14H28L76 40H-76L-28 -14H-62L-22 -90H-44Z" fill="#8fbcc8" transform={tr(x, 700 + (i % 3) * 14, 0.8 + (i % 2) * 0.24)} />; })}<path d="M0 800Q500 740 1000 806T1920 780V1080H0Z" fill="#fff" />{N(8).map((i) => <path key={i} d={`M${100 + i * 230} ${880 + (i % 3) * 50}q60 -16 130 0`} stroke="#d9eaf4" strokeWidth={9} fill="none" strokeLinecap="round" />)}
+    {[40, 1880].map((x) => <g key={x}><rect x={x - 16} y={120} width={32} height={760} fill="#9a6a42" /><path d={`M${x - 20} 120Q${x} 84 ${x + 20} 120Z`} fill="#fff" /></g>)}<path d={P(N(49).map((i) => [40 + i * 38.3, ln(40 + i * 38.3)]), false)} stroke="#7a5a3c" strokeWidth={8} fill="none" />
+    {it.map(([x, k, c], i) => { const a = 9 * wave(t, 2, -x / 2600) + 3.5 * wave(t, 5, i * 0.3), y = ln(x); return <g key={i} transform={`translate(${x} ${y}) ${rot(a)}`}><g transform="translate(0 20)">{G2(k, c)}</g>{(k === 'h' ? [-60, 60] : [-44, 44]).map((q) => <path key={q} d={`M${q - 9} ${k === 'h' ? 24 : -22}h18v62h-18z`} fill="#e0b070" stroke="#9a6a3c" strokeWidth={4} transform={k === 'h' ? 'translate(0 -50)' : ''} />)}</g>; })}
+    {rnd(7, 70, 5).map((q, i) => { const u = fr(q[1] + t * (1 + (i % 2))); return <circle key={i} cx={-60 + fr(q[0] + u * 0.3 + 0) * 2040} cy={-20 + u * 1120} r={3 + q[2] * 5} fill="#fff" opacity={0.9 * Math.min(1, 8 * Math.min(u, 1 - u))} />; })}
+  </Sv>;
+};
