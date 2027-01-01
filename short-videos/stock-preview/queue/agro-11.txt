@@ -33,3 +33,5 @@ G0533-GrainMeasures
 G0534-SteelyardScale
 G0535-QuipuHarvest
 G0536-ConicalHats
+G0532-ApplePeelerSpiral
+G0539-HorreoStilts
