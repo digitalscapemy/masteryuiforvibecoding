@@ -8,7 +8,7 @@ X0057-JingleBellParts
 X0058-HearthStockings
 X0059-KnittedStocking
 X0060-SatinBow
-X0061-RibbonSpools
+X0061-StampBlocks
 X0062-AdventWreath
 X0063-CandlePyramid
 X0064-CandleDipping

@@ -10,7 +10,7 @@
 - X0058-HearthStockings: stoking di perapian | api menari, stoking berayun | ruang tamu | hadapan | flat interior | merah, bata | atas
 - X0059-KnittedStocking: stoking sedang dikait | baris kait bertambah, jarum bergerak | latar bulu | dekat | rajutan | merah, putih | kanan
 - X0060-SatinBow: reben satin jadi simpul | gelung membesar dan mengetat | studio | hadapan | sutera gradien | hijau, krim | tepi
-- X0061-RibbonSpools: gulungan reben | gulungan berputar, reben membuka | meja | atas tegak | top-down | merah jambu, merah, emas | tengah
+- X0061-StampBlocks: cop kayu ukir | cop menekan corak atas kertas bungkus yang bergerak | meja kraf | atas tegak | top-down | merah, hijau, kraf | bawah
 - X0062-AdventWreath: lingkaran Advent empat lilin | lilin menyala satu demi satu | meja | atas condong | gradien realistik | hijau, ungu | tepi
 - X0063-CandlePyramid: piramid kayu berkipas | kipas berputar, haiwan kayu mengelilingi | rak | hadapan | ukiran kayu | kayu, merah | kiri
 - X0064-CandleDipping: lilin dicelup | rak naik turun ke dalam lilin cair | bengkel | sisi | flat proses | madu, krim | kanan
