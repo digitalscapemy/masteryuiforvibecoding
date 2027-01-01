@@ -8,3 +8,13 @@ X0207-PanettoneRise
 X0208-StollenSugar
 X0209-PuddingFlame
 X0210-MincePieGrid
+X0211-SpritzPress
+X0212-EmbossedRollingPin
+X0213-EggnogPour
+X0214-CinnamonStarGlaze
+X0215-CiderWhirl
+X0216-TruffleCocoa
+X0217-MarzipanFruits
+X0218-RibbonCandy
+X0219-GumdropHills
+X0220-PeppermintGears
