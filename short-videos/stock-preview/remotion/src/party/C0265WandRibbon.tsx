@@ -4,7 +4,7 @@ import {H, TAU, W, mulberry32, useT, wave} from '../lib';
 
 /** reben pada tongkat melukis spiral udara | reben berpusar mengikut tongkat | pentas kosong | depan | reben 3D canvas | fuchsia, gelap ungu | kanan */
 /** Campuran dua warna hex. */
-const mix = (a: string, b: string, k: number) => { const p = (s: string) => [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16)), A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, '0')).join(''); };
+const mix = (a: string, b: string, k: number) => { const p = (q: string) => { const s = q.length === 4 ? q.replace(/\w/g, '$&$&') : q; return [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16)); }, A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, '0')).join(''); };
 const md = (v: number) => ((v % 1) + 1) % 1;
 const rgba = (c: string, a: number) => `rgba(${parseInt(c.slice(1, 3), 16)},${parseInt(c.slice(3, 5), 16)},${parseInt(c.slice(5, 7), 16)},${a})`;
 /** Cahaya lembut pada canvas. */

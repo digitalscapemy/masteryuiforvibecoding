@@ -4,7 +4,7 @@ import {H, W, useT} from '../lib';
 
 /** gulungan pita washi membentang jalur | gulungan berputar bentangkan pita bercorak | papan putih | atas | grafik rata | pastel Jepun | kanan */
 /** Campuran dua warna hex. */
-const mix = (a: string, b: string, k: number) => { const p = (s: string) => [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16)), A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, '0')).join(''); };
+const mix = (a: string, b: string, k: number) => { const p = (q: string) => { const s = q.length === 4 ? q.replace(/\w/g, '$&$&') : q; return [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16)); }, A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, '0')).join(''); };
 const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const ez = (v: number) => { const k = cl(v); return k * k * (3 - 2 * k); };
 /** 0 ke 1 licin antara fasa a dan b. */

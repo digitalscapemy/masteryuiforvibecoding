@@ -4,7 +4,7 @@ import {H, W, useT, wave} from '../lib';
 
 /** forklift mengangkat hadiah gergasi | garpu naik turun, roda berputar | gudang | isometrik | isometrik | kuning, kelabu biru, merah | kiri */
 /** Campuran dua warna hex. */
-const mix = (a: string, b: string, k: number) => { const p = (s: string) => [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16)), A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, '0')).join(''); };
+const mix = (a: string, b: string, k: number) => { const p = (q: string) => { const s = q.length === 4 ? q.replace(/\w/g, '$&$&') : q; return [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16)); }, A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, '0')).join(''); };
 const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const ez = (v: number) => { const k = cl(v); return k * k * (3 - 2 * k); };
 /** 0 ke 1 licin antara fasa a dan b. */
@@ -26,7 +26,7 @@ export const C0262GiftForklift: React.FC = () => {
 const lift = hold(t, 0.1, 0.34, 0.56, 0.8) * 150, dv = wave(t, 1) * 40, wh = (wave(t, 1) * 40) / 30;
   const Gf = ({x, y, z = 0, s, h, c, r}: {x: number; y: number; z?: number; s: number; h: number; c: string; r: string}) => { const m = s / 2, w = s * 0.09; const T = iso(x + m, y + m, z + h); return <g><Bx x={x} y={y} z={z} w={s} d={s} h={h} c={c} /><path d={pl([iso(x + m - w, y, z + h), iso(x + m + w, y, z + h), iso(x + m + w, y + s, z + h), iso(x + m - w, y + s, z + h)])} fill={r} /><path d={pl([iso(x, y + m - w, z + h), iso(x + s, y + m - w, z + h), iso(x + s, y + m + w, z + h), iso(x, y + m + w, z + h)])} fill={r} /><path d={pl([iso(x + m - w, y + s, z + h), iso(x + m + w, y + s, z + h), iso(x + m + w, y + s, z), iso(x + m - w, y + s, z)])} fill={mix(r, '#1b1040', 0.16)} /><path d={pl([iso(x + s, y + m - w, z + h), iso(x + s, y + m + w, z + h), iso(x + s, y + m + w, z), iso(x + s, y + m - w, z)])} fill={mix(r, '#1b1040', 0.32)} /><Bow x={T[0]} y={T[1] - s * 0.05} s={s / 300} c={r} tail={false} /></g>; };
   return <AbsoluteFill><Svg>
-    <rect width={W} height={H} fill="#c5d0dd" /><g transform="translate(1180 330)">
+    <rect width={W} height={H} fill="#c5d0dd" /><g transform="translate(1240 440) scale(0.86)">
       <path d={pl([iso(-420, -420), iso(760, -420), iso(760, 760), iso(-420, 760)])} fill="#dbe3ec" /><path d={pl([iso(-420, -420), iso(760, -420), iso(760, -420, 360), iso(-420, -420, 360)])} fill="#9fb0c4" /><path d={pl([iso(-420, -420), iso(-420, 760), iso(-420, 760, 360), iso(-420, -420, 360)])} fill="#b4c2d2" />
       {Array.from({length: 8}, (_, i) => <path key={i} d={`M${iso(-420 + i * 168, -420)}L${iso(-420 + i * 168, 760)}M${iso(-420, -420 + i * 168)}L${iso(760, -420 + i * 168)}`} stroke="#c4cfdb" strokeWidth={3} />)}<path d={pl([iso(-60, 120), iso(740, 120), iso(740, 560), iso(-60, 560)])} fill="none" stroke="#f5b72e" strokeWidth={9} strokeDasharray="36 22" />
       {[0, 1].map((l) => <g key={l}>{Array.from({length: 6}, (_, i) => <Gf key={i} x={-380 + i * 190} y={-380} z={l * 170 + 20} s={120} h={104 - (i % 3) * 18} c={['#e8574f', '#4aa3df', '#f5b72e', '#5fbf8a', '#a87be0', '#ff8ab0'][(i + l * 2) % 6]} r="#ffffff" />)}<Bx x={-410} y={-256} z={l * 170 + 8} w={1150} d={12} h={12} c="#55677d" /></g>)}{[0, 1, 2, 3, 4].map((i) => <Bx key={i} x={-414 + i * 285} y={-250} w={12} d={12} h={350} c="#55677d" />)}

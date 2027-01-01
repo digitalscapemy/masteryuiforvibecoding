@@ -8,3 +8,13 @@ C0257-HatBoxTurntable
 C0258-SunsetPresent
 C0259-SnailParcel
 C0260-OtterRaft
+C0261-BowVan
+C0262-GiftForklift
+C0263-RibbonLattice
+C0264-BowChart
+C0265-WandRibbon
+C0266-TissueNest
+C0267-BagHop
+C0268-WashiRoll
+C0269-GiftCoaster
+C0270-BoxTown

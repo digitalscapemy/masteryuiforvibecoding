@@ -4,7 +4,7 @@ import {H, TAU, W, mulberry32, useT, wave} from '../lib';
 
 /** hadiah menaiki roller coaster mini | gerabak naik turun gelung landasan | taman hiburan mainan | 3/4 | isometrik | cyan, magenta, kuning | atas */
 /** Campuran dua warna hex. */
-const mix = (a: string, b: string, k: number) => { const p = (s: string) => [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16)), A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, '0')).join(''); };
+const mix = (a: string, b: string, k: number) => { const p = (q: string) => { const s = q.length === 4 ? q.replace(/\w/g, '$&$&') : q; return [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16)); }, A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, '0')).join(''); };
 const md = (v: number) => ((v % 1) + 1) % 1;
 const many = <T,>(n: number, seed: number, f: (r: () => number, i: number) => T) => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => f(r, i)); };
 const pl = (p: number[][], z = true) => 'M' + p.map((a) => `${a[0].toFixed(1)} ${a[1].toFixed(1)}`).join('L') + (z ? 'Z' : '');
@@ -27,6 +27,6 @@ const it: {k: number; e: React.ReactNode}[] = [];
   [[-20, -10, 110], [120, 60, 80], [-150, 60, 90], [20, 130, 70]].forEach((q, i) => it.push({k: q[0] + q[1], e: <g key={`z${i}`}><path d={`M${iso(q[0], q[1])}l0 -${q[2] * 0.4}`} stroke="#7a4a2a" strokeWidth={12} /><path d={`M${iso(q[0], q[1])[0] - 42} ${iso(q[0], q[1])[1] - q[2] * 0.3}h84l-42 -${q[2] * 1.3}Z`} fill="#1fa46a" /><path d={`M${iso(q[0], q[1])[0]} ${iso(q[0], q[1])[1] - q[2] * 0.3}h42l-42 -${q[2] * 1.3}Z`} fill="#147a50" /></g>}));
   return <AbsoluteFill><Svg>
     <rect width={W} height={H} fill="#ffe45c" />{many(10, 3, (r) => [r() * W, 60 + r() * 260, 30 + r() * 50, r()]).map((c, i) => <circle key={i} cx={c[0]} cy={c[1] + wave(t, 1, c[3]) * 14} r={c[2]} fill="#fff" opacity={0.4} />)}
-    <g transform="translate(960 690) scale(1.25)"><path d={pl([iso(-620, -470, -24), iso(620, -470, -24), iso(620, 470, -24), iso(-620, 470, -24)])} fill="#d93a8c" transform="translate(0 24)" /><path d={pl([iso(-620, -470), iso(620, -470), iso(620, 470), iso(-620, 470)])} fill="#ff8ac6" /><path d={pl([iso(-570, -420), iso(570, -420), iso(570, 420), iso(-570, 420)])} fill="#8fe3b0" />{TR.slice(0, -1).map((p, i) => { const a = iso(p[0] + 26, p[1] + 26), b = iso(TR[i + 1][0] + 26, TR[i + 1][1] + 26); return <path key={i} d={`M${a}L${b}`} stroke="#4cb583" strokeWidth={24} strokeLinecap="round" />; })}{it.sort((a, b) => a.k - b.k).map((q) => q.e)}</g>
+    <g transform="translate(1010 690) scale(1.02)"><path d={pl([iso(-620, -470, -24), iso(620, -470, -24), iso(620, 470, -24), iso(-620, 470, -24)])} fill="#d93a8c" transform="translate(0 24)" /><path d={pl([iso(-620, -470), iso(620, -470), iso(620, 470), iso(-620, 470)])} fill="#ff8ac6" /><path d={pl([iso(-570, -420), iso(570, -420), iso(570, 420), iso(-570, 420)])} fill="#8fe3b0" />{TR.slice(0, -1).map((p, i) => { const a = iso(p[0] + 26, p[1] + 26), b = iso(TR[i + 1][0] + 26, TR[i + 1][1] + 26); return <path key={i} d={`M${a}L${b}`} stroke="#4cb583" strokeWidth={24} strokeLinecap="round" />; })}{it.sort((a, b) => a.k - b.k).map((q) => q.e)}</g>
   </Svg></AbsoluteFill>;
 };
