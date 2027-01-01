@@ -8,3 +8,13 @@ X0107-PenguinHuddle
 X0108-WalrusRaft
 X0109-TumblingFlakes
 X0110-FrozenWaterfall
+X0111-IceCave
+X0112-SpindriftDunes
+X0113-SkiTracks
+X0114-WaxwingBerries
+X0115-SquirrelCache
+X0116-IceHoleFish
+X0117-HoarfrostReeds
+X0118-GlacierFlow
+X0119-SnowmanBuild
+X0120-SnowballRoll
