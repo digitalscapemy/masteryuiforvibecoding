@@ -1,0 +1,28 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W, wave} from '../lib';
+
+const P = (p, z = true) => 'M' + p.map((q) => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join('L') + (z ? 'Z' : '');
+/** Kekunci berkala: kf(t, [masa, nilai], ...) dengan smoothstep, balik ke kekunci pertama di hujung. */
+const kf = (t, ...k) => { t = ((t % 1) + 1) % 1; let i = k.length - 1; for (let j = 0; j < k.length; j++) if (k[j][0] <= t) i = j; if (t < k[0][0]) i = k.length - 1; const a = k[i], b = k[(i + 1) % k.length]; const d = (b[0] - a[0] + 1) % 1 || 1; let u = ((t - a[0] + 1) % 1) / d; u = u * u * (3 - 2 * u); return a[1] + (b[1] - a[1]) * u; };
+const WV = (y, s) => 'M-200 ' + y + Array.from({length: 34}, () => `q${s / 2} ${-s * 0.55} ${s} 0`).join('');
+/** Dua lengan menarik mi panjang, gaya cetakan ukiyo-e. */
+export const Z0237NoodlePuller: React.FC = () => {
+  const t = useT();
+  const d = kf(t, [0, 0.15], [0.14, 1], [0.27, 0.2], [0.4, 1], [0.54, 0.1], [0.67, 0.95], [0.8, 0.25], [0.91, 0.9]), L = [700 - d * 330, 420 - d * 20], R = [1220 + d * 330, 420 - d * 20], span = R[0] - L[0], sag = Math.sqrt(Math.max(0, 1240 * 1240 - span * span)) * 0.46 + 10, N = 15;
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1f3f6e" /><stop offset="0.25" stopColor="#7fa3b5" /><stop offset="0.6" stopColor="#efe0bd" /><stop offset="1" stopColor="#efe0bd" /></linearGradient><linearGradient id="bk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#16335c" /><stop offset="1" stopColor="#3f6f8e" /></linearGradient></defs>
+<rect width={W} height={H} fill="url(#sk)" />{Array.from({length: 60}, (_, i) => <path key={i} d={`M0 ${i * 18 + 6}q480 ${(i % 3) * 3 - 3} 960 0t960 0`} stroke="#5d4a2a" strokeOpacity={0.07} strokeWidth={2} fill="none" />)}
+<circle cx={960} cy={330} r={190} fill="#d3452f" /><path d={`M${960 - 130} 800L960 470L1310 800ZM500 800L760 560L980 800Z`} fill="#4f7d98" /><path d="M960 470L1016 528L990 560L962 534L934 566L908 528Z" fill="#f7efdc" />
+{[[200, 200, 1], [1500, 150, 1.2], [1180, 560, 0.8], [330, 560, 0.9]].map(([x, y, s], i) => <g key={i} transform={`translate(${x + 30 * wave(t, 1, i * 0.25)} ${y}) scale(${s})`} fill="#f7efdc" stroke="#22406a" strokeWidth={4}><path d="M-150 0H150Q178 0 178 -18T150 -36H90Q84 -66 46 -66T4 -42Q-10 -58 -40 -52T-66 -34H-150Q-176 -34 -176 -17T-150 0Z" /></g>)}
+{[0, 1, 2].map((k) => <g key={k} transform={`translate(${((k % 2 ? 1 : -1) * t * 160 * (k + 1)) % 160} 0)`}><path d={WV(800 + k * 78, 80) + 'V1100H-200Z'} fill={['#3f6f8e', '#2b547d', '#16335c'][k]} stroke="#f7efdc" strokeWidth={6} /><path d={WV(820 + k * 78, 80)} fill="none" stroke="#f7efdc" strokeWidth={3} /><path d={WV(838 + k * 78, 80)} fill="none" stroke="#f7efdc" strokeWidth={2} opacity={0.6} /></g>)}
+{[-1, 1].map((s) => { const p = s < 0 ? L : R, bx = s < 0 ? 90 : 1830, ex = (bx + p[0]) / 2 + s * 90, ey = 230 - d * 40; return <g key={s} strokeLinejoin="round" strokeLinecap="round"><path d={`M${bx - 90} 1080L${bx - 56} 470H${bx + 56}L${bx + 90} 1080Z`} fill="#c98f3a" stroke="#1b2438" strokeWidth={7} /><path d={`M${bx - 62} 560H${bx + 62}M${bx - 70} 700H${bx + 70}M${bx - 78} 840H${bx + 78}`} stroke="#1b2438" strokeWidth={5} /><path d={`M${bx} 470L${ex} ${ey}L${p[0] + s * 54} ${p[1]}`} stroke="#1b2438" strokeWidth={66} fill="none" /><path d={`M${bx} 470L${ex} ${ey}L${p[0] + s * 54} ${p[1]}`} stroke="#e7c27a" strokeWidth={52} fill="none" /><path d={`M${bx} 470L${ex} ${ey}L${p[0] + s * 54} ${p[1]}`} stroke="#1b2438" strokeWidth={3} fill="none" strokeDasharray="26 12" />{[[bx, 470, 48], [ex, ey, 44]].map(([x, y, q], i) => <g key={i}><circle cx={x} cy={y} r={q} fill="#d3452f" stroke="#1b2438" strokeWidth={7} /><circle cx={x} cy={y} r={q * 0.5} fill="#e7c27a" stroke="#1b2438" strokeWidth={5} /></g>)}<path d={`M${p[0] + s * 70} ${p[1] - 50}H${p[0] + s * 26}L${p[0] - s * 26} ${p[1] - 34}V${p[1] - 12}H${p[0] + s * 20}V${p[1] + 12}H${p[0] - s * 26}V${p[1] + 34}L${p[0] + s * 26} ${p[1] + 50}H${p[0] + s * 70}Z`} fill="#4f7d98" stroke="#1b2438" strokeWidth={7} /></g>; })}
+{Array.from({length: N}, (_, i) => { const q = i / (N - 1) - 0.5, sg = sag * (1 + q * 0.34) + q * 30, sw = 26 * wave(t, 7, i * 0.03) * (1 - d * 0.6), x0 = L[0] - 14, x1 = R[0] + 14, y = L[1] + q * 42; return <g key={i} fill="none" strokeLinecap="round"><path d={`M${x0} ${y}C${x0 + span * 0.18 + sw} ${y + sg * 1.3} ${x1 - span * 0.18 + sw} ${y + sg * 1.3} ${x1} ${y}`} stroke="#1b2438" strokeWidth={13} /><path d={`M${x0} ${y}C${x0 + span * 0.18 + sw} ${y + sg * 1.3} ${x1 - span * 0.18 + sw} ${y + sg * 1.3} ${x1} ${y}`} stroke={i % 3 ? '#fbeec6' : '#f1d793'} strokeWidth={8} /></g>; })}
+{[L, R].map((p, i) => <path key={i} d={`M${p[0] + (i ? 1 : -1) * 20} ${p[1] - 38}H${p[0] - (i ? 1 : -1) * 20}V${p[1] - 22}`} stroke="#1b2438" strokeWidth={9} fill="none" />)}
+{Array.from({length: 18}, (_, i) => { const u = (t * 3 + i / 18) % 1; return <circle key={i} cx={760 + ((i * 97) % 420)} cy={520 + u * 260} r={4.5} fill="#fff" opacity={Math.sin(Math.PI * u) * 0.8} />; })}
+<g transform="translate(1690 860)"><path d="M-130 0H130Q120 96 46 112H-46Q-120 96 -130 0Z" fill="#d3452f" stroke="#1b2438" strokeWidth={7} /><ellipse rx={130} ry={24} fill="#7a2a1c" stroke="#1b2438" strokeWidth={7} /><path d="M-96 -2q24 -18 48 0t48 0t48 0t40 0" stroke="#fbeec6" strokeWidth={9} fill="none" /><path d="M-70 40q18 -16 36 0t36 0t36 0t36 0" stroke="#fbeec6" strokeWidth={6} fill="none" /></g>
+    </svg></AbsoluteFill>
+  );
+};

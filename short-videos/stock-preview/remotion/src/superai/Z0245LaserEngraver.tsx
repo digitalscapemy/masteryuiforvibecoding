@@ -1,0 +1,26 @@
+// @ts-nocheck
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+const Cv = ({draw, k = 2}) => { const r = useRef(null), t = useT(); useLayoutEffect(() => { const g = r.current.getContext('2d', {willReadFrequently: true}); g.setTransform(k, 0, 0, k, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; draw(g, t); }); return <canvas ref={r} width={W * k} height={H * k} style={{position: 'absolute', width: W, height: H}} />; };
+const r = mulberry32(245), N = 2400, CX = 790, CY = 550, PT = Array.from({length: N + 1}, (_, i) => { const u = (i / N) * TAU, R = 250 + 130 * Math.cos(u * 24) + 50 * Math.cos(u * 5); return [CX + Math.cos(u * 7) * R, CY + Math.sin(u * 7) * R]; });
+const GR = Array.from({length: 190}, () => [r() * H, r(), r(), r()]), SM = Array.from({length: 26}, () => [r(), r()]);
+const draw = (g, t) => {
+  let b = g.createLinearGradient(0, 0, W, H); b.addColorStop(0, '#35383f'); b.addColorStop(1, '#1b1d22'); g.fillStyle = b; g.fillRect(0, 0, W, H); g.fillStyle = 'rgba(255,255,255,.05)'; for (let i = 0; i < 48; i++) for (let j = 0; j < 27; j++) { g.beginPath(); g.arc(i * 40 + 20, j * 40 + 20, 6, 0, TAU); g.fill(); }
+  g.fillStyle = 'rgba(0,0,0,.5)'; g.fillRect(146, 76, 1310, 960); b = g.createLinearGradient(120, 50, 1430, 1010); b.addColorStop(0, '#e9c48c'); b.addColorStop(0.5, '#ddb174'); b.addColorStop(1, '#c6955a'); g.fillStyle = b; g.fillRect(120, 50, 1310, 960); g.save(); g.beginPath(); g.rect(120, 50, 1310, 960); g.clip();
+  for (const [y, a, o, w] of GR) { g.strokeStyle = `rgba(${120 + a * 40},${70 + a * 30},30,${0.1 + o * 0.24})`; g.lineWidth = 1 + w * 3.5; g.beginPath(); for (let x = 110; x <= 1440; x += 40) { const dd = Math.exp(-(((x - 1180) / 190) ** 2)) * Math.sign(y - 240) * 64 * Math.exp(-Math.abs(y - 240) / 130), yy = y + dd + 9 * Math.sin(x / 210 + a * 2 + y / 190); x === 110 ? g.moveTo(x, yy) : g.lineTo(x, yy); } g.stroke(); } g.fillStyle = 'rgba(96,54,20,.75)'; g.beginPath(); g.ellipse(1180, 240, 42, 20, 0, 0, TAU); g.fill(); g.restore();
+  // ukiran: baru = menyala, lama = coklat, di hadapan kepala = pudar
+  const h = Math.floor(t * N); g.lineCap = 'round'; for (let s = 0; s < 100; s++) { const a0 = s / 100, al = a0 < 0.84 ? 1 : 1 - (a0 - 0.84) / 0.16, i1 = h - Math.floor((s / 100) * N), i0 = h - Math.floor(((s + 1) / 100) * N), pth = () => { g.beginPath(); for (let i = i0; i <= i1; i += 2) { const p = PT[((i % N) + N) % N]; i === i0 ? g.moveTo(...p) : g.lineTo(...p); } const e = PT[((i1 % N) + N) % N]; g.lineTo(...e); g.stroke(); }; if (al <= 0.01) continue; g.strokeStyle = `rgba(255,236,200,${0.5 * al})`; g.lineWidth = 7; g.save(); g.translate(1.5, 2.5); pth(); g.restore(); g.strokeStyle = `rgba(70,34,10,${0.92 * al})`; g.lineWidth = 5; pth(); const hot = Math.exp(-s / 1.6); if (hot > 0.03) { g.strokeStyle = `rgba(255,120,30,${hot})`; g.lineWidth = 6; pth(); } }
+  const fr = t * N - h, pa = PT[h % N], pb = PT[(h + 1) % N], x = pa[0] + (pb[0] - pa[0]) * fr, y = pa[1] + (pb[1] - pa[1]) * fr;
+  // gantri
+  const rail = (X, Y, w, hh, v) => { const q = v ? g.createLinearGradient(X, 0, X + w, 0) : g.createLinearGradient(0, Y, 0, Y + hh); q.addColorStop(0, '#f1f3f6'); q.addColorStop(0.4, '#aeb5c0'); q.addColorStop(1, '#626a77'); g.fillStyle = q; g.fillRect(X, Y, w, hh); };
+  rail(0, 8, W, 30, 0); rail(0, 1042, W, 30, 0); g.fillStyle = 'rgba(0,0,0,.35)'; g.fillRect(x + 104, 0, 66, H); rail(x + 76, 0, 62, H, 1); g.fillStyle = '#2a2e36'; g.fillRect(x + 100, 0, 9, H); for (const Y of [0, 1030]) { g.fillStyle = '#c8362c'; g.beginPath(); g.roundRect(x + 52, Y, 110, 50, 10); g.fill(); }
+  g.fillStyle = 'rgba(0,0,0,.4)'; g.beginPath(); g.roundRect(x - 46, y - 64, 220, 160, 22); g.fill(); g.fillStyle = '#c8362c'; g.beginPath(); g.roundRect(x - 62, y - 86, 220, 160, 22); g.fill(); g.fillStyle = '#e35a4b'; g.beginPath(); g.roundRect(x - 62, y - 86, 220, 30, 15); g.fill(); g.fillStyle = '#22262e'; g.beginPath(); g.arc(x + 100, y - 6, 44, 0, TAU); g.fill(); g.save(); g.translate(x + 100, y - 6); g.rotate(t * TAU * 24); g.fillStyle = '#59616e'; for (let i = 0; i < 7; i++) { g.rotate(TAU / 7); g.beginPath(); g.moveTo(6, 0); g.quadraticCurveTo(22, -18, 38, -6); g.lineTo(36, 8); g.quadraticCurveTo(20, -4, 6, 6); g.fill(); } g.restore();
+  g.fillStyle = '#22262e'; g.beginPath(); g.arc(x, y, 40, 0, TAU); g.fill(); g.strokeStyle = '#8f98a6'; g.lineWidth = 6; g.stroke(); b = g.createRadialGradient(x, y, 0, x, y, 130); b.addColorStop(0, '#fff'); b.addColorStop(0.1, 'rgba(255,190,150,.95)'); b.addColorStop(0.3, 'rgba(255,60,30,.5)'); b.addColorStop(1, 'rgba(255,40,20,0)'); g.fillStyle = b; g.fillRect(x - 130, y - 130, 260, 260);
+  for (const [p, q] of SM) { const u = (t * 7 + p) % 1, sx = x - 30 - u * 190 + 30 * Math.sin(u * 7 + q * 6), sy = y - 20 - u * 150 * (0.5 + q), R = 14 + u * 56; b = g.createRadialGradient(sx, sy, 0, sx, sy, R); b.addColorStop(0, `rgba(255,250,240,${0.3 * Math.sin(Math.PI * u)})`); b.addColorStop(1, 'rgba(255,250,240,0)'); g.fillStyle = b; g.fillRect(sx - R, sy - R, R * 2, R * 2); }
+};
+/** Gantri laser mengukir corak pusaran halus pada papan kayu dari atas. */
+export const Z0245LaserEngraver: React.FC = () => {
+  return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
+};

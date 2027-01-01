@@ -1,0 +1,24 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, pulse, useT, W} from '../lib';
+
+/** Kekunci berkala: kf(t, [masa, nilai], ...) dengan smoothstep, balik ke kekunci pertama di hujung. */
+const kf = (t, ...k) => { t = ((t % 1) + 1) % 1; let i = k.length - 1; for (let j = 0; j < k.length; j++) if (k[j][0] <= t) i = j; if (t < k[0][0]) i = k.length - 1; const a = k[i], b = k[(i + 1) % k.length]; const d = (b[0] - a[0] + 1) % 1 || 1; let u = ((t - a[0] + 1) % 1) / d; u = u * u * (3 - 2 * u); return a[1] + (b[1] - a[1]) * u; };
+const ez = (u) => { u = Math.min(1, Math.max(0, u)); return u * u * (3 - 2 * u); };
+const INK = '#1d1b1a', T6 = [<g key={0}><rect x={-10} y={0} width={20} height={88} /><path d="M-22 88H22L0 130Z" /></g>, <g key={1}><path d="M-46 0H46V34H-46Z" /><path d="M-46 34L-30 120M46 34L30 120" stroke={INK} strokeWidth={17} /></g>, <g key={2}><circle cy={62} r={58} /><circle cy={62} r={22} fill="#f3ead6" /></g>, <g key={3}><path d="M-52 0H52L0 124Z" /></g>, <g key={4}><path d="M-60 20A60 60 0 0 0 60 20Z" /><rect x={-9} y={60} width={18} height={56} /></g>, <g key={5}><rect x={-42} y={0} width={84} height={84} /><path d="M-42 84H-20V118H-42ZM-11 84H11V118H-11ZM20 84H42V118H20Z" /></g>], CL = ['#d8342b', '#1f4fa3', '#f2b90f', '#1d1b1a', '#d8342b', '#1f4fa3'];
+/** Karusel penukar alat berputar; lengan menukar hujungnya, geometri bauhaus. */
+export const Z0247ToolCarousel: React.FC = () => {
+  const t = (useT() + 0.04) % 1;
+  const N = 6, TT = t * N, k = Math.floor(TT), u = TT - k, turn = (k + ez((u - 0.38) / 0.24)) * 60, CX = 1240, CY = 560, R = 282, DX = CX - R, out = kf(u, [0, 0], [0.24, 1], [0.34, 1], [0.66, 1], [0.76, 1], [0.99, 0]), tipx = 560 + 0 * out, held = (((-k + 3) % N) + N) % N, hx = DX - 130 - 250 * 0;
+  // lengan: pegang alat 'held'; masuk ke slot, lepas, karusel pusing, ambil alat seterusnya
+  const inn = kf(u, [0, 0], [0.2, 1], [0.32, 1], [0.37, 0.72], [0.63, 0.72], [0.68, 1], [0.8, 1], [0.98, 0]), ax = 420 + inn * (DX - 420), has = u < 0.3 || u > 0.7, cur = u < 0.5 ? held : (held + N - 1) % N, spin = has ? (u < 0.2 || u > 0.8 ? 1 : 0) : 0;
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+<rect width={W} height={H} fill="#f3ead6" /><path d="M0 0H480V1080H0Z" fill="#f2b90f" /><path d="M0 1080A480 480 0 0 1 480 600V1080Z" fill="#d8342b" /><rect x={480} y={0} width={1440} height={110} fill="#1f4fa3" /><path d="M1680 1080A240 240 0 0 1 1920 840V1080Z" fill={INK} />{[0, 1, 2, 3].map((i) => <circle key={i} cx={560 + i * 60} cy={55} r={18} fill={pulse(t * N % 1, i / 4, 0.16) > 0.4 ? '#f2b90f' : '#f3ead6'} />)}<path d="M1640 110V440M1680 110V380M1720 110V320" stroke={INK} strokeWidth={9} /><path d="M1480 1080L1580 980L1680 1080Z" fill="#d8342b" />
+<g transform={`translate(${CX} ${CY})`}><circle r={R + 168} fill={INK} opacity={0.08} transform="translate(20 24)" /><circle r={R + 150} fill="#fffaf0" stroke={INK} strokeWidth={9} /><g transform={`rotate(${turn})`}><path d={`M0 0L${(R + 150) * 0.866} ${(R + 150) * -0.5}A${R + 150} ${R + 150} 0 0 1 ${(R + 150) * 0.866} ${(R + 150) * 0.5}Z`} fill="#f2b90f" opacity={0.45} /><path d={`M0 0L${-(R + 150) * 0.866} ${(R + 150) * -0.5}A${R + 150} ${R + 150} 0 0 0 ${-(R + 150) * 0.866} ${(R + 150) * 0.5}Z`} fill="#1f4fa3" opacity={0.18} />{T6.map((g, i) => <g key={i} transform={`rotate(${i * 60}) translate(${R} 0)`}><circle r={88} fill="#f3ead6" stroke={INK} strokeWidth={8} />{!(i === held && u < 0.3) && !(i === (held + N - 1) % N && u > 0.7) && <g transform={`rotate(${-i * 60 - turn - 90}) translate(0 -60) `} fill={CL[i]}><g transform="rotate(0)">{g}</g></g>}</g>)}<circle r={120} fill="#d8342b" stroke={INK} strokeWidth={9} /><path d="M0 -120A120 120 0 0 1 0 120Z" fill={INK} /><circle r={34} fill="#f3ead6" /></g></g>
+<path d="M0 470H150V650H0Z" fill={INK} /><path d={`M150 520H${ax - 230}V600H150Z`} fill="#fffaf0" stroke={INK} strokeWidth={9} /><path d={`M150 560H${ax - 230}`} stroke={INK} strokeWidth={5} strokeDasharray="6 22" /><path d={`M${ax - 250} 470H${ax - 110}V650H${ax - 250}Z`} fill="#1f4fa3" stroke={INK} strokeWidth={9} /><path d={`M${ax - 110} 470A90 90 0 0 1 ${ax - 110} 650Z`} fill="#d8342b" stroke={INK} strokeWidth={9} /><circle cx={ax - 180} cy={560} r={30} fill="#f2b90f" stroke={INK} strokeWidth={8} /><path d={`M${ax - 24} ${560 - (has ? 20 : 40)}h-30v${has ? 40 : 80}h30`} fill="none" stroke={INK} strokeWidth={13} />
+{has && <g transform={`translate(${ax} 560) rotate(-90) translate(0 -60)`} fill={CL[cur]}>{T6[cur]}</g>}{has && inn < 0.5 && [0, 1, 2].map((i) => { const v = (t * 18 + i / 3) % 1; return <path key={i} d={`M${ax + 90 + v * 40} ${560 - 30 - v * 50}A${40 + v * 60} ${40 + v * 60} 0 0 1 ${ax + 90 + v * 40} ${560 + 30 + v * 50}`} fill="none" stroke={INK} strokeWidth={6} opacity={(1 - v) * (1 - inn * 2)} />; })}
+    </svg></AbsoluteFill>
+  );
+};

@@ -34,7 +34,7 @@
 - Z0233-MoltenLadle: lengan menuang logam lebur ke acuan | aliran bercahaya, bara | faundri | depan | woodcut | hitam, jingga, krim | kanan
 - Z0234-FacetGrinder: lengan mengasah permata pada cakera | permata berpusing, percik cahaya | meja pengasah | 3/4 | low-poly | zamrud, ungu gelap | kiri
 - Z0235-SwitchTester: jari penguji menekan suis lampu gergasi | tekan, gelombang halftone mengembang | panel | depan | pop art halftone | kuning, merah, biru | atas
-- Z0236-CreamPiper: muncung robot memerah krim ros atas kek | kek berputar, ros krim tumbuh | dapur pastri | 3/4 | claymation | pink, krim, pistachio | kiri
+- Z0236-CreamPiper: muncung robot memerah krim ros atas barisan cupcake | cupcake bergerak, pusaran krim tumbuh | dapur pastri | sisi | claymation | pink, krim, pistachio | atas
 - Z0237-NoodlePuller: dua lengan menarik mi panjang | untaian berayun, berganda | dapur | depan | ukiyo-e | nila, kuning air, merah | atas
 - Z0238-TesseraSetter: robot memasang jubin mozek matahari | jubin turun satu demi satu, kilau | dinding | depan | mozek | emas, biru, putih | kiri
 - Z0239-NeedleRobot: kepala jarum menyulam bunga pada fabrik | jarum naik turun, jahitan bertambah | gelung sulam | atas | sulaman | linen, merah, hijau | kanan
