@@ -38,3 +38,13 @@ Z0587-GlassToolRosette
 Z0588-LaceBobbins
 Z0589-PixelAssembly
 Z0590-ChalkPlaybook
+Z0591-HeliostatField
+Z0592-WeathervaneChorus
+Z0593-SnakeKnotters
+Z0594-ClockMice
+Z0595-VoxelWhale
+Z0596-TinCanNetwork
+Z0597-ConsensusTubes
+Z0598-FerroDroplets
+Z0599-HandoffArms
+Z0600-AgentMandala
