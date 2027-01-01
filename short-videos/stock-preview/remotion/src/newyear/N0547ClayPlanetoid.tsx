@@ -9,7 +9,7 @@ const OB = Array.from({length: 12}, (_, i) => ({a: i * 30 + (r() - 0.5) * 8, k: 
 export const N0547ClayPlanetoid: React.FC = () => {
   const t = fr(useT() + 0.14), b6 = Math.floor(t * 120) / 120, j = (i: number, a: number) => a * (fr(Math.sin((Math.floor(t * 40) % 8) * 12.9 + i * 78.2) * 437.5) - 0.5);
   const ball = (x: number, y: number, q: number, c: string, k: string) => q > 0.4 && <g key={k} transform={`translate(${x} ${y}) rotate(${j(1, 6)})`}><ellipse rx={q * 1.03} ry={q * 0.97} fill={c} /><path d={`M${-q * 0.95} ${q * 0.2}A${q} ${q} 0 0 0 ${q * 0.95} ${q * 0.2}Q0 ${q * 0.75} ${-q * 0.95} ${q * 0.2}Z`} fill={mix(c, '#3a2a5a', 0.24)} /><ellipse cx={-q * 0.3} cy={-q * 0.38} rx={q * 0.34} ry={q * 0.2} fill="#fff" opacity={0.5} transform={`rotate(-28)`} /></g>;
-  const bur = Array.from({length: 7}, (_, i) => ({s: i / 7, a: -90 + [0, 62, -58, 118, -112, 32, -28][i], h: [255, 300, 290, 250, 260, 330, 340][i], c: C[i % 6], d: C[(i + 2) % 6]}));
+  const bur = Array.from({length: 7}, (_, i) => ({s: i / 7, a: -90 + [0, 62, -58, 118, -112, 32, -28][i], h: [215, 300, 290, 250, 260, 235, 245][i], c: C[i % 6], d: C[(i + 2) % 6]}));
   return (
     <Svg bg="#cfe6f7">
       <defs><RG i="s" s={['#fdeaf0', '#cfe2f8@0.6', '#a9c4ec']} c={[0.5, 0.56, 0.7]} /><RG i="p" s={['#a5e6b8', '#6cc79a@0.55', '#3f9a86']} c={[0.34, 0.28, 0.85]} /></defs><rect width={1920} height={1080} fill="url(#s)" />

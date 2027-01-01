@@ -38,3 +38,10 @@ N0540-RainyPaneBursts
 N0541-GalaxyShells
 N0542-FernShellBurst
 N0543-TeaTinYear
+N0531-RisoShells
+N0532-ChrysanthemumShell
+N0538-KaleidoShells
+N0544-RadialBarBurst
+N0545-RaysPoster
+N0546-TrailArcs
+N0547-ClayPlanetoid
