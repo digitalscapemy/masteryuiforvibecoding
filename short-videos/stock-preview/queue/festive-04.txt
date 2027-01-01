@@ -18,3 +18,13 @@ X0167-HanokSnow
 X0168-VeniceSnow
 X0169-CastleTorches
 X0170-GeorgianDoors
+X0171-CanalHouses
+X0172-TownRink
+X0173-TallinnTowers
+X0174-ChestnutCart
+X0175-MarketHut
+X0176-CozyWindow
+X0177-ApartmentWindows
+X0178-HouseSection
+X0179-SnowStation
+X0180-LightTram
