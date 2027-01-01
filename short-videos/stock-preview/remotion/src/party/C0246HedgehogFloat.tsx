@@ -1,0 +1,37 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, W, mulberry32, useT, wave} from '../lib';
+
+/** landak terapung dengan belon, duri bersumbat gabus | terayun, kaki menendang | padang bunga | sisi | cat air gradient | hijau lembut, merah | kiri */
+const many = <T,>(n: number, seed: number, f: (r: () => number, i: number) => T) => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => f(r, i)); };
+const pl = (p: number[][], z = true) => 'M' + p.map((a) => `${a[0].toFixed(1)} ${a[1].toFixed(1)}`).join('L') + (z ? 'Z' : '');
+const Svg: React.FC<{children: React.ReactNode}> = ({children}) => <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>{children}</svg>;
+/** Bayang sentuh. */
+const Sh: React.FC<{x: number; y: number; r: number; k?: number; o?: number; c?: string}> = ({x, y, r, k = 0.16, o = 0.35, c = '#000000'}) => <g opacity={o}><radialGradient id={'sh' + c.slice(1)}><stop offset="0" stopColor={c} /><stop offset="0.5" stopColor={c} stopOpacity={0.6} /><stop offset="1" stopColor={c} stopOpacity={0} /></radialGradient><ellipse cx={x} cy={y} rx={r} ry={r * k} fill={`url(#sh${c.slice(1)})`} /></g>;
+const rgba = (c: string, a: number) => `rgba(${parseInt(c.slice(1, 3), 16)},${parseInt(c.slice(3, 5), 16)},${parseInt(c.slice(5, 7), 16)},${a})`;
+/** Cahaya lembut pada canvas. */
+const blob = (g: CanvasRenderingContext2D, x: number, y: number, r: number, c: string, a: number, k = 1) => { const q = g.createRadialGradient(0, 0, 0, 0, 0, r); q.addColorStop(0, rgba(c, a)); q.addColorStop(0.3, rgba(c, a * 0.5)); q.addColorStop(0.65, rgba(c, a * 0.12)); q.addColorStop(1, rgba(c, 0)); g.save(); g.translate(x, y); g.scale(1, k); g.fillStyle = q; g.fillRect(-r, -r, r * 2, r * 2); g.restore(); };
+/** Kanvas 2D deterministik; still = lukis sekali sahaja. */
+const Cv: React.FC<{d: (g: CanvasRenderingContext2D, t: number) => void; t?: number; s?: number}> = ({d, t = 0, s = 2}) => { const ref = useRef<HTMLCanvasElement>(null); useLayoutEffect(() => { const g = ref.current!.getContext('2d', {willReadFrequently: true})!; g.setTransform(s, 0, 0, s, 0, 0); g.clearRect(0, 0, W, H); d(g, t); }, [t]); return <canvas ref={ref} width={W * s} height={H * s} style={{position: 'absolute', inset: 0, width: W, height: H}} />; };
+/** Butir kertas halus. */
+const grain = (g: CanvasRenderingContext2D, n: number, a: number, c = '#000000', seed = 5) => { const r = mulberry32(seed); for (let i = 0; i < n; i++) { g.fillStyle = rgba(c, a * r()); g.fillRect(r() * W, r() * H, 1 + r() * 2.5, 1 + r() * 2.5); } };
+const wc = (g: CanvasRenderingContext2D) => { g.fillStyle = '#fbf8ef'; g.fillRect(0, 0, W, H); const r = mulberry32(7); for (let i = 0; i < 70; i++) blob(g, r() * W, r() * 620, 120 + r() * 240, ['#bfe3ea', '#cfe9d8', '#fde4cf', '#d8e4f6'][Math.floor(r() * 4)], 0.26, 0.6); for (let i = 0; i < 90; i++) blob(g, r() * W, 820 + r() * 260, 90 + r() * 170, ['#a8cf8e', '#8fc49a', '#c9dd94', '#7bb58c'][Math.floor(r() * 4)], 0.42, 0.5); grain(g, 9000, 0.05, '#4a5a4a'); };
+const FL = many(46, 13, (r) => ({x: r() * W, y: 880 + r() * 190, s: 0.5 + r() * 0.9, c: ['#f08a9a', '#f6c75a', '#a69be0', '#ffffff', '#f2a27a'][Math.floor(r() * 5)], p: r()})).sort((a, b) => a.y - b.y);
+
+export const C0246HedgehogFloat: React.FC = () => {
+  const t = useT();
+const by = wave(t, 1) * 34, a = wave(t, 1, 0.2) * 5, kick = wave(t, 5) * 16;
+  return <AbsoluteFill><Cv d={wc} /><Svg>
+    {FL.map((f, i) => { const s = wave(t, 2, -f.x / 1700) * 12; return <g key={i} transform={`translate(${f.x} ${f.y}) scale(${f.s})`}><path d={`M0 90Q0 40 ${s} 0`} stroke="#5f9f6a" strokeWidth={7} fill="none" opacity={0.75} /><path d="M2 60Q34 40 42 20Q14 24 2 48Z" fill="#7bb884" opacity={0.75} />{[0, 1, 2, 3, 4].map((j) => <circle key={j} cx={s + Math.cos(j * 1.257) * 19} cy={Math.sin(j * 1.257) * 19} r={17} fill={f.c} opacity={0.78} />)}<circle cx={s} r={10} fill="#e0a23a" opacity={0.9} /></g>; })}
+    <Sh x={1270} y={1010} r={210} k={0.14} o={0.2 - by * 0.001} c="#2f5a3a" />
+    <g transform={`translate(${1270 + wave(t, 1, 0.3) * 30} ${560 + by}) rotate(${a})`}>
+      <path d={`M-10 -120Q${20 + a * 3} -190 0 -250`} stroke="#9a5a4a" strokeWidth={5} fill="none" /><g transform={`translate(0 -390) rotate(${-a * 1.5})`}><path d="M0 -116C82 -116 118 -64 114 -4C110 62 48 112 0 128C-48 112 -110 62 -114 -4C-118 -64 -82 -116 0 -116Z" fill="#e5564c" opacity={0.9} /><path d="M20 110C90 70 112 20 100 -40C130 20 100 90 0 128Z" fill="#b8323a" opacity={0.45} /><path d="M-80 -20C-82 -70 -50 -96 -20 -100C-50 -74 -60 -48 -58 -16Z" fill="#fff" opacity={0.65} /><path d="M-11 142H11L5 124H-5Z" fill="#b8323a" /></g>
+      {[[-70, 118, kick], [60, 122, -kick]].map((f, i) => <ellipse key={i} cx={f[0]} cy={f[1]} rx={22} ry={34} transform={`rotate(${f[2]} ${f[0]} ${f[1] - 30})`} fill="#c99a72" />)}
+      <path d={pl(Array.from({length: 68}, (_, i) => { const u = i / 67, q = Math.PI * (0.86 + u * 1.3), R = i % 2 ? 168 : 132; return [18 + Math.cos(q) * R * 1.12, Math.sin(q) * R * 0.96 + 10]; }).concat([[120, 90], [0, 130], [-110, 90]]))} fill="#7a5a48" opacity={0.95} />
+      {many(44, 5, (r) => { const q = Math.PI * (0.95 + r() * 1.1), d = 40 + r() * 84; return [18 + Math.cos(q) * d * 1.1, Math.sin(q) * d * 0.9 + 14, (q * 180) / Math.PI]; }).map((s, i) => <path key={i} d="M0 -5L34 0L0 5Z" fill={i % 2 ? '#a8836a' : '#5c4234'} transform={`translate(${s[0]} ${s[1]}) rotate(${s[2]})`} />)}
+      {[-168, -138, -108, -76, -46, -18].map((d, i) => { const q = (d * Math.PI) / 180; return <g key={i} transform={`translate(${18 + Math.cos(q) * 182} ${10 + Math.sin(q) * 158}) rotate(${d + 90})`}><path d="M-15 -15H15L12 15H-12Z" fill="#d9a86a" /><rect x={-15} y={-18} width={30} height={9} rx={4} fill="#eec48c" /><path d="M-6 -3l4 4M4 4l4 3" stroke="#a8763c" strokeWidth={3} /></g>; })}
+      <path d="M-120 20C-170 20 -214 52 -226 72C-214 92 -170 110 -110 116C-20 126 70 120 96 84C60 40 -40 10 -120 20Z" fill="#edcba4" /><ellipse cx={-30} cy={92} rx={80} ry={30} fill="#f8e2c4" /><circle cx={-226} cy={70} r={16} fill="#3a2a26" /><circle cx={-230} cy={64} r={5} fill="#fff" /><circle cx={-142} cy={56} r={12} fill="#2e211e" /><circle cx={-146} cy={51} r={4.5} fill="#fff" /><ellipse cx={-120} cy={84} rx={18} ry={11} fill="#f0937f" opacity={0.6} /><path d="M-206 90Q-184 102 -164 94" stroke="#6a4434" strokeWidth={5} fill="none" strokeLinecap="round" /><path d="M-98 14Q-102 -24 -66 -20Q-44 -6 -62 22Z" fill="#c99a72" /><path d="M-84 12Q-86 -10 -66 -8Q-58 2 -66 16Z" fill="#f2b6a2" />
+      <path d={`M-40 84Q-20 20 -12 -118`} stroke="#edcba4" strokeWidth={24} strokeLinecap="round" fill="none" opacity={0} /><ellipse cx={-10} cy={-122} rx={17} ry={14} fill="#edcba4" /><path d="M-14 -112Q-26 -40 -60 40" stroke="#edcba4" strokeWidth={22} strokeLinecap="round" fill="none" /></g>
+    {[[420, 360, 0], [700, 560, 0.4]].map((b, i) => { const X = b[0] + wave(t, 1, b[2]) * 130, Y = b[1] + wave(t, 2, b[2] + 0.1) * 60, f = Math.abs(wave(t, 14, b[2])); return <g key={i} transform={`translate(${X} ${Y}) rotate(${wave(t, 1, b[2] + 0.25) * 20})`}><g fill={i ? '#a69be0' : '#f2a27a'} opacity={0.85}><path d={`M0 0C${-50 * f - 8} -50 ${-70 * f - 8} -6 0 8ZM0 0C${50 * f + 8} -50 ${70 * f + 8} -6 0 8ZM0 6C${-40 * f - 6} 30 ${-26 * f - 4} 48 0 16ZM0 6C${40 * f + 6} 30 ${26 * f + 4} 48 0 16Z`} /></g><path d="M0 -12V22" stroke="#4a3a34" strokeWidth={5} strokeLinecap="round" /></g>; })}
+  </Svg></AbsoluteFill>;
+};

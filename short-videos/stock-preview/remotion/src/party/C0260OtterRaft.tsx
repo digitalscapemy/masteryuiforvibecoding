@@ -1,0 +1,39 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, W, mulberry32, useT, wave} from '../lib';
+
+/** memerang terapung telentang memegang hadiah | terayun ombak, riak membesar | sungai | atas 3/4 | cat air gradient | biru hijau, coklat, merah | kanan */
+/** Campuran dua warna hex. */
+const mix = (a: string, b: string, k: number) => { const p = (s: string) => [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16)), A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, '0')).join(''); };
+const md = (v: number) => ((v % 1) + 1) % 1;
+const Svg: React.FC<{children: React.ReactNode}> = ({children}) => <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>{children}</svg>;
+/** Simpul reben rata dua gelung dengan ekor. */
+const Bow: React.FC<{x: number; y: number; s: number; c: string; f?: number; a?: number; tail?: boolean}> = ({x, y, s, c, f = 0, a = 0, tail = true}) => { const d = mix(c, '#20061c', 0.3), l = mix(c, '#ffffff', 0.28); return <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`}>{tail && <><path d={`M-4 4C-20 30 ${-34 + f * 8} 50 ${-46 + f * 14} 88L${-30 + f * 14} 80L${-16 + f * 14} 96C${-8 + f * 6} 60 4 30 6 6Z`} fill={d} /><path d={`M4 4C20 30 ${34 + f * 8} 50 ${46 + f * 14} 88L${30 + f * 14} 80L${16 + f * 14} 96C${8 + f * 6} 60 -4 30 -6 6Z`} fill={mix(c, '#20061c', 0.18)} /></>}{[-1, 1].map((k) => <g key={k} transform={`scale(${k} 1) rotate(${f * 4 * k})`}><path d="M0 0C20 -46 84 -66 96 -34C106 -4 92 34 66 30C40 26 16 12 0 0Z" fill={c} /><path d="M6 -2C34 -18 66 -18 78 -6C70 12 44 12 6 2Z" fill={d} /><path d="M18 -22C40 -44 74 -50 84 -34C66 -38 42 -32 18 -22Z" fill={l} /></g>)}<path d="M-15 -14Q0 -20 15 -14Q20 0 15 14Q0 20 -15 14Q-20 0 -15 -14Z" fill={c} /><path d="M-9 -11Q-13 0 -9 11M2 -13Q-2 0 2 13" stroke={d} strokeWidth={2.5} fill="none" /></g>; };
+const rgba = (c: string, a: number) => `rgba(${parseInt(c.slice(1, 3), 16)},${parseInt(c.slice(3, 5), 16)},${parseInt(c.slice(5, 7), 16)},${a})`;
+/** Cahaya lembut pada canvas. */
+const blob = (g: CanvasRenderingContext2D, x: number, y: number, r: number, c: string, a: number, k = 1) => { const q = g.createRadialGradient(0, 0, 0, 0, 0, r); q.addColorStop(0, rgba(c, a)); q.addColorStop(0.3, rgba(c, a * 0.5)); q.addColorStop(0.65, rgba(c, a * 0.12)); q.addColorStop(1, rgba(c, 0)); g.save(); g.translate(x, y); g.scale(1, k); g.fillStyle = q; g.fillRect(-r, -r, r * 2, r * 2); g.restore(); };
+/** Isi seluruh kanvas dengan gradien menegak. */
+const lin = (g: CanvasRenderingContext2D, s: [number, string][], a = [0, 0, 0, H]) => { const q = g.createLinearGradient(a[0], a[1], a[2], a[3]); s.forEach((v) => q.addColorStop(v[0], v[1])); g.fillStyle = q; g.fillRect(0, 0, W, H); };
+/** Kanvas 2D deterministik; still = lukis sekali sahaja. */
+const Cv: React.FC<{d: (g: CanvasRenderingContext2D, t: number) => void; t?: number; s?: number}> = ({d, t = 0, s = 2}) => { const ref = useRef<HTMLCanvasElement>(null); useLayoutEffect(() => { const g = ref.current!.getContext('2d', {willReadFrequently: true})!; g.setTransform(s, 0, 0, s, 0, 0); g.clearRect(0, 0, W, H); d(g, t); }, [t]); return <canvas ref={ref} width={W * s} height={H * s} style={{position: 'absolute', inset: 0, width: W, height: H}} />; };
+/** Butir kertas halus. */
+const grain = (g: CanvasRenderingContext2D, n: number, a: number, c = '#000000', seed = 5) => { const r = mulberry32(seed); for (let i = 0; i < n; i++) { g.fillStyle = rgba(c, a * r()); g.fillRect(r() * W, r() * H, 1 + r() * 2.5, 1 + r() * 2.5); } };
+const wat = (g: CanvasRenderingContext2D) => { lin(g, [[0, '#a8dcd6'], [1, '#5fb0b4']], [0, 0, W, H]); const r = mulberry32(6); for (let i = 0; i < 90; i++) blob(g, r() * W, r() * H, 110 + r() * 230, ['#c8ece2', '#7cc4c2', '#4a9aa6', '#9ad6cc'][Math.floor(r() * 4)], 0.3, 0.45); grain(g, 8000, 0.06, '#1a4a55'); };
+
+export const C0260OtterRaft: React.FC = () => {
+  const t = useT();
+const r0 = wave(t, 1) * 5, by = wave(t, 2) * 9, x = 760 + wave(t, 1, 0.3) * 34;
+  return <AbsoluteFill><Cv d={wat} /><Svg>
+    {Array.from({length: 24}, (_, i) => { const y = 60 + (i * 211) % 1000, X = md(i * 0.377 + t) * 2300 - 190, w = 60 + (i % 5) * 28; return <path key={i} d={`M${X} ${y}q${w / 2} ${-14 + wave(t, 3, i * 0.13) * 7} ${w} 0t${w} 0`} stroke="#eafcf6" strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.5} />; })}
+    {[0, 1, 2, 3].map((i) => { const u = md(t * 2 + i / 4); return <ellipse key={i} cx={x} cy={580 + by} rx={360 + u * 360} ry={(170 + u * 190)} fill="none" stroke="#eafcf6" strokeWidth={9 * (1 - u)} opacity={0.75 * (1 - u)} />; })}
+    <g transform={`translate(${x} ${560 + by}) rotate(${-12 + r0})`}>
+      <ellipse cx={10} cy={60} rx={370} ry={150} fill="#1f5f6e" opacity={0.3} />
+      <path d={`M250 40C330 40 420 ${10 + wave(t, 2) * 30} 520 ${20 + wave(t, 2, 0.1) * 56}C430 ${90 + wave(t, 2) * 30} 330 110 240 90Z`} fill="#7a5238" />
+      <path d="M-210 -20C-130 -110 150 -116 280 -10C330 50 250 140 60 146C-90 150 -200 110 -210 -20Z" fill="#8f6345" /><path d="M-160 10C-90 -60 130 -66 222 10C240 60 150 104 40 104C-70 104 -150 76 -160 10Z" fill="#dcb890" />
+      {[[236, -58, 20], [268, 104, -14]].map((f, i) => <g key={i} transform={`translate(${f[0]} ${f[1]}) rotate(${f[2] + wave(t, 2, i * 0.5) * 14})`}><path d="M-20 0C10 -40 70 -40 80 -16C94 -6 92 12 78 18C60 36 10 34 -20 0Z" fill="#6e4830" /><path d="M36 -14L74 -14M38 4L78 4" stroke="#543523" strokeWidth={4} /></g>)}
+      <g transform={`translate(-262 6) rotate(${wave(t, 1, 0.2) * 5})`}><circle cx={6} cy={-92} r={24} fill="#7a5238" /><circle cx={6} cy={96} r={24} fill="#7a5238" /><ellipse rx={112} ry={102} fill="#8f6345" /><ellipse cx={-34} cy={2} rx={66} ry={70} fill="#e6c8a2" /><path d={`M-20 -46q10 ${-9} 20 0M-20 46q10 ${9} 20 0`} stroke="#3a2418" strokeWidth={8} fill="none" strokeLinecap="round" transform="rotate(0)" /><ellipse cx={-62} cy={0} rx={19} ry={25} fill="#3a2418" /><ellipse cx={-68} cy={-7} rx={5} ry={7} fill="#fff" opacity={0.7} /><path d="M-36 0Q-22 -10 -16 -20M-36 0Q-22 10 -16 20" stroke="#6e4830" strokeWidth={5} fill="none" strokeLinecap="round" /><ellipse cx={-14} cy={-62} rx={16} ry={11} fill="#f09a84" opacity={0.6} /><ellipse cx={-14} cy={62} rx={16} ry={11} fill="#f09a84" opacity={0.6} /></g>
+      <g transform={`translate(30 -2) rotate(${4 + wave(t, 2, 0.3) * 2})`}><rect x={-82} y={-82} width={180} height={180} rx={12} fill="#3a1a14" opacity={0.25} /><rect x={-90} y={-90} width={180} height={180} rx={12} fill="#e2483d" /><rect x={-90} y={-90} width={180} height={34} rx={12} fill="#f06c5c" opacity={0.7} /><rect x={-17} y={-90} width={34} height={180} fill="#fdf3dc" /><rect x={-90} y={-17} width={180} height={34} fill="#fdf3dc" /><Bow x={0} y={0} s={0.8} c="#fdf3dc" tail={false} /></g>
+      <path d="M-120 -84C-60 -110 -20 -92 -30 -58C-50 -40 -100 -40 -140 -50Z" fill="#7a5238" /><path d="M-120 96C-60 124 -20 106 -30 72C-50 54 -100 54 -140 62Z" fill="#7a5238" /></g>
+    {[[150, 180, 1, '#4f9a5a', 0], [260, 900, 1.2, '#5fae62', 0.3], [1700, 940, 1.1, '#4f9a5a', 0.6], [1560, 130, 0.8, '#5fae62', 0.8]].map((l, i) => <g key={i} transform={`translate(${(l[0] as number) + wave(t, 1, l[4] as number) * 14} ${l[1]}) rotate(${wave(t, 1, l[4] as number) * 9 + i * 70}) scale(${l[2]})`}><ellipse cx={8} cy={12} rx={98} ry={84} fill="#1f5f6e" opacity={0.28} /><path d="M0 0L92 -26A96 82 0 1 1 86 -44Z" fill={l[3] as string} /><path d="M0 0L-80 -20M0 0L-50 60M0 0L30 74M0 0L-30 -70M0 0L84 20" stroke="#9fd894" strokeWidth={4} />{i % 2 === 0 && <g transform="translate(-20 -6)">{[0, 1, 2, 3, 4, 5].map((j) => <ellipse key={j} cy={-24} rx={13} ry={26} fill={j % 2 ? '#fff' : '#ffd0dc'} transform={`rotate(${j * 60})`} />)}<circle r={11} fill="#ffc94a" /></g>}</g>)}
+  </Svg></AbsoluteFill>;
+};

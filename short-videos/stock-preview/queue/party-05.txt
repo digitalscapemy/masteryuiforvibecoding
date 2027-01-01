@@ -38,3 +38,13 @@ C0237-FacetBalloon
 C0238-NeonBunch
 C0239-TwistGuide
 C0240-WindowShadows
+C0241-MarbledLatex
+C0242-KnotMacro
+C0243-ReefTether
+C0244-DuneBalloon
+C0245-LatexFactory
+C0246-HedgehogFloat
+C0247-RainyWindowBalloons
+C0248-BalloonKaleido
+C0249-KamifusenBounce
+C0250-BalloonRing
