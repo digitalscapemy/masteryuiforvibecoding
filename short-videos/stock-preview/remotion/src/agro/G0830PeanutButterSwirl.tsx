@@ -1,7 +1,7 @@
 // @ts-nocheck
 import React from 'react';
 import {W, TAU} from '../lib';
-import {Scene, sin, abs, min, fr, ss, al, LG, RG, pt, P, M, C, E, R, L, at, clip, N, rn, fill} from './G0801CaneRollers';
+import {Scene, sin, abs, min, max, fr, ss, al, LG, RG, pt, P, M, C, E, R, L, at, clip, N, rn, fill} from './G0801CaneRollers';
 
 /* pita mentega kacang berlipat dalam balang */
 const X0 = 1180;
@@ -9,7 +9,7 @@ const BG = (c) => { fill(c, RG(c, 1180, 420, 1300, '#bfe8ff', '#7cc8f2', '#4aa4d
 const DRAW = (c, t) => {
   const jar = (c) => c.roundRect(X0 - 260, 470, 520, 480, 66); c.beginPath(); jar(c); pt(c, al('#ffffff', 0.35));
   // lapisan lingkaran: 5 gelung bergerak ke bawah satu period
-  clip(c, (c) => c.roundRect(X0 - 242, 400, 484, 534, 54), () => { R(c, X0 - 250, 690, 500, 260, LG(c, X0 - 250, 0, X0 + 250, 0, '#a8641e', '#e6a552', '#c98234', '#8a4c12')); const q = fr(t * 4); for (let i = 7; i >= -1; i--) { const y = 560 + (i + q) * 52, s = ss(-1, 0.4, i + q), w = 224 * s ** 0.6; [[6, '#8a4c12'], [0, '#d9933f'], [-10, '#f0b766']].forEach(([d, k], j) => { c.beginPath(); c.ellipse(X0, y + d, w - j * 7, 44 - j * 5, 0, 0, TAU); pt(c, k); }); E(c, X0 - w * 0.34, y - 22, w * 0.4, 8, al('#fff3d6', 0.75), null, 0, -0.06); } });
+  clip(c, (c) => c.roundRect(X0 - 242, 400, 484, 534, 54), () => { R(c, X0 - 250, 690, 500, 260, LG(c, X0 - 250, 0, X0 + 250, 0, '#a8641e', '#e6a552', '#c98234', '#8a4c12')); const q = fr(t * 4); for (let i = 7; i >= -1; i--) { const y = 560 + (i + q) * 52, s = ss(-1, 0.4, i + q), w = 224 * s ** 0.6; [[6, '#8a4c12'], [0, '#d9933f'], [-10, '#f0b766']].forEach(([d, k], j) => { c.beginPath(); c.ellipse(X0, y + d, max(0, w - j * 7), 44 - j * 5, 0, 0, TAU); pt(c, k); }); E(c, X0 - w * 0.34, y - 22, w * 0.4, 8, al('#fff3d6', 0.75), null, 0, -0.06); } });
   // pita jatuh dengan pusing
   c.beginPath(); const rb = (s) => N(30, (k) => { const v = k / 29, y = 330 + v * 250, a = v * 1.2 * TAU - t * TAU * 4; return [X0 + sin(a) * 86 * v ** 1.6 + s * (40 - 9 * v), y]; }); const L1 = rb(-1), R1 = rb(1); M(c, [...L1, ...R1.slice().reverse()], LG(c, X0 - 90, 0, X0 + 90, 0, '#a8641e', '#f0b766', '#d08a38', '#9a5a1a')); M(c, L1.map(([x, y]) => [x + 22, y]), null, al('#fff3d6', 0.8), 12, true);
   // dinding kaca & label kosong

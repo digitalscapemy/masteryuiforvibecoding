@@ -38,3 +38,13 @@ G0846-PalletWrap
 G0847-FruitLeather
 G0848-SackStitcher
 G0850-VacuumCooler
+G0819-MaltFloor
+G0821-OastCowls
+G0823-PlansifterStack
+G0828-PelletDie
+G0830-PeanutButterSwirl
+G0832-CashewShell
+G0841-SaladBagSeal
+G0842-OrangeNetting
+G0843-PulpTrays
+G0849-MochiMallet

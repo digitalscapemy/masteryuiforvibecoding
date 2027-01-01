@@ -19,7 +19,7 @@ const DRAW = (c, t) => {
   // lengan pindah: dulang terbang dari dram ke timbunan, 4 setiap gelung
   const s = t * 4, n = floor(s), u = s - n, X1 = 1400, bs = 860; const H1 = 46;
   E(c, X1, 940, 430, 60, al('#8a4a30', 0.3)); for (let i = 7; i >= 1; i--) { const y = bs - (7 - i) * H1 + 0; } const sink = ss(0.72, 1, u) * H1; clip(c, (c) => c.rect(0, 0, W, 1000), () => { for (let i = 8; i >= 0; i--) { const y = 560 + i * H1 + sink; if (y < 980) put(c, SP3[((n - i) % 4 + 4) % 4], X1, y, 0, 0.98); } });
-  const v = ss(0.02, 0.7, u), px = lp(CXX + 150, X1, v), py = lp(330, 560 - H1, v) - 200 * sin(PI * v) * (1 - v * 0.3) + sink; put(c, SP3[(n + 1) % 4], px, py, (1 - v) * -0.5, lp(0.5, 0.98, v)); if (u < 0.72) { const hy = py - 30; L(c, px, 0, px, hy - 30, '#ff9a6a', 22); R(c, px - 90, hy - 46, 180, 26, '#8a4a30', 12); [-70, 0, 70].forEach((q) => R(c, px + q - 13, hy - 24, 26, 26, '#ff9a6a', 8)); }
+  const v = ss(0.02, 0.7, u), px = lp(CXX + 150, X1, v), py = lp(330, 560 - H1, v) - 200 * sin(PI * v) * (1 - v * 0.3) + sink; put(c, SP3[(n + 1) % 4], px, py, (1 - v) * -0.5, lp(0.5, 0.98, v) * ss(0, 0.07, u)); { const bk = ss(0.74, 0.99, u), hx = lp(px, CXX + 150, bk), hy = lp(py - 30, 300, bk) - 120 * sin(PI * bk); c.translate(hx - px, 0); L(c, px, 0, px, hy - 30, '#ff9a6a', 22); R(c, px - 90, hy - 46, 180, 26, '#8a4a30', 12); [-70, 0, 70].forEach((q) => R(c, px + q - 13, hy - 24, 26, 26, '#ff9a6a', 8)); c.translate(px - hx, 0); }
 };
 const FG = (c) => { P(c, [[1000, 1000], [1400, 1000], [1800, 1000], [1800, H], [1000, H]], '#a8644a'); R(c, 1000, 992, 800, 18, '#ffe0cc', 6); };
 export const G0843PulpTrays = () => <Scene bg={BG} d={DRAW} fg={FG} />;

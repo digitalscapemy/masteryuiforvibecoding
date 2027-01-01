@@ -12,9 +12,9 @@ const bag = (c, x, y, a, sq, seed, pf) => at(c, x, y, a, [1 / sq, sq], () => { M
 const DRAW = (c, t) => {
   const s = t * 4, n = floor(s), u = s - n, j = win(u, 0.02, 0.12, 0.3, 0.42), fall = (q) => q * q;
   // kereta beg keluar di tali sawat
-  for (let i = 3; i >= 0; i--) { const v = i + u, drop = cl((v - 0.32) / 0.4), x = CX - ss(0.85, 1.25, v) * 380 - max(0, v - 1.25) * 560, y = lp(568, 770, drop * drop), sq = 1 - 0.12 * pulse(v, 0.78, 0.05); if (x > -300) bag(c, x, y, 0, sq, ((n - i) % 4 + 4) % 4, 1); }
+  for (let i = 3; i >= 0; i--) { const v = i + u, drop = cl((v - 0.32) / 0.4), x = CX - ss(0.74, 1, v) * 380 - max(0, v - 1.25) * 560, y = lp(568, 770, drop * drop), sq = 1 - 0.12 * pulse(v, 0.78, 0.05); if (x > -300) bag(c, x, y, 0, sq, ((n - i) % 4 + 4) % 4, 1); }
   // tiub filem ditarik turun
-  const yc = lp(188, 568, ss(0.44, 0.97, u)); clip(c, (c) => c.rect(CX - 300, 120, 600, yc + 70), () => bag(c, CX, yc, 0, 1, (n + 1) % 4, 1));
+  const yc = lp(188, 568, ss(0.44, 0.97, u)); clip(c, (c) => c.rect(CX - 300, 120, 600, yc + 70), () => { bag(c, CX, yc - 380, 0, 1, (n + 2) % 4, 1); bag(c, CX, yc, 0, 1, (n + 1) % 4, 1); });
   N(10, (i) => { const v = fr(i / 10 + t * 8), x = CX + ((i * 37) % 260) - 130; C(c, x, 150 + v * 200, 9 * sin(PI * v), null, '#58c6e8', 4); });
   // corong atas
   P(c, [[CX - 250, -10], [CX + 250, -10], [CX + 150, 110], [CX - 150, 110]], '#8fa6c0'); P(c, [[CX - 250, -10], [CX - 150, -10], [CX - 80, 110], [CX - 150, 110]], '#bccde0'); R(c, CX - 184, 100, 368, 44, '#ff7f66', 10); R(c, CX - 184, 100, 368, 14, '#ffb19e', 7);
