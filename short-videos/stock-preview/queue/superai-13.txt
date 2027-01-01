@@ -38,3 +38,13 @@ Z0637-ExoplanetTransit
 Z0638-LaserTable
 Z0639-CellAtlas
 Z0640-MoleculeMobile
+Z0641-VolcanoSensor
+Z0642-FossilScan
+Z0643-PhaseTriangle
+Z0644-AutoclaveLine
+Z0645-LatticeKnit
+Z0646-MemsGears
+Z0647-BenardCells
+Z0648-CrystalGarden
+Z0649-IsoQuantumLab
+Z0650-FeynmanSquiggle
