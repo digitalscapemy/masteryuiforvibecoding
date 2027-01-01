@@ -1,0 +1,52 @@
+# festive-01: pokok Christmas: bahan, gaya dan tempat luar biasa (X0001–X0050)
+
+- X0001-BookTree: pokok daripada timbunan buku | halaman buku terbuka berkibas, lampu berkelip | sudut perpustakaan | hadapan | gradien realistik | hijau zamrud, coklat, emas | kiri
+- X0002-DriftwoodTree: pokok daripada kayu hanyut | ombak naik surut, bintang laut bergoyang | pantai senja | sisi rendah | gouache | pic, teal | kanan
+- X0003-ChalkTree: pokok lukisan kapur | garisan melukis diri lalu dipadam | papan hitam | hadapan | kapur | hitam, putih, pastel | kanan
+- X0004-OrigamiTree: pokok origami | setiap tingkat melipat dan membuka | meja kertas | 3/4 | origami | hijau pudina, krim | kiri
+- X0005-GearTree: pokok gear loyang | gear bersilang berputar | bengkel | hadapan | steampunk logam | loyang, tembaga | kanan
+- X0006-SpiralLightTree: pokok lingkaran cahaya 3D | zarah mendaki pilin berputar | ruang gelap | sederhana | canvas zarah 3D | emas, biru malam | tepi
+- X0007-BottleTree: pokok botol kaca hijau | cahaya bergerak dalam botol | dinding batu | hadapan | kaca lut sinar | hijau botol, kuning | kiri
+- X0008-SkylineTree: pokok daripada tingkap menara | tingkap menyala bergelombang | bandar malam | jauh | grafik geometri | indigo, kuning | langit
+- X0009-PixelTree: cemara piksel bermusim | siang malam bertukar, lampu piksel mengejar | bukit piksel | hadapan | pixel art | hijau, biru, kuning | kanan
+- X0010-FacetTree: pokok poligon berputar | faset berubah cahaya | pentas kosong | 3/4 | low-poly | teal, merah jambu | kiri
+- X0011-StringArtTree: pokok benang dan paku | benang menganyam antara paku | papan kayu | hadapan | string art | kayu, putih, merah | kiri
+- X0012-NeonTree: pokok tiub neon | segmen menyala berturut | dinding bata basah | hadapan | neon | magenta, hijau | kanan
+- X0013-PineconeTree: kon pain sebagai pokok | sisik membuka dan menutup, debu salji | lantai hutan | makro | makro | coklat, putih | kanan
+- X0014-TreeFarm: ladang pokok cemara | lori mengangkut pokok antara baris | bukit salji | isometrik | isometrik | putih, hijau, merah | atas
+- X0015-CarRoofTree: kereta membawa pokok atas bumbung | roda berputar, bukit bergerak | jalan desa | sisi | mid-century | krim, merah, teal | atas
+- X0016-UmbrellaTree: pokok daripada payung hijau | payung membuka menutup, hujan renyai | plaza | hadapan | ilustrasi pastel | hijau, kelabu lembut | kiri
+- X0017-MelodyTree: pokok pita garis muzik | not menari sepanjang pita berpilin | pentas gelap | hadapan | garis generatif | burgundi, emas | kanan
+- X0018-VoxelTree: pokok kiub | kiub tersusun lalu berombak | pulau kecil | isometrik | voxel | hijau, langit | kanan
+- X0019-GlassPaneTree: tingkap kaca warna pokok | cahaya matahari menyapu panel | ruang gelap | hadapan | kaca warna | hijau, biru, merah | penuh
+- X0020-TileTree: pokok mozek Byzantine | jubin emas berkilau bergelombang | dinding | hadapan | mozek | emas, hijau | tepi
+- X0021-StitchTree: pokok jahitan silang | jarum menjahit baris demi baris | kain linen | dekat | bordir | linen, merah, hijau | kanan
+- X0022-YarnConeTrees: kon dibalut benang bulu | benang melilit, bebola bulu bergolek | meja kraf | hadapan | felt/claymation | mustard, hijau, krim | atas
+- X0023-LinocutFir: cemara cetakan lino | sinar bintang berputar, salji jatuh | bukit | hadapan | linocut | hitam, krim, merah | tepi
+- X0024-RisoFirs: barisan cemara segi tiga bertindih | lapisan warna bergeser | abstrak | hadapan | risograph | merah jambu, teal | atas
+- X0025-TrunkRings: gelang pertumbuhan batang cemara | gelang mengembang dari pusat | keratan batang | atas tegak | keratan rentas | kayu, hijau | kanan
+- X0026-BubbleTree: pokok buih sabun | buih naik membentuk pokok | studio | hadapan | canvas buih | iridesen, biru muda | tepi
+- X0027-LadderTree: tangga lipat jadi pokok | lampu berkelip, daun bergoyang | ruang tamu Scandinavia | hadapan | flat interior | putih, kayu, hijau | kanan
+- X0028-JarTree: pokok kecil dalam balang kloche | salji kecil berpusar dalam kaca | meja | dekat | kaca lut sinar | biru ais, hijau | kanan
+- X0029-BonsaiPine: bonsai pain berhias | awan pain bernafas, kabus lalu | bilik tatami | sisi | dakwat cair | hitam, merah, krim | kiri
+- X0030-FeatherTree: pokok bulu angsa vintaj | bulu beralun, lilin kecil berkelip | salun lama | hadapan | art nouveau | gading, hijau sage | kiri
+- X0031-TinselTree: pokok aluminium retro | roda warna menukar cahaya | ruang 60-an | hadapan | mid-century | perak, jingga, merah jambu | kanan
+- X0032-MirrorTree: pokok serpihan cermin | pantulan menyapu faset | dewan gelap | hadapan | art deco | hitam, emas, perak | tepi
+- X0033-WaveformTree: pokok daripada garis isyarat | denyut bergerak merentas garis | kosong | hadapan | garis generatif | hitam, hijau pudina | tepi
+- X0034-TreeFromAbove: pokok dilihat dari atas | hiasan berputar, kereta api mengelilingi | karpet | atas tegak | top-down | hijau, merah, krim | penjuru
+- X0035-FiberOpticTree: pokok gentian optik | hujung cahaya bertukar warna | bilik gelap | dekat | canvas zarah | ungu, sian | tepi
+- X0036-TrapTree: pokok perangkap udang kara | bot teroleng, pelampung bergoyang | jeti nelayan | sisi | cat air | biru laut, merah | kiri
+- X0037-WheelTree: pokok roda basikal | roda berputar berlainan arah | galeri | hadapan | line art | putih, hitam, merah | kanan
+- X0038-RibbonTree: pokok reben satin | reben mengalir berlapis | studio | hadapan | sutera gradien | merah wain, champagne | tepi
+- X0039-TreeBaler: mesin membungkus pokok | pokok melalui corong jaring | ladang | sisi | flat industri | merah, hijau, salji | atas
+- X0040-CeramicTree: pokok seramik berlampu | mentol warna menyala bergilir | rak perapian | dekat | claymation | hijau sayu, pastel | kiri
+- X0041-MarbleRunTree: pokok laluan guli | guli bergolek menuruni pilin | pentas kayu | hadapan | 3D unjuran | kayu, hijau, merah | kiri
+- X0042-FireflyTree: cemara dipenuhi kelip-kelip | kelip-kelip menyala serentak | padang malam | jauh | siluet | biru tua, kuning hijau | langit
+- X0043-StackingRings: mainan gelang susun | gelang jatuh ke tiang berturut | lantai bilik | hadapan | claymation | pastel | kanan
+- X0044-CardboardTree: pokok kadbod bersilang | panel berputar, kepingan bercantum | meja kraf | 3/4 | exploded view | kraf, putih | kanan
+- X0045-FernTree: daun paku sebagai pokok | pelepah membuka gulungan, beri jatuh | kertas herbarium | atas | cat air | hijau zaitun, krim | kanan
+- X0046-TeacupTree: menara cawan teh | wap naik, cawan bergoyang | meja petang | hadapan | ilustrasi pastel | pudina, merah jambu | kiri
+- X0047-IceTree: ukiran ais pokok | cahaya prisma bergerak dalam ais | plaza malam | hadapan | gradien realistik | sian, ungu | kanan
+- X0048-PatchworkTree: pokok kain perca | perca terangkat bergelombang | selimut | atas | tekstil perca | merah, hijau, krim | tepi
+- X0049-MazeTree: labirin berbentuk pokok | bola cahaya menyelesaikan laluan | papan | atas | line art | hijau tua, emas | kanan
+- X0050-CraneStar: kren memasang pokok bertingkat | kren menurunkan bahagian, lampu amaran berkelip | tapak bina | isometrik | isometrik | kuning, hijau, biru | kiri

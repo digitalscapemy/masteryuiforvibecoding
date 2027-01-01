@@ -1,0 +1,52 @@
+# festive-04: kampung, rumah, pasar, tingkap dan bandar Christmas dunia (X0151–X0200)
+
+- X0151-AlpineVillage: kampung chalet Alps | asap naik, tingkap menyala | lembah Switzerland | luas | papercut | biru, kuning | atas
+- X0152-AlsaceStreet: lorong rumah kayu Alsace | lampu berkelip, salji | Perancis | perspektif | cat air | pic, hijau, merah | atas
+- X0153-MarketSquare: pasar Christmas Jerman | gerai menyala, kincir berputar | dataran | isometrik | isometrik | merah, kayu | penjuru
+- X0154-RedPhoneBox: pondok telefon merah | salji jatuh, lampu berkelip | jalan British | hadapan | gouache | merah, biru malam | kiri
+- X0155-ParisRooftops: bumbung mansard bersalji | asap cerobong, kucing berjalan | Perancis | paras mata | mid-century | kelabu biru, merah jambu | atas
+- X0156-BrownstoneSteps: rumah brownstone | tingkap bertukar, salji | bandar Amerika | hadapan | flat | bata, hijau | kanan
+- X0157-GatehouseLights: pintu gerbang Gothic berlampu | tingkap dan lampu menyala berturut, gagak terbang | Bohemia | jauh | siluet | ungu, kuning | atas
+- X0158-GreekBoats: bot berlampu Christmas Greece | teroleng, lampu mengejar | pelabuhan putih | sisi | geometri minimal | putih, kobalt | atas
+- X0159-LuminariaAdobe: farolito kertas dan rumah adobe | nyalaan berkelip berbaris | New Mexico | 3/4 | low-poly | terracotta, ungu | langit
+- X0160-CandleBalcony: malam lilin kecil Colombia | lilin merebak menyala di anjung | rumah kolonial | hadapan | ilustrasi rakyat | kuning, biru, merah | atas
+- X0161-QuebecStreet: jalan lama Quebec | salji, papan kedai berayun | Kanada | perspektif | kolaj kertas | biru, merah bata | atas
+- X0162-IcelandHouses: rumah besi beralun Iceland | aurora, lampu tingkap | Reykjavik | hadapan | flat geometri | warna-warni, hijau | langit
+- X0163-HarborWharf: gudang kayu Bergen | pantulan air beralun | Norway | sisi | linocut | merah, kuning air, hitam | atas
+- X0164-IzbaWindow: tingkap izba berukir | cahaya lilin, kucing mengibas ekor | Rusia | dekat | ukiran kayu | biru, putih, merah | kanan
+- X0165-GasshoVillage: rumah gassho-zukuri | salji tebal turun, tingkap menyala | Jepun | luas | ukiyo-e | indigo, ambar | atas
+- X0166-IlluminatedAvenue: lebuh pokok bercahaya | kamera bergerak maju antara pokok | bandar Jepun | satu titik | canvas zarah 3D | champagne, biru | tengah
+- X0167-HanokSnow: bumbung hanok | salji meluncur, kesemak bergoyang | Korea | sisi | dakwat cair | kelabu, oren | kiri
+- X0168-VeniceSnow: gondola kosong bersalji | teroleng, air beriak | Venice | 3/4 | risograph | teal, merah jambu | atas
+- X0169-CastleTorches: istana tinggi bersalji | obor berkelip, burung gagak berpusing | Scotland | jauh | scratchboard | hitam, putih, jingga | langit
+- X0170-GeorgianDoors: pintu berwarna dengan kalungan | pintu membuka bergilir | Dublin | hadapan | grid flat | pelbagai warna | penuh
+- X0171-CanalHouses: rumah terusan Amsterdam | tingkap bertukar, bot lalu | Belanda | sisi | pixel art | bata, biru malam | langit
+- X0172-TownRink: gelanggang ais bandar kosong | mesin ais melicinkan, lampu mengejar | dataran | isometrik | isometrik | biru ais, emas | penjuru
+- X0173-TallinnTowers: menara kota lama | asap, bendera angin berputar | Estonia | hadapan | claymation | merah jambu, terracotta | atas
+- X0174-ChestnutCart: gerai buah berangan panggang | berangan melantun, asap | jalan | sisi | ilustrasi pastel | tembaga, hijau | kiri
+- X0175-MarketHut: pondok pasar kayu | bahagian terbuka dan bercantum | salji | 3/4 | exploded view | kayu, merah | kanan
+- X0176-CozyWindow: ambang tingkap hangat | kucing bernafas, salji di luar | bilik | dalam | flat interior | teal, jingga | kanan
+- X0177-ApartmentWindows: fasad pangsapuri | setiap tingkap hidup berlainan | bandar | hadapan | grid grafik | biru tua, warna hangat | penuh
+- X0178-HouseSection: keratan rumah Christmas | setiap bilik bergerak | rumah | keratan | keratan rentas | krim, hijau | tepi
+- X0179-SnowStation: stesen kereta api bersalji | kereta api tiba, wap | platform | perspektif | art deco | biru tua, emas | atas
+- X0180-LightTram: trem berlampu Budapest | bergerak, bandar lalu | Hungary | sisi | canvas cahaya | kuning, biru | atas
+- X0181-LighthouseWreath: rumah api berkalungan | pancaran berpusing, ombak | pantai bersalji | jauh | mid-century | merah, putih, teal | kiri
+- X0182-CoveredBridge: jambatan berbumbung merah | sungai mengalir, salji meluncur dari bumbung | New England | 3/4 | gouache naif | merah, putih | atas
+- X0183-FrozenFountain: air pancut batu beku di dataran lama | air menitis di celah ais, merpati mengangguk, salji | Franconia | hadapan | lukisan porselin | biru, putih | tepi
+- X0184-LakeCabin: kabin kayu tepi tasik | asap, pantulan | Kanada | 3/4 | low-poly | biru, jingga | langit
+- X0185-MateraNight: bandar batu bertingkat | ribuan lampu menyala | Itali | luas | canvas cahaya | batu madu, biru | langit
+- X0186-TrulliVillage: rumah trulli berbumbung kon | projeksi corak cahaya berubah | Puglia | hadapan | geometri minimal | putih, ungu | atas
+- X0187-LavvuCamp: khemah lavvu utara | asap, api menyala dalam, salji | Lapland | luas | felt | merah, biru | langit
+- X0188-GasLamp: lampu jalan gas | cahaya bernafas, salji dalam pancaran | jalan lama | rendah | arang | hitam, kuning | kiri
+- X0189-TownFromAbove: bandar dari atas | asap, kereta bergerak di jalan | bandar bersalji | atas tegak | top-down | putih, merah | penjuru
+- X0190-PopupVillage: kampung buku pop-up | bangunan naik dan turun | meja | 3/4 | kertas pop-up | krim, merah, hijau | atas
+- X0191-SanJuanFacades: rumah kolonial warna Puerto Rico | lampu berkelip, palma bergoyang | Caribbean | hadapan | flat | pink, turquoise, kuning | atas
+- X0192-RoadsideDiner: restoran tepi jalan neon | papan neon berkelip, salji | Amerika | 3/4 | neon | merah jambu, turquoise | langit
+- X0193-BlueprintChalet: pelan rumah chalet | garis melukis, potongan muncul | kertas | hadapan | blueprint | biru, putih | kanan
+- X0194-StainedCottage: kotej kaca warna | tingkap bercahaya berubah | salji | hadapan | kaca warna | merah, biru, kuning | penuh
+- X0195-StitchedHamlet: kampung sulaman | jarum menjahit asap dan salji | kain | hadapan | bordir | biru tua, putih | atas
+- X0196-ThatchedCottage: kotej beratap rumbia | asap, sungai kecil, itik | England | 3/4 | cat air | madu, hijau | kanan
+- X0197-FjordFerry: feri melintas fjord | bergerak, pantulan lampu | Norway | luas | grafik minimal | biru, merah | atas
+- X0198-LakesideTown: bandar tepi tasik Austria | pantulan, kabus | Hallstatt-gaya | luas | gradien realistik | biru senja, emas | langit
+- X0199-ShopWindow: cermin pameran kedai | pentas berputar, haiwan mekanikal | bandar | hadapan | art deco | hijau, emas | tepi
+- X0200-HillFunicular: funikular mendaki bukit | dua gerabak naik turun | bandar bukit | sisi | mid-century | merah, biru | kiri
