@@ -43,3 +43,8 @@ P0842-LakeNightEndurance
 P0843-TyreAtLine
 P0844-ChapelWall
 P0845-BoardTrackShadow
+P0846-LoneBreakaway
+P0847-StreamerSprint
+P0848-CastleProlog
+P0849-TyphoonFlags
+P0850-GrandDepartBalloons

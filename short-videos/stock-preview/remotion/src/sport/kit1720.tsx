@@ -178,3 +178,5 @@ export const spl = (p: P2[], n = 12, z = false): P2[] => { const N = p.length, g
 export const clipP = (cm: Cam, p: P3[], zn = 40): P2[] => { const o: P2[] = []; p.forEach((a, i) => { const b = p[(i + 1) % p.length], A = cm(a), B = cm(b); if (A[3] > zn) o.push([A[0], A[1]]); if (A[3] > zn !== B[3] > zn) { const k = (zn + 0.5 - A[3]) / (B[3] - A[3]), q = cm([lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k)]); o.push([q[0], q[1]]); } }); return o; };
 /** denyut naik pantas turun perlahan, n kali setiap loop (puncak di tengah setiap kitaran), berkala */
 export const pulseSafe = (t: number, n: number, c = 0.5) => { const q = mod(t * n - c); return q < 0.06 ? sm(0, 0.06, q) : (1 - sm(0.06, 0.8, q)); };
+/** roda gigi: n gigi, jejari luar R, dalaman r */
+export const gear = (n: number, R: number, r: number, w = 0.5) => L(arr(n * 4, (i) => { const k = i % 4, a = ((Math.floor(i / 4) + [0.5 - w / 2 - 0.1, 0.5 - w / 4, 0.5 + w / 4, 0.5 + w / 2 + 0.1][k]) / n) * TAU, q = k === 1 || k === 2 ? R : r; return [q * Math.cos(a), q * Math.sin(a)] as P2; }), true);
