@@ -38,3 +38,13 @@ X0087-OrnamentBox
 X0088-LinocutBells
 X0089-RisoOrnaments
 X0090-FrostedBall
+X0091-TinselStream
+X0092-FloatingCandles
+X0093-AdventCalendar
+X0094-StairGarland
+X0095-BouncingBaubles
+X0096-WovenHearts
+X0097-YuleGoat
+X0098-CandleArch
+X0099-ParolStar
+X0100-PomPomWool
