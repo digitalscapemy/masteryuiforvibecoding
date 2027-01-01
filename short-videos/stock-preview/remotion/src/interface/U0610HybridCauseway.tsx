@@ -11,11 +11,18 @@ const ra = <T,>(n: N, f: (i: N) => T) => Array.from({length: n}, (_, i) => f(i))
 /** 0..1 licin antara fasa a dan b; hold = naik a-b, turun c-d. */
 const seg = (t: N, a: N, b: N) => es((t - a) / (b - a));
 const hold = (t: N, a: N, b: N, c: N, d: N) => seg(t, a, b) - seg(t, c, d);
-const mx = (a: string, b: string, k: N) => { const p = (s: string, i: N) => parseInt(s.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lp(p(a, i), p(b, i), cl(k))).toString(16).padStart(2, '0')).join(''); };
+const mx = (a: string, b: string, k: N) => { const p = (s: string, i: N) => parseInt(s.length < 6 ? s[i + 1] + s[i + 1] : s.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lp(p(a, i), p(b, i), cl(k))).toString(16).padStart(2, '0')).join(''); };
 const pg = (p: N[][], close = true) => 'M' + p.map((q) => q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join('L') + (close ? 'Z' : '');
 const Sv: React.FC<{bg?: string; children?: React.ReactNode}> = ({bg, children}) => <AbsoluteFill style={{background: bg}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>{children}</svg></AbsoluteFill>;
 const LG: React.FC<{id: string; c: string[]; h?: boolean; o?: N[]}> = ({id, c, h, o}) => <linearGradient id={id} x1="0" y1="0" x2={h ? 1 : 0} y2={h ? 0 : 1}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
 const RG: React.FC<{id: string; c: string; a?: N; m?: string}> = ({id, c, a = 1, m}) => <radialGradient id={id}><stop offset="0" stopColor={m ?? c} stopOpacity={a} /><stop offset=".45" stopColor={c} stopOpacity={a * 0.4} /><stop offset="1" stopColor={c} stopOpacity="0" /></radialGradient>;
+
+/** Tekstur bintik pegun, dilukis sekali. */
+const Gr: React.FC<{a?: N; n?: N; c?: string[]; s?: N}> = ({a = 0.07, n = 26000, c = ['#000', '#fff'], s = 1.6}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null);
+  React.useLayoutEffect(() => { const g = ref.current!.getContext('2d')!, r = mulberry32(9); g.clearRect(0, 0, W, H); for (let i = 0; i < n; i++) { g.fillStyle = c[i % c.length]; g.globalAlpha = a * (0.4 + r()); const k = s * (0.5 + r()); g.fillRect(r() * W, r() * H, k, k); } }, []);
+  return <canvas ref={ref} width={W} height={H} style={{position: 'absolute', inset: 0}} />;
+};
 
 const mk = (cx: N, cy: N, s: N) => (x: N, y: N, z = 0): N[] => [cx + (x - y) * 0.866 * s, cy + (x + y) * 0.5 * s - z * s];
 type Is = ReturnType<typeof mk>;
@@ -32,13 +39,6 @@ const fc = (I: Is, k: 'a' | 'l' | 'r', x: N, y: N, z: N) => { const o = I(x, y, 
 /** Garis luar awan: n bonggol atas elips w x h, tapak rata di y=0. */
 const cd = (w: N, h: N, n: N, sd = 1) => { const r = mulberry32(sd), p = ra(n + 1, (i) => { const a = Math.PI * (1 - i / n), k = 0.86 + r() * 0.28; return [Math.cos(a) * w / 2, -Math.pow(Math.max(0, Math.sin(a)), 0.8) * h * (i % n ? k : 1)]; }); p[0][1] = p[n][1] = 0;
   return `M${p[0][0]} 0` + p.slice(1).map((q, i) => { const l = Math.hypot(q[0] - p[i][0], q[1] - p[i][1]) * 0.56; return `A${l} ${l} 0 0 1 ${q[0]} ${q[1]}`; }).join('') + 'Z'; };
-
-/** Tekstur bintik pegun, dilukis sekali. */
-const Gr: React.FC<{a?: N; n?: N; c?: string[]; s?: N}> = ({a = 0.07, n = 26000, c = ['#000', '#fff'], s = 1.6}) => {
-  const ref = React.useRef<HTMLCanvasElement>(null);
-  React.useLayoutEffect(() => { const g = ref.current!.getContext('2d')!, r = mulberry32(9); g.clearRect(0, 0, W, H); for (let i = 0; i < n; i++) { g.fillStyle = c[i % c.length]; g.globalAlpha = a * (0.4 + r()); const k = s * (0.5 + r()); g.fillRect(r() * W, r() * H, k, k); } }, []);
-  return <canvas ref={ref} width={W} height={H} style={{position: 'absolute', inset: 0}} />;
-};
 
 /** jambatan pusat data darat ke bandar awan dengan kereta paket. */
 export const U0610HybridCauseway: React.FC = () => { const t = useT(); const I = mk(960, 250, 46); const Bl: React.FC<{x: N; y: N; w: N; d: N; h: N; c: string; z?: N; li?: string}> = ({x, y, w, d, h, c, z = 0, li = '#8ff5e0'}) => <g><Bx I={I} x={x} y={y} z={z} w={w} d={d} h={h} c={c} /><g transform={fc(I, 'l', x, y + d, z + h)}>{ra(Math.floor(h * 2), (j) => ra(Math.floor(w * 2), (i) => <rect key={i + '-' + j} x={0.16 + i * 0.5} y={0.2 + j * 0.5} width={0.28} height={0.2} fill={li} opacity={wave(t, 2 + (i + j) % 3, i * 0.37 + j * 0.21) > -0.1 ? 0.95 : 0.25} />))}</g></g>;
