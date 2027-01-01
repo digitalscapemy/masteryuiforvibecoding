@@ -7,3 +7,9 @@ X0706-SteamedFish
 X0707-TwinHotpot
 X0708-NianGaoSlice
 X0709-PineappleTarts
+X0710-LoveLetterPress
+X0711-SpringRollFry
+X0712-LongevityNoodles
+X0713-TangyuanFloat
+X0714-RoastDuckWindow
+X0715-TreasurePotLayers
