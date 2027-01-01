@@ -38,3 +38,13 @@ Z0087-HopfieldBowls
 Z0088-NeuronSnowflake
 Z0089-BrainIsland
 Z0090-MetronomeSync
+Z0091-CortexBlueprint
+Z0092-SpikeRibbon
+Z0093-MirrorParrots
+Z0094-MarbledThought
+Z0095-VoxelCortex
+Z0096-StitchNeuron
+Z0097-OwlMosaic
+Z0098-PinArtMind
+Z0099-ChalkNeuron
+Z0100-NeuronCityNight
