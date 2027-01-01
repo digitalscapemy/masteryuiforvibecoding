@@ -1,0 +1,21 @@
+// @ts-nocheck
+import React from 'react';
+import {W, H, TAU, mulberry32} from '../lib';
+import {Scene, PI, sin, cos, sqrt, fr, lp, LG, R, clip, glow, N, fill} from './G0801CaneRollers';
+
+/* jahitan sashiko: padi, ombak dan daun rami atas kain indigo */
+const wh = '#eef1ea';
+const seg = [];
+const reg = (f) => { const p = new Path2D(); f(p); return p; };
+const WV = reg((p) => { for (let j = 0; j < 9; j++) for (let i = -1; i < 6; i++) for (let q = 1; q <= 4; q++) { const x = 20 + i * 120 + (j % 2) * 60, y = 1120 - j * 44, r = q * 15; p.moveTo(x - r, y); p.arc(x, y, r, PI, TAU); } });
+const AS = reg((p) => { const a = 66, h = a * sqrt(3) / 2; for (let j = -1; j < 9; j++) for (let i = -1; i < 11; i++) { const x = 1330 + i * a + (j % 2 ? a / 2 : 0), y = -20 + j * h; for (const s of [1, -1]) { const A = [x, y], B = [x + a, y], D = [x + a / 2, y + s * h], g = [(A[0] + B[0] + D[0]) / 3, (A[1] + B[1] + D[1]) / 3]; for (const v of [A, B, D]) { p.moveTo(...v); p.lineTo(...g); } if (s > 0) { p.moveTo(...A); p.lineTo(...B); } p.moveTo(...A); p.lineTo(...D); } } });
+const ear = (p, x, y, s, d) => { const q = (k) => [x + d * s * (150 * k * k), y - s * (330 * k - 90 * k * k)]; p.moveTo(x, y); for (let i = 1; i <= 20; i++) p.lineTo(...q(i / 20)); for (let i = 0; i < 9; i++) { const [a, b] = q(0.5 + i * 0.062); for (const e of [-1, 1]) { const X = a + d * s * 20 * (e > 0 ? 1.5 : 0.1), Y = b + s * (e > 0 ? 18 : -22); p.moveTo(a, b); p.quadraticCurveTo(a + d * s * 20, b - s * 8 * e, X, Y); p.quadraticCurveTo(a - d * s * 3, b + s * 8, a, b); } } for (const e of [-1, 1]) { p.moveTo(x, y - s * 50); p.quadraticCurveTo(x + e * s * 60, y - s * 170, x + e * s * 120, y - s * 120); p.moveTo(x, y - s * 40); p.quadraticCurveTo(x + e * s * 64, y - s * 140, x + e * s * 120, y - s * 120); } };
+const RI = reg((p) => { [[80, 560, 1.15, 1], [230, 600, 1.3, 1], [370, 560, 1.0, 1]].forEach((v) => ear(p, ...v)); [[1850, 1000, 1.15, -1], [1690, 1030, 1.3, -1], [1530, 1000, 1.05, -1]].forEach((v) => ear(p, ...v)); });
+const BX = reg((p) => { p.rect(560, 290, 800, 500); p.rect(540, 270, 840, 540); for (let i = 0; i < 10; i++) { p.moveTo(560 + i * 80, 270); p.lineTo(600 + i * 80, 290); p.lineTo(640 + i * 80, 270); p.moveTo(560 + i * 80, 810); p.lineTo(600 + i * 80, 790); p.lineTo(640 + i * 80, 810); } });
+const MO = reg((p) => { for (let i = 0; i < 9; i++) for (let j = 0; j < 4; j++) { const x = 600 + i * 90 + (j % 2) * 45, y = 24 + j * 62; if (x > 1290) continue; for (let q = 0; q < 4; q++) { const a = q * PI / 2; p.moveTo(x, y); p.quadraticCurveTo(x + 24 * cos(a + 0.7), y + 24 * sin(a + 0.7), x + 42 * cos(a), y + 42 * sin(a)); p.quadraticCurveTo(x + 24 * cos(a - 0.7), y + 24 * sin(a - 0.7), x, y); } } });
+const KI = reg((p) => { for (let i = 0; i < 9; i++) for (let j = 0; j < 4; j++) { const x = 630 + i * 84, y = 860 + j * 66; p.moveTo(x - 36, y); p.lineTo(x, y - 28); p.lineTo(x + 36, y); p.lineTo(x, y + 28); p.lineTo(x - 36, y); p.moveTo(x - 18, y); p.lineTo(x, y - 14); p.lineTo(x + 18, y); p.lineTo(x, y + 14); p.lineTo(x - 18, y); } });
+const ALL = [[WV, 1, [20, 690, 490, 370]], [AS, -1, [1430, 24, 470, 480]], [RI, 1, [0, 0, W, H]], [BX, -1, [0, 0, W, H]], [MO, 1, [548, 24, 824, 216]], [KI, -1, [548, 842, 824, 216]]];
+const each = (c, f) => ALL.forEach(([p, d, b]) => clip(c, () => c.rect(...b), () => f(p, d)));
+const BG = (c) => { fill(c, '#22376e'); for (let y = 0; y < H; y += 5) R(c, 0, y, W, 2, y % 10 ? 'rgba(10,20,50,0.35)' : 'rgba(120,150,210,0.12)'); for (let x = 0; x < W; x += 5) R(c, x, 0, 1.6, H, 'rgba(10,18,46,0.28)'); const r = mulberry32(3); N(60, () => glow(c, r() * W, r() * H, 120 + r() * 200, r() > 0.5 ? '#3a579c' : '#142348', 0.2)); R(c, 566, 296, 788, 488, 'rgba(12,20,52,0.35)'); };
+const DRAW = (c, t) => { c.setLineDash([11, 9]); each(c, (p, d) => { c.lineDashOffset = d * 20 * 4 * t; c.strokeStyle = 'rgba(6,10,30,0.6)'; c.lineWidth = 6.5; c.save(); c.translate(1.5, 2.5); c.stroke(p); c.restore(); c.strokeStyle = '#cfd8e2'; c.lineWidth = 4.4; c.stroke(p); }); const x = lp(-500, W + 500, fr(t)); c.strokeStyle = LG(c, x - 380, 0, x + 380, 160, 'rgba(255,255,255,0)', '#ffffff', 'rgba(255,255,255,0)'); c.lineWidth = 4.6; each(c, (p, d) => { c.lineDashOffset = d * 20 * 4 * t; c.stroke(p); }); c.setLineDash([]); c.lineDashOffset = 0; };
+export const G0964SashikoRice = () => <Scene bg={BG} d={DRAW} />;

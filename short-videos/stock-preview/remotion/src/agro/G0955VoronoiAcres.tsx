@@ -1,0 +1,12 @@
+// @ts-nocheck
+import React from 'react';
+import {W, H, TAU, wave, mulberry32} from '../lib';
+import {Scene, PI, sin, cos, floor, sh, al, pt, P, once, fill} from './G0801CaneRollers';
+
+/* sel voronoi tanah ladang, sempadan beralih */
+const SD = once(() => { const r = mulberry32(31), o = []; for (let j = -1; j < 7; j++) for (let i = -1; i < 11; i++) o.push({x: i * 200 + 60 + r() * 130 + (j % 2) * 80, y: j * 196 + 30 + r() * 120, r: 36 + r() * 46, p: r(), s: r() > 0.5 ? 1 : -1, k: floor(r() * 9), a: r() * PI, e: r(), g: 13 + floor(r() * 3) * 5}); return o; });
+const KL = ['#7f9a4a', '#a9b85a', '#c78b55', '#efd98a', '#93b9c9', '#5f7d45', '#d9a86a', '#f4e6b0', '#b46a4a'];
+const cell = (p, o, i) => { let q = [[-60, -60], [W + 60, -60], [W + 60, H + 60], [-60, H + 60]]; for (let j = 0; j < p.length; j++) { if (j === i) continue; const a = p[i], b = p[j], nx = b[0] - a[0], ny = b[1] - a[1]; if (nx * nx + ny * ny > 640000) continue; const d = (b[0] * b[0] + b[1] * b[1] - a[0] * a[0] - a[1] * a[1]) / 2, n = []; for (let m = 0; m < q.length; m++) { const u = q[m], v = q[(m + 1) % q.length], A = u[0] * nx + u[1] * ny - d, B = v[0] * nx + v[1] * ny - d; if (A <= 0) n.push(u); if (A * B < 0) n.push([u[0] + (v[0] - u[0]) * A / (A - B), u[1] + (v[1] - u[1]) * A / (A - B)]); } q = n; if (q.length < 3) return null; } return q; };
+const BG = (c) => fill(c, '#f2e7c6');
+const DRAW = (c, t) => { const s = SD(), p = s.map((d) => [d.x + d.r * cos(TAU * (t * d.s + d.p)), d.y + d.r * sin(TAU * (t * d.s + d.p))]), cs = s.map((d, i) => cell(p, s, i)); cs.forEach((q, i) => { if (!q) return; const d = s[i], k = KL[d.k], [x, y] = p[i]; if (x < -260 || x > W + 260 || y < -260 || y > H + 260) return; c.save(); P(c, q, k); c.clip(); c.translate(x, y); c.rotate(d.a + 0.25 * wave(t, 1, d.e)); c.beginPath(); for (let g = -280; g < 280; g += d.g) { c.moveTo(-280, g); c.quadraticCurveTo(0, g + 26, 280, g); } pt(c, null, sh(k, d.e > 0.5 ? -0.17 : 0.24), d.g * 0.34); if (d.e > 0.72) { c.beginPath(); for (let g = -260; g < 260; g += d.g * 1.5) for (let h = -260; h < 260; h += 17) { c.moveTo(h + 4, g); c.arc(h, g, 3.6, 0, TAU); } pt(c, sh(k, -0.3)); } c.restore(); P(c, q, null, al(sh(k, -0.35), 0.55), 26); }); cs.forEach((q) => q && P(c, q, null, '#f6ecce', 15)); cs.forEach((q, i) => { if (!q) return; c.setLineDash([2, 27]); P(c, q, null, '#46602f', 10); c.setLineDash([]); }); };
+export const G0955VoronoiAcres = () => <Scene bg={BG} d={DRAW} />;

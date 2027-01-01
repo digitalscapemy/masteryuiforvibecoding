@@ -1,0 +1,25 @@
+// @ts-nocheck
+import React from 'react';
+import {W, H, TAU, pulse, mulberry32} from '../lib';
+import {Scene, PI, sin, cos, max, floor, fr, cl, ss, sh, al, pt, M, E, R, at, clip, box, N, shadow, Sp, put} from './G0801CaneRollers';
+
+/* gaya felt stop-motion: tukul lelong dan labu melompat */
+const felt = (c, path, k, seed = 1, box = [-400, -400, 800, 800], n = 900) => { c.beginPath(); path(c); pt(c, k); clip(c, path, () => { const r = mulberry32(seed); N(n, () => { const x = box[0] + r() * box[2], y = box[1] + r() * box[3], a = r() * TAU, l = 6 + r() * 16; c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + cos(a) * l * 0.5 + 4, y + sin(a) * l * 0.5, x + cos(a) * l, y + sin(a) * l); pt(c, null, al(r() > 0.5 ? sh(k, 0.3) : sh(k, -0.3), 0.3), 1.3); }); }); };
+const stit = (c, p, k, w = 4, d = [13, 10]) => { c.setLineDash(d); M(c, p, null, k, w); c.setLineDash([]); };
+const mp = (p) => (c) => { const n = p.length; c.moveTo(...p[0]); for (let i = 0; i < n; i++) { const a = p[(i + n - 1) % n], b = p[i], d = p[(i + 1) % n], e = p[(i + 2) % n]; c.bezierCurveTo(b[0] + (d[0] - a[0]) / 6, b[1] + (d[1] - a[1]) / 6, d[0] - (e[0] - b[0]) / 6, d[1] - (e[1] - b[1]) / 6, d[0], d[1]); } c.closePath(); };
+const pmk = (k, s) => Sp(460, 420, (c) => { c.translate(0, 30); [[-120, 74, 120], [120, 74, 120], [-64, 84, 138], [64, 84, 138], [0, 78, 146]].forEach(([x, w, h], i) => { const p = N(18, (q) => { const a = (q / 18) * TAU; return [x + cos(a) * w, sin(a) * h]; }); shadow(c, al('#2c1408', 0.35), 8, 3, 5, () => felt(c, mp(p), sh(k, -0.14 + i * 0.05), i + s, [x - w, -h, w * 2, h * 2], 420)); stit(c, N(18, (q) => { const a = (q / 18) * TAU; return [x + cos(a) * (w - 11), sin(a) * (h - 11)]; }), al('#fff0d0', 0.55), 3); }); shadow(c, al('#2c1408', 0.35), 6, 3, 4, () => felt(c, mp([[-20, -126], [-14, -176], [10, -206], [38, -196], [22, -170], [24, -126]]), '#6f7f3a', 5, [-30, -210, 80, 100], 160)); shadow(c, al('#2c1408', 0.3), 6, 3, 4, () => felt(c, mp([[24, -132], [60, -178], [112, -176], [132, -140], [100, -112], [52, -110]]), '#8fa04a', 6, [20, -190, 130, 90], 200)); });
+const PM = [pmk('#e8792c', 2), pmk('#d9582a', 9), pmk('#f0a93c', 20)];
+const BG = (c) => { felt(c, (c) => c.rect(0, 0, W, H), '#7f9a86', 1, [0, 0, W, H], 9000); N(7, (i) => { const x = i * 300 - 40; shadow(c, al('#1f2c22', 0.3), 8, 2, 5, () => felt(c, (c) => { c.moveTo(x, 84); c.lineTo(x + 150, 84); c.lineTo(x + 75, 210); }, ['#e8c05a', '#c9583a', '#f2e6cc'][i % 3], i, [x, 80, 150, 130], 260)); stit(c, [[x + 14, 94], [x + 136, 94], [x + 75, 192]], al('#ffffff', 0.5), 3); }); c.beginPath(); c.moveTo(0, 70); c.quadraticCurveTo(960, 118, W, 70); pt(c, null, '#5a3a22', 9); shadow(c, al('#1f2c22', 0.4), 14, 0, -6, () => felt(c, (c) => c.rect(-20, 800, W + 40, 300), '#8a5a3a', 3, [0, 790, W, 300], 4500)); stit(c, [[-40, 822], [W + 40, 822], [W + 40, 1200], [-40, 1200]], al('#f2e6cc', 0.5), 5, [20, 15]); };
+const HAM = Sp(1000, 420, (c) => { shadow(c, al('#2c1408', 0.4), 10, 5, 8, () => felt(c, (c) => c.roundRect(-430, -25, 620, 50, 25), '#a8683a', 3, [-430, -30, 620, 60], 700)); stit(c, N(24, (q) => { const a = (q / 24) * TAU; return [-120 + cos(a) * 296, sin(a) * 14]; }), al('#f2e6cc', 0.5), 3); shadow(c, al('#2c1408', 0.45), 12, 6, 10, () => felt(c, (c) => c.roundRect(180, -150, 170, 300, 34), '#7a4426', 8, [180, -150, 170, 300], 900)); [-112, 76].forEach((y) => felt(c, (c) => c.roundRect(174, y, 182, 36, 10), '#e0b24a', y + 200, [170, y, 190, 40], 220)); stit(c, [[196, -132], [334, -132], [334, 132], [196, 132]], al('#f2e6cc', 0.55), 4); });
+const DRAW = (c, t0) => {
+  const t = floor(t0 * 120) / 120; // langkah stop-motion 12 fps
+  const p = fr(t * 4 + 0.35), hit = 0.5, a = p < hit ? -0.95 * (1 - (p / hit) ** 2.4) : -0.95 * ss(hit + 0.08, 1, p), q = pulse(p, hit + 0.04, 0.06), jump = p > hit ? max(0, sin(PI * cl((p - hit) / 0.4))) : 0; const rj = (i) => 2.5 * sin(t * 1000 + i * 9);
+  // labu
+  [[300, 760, 1, 0.86, 90], [560, 800, 0, 0.72, 140], [110, 850, 2, 0.66, 120]].forEach(([x, y, k, s, h], i) => { const J = jump * h; E(c, x, y + 130 * s + 8, 170 * s * (1 - jump * 0.3), 24 * s, al('#2c1408', 0.35)); const z = 1 - 0.1 * q; put(c, PM[k], x + rj(i) * 0.4, y - J + (1 - z) * 120, 0.08 * jump * (i % 2 ? 1 : -1), s / z, s * z); });
+  // bongkah
+  E(c, 850, 900, 270, 34, al('#2c1408', 0.4)); shadow(c, al('#2c1408', 0.4), 10, 4, 8, () => felt(c, (c) => c.ellipse(850, 872, 230, 54, 0, 0, TAU), '#5f3420', 4, [620, 810, 460, 120], 600)); R(c, 620, 820, 460, 52, '#5f3420'); felt(c, (c) => c.ellipse(850, 820, 230, 54, 0, 0, TAU), '#8f5430', 7, [620, 760, 460, 120], 700); stit(c, N(30, (i) => [850 + cos(i * 0.2094) * 208, 820 + sin(i * 0.2094) * 42]), al('#f2e6cc', 0.6), 4);
+  // tukul berputar pada hujung pemegang kanan
+  at(c, 1540, 690, 0, [-1, 1], () => at(c, 0, 0, -a * -1, 1, () => { c.rotate(0); put(c, HAM, 430, 0 + rj(5) * 0.3); }));
+  if (q > 0.05) N(8, (i) => at(c, 850, 800, -PI + 0.2 + i * 0.39, 1, () => { felt(c, (c) => c.roundRect(290 + 60 * (1 - q), -9, 76 * q + 8, 18, 9), '#f2e6cc', i, [280, -10, 160, 20], 40); }));
+};
+export const G0897AuctionGavel = () => <Scene bg={BG} d={DRAW} />;

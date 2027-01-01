@@ -1,0 +1,51 @@
+# agro-20: seni, corak, abstrak, papercut, pixel, masa depan agro
+- G0951-TruchetFurrows: furrow arcs on rotating truchet tiles | tiles rotate in waves, furrows reconnect | abstract field | flat | truchet generative | soil, lime, cream | none, full frame
+- G0952-GuillocheEar: wheat ear woven from guilloche lines | lines phase and breathe | dark paper | front | guilloche | gold, midnight | left
+- G0953-BauhausFarm: bauhaus tiles of barn, sun, cow, plough shapes | shapes rotate and swap per tile | poster wall | flat | bauhaus | red, blue, yellow, black, cream | one tile
+- G0954-PenroseAcres: penrose rhomb tiling as crop plots | plots ripple through season colors | aperiodic fields | flat | aperiodic tiling | season greens, gold, plum | none, full frame
+- G0955-VoronoiAcres: cells of farmland shifting borders | seeds orbit, borders morph, tractors none | aerial abstract | flat | voronoi | moss, clay, butter, sky | none, full frame
+- G0956-BrushOrchard: orchard painted by thousands of brush strokes | strokes flow along form, light flickers | orchard lane | wide | impressionist strokes | lilac, leaf, sunlight | top
+- G0957-SwirlWheat: swirling sky and cypress over wheat in thick curls | curl strokes rotate along flow | wheat field | wide | post impressionist swirl | cobalt, chrome yellow, viridian | sky
+- G0958-LeekLinocut: leeks and roots in linocut print | print roller passes, ink appears, carved lines wiggle | print studio | flat | linocut | moss green, paper, brick | right
+- G0959-PapelPicadoCorn: cut tissue banners with corn and marigold cutouts | banners flutter in layers, light passes | fiesta street | front low | papel picado | fuchsia, orange, turquoise | bottom
+- G0960-KenteHarvest: woven strip cloth with crop motifs | threads weave in, shuttle passes, blocks shift | loom | flat | strip weave | gold, green, red, black | none, full frame
+- G0961-ScandiFolk: scandinavian folk art rooster and wheat florals | flowers open, tails sway symmetrical | painted wood | front symmetrical | folk art | indigo, red, cream, ochre | center oval
+- G0962-AzulejoVintage: blue white tile mural of grape harvest river | tiles shimmer, boats and clouds move across tiles | portuguese wall | front | azulejo | cobalt, white | top border
+- G0963-KanthaPond: kantha quilt of fish pond, lotus and paddy plots | running stitches ripple outward, fish swim along thread | old cotton quilt | flat | embroidery | brick, pond blue, mustard, cream | corners
+- G0964-SashikoRice: sashiko stitches forming rice and wave patterns | running stitches travel along pattern | indigo cloth | flat | sashiko | indigo, white | center
+- G0965-IkatGrain: ikat bleeding grain diamonds | feathered edges pulse, warp shifts | cloth | flat | ikat | raspberry, mustard, cobalt, white | none, full frame
+- G0966-QuilledCabbage: cabbage and carrots made from paper quilling | coils wind and unwind | paper board | front | quilling | mint, orange, white | left
+- G0967-KirigamiTerraces: slit paper folding into terraces | paper rises to steps and flattens | white studio | 3/4 | kirigami | white, soft shadow, green edge | top
+- G0968-OrigamiTractor: origami tractor with turning paper wheels | folds crease, wheels turn, paper fields roll | paper desk | side | origami | scarlet, kraft, sky | top
+- G0969-TunnelBook: layered tunnel book of farm scene | layers shift with viewpoint, lamp glows at the end | paper box | one point | paper tunnel | plum, rose, apricot, cream | center
+- G0970-PixelPlots: pixel crop plots growing through stages | sprites grow stage by stage, watering tick, harvest sparkle | game field | top down | pixel art | grass, brown, bright crops | corner
+- G0971-CrochetVeggies: crocheted amigurumi vegetables rocking in a row | veggies lean and bounce in canon, yarn ball unwinds | craft shelf | front | crochet | wool tomato, leaf, mustard, cream | top
+- G0972-MarquetryPears: wood inlay panel of pears and leaves | veneer pieces slide into place, grain shimmer sweeps | cabinet panel | front | marquetry | walnut, maple, cherry, olive wood | left
+- G0973-WireRooster: wire sculpture rooster rotating | continuous wire turns in 3D, shadow on wall | gallery | front | 3D wire | copper, white wall | left
+- G0974-MarbledFields: ebru marbled paint combed into furrows | comb sweeps, ink stretches and returns | marbling tray | top down | marbling | ochre, teal, oxblood, ivory | none, full frame
+- G0975-FlowBarley: flow field lines bending like barley | thousands of strokes follow wind field | abstract wind | flat | flow field | pale gold, sage, night green | none, full frame
+- G0976-FractalOrchard: recursive trees growing and fruiting | branches grow, fruit swells, leaves fall, retract | white plain | front | fractal line | ink, coral fruit | top
+- G0977-MelonTuring: melon rind stripes as turing pattern | stripes crawl and reform | rind macro | flat | reaction diffusion look | dark green, lime | none, full frame
+- G0978-RidgelineCrop: ridgeline plot of wheat waves | lines pulse like data mountains | black space | front | ridgeline plot | black, wheat white | top
+- G0979-CornEqualizer: audio equalizer built of corn cobs | cobs rise and fall like beats, kernels light | stage | front | pop 3D | corn yellow, purple | top
+- G0980-IsoFarmScroll: infinite isometric farm tile pattern | map scrolls diagonally, tiny machines move | endless farm | isometric | isometric pattern | sunny green, coral, cream | none, full frame
+- G0981-VenusAerostat: floating farm aerostats above venus clouds | domes bob, propellers turn, clouds roll | venus sky | wide | sci-fi gouache | sulfur, peach, teal | top
+- G0982-CylinderHabitat: rotating space cylinder with fields curving overhead | interior rotates, light strips, clouds | space habitat | one point | sci-fi perspective | green, white, deep blue | center
+- G0983-AsteroidTrees: fruit trees on drifting asteroids | asteroids tumble, root glow, fruit orbit | asteroid belt | wide | cosmic storybook | ultraviolet, mint, gold | left
+- G0984-OceanHexFarm: floating hexagon farm city on ocean | hexes ride swell, wind rotors turn, boats dock | open ocean | high 3/4 | clean futurist 3D | white, aqua, crops green | top
+- G0985-SkyIslandPaddy: floating islands with rice and waterfalls | islands hover, water falls to mist, cranes circle | sky | wide | fantasy paint | jade, cloud white, dawn | center sky
+- G0986-SolarpunkTower: solarpunk tower with garden terraces | glass leaves track sun, vines sway, trams pass | green city | low | solarpunk art nouveau | emerald, gold, sky | right sky
+- G0987-RobotScarecrow: friendly robot scarecrow with birds perched | arms tilt, screen eyes blink, birds hop | corn field dusk | front | cute 3D vector | tin blue, corn gold, dusk | left
+- G0988-VeggieVillage: cottages made from vegetables | windows glow in turn, chimney smoke, snail cart | garden at night | front | fairy tale illustration | pumpkin, aubergine, moss | sky
+- G0989-FarmInBottle: ship in bottle style tiny farm | tiny windmill turns, cork, waves of wheat inside | shelf | side | glass still life | glass green, wheat, mahogany | top
+- G0990-KnotParterre: renaissance knot garden of clipped herb hedges | light follows interlaced hedges, beds bloom in turn | walled garden | top down | 3D relief render | box green, lavender, santolina, gravel | outer corners
+- G0991-BookFields: open book whose pages become fields | pages turn as rolling furrows, paper trees pop | desk at sky | 3/4 | surreal paper | cream, green, sky | top
+- G0992-CupPaddy: teacup holding tiny paddy landscape | steam clouds rain, tea ripples, boat circles | tea table | 3/4 | porcelain miniature | celadon, white, tea gold | left
+- G0993-PeckingToy: wooden paddle toy with pecking hens | weighted ball swings below, strings pull hens to peck in turn | toy table | 3/4 | painted wood toy | birch, red, yellow, mint | corner
+- G0994-NeonGrocer: wall of neon vegetable signs | tubes flicker on in turn, buzz, reflections on wet street | brick wall | front | neon sign | hot pink, lime, orange, brick | center wall
+- G0995-CucumberSubmarine: cucumber submarine exploring kelp and lettuce reef | propeller spins, periscope turns, radish fish dart | underwater garden | side | low poly | sea teal, cucumber green, radish pink | top
+- G0996-VinylFurrows: record player where grooves are crop furrows and tonearm is a plough | disc spins, crops sprout behind the needle | turntable | 3/4 top | surreal render | soil black, leaf, walnut, orange | left
+- G0997-CornRocket: corn cob rocket launching from field | husk peels as flames, smoke rolls, stars | farm launchpad | low front | comic retro space | navy, corn, flame | left
+- G0998-VegPlanets: solar system of vegetables | planets orbit, onion rings as saturn, moons spin | space | tilted plane | orrery render | space black, vivid veg | corners
+- G0999-BroccoliWoods: broccoli and cauliflower woodland with mist | mist slides, tiny train passes between stems | plate landscape | low wide | miniature photo look | broccoli green, cream fog | top
+- G1000-SeedZoom: endless zoom from seed to field to seed | continuous zoom through nested worlds | scale journey | front | infinite zoom | green, amber, night | center

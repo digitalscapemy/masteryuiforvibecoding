@@ -1,0 +1,51 @@
+# agro-18: pasar, eksport, logistik, harga, perniagaan tani
+- G0851-AuctionDial: flower auction clock dial over tulip and rose bunches | light runs backward around dial, stops, bunch highlighted | auction hall | front | vector retro futurist | plum, coral, mint | left
+- G0852-TrolleyTrains: trains of flower trolleys moving across auction floor | tiny tugs pull carts on crossing lanes | flower hall | straight top down | miniature top down | concrete, rainbow blooms | center lane
+- G0853-HonestyStall: roadside farm stand with honesty box | coins hop into tin, sign swings blank, hens peek, sun flickers | country lane | front | watercolor | sage, peach, sky | left sky
+- G0854-MarketUmbrellas: rows of market umbrellas seen from above | umbrellas open and close in waves revealing produce tables | town square | straight top down | geometric flat | crimson, white, saffron, teal | none, full frame
+- G0855-FruitTricycle: fruit vendor tricycle parked and loaded | wheels turn in place along street, canopy fringe swings, scale bobs | southeast asian street | side | retro matchbox print | teal, vermilion, cream | top
+- G0856-IronMarketHall: iron and glass market hall with stalls | sunbeams slide, pigeons cross, blinds roll | old city | one point perspective | ink and wash | sepia, verdigris | center top
+- G0857-BulkShiploader: ship loader pouring grain into bulk carrier hold | spout swings, grain cone grows, ship settles, gulls pass | deep water port | side wide | geometric poster | navy, grain gold, red | top right
+- G0858-ReeferYard: stack of refrigerated containers with straddle carrier | carrier rolls and lifts box, fans spin, status lights blink | container yard | isometric | isometric | white, aqua, tangerine | top left
+- G0859-ScannerTunnel: fruit crates passing x-ray inspection tunnel | crates enter opaque, show seeds and stones inside beam, exit | border inspection | side | x-ray scan | indigo, cyan, orange | top
+- G0860-LeafStamp: rubber stamp marking a blank certificate with leaf seal | stamp drops, green leaf seal appears, papers slide | office desk | 3/4 top | paper still life | forest green, paper, oak | left
+- G0861-BarcodeField: crop rows forming a barcode from the air | scan line crosses, rows raise and sway, small harvester passes | flat farmland | straight top down | flat graphic | black soil, lime, white | bottom
+- G0862-TraceCubes: chain of linked cubes holding farm products | cubes connect with pulses, icons rotate inside | digital space | 3/4 | glass morphism 3D | violet, aqua, peach | top
+- G0863-BlankTags: blank paper price tags swinging from fresh peppers | tags swing and flip, peppers sway | shop | front macro | paper collage | yellow, red, kraft | left
+- G0864-SupplyDemandVines: supply and demand curves grown as vines crossing | vines shift, crossing fruit glows and slides | chart space | front | botanical chart | dark green, cream, red | top right
+- G0865-WheatBars: bar chart made of bundled wheat sheaves | sheaves grow and shrink in sequence, trend line bends | harvest floor | front low | textured gouache | gold, rust, pale blue | top left
+- G0866-CheeseShare: cheese wheel pie chart | wedges slide out in turn and return | marble board | 3/4 | 3D soft render | butter yellow, slate | right
+- G0867-FlapBoardCrops: split flap board with crop icons | flaps flip in waves changing crops and arrows | trading hall | front | split flap mechanical | black, amber, white | none, full frame
+- G0868-BullBearVane: bull and bear weather vanes over grain silo | vanes turn with wind as clouds trade places | farm roof | low | bold linocut | ink blue, straw | left
+- G0869-BarnBank: barn shaped money box receiving coins | roof slot opens, plain coins drop, doors glow | table | front | toy 3D | barn red, cream, brass | right
+- G0870-SeedPacketRack: rotating rack of blank illustrated seed packets | rack turns, packets lean, one pops out and back | garden shop | front | vintage botanical print | cream, sage, poppy | left
+- G0871-CoopPuzzle: farm fields as jigsaw pieces joining | pieces float in, lock, separate | landscape board | isometric | papercraft | greens, ochre, sky | top
+- G0872-CropBalloons: hot air balloons shaped like cocoa, cotton, corn and tomato | balloons rise and sink at different levels, burners flare | altitude sky with level lines | front | folk art | cacao, turquoise, yellow | top
+- G0873-MilkFloat: small electric milk van on dawn street | bottles jiggle, wheels turn, terrace houses scroll, lamps fade | town street | side | flat mid century | powder blue, cream, butter | top
+- G0874-CargoBikeVeg: cargo bike with box of vegetables riding itself | wheels spin, leaves flutter, lane tiles scroll | green city lane | side | bold line cartoon | mint, orange, ink | top right
+- G0875-CrateTram: old freight tram carrying vegetable crates through city at night | wheels spark, street scrolls, lamps pass, crates jiggle | night city street | side | flat city night | midnight, lamp yellow, lime | top
+- G0876-AgvGrid: robots carrying produce racks over grid floor | robots glide, turn and swap racks | automated warehouse | straight top down | ui flat top down | graphite, yellow, green | corner
+- G0877-ColdChainLine: cold chain journey from field to fridge | cold dot line runs through icons, temperature bar steady | abstract path | front | single line art | ice blue, navy, white | top
+- G0878-PhoneGrocer: phone with grocery tiles dropping into cart | tiles tap, vegetables hop from screen to basket | studio | 3/4 | 3D clay ui | lavender, green, yellow | left
+- G0879-MistShelf: supermarket vegetable wall with misting nozzles | mist falls in pulses, drops bead, lights glow | supermarket | front | lush gradient painting | emerald, purple, white mist | center band
+- G0880-Weighbridge: truck of potatoes on weighbridge with gauge | truck rolls on, gauge needle swings, barrier lifts, rolls off | farm depot | side | blueprint | blueprint blue, white | top
+- G0881-SpiceRouteMap: antique map with ship and dotted spice route | ship follows dashes, compass turns, sea curls | old map | top down | antique chart | parchment, teal, rust | corner
+- G0882-TeaClippers: tall tea clippers racing on rolling sea | hulls pitch, sails fill, waves roll | open ocean | side | woodblock print | indigo, foam, persimmon | top sky
+- G0883-RopewayCrates: apple crates crossing valley on ropeway | crates glide both ways, mist drifts below | himalayan orchard valley | wide side | layered mist vector | dawn pink, teal, red | top
+- G0884-RoadTrain: three trailer livestock and grain road train in outback | dust trails, road scrolls, sun low, spinifex passes | australian outback | aerial diagonal | low poly | red earth, silver, violet | top
+- G0885-ProduceFerry: small river ferry with tomato lorries | ferry crosses, water wake, ramps, birds | wide brown river | high 3/4 | naive painting | ochre river, green, red | top left
+- G0886-MilkDispenser: self service fresh milk dispenser filling bottle | bottle fills, door glows, bubbles settle | farm shop | front | neumorphic soft ui | white, baby blue, pink | left
+- G0887-BananaBoxLoader: banana boxes riding spiral conveyor to ship | boxes spiral up, ship rocks | tropical wharf | isometric | isometric toy | yellow, teal, white | right
+- G0888-PantryShelves: community food bank shelves refilling | cans, jars, loaves slide in and out row by row | food bank | front | flat grid | warm coral, cream, olive | center shelf
+- G0889-OrangeGlobe: orange with peel cut as continents | peel globe rotates, droplets orbit, leaf turns | studio | front | 3D sphere render | orange, white pith, aqua | left
+- G0890-GrainMap: world map formed from grains | grains ripple across continents, hub pulses | dark table | top down | particle grain art | charcoal, wheat, corn gold | bottom
+- G0891-RainyStalls: night market awnings in rain with reflections | rain streaks, bulbs sway, puddle ripples | asian alley | low street | moody reflection painting | ink teal, tungsten, red | top
+- G0892-CoffeeSling: rope net of coffee sacks lifted from dock | sling rises and turns, pulley spins, ropes creak | old quay | low front | scratchboard | black, white, coffee | right
+- G0893-FoodFuelSeesaw: seesaw with corn cob and fuel barrel | plank tips back and forth, drop and kernel bounce | flat stage | front | constructivist | red, black, cream, yellow | top
+- G0894-AsparagusArrow: asparagus spears building rising growth arrow | spears slide up forming arrow, tips glow | clean space | front | minimal 3D | fresh green, blush | left
+- G0895-FruitStickers: roll of blank oval stickers landing on fruit | sticker strip advances, labels hop onto pears, kiwis and plums | packing bench | front | clean vector minimal | white, tomato, mint | left
+- G0896-TillDrawer: vintage cash register with vegetables popping from drawer | keys dip, drawer springs, leeks and carrots pop | grocer counter | front | rubber hose cartoon | mustard, teal, brown | left
+- G0897-AuctionGavel: wooden gavel striking among prize pumpkins | gavel strikes, sound rings, pumpkins hop | county fair | 3/4 | stop motion felt | felt orange, moss, walnut | right
+- G0898-CrateLabels: vintage fruit crate ends with blank labels | carousel of crates turns, sunburst rotates | packing house | front | vintage label art | tangerine, royal blue, leaf | center blank
+- G0899-DockDoors: loading dock doors with trucks backing in | doors roll up, dock lights change, pallets slide in | distribution center | front elevation | flat front elevation | slate, orange, green lights | top wall
+- G0900-MarketingFunnel: glass funnel sorting apples into golden customers basket | apples swirl down funnel, best ones light up and drop | studio | front | glass vector infographic | aqua, apple red, gold | right
