@@ -1,0 +1,52 @@
+# festive-11
+
+- X0501-PalaceLantern: tanglung istana enam segi berpanel sutera atas kaki kayu | berputar, rumbai berayun | dewan gelap | mata | render vektor 3D | merah emas | kiri
+- X0502-LotusRiver: tanglung teratai terapung di sungai | hanyut, pantulan | sungai malam | tinggi rendah | lukisan malam | pink nila | atas
+- X0503-SkyLanternPeaks: tanglung langit naik antara puncak karst | naik berayun | gunung dan tasik | luas | lukisan malam | biru oren | tengah
+- X0504-RevolvingHorses: tanglung berputar zoumadeng dengan kuda bayang | kuda berpusing | meja | mata | siluet lampu | amber coklat | kanan
+- X0505-RabbitCart: tanglung arnab beroda ditarik tali | bergolek, telinga bergoyang | lorong batu | sisi | claymation | putih merah | atas
+- X0506-CarpLantern: tanglung ikan kap gergasi berenang atas bumbung | badan beralun | kampung Huizhou | sisi | papercut berlapis | oren nila | atas
+- X0507-BambooRibs: rangka buluh tanglung bercantum | bilah melentur dan bercantum | ruang kerja | mata | exploded view | buluh krim | kiri
+- X0508-PaperPanels: panel kertas merah ditampal pada rangka | panel melekat satu per satu | meja | dekat | stop-motion | merah coklat | kanan
+- X0509-LanternAlley: lorong lama bertanglung tiang dua sisi | kamera mara | lorong batu | satu titik | perspektif | merah biru | atas
+- X0510-CanalTown: pekan air dengan tanglung di tangga | sampan lalu, pantulan | terusan | isometrik | isometrik | putih hitam merah | atas
+- X0511-OilPaperUmbrella: payung kertas minyak disinari dari dalam | payung berputar | halaman hujan | dekat | cat air | merah kuning | kiri
+- X0512-GourdLamp: tanglung labu air berlubang halus | titik cahaya berputar di dinding | bilik gelap | dekat | makro | coklat emas | kanan
+- X0513-PorcelainGlow: tanglung porselin biru putih berukir tembus | cahaya berdenyut, berputar | meja lacquer | mata | porselin | biru putih | kiri
+- X0514-IceLanternTower: menara ais bercahaya berwarna | warna bertukar naik | dataran salji | rendah | low-poly | cyan magenta | langit
+- X0515-LiuliGlass: tanglung kaca liuli berpetak | cahaya beralih | tingkap | depan | kaca warna | zamrud ambar | sisi
+- X0516-LanternBarge: tongkang bermenara tanglung | hanyut, riak | sungai | sisi | cetak blok kayu | biru merah | atas
+- X0517-BanyanLights: pokok beringin tua dengan tanglung di dahan | tanglung berayun | dataran kampung | siluet | siluet | ungu merah | kiri
+- X0518-FestivalArch: gerbang pesta berlapis lampu sutera | lampu menyala bertingkat | taman | depan | simetri vektor | merah emas hijau | tengah
+- X0519-GlowingPagoda: pagoda tanglung sutera tujuh tingkat | tingkat menyala berturutan | tasik | depan | render gradient | emas merah | sisi
+- X0520-PeacockSilk: tanglung merak sutera gergasi | ekor membuka | taman malam | depan | lampu sutera | teal ungu | atas
+- X0521-ButterflyReeds: tanglung rama-rama atas batang buluh | sayap berkepak | padang lalang | sisi | gouache | biru kuning | atas
+- X0522-OrigamiLantern: tanglung kertas lipat berputar | mengembang mengempis | latar studio | mata | origami | merah jingga | kanan
+- X0523-NightKite: layang-layang membawa rantaian tanglung kecil | menari dalam angin | pantai bukit | luas | line art | nila kuning | kiri
+- X0524-PlazaSpiral: dataran dengan tanglung disusun pilin | cahaya mengalir sepanjang pilin | dataran | top-down | top-down | merah kelabu | sudut
+- X0525-CutShadow: tanglung potongan kertas membuang bayang ke dinding | bayang berputar | bilik kosong | mata | bayang dan cahaya | oren coklat | atas
+- X0526-WorkshopBench: bangku tukang dengan berus, gam dan tanglung separuh siap | berus berayun, lampu | bengkel | depan | still life | kayu merah | atas
+- X0527-BrushedPlum: berus melukis dahan pada tanglung putih | dahan muncul | meja | dekat | dakwat | krim hitam merah | kiri
+- X0528-PersimmonLamps: tanglung buah pisang kaki atas tembok bersalji | cahaya bergilir, salji | tembok lama | depan | render lembut 3D | oren biru | atas
+- X0529-StoneSteps: tangga batu bersalji bertanglung di kiri kanan | salji turun, nyala | bukit kuil | rendah | gouache | biru merah | langit
+- X0530-WaterStreaks: pantulan tanglung memanjang atas air | jalur berombak | air | dekat | abstrak canvas | merah emas hitam | corak penuh
+- X0531-LanternBlur: lampu pesta kabur di kejauhan | hanyut perlahan | malam | depan | bokeh | merah oren | tengah
+- X0532-DecoLanternPattern: corak tanglung geometri berulang | berselang naik turun | kertas dinding | depan | art deco | hijau emas | corak penuh
+- X0533-PixelMarket: gerai pasar malam bertanglung | tatal sisi | pasar | sisi | pixel art | merah ungu | langit
+- X0534-TubeLantern: garisan tiub tanglung bulat | hidup segmen demi segmen | dinding | depan | neon | merah kuning | kanan
+- X0535-CandleSection: lilin dalam tanglung dengan aliran udara panas | aliran naik, nyala | rajah | keratan rentas | keratan rentas | krim merah | kanan
+- X0536-HelixStack: tanglung bulat tersusun heliks | heliks berputar | ruang gelap | depan | render 3D canvas | merah emas | sisi
+- X0537-RollingGlobes: tanglung bola bergolek menuruni jalan berliku | bergolek | lereng | sisi | flat geometri | pic merah | atas
+- X0538-LanternBalloon: belon udara panas berbentuk tanglung | terapung atas teres | gunung teres | luas | poster perjalanan | hijau merah | kiri
+- X0539-CatInLantern: bayang kucing dalam tanglung besar | kucing meregang, ekor | beranda | dekat | buku cerita | oren biru | kanan
+- X0540-GroveFireflies: tanglung terbaring melepaskan kelip-kelip | kelip-kelip berpusar keluar | hutan buluh | rendah | zarah canvas | hijau emas | atas
+- X0541-ViaductTrain: kereta api bergerabak tanglung atas jejambat | merentas | lembah malam | sisi | flat malam | biru merah | langit
+- X0542-BicycleBasket: basikal membawa tanglung bertimbun | roda berputar | jalan bandar lama | sisi | risograph | merah teal | atas
+- X0543-JunkHarbor: kapal jong berlampu di pelabuhan | belayar terangguk | pelabuhan | sisi | engraving | sepia merah | kiri
+- X0544-SatinStitchLantern: tanglung sulaman satin | benang berkilau, jahitan mengisi | sutera | dekat | sulaman | merah biru | kanan
+- X0545-WireLantern: tanglung rangka digital bertitik | berputar, imbasan | grid | mata | wireframe | cyan merah | kiri
+- X0546-PopUpCard: kad timbul bertanglung dan awan | kad buka tutup | meja | serong | kad timbul | merah krim | atas
+- X0547-LanternCascade: tirai tanglung kecil berlapis | ombak kecerahan | dinding | depan | pelbagai lapisan | merah gelap | tengah
+- X0548-LanternCorners: bingkai emas dengan tanglung di penjuru | rumbai berayun, garis berkilau | latar merah | depan | foil emas | merah emas | tengah
+- X0549-WatermelonLamp: tanglung ukiran kulit tembikai | cahaya berputar melalui ukiran | meja musim panas | dekat | ukiran relief | hijau merah | kiri
+- X0550-ToadstoolGarden: taman lampu sutera teratai dan cendawan gergasi | warna bernafas | laluan taman | satu titik | synth pastel | pelbagai | langit

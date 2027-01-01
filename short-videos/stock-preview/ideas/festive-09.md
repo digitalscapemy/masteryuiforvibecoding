@@ -1,0 +1,52 @@
+# festive-09
+
+- X0401-PalmLights: pokok kelapa dililit lampu berwarna | lampu berkejaran, pelepah beralun, ombak | pantai tropika senja | sisi rendah | vektor lukisan | ungu oren | langit kiri
+- X0402-SandSnowman: orang salji daripada pasir dengan butang kerang | ombak menjilat, topi pantai bergoyang | pantai tengah hari | mata | ilustrasi flat | biru pasir | kanan
+- X0403-FlamingoWreath: flamingo memakai kalungan di leher | leher menunduk minum, riak | lagun | sisi | cat air | merah jambu pudina | kiri
+- X0404-CrabGift: umang-umang bercangkerang kotak hadiah | berjalan, kaki berayun | pasir basah | rendah | claymation | karang turquoise | atas
+- X0405-DolphinWreath: ikan lumba-lumba melompat menembusi gelung daun | lengkung lompatan | laut terbuka | sisi | sablon retro | biru merah | atas
+- X0406-PineappleTree: nanas berhias bebola dan bintang | berputar perlahan | meja studio | mata | low-poly | kuning hijau | kiri
+- X0407-CactusHat: kaktus saguaro bertopi merah | lampu berkelip, bintang | gurun malam | siluet depan | ukiran kayu | biru oren | kanan
+- X0408-CamelBells: unta berselimut merah dan giring-giring | berjalan, bukit pasir bergerak | gurun | sisi | papercut berlapis | emas merah | atas
+- X0409-TumbleweedLights: rumpai bergolek dililit lampu | bergolek dan melantun | jalan gurun | sisi | line art | krim bata | atas
+- X0410-FennecDune: rubah fennec berselendang mengintai dari liang | telinga berkedut, mata berkelip | bukit pasir malam | dekat | vektor lembut | nila pasir | atas kanan
+- X0411-OrbitWindow: tingkap bulat stesen angkasa dengan bumi dan pokok kecil | bumi berputar, hadiah terapung | orbit | dalam | realis gradient | biru kelabu | kanan
+- X0412-PlanetBaubles: sistem suria daripada bebola kaca | planet mengorbit | angkasa | serong | render 3D canvas | emas biru | sudut
+- X0413-RocketFir: roket berbentuk pokok cemara | melonjak, api berkibar | angkasa | depan | poster retro 60an | teal merah | kiri
+- X0414-LunarRover: kenderaan bulan membawa hadiah | roda berputar merentas kawah | bulan | isometrik | isometrik | kelabu merah | atas
+- X0415-MarsDome: kubah rumah hijau Marikh dengan satu cemara | lampu hidup, debu lalu | Marikh | luas | low-poly | karat hijau | langit
+- X0416-SaturnPenguin: penguin meluncur atas gelang Zuhal | meluncur bulatan | angkasa | serong | krayon buku cerita | ungu kuning | kiri
+- X0417-UfoBeam: piring terbang menyedut pokok cemara | pokok naik turun berputar dalam pancaran | ladang malam | depan | pixel art | hijau ungu | sisi
+- X0418-NebulaWreath: nebula berbentuk kalungan | zarah berpusar | angkasa dalam | depan | zarah canvas | hijau merah | tengah
+- X0419-CoralFir: terumbu karang membentuk kon bertingkat dengan ikan | ikan berpusing keliling | dasar laut | depan | gouache | turquoise karang | kiri
+- X0420-OctopusBaubles: sotong kurita memegang bebola di setiap tentakel | tentakel bergelombang | bawah laut | depan | flat tegas | magenta navy | atas
+- X0421-SeahorseCandy: sepasang kuda laut melingkar pada tongkat gula | terapung, sirip bergetar | laut cetek | dekat | cat air | pic aqua | kiri
+- X0422-SubmarineGarland: kapal selam merah dihias lampu | menyelam, buih, kipas | hutan kelpa | sisi | kolaj potongan | merah teal | atas
+- X0423-JellyfishBells: ubur-ubur berbentuk loceng bercahaya | mengembang kuncup naik | laut gelap | bawah | bioluminesen canvas | biru emas | kanan
+- X0424-PufferOrnament: ikan buntal mengembang seperti bebola berjalur | kembang kempis | akuarium | dekat | claymation | kuning merah | kiri
+- X0425-AnglerStar: ikan angler berumpan bintang | rahang membuka, umpan berayun | laut dalam | sisi | engraving | hitam krim | kanan
+- X0426-TurtleCabin: penyu gergasi membawa pulau salji berpondok | mendayung, asap serombong | laut fantasi | sisi | lukisan digital | biru senja | atas
+- X0427-RobotWrappers: lengan robot industri membalut kotak pada tali sawat | lengan berayun, kotak bergerak | kilang | isometrik | isometrik | oren kelabu | bawah
+- X0428-RobotStar: robot beroda berleher teleskop meletak bintang | leher memanjang, bintang menyala | bilik | sisi | flat geometri | pudina merah | kiri
+- X0429-RobotHound: anjing robot bereben di punggung | ekor berkibas, kaki melangkah | helaian pelan | sisi | blueprint | biru putih | kanan
+- X0430-TinCarolers: tiga robot timah menyanyi | mulut buka tutup, not naik | pentas salji | depan | halftone vintaj | merah krim | atas
+- X0431-DroneTinsel: dron menarik untaian tinsel antara menara | terbang, lampu bandar | bandar masa depan | luas | synthwave | magenta cyan | langit
+- X0432-DragonCandles: naga kecil comel meniup api menyalakan lilin | hembus api, lilin menyala | gua selesa | sisi | buku cerita | hijau hangat | atas
+- X0433-CloudCastle: istana di atas awan berbendera kosong | awan hanyut, tingkap menyala | langit pastel | luas | pastel fantasi | merah jambu lavender | kiri
+- X0434-MushroomHomes: rumah cendawan dengan bilik bawah tanah | lampu bilik, salji, asap | hutan pari-pari | keratan rentas | keratan rentas | merah coklat | langit
+- X0435-CrystalGrove: kelompok kristal tirus seperti cemara | cahaya membias bergerak | lembah ais | rendah | facet kaca | cyan violet | atas
+- X0436-SkyWhale: paus terbang menarik kereta salji awan | ekor mengayuh, awan lalu | langit malam | sisi | papercut berlapis | nila krim | atas
+- X0437-SpiralWorldTree: pokok dunia gergasi dengan tangga pilin dan pintu | tanglung naik tangga | hutan mistik | depan | line art emas | hijau tua emas | sisi
+- X0438-Firebird: burung api berekor berhias permata | ekor melambai, percik | hutan birch | sisi | seni rakyat lacquer | hitam merah emas | kiri
+- X0439-YetiKnitter: yeti mengait selendang panjang | jarum bergerak, selendang mengalir | gua salji | depan | felt | biru merah | kanan
+- X0440-SlothStrand: sloth bergayut pada wayar lampu | berayun, lampu berkelip | hutan hujan | mata | flat tropika | hijau coklat | bawah
+- X0441-KoalaNap: koala tidur memeluk dahan eukaliptus bertopi | nafas, daun bergoyang | pokok eukaliptus | dekat | cat air | kelabu hijau | kiri
+- X0442-ToucanBauble: burung tukan membawa bebola di paruh | kepala menoleh, daun | rimba | dekat | kolaj kertas | hitam oren hijau | kanan
+- X0443-PenguinBrass: penguin meniup trombon dan tuba | slaid trombon, goyang | ais | depan | mid-century | teal mustard | atas
+- X0444-CatPaw: kucing menepis bebola menggolek | kaki menepis, bola pergi balik | permaidani | sisi | krayon | oren merah | atas
+- X0445-CorgiSprint: corgi berlari berbaju sejuk | kitaran lari | taman salji | sisi | vektor lembut | oren putih | atas
+- X0446-OwlPostmaster: burung hantu menyusun sampul dalam rongga pokok | sampul terbang masuk, kepala pusing | pokok oak | depan | engraving | coklat krim | kanan
+- X0447-HedgehogBerries: landak membawa beri dan bebola pada duri | berjalan, hidung bergerak | lantai hutan | sisi | felt | coklat merah | atas
+- X0448-MouseCheese: tikus menghias kepingan keju berlubang | naik turun, lampu | dapur malam | rendah | render lembut 3D | kuning biru | kiri
+- X0449-HippoRing: badak air atas pelampung di kolam | hanyut berpusing, riak | kolam renang | top-down | top-down flat | aqua merah | sudut
+- X0450-MeerkatBurrow: meerkat muncul dari lubang bertopi | muncul bergilir | savana Kalahari | keratan tanah | keratan rentas | oren merah | langit
