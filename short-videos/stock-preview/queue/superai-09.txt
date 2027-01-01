@@ -18,3 +18,13 @@ Z0417-AttentionArcs
 Z0418-EmbeddingCloud
 Z0419-PaperWhale
 Z0420-KnowledgeWell
+Z0421-InkwellBloom
+Z0422-ShelfElevator
+Z0423-TabletScan
+Z0424-ScrollRiver
+Z0425-LibraryOwl
+Z0426-AccordionAtlas
+Z0427-SentenceMachine
+Z0428-MemoryPalace
+Z0429-PhoneticStrings
+Z0430-SummaryFunnel
