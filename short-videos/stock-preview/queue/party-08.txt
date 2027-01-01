@@ -8,3 +8,13 @@ C0357-CandelabraTable
 C0358-FoilFifty
 C0359-GoldLeafLiquid
 C0360-PerfumeAtomizer
+C0361-PearlStrands
+C0362-PeacockPlumes
+C0363-PlumeFall
+C0364-PaperRoseWall
+C0365-CamelliaNoir
+C0366-CrystalShards
+C0367-BrilliantCut
+C0368-SilverCloche
+C0369-PlaceSetting
+C0370-PenthouseTable
