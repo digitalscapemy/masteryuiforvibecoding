@@ -21,7 +21,7 @@
 - N0920-WoodblockWave: ombak ukiyo membawa 2028 | ombak menggulung, buih cakar | laut | sisi | cetakan blok kayu | biru prusia, krim | langit
 - N0921-TesseraYear: mozek Rom 2028 dengan bingkai meander | jubin berkilau bergilir | lantai vila | atas | mozek batu | terakota, biru | bingkai
 - N0922-BrokenTileYear: 2028 trencadis jubin pecah | serpihan jatuh ke tempat | bangku lengkung | depan | trencadis | warna pelbagai, putih | tepi
-- N0923-LeadGlassYear: 2028 pada tingkap kaca berwarna | cahaya bergerak di belakang | tingkap bulat | depan | kaca warna | delima, biru, ambar | sisi
+- N0923-RetroWallpaperYear: kertas dinding bunga enam puluhan dengan 2028 | bunga mengembang bergilir | dinding | depan | kertas dinding 60an | avokado, oren, mustard | penuh
 - N0924-ScreenprintPull: skrin sutera mencetak 2028 | squeegee menarik dakwat, skrin angkat | meja cetak | atas | cetak skrin | kuning, biru | atas
 - N0925-EtchedPlateYear: plat kuprum etsa 2028 | garis silang muncul, kilau bergerak | meja studio | atas | etsa | kuprum, hitam | tepi
 - N0926-SprayStencil: stensil 2028 disembur pada bata | tin semburan lalu, kabus cat | dinding bata | depan | stensil | bata, putih, toska | kiri
@@ -48,4 +48,4 @@
 - N0947-SwirlNightYear: 2028 dalam langit sapuan berpusar | sapuan mengalir keliling digit | langit malam kampung | depan | pasca-impresionis | biru, kuning | langit
 - N0948-PaperCutoutYear: 2028 potongan kertas warna gaya kolaj daun | bentuk organik menari | latar polos | depan | potongan kertas | kobalt, koral, hijau | tepi
 - N0949-WaxCantingYear: canting melukis 2028 batik | lilin mengalir, warna meresap | kain | atas | batik | indigo, soga | bawah
-- N0950-GoldSeamYear: 2028 seramik retak disambung emas | retak bercantum, emas mengalir | latar kelabu | depan | kintsugi | putih susu, emas, arang | bawah
+- N0950-SgraffitoYear: 2028 dikikis pada pinggan seramik hitam | pinggan berputar sedikit, serpih jatuh | roda tembikar | atas | sgraffito | hitam, krim, terakota | keliling

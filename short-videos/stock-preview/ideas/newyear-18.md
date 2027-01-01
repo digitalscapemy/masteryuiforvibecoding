@@ -1,11 +1,11 @@
 # newyear-18
-- N0851-ClockTowerGrapes: dua belas biji anggur Sepanyol bergilir hilang | anggur melompat dari mangkuk ikut dentingan | meja marmar dataran malam | depan | vektor lembut | hijau anggur, biru malam | kanan
+- N0851-HanetsukiRally: kayu pemukul hagoita dan bola biji berbulu | bola berbulu dipukul berulang-alik | halaman bersalji Jepun | depan | vektor lembut | merah, hijau pain, krim | atas
 - N0852-SmashedPlates: pinggan pecah di muka pintu Denmark | pinggan jatuh, serpihan melantun | ambang pintu salji | depan | grafik Nordik | merah, biru porselin | atas
 - N0853-SevenWaves: tujuh ombak dengan bunga putih Brazil | ombak bergulung, bunga terapung | pantai malam | sisi | garis ombak bertindih | biru laut, putih | atas
-- N0854-TempleLogBell: loceng kuil Jepun dipukul balak | balak berayun, gelombang bunyi | pondok loceng bersalji | tiga suku | cukilan Jepun | hijau gangsa, kelabu | kiri
+- N0854-KomaTopSpin: gasing kayu Jepun berputar | gasing berputar dan condong, tali | lantai kayu | dekat | cukilan Jepun | merah, hijau, kayu | kiri
 - N0855-KagamiMochi: mochi bertingkat dengan oren daidai | wap sejuk, hiasan kertas berayun | altar kayu | depan | 3D lembut | putih, jingga | kanan
 - N0856-KadomatsuGate: hiasan buluh dan pain di pintu Jepun | salji turun, daun pain bergetar | pintu rumah kayu | depan simetri | papercut | hijau buluh, merah | tengah
-- N0857-LongNoodleYear: mi soba panjang membentuk 2028 | mi ditarik penyepit melingkar | mangkuk hitam | atas | ilustrasi makanan | soba, hitam, hijau | keliling
+- N0857-NengaCardYear: poskad tahun baru Jepun bertanda 2028 | poskad gugur bertimbun, satu terbalik | meja tatami | atas | grafik kertas washi | merah, krim, nila | keliling
 - N0858-FujiHawkEggplant: mimpi pertama gunung helang dan terung | helang melayang, terung terapung | langit mimpi | depan | surreal gradien | ungu, merah jambu | atas
 - N0859-DarumaRoll: boneka daruma bulat bertanda 2028 bergoyang | bergolek kiri kanan | rak merah | depan | claymation | merah, emas | kiri
 - N0860-KnottedFortunes: kertas nasib terikat pada dahan | kertas berkibar, salji | halaman kuil | dekat | line art dengan warna tompok | putih, merah | kanan
@@ -13,10 +13,10 @@
 - N0862-SwingingFireballs: bola api Scotland berpusing di jalan | bulatan api meninggalkan jejak | kampung nelayan malam | depan | jejak cahaya | oren, hitam | atas
 - N0863-FirstFootGifts: arang, kain tartan dan biskut mentega bercop 2028 di ambang | salji jatuh, tanglung berkelip | ambang rumah batu | depan | still life cat minyak | tartan hijau, kelabu | kanan
 - N0864-AlmondCakeYear: kek vasilopita dengan 2028 badam | gula jatuh, syiling berkilau dalam hirisan | meja Yunani | atas | makanan realistik | coklat keemasan, biru | keliling
-- N0865-PomegranateBurst: delima pecah di ambang marmar | biji delima memancut dan jatuh | pintu rumah Aegean | dekat | gerak perlahan | merah delima, putih | atas
-- N0866-LentilSwirl: periuk lentil Itali berputar seperti syiling | senduk mengacau, wap | dapur tembaga | atas | pointilisme | oker, tembaga | tepi
-- N0867-SugarDoughballs: oliebollen Belanda ditabur gula | gula halus turun, bola bergolek | gerai musim sejuk | dekat | kartun tekstur | coklat, biru beku | atas
-- N0868-MoltenCastYear: logam cair dalam air membentuk 2028 | sudu menuang, titis membeku, wap | mangkuk air atas lilin | sisi | logam cecair | perak, ambar | kanan
+- N0865-SquillAtDoor: bawang laut Greek tergantung di pintu | bawang berayun, daun baru membesar | pintu biru pulau | depan | cat minyak cerah | biru, putih, hijau | kanan
+- N0866-AlpineCowbells: tiga loceng besar Swiss berukir 2028 | loceng berayun bergilir, salji | rasuk kayu chalet | depan | pointilisme | loyang, coklat | atas
+- N0867-MilkChurnBoom: tong susu Belanda melontar bola | tong berundur, asap dan bola melambung | padang polder fros | sisi | kartun tekstur | perak, biru beku, oren | langit
+- N0868-RangoliPowderYear: rangoli serbuk warna mengelilingi 2028 | serbuk mengisi kelopak bergilir, pelita berkelip | lantai tanah liat | atas | serbuk warna | magenta, kunyit, pirus | tepi
 - N0869-LuckyCharmRow: semanggi, ladam, kumbang, cendawan tuah Jerman dan 2028 | setiap tuah melompat bergilir | latar hijau | depan | pin enamel | hijau, merah | bawah
 - N0870-DroppedScoop: aiskrim Swiss jatuh ke lantai | skop jatuh, percik, dan naik semula | lantai kotak-kotak | rendah | pop kartun | merah jambu, pudina | atas
 - N0871-LeapingChairs: kerusi Denmark melompat ke tahun baru | kerusi melompat bergilir | ruang tamu | depan | gaya pertengahan abad | mustard, teal | atas
@@ -29,7 +29,7 @@
 - N0878-ThreePotatoes: tiga kentang Peru di bawah kerusi | kentang bergolek keluar bergilir | lantai berjubin | rendah | andes tekstil | magenta, oker | atas
 - N0879-SweepingBroom: penyapu menyapu debu keluar pintu | penyapu mengayun, debu emas keluar | rumah Mexico | sisi | mural | biru kobalt, jingga | atas
 - N0880-RoosterCorn: ayam jantan memilih timbunan jagung Belarus | ayam mematuk, bulu ekor beralun | halaman salji | sisi | seni rakyat Slavik | merah, hitam, putih | atas
-- N0881-BreadOnWall: roti Ireland bertoreh 2028 mengetuk dinding | roti melantun, serpih dan debu | dapur batu | sisi | stop-motion | coklat, hijau | kanan
+- N0881-BreadOnWall: roti Ireland mengetuk dinding menghalau nasib buruk | roti melantun, serpih dan debu | dapur batu | sisi | stop-motion | coklat, hijau | kanan
 - N0882-PolarPlunge: lubang ais dengan tangga dan tuala | air berkocak, salji | tasik beku Kanada | tiga suku | isometrik | ais, merah | atas
 - N0883-CalennigApple: epal Wales berkaki tiga batang dengan dahan hijau | epal berpusing perlahan, lilin | jendela batu | dekat | botanikal antik | hijau, merah epal | kiri
 - N0884-TorchSlopeYear: obor ski menulis 2028 di lereng | titik obor turun berkelok | gunung Alps malam | jauh | titik cahaya | biru gelap, api | langit

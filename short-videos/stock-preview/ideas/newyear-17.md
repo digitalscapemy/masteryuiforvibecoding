@@ -5,18 +5,18 @@
 - N0804-BlankJournal: jurnal kosong helaian bersilih | halaman terbalik satu demi satu | meja linen | atas | semi-realistik | krim, hijau zaitun | kiri
 - N0805-FourDoorways: empat pintu terbuka melimpahkan cahaya 2-0-2-8 | pintu buka berturutan | koridor biru | depan | geometri cahaya | biru laut, kuning | atas
 - N0806-TortoisePace: kura-kura menaiki bukit perlahan | kaki melangkah, rumput bergerak | lereng hijau | sisi | kartun tekstur | tanah liat, teal | langit kiri
-- N0807-ChecklistTicks: senarai semak dengan kotak ditanda | tanda semak dilukis satu demi satu | clipboard atas meja | atas sedikit senget | flat bayang panjang | merah jambu, hijau | kanan
+- N0807-TidyDrawer: laci stokin berserak disusun kemas | gulungan stokin meluncur ke petak | laci kayu | atas | flat bayang panjang | merah jambu, hijau | kanan
 - N0808-SeaplaneLift: kapal terbang air berlepas dari tasik | pelampung membelah air, percikan | tasik berkabus | sisi | cat air | kuning mustard, biru | kanan
 - N0809-OarStroke: perahu dayung mendayung sendiri | dayung mengayuh, riak bulat | tasik pagi | atas | vektor riak | teal gelap, merah | kiri
 - N0810-CloudSuitcase: bagasi terbuka mengeluarkan awan dan burung kertas | awan mengembang keluar | latar polos | depan | 3D lembut | kuning, biru langit | atas
 - N0811-TadpolePond: berudu membesar jadi katak atas batu | berudu berenang, katak menyedut nafas | kolam jernih | atas | ilustrasi makro | jed, emas | kiri
 - N0812-FoxFirstTracks: musang meninggalkan jejak pertama atas salji | jejak muncul di belakang | ladang salji malam | atas jauh | minimalis salji | biru ais, jingga | atas
 - N0813-WelcomeMatYear: alas kaki sabut bertanda 2028 di muka pintu | bayang daun bergerak, daun terbang | beranda kayu | atas | tekstur sabut | sabut, arang, hijau | atas
-- N0814-PressedFlowerLetter: surat kepada diri dengan kad 2028 dan bunga kering | kad keluar masuk sampul, kelopak bergetar | meja lavender | atas | kolaj bunga kering | lavender, kuning | kiri
+- N0814-LuggageTagYear: tag kertas bertali bertanda 2028 pada beg kanvas | tag berayun pada tali | beg kanvas lavender | depan dekat | kolaj kanvas | lavender, kuning | kiri
 - N0815-SleepingPhone: telefon tidur dalam kotak berselimut | selimut naik turun, bintang | meja sisi katil malam | atas | kartun comel | biru malam, pic | kanan
 - N0816-PorchNumberYear: nombor rumah logam 2028 di bawah lampu beranda | rama-rama malam mengelilingi lampu | dinding bata putih | depan | realisme cahaya | bata putih, hitam, ambar | kanan
 - N0817-TwelvePots: dua belas pasu menunjukkan pertumbuhan | tumbuhan meninggi bergilir | ambang jendela panjang | depan | isometrik | terakota, pudina | atas
-- N0818-CactusPotsYear: empat pasu bernombor 2-0-2-8 dengan pokok berbeza | tumbuhan menari perlahan | rak kayu dinding pic | depan | kartun tebal | pic, hijau, terakota | atas
+- N0818-BootPlantersYear: empat but getah bernombor 2-0-2-8 ditanam bunga | tumbuhan menari, lebah singgah | tangga laman | depan | kartun tebal | pic, hijau, kuning | atas
 - N0819-WateringCanYear: tin penyiram menulis 2028 basah atas simen | titis air jatuh, tompok kering semula | laman panas | atas | poster pelancongan | teal, aprikot | bawah
 - N0820-SkylightBeam: jalur cahaya dari tingkap bumbung merentas bilik kosong | cahaya bergerak di lantai, habuk | bilik loteng | depan | cahaya dalaman | krim, sage | dinding kanan
 - N0821-GreenBattery: bateri bertanda 2028 terisi daun hidup | paras hijau naik, daun melambai | latar studio | depan | UI ikon 3D | limau, arang | kanan
@@ -30,11 +30,11 @@
 - N0829-JumpRope: tali lompat berputar sendiri | tali membentuk lengkung, debu lantai | gimnasium kosong | depan | grafik gerakan | kobalt, limau | atas
 - N0830-BeanSpiral: pokok kacang memanjat galah berpilin | sulur melilit naik, daun buka | latar gelap | sisi | ukiran garis | hijau, krim | kanan
 - N0831-YogaMatUnroll: tikar yoga terbuka dengan blok dan tumbuhan | tikar bergolek buka dan gulung | lantai kayu cerah | atas | neumorfik | sage, pic | kanan
-- N0832-PebbleYear: batu sungai disusun membentuk 2028 | air jernih mengalir atas batu | tebing sungai | atas | tekstur batu | kelabu, hijau air | bawah
-- N0833-PinwheelMorning: kincir kertas berputar di pagar kayu | tiga kincir berputar laju berbeza | padang bukit | depan | crayon | merah, pirus, kuning | langit
+- N0832-RaftLogsYear: balak terapung membentuk 2028 di sungai | balak terumbang-ambing, arus mengalir | sungai hutan | atas | tekstur kayu | coklat, hijau air | bawah
+- N0833-WindsockHill: kon angin berjalur di bukit berumput | kon beralun penuh, rumput bergelombang | bukit pantai | depan | crayon | merah, putih, pirus | langit
 - N0834-SqueegeeWindow: pengelap getah membersihkan tingkap berdebu | pengelap menyapu, buih turun | tingkap tinggi bandar | depan | siluet dua warna | mawar, biru | kanan
 - N0835-CampStoveDawn: periuk mendidih di dapur kem tebing | nyala biru, wap naik | tebing menghadap lembah kabus | sisi | atmosfera kabus | hijau gelap, ambar | atas
-- N0836-DandelionWish: bunga dandelion melepaskan biji | biji terbang ikut angin | padang senja | makro | siluet lembut | pic, kelabu biru | kanan
+- N0836-BubbleWandMorning: gelung sabun meniup buih besar | filem sabun mengembang jadi buih | laman senja | sisi | siluet lembut | pic, kelabu biru | kanan
 - N0837-CootieCatcher: lipatan kertas tuju nasib bertanda 2028 | kuncup buka dan tutup | meja | atas | origami | merah jambu, kuning | keliling
 - N0838-TrailBlazeYear: batu denai bercat tanda 2028 di hutan | bintik cahaya daun bergerak, kumbang melintas | denai hutan | rendah | gouache hutan | lumut, oren | atas
 - N0839-InkwellFill: pen dakwat menulis 2028 di sebelah botol dakwat | mata pen melukis garis dakwat | meja kertas | dekat atas | ilustrasi produk | nila, loyang | kanan
