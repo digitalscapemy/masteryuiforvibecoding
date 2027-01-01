@@ -28,3 +28,13 @@ Z0827-ApollonianMarbles
 Z0828-CantorBars
 Z0829-OrigamiFlasher
 Z0830-PythagorasTree
+Z0831-HopfFibers
+Z0832-SkyZipper
+Z0833-NestedSolids
+Z0834-InfinityMirror
+Z0835-MirrorShards
+Z0836-PeeledPlanet
+Z0837-CubeUnfold
+Z0838-TimeCrystal
+Z0839-UpwardRain
+Z0840-TeacupRewind
