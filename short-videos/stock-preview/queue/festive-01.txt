@@ -38,3 +38,13 @@ X0037-WheelTree
 X0038-RibbonTree
 X0039-TreeBaler
 X0040-CeramicTree
+X0041-MarbleRunTree
+X0042-FireflyTree
+X0043-StackingRings
+X0044-CardboardTree
+X0045-FernTree
+X0046-TeacupTree
+X0047-IceTree
+X0048-PatchworkTree
+X0049-MazeTree
+X0050-CraneStar
