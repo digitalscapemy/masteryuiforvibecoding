@@ -1,0 +1,28 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W} from '../lib';
+
+type A = any;
+const arr = (n: number, f: A) => Array.from({length: n}, (_, i) => f(i));
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const mix = (p: string, q: string, k: number) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(p.slice(i, i + 2), 16) * (1 - cl(k)) + parseInt(q.slice(i, i + 2), 16) * cl(k)).toString(16).padStart(2, '0')).join('');
+const S = ({bg = '#000', children}: A) => <AbsoluteFill style={{background: bg}}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>{children}</svg></AbsoluteFill>;
+const RG = ({id, s, o, c = [0.5, 0.5, 0.5]}: A) => <radialGradient id={id} cx={c[0]} cy={c[1]} r={c[2]}>{s.map((k: A, i: number) => <stop key={i} offset={Array.isArray(k) ? k[0] : i / (s.length - 1)} stopColor={Array.isArray(k) ? k[1] : k} stopOpacity={Array.isArray(k) ? k[2] ?? 1 : o ? o[i] : 1} />)}</radialGradient>;
+const R = ({f, o, ...p}: A) => <rect x={0} y={0} width={W} height={H} fill={f} opacity={o} {...p} />;
+const Vig = ({c = '#000', o = 0.5}: A) => <><RG id="vig" s={[[0.45, c, 0], [1, c, 1]]} c={[0.5, 0.5, 0.75]} /><R f="url(#vig)" o={o} /></>;
+const ell = (x: number, y: number, a: number, b: number, r = 0) => { const c = Math.cos(r) * a, s = Math.sin(r) * a, d = (r * 180) / Math.PI; return `M${(x - c).toFixed(1)} ${(y - s).toFixed(1)}A${a.toFixed(1)} ${b.toFixed(1)} ${d.toFixed(0)} 1 1 ${(x + c).toFixed(1)} ${(y + s).toFixed(1)}A${a.toFixed(1)} ${b.toFixed(1)} ${d.toFixed(0)} 1 1 ${(x - c).toFixed(1)} ${(y - s).toFixed(1)}Z`; };
+/** Lubang bola pickleball (n = 40 luar, 26 dalam dewan) pada sfera yang diputar a (menegak) dan b (mendatar). */
+const holesD = (x: number, y: number, r: number, a = 0, b = 0, n = 40, hr = 0.115) => arr(n, (i: number) => {
+  const v = 1 - (2 * (i + 0.5)) / n, q = Math.sqrt(1 - v * v), th = i * 2.399963 + a, X = q * Math.cos(th), Z0 = q * Math.sin(th), Y = v * Math.cos(b) - Z0 * Math.sin(b), Z = v * Math.sin(b) + Z0 * Math.cos(b);
+  return Z < 0.08 ? '' : ell(x + X * r * 0.985, y + Y * r * 0.985, Math.max(0.1, r * hr * Z), r * hr, Math.atan2(Y, X));
+}).join('');
+/** Garis luar muka paddle (unit 1/10 inci, pusat muka = 0,0): standard, panjang, lebar. Pemegang ke bawah. */
+const PADS = ['M-14 118C-20 104 -62 100 -74 78C-82 62 -80 -62 -76 -84C-70 -112 -46 -118 0 -118C46 -118 70 -112 76 -84C80 -62 82 62 74 78C62 100 20 104 14 118Z', 'M-14 128C-18 112 -52 108 -66 84C-74 68 -74 -84 -70 -106C-64 -128 -42 -132 0 -132C42 -132 64 -128 70 -106C74 -84 74 68 66 84C52 108 18 112 14 128Z', 'M-14 112C-22 98 -58 92 -76 62C-88 40 -88 -40 -76 -72C-64 -100 -40 -110 0 -110C40 -110 64 -100 76 -72C88 -40 88 40 76 62C58 92 22 98 14 112Z'];
+
+export const P0356RoseWindow = () => {
+  const t = useT(), L = '#0c0a14', gl = (c: string, a: number, k = 1) => mix(c, '#fff6d6', (0.5 + 0.5 * Math.cos(a - TAU * t * k)) ** 3 * 0.62), sec = (r0: number, r1: number, a0: number, a1: number) => `M${Math.cos(a0) * r0} ${Math.sin(a0) * r0}L${Math.cos(a0) * r1} ${Math.sin(a0) * r1}A${r1} ${r1} 0 0 1 ${Math.cos(a1) * r1} ${Math.sin(a1) * r1}L${Math.cos(a1) * r0} ${Math.sin(a1) * r0}A${r0} ${r0} 0 0 0 ${Math.cos(a0) * r0} ${Math.sin(a0) * r0}Z`, n = 12;
+  return <S bg={L}><g transform="translate(960 540)">{arr(48, (i: number) => { const a = (i / 48) * TAU; return <path key={i} d={sec(560, 1160, a, a + TAU / 48)} fill={gl(['#1b2f7a', '#3a1f6b', '#14456b', '#5b1638'][i % 4], a, 1)} stroke={L} strokeWidth={9} />; })}{arr(24, (i: number) => { const a = ((i + 0.5) / 24) * TAU; return <g key={i}><circle cx={Math.cos(a) * 700} cy={Math.sin(a) * 700} r={56} fill={gl(i % 2 ? '#d8a02c' : '#c2263a', a)} stroke={L} strokeWidth={10} /><circle cx={Math.cos(a + 0.13) * 880} cy={Math.sin(a + 0.13) * 880} r={64} fill={gl(i % 2 ? '#1f5fc8' : '#2f9a6a', a)} stroke={L} strokeWidth={10} /></g>; })}
+      <circle r={566} fill={L} />{arr(n, (i: number) => { const a = (i / n) * TAU, h = TAU / n / 2; return <g key={i}><path d={sec(150, 540, a - h, a + h)} fill={gl(i % 2 ? '#1d3f9c' : '#8f1f3f', a)} stroke={L} strokeWidth={9} /><path d={sec(470, 548, a - h, a)} fill={gl('#2f9a8a', a)} stroke={L} strokeWidth={7} /><path d={sec(470, 548, a, a + h)} fill={gl('#d8742c', a)} stroke={L} strokeWidth={7} /></g>; })}
+      {arr(n, (i: number) => { const a = (i / n) * 360 + 15, ar = (a * Math.PI) / 180; return <g key={i} transform={`rotate(${a}) translate(0 -356) scale(.86)`}><path d="M-15 100H15V232H-15Z" fill={gl('#e9c05a', ar - Math.PI / 2)} stroke={L} strokeWidth={8} /><path d={PADS[0]} fill={gl(i % 2 ? '#f2b52c' : '#3fb8e0', ar - Math.PI / 2)} stroke={L} strokeWidth={10} /><path d="M0 -118V104M-80 -20H80M-76 -84L0 -20L76 -84M-74 78L0 -20L74 78" stroke={L} strokeWidth={6} fill="none" clipPath="url(#rp)" /><circle r={30} cy={-20} fill={gl(i % 2 ? '#c2263a' : '#fff0a8', ar - Math.PI / 2)} stroke={L} strokeWidth={7} /></g>; })}<clipPath id="rp"><path d={PADS[0]} /></clipPath>
+      {arr(n, (i: number) => { const a = ((i + 0.5) / n) * TAU + Math.PI / 12 * 0; return <circle key={i} cx={Math.cos(a) * 196 * 1} cy={Math.sin(a) * 196} r={27} fill={gl('#e9c05a', a)} stroke={L} strokeWidth={8} />; })}<circle r={168} fill={L} />{arr(16, (i: number) => { const a = (i / 16) * TAU; return <path key={i} d={sec(0, 158, a, a + TAU / 16)} fill={gl(i % 2 ? '#f6d23a' : '#eec02a', a)} stroke={L} strokeWidth={4} />; })}<path d={holesD(0, 0, 152, t * TAU * 0.0 + 0.5, 0.4, 32, 0.12)} fill={L} /><circle r={566} fill="none" stroke="#3a3650" strokeWidth={16} /></g><RG id="sh" s={['#fff3c0', '#fff3c0']} o={[0.13, 0]} /><ellipse cx={960 + 420 * Math.cos(TAU * t)} cy={540 + 300 * Math.sin(TAU * t)} rx={560} ry={480} fill="url(#sh)" /><Vig c="#04030a" o={0.6} /></S>;
+};
