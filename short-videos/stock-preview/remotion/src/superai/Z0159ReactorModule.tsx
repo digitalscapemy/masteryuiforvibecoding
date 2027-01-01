@@ -1,0 +1,42 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Reaktor modular kecil dalam silo: air beredar naik turun, teras menyala. Teknik: infografik bulat. */
+type Ctx = CanvasRenderingContext2D;
+type Paint = string | CanvasGradient | CanvasPattern;
+const A = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const os = (t: number, k = 1, ph = 0) => 0.5 - 0.5 * Math.cos(TAU * (k * t + ph));
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const M = (a: string, b: string, u: number) => { const v = Math.min(1, Math.max(0, u)), p = (s: string, i: number) => parseInt(s.slice(i, i + 2), 16); return '#' + [1, 3, 5].map((i) => Math.round(p(a, i) + (p(b, i) - p(a, i)) * v).toString(16).padStart(2, '0')).join(''); };
+const FS = (c: Ctx, f?: Paint, s?: Paint, w = 2) => { if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const P = (c: Ctx, p: number[][], f?: Paint, s?: Paint, w = 2) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.closePath(); FS(c, f, s, w); };
+const L = (c: Ctx, p: number[][], s: Paint, w = 2) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.strokeStyle = s; c.lineWidth = w; c.stroke(); };
+const C = (c: Ctx, x: number, y: number, r: number, f?: Paint, s?: Paint, w = 2) => { c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); FS(c, f, s, w); };
+const E = (c: Ctx, x: number, y: number, a: number, b: number, k: number, f?: Paint, s?: Paint, w = 2) => { c.beginPath(); c.ellipse(x, y, Math.max(0, a), Math.max(0, b), k, 0, TAU); FS(c, f, s, w); };
+const R = (c: Ctx, x: number, y: number, w: number, h: number, r: number, f?: Paint, s?: Paint, l = 2) => { c.beginPath(); c.roundRect(x, y, w, h, r); FS(c, f, s, l); };
+const Q = (c: Ctx, d: string, f?: Paint, s?: Paint, w = 2) => { const p = new Path2D(d); if (f) { c.fillStyle = f; c.fill(p); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(p); } };
+const RG = (c: Ctx, x: number, y: number, r: number, ...k: string[]) => { const g = c.createRadialGradient(x, y, 0, x, y, Math.max(0.01, r)); k.forEach((v, i) => g.addColorStop(i / (k.length - 1), v)); return g; };
+const LG = (c: Ctx, x0: number, y0: number, x1: number, y1: number, ...k: string[]) => { const g = c.createLinearGradient(x0, y0, x1, y1); k.forEach((v, i) => g.addColorStop(i / (k.length - 1), v)); return g; };
+const BG = (c: Ctx, ...k: string[]) => { c.fillStyle = k.length > 1 ? LG(c, 0, 0, 0, H, ...k) : k[0]; c.fillRect(0, 0, W, H); };
+const G = (c: Ctx, x: number, y: number, r: number, k: string, a = 1) => { const h = (v: number) => Math.round(Math.min(1, Math.max(0, v)) * 255).toString(16).padStart(2, '0'); c.fillStyle = RG(c, x, y, r, k + h(a), k + h(a * 0.38), k + h(a * 0.1), k + '00'); c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); c.fill(); };
+const T = (c: Ctx, x: number, y: number, r: number, k: number, f: () => void, ky = k) => { c.save(); c.translate(x, y); c.rotate(r); c.scale(k, ky); f(); c.restore(); };
+let grain: HTMLCanvasElement | null = null;
+const GR = (c: Ctx, a = 0.08) => { if (!grain) { grain = document.createElement('canvas'); grain.width = grain.height = 512; const g = grain.getContext('2d')!, d = g.createImageData(512, 512), r = mulberry32(99); for (let i = 0; i < d.data.length; i += 4) { d.data[i] = d.data[i + 1] = d.data[i + 2] = r() < 0.5 ? 0 : 255; d.data[i + 3] = r() * 255; } g.putImageData(d, 0, 0); } c.save(); c.globalAlpha = a; c.fillStyle = c.createPattern(grain, 'repeat')!; c.fillRect(0, 0, W, H); c.restore(); };
+const DP = (p: number[][], u: number) => { const d = p.slice(1).map((q, i) => Math.hypot(q[0] - p[i][0], q[1] - p[i][1])); let s = Math.min(1, Math.max(0, u)) * d.reduce((a, b) => a + b, 0); for (let i = 0; i < d.length; i++) { if (s <= d[i] || i === d.length - 1) { const k = d[i] ? Math.min(1, s / d[i]) : 0; return [p[i][0] + (p[i + 1][0] - p[i][0]) * k, p[i][1] + (p[i + 1][1] - p[i][1]) * k, Math.atan2(p[i + 1][1] - p[i][1], p[i + 1][0] - p[i][0])]; } s -= d[i]; } return [p[0][0], p[0][1], 0]; };
+
+const draw = (c: Ctx, t: number) => {
+  BG(c, '#dff0f7', '#c6e2ee'); for (let i = 0; i < 4; i++) { const x = fr(i / 4 + t) * 2500 - 300; R(c, x, 60 + (i * 61) % 130, 240, 30, 15, '#ffffffcc'); R(c, x + 60, 42 + (i * 61) % 130, 120, 36, 18, '#ffffffcc'); } const GYY = 290, K = '#1f3a4f'; R(c, 0, GYY, W, H, 0, '#8a9aa6'); R(c, 0, GYY, W, 20, 0, '#6fb06a'); for (let k = 0; k < 4; k++) P(c, [...A(40, (i) => [i * 50, GYY + 150 + k * 170 + 16 * Math.sin(i * 0.4 + k * 2)]), [W, H], [0, H]], ['#7c8c9a', '#6e7e8c', '#61707e', '#55636f'][k]); for (let i = 0; i < 60; i++) E(c, (i * 211) % W, GYY + 60 + (i * 137) % 720, 16 + (i % 4) * 7, 10, i, i % 2 ? '#ffffff1a' : '#0000001a'); const X = 660; R(c, X - 290, GYY - 20, 580, 830, 20, '#cfd8de', K, 9); R(c, X - 240, GYY + 10, 480, 770, 14, LG(c, 0, GYY, 0, H, '#8fd4f0', '#4fa8d8', '#2f7fb8')); for (let i = 0; i < 16; i++) { const y = GYY + 40 + i * 46; L(c, [[X - 220 + 12 * wave(t, 1, i * 0.1), y], [X - 170 + 12 * wave(t, 1, i * 0.1), y]], '#ffffff55', 4); L(c, [[X + 170 - 12 * wave(t, 1, i * 0.1), y], [X + 220 - 12 * wave(t, 1, i * 0.1), y]], '#ffffff55', 4); }
+  R(c, X - 145, GYY + 40, 290, 720, 145, '#f4f7f9', K, 9); R(c, X - 120, GYY + 65, 240, 670, 120, LG(c, 0, GYY + 65, 0, GYY + 735, '#ffd8a0', '#ffb87a', '#8fc8ee')); const ris = [X - 56, GYY + 210, 112, 300]; R(c, ris[0], ris[1], ris[2], ris[3], 10, '#ffcf9a', K, 6); for (const d of [-1, 1]) for (let i = 0; i < 9; i++) { const y = GYY + 190 + i * 26; c.beginPath(); c.ellipse(X + d * 88, y, 26, 9, 0, 0, TAU); c.strokeStyle = M('#ff8a4a', '#4fa8e0', i / 8); c.lineWidth = 9; c.stroke(); } const cy = GYY + 590, g = 0.75 + 0.25 * wave(t, 3); G(c, X, cy, 240, '#ffd23f', 0.8 * g); R(c, X - 74, cy - 66, 148, 140, 10, '#3a4a58', K, 6); for (let i = 0; i < 6; i++) { R(c, X - 62 + i * 21.5, cy - 54, 14, 116, 4, M('#ff9a2e', '#fff6b0', os(t, 3, i * 0.15))); } for (let i = 0; i < 5; i++) { const dn = 16 * os(t, 1, 0.1 * i); L(c, [[X - 44 + i * 22, GYY + 100], [X - 44 + i * 22, cy - 96 + dn]], '#5f7280', 7); } const lp = (d: number) => [[X + d * 20, cy - 70], [X + d * 20, GYY + 180], [X + d * 50, GYY + 130], [X + d * 92, GYY + 170], [X + d * 92, GYY + 470], [X + d * 92, cy + 60], [X + d * 50, cy + 104], [X + d * 20, cy + 80]]; for (const d of [-1, 1]) for (let k = 0; k < 9; k++) { const u = fr(k / 9 + t * 2), m = DP(lp(d), u), kk = u < 0.45 ? M('#ff5a3a', '#ff8a4a', u * 2) : M('#ff8a4a', '#2f8fe0', cl((u - 0.45) * 3)); T(c, m[0], m[1], m[2], 1, () => { L(c, [[-15, -9], [3, 0], [-15, 9]], '#ffffff', 11); L(c, [[-15, -9], [3, 0], [-15, 9]], kk, 7); }); }
+  const sp = [[X + 110, GYY + 180], [X + 200, GYY + 180], [X + 200, 190], [1180, 190]], wp = [[1180, 250], [X + 236, 250], [X + 236, GYY + 400], [X + 112, GYY + 400]]; L(c, sp, K, 40); L(c, sp, '#ffe0c0', 27); L(c, wp, K, 36); L(c, wp, '#8fc8ee', 23); for (let k = 0; k < 8; k++) { const m = DP(sp, fr(k / 8 + t * 4)); C(c, m[0], m[1], 9, '#ffffff'); const q = DP(wp, fr(k / 8 + t * 2)); C(c, q[0], q[1], 7, '#2f7fd0'); } R(c, 1160, 130, 300, 164, 14, '#ffd04a', K, 9); C(c, 1250, 212, 54, '#ffffff', K, 7); for (let k = 0; k < 8; k++) T(c, 1250, 212, TAU * t * 4 + (k * TAU) / 8, 1, () => Q(c, 'M0 0L-10 -46L14 -44Z', '#3f7ac0')); C(c, 1250, 212, 13, K); R(c, 1336, 166, 100, 92, 10, '#ff8f5a', K, 7); Q(c, 'M1392 176L1368 218H1388L1380 250L1408 206H1388Z', '#fff6c0', K, 3); L(c, [[1460, 212], [1560, 212], [1560, 150], [W + 20, 150]], K, 15); L(c, [[1460, 212], [1560, 212], [1560, 150], [W + 20, 150]], '#ffd04a', 7); for (let k = 0; k < 5; k++) { const m = DP([[1460, 212], [1560, 212], [1560, 150], [W + 20, 150]], fr(k / 5 + t * 5)); G(c, m[0], m[1], 42, '#fff0a0', 1); C(c, m[0], m[1], 7, '#ffffff'); } R(c, X - 300, GYY - 50, 600, 40, 8, '#aab6be', K, 8); GR(c, 0.06);
+};
+
+export const Z0159ReactorModule: React.FC = () => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => {
+    const c = ref.current!.getContext('2d', {willReadFrequently: true})!;
+    c.setTransform(2, 0, 0, 2, 0, 0); c.lineCap = 'round'; c.lineJoin = 'round'; c.globalAlpha = 1;
+    draw(c, t);
+  });
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} />;
+};
