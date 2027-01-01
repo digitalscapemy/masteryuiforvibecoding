@@ -47,5 +47,5 @@
 - N0546-TrailArcs: lengkung jejak roket minimal dengan 2028 halus | garis naik, kepala titik mekar | kosong | depan | garis minimal | putih gading, tinta | bawah
 - N0547-ClayPlanetoid: planet kecil tanah liat dengan letupan plastisin di sekeliling | planet berputar, bebola keluar | angkasa pastel | depan | claymation | biru muda, warna gula | sudut
 - N0548-SporeFireworks: hutan cendawan meletup spora bercahaya | topi cendawan berdenyut, spora mekar | hutan fantasi | rendah | fantasi | teal, magenta | kanan
-- N0549-DaytimeSmoke: bunga api asap warna siang hari membentuk 2028 | asap meletup lalu hanyut | langit siang | rendah | asap canvas | putih, pink, biru, kuning | bawah
+- N0549-AirshipPanel: kapal udara dengan panel lampu 2028 meluncur di hadapan letupan | kapal beralun, kipas berputar, letupan di belakang | atas stadium kosong | rendah | flat malam | dongker, kuning, pink | bawah
 - N0550-LanceworkFrame: rangka kayu lancework terbakar membentuk 2028 | nyala putih kecil, asap dan titisan | padang festival | depan | realistik api | putih magnesium, arang | atas

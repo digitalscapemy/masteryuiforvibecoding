@@ -1,0 +1,27 @@
+import React from 'react';
+import {mulberry32, TAU, useT, wave} from '../lib';
+import {cl, fr, LG, mix, Svg} from './N0401Kit';
+
+/** Poster tatal: kelong bertiang dengan jaring angkat, letupan titik (pointillist gelang) bergilir di langit hijau nila, pantulan jalur, bot sampan. */
+const B: [number, number, number, number, string][] = [[0, 640, 250, 200, '#ff5a4a'], [0.22, 1160, 190, 160, '#ffd24a'], [0.44, 380, 200, 150, '#ff9ac0'], [0.62, 900, 330, 220, '#7af0d0'], [0.82, 1420, 280, 170, '#ff8a3a']];
+const ST = (() => { const r = mulberry32(3); return Array.from({length: 70}, () => [r() * 1920, r() * 560, 1.5 + r() * 3, r()]); })();
+export const N0503KelongStilts: React.FC = () => {
+  const t = fr(useT() + 0.13), glowC = B.map(([s, x, , , c]) => { const u = fr(t - s) / 0.34; return {x, c, v: u < 1 ? cl(u * 8) * (1 - u) : 0}; }), K = '#0c2b2e';
+  return (
+    <Svg bg="#0f3d48">
+      <defs><LG i="s" s={['#0a2436', '#0f4a54@0.55', '#2a8a7a']} /><LG i="w" s={['#1f6f6a', '#0b2f3a']} /></defs>
+      <rect width={1920} height={720} fill="url(#s)" />{ST.map(([x, y, s, p], i) => <circle key={i} cx={x} cy={y} r={s} fill="#e6fff0" opacity={0.5 + 0.4 * wave(t, 3, p)} />)}<path d="M0 720Q200 640 460 690T900 720ZM1300 720Q1560 620 1920 660V720Z" fill="#0c3a40" />
+      {B.map(([s, x, y, R, c], k) => { const u = fr(t - s) / 0.34; if (u >= 1) return null; const e = 1 - (1 - u) ** 3; return <g key={k} opacity={1 - u ** 4}>{[1, 0.8, 0.6, 0.4, 0.2].map((q, j) => { const n = 30 - j * 5; return Array.from({length: n}, (_, i) => { const a = ((i + (j % 2) * 0.5) * TAU) / n, r = R * q * e; return <circle key={`${j}${i}`} cx={x + r * Math.cos(a)} cy={y + r * Math.sin(a) + 60 * u * u * q} r={(9 - j * 1.1) * (1 - 0.65 * u)} fill={j % 2 ? '#fff3d0' : c} />; }); })}</g>; })}
+      <rect y={716} width={1920} height={364} fill="url(#w)" />
+      {glowC.map((g, k) => g.v > 0.02 && Array.from({length: 13}, (_, i) => <rect key={`${k}${i}`} x={g.x - (110 - i * 3) + 16 * wave(t, 3, i * 0.19)} y={732 + i * 26} width={220 - i * 6 - ((i * 47) % 70)} height={9} rx={4} fill={g.c} opacity={g.v * (0.8 - i * 0.045)} />))}{Array.from({length: 40}, (_, i) => <path key={i} d={`M${((i * 293) % 2000) - 60 + 30 * wave(t, 1, i * 0.13)} ${736 + ((i * 59) % 330)}q40 -9 80 0t80 0`} stroke="#8fe0c8" strokeWidth={4} fill="none" opacity={0.28} strokeLinecap="round" />)}
+      {/* kelong */}
+      <g transform="translate(1240 0)">{[-330, -250, -160, -70, 20, 110, 200, 290, 380].map((x, i) => <path key={x} d={`M${x} 590L${x + (i % 2 ? 8 : -8)} ${860 + (i % 3) * 20}`} stroke={K} strokeWidth={13} />)}{[-330, -160, 20, 200].map((x) => <path key={x} d={`M${x} 700L${x + 90} 620M${x + 90} 720L${x} 640`} stroke={K} strokeWidth={6} />)}<path d="M-380 590H430V612H-380Z" fill={K} />
+        <path d="M-60 590V470H200V590Z" fill="#8a4a2c" />{Array.from({length: 11}, (_, i) => <path key={i} d={`M${-60 + i * 26} 470V590`} stroke="#5b2c18" strokeWidth={4} />)}<path d="M-110 480L70 360L250 480Z" fill={K} /><path d="M-110 480L70 360L250 480L230 482L70 378L-90 482Z" fill="#3f8a78" /><rect x={-20} y={504} width={54} height={50} fill="#ffd86a" /><path d="M7 504v50M-20 529h54" stroke="#5b2c18" strokeWidth={5} /><rect x={100} y={500} width={60} height={90} fill="#3b1c0e" />
+        {[-320, 400].map((x, i) => <g key={x}><path d={`M${x} 590V400`} stroke={K} strokeWidth={10} /><g transform={`rotate(${5 * wave(t, 2, i * 0.4)} ${x} 400)`}><path d={`M${x} 400v22`} stroke={K} strokeWidth={5} /><rect x={x - 17} y={420} width={34} height={42} rx={8} fill="#ffcf5a" stroke={K} strokeWidth={6} /><circle cx={x} cy={441} r={70} fill="#ffcf5a" opacity={0.16} /></g></g>)}
+        {/* jaring angkat */}<g><path d="M-380 590L-620 430M-380 590L-600 500" stroke={K} strokeWidth={9} /><path d={`M-620 430L${-640} ${560 + 24 * wave(t, 1)}M-620 430L${-460} ${590 + 24 * wave(t, 1)}`} stroke={K} strokeWidth={3} /><path d={`M-660 ${560 + 24 * wave(t, 1)}H-440Q-460 ${690 + 24 * wave(t, 1)} -550 ${700 + 24 * wave(t, 1)}T-660 ${560 + 24 * wave(t, 1)}Z`} fill="#bff0dc" opacity={0.25} /><path d={`M-660 ${560 + 24 * wave(t, 1)}H-440Q-460 ${690 + 24 * wave(t, 1)} -550 ${700 + 24 * wave(t, 1)}T-660 ${560 + 24 * wave(t, 1)}ZM-630 ${560 + 24 * wave(t, 1)}Q-610 ${670 + 24 * wave(t, 1)} -560 ${696 + 24 * wave(t, 1)}M-590 ${560 + 24 * wave(t, 1)}Q-580 ${660 + 24 * wave(t, 1)} -552 ${696 + 24 * wave(t, 1)}M-510 ${560 + 24 * wave(t, 1)}Q-520 ${660 + 24 * wave(t, 1)} -548 ${696 + 24 * wave(t, 1)}M-652 ${610 + 24 * wave(t, 1)}H-450M-630 ${656 + 24 * wave(t, 1)}H-474`} stroke="#dffbee" strokeWidth={3} fill="none" /></g>
+        <path d="M430 600L470 860M400 600L440 860M408 660h34M416 710h34M424 760h34M432 810h34" stroke={K} strokeWidth={7} /></g>
+      <g transform={`translate(${430 + 40 * wave(t, 1)} ${900 + 6 * wave(t, 3)}) rotate(${1.6 * wave(t, 2)})`}><path d="M-190 -34Q-140 20 -70 24H90Q160 16 200 -44Q130 -6 0 -8T-190 -34Z" fill="#b8432a" /><path d="M-190 -34Q-120 -4 0 -8T200 -44L190 -30Q120 4 0 4T-176 -22Z" fill="#ffd24a" /><path d="M-40 -8V-60H40V-10" stroke={K} strokeWidth={7} fill="none" /><path d="M-60 -58Q0 -96 60 -58Z" fill="#3f8a78" /><circle cx={0} cy={-36} r={9} fill="#ffcf5a" /></g>
+      <path d="M0 1080V1040Q300 1000 620 1044T1300 1040T1920 1030V1080Z" fill="#072026" /><rect x={18} y={18} width={1884} height={1044} fill="none" stroke="#f3e6c4" strokeWidth={10} />{mix('#000000', '#000000', 0) === '' ? 1 : null}
+    </Svg>
+  );
+};
