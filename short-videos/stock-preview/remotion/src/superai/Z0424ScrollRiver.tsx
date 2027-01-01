@@ -5,6 +5,7 @@ import {H, TAU, W, mulberry32, useT, wave} from '../lib';
 const RGB = (h: string) => { const s = h.slice(1), f = s.length === 3 ? s.replace(/./g, '$&$&') : s; return [0, 2, 4].map((i) => parseInt(f.slice(i, i + 2), 16)); };
 const clamp = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const ss = (a: number, b: number, x: number) => { const k = clamp((x - a) / (b - a)); return k * k * (3 - 2 * k); };
 const fr = (x: number) => ((x % 1) + 1) % 1;
 const al = (h: string, a: number) => `rgba(${RGB(h).join(',')},${clamp(a)})`;
 const stops = (g: any, s: any[]) => { s.forEach((v, i) => (Array.isArray(v) ? g.addColorStop(v[0], v[1]) : g.addColorStop(i / (s.length - 1), v))); return g; };
@@ -47,7 +48,7 @@ const DR = (c: any, t: number) => {
   });
   // gulungan skrol di puncak
   const e = [cx(1), cy(1)]; at(c, e[0], e[1] - 14, 0, 1, () => { rr(c, -84, -26, 168, 46, 22, lin(c, 0, -26, 0, 20, '#fdf3dc', '#c9a566')); for (const s of [-1, 1]) { rr(c, s * 92 - 12, -12, 24, 18, 6, '#a0512f'); circ(c, s * 106, -3, 12, '#c96a3a'); } });
-  for (let i = 0; i < 3; i++) { const u = 1 - fr(t + i / 3), z = (1 - u) ** 1.1 * 1.25 + 0.14, x = cx(u) + hw(u) * 0.25 * Math.sin(i * 2 + u * 5), y = cy(u), q = Math.min(1, (1 - u) * 9); at(c, x, y, 0.06 * wave(t, 3, i / 3), z * q, () => { ell(c, 0, 34, 96, 14, 0, al('#2f6a92', 0.35)); poly(c, [[-90, 0], [90, 0], [54, 38], [-54, 38]], ['#c9503a', '#e8a34a', '#4f7f6a'][i]); poly(c, [[-90, 0], [0, -14], [90, 0], [0, 8]], al('#fff6e4', 0.9)); poly(c, [[2, -6], [2, -130], [70, -24]], '#fffaf0'); poly(c, [[-4, -8], [-4, -108], [-52, -24]], '#f6dcc0'); line(c, [[0, 2], [0, -138]], '#7a4a2e', 5); }); }
+  for (let i = 0; i < 3; i++) { const u = 1 - fr(t + i / 3), z = (1 - u) ** 1.1 * 1.25 + 0.14, x = cx(u) + hw(u) * 0.25 * Math.sin(i * 2 + u * 5), y = cy(u) + ss(0.12, 0, u) * 260, q = Math.min(1, (1 - u) * 9); at(c, x, y, 0.06 * wave(t, 3, i / 3), z * q, () => { ell(c, 0, 34, 96, 14, 0, al('#2f6a92', 0.35)); poly(c, [[-90, 0], [90, 0], [54, 38], [-54, 38]], ['#c9503a', '#e8a34a', '#4f7f6a'][i]); poly(c, [[-90, 0], [0, -14], [90, 0], [0, 8]], al('#fff6e4', 0.9)); poly(c, [[2, -6], [2, -130], [70, -24]], '#fffaf0'); poly(c, [[-4, -8], [-4, -108], [-52, -24]], '#f6dcc0'); line(c, [[0, 2], [0, -138]], '#7a4a2e', 5); }); }
   for (let i = 0; i < 5; i++) { const u = fr(t + i * 0.2), x = -60 + u * 2040; path(c, `M${x} ${230 + i * 36} q18 ${-22 - 8 * wave(t, 6, i * 0.3)} 36 0 q18 ${-22 - 8 * wave(t, 6, i * 0.3)} 36 0`, null, al('#4a5a66', 0.7), 4); }
 };
 export const Z0424ScrollRiver: React.FC = () => <Scene bg={BG} draw={DR} />;

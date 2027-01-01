@@ -28,3 +28,13 @@ Z0427-SentenceMachine
 Z0428-MemoryPalace
 Z0429-PhoneticStrings
 Z0430-SummaryFunnel
+Z0431-RotaryIndex
+Z0432-CampfireTales
+Z0433-DandelionSymbols
+Z0434-MosaicPen
+Z0435-BookEqualizer
+Z0436-ArchiveNautilus
+Z0437-ToucanDialogue
+Z0438-ParterreOfIdeas
+Z0439-TactileDots
+Z0440-BookmarkRibbons
