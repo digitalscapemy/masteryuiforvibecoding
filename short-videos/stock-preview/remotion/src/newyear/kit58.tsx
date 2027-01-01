@@ -216,3 +216,5 @@ export {H, pulse, TAU, W};
 export const ring58 = (c: C, x: number, y: number, r: number, col: string) => { circ(c, x + 2, y + 4, r, '#00000066'); circ(c, x, y, r, lg(c, x - r, y - r, x + r, y + r, [sh(col, 1.6), col, sh(col, 0.4)])); circ(c, x, y, r * 0.78, lg(c, x + r, y + r, x - r, y - r, [sh(col, 1.4), col, sh(col, 0.5)])); };
 /** Denyut Gauss tanpa pusingan. */
 export const pulse58 = (x: number, c: number, w: number) => exp(-(((x - c) / w) ** 2));
+/** Topeng raster 2028: grid nx×ny sel, digit blok/bulat, kembalikan fungsi dalam-digit. */
+export const grid58 = (nx: number, ny: number, h: number, th = 0.22, w = 0.64, g = 0.2, rd = false, dy = 0) => { const e = cv(nx, ny, (c) => { c.fillStyle = '#fff'; YS.forEach((d, i) => c.fill(gp(GL2(d, th, w, rd), nx / 2 + LX(h, w, g)[i], ny / 2 - h / 2 + dy, h), 'evenodd')); }, 1), d = e.getContext('2d')!.getImageData(0, 0, nx, ny).data; return (i: number, j: number) => i >= 0 && j >= 0 && i < nx && j < ny && d[(j * nx + i) * 4 + 3] > 127; };
