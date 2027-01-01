@@ -3,7 +3,7 @@
 - C0652-SparklerHeart: percik tangan melukis hati | hujung menyala bergerak ikut hati | malam taman | depan | light painting | hitam hijau + emas | tengah
 - C0653-RomanCandles: barisan roman candle | bola warna ditembak bergilir | padang | rendah depan | flat grafik | nila + lima warna | atas
 - C0654-CatherineWheel: roda Catherine | berputar memancut percik | tiang kayu | depan | zarah 3D | perang gelap + putih panas | kiri
-- C0655-BottleRockets: roket kertas dalam botol | berlepas bergilir, ekor asap | halaman | sisi | kartun garis tebal | biru langit + merah | kanan
+- C0655-SnailSparkler: siput membawa percik api di cangkerang | merayap, percikan | daun malam | sisi | kartun garis tebal | hijau gelap + emas | kanan
 - C0656-BridgeCascade: air terjun api dari jambatan | tirai percik jatuh ke sungai | jambatan gantung | jauh simetri | siluet | biru gelap + perak | langit
 - C0657-AlpineLake: bunga api atas tasik gunung | mekar bergilir, cermin air | pergunungan salji | lebar | low-poly | teal + ungu + merah jambu | atas
 - C0658-PapercutBursts: bunga api kertas | lapisan membuka seperti kipas | dinding berlapis | depan | papercut | navy + koral + emas | bawah
@@ -21,9 +21,9 @@
 - C0670-PalmBurst: letupan palma | pelepah api melengkung | pulau palma sebenar | sisi | poster retro | jingga senja + marun | atas
 - C0671-CrossetteSplit: crossette | bintang pecah empat berulang membentuk kekisi | langit | depan | garisan geometri | hitam + putih + jingga | bawah
 - C0672-CometFan: kipas komet berkilat | naik silang simetri | tasik | simetri | symmetri cahaya | biru tua + emas perak | tengah atas
-- C0673-PuddleReflection: lopak jalan | pantulan letupan dan riak titis | lorong hujan | paras tanah | makro pantulan | arang + merah jambu + sian | atas
+- C0673-TeacupBursts: cawan teh | bunga api mini meletup di atas cawan, wap | meja petang | dekat | 3D lembut | biru serbuk + emas | kiri
 - C0674-RooftopChairs: kerusi santai atas bumbung | letupan jauh, lampu tali | bumbung bandar | belakang kerusi | flat malam | nila + ambar | langit
-- C0675-TrainWindow: tingkap kereta api | pemandangan lalu, letupan di luar | gerabak | dalam | gouache | hijau botol + emas | tingkap
+- C0675-CableCarBurst: gondola kereta kabel | bersilang atas lembah, letupan | gunung | sisi | gouache | hijau botol + emas | kiri
 - C0676-CrystalBallBurst: bola kristal | letupan terbalik dalam bola | tembok batu | makro | pembiasan kaca | biru kelabu + emas | kanan
 - C0677-UkiyoBoats: perahu sungai bawah bunga api | perahu beralun, letupan titik | sungai | tinggi | ukiyo-e | indigo Prusia + krim | atas
 - C0678-ChalkBursts: letupan kapur | garis terlukis dan terpadam | papan hijau | depan | lukisan kapur | hijau papan + pastel | tengah
@@ -31,17 +31,17 @@
 - C0680-LeadlightBurst: letupan kaca patri | kepingan menyala dari pusat | tingkap bulat | depan | kaca warna | rubi + ambar + biru | tepi
 - C0681-NeonTubeBurst: papan neon berbentuk letupan | tiub menyala berperingkat | dinding bata | depan | neon | bata gelap + merah jambu + biru | kiri
 - C0682-WatercolorBursts: letupan cat air | warna merebak atas kertas | kertas | depan | cat air | putih + koral + biru | bawah
-- C0683-VolcanoParty: gunung berapi memancut bunga api | pancutan warna, awan | pulau | isometrik | isometrik | toska + jingga | atas
+- C0683-SteamTrainSparks: lokomotif wap memancut bunga api | roda dan rod bergerak, cerobong memancut warna | jambatan batu | sisi | ukiran poster rel | teal + jingga | kiri
 - C0684-BambooCannon: meriam buluh | nyalaan dan asap bulat bergilir | kampung | sisi | ilustrasi kampung | hijau malam + jingga | atas
 - C0685-FuseSpark: sumbu terbakar | percik merayap sepanjang sumbu bergelung | meja gelap | makro | makro | hitam + jingga putih | atas
 - C0686-FireflyBurst: kelip-kelip membentuk letupan | terbang membentuk sfera dan bersurai | paya rumput | jauh | ilustrasi fantasi | hijau zaitun + kuning | atas
 - C0687-GlacierBurst: bunga api atas glasier | pantulan pada dinding ais | fjord | lebar | poligon ais | putih biru + merah jambu | atas
 - C0688-CactusDesert: bunga api padang pasir kaktus | letupan bergilir, bintang | gurun | depan | poster perjalanan | terakota + ungu + kuning | atas
-- C0689-LighthouseBurst: rumah api dan letupan | alur berputar, ombak | tebing | jauh | linocut | biru laut + putih + merah | kiri
-- C0690-WindmillVillage: kincir angin dan bunga api | bilah berputar, terusan memantul | kampung terusan | sisi | jubin Delft | biru kobalt + putih | atas
+- C0689-RiverBarge: tongkang pelancar bunga api | pancutan berderet, riak | sungai kota | jauh | linocut | biru + putih + merah | atas
+- C0690-PorcelainBurst: piring porselin bercorak letupan | corak kobalt mekar sambil piring berputar | meja linen | atas | lukisan porselin | biru kobalt + putih | kanan
 - C0691-OrbitBursts: letupan dilihat dari orbit | titik letupan pada permukaan planet berputar | angkasa | orbit | angkasa realis | hitam + biru + emas | kiri
 - C0692-OwlAudience: burung hantu menonton | kepala berpusing, mata memantul letupan | dahan | depan | kartun lembut | ungu tua + jingga | atas
-- C0693-WhaleSpoutSparks: paus memancut percik | timbul, pancutan bunga api | laut malam | sisi | buku cerita | biru firus gelap + emas | kiri
+- C0693-OctopusSparklers: sotong kurita memegang percik api | lengan beralun | dasar laut | depan | buku cerita | biru firus gelap + ungu | atas
 - C0694-ClayPotAnar: periuk tanah liat anar | pancutan api, percik melantun | lantai rangoli | tiga suku | still life hangat | merah manggis + emas | kanan
 - C0695-GroundSpinner: gasing api tanah | berputar meninggalkan gelang percik | simen | top-down | top-down zarah | kelabu + hijau + emas | kanan
 - C0696-AerialBurst: letupan dari atas bandar | sfera mengembang atas blok bercahaya | bandar | pandang dron | peta malam | hitam + ambar + biru | tepi

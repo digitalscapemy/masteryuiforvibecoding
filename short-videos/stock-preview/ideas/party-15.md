@@ -2,12 +2,12 @@
 - C0701-PicnicAnts: semut mengangkut makanan piknik | barisan semut membawa ceri dan keju | selimut petak | top-down | kartun flat | merah putih + hijau | tengah
 - C0702-PoolFloats: pelampung kolam | hanyut dan berpusing, kaustik | kolam | top-down | 3D air | turquoise + pastel | tengah
 - C0703-TikiUmbrella: meja payung jerami | rumbai bergoyang, kelapa | pantai | depan | flat tropika | kuning pasir + toska | kiri
-- C0704-LongTableLights: meja panjang lampu rentang | lampu berayun, lilin | laman belakang malam | satu titik | lukisan malam | hijau gelap + ambar | atas
+- C0704-ChandelierTree: candelier pada dahan pokok | berayun, kristal berkilau | laman malam | bawah | lukisan malam | hijau gelap + ambar | kiri
 - C0705-BellTent: khemah loceng boho | kanvas bernafas, pampas bergoyang | padang senja | depan | cat air | krim + terakota | kanan
 - C0706-FirePitMarshmallow: lubang api dan marshmallow | api menari, marshmallow berpusing | halaman hutan | dekat | still life dramatik | biru malam + jingga | atas
 - C0707-BocceRoll: bola bocce | bergolek dan berlaga | gelanggang kerikil | rendah | 3D berkilat | kerikil krim + merah hijau | atas
 - C0708-HammockPalms: buaian antara palma | berayun, bayang | pulau | sisi | siluet gradien | jingga + ungu | atas
-- C0709-LemonadeStand: gerai limau | balang berpusar, ais, awning berkibar | taman | depan | kertas berlapis | kuning + putih + hijau | kiri
+- C0709-GardenPingPong: meja pingpong laman | bola melantun antara dua bet berdiri | halaman | serong | kertas berlapis | hijau + putih + merah | atas
 - C0710-SurfVan: van pantai berlampu | lampu bumbung berkelip, papan luncur, ombak | pantai senja | sisi | vektor retro | toska + krim + koral | atas
 - C0711-BubbleMachine: mesin buih | buih berterusan naik dengan pelangi | padang rumput | sisi | 3D lut sinar | hijau muda + biru | kanan
 - C0712-WaterBalloons: belon air | pecah bergilir, mahkota air | pagar kayu | depan | slow motion percikan | kayu putih + warna terang | atas
@@ -15,7 +15,7 @@
 - C0714-TreehouseParty: rumah pokok berpesta | tangga tali bergoyang, tingkap menyala | pokok besar | sisi | ilustrasi buku kanak-kanak | hijau + merah | kiri
 - C0715-SwanPedalBoats: bot angsa | berlayar silang, riak | tasik taman | sisi | pastel Jepun | merah jambu + biru air | atas
 - C0716-OutdoorCinema: pawagam taman | alur projektor berkelip, rama-rama | rumput malam | belakang | flat malam | nila + putih | skrin
-- C0717-FoodTruckRow: deretan trak makanan | awning, asap, lampu berkelip | tapak letak | sisi | voxel | pelangi + kelabu | atas
+- C0717-FestoonTram: trem terbuka berhias | bergerak, roda berputar, bunting beralun | jalan pokok | sisi | voxel | merah + krim + hijau | atas
 - C0718-CroquetHoops: bola dan gawang kroket | bola melalui gawang | rumput berjalur | rendah | gouache | hijau jalur + warna | atas
 - C0719-IceTub: tab ais minuman | botol terapung, ais berkilau, titisan | teres | dekat | makro ais | perak biru + jingga | atas
 - C0720-SandcastleCandles: kek istana pasir berlilin | api lilin, ombak | pantai | rendah | 3D berbutir | pasir + biru muda | atas
@@ -24,8 +24,8 @@
 - C0723-ForestRave: cendawan bercahaya berpesta | denyut warna, spora | hutan | paras tanah | bioluminesen | ungu + hijau neon | atas
 - C0724-YachtBunting: bot layar berbunting | terumbang-ambing, bunting berkibar | laut | sisi | poster nautika | biru laut + putih + merah | kiri
 - C0725-DockLanterns: jeti berlampu | lampu minyak berkelip, air beriak | tasik kabut | satu titik | lukisan berkabut | kelabu biru + ambar | atas
-- C0726-FoamCannon: meriam buih | gumpalan buih memancut dan menimbun | taman | sisi | 3D buih lembut | merah jambu + putih | kanan
-- C0727-ColorPowder: serbuk warna | letupan serbuk bergilir | padang putih | depan | serbuk zarah | putih + magenta + kuning + biru | atas
+- C0726-CoconutBowling: boling kelapa | kelapa bergolek, pin buluh tumbang dan bangun | pantai | depan rendah | 3D lembut | pasir + toska | atas
+- C0727-MazeLights: labirin pagar hijau berlampu | lampu kecil bergerak dalam lorong | taman | top-down | peta ilustrasi | hijau + kuning + merah jambu | tepi
 - C0728-TikiTorches: obor tiki berbaris | api beralun | laluan pantai malam | serong | ukiran kayu | hitam + jingga + hijau | atas
 - C0729-CrabLimbo: ketam limbo | ketam lalu bawah palang | pantai | sisi | claymation | pasir + merah | atas
 - C0730-SquirrelTea: tupai piknik teh | mencurah teh, ekor bergoyang | tunggul | depan | pensel warna | coklat merah + hijau | kiri

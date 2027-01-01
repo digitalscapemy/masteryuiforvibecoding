@@ -22,18 +22,18 @@
 - C0771-BathtubSuds: tab mandi berkaki cakar | buih naik, itik terapung | bilik mandi jubin | sisi | vektor retro | mint + jingga kuning | atas
 - C0772-ShapeBlocks: blok kayu berbentuk | menyusun sendiri | lantai bilik | depan | 3D kayu | kayu + primer pudar | kanan
 - C0773-ElephantWatering: gajah menyiram bunga | belalai memercik, bunga tumbuh | taman | sisi | flat tekstur | kelabu biru + merah jambu | atas
-- C0774-GiraffeGrowth: zirafah dan carta tinggi | leher memanjang, penanda naik | dinding nurseri | depan | papercut | kuning + toska | kanan
+- C0774-HippoLily: anak badak air tidur di kolam teratai | bernafas, telinga bergerak, riak | kolam | depan | papercut | ungu kelabu + hijau | atas
 - C0775-FoxCubSleep: ibu musang dan anak tidur | bernafas, ekor bergerak | sarang daun | dekat | kertas berlapis | jingga + hijau tua | atas
 - C0776-PenguinEgg: telur penguin menetas | telur bergoyang, retak, anak muncul | ais | depan | claymation | biru ais + hitam | kiri
 - C0777-RevealCakeSlice: kek potong warna rahsia | hirisan keluar masuk, isi bertukar pink biru | pendirian | tiga suku | 3D makanan | putih + pink + biru | kiri
 - C0778-RevealScale: neraca pink dan biru | berayun, manik jatuh | meja pastel | depan | minimal 3D | kelabu muda + pink + biru | atas
 - C0779-InkReveal: dakwat pink dan biru dalam air | awan dakwat berpusar | akuarium | depan | dakwat air | putih + pink + biru | atas
-- C0780-GumballReveal: mesin gula-gula getah pink biru | bola berpusing dan jatuh | kaunter | depan | retro 50-an | merah + pink + biru | kiri
+- C0780-RevealHydrangea: bunga hidrangea pink biru | kelopak bertukar warna berombak | pasu | depan | botani lukisan | krim + pink + biru | kiri
 - C0781-OnesieLine: baju bayi pada ampaian | berkibar | padang bunga | depan | flat Scandinavia | kelabu hijau + mustard | atas
 - C0782-BunnyMoon: arnab tidur atas bulan sabit | bulan berayun, telinga bergerak | langit malam | depan | cat minyak lembut | biru malam + krim | kiri
 - C0783-SkyWhale: paus terbang membawa anak | berenang dalam awan | langit subuh | sisi | gouache | pic + biru kelabu | atas
 - C0784-BeeNursery: sarang lebah nurseri | bayi lebah bergoyang dalam sel | sarang | depan | kertas quilling | madu + putih | kiri
-- C0785-PeaPodBabies: kacang pis tidur dalam lenggai | bernafas, lenggai berayun | tumbuhan | dekat | 3D tumbuhan | hijau segar + krim | atas
+- C0785-AcornCradles: buaian topi buah oak | biji hazel tidur berayun | dahan oak | dekat | 3D tumbuhan | hijau + coklat | atas
 - C0786-BlossomNest: sarang telur biru | telur bergerak, kelopak jatuh | dahan berbunga | dekat | lukisan Cina halus | putih + biru robin | kanan
 - C0787-BabyQuilt: selimut perca bayi | petak berombak, jahitan | atas katil | top-down | kuilt | pelbagai pastel | tiada
 - C0788-HoopStitch: gelung sulaman arnab | benang menjahit bunga | meja linen | atas | sulaman | linen + hijau + ros | kanan
@@ -42,7 +42,7 @@
 - C0791-SillPlants: tumbuhan tingkap rumah baru | daun tumbuh, cahaya bergerak | ambang tingkap | depan | linocut | hijau + terakota | atas
 - C0792-HearthGlow: pendiang rumah baru | api, jam bandul | ruang tamu | depan | pixel art | bata + jingga + biru | kiri
 - C0793-DollhouseLights: rumah anak patung keratan | bilik menyala bergilir | rak | keratan | diorama keratan | merah jambu + kuning | kiri
-- C0794-PaintRoller: roller mengecat dinding | roller naik turun, warna bertukar | bilik | depan | flat grafik | putih + hijau + kuning | kanan
+- C0794-PictureWall: bingkai gambar menyusun di dinding | bingkai terbang masuk dan tegak | ruang tamu baru | depan | flat grafik | hijau sage + kayu | kiri
 - C0795-NewNeighbor: rumah baru mendarat di kejiranan | rumah turun, pokok melantun | jalan | isometrik | low-poly | hijau + bumbung warna | atas
 - C0796-TeapotSteamHeart: teko rumah baru | wap membentuk hati | meja dapur | depan | still life pagi | biru muda + krim | kanan
 - C0797-StarProjector: lampu malam penayang bintang | bintang berputar di dinding | bilik bayi | depan | cahaya unjuran | ungu kelabu + kuning | atas
