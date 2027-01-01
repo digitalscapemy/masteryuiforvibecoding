@@ -1,0 +1,10 @@
+C0601-DjMixer
+C0602-BoomboxBounce
+C0603-PianoKeyWave
+C0604-SpeakerTower
+C0605-LedDanceFloor
+C0606-CassetteReels
+C0607-SaxBubbles
+C0608-DrumKitPowder
+C0609-LaserFan
+C0610-JukeboxTubes
