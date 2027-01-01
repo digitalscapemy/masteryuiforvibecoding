@@ -38,3 +38,13 @@ X0187-LavvuCamp
 X0188-GasLamp
 X0189-TownFromAbove
 X0190-PopupVillage
+X0191-SanJuanFacades
+X0192-RoadsideDiner
+X0193-BlueprintChalet
+X0194-StainedCottage
+X0195-StitchedHamlet
+X0196-ThatchedCottage
+X0197-FjordFerry
+X0198-LakesideTown
+X0199-ShopWindow
+X0200-HillFunicular
