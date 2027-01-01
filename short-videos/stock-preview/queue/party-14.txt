@@ -18,3 +18,13 @@ C0667-SteelWoolOrbit
 C0668-AnvilSparks
 C0669-SaturnRings
 C0670-PalmBurst
+C0671-CrossetteSplit
+C0672-CometFan
+C0673-TeacupBursts
+C0674-RooftopChairs
+C0675-CanyonRiver
+C0676-CrystalBallBurst
+C0677-UkiyoBoats
+C0678-ChalkBursts
+C0679-StitchedBursts
+C0680-LeadlightBurst
