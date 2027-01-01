@@ -38,3 +38,13 @@ Z0437-ToucanDialogue
 Z0438-ParterreOfIdeas
 Z0439-TactileDots
 Z0440-BookmarkRibbons
+Z0441-CodexExploded
+Z0442-FilingsSketch
+Z0443-StudyWindow
+Z0444-NeonPages
+Z0445-StitchedAtlas
+Z0446-ChalkProof
+Z0447-QuillComet
+Z0448-MicrofilmReader
+Z0449-ForestLibrary
+Z0450-SynonymTiles
