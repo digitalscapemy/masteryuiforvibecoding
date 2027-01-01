@@ -8,3 +8,13 @@ P0057-ImpactSquash
 P0058-ClubStrobe
 P0059-BreakContour
 P0060-DoglegChase
+P0061-TreeRicochet
+P0062-LadybirdNudge
+P0063-FlagstickClank
+P0064-CupUpward
+P0065-TeeShatter
+P0066-FlyingDivot
+P0067-GolfPlanet
+P0068-DimpleMacro
+P0069-PendulumPutter
+P0070-CradleBalls
