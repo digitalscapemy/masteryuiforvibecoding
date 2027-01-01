@@ -38,3 +38,8 @@ X0437-SpiralWorldTree
 X0438-Firebird
 X0439-YetiKnitter
 X0440-SlothStrand
+X0441-KoalaNap
+X0442-ToucanBauble
+X0443-WalrusAccordion
+X0444-CatPaw
+X0445-CorgiSprint
