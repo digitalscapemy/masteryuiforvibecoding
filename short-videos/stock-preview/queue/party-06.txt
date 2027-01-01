@@ -18,3 +18,13 @@ C0267-BagHop
 C0268-WashiRoll
 C0269-GiftCoaster
 C0270-BoxTown
+C0271-RibbonPeak
+C0272-WrappedPlanet
+C0273-KeyReveal
+C0274-CapsuleToy
+C0275-PeekingEyes
+C0276-PuppyInBox
+C0277-KittenRibbon
+C0278-CardGarland
+C0279-CardFan
+C0280-AccordionCard
