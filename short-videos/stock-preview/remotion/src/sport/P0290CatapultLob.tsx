@@ -1,0 +1,39 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W, wave} from '../lib';
+
+type A = any;
+const arr = (n: number, f: A) => Array.from({length: n}, (_, i) => f(i));
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const ease = (k: number) => { const c = cl(k); return c * c * (3 - 2 * c); };
+/** Naik licin 0→1 antara fasa a dan b. */
+const win = (t: number, a: number, b: number) => ease((t - a) / (b - a));
+const mix = (p: string, q: string, k: number) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(p.slice(i, i + 2), 16) * (1 - cl(k)) + parseInt(q.slice(i, i + 2), 16) * cl(k)).toString(16).padStart(2, '0')).join('');
+const S = ({bg = '#000', children}: A) => <AbsoluteFill style={{background: bg}}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>{children}</svg></AbsoluteFill>;
+const RG = ({id, s, o, c = [0.5, 0.5, 0.5]}: A) => <radialGradient id={id} cx={c[0]} cy={c[1]} r={c[2]}>{s.map((k: A, i: number) => <stop key={i} offset={Array.isArray(k) ? k[0] : i / (s.length - 1)} stopColor={Array.isArray(k) ? k[1] : k} stopOpacity={Array.isArray(k) ? k[2] ?? 1 : o ? o[i] : 1} />)}</radialGradient>;
+const ell = (x: number, y: number, a: number, b: number, r = 0) => { const c = Math.cos(r) * a, s = Math.sin(r) * a, d = (r * 180) / Math.PI; return `M${(x - c).toFixed(1)} ${(y - s).toFixed(1)}A${a.toFixed(1)} ${b.toFixed(1)} ${d.toFixed(0)} 1 1 ${(x + c).toFixed(1)} ${(y + s).toFixed(1)}A${a.toFixed(1)} ${b.toFixed(1)} ${d.toFixed(0)} 1 1 ${(x - c).toFixed(1)} ${(y - s).toFixed(1)}Z`; };
+/** Lubang bola pickleball (n = 40 luar, 26 dalam dewan) pada sfera yang diputar a (menegak) dan b (mendatar). */
+const holesD = (x: number, y: number, r: number, a = 0, b = 0, n = 40, hr = 0.115) => arr(n, (i: number) => {
+  const v = 1 - (2 * (i + 0.5)) / n, q = Math.sqrt(1 - v * v), th = i * 2.399963 + a, X = q * Math.cos(th), Z0 = q * Math.sin(th), Y = v * Math.cos(b) - Z0 * Math.sin(b), Z = v * Math.sin(b) + Z0 * Math.cos(b);
+  return Z < 0.08 ? '' : ell(x + X * r * 0.985, y + Y * r * 0.985, Math.max(0.1, r * hr * Z), r * hr, Math.atan2(Y, X));
+}).join('');
+const Ball = ({x = 0, y = 0, r = 40, c = '#d9f03a', a = 0, b = 0, n = 40, hole, flat, line, o}: A) => { const id = 'bl' + c.slice(1), d = holesD(x, y, r, a, b, n); return (
+  <g opacity={o}>{!flat && <RG id={id} s={[mix(c, '#ffffff', 0.75), mix(c, '#ffffff', 0.15), c, mix(c, '#1a1408', 0.45)]} c={[0.36, 0.3, 0.75]} />}
+    <circle cx={x} cy={y} r={r} fill={flat ? c : `url(#${id})`} stroke={line} strokeWidth={line ? r * 0.07 : 0} />
+    {!flat && <path d={d} fill={mix(c, '#ffffff', 0.55)} transform={`translate(${r * 0.014} ${r * 0.02})`} />}
+    <path d={d} fill={hole ?? mix(c, '#1c1a08', 0.72)} /></g>); };
+
+export const P0290CatapultLob = () => {
+  const t = useT(), n = 2, u = fr(t * n + 0.3), K = '#2f2018', fire = u < 0.06 ? ease(u / 0.06) : u < 0.16 ? 1 + 0.07 * Math.sin((u - 0.06) * 160) * Math.exp(-(u - 0.06) * 30) : 1 - win(u, 0.2, 0.75), a = lerp(-58, 42, fire), PV = [520, 700], tip = (v: number) => { const r = ((v - 90) * Math.PI) / 180; return [PV[0] + Math.cos(r) * 330, PV[1] + Math.sin(r) * 330]; }, T0 = tip(26), v = (u - 0.05) / 0.6, bx = lerp(T0[0], 1760, v), by = lerp(T0[1] - 20, 900, v ** 1.6) - 4 * 330 * v * (1 - v), bt = tip(a);
+  const hat = (x: number, y: number, w: number, h: number, k: number) => <path key={k} d={arr(Math.floor(h / 9), (i: number) => `M${x + 4} ${y + 6 + i * 9}h${w * (0.35 + 0.25 * ((i * 7) % 3))}`).join('')} stroke={K} strokeWidth={2.6} opacity={0.5} />;
+  return <S bg="#f2e5c4"><path d={arr(60, (i: number) => `M0 ${8 + i * 11}H1920`).join('')} stroke="#6f9a94" strokeWidth={arr(1, () => 3)[0]} opacity={0.28} /><circle cx={420} cy={230} r={96} fill="#e8b04a" stroke={K} strokeWidth={6} />{arr(20, (i: number) => <path key={i} d="M0 -114L9 -150L-9 -150Z" fill="#e8b04a" stroke={K} strokeWidth={4} transform={`translate(420 230) rotate(${i * 18 + t * 18})`} />)}
+    {[[900, 170, 1], [1500, 120, 1.2], [130, 420, 0.8]].map(([x, y, k], i) => <path key={i} d="M-130 24Q-150 -10 -96 -18Q-84 -64 -26 -50Q14 -92 62 -46Q118 -50 116 -8Q150 10 118 26Q0 36 -130 24ZM-90 4Q-60 -14 -30 2M10 -10Q40 -26 70 -4" fill="#fbf4e0" stroke={K} strokeWidth={5 / k} transform={`translate(${x + 26 * wave(t, 1, i / 3)} ${y}) scale(${k})`} />)}
+    <path d="M0 760Q240 640 520 720T1100 690T1920 720V1080H0Z" fill="#8fae6a" stroke={K} strokeWidth={6} /><path d={arr(70, (i: number) => `M${i * 28} ${800 + ((i * 37) % 240)}q14 -12 30 0`).join('')} stroke={K} strokeWidth={3} fill="none" opacity={0.5} />
+    <g stroke={K} strokeWidth={6} strokeLinejoin="round"><path d="M1180 900V500H1210V470H1250V500H1290V470H1330V500H1370V470H1410V500H1440V900Z" fill="#cdb893" /><path d="M1440 900V330H1416V286H1462V310H1506V286H1554V310H1598V286H1644V330H1620V900Z" fill="#dcc9a4" /><path d="M1414 286L1530 150L1646 286Z" fill="#c2553a" /><path d="M1060 900V420H1040V380H1082V402H1118V380H1160V402H1196V380H1236V420H1216V900Z" fill="#dcc9a4" transform="translate(-40 60)" /><path d="M996 440L1096 320L1200 440Z" fill="#c2553a" /></g>{hat(1185, 510, 120, 380, 1)}{hat(1446, 340, 90, 550, 2)}{hat(1026, 490, 90, 400, 3)}<g stroke={K} strokeWidth={5}><path d="M1500 470V420Q1530 380 1560 420V470ZM1500 640V590Q1530 550 1560 590V640ZM1080 620V570Q1106 536 1132 570V620Z" fill="#4a3526" /></g>
+    {[[1530, 150, '#6f9a94'], [1096, 320, '#e8b04a']].map(([x, y, c]: A, i) => <g key={i}><path d={`M${x} ${y}V${y - 84}`} stroke={K} strokeWidth={6} /><path d={`M${x} ${y - 82}Q${x + 34} ${y - 96 + 10 * wave(t, 3, i * 0.3)} ${x + 62} ${y - 76}T${x + 112} ${y - 70 + 10 * wave(t, 3, i * 0.3 + 0.4)}L${x} ${y - 40}Z`} fill={c} stroke={K} strokeWidth={5} /></g>)}
+    <path d="M1196 560V900M1424 560V900" stroke={K} strokeWidth={13} /><path d={arr(17, (i: number) => `M${1200 + i * 14} 580V880`).join('') + arr(13, (i: number) => `M1196 ${590 + i * 24}H1424`).join('')} stroke={K} strokeWidth={3.4} /><path d="M1190 560H1430V586H1190Z" fill="#fbf4e0" stroke={K} strokeWidth={5} /><path d="M0 890Q500 860 960 900T1920 890V1080H0Z" fill="#6f8f4e" stroke={K} strokeWidth={6} /><path d={arr(80, (i: number) => `M${i * 25} ${930 + ((i * 53) % 130)}l8 -22l8 22`).join('')} stroke={K} strokeWidth={3} fill="none" opacity={0.6} />
+    <g stroke={K} strokeWidth={7} strokeLinejoin="round"><path d="M200 880H820V918H200Z" fill="#b0763c" /><path d="M400 884L500 620H540L460 884ZM640 884L540 620H500L590 884Z" fill="#c98d4e" /><path d="M560 560H600V880H560Z" fill="#b0763c" transform="translate(70 20)" /><g transform={`rotate(${a} ${PV[0]} ${PV[1]})`}><path d={`M${PV[0] - 17} ${PV[1] + 130}L${PV[0] - 11} ${PV[1] - 330}H${PV[0] + 11}L${PV[0] + 17} ${PV[1] + 130}Z`} fill="#d9a263" /><path d={`M${PV[0] - 52} ${PV[1] - 346}Q${PV[0]} ${PV[1] - 290} ${PV[0] + 52} ${PV[1] - 346}Z`} fill="#8a5527" /><path d={`M${PV[0] - 52} ${PV[1] + 120}H${PV[0] + 52}V${PV[1] + 196}H${PV[0] - 52}Z`} fill="#8d9a94" /></g><circle cx={PV[0]} cy={PV[1]} r={22} fill="#8d9a94" />{[290, 730].map((x) => <g key={x} transform={`translate(${x} 924) rotate(${-6 * fire * 0})`}><circle r={62} fill="#b0763c" /><circle r={42} fill="#d9a263" /><path d="M-42 0H42M0 -42V42M-30 -30L30 30M30 -30L-30 30" /><circle r={12} fill="#8d9a94" /></g>)}</g>
+    {u > 0.5 ? (() => { const r = ((a - 90) * Math.PI) / 180, x = PV[0] + Math.cos(r) * 372, y = PV[1] + Math.sin(r) * 372; return <g opacity={win(u, 0.72, 0.8)}><Ball x={x} y={y} r={33} flat c="#dfe86a" hole={K} line={K} a={2} b={0.4} /></g>; })() : null}{u <= 0.05 && <Ball x={PV[0] + Math.cos(((a - 90) * Math.PI) / 180) * 372} y={PV[1] + Math.sin(((a - 90) * Math.PI) / 180) * 372} r={33} flat c="#dfe86a" hole={K} line={K} a={2} b={0.4} />}{v > 0 && v < 1 && <Ball x={bx} y={by} r={33} flat c="#dfe86a" hole={K} line={K} a={2 + v * 16} b={0.4} o={1 - win(v, 0.93, 1)} />}</S>;
+};

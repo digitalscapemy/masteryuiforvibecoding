@@ -18,3 +18,13 @@ P0267-BallCradle
 P0268-EndlessStairs
 P0269-DominoPaddles
 P0270-LaserCrosscourt
+P0271-WindsockDrift
+P0272-ServeTargets
+P0273-MarbleRun
+P0274-AirLevitation
+P0275-MetronomePaddle
+P0276-PlanetBall
+P0277-PopupHoles
+P0278-RallyRibbon
+P0279-SkippingBall
+P0280-NetCordRoll
