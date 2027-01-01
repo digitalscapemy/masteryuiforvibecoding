@@ -28,7 +28,7 @@
 - G0176-SeaBuckthorn: sea buckthorn sarat beri | beri menyala berturutan sepanjang dahan | pantai pasir | sisi | titik pointilisme | jingga, biru perak | kiri
 - G0177-CloudberryBog: cloudberry atas paya utara | kabus, beri membengkak, pepatung | paya | rendah | gouache lembut | ambar, lumut | atas
 - G0178-GooseberryXray: gooseberry lut sinar | urat bercahaya, biji berputar di dalam | latar terang | makro | x-ray lut sinar | hijau limau, putih | kanan
-- G0179-RedcurrantChandelier: redcurrant seperti candelier | tangkai berputar memantul cahaya | ruang gelap | depan | kaca berkilat | merah delima, hitam | kiri
+- G0179-RedcurrantSprig: redcurrant lut cahaya pada tangkai | tangkai berputar memantul cahaya, titis embun jatuh | ruang gelap | depan | kaca berkilat | merah delima, hitam | kiri
 - G0180-ElderberryUmbel: elderberry payung | tangkai bercabang mengembang fraktal | latar kertas | depan | cyanotype | biru prusia, putih | atas
 - G0181-PawpawRiver: pawpaw Amerika tepi sungai | buah jatuh atas air, riak | tebing sungai | sisi | flat landskap | hijau, lumpur, kuning | atas
 - G0182-AkebiaPod: akebia ungu membuka | pod terbelah tunjuk isi putih | pergola | depan | lukisan dakwat warna | ungu, putih, hijau | kanan
@@ -48,5 +48,5 @@
 - G0196-TarapSpheres: tarap Borneo isi bebola | bebola putih berombak dalam kulit | rumah panjang | atas | bentuk bulat abstrak | coklat hijau, putih | kanan
 - G0197-HalaKeys: buah pandanus hala | kunci buah tertanggal meletup radial | pantai | depan | kaleidoskop | jingga, hijau, biru | tepi
 - G0198-PricklyPear: buah kaktus berduri | buah tumbuh pada pad, bunga buka | dinding adobe | sisi | mozek | magenta, hijau, teal | kanan
-- G0199-KepelTrunk: kepel istana pada batang | buah berputar, wangi beralun | halaman jawa | dekat | wayang kertas | coklat, emas, ungu | kanan
+- G0199-KepelFruit: kepel keraton buah wangi | buah berputar, haruman beralun jadi sulur | halaman Jawa | dekat | siluet wayang kertas | coklat, emas, ungu | kanan
 - G0200-BarberryThorns: barberi merah berderet | dahan melengkung, embun jatuh, burung hinggap | pagar musim luruh | sisi | garis tebal Skandinavia | merah, kuning, hitam | atas

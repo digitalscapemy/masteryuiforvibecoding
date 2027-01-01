@@ -42,7 +42,7 @@
 - G0040-GoatTower: menara bata bertangga pilin dengan kambing pygmy | kambing mengelilingi tangga, bendera kosong | halaman ladang | sisi | isometrik lembut | bata, turkuois | kiri
 - G0041-BengalTerracotta: kambing Black Bengal pada panel terakota | panel timbul berderet, cahaya bergerak | dinding kuil bata | rata | jubin terakota timbul | tanah liat merah | tengah bawah
 - G0042-MerinoCrimp: gentian bulu Merino berkeriting halus | gelombang gentian mengalir, lanolin berkilau | makro | dekat | garis gentian makro | gading, biru | bawah
-- G0043-SuffolkCounting: biri-biri Suffolk melompat pagar atas awan | lompat satu demi satu, bintang | langit malam | sisi | ilustrasi tidur lembut | nila, putih | atas
+- G0043-SuffolkTopiary: biri-biri Suffolk sebagai pokok hias topiari | daun tumbuh, gunting taman memotong, bunga putih mekar | taman formal | sisi | ilustrasi daun prosedural | hijau, putih, hitam | atas
 - G0044-ValaisBlacknose: biri-biri Valais Blacknose gebu | goyang kepala, bulu berbuai | kedai permainan | depan dekat | kain felt | putih, hitam, pic | kiri
 - G0045-JacobTapestry: biri-biri Jacob empat tanduk | bunga permaidani tumbuh, angguk | taman permaidani | sisi | permaidani abad pertengahan | merah tua, hijau, emas | kiri
 - G0046-IcelandicSorting: kandang asingan bulat Iceland | biri-biri mengalir ke petak jejari | lembah hijau | atas tegak | infografik top-down | lumut, putih, kelabu | kanan

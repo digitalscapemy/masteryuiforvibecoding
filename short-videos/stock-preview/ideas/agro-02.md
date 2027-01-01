@@ -41,9 +41,9 @@
 - G0089-CochinealCactus: serangga cochineal pada kaktus | titik putih merekah, warna karmin meresap | ladang nopal | dekat | reka bentuk tekstil | karmin, hijau | kiri
 - G0090-CricketFarm: ladang cengkerik dalam rak karton | cengkerik melompat, antena bergerak | rak telur kadbod | depan keratan | isometrik | kelabu, limau | atas
 - G0091-SoldierFlyCycle: kitar lalat askar hitam | sisa jadi larva jadi suapan, roda berputar | diagram | rata | infografik bulat | hijau, ungu tua | tengah
-- G0092-CapybaraBath: capybara berendam dengan limau | terapung, wap, limau berputar | kolam panas ladang | depan | kawaii flat | teal, jingga | atas
+- G0092-CapybaraPerch: capybara jadi tempat duduk burung sawah | burung hinggap dan terbang bergilir, capybara mengunyah | tebing kolam ladang | depan | kawaii flat | teal, jingga | atas
 - G0093-GuanacoContour: guanaco daripada garis kontur | garis beralun melalui badan | abstrak | profil | garis kontur | putih, hijau tua | kanan
-- G0094-HenDustBath: ayam betina mandi debu | sayap mengipas debu, lubang tanah | halaman | atas | kartun tekstur | perang, putih | kanan
+- G0094-HenSwing: ayam betina atas buaian reban | buaian berayun, bulu ekor mengimbang | reban bergantung | sisi | kartun tekstur | perang, putih, biru | kanan
 - G0095-RoosterComb: balung ayam jantan seperti gunung | balung bergoyang, mata berkedip | makro | profil dekat | bentuk besar minimal | merah, turkuois | atas
 - G0096-CochinFeet: kaki ayam Cochin berbulu | melangkah tap dance, bayang | pentas kayu | dekat rendah | vaudeville poster | kuning, merah, hitam | atas
 - G0097-HenPendulum: mainan ayam mematuk dayung kayu | ayam mematuk bergilir ditarik bandul | meja mainan | atas tiga suku | mainan kayu rakyat | merah, kayu, biru | atas

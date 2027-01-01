@@ -20,7 +20,7 @@
 - G0118-CatSill: kucing di tingkap rumah ladang | ekor berayun, musim luar bertukar | ambang tingkap | dalam | linocut | hijau, kuning, nila | kiri
 - G0119-FoxFurrows: rubah menyusur alur ladang | berjalan, kabus, bulan | ladang dibajak | sisi | gouache malam | oren, nila | atas
 - G0120-HarvestMouse: tikus tuai atas tangkai gandum | tangkai berayun, ekor melilit | ladang gandum | makro | ilustrasi botani | emas, biru langit | kiri
-- G0121-MoleTunnels: tikus mondok menggali | tanah terkuak, busut muncul | bawah kebun | keratan | flat grafik | ungu, hijau, merah jambu | atas
+- G0121-PrairieDogs: prairie dog di padang ternak | kepala muncul dari lubang bergilir, berdiri tegak | padang kering berlubang | sisi keratan | flat grafik | ungu, hijau, merah jambu | atas
 - G0122-BadgerSett: luak di pintu lubang bawah tembok hidup | kepala keluar masuk, daun | hutan pagar | depan | engraving | hitam putih, hijau | kiri
 - G0123-BoxingHares: arnab liar bertinju | menumbuk, rumput, matahari | padang musim bunga | sisi | batik | nila, soga, krim | tepi
 - G0124-BarnSwallows: layang-layang menyuap anak di alang | burung keluar masuk, paruh buka | bangsal | bawah | flat grafik | biru, karat, krim | kanan
@@ -29,10 +29,10 @@
 - G0127-KestrelHover: falkon berlegar | sayap bergetar, kepala pegun | atas padang | sisi | origami | karat, biru pucat | kiri
 - G0128-KingfisherDitch: raja udang dan parit | menjunam dan kembali, percik | tiang parit | sisi | stained glass | biru elektrik, oren | kanan
 - G0129-HeronReeds: pucung memburu dalam parit | leher menusuk, riak bulat | parit berbuluh | sisi | deco garis | kelabu, hijau, emas | kanan
-- G0130-OtterPond: memerang berenang telentang | berputar, gelembung, ikan lalu | kolam ikan | keratan air | ilustrasi bawah air | teal, coklat | atas
-- G0131-BeaverDam: memerang kanada membina empangan | membawa dahan, air melimpah | anak sungai ladang | isometrik | isometrik | hijau, coklat, biru | atas
+- G0130-OtterChase: memerang mengejar ikan keli bawah air | badan berliuk, gelembung, ikan mengelak | kolam ikan | keratan air | ilustrasi bawah air | teal, coklat | atas
+- G0131-PlatypusCreek: platipus menyelam di anak sungai ladang | mengayuh, menyudu dasar, gelembung | anak sungai | isometrik keratan | isometrik | hijau, coklat, biru | atas
 - G0132-RaccoonCorn: rakun memegang jagung | mengunyah memutar jagung, mata bersinar | ladang jagung malam | depan | neon rim | kelabu, kuning | kiri
-- G0133-SquirrelStore: tupai menyimpan walnut dalam batang | buah jatuh berguling, tupai masuk keluar | batang berongga | keratan | keratan rumah kecil | merah bata, hijau | kanan
+- G0133-StoatWall: cerpelai muncul di celah tembok batu kering | keluar masuk celah berlainan, lumut, paku pakis | tembok ladang | depan | gouache buku kanak-kanak | merah bata, kelabu, hijau | atas
 - G0134-CraneDance: dua bangau jenjang menari di sawah kering | membongkok, lompat, sayap | sawah musim sejuk | sisi | emas kertas lipat | emas, putih, hitam | atas
 - G0135-ElephantBeeFence: pagar sarang lebah menghalang gajah | peti berayun, gajah undur, lebah | tepi kebun savana | sisi | flat savana | oker, kelabu, hijau | atas
 - G0136-HornbillFig: enggang di pokok ara ladang | membaling buah ke paruh | dahan | sisi | corak tropika | hitam, kuning, hijau | kiri
@@ -45,7 +45,7 @@
 - G0143-HorseCatNap: kucing tidur atas belakang kuda | ekor berdua beralun, nafas | kandang | sisi | sulaman | coklat, oren, linen | atas
 - G0144-HenKittenHug: ayam betina mengeram anak kucing | kepala kucing muncul dari bulu | kotak jerami | depan | kain felt | merah, krim, kelabu | kiri
 - G0145-DuckRaftDog: itik menaiki belakang anjing berenang | dayung, riak, itik angguk | kolam | sisi | kartun flat | biru, kuning | atas
-- G0146-KangarooPaddock: kanggaru melintas padang gandum | lompat berulang, bayang | ladang Australia | sisi | dot painting abstrak asli | oker, biru | atas
+- G0146-KangarooPaddock: kanggaru melintas padang gandum | lompat berulang, bayang | ladang Australia | sisi | poster perjalanan rata | oker, biru | atas
 - G0147-WombatBurrow: wombat di bawah pagar ladang | menggali, tanah terpelanting | bawah pagar | keratan | blok potongan kayu | coklat, teal | atas
 - G0148-ToucanPapaya: tukan dalam kebun betik | paruh membuka, daun berayun | kebun betik | dekat | poster tropika | hitam, oren, merah jambu | kiri
 - G0149-BluebirdNestbox: burung biru dan kotak sarang | keluar masuk, pintu, bunga | tiang pagar | sisi | jubin seramik | biru, putih, oren | kanan
