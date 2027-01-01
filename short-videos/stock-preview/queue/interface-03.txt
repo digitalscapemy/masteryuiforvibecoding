@@ -38,3 +38,13 @@ U0137-MarimekkoTiles
 U0138-IsotypeBoats
 U0139-LollipopChart
 U0140-SoapFilmVenn
+U0141-StepFallsChart
+U0142-RankingRibbons
+U0143-ViolinPlotRow
+U0144-PinArtChart
+U0145-KnittedTrend
+U0146-GlassColumnBars
+U0147-CheeseWheelPie
+U0148-RidgelineHills
+U0149-NautilusTimeline
+U0150-GaugeBlueprint

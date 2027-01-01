@@ -41,7 +41,7 @@ export const U0089TerrazzoLaying: React.FC = () => {
   useLayoutEffect(() => {
     const c = ref.current!.getContext('2d', {willReadFrequently: true})!;
     c.setTransform(2, 0, 0, 2, 0, 0); c.lineCap = 'round'; c.lineJoin = 'round'; c.globalAlpha = 1; c.setLineDash([]);
-    draw(c, t);
+    draw(c, (t + 0.66) % 1);
   });
   return <canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} />;
 };
