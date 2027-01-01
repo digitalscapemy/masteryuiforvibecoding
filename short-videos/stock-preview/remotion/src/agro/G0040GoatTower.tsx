@@ -1,0 +1,31 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** Menara bata dengan tanjakan pilin: kambing pygmy mendaki mengelilingi menara (heliks dikira). */
+const RX = 250, RY = 78, TOPY = 300, BOT = 930, TURNS = 3, RW = 78;
+const pos = (u: number, r = 1): [number, number, number] => { const a = -0.3 + u * TURNS * TAU; return [Math.cos(a) * (RX + r * RW * 0.5), BOT - 20 - u * (BOT - TOPY - 90) + Math.sin(a) * (RY + r * RW * 0.5 * 0.31), Math.sin(a)]; };
+const BR = Array.from({length: 24}, (_, j) => Array.from({length: 15}, (_, i) => [j, i])).flat();
+export const G0040GoatTower: React.FC = () => {
+  const t = useT(), NG = 8, cs = ['#4a3c38', '#f4ead8', '#4a3c38', '#f4ead8', '#4a3c38', '#f4ead8', '#4a3c38', '#f4ead8'];
+  const seg = (i: number, n: number) => { const a = i / n, b = (i + 1) / n, I = pos(a, 0), J = pos(b, 0), O = pos(a, 2), Q = pos(b, 2), z = (I[2] + J[2]) / 2; return {z, e: <g key={'s' + i}><path d={`M${O[0]} ${O[1]}L${Q[0]} ${Q[1]}v26L${O[0]} ${O[1] + 26}Z`} fill={mix('#6b3322', '#c9744a', 0.5 + J[0] / 700)} /><path d={`M${I[0]} ${I[1]}L${O[0]} ${O[1]}L${Q[0]} ${Q[1]}L${J[0]} ${J[1]}Z`} fill={i % 3 ? '#e9b98a' : '#d9a06e'} stroke="#9c5a3a" strokeWidth={1.5} /></g>}; };
+  const goat = (i: number) => { const u = ((i / NG + (t * 2) / NG) % 1), [x, y, z] = pos(u, 1), a = -0.3 + u * TURNS * TAU, dir = -Math.sin(a), tu = Math.abs(dir) < 0.35 ? 0.35 * (dir < 0 ? -1 : 1) + dir * 0 : dir, k = Math.min(1, u * 30, (1 - u) * 30), w1 = (p: number) => wave(t, 10, p + (i % 2) * 0.3) * 13, c = cs[i], d = mix(c, '#1f1410', 0.35); return {z: z + 0.02, x, e: <g key={'g' + i} transform={`translate(${x} ${y - 2}) scale(${tu * k * (1 + z * 0.1)} ${k * (1 + z * 0.1)})`}>{[[-26, 0], [18, 0.5], [-16, 0.5], [28, 0]].map(([X, p], j) => <path key={j} d={`M${X - 6} -34L${X - 5 + w1(p)} 0h10L${X + 7} -34Z`} fill={j < 2 ? d : c} />)}<path d={sm([-42, -64, -10, -72, 30, -66, 44, -50, 32, -28, -30, -26, -46, -42])} fill={c} /><path d="M-42 -62l-14 -14 4 18z" fill={d} /><g transform={`rotate(${wave(t, 5, (i % 2) * 0.2) * 6} 34 -60)`}><path d={sm([26, -62, 36, -92, 58, -98, 84, -80, 80, -66, 56, -62, 44, -46])} fill={c} /><path d="M44 -94q-8 -18 -24 -18M52 -96q-2 -20 -16 -26" stroke="#e9d9b4" strokeWidth={6} fill="none" strokeLinecap="round" /><path d="M40 -86l-20 4 16 8z" fill={d} /><circle cx={62} cy={-84} r={3.6} fill="#120b08" /><path d="M72 -62l2 14 6 -14z" fill={d} /></g></g>}; };
+  const S = Array.from({length: 132}, (_, i) => seg(i, 132)), G = Array.from({length: NG}, (_, i) => goat(i)), back = [...S.filter((s) => s.z < 0), ...G.filter((g) => g.z < 0)].sort((a, b) => a.z - b.z), front = S.filter((s) => s.z >= 0);
+  return (
+    <AbsoluteFill style={{background: '#7fd0cb'}}><Svg>
+      <defs>{lg('s', [[0, '#3fa9b0'], [0.6, '#a9e0d2'], [1, '#f7e6b8']])}{lg('tw', [[0, '#e39a68'], [0.35, '#cf7c4f'], [0.75, '#9c4e33'], [1, '#6b3022']], 1, 0)}{lg('rf', [[0, '#3f8f8a'], [0.5, '#2a6b6e'], [1, '#17474c']], 1, 0)}<clipPath id="bd"><path d={`M${-RX} ${TOPY}V${BOT}A${RX} ${RY} 0 0 0 ${RX} ${BOT}V${TOPY}Z`} /></clipPath></defs>
+      <rect width={W} height={H} fill="url(#s)" /><circle cx={430} cy={320} r={120} fill="#fff3c4" opacity={0.9} />{[0, 1, 2].map((i) => <path key={i} transform={`translate(${((t + i / 3) % 1) * 2600 - 340} ${170 + i * 110}) scale(${1 - i * 0.15})`} d="M-160 30A50 50 0 0 1 -110 -40A80 80 0 0 1 36 -60A60 60 0 0 1 136 -12A26 26 0 0 1 160 30Z" fill="#fff" opacity={0.75} />)}
+      <path d="M0 780C240 700 520 740 760 760S1300 690 1600 750S1860 740 1920 750V1080H0Z" fill="#8fbf7a" /><path d="M0 880C300 830 800 880 1200 860S1700 850 1920 870V1080H0Z" fill="#6fa95f" />
+      {[[140, 800, 1], [300, 820, 0.8], [620, 800, 0.7], [1760, 800, 1.1]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><path d="M-8 60V-20H8V60Z" fill="#7a4f34" /><path d={`M${wave(t, 1, i * 0.2) * 5} -190Q60 -80 44 0Q0 30 -44 0Q-60 -80 ${wave(t, 1, i * 0.2) * 5} -190Z`} fill="#3f7f5a" /></g>)}
+      <g transform="translate(1240 0)"><ellipse cx={40} cy={BOT + 30} rx={440} ry={100} fill="#3f6b3a" opacity={0.35} />
+        {back.map((b) => b.e)}
+        <path d={`M${-RX} ${TOPY}V${BOT}A${RX} ${RY} 0 0 0 ${RX} ${BOT}V${TOPY}Z`} fill="url(#tw)" /><g clipPath="url(#bd)"><path d={BR.map(([j, i]) => { const a = ((i + (j % 2) * 0.5) / 15) * Math.PI, x = -Math.cos(a) * RX, y = TOPY + j * 30 + Math.sin(a) * RY; return `M${x} ${y}v30`; }).join('') + Array.from({length: 24}, (_, j) => `M${-RX} ${TOPY + j * 30}A${RX} ${RY} 0 0 0 ${RX} ${TOPY + j * 30}`).join('')} stroke="#5f2a1c" strokeWidth={3} opacity={0.4} fill="none" /></g>
+        {[[-90, 470], [70, 660], [-60, 830]].map(([x, y], i) => <g key={i}><path d={`M${x - 26} ${y + 40}V${y - 10}a26 30 0 0 1 52 0V${y + 40}Z`} fill="#3a1a14" stroke="#f0c9a0" strokeWidth={7} /><path d={`M${x} ${y - 36}V${y + 38}M${x - 24} ${y + 4}H${x + 24}`} stroke="#f0c9a0" strokeWidth={4} /></g>)}
+        <path d={`M${-RX - 44} ${TOPY + 6}A${RX + 44} ${RY + 14} 0 0 0 ${RX + 44} ${TOPY + 6}L0 40Z`} fill="url(#rf)" stroke="#123a3f" strokeWidth={5} />{[-0.7, -0.35, 0, 0.35, 0.7].map((u) => <path key={u} d={`M0 40Q${u * 130} 190 ${u * (RX + 44)} ${TOPY + 6 + Math.sqrt(1 - u * u) * (RY + 14)}`} stroke="#123a3f" strokeWidth={4} fill="none" opacity={0.5} />)}<path d="M0 46V-30" stroke="#5f3a24" strokeWidth={8} /><path d={`M4 -28C34 ${-40 + wave(t, 3) * 10} 64 ${-14 + wave(t, 3, 0.2) * 12} 100 ${-28 + wave(t, 3, 0.4) * 12}L96 ${8 + wave(t, 3, 0.4) * 12}C64 ${20 + wave(t, 3, 0.2) * 10} 34 ${0 + wave(t, 3) * 8} 4 12Z`} fill="#f2b233" />
+        {[...front.map((f) => ({...f, o: 0})), ...G.filter((g) => g.z >= 0).map((g) => ({...g, o: 1}))].sort((a, b) => a.o - b.o || a.z - b.z).map((b) => b.e)}
+      </g>
+      {R(9, 60, (r, i) => { const x = r() * W, y = 960 + r() * 110, s = wave(t, 2, x / 800) * 5; return <path key={i} d={`M${x} ${y}q${s} -20 ${-8 + s} -40M${x + 8} ${y}q${s} -20 ${8 + s} -34`} stroke={i % 2 ? '#3f7f45' : '#9ccc7a'} strokeWidth={6} fill="none" strokeLinecap="round" />; })}
+    </Svg></AbsoluteFill>
+  );
+};
