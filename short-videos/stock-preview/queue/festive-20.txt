@@ -28,3 +28,13 @@ X0977-LiquidMercuryRipples
 X0978-PinArtCloudWall
 X0979-GoldThreadRain
 X0980-RollingSphereTracks
+X0981-RedBowlSpiral
+X0982-DiamondPaperFlurry
+X0983-NestedSquareTurn
+X0984-TwistColumnTower
+X0985-GoldDripBorder
+X0986-FrostedPanelStack
+X0987-SilkTasselRow
+X0988-SlitMeshStretch
+X0989-PixelCloudScroll
+X0990-AgateSliceBands
