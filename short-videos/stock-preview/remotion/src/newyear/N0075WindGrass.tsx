@@ -2,7 +2,7 @@ import React from 'react';
 import {H, mulberry32, TAU, W, wave} from '../lib';
 import {rgba, Cv, clamp, distTo, mix, mod, word} from './kit0104';
 /** Padang dilihat serong: rumput emas lebih tinggi membentuk 2028, gelombang angin lalu. */
-const D = distTo(word({txt: '2028', font: 'round', y: 240, h: 600, gap: 4}), 12), r0 = mulberry32(75);
+const D = distTo(word({txt: '2028', font: 'round', y: 250, h: 570, gap: 16}), 12), r0 = mulberry32(75);
 const B = (() => { const o: {x: number; y: number; h: number; w: number; l: number; c: string; g: boolean; ph: number; f: number}[] = []; for (let j = 0; j < 74; j++) { const v = j / 73, y = 215 + 900 * v ** 1.08, n = Math.round(mix(104, 84, v)); for (let i = 0; i < n; i++) { const x = (i + r0()) * (W / n), sx = 960 + (x - 960) / mix(0.84, 1, v), gy = mix(140, 940, v), g = D(sx, gy) < 47; o.push({x, y: y + r0() * 12, h: (g ? 76 : 44) * (0.7 + r0() * 0.6) * mix(0.72, 1.2, v), w: (g ? 7 : 6.4) * (0.6 + r0() * 0.7) * mix(0.8, 1.25, v), l: (r0() - 0.5) * 22, g, ph: r0() * 0.05, f: g && r0() > 0.86 ? 1 : 0, c: g ? ['#ffe27a', '#f9c846', '#ffefb0', '#eeb02c'][Math.floor(r0() * 4)] : ['#2f7a35', '#3f9140', '#25652d', '#53a548'][Math.floor(r0() * 4)]}); } } return o; })();
 const draw = (c: CanvasRenderingContext2D, t: number) => {
   const g = c.createLinearGradient(0, 0, 0, 260); g.addColorStop(0, '#8fd0f0'); g.addColorStop(1, '#fdf3d0'); c.fillStyle = g; c.fillRect(0, 0, W, 260); for (let i = 0; i < 5; i++) { const x = mod(i * 440 + t * 440, 2200) - 140; c.fillStyle = 'rgba(255,255,255,.8)'; for (const [a, b, r] of [[0, 0, 34], [42, 6, 26], [-42, 8, 24], [14, -18, 26]]) { c.beginPath(); c.arc(x + a, 84 + b, r, 0, TAU); c.fill(); } }

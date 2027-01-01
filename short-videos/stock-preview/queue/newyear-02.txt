@@ -28,3 +28,13 @@ N0077-TerrariumJars
 N0078-CloudDigits
 N0079-ConstellationPines
 N0080-JungleHibiscus
+N0081-RootYear
+N0082-BaobabTrails
+N0083-SnowdropRise
+N0084-AmaryllisBulb
+N0085-NightCereus
+N0086-CloverLuck
+N0087-GinkgoRain
+N0088-FireflyMeadow
+N0089-FrostFlowers
+N0090-RainbowFalls
