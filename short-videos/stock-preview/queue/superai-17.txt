@@ -8,3 +8,13 @@ Z0807-ImpossibleTriangle
 Z0808-KleinBottle
 Z0809-PageTurnWorld
 Z0810-FlatlandSphere
+Z0811-SquareWhirl
+Z0812-KochFlake
+Z0813-SpongeCorridor
+Z0814-DeepTimeStrata
+Z0815-WorldEdgeFalls
+Z0816-MossPortal
+Z0817-SeabedDoor
+Z0818-DrawerUniverse
+Z0819-PocketwatchOrrery
+Z0820-GrowingDominoes
