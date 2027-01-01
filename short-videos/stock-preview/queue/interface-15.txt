@@ -8,3 +8,13 @@ U0707-BeaconMountains
 U0708-PigeonholeSort
 U0709-ConciergeKeyBoard
 U0710-RootHierarchyTree
+U0711-SiteSpeedGauge
+U0712-CheetahWindow
+U0713-WingedWindow
+U0714-PacketLanes
+U0715-HydrofoilWave
+U0716-StreakTunnel
+U0717-LighthouseRelay
+U0718-KioskNeighborhoods
+U0719-HamsterBurrowCache
+U0720-TurtleHomeBeach
