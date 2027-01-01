@@ -16,7 +16,7 @@
 - N0915-CubistFacets: 2028 berpecah gaya kubisme | faset beralih sudut | latar coklat | depan | kubisme | oker, kelabu, biru | tepi
 - N0916-GridPrimaries: 2028 dalam grid garis hitam warna utama | petak bertukar warna | kanvas | depan | De Stijl | primer | penuh
 - N0917-TiltedPlanes: 2028 komposisi suprematis | satah meluncur senget | ruang putih | depan | suprematisme | merah, hitam, zaitun | kiri
-- N0918-SquiggleParty: 2028 gaya Memphis lapan puluhan | bentuk menari, corak bergerak | latar pudina | depan | Memphis | pudina, pink, kuning | sudut
+- N0918-RosemalingYear: 2028 berhias bunga gulung rakyat Nordik | sulur tumbuh dan bergoyang | papan kayu biru | depan | lukisan rakyat | biru tua, merah, krim | tepi
 - N0919-LiquidPoster: 2028 psikedelik enam puluhan | garis sepusat meleleh | poster | depan | psikedelik | oren, ungu, hijau | penuh
 - N0920-WoodblockWave: ombak ukiyo membawa 2028 | ombak menggulung, buih cakar | laut | sisi | cetakan blok kayu | biru prusia, krim | langit
 - N0921-TesseraYear: mozek Rom 2028 dengan bingkai meander | jubin berkilau bergilir | lantai vila | atas | mozek batu | terakota, biru | bingkai
@@ -36,12 +36,12 @@
 - N0935-LinoPrintYear: blok lino 2028 dicetak pada kertas | blok angkat, cetakan tinggal | studio cetak | atas | linocut | hijau tua, krim | kanan
 - N0936-MisprintLayers: 2028 risograph tersasar warna | lapisan beralih dan sejajar | kertas kasar | depan | risograph | pink fluoro, biru, kuning | atas
 - N0937-SunprintFern: 2028 dikelilingi paku pakis sianotip | biru menjadi pekat kemudian pudar | kertas cetakan matahari | atas | sianotip | biru prusia, putih | tepi
-- N0938-FilmReelYear: 2028 pada bingkai filem lama | bingkai berjalan, calar dan habuk | projektor | depan | filem sepia | sepia, hitam | sisi
-- N0939-GrooveRecord: piring hitam dengan 2028 pada label | piring berputar, jarum turun naik | pemain rekod | atas | produk retro | hitam, oren | kanan
+- N0938-JaggedTitleYear: tajuk filem 60an dengan jalur bergerigi dan 2028 | jalur kertas tersentak masuk | latar rata | depan | potongan bergerigi | oren, hitam, putih | sisi
+- N0939-JukeboxYear: peti muzik berbuih cahaya dengan 2028 | buih naik dalam tiub, warna berputar | kedai makan retro | depan | chrome retro | merah, hijau, kuning | kanan
 - N0940-RibbonCassette: pita kaset membentuk 2028 | pita mengalir keluar, gelendong berputar | latar warna | depan | flat retro 80an | coklat pita, pastel | atas
 - N0941-BottleCapYear: penutup botol bertanda 2028 | penutup berpusing seperti syiling | kaunter merah | atas | logam bercetak | merah, krim | kanan
 - N0942-CrateLabelYear: label peti oren antik 2028 | sinar berputar, daun bergoyang | label kertas | depan | litograf antik | oren, biru | atas
-- N0943-TicketRollYear: gulungan tiket karnival 2028 | tiket bergerak keluar bergulung | gerai berjalur | depan | label karnival | merah, krim | atas
+- N0943-PulpCoverYear: kulit majalah fiksyen sains lama dengan roket dan 2028 | roket meluncur, planet berputar | angkasa | depan | ilustrasi pulp | kuning, biru, merah | atas
 - N0944-StereoSlideYear: cakera slaid stereoskop dengan 2028 | cakera berputar satu bingkai | meja biru | atas | produk retro | biru, putih | kanan
 - N0945-ColorBarYear: 2028 pada TV jalur warna | jalur beralih, statik | bilik retro | depan | televisyen lama | jalur warna, kayu | sisi
 - N0946-OutlineRows: baris 2028 bergaris luar menatal poster | baris menatal berlawanan arah | penuh | depan | tipografi kinetik | limau, hitam | penuh

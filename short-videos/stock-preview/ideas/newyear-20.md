@@ -47,5 +47,5 @@
 - N0996-SunburstFold: sinar matahari kertas berlipat | sinar berputar perlahan | penuh | tengah | kertas lipat kipas | kuning, putih | tengah bawah
 - N0997-SwatchFan: kipas kad sampel warna tanpa tulisan | kad terbuka dan menutup | latar krim | atas | kad warna | spektrum pastel | kanan
 - N0998-BlobStripes: jalur organik lembut beralun | jalur mengalir seperti zebra cair | penuh | depan | jalur organik | zaitun, pink, krim | penuh
-- N0999-StreamerCurtain: tirai jalur metalik berkilau | jalur bergoyang, kilau | pentas | depan | tirai kerajang | perak, biru | tengah
+- N0999-LinkedArches: lengkung garis berangkai bernafas | lengkung membesar berselang | penuh | depan | garis geometri | perak, biru | tengah
 - N1000-ConfettiCorners: confetti tersembur dari dua sudut | confetti naik dan jatuh | latar lembut | depan | confetti kanvas | krim, emas, hijau | tengah

@@ -7,17 +7,17 @@
 - N0856-KadomatsuGate: hiasan buluh dan pain di pintu Jepun | salji turun, daun pain bergetar | pintu rumah kayu | depan simetri | papercut | hijau buluh, merah | tengah
 - N0857-LongNoodleYear: mi soba panjang membentuk 2028 | mi ditarik penyepit melingkar | mangkuk hitam | atas | ilustrasi makanan | soba, hitam, hijau | keliling
 - N0858-FujiHawkEggplant: mimpi pertama gunung helang dan terung | helang melayang, terung terapung | langit mimpi | depan | surreal gradien | ungu, merah jambu | atas
-- N0859-DarumaRoll: boneka daruma bulat bergoyang satu mata diisi | bergolek kiri kanan, mata dicat | rak merah | depan | claymation | merah, emas | kiri
+- N0859-DarumaRoll: boneka daruma bulat bertanda 2028 bergoyang | bergolek kiri kanan | rak merah | depan | claymation | merah, emas | kiri
 - N0860-KnottedFortunes: kertas nasib terikat pada dahan | kertas berkibar, salji | halaman kuil | dekat | line art dengan warna tompok | putih, merah | kanan
 - N0861-RollingLuggage: bagasi kosong mengelilingi blok rumah kolonial | bagasi bergolek, batu jalan | jalan Colombia | sisi pan | buku cerita | kuning, pirus | langit
 - N0862-SwingingFireballs: bola api Scotland berpusing di jalan | bulatan api meninggalkan jejak | kampung nelayan malam | depan | jejak cahaya | oren, hitam | atas
-- N0863-FirstFootGifts: arang, biskut mentega dan kain tartan di ambang | salji jatuh, tanglung berkelip | ambang rumah batu | depan | still life cat minyak | tartan hijau, kelabu | kanan
+- N0863-FirstFootGifts: arang, kain tartan dan biskut mentega bercop 2028 di ambang | salji jatuh, tanglung berkelip | ambang rumah batu | depan | still life cat minyak | tartan hijau, kelabu | kanan
 - N0864-AlmondCakeYear: kek vasilopita dengan 2028 badam | gula jatuh, syiling berkilau dalam hirisan | meja Yunani | atas | makanan realistik | coklat keemasan, biru | keliling
 - N0865-PomegranateBurst: delima pecah di ambang marmar | biji delima memancut dan jatuh | pintu rumah Aegean | dekat | gerak perlahan | merah delima, putih | atas
 - N0866-LentilSwirl: periuk lentil Itali berputar seperti syiling | senduk mengacau, wap | dapur tembaga | atas | pointilisme | oker, tembaga | tepi
 - N0867-SugarDoughballs: oliebollen Belanda ditabur gula | gula halus turun, bola bergolek | gerai musim sejuk | dekat | kartun tekstur | coklat, biru beku | atas
 - N0868-MoltenCastYear: logam cair dalam air membentuk 2028 | sudu menuang, titis membeku, wap | mangkuk air atas lilin | sisi | logam cecair | perak, ambar | kanan
-- N0869-LuckyCharmRow: semanggi, ladam, kumbang dan cendawan tuah Jerman | setiap tuah melompat bergilir | latar hijau | depan | pin enamel | hijau, merah | bawah
+- N0869-LuckyCharmRow: semanggi, ladam, kumbang, cendawan tuah Jerman dan 2028 | setiap tuah melompat bergilir | latar hijau | depan | pin enamel | hijau, merah | bawah
 - N0870-DroppedScoop: aiskrim Swiss jatuh ke lantai | skop jatuh, percik, dan naik semula | lantai kotak-kotak | rendah | pop kartun | merah jambu, pudina | atas
 - N0871-LeapingChairs: kerusi Denmark melompat ke tahun baru | kerusi melompat bergilir | ruang tamu | depan | gaya pertengahan abad | mustard, teal | atas
 - N0872-RoundFruitTower: buah bulat Filipina disusun piramid | buah bergolek mengambil tempat | meja polka dot | depan | grafik polka dot | oren, ungu, hijau | sisi
@@ -29,12 +29,12 @@
 - N0878-ThreePotatoes: tiga kentang Peru di bawah kerusi | kentang bergolek keluar bergilir | lantai berjubin | rendah | andes tekstil | magenta, oker | atas
 - N0879-SweepingBroom: penyapu menyapu debu keluar pintu | penyapu mengayun, debu emas keluar | rumah Mexico | sisi | mural | biru kobalt, jingga | atas
 - N0880-RoosterCorn: ayam jantan memilih timbunan jagung Belarus | ayam mematuk, bulu ekor beralun | halaman salji | sisi | seni rakyat Slavik | merah, hitam, putih | atas
-- N0881-BreadOnWall: roti Ireland mengetuk dinding | roti melantun, serpih dan debu | dapur batu | sisi | stop-motion | coklat, hijau | kanan
+- N0881-BreadOnWall: roti Ireland bertoreh 2028 mengetuk dinding | roti melantun, serpih dan debu | dapur batu | sisi | stop-motion | coklat, hijau | kanan
 - N0882-PolarPlunge: lubang ais dengan tangga dan tuala | air berkocak, salji | tasik beku Kanada | tiga suku | isometrik | ais, merah | atas
 - N0883-CalennigApple: epal Wales berkaki tiga batang dengan dahan hijau | epal berpusing perlahan, lilin | jendela batu | dekat | botanikal antik | hijau, merah epal | kiri
 - N0884-TorchSlopeYear: obor ski menulis 2028 di lereng | titik obor turun berkelok | gunung Alps malam | jauh | titik cahaya | biru gelap, api | langit
 - N0885-SplashingElephants: gajah menyembur air Songkran | belalai memancut lengkung air | halaman kuil Thai | sisi | flat hiasan | emas, pirus | atas
-- N0886-SandPagodas: pagoda pasir dengan bendera kertas | bendera berkibar, pasir mengalir | halaman kuil | depan | pasir berbutir | pasir, warna bendera | atas
+- N0886-SandPagodas: pagoda pasir dengan bendera kertas bertanda 2028 | bendera berkibar, pasir mengalir | halaman kuil | depan | pasir berbutir | pasir, warna bendera | atas
 - N0887-SilentVillageStars: kampung Bali gelap pada hari sunyi | bintang berputar, pokok bergoyang | sawah dan pura | jauh | siluet langit malam | biru gelap, perak | langit
 - N0888-MilkPotBoil: periuk tanah Sri Lanka melimpah susu | susu berbuih melimpah, api | dapur luar | sisi | batik lukis | tanah, putih, api | kanan
 - N0889-SevenSTable: meja tujuh hidangan Nowruz dengan ikan emas | ikan berenang, lilin berkelip | meja kain | depan | miniatur Parsi | biru lazuli, hijau | atas
@@ -42,7 +42,7 @@
 - N0891-DaisyHighlands: bunga kuning Ethiopia di tanah tinggi | bunga beralun, bayang awan | gunung berteras | rendah | impasto | kuning, hijau | langit
 - N0892-HoneyApple: madu menitis atas hirisan epal | madu melilit penceduk | papan marmar | dekat | cecair kilat | ambar, merah | kiri
 - N0893-BiscuitStack: menara biskut ul boov Mongolia | gula-gula bersinar, wap teh susu | meja dalam ger | depan | corak nomad | biru, krim | kanan
-- N0894-OutriggerDawn: perahu katir menyambut subuh pertama Kiribati | perahu melambung, burung camar | lagun atol | sisi | poster tapa | oren, biru lagun | atas
+- N0894-OutriggerDawn: perahu katir berlayar 2028 menyambut subuh pertama Kiribati | perahu melambung, burung camar | lagun atol | sisi | poster tapa | oren, biru lagun | atas
 - N0895-BreathingBagpipe: bagpipe mengembang dan meniup not | beg kembang kuncup, not naik | bukit lumut | depan | karikatur | tartan merah, ungu | kanan
 - N0896-StarAppleHalf: epal dibelah Czech menampakkan bintang | dua belahan buka tutup, biji berkilau | papan kayu | atas | keratan botani | merah, krim, hijau | kiri
 - N0897-ClashingLids: tudung periuk Portugal berlaga di tingkap | tudung berlaga, percik bunyi | balkoni berjubin azulejo | depan | kartun jubin | biru azulejo, tembaga | kanan
