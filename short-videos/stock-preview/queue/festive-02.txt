@@ -18,3 +18,13 @@ X0067-PopcornString
 X0068-StarTopper
 X0069-PaperSnowflake
 X0070-HimmeliStraw
+X0071-LightStringTangle
+X0072-BubbleLight
+X0073-HollySprig
+X0074-MistletoeInk
+X0075-PoinsettiaPaper
+X0076-GrapevineWreath
+X0077-OrangeSlices
+X0078-PaintedBauble
+X0079-FeltOrnaments
+X0080-StitchedBauble
