@@ -38,3 +38,13 @@ U0437-InkReader
 U0438-SewingPanel
 U0439-AquariumPanel
 U0440-HamsterStats
+U0441-DiveComputer
+U0442-DomeProjection
+U0443-BulbColorWheel
+U0444-WeatherClock
+U0445-GoggleSlope
+U0446-RoomScan
+U0447-BaggageLoop
+U0448-SeatZones
+U0449-CoveStrips
+U0450-StylusLayers
