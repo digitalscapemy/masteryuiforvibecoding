@@ -5,7 +5,7 @@ import {bounce, cl, ez, fr, LG, lerp, Svg} from './N0401Kit';
 /** Shishi-odoshi: paip menuang, buluh terisi dan condong, air tumpah, buluh jatuh semula mengetuk batu (dua kitar 5 s), riak dan gelang bunyi. */
 const LF = (() => { const r = mulberry32(31); return Array.from({length: 60}, () => [r(), r(), r(), 0.6 + r() * 0.9]); })();
 export const N0477BambooTipper: React.FC = () => {
-  const t = useT(), q = fr(t * 2), fill = q < 0.56 ? q / 0.56 : 1 - ez(q, 0.6, 0.74), tip = ez(q, 0.56, 0.66) * (1 - bounce(cl((q - 0.76) / 0.1))), ang = lerp(18, -30, tip) - 3 * ez(q, 0.4, 0.56) * (1 - tip), pour = ez(q, 0.6, 0.66) * (1 - ez(q, 0.74, 0.8)), knock = q > 0.79 ? q - 0.79 : q + 0.21, kn = knock < 0.16 ? knock / 0.16 : 1, X = 1080, Y = 560;
+  const t = useT(), q = fr(t * 2), fill = q < 0.56 ? q / 0.56 : 1 - ez(q, 0.6, 0.74), tip = ez(q, 0.56, 0.66) * (1 - bounce(cl((q - 0.76) / 0.1))), ang = lerp(18, -30, tip) - (q < 0.76 ? 3 : 0) * ez(q, 0.4, 0.56) * (1 - tip), pour = ez(q, 0.6, 0.66) * (1 - ez(q, 0.74, 0.8)), knock = q > 0.79 ? q - 0.79 : q + 0.21, kn = knock < 0.16 ? knock / 0.16 : 1, X = 1080, Y = 560;
   const bamboo = (x: number, h: number, w: number, c: string, o: number, k: number) => <g key={x} opacity={o} transform={`rotate(${0.8 * wave(t, 1, k)} ${x} 1080)`}>{Array.from({length: 8}, (_, i) => <g key={i}><path d={`M${x - w / 2} ${h + i * 150 + 4}Q${x - w / 2 + 3} ${h + i * 150 + 75} ${x - w / 2} ${h + i * 150 + 146}H${x + w / 2}Q${x + w / 2 - 3} ${h + i * 150 + 75} ${x + w / 2} ${h + i * 150 + 4}Z`} fill={c} /><path d={`M${x - w / 2 - 3} ${h + i * 150}h${w + 6}`} stroke="#1d2a22" strokeWidth={4} opacity={0.5} /></g>)}</g>;
   return (
     <Svg bg="#e9ece0">

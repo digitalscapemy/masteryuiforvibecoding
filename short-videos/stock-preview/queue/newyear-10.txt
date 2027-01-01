@@ -33,3 +33,8 @@ N0482-AstronomicalDial
 N0483-PixelHourglass
 N0484-JackpotReels
 N0485-MidnightWindowsill
+N0486-CarpetUnroll
+N0487-BalanceWheel
+N0488-TearTabs
+N0489-TubularChimes
+N0490-KitchenTimer
