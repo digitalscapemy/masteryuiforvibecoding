@@ -180,3 +180,11 @@ export const clipP = (cm: Cam, p: P3[], zn = 40): P2[] => { const o: P2[] = []; 
 export const pulseSafe = (t: number, n: number, c = 0.5) => { const q = mod(t * n - c); return q < 0.06 ? sm(0, 0.06, q) : (1 - sm(0.06, 0.8, q)); };
 /** roda gigi: n gigi, jejari luar R, dalaman r */
 export const gear = (n: number, R: number, r: number, w = 0.5) => L(arr(n * 4, (i) => { const k = i % 4, a = ((Math.floor(i / 4) + [0.5 - w / 2 - 0.1, 0.5 - w / 4, 0.5 + w / 4, 0.5 + w / 2 + 0.1][k]) / n) * TAU, q = k === 1 || k === 2 ? R : r; return [q * Math.cos(a), q * Math.sin(a)] as P2; }), true);
+/** poligon bulat licin tak sekata (awan, batu, daun) */
+export const blob = (seed: number, x: number, y: number, rx: number, ry: number, n = 9, k = 0.14) => C(rnd(seed, n, (r, i) => { const a = (i / n) * TAU, q = 1 - k + r() * 2 * k; return [x + Math.cos(a) * rx * q, y + Math.sin(a) * ry * q] as P2; }), true);
+/** kaki dua sendi: dari pinggul H ke pedal P, panjang a dan b; lutut ke hadapan jika s=1 */
+export const knee = (H0: P2, P: P2, a: number, b: number, s = 1): P2 => { const dx = P[0] - H0[0], dy = P[1] - H0[1], d = Math.min(a + b - 0.01, Math.hypot(dx, dy)), q = (a * a - b * b + d * d) / (2 * d), h = Math.sqrt(Math.max(0, a * a - q * q)), ux = dx / d, uy = dy / d; return [H0[0] + ux * q + uy * h * s, H0[1] + uy * q - ux * h * s]; };
+/** koordinat pedal dalam ruang Bike (kids): d=0 sebelah kanan, pi sebelah kiri */
+export const pedalAt = (k: number, d = 0): P2 => [49 * Math.cos((k * Math.PI) / 180 + d), 20 + 49 * Math.sin((k * Math.PI) / 180 + d)];
+/** anggota badan dua sendi sebagai garisan tebal */
+export const Limb: React.FC<{h: P2; p: P2; a: number; b: number; w: number; c: string; s?: number; w2?: number; foot?: string; fa?: number}> = ({h, p, a, b, w, c, s = 1, w2, foot, fa = 0}) => { const k = knee(h, p, a, b, s); return <g fill="none" strokeLinecap="round" strokeLinejoin="round"><path d={`M${h}L${k}`} stroke={c} strokeWidth={w} /><path d={`M${k}L${p}`} stroke={c} strokeWidth={w2 ?? w * 0.8} />{foot && <ellipse cx={p[0] + 7} cy={p[1] - 5} rx={w * 0.95} ry={w * 0.48} fill={foot} transform={`rotate(${fa} ${p[0]} ${p[1]})`} />}</g>; };
