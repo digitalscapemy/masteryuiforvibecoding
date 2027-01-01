@@ -18,3 +18,13 @@ U0717-LighthouseRelay
 U0718-KioskNeighborhoods
 U0719-HamsterBurrowCache
 U0720-TurtleHomeBeach
+U0721-SkippingStone
+U0722-GrasshopperHops
+U0723-PinRoutePath
+U0724-BlankNameplates
+U0725-GavelAddressBar
+U0726-RollerStampAddress
+U0727-PlanetAddressRing
+U0728-DomainSwingTags
+U0729-ParkedWindowsLot
+U0730-PlanetoidMarker
