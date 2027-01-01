@@ -1,0 +1,44 @@
+import React, {useLayoutEffect, useMemo, useRef} from 'react';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+type C = CanvasRenderingContext2D;
+const mk = (f: (c: C) => void, w = W, h = H, s = 2) => { const k = document.createElement('canvas'); k.width = w * s; k.height = h * s; const c = k.getContext('2d', {willReadFrequently: true})!; c.scale(s, s); f(c); return k; };
+const Cv: React.FC<{draw: (c: C, t: number) => void; bg?: (c: C) => void}> = ({draw, bg}) => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null), base = useMemo(() => (bg ? mk(bg) : null), [bg]);
+  useLayoutEffect(() => {
+    const c = ref.current!.getContext('2d', {willReadFrequently: true, alpha: false})! as C;
+    c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
+    if (base) c.drawImage(base, 0, 0);
+    c.setTransform(2, 0, 0, 2, 0, 0); c.lineCap = 'round'; c.lineJoin = 'round'; c.save(); draw(c, t); c.restore();
+  });
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', width: W, height: H}} />;
+};
+type Stop = string | [number, string];
+const st = (g: CanvasGradient, s: Stop[]) => { s.forEach((q, i) => (typeof q === 'string' ? g.addColorStop(s.length > 1 ? i / (s.length - 1) : 0, q) : g.addColorStop(q[0], q[1]))); return g; };
+const lg = (c: C, x0: number, y0: number, x1: number, y1: number, ...s: Stop[]) => st(c.createLinearGradient(x0, y0, x1, y1), s);
+const rg = (c: C, x: number, y: number, r: number, ...s: Stop[]) => st(c.createRadialGradient(x, y, 0, x, y, r), s);
+const full = (c: C, f: string | CanvasGradient) => { c.fillStyle = f; c.fillRect(0, 0, W, H); };
+const pf = (c: C, d: string, f: string | CanvasGradient) => { c.fillStyle = f; c.fill(new Path2D(d)); };
+const ps = (c: C, d: string, s: string | CanvasGradient, w: number) => { c.strokeStyle = s; c.lineWidth = w; c.stroke(new Path2D(d)); };
+const el = (c: C, x: number, y: number, rx: number, ry: number, f: string | CanvasGradient, rot = 0) => { c.fillStyle = f; c.beginPath(); c.ellipse(x, y, Math.max(0, rx), Math.max(0, ry), rot, 0, TAU); c.fill(); };
+const es = (c: C, x: number, y: number, rx: number, ry: number, s: string | CanvasGradient, w: number, rot = 0, a0 = 0, a1 = TAU) => { c.strokeStyle = s; c.lineWidth = w; c.beginPath(); c.ellipse(x, y, Math.max(0, rx), Math.max(0, ry), rot, a0, a1); c.stroke(); };
+const rr = (c: C, x: number, y: number, w: number, h: number, r: number | number[], f: string | CanvasGradient) => { c.fillStyle = f; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); };
+const pg = (c: C, p: number[][], f: string | CanvasGradient, s?: string, w = 1) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.closePath(); c.fillStyle = f; c.fill(); if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const ln = (c: C, p: number[][], s: string | CanvasGradient, w: number) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.strokeStyle = s; c.lineWidth = w; c.stroke(); };
+const at = (c: C, x: number, y: number, rot: number, s: number | [number, number], f: () => void) => { c.save(); c.translate(x, y); c.rotate(rot); if (typeof s === 'number') c.scale(s, s); else c.scale(s[0], s[1]); f(); c.restore(); };
+const ca = (h: string, a: number) => { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${Math.max(0, Math.min(1, a)).toFixed(5)})`; };
+const mx = (a: string, b: string, k0: number) => { const k = Math.max(0, Math.min(1, k0)), p = parseInt(a.slice(1), 16), q = parseInt(b.slice(1), 16), f = (s: number) => Math.round(((p >> s) & 255) * (1 - k) + ((q >> s) & 255) * k); return '#' + ((1 << 24) | (f(16) << 16) | (f(8) << 8) | f(0)).toString(16).slice(1); };
+const grain = (c: C, a: number, seed = 5, n = 26000, dark = '#000000', light = '#ffffff') => { const r = mulberry32(seed); for (let i = 0; i < n; i++) { c.fillStyle = ca(r() > 0.5 ? light : dark, a * r()); c.fillRect(r() * W, r() * H, 1 + r() * 1.6, 1 + r() * 1.6); } };
+const fr = (x: number) => ((x % 1) + 1) % 1;
+
+/** Claymation: dram perarakan plastisin bermain sendiri dengan kayu dram memantul di jalan raya. */
+const bg = (c: C) => { full(c, lg(c, 0, 0, 0, 720, '#8fcdf0', '#d6eefa')); for (const [x, y, s] of [[260, 170, 1], [1120, 120, 0.8], [1700, 220, 1.1]]) for (const [a, b, r] of [[-70, 10, 48], [0, -16, 66], [70, 8, 50], [10, 20, 60]]) el(c, x + a * s, y + b * s, r * s, r * s * 0.8, rg(c, x + a * s - 16, y + b * s - 22, r * s * 1.2, '#ffffff', '#e2eef5')); const HC = ['#f2b25a', '#e88a7a', '#f5d98a', '#a8c98a', '#c9a0d0', '#f0a0a8']; for (let i = 0; i < 7; i++) { const x = -40 + i * 290, h = 220 + ((i * 83) % 110); rr(c, x, 730 - h, 262, h + 10, 22, lg(c, x, 730 - h, x + 262, 730, mx(HC[i % 6], '#ffffff', 0.25), HC[i % 6], mx(HC[i % 6], '#6a4a50', 0.25))); pg(c, [[x - 14, 744 - h], [x + 131, 640 - h], [x + 276, 744 - h]], '#b8604e', '#b8604e', 24); for (let a = 0; a < 2; a++) { rr(c, x + 40 + a * 112, 776 - h, 70, 84, 16, '#fff3dc'); rr(c, x + 50 + a * 112, 786 - h, 50, 64, 10, '#6fa8c9'); } } rr(c, -20, 716, W + 40, 60, 24, lg(c, 0, 716, 0, 776, '#f3e6d0', '#cdb99a')); rr(c, 0, 766, W, 320, 0, lg(c, 0, 766, 0, H, '#a3a0ac', '#7f7c8c')); for (let i = 0; i < 7; i++) rr(c, 60 + i * 290, 1000, 150, 24, 12, '#f6efdc'); grain(c, 0.1, 12, 30000, '#4a3a40'); };
+const clay = (c: C, x: number, y: number, r: number, h: string) => el(c, x, y, r, r, rg(c, x - r * 0.35, y - r * 0.4, r * 1.5, mx(h, '#ffffff', 0.5), h, mx(h, '#2a1420', 0.45)));
+const stick = (c: C, x: number, y: number, a: number, s: number) => at(c, x, y, a, [s, 1], () => { ln(c, [[0, 0], [190, -76]], '#b57a42', 21); ln(c, [[4, -6], [186, -80]], '#ecc08a', 9); clay(c, 0, 0, 17, '#f0cf9c'); clay(c, 192, -77, 14, '#c98a52'); });
+const drum = (c: C, x: number, y: number, r: number, h: number, a: string, b: string, t: number, k: number, ph: number) => { const hit = (q: number) => Math.exp(-fr(t * k + ph + q) * 5), j = 9 * hit(0) + 9 * hit(0.5) * 0.7; el(c, x + 20, y + h + 20, r * 1.15, 32, 'rgba(50,40,60,.32)'); const Y = y + j * 0.6, hh = h - j * 0.6; for (const s of [-0.6, 0.6]) { rr(c, x + s * r - 15, Y + hh - 10, 30, 42, 14, mx(b, '#2a1420', 0.25)); } pf(c, `M${x - r} ${Y}L${x - r} ${Y + hh}A${r} ${r * 0.2} 0 0 0 ${x + r} ${Y + hh}L${x + r} ${Y}Z`, lg(c, x - r, 0, x + r, 0, mx(a, '#2a1420', 0.35), a, mx(a, '#ffffff', 0.35), a, mx(a, '#2a1420', 0.45))); const n = 7, e = (u: number, v: number) => { const an = Math.PI * (1 - u); return [x + Math.cos(an) * r * 0.98, Y + v * hh + Math.sin(an) * r * 0.2]; }; const z: number[][] = []; for (let i = 0; i <= n * 2; i++) z.push(e(i / (n * 2), i % 2 ? 0.86 : 0.14)); ln(c, z.map((p) => [p[0], p[1] + 5]), 'rgba(40,20,40,.35)', 12); ln(c, z, '#fff6e6', 10); for (const v of [0, 1]) { const yy = Y + v * hh; c.strokeStyle = lg(c, x - r, 0, x + r, 0, mx(b, '#2a1420', 0.3), mx(b, '#ffffff', 0.4), mx(b, '#2a1420', 0.35)); c.lineWidth = 27; c.beginPath(); c.ellipse(x, yy, r, r * 0.2, 0, 0, Math.PI); c.stroke(); } el(c, x, Y, r * 1.02, r * 0.21, b); el(c, x, Y - 4 + j * 0.3, r * 0.93, r * 0.175, rg(c, x - r * 0.2, Y - 10, r, '#ffffff', '#f6ead6', '#d8c8ae')); for (let m = 0; m < 2; m++) { const u = fr(t * k + ph + m * 0.5); if (u < 0.5) es(c, x, Y - 4, r * 0.85 * (0.2 + u * 1.6), r * 0.16 * (0.2 + u * 1.6), ca('#b89a72', (1 - u * 2) * 0.7), 5); } for (const s of [-1, 1]) { const u = fr(t * k + ph + (s > 0 ? 0.5 : 0)), up = Math.sin(Math.PI * Math.min(1, u)) ** 0.8; stick(c, x + s * r * 0.3, Y - 18 - 96 * up, -s * 0.5 * up, s); } };
+const draw = (c: C, t: number) => {
+  for (let i = 0; i < 22; i++) { const u = fr(t * 2 + i * 0.318), x = 80 + ((i * 271) % 1780), a = 250 + (i % 5) * 60; clay(c, x, 790 - a * 4 * u * (1 - u) + 90 * (i % 3), (11 + (i % 3) * 5) * Math.min(1, Math.sin(Math.PI * u) * 4), ['#e0404e', '#3f74c9', '#fff6e6', '#f5c542'][i % 4]); }
+  for (let i = 0; i < 9; i++) ps(c, `M${i * 240 - 120} 380Q${i * 240} ${450 + 12 * wave(t, 2, i * 0.13)} ${i * 240 + 120} 380`, '#8a5a3c', 8); for (let i = 0; i < 27; i++) { const k = (i % 3) - 1, j = Math.floor(i / 3), x = j * 240 + k * 74, y = 412 + (k ? 0 : 16) + 6 * wave(t, 2, j * 0.13); at(c, x, y, 0.13 * wave(t, 2, i * 0.11) - k * 0.2, 1, () => { pg(c, [[-30, 0], [30, 0], [0, 64]], ['#e0404e', '#fff6e6', '#3f74c9'][i % 3], ['#e0404e', '#fff6e6', '#3f74c9'][i % 3], 10); }); }
+  drum(c, 290, 690, 130, 170, '#3f74c9', '#fff1dc', t, 10, 0.13); drum(c, 1640, 690, 130, 170, "#3f74c9", "#fff1dc", t, 10, 0.38); drum(c, 960, 640, 205, 270, "#e0404e", "#3f74c9", t, 5, 0.2); drum(c, 610, 790, 145, 160, '#fff1dc', '#e0404e', t, 10, 0.63); drum(c, 1320, 790, 145, 160, '#fff1dc', '#e0404e', t, 10, 0.75);
+};
+export const C0539ParadeDrums: React.FC = () => <Cv draw={draw} bg={bg} />;
