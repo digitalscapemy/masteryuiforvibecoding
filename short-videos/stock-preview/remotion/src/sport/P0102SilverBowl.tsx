@@ -1,0 +1,31 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Mangkuk perak lebar dengan pantulan berjalur bergerak; confetti jatuh ke dalam, baldu beralun. */
+const lp = (a: number, b: number, k: number) => a + (b - a) * k;
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const A = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+const LG: React.FC<{id: string; c: string[]; o?: number[]; x?: number; y?: number; u?: number[]}> = ({id, c, o, x = 0, y = 1, u}) => <linearGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', x1: u[0], y1: u[1], x2: u[2], y2: u[3]} : {x1: 0, y1: 0, x2: x, y2: y})}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const RG: React.FC<{id: string; c: string[]; o?: number[]; cx?: number; cy?: number; r?: number; u?: number[]}> = ({id, c, o, cx = 0.5, cy = 0.5, r = 0.5, u}) => <radialGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', cx: u[0], cy: u[1], r: u[2]} : {cx, cy, r})}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+/** Kain bendera berkibar: tiang di x=0, lebar w (negatif = kiri), tinggi h; tri = panji segi tiga. */
+const flagD = (w: number, h: number, t: number, k = 2, am = 10, tri = false, ph = 0) => { const P: string[] = [], Q: string[] = []; for (let i = 0; i <= 14; i++) { const u = i / 14, y = am * Math.pow(u, 0.8) * Math.sin(TAU * (k * t - u * 1.15 + ph)), x = w * (u - 0.03 * u * Math.cos(TAU * (k * t - u + ph))); P.push(`${x.toFixed(1)} ${(y + (tri ? u * h * 0.5 : 0)).toFixed(1)}`); Q.unshift(`${x.toFixed(1)} ${(y * 0.9 + h - (tri ? u * h * 0.5 : 0)).toFixed(1)}`); } return `M${P.join('L')}L${Q.join('L')}Z`; };
+
+export const P0102SilverBowl: React.FC = () => {
+  const t = useT();
+  const sh = fr(t) * 520;
+  return (
+    <AbsoluteFill style={{background: '#0f3d2c'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        <defs><RG id="b" cx={0.55} cy={0.35} r={0.9} c={['#2f8a5f', '#145238', '#072419']} /><linearGradient id="si" gradientUnits="userSpaceOnUse" x1={480 + sh} x2={1000 + sh} y1="0" y2="0" spreadMethod="repeat">{['#f7fafc', '#8f9ba8', '#dfe6ec', '#56626f', '#c9d3dc', '#ffffff', '#727f8c', '#eef3f6', '#a3afba', '#f7fafc'].map((k, i) => <stop key={i} offset={i / 9} stopColor={k} />)}</linearGradient><LG id="sd" c={['#ffffff66', '#ffffff00', '#0a141c99']} /><LG id="in" c={['#3c4854', '#a3b0bb', '#e6edf2']} /><LG id="ve" c={['#2a7a55', '#0f3f2b']} /><clipPath id="up"><path d="M0 -100H1920V470H1560Q1120 600 680 470H0Z" /></clipPath></defs><rect width={W} height={H} fill="url(#b)" />
+        {A(15, (i) => <path key={i} d={`M${i * 140 - 40} 0Q${i * 140 + 20 + 16 * wave(t, 1, i * 0.12)} 400 ${i * 140 - 20} 820H${i * 140 + 56}Q${i * 140 + 70 + 16 * wave(t, 1, i * 0.12 + 0.1)} 400 ${i * 140 + 40} 0Z`} fill={i % 2 ? '#0a2e20' : '#3a9a6c'} opacity={0.22} />)}
+        <path d="M0 800Q300 760 620 810T1240 800T1920 790V1080H0Z" fill="url(#ve)" />{A(12, (i) => <path key={i} d={`M${i * 180 - 60} 1080Q${i * 180 + 60} 930 ${i * 180 + 30 + 12 * wave(t, 1, i * 0.1)} 806`} stroke={i % 2 ? '#4fb385' : '#0a2e20'} strokeWidth={26} fill="none" opacity={0.25} />)}<ellipse cx={1120} cy={960} rx={430} ry={42} fill="#041810" opacity={0.6} />
+        <ellipse cx={1120} cy={470} rx={440} ry={92} fill="url(#in)" />{A(26, (i) => { const u = fr(t * 2 + i * 0.137), x = 760 + ((i * 97) % 720); return <ellipse key={`p${i}`} cx={x} cy={500 + ((i * 31) % 40)} rx={17} ry={8} transform={`rotate(${i * 47} ${x} ${500 + ((i * 31) % 40)})`} fill={['#ffd65a', '#f2994a', '#fff', '#4fc98a', '#ff7a6b'][i % 5]} opacity={0.9 + 0.1 * u} />; })}<g clipPath="url(#up)">{A(54, (i) => { const r = mulberry32(i + 4), p = r(), u = fr(p + t * (1 + (i % 2))), x = 790 + r() * 660 + 50 * Math.sin(u * 8 + i), y = -60 + u * 600, a = Math.cos(TAU * ((2 + (i % 3)) * t + p)); return <rect key={i} x={-9} y={-14} width={18} height={28} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(i * 47 + 360 * t * (i % 2 ? 1 : -1)).toFixed(1)}) scale(1 ${a.toFixed(2)})`} fill={['#ffd65a', '#f2994a', '#fff', '#4fc98a', '#ff7a6b'][i % 5]} />; })}</g>
+        {[-1, 1].map((s) => <g key={s} transform={`translate(1120 0) scale(${s} 1)`}><path d="M424 520Q560 470 590 560Q600 660 470 690Q410 706 392 668" fill="none" stroke="#3c4854" strokeWidth={34} strokeLinecap="round" /><path d="M424 520Q560 470 590 560Q600 660 470 690Q410 706 392 668" fill="none" stroke="url(#si)" strokeWidth={26} strokeLinecap="round" /><circle cx={590} cy={566} r={19} fill="url(#si)" /></g>)}
+        <path d="M680 470Q690 720 960 800H1280Q1550 720 1560 470Q1120 640 680 470Z" fill="url(#si)" /><path d="M680 470Q690 720 960 800H1280Q1550 720 1560 470Q1120 640 680 470Z" fill="url(#sd)" /><path d="M672 462Q1120 640 1568 462L1562 500Q1120 676 678 500Z" fill="url(#si)" stroke="#3c4854" strokeWidth={3} />{A(36, (i) => { const u = (i + 0.5) / 36, x = lp(690, 1550, u), y = 484 + 4 * 84 * u * (1 - u); return <circle key={i} cx={x} cy={y} r={6.5} fill="#f7fafc" stroke="#56626f" strokeWidth={2} />; })}
+        <g fill="none" stroke="#3c4854" strokeWidth={5} opacity={0.75} strokeLinecap="round">{[-1, 1].map((s) => <g key={s} transform={`translate(1120 690) scale(${s} 1)`}><path d="M30 74Q180 60 196 -70" />{A(7, (i) => { const u = i / 6, x = 40 + 156 * Math.sin(u * 1.5), y = 72 - 140 * u * u; return <path key={i} d={`M${x} ${y}q${26 - i * 2} -6 ${30} -34q-26 4 -30 34M${x} ${y}q-26 -10 -30 -36q26 6 30 36`} />; })}</g>)}</g><path d="M1108 740L1108 640" stroke="#3c4854" strokeWidth={6} /><path d={flagD(66, 40, t, 2, 6, true)} transform="translate(1110 642)" fill="#3c4854" opacity={0.8} /><circle cx={1120} cy={752} r={15} fill="#3c4854" opacity={0.75} />
+        <path d="M1040 800H1200L1180 850H1060Z" fill="url(#si)" /><path d="M960 850H1280Q1330 880 1340 930H900Q910 880 960 850Z" fill="url(#si)" /><path d="M960 850H1280Q1330 880 1340 930H900Q910 880 960 850Z" fill="url(#sd)" /><path d="M870 930H1370V976Q1120 1000 870 976Z" fill="#3a2418" /><path d="M870 930H1370V942H870Z" fill="#6b4630" /><path d="M1000 948H1240V972H1000Z" fill="url(#si)" />
+      </svg>
+    </AbsoluteFill>
+  );
+};

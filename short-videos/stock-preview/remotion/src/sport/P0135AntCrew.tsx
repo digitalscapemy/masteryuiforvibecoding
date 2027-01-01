@@ -1,0 +1,48 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Dua belas semut mengangkat bola, kaki tripod berjalan; tanah tatal berkala, lubang dan bendera muncul setiap gelung. */
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const A = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+const LG: React.FC<{id: string; c: string[]; o?: number[]; x?: number; y?: number; u?: number[]}> = ({id, c, o, x = 0, y = 1, u}) => <linearGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', x1: u[0], y1: u[1], x2: u[2], y2: u[3]} : {x1: 0, y1: 0, x2: x, y2: y})}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const RG: React.FC<{id: string; c: string[]; o?: number[]; cx?: number; cy?: number; r?: number; u?: number[]}> = ({id, c, o, cx = 0.5, cy = 0.5, r = 0.5, u}) => <radialGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', cx: u[0], cy: u[1], r: u[2]} : {cx, cy, r})}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+/** Lekuk bola golf: titik Fibonacci pada sfera, diputar `a` (radian) ikut arah gerak `dir`, sebagai satu path. */
+const dimples = (r: number, a: number, dir = 0, n = 0, tilt = 0.4) => {
+  const N = n || (r > 150 ? 300 : r > 45 ? 190 : 90), s = r * (1.72 / Math.sqrt(N)), ca = Math.cos(a), sa = Math.sin(a), cd = Math.cos(dir), sd = Math.sin(dir), f = (v: number) => v.toFixed(r > 60 ? 1 : 2);
+  let d = '';
+  for (let i = 0; i < N; i++) {
+    const y0 = 1 - (2 * (i + 0.5)) / N, q = Math.sqrt(1 - y0 * y0), g = i * 2.399963 + tilt, x0 = q * Math.cos(g), z0 = q * Math.sin(g);
+    const u = x0 * ca + z0 * sa, z = -x0 * sa + z0 * ca; if (z < 0.12) continue;
+    const x = (u * cd - y0 * sd) * r * 0.985, y = (u * sd + y0 * cd) * r * 0.985, R = s * 0.94, e = R * z, h = Math.hypot(x, y) || 1, ux = x / h, uy = y / h;
+    d += `M${f(x - uy * R)} ${f(y + ux * R)}A${f(e)} ${f(R)} ${((Math.atan2(uy, ux) * 180) / Math.PI).toFixed(0)} 1 0 ${f(x + uy * R)} ${f(y - ux * R)}A${f(e)} ${f(R)} ${((Math.atan2(uy, ux) * 180) / Math.PI).toFixed(0)} 1 0 ${f(x - uy * R)} ${f(y + ux * R)}Z`;
+  }
+  return d;
+};
+const Ball: React.FC<{x: number; y: number; r: number; a?: number; dir?: number; id?: string; c?: string[]; dk?: string; lt?: string; n?: number; op?: number}> = ({x, y, r, a = 0, dir = 0, id = 'gb', c = ['#ffffff', '#eef2f4', '#b9c4cc', '#7e8c98'], dk = '#5d6d7c', lt = '#ffffff', n, op = 0.34}) => { const d = dimples(r, a, dir, n), o = r * 0.018; return <g transform={`translate(${x.toFixed(2)} ${y.toFixed(2)})`}><radialGradient id={id} cx={0.36} cy={0.3} r={0.78}>{c.map((k, i) => <stop key={i} offset={[0, 0.42, 0.8, 1][i] ?? 1} stopColor={k} />)}</radialGradient><circle r={r} fill={`url(#${id})`} /><path d={d} fill={lt} opacity={op * 1.7} transform={`translate(${o} ${o * 1.2})`} /><path d={d} fill={dk} opacity={op} /></g>; };
+/** Kain bendera berkibar: tiang di x=0, lebar w (negatif = kiri), tinggi h; tri = panji segi tiga. */
+const flagD = (w: number, h: number, t: number, k = 2, am = 10, tri = false, ph = 0) => { const P: string[] = [], Q: string[] = []; for (let i = 0; i <= 14; i++) { const u = i / 14, y = am * Math.pow(u, 0.8) * Math.sin(TAU * (k * t - u * 1.15 + ph)), x = w * (u - 0.03 * u * Math.cos(TAU * (k * t - u + ph))); P.push(`${x.toFixed(1)} ${(y + (tri ? u * h * 0.5 : 0)).toFixed(1)}`); Q.unshift(`${x.toFixed(1)} ${(y * 0.9 + h - (tri ? u * h * 0.5 : 0)).toFixed(1)}`); } return `M${P.join('L')}L${Q.join('L')}Z`; };
+/** Lengkung Catmull-Rom melalui titik. */
+const spl = (p: number[][], closed = false) => { const n = p.length, g = (i: number) => (closed ? p[((i % n) + n) % n] : p[cl(i, 0, n - 1)]); let d = `M${p[0][0].toFixed(1)} ${p[0][1].toFixed(1)}`; for (let i = 0; i < (closed ? n : n - 1); i++) { const a = g(i - 1), b = g(i), c = g(i + 1), e = g(i + 2); d += `C${(b[0] + (c[0] - a[0]) / 6).toFixed(1)} ${(b[1] + (c[1] - a[1]) / 6).toFixed(1)} ${(c[0] - (e[0] - b[0]) / 6).toFixed(1)} ${(c[1] - (e[1] - b[1]) / 6).toFixed(1)} ${c[0].toFixed(1)} ${c[1].toFixed(1)}`; } return closed ? d + 'Z' : d; };
+/** Bentuk organik tertutup di sekitar (x,y). */
+const blob = (s: number, x: number, y: number, rx: number, ry: number, n = 9, j = 0.25) => { const r = mulberry32(s); return spl(A(n, (i) => { const a = (i / n) * TAU, k = 1 - j / 2 + r() * j; return [x + Math.cos(a) * rx * k, y + Math.sin(a) * ry * k]; }), true); };
+/** n helai rumput dari garis y, satu path. */
+const blades = (s: number, n: number, x0: number, x1: number, y: number, h: number, t: number, am = 8, w = 4, dy = 0) => { const r = mulberry32(s); let d = ''; for (let i = 0; i < n; i++) { const x = x0 + r() * (x1 - x0), g = h * (0.5 + r() * 0.7), yy = y + r() * dy, l = (r() - 0.5) * g * 0.5 + am * Math.sin(TAU * (2 * t - x / 900 + r() * 0.3)); d += `M${(x - w).toFixed(1)} ${yy.toFixed(1)}Q${(x - w * 0.4 + l * 0.25).toFixed(1)} ${(yy - g * 0.6).toFixed(1)} ${(x + l).toFixed(1)} ${(yy - g).toFixed(1)}Q${(x + w * 0.7 + l * 0.3).toFixed(1)} ${(yy - g * 0.5).toFixed(1)} ${(x + w).toFixed(1)} ${yy.toFixed(1)}Z`; } return d; };
+const Ant: React.FC<{x: number; y: number; s: number; p: number; t: number; up?: boolean}> = ({x, y, s, p, t, up}) => { const l = (i: number, k: number) => 13 * Math.sin(TAU * (12 * t + p + (i + k) * 0.5)), lf = (i: number, k: number) => 9 * Math.max(0, Math.cos(TAU * (12 * t + p + (i + k) * 0.5))); return <g transform={`translate(${x} ${y + 2 * wave(t, 24, p)}) scale(${s})`} fill="none" strokeLinecap="round" strokeLinejoin="round">{[0, 1].map((k) => [0, 1, 2].map((i) => { const bx = -12 + i * 14, fx = -46 + i * 42 + l(i, k) + (k ? 6 : 0), fy = 46 - lf(i, k); return <path key={`${k}${i}`} d={`M${bx} 2L${(bx + fx) / 2 + (i - 1) * 10} ${-20 + k * 5}L${fx} ${fy}L${fx + 9} ${fy + 2}`} stroke={k ? '#3a1710' : '#6b2c1c'} strokeWidth={5.5} />; }))}<ellipse cx={-50} cy={-4} rx={36} ry={23} fill="url(#an)" transform="rotate(-9 -50 -4)" /><path d="M-62 -24Q-54 -4 -60 16M-46 -27Q-38 -4 -44 18" stroke="#3a1710" strokeWidth={3} /><ellipse cx={-8} cy={0} rx={9} ry={8} fill="#6b2c1c" /><ellipse cx={14} cy={-3} rx={20} ry={13} fill="url(#an)" /><ellipse cx={48} cy={-9} rx={20} ry={17} fill="url(#an)" /><circle cx={54} cy={-13} r={4.500} fill="#120806" /><circle cx={55.500} cy={-14.500} r={1.600} fill="#fff" /><path d={`M58 -22Q70 -44 ${86 + 4 * wave(t, 6, p)} -40M52 -25Q58 -50 ${74 + 4 * wave(t, 6, p)} -54`} stroke="#3a1710" strokeWidth={4} /><path d="M66 -4l12 4M64 2l10 8" stroke="#3a1710" strokeWidth={5} />{up && <path d="M26 -14L34 -52M8 -14L6 -50" stroke="#6b2c1c" strokeWidth={6} />}</g>; };
+
+export const P0135AntCrew: React.FC = () => {
+  const t = useT();
+  const sc = -fr(t) * 2400, bx = 960, by = 560 + 5 * wave(t, 12);
+  return (
+    <AbsoluteFill style={{background: '#f4dfae'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        <defs><LG id="s" c={['#ffe9b8', '#f9f2d0', '#d9e8a8']} /><RG id="an" cx={0.4} cy={0.25} r={0.9} c={['#e08a62', '#9c4428', '#4a1c10']} /><LG id="gr" c={['#b98a54', '#7a5230', '#4f321c']} /><RG id="bk" c={['#fffbe0aa', '#fffbe000']} /></defs><rect width={W} height={H} fill="url(#s)" /><circle cx={1500} cy={180} r={430} fill="url(#bk)" />{A(14, (i) => <circle key={i} cx={(i * 311) % W} cy={80 + ((i * 117) % 500)} r={40 + (i % 4) * 26} fill="url(#bk)" opacity={0.6 + 0.3 * wave(t, 1, i * 0.2)} />)}
+        <g transform={`translate(${-fr(t) * 1920} 0)`}>{[0, 1].map((k) => <path key={k} transform={`translate(${k * 1920} 0)`} d={blades(4, 60, 0, 1920, 900, 640, 0, 0, 24)} fill="#b9d67a" opacity={0.6} />)}</g><path d="M0 852Q960 838 1920 852V1080H0Z" fill="url(#gr)" /><path d="M0 852Q960 838 1920 852" stroke="#e0b87c" strokeWidth={9} fill="none" />
+        <g transform={`translate(${sc} 0)`}>{[0, 1].map((k) => <g key={k} transform={`translate(${k * 2400} 0)`}>{A(90, (i) => <ellipse key={i} cx={(i * 197) % 2400} cy={880 + ((i * 53) % 190)} rx={7 + (i % 5) * 5} ry={5 + (i % 4) * 3} fill={['#d9a868', '#5f3f24', '#a8784a'][i % 3]} opacity={0.6} />)}{[[300, 850, 40], [860, 846, 26], [2160, 850, 34]].map(([x, y, r], i) => <path key={i} d={blob(i + 5, x, y, r * 1.6, r, 7, 0.3)} fill="#a8a094" stroke="#6f685e" strokeWidth={3} />)}<g transform="translate(1500 846)"><path d="M0 4V-760" stroke="#fff" strokeWidth={22} /><path d="M6 4V-760" stroke="#cfd6cc" strokeWidth={9} /><path d={flagD(330, 190, t, 2, 24, true)} transform="translate(10 -756)" fill="#f0553f" /></g><path d="M560 850Q600 740 700 700Q690 790 640 850ZM1960 850Q1950 720 1860 680Q1850 790 1920 850Z" fill="#7fae4a" /></g>)}</g>
+        <ellipse cx={bx} cy={868} rx={470} ry={20} fill="#3a2414" opacity={0.4} />{A(6, (i) => <Ant key={`b${i}`} x={600 + i * 142} y={800 + (i % 2) * 4} s={1.15} p={i * 0.17} t={t} up={i > 0 && i < 5} />)}<g transform={`translate(0 0)`}><Ball x={bx} y={by} r={236} a={0.06 * wave(t, 2)} n={300} c={['#ffffff', '#fffdf2', '#dccfae', '#96855c']} dk="#96855c" /><path d={`M${bx - 200} ${by + 125}A236 236 0 0 0 ${bx + 200} ${by + 125}A280 250 0 0 1 ${bx - 200} ${by + 125}Z`} fill="#b98a54" opacity={0.3} /></g>
+        {A(6, (i) => <Ant key={`f${i}`} x={640 + i * 136} y={836 + (i % 2) * 5} s={1.35} p={0.4 + i * 0.21} t={t} up />)}<Ant x={1560} y={834} s={1.35} p={0.1} t={t} /><Ant x={1760} y={834} s={1.25} p={0.6} t={t} /><Ant x={270} y={836} s={1.3} p={0.8} t={t} /><Ant x={80} y={834} s={1.2} p={0.3} t={t} />
+      </svg>
+    </AbsoluteFill>
+  );
+};

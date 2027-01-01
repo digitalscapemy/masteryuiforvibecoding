@@ -1,0 +1,51 @@
+# sport-03: golf, trofi, alat, padang, malam, mini golf, haiwan
+- P0101-CrystalTrophy: trofi kristal bersegi dengan bola di puncak | berputar, sinar pembiasan | meja anugerah | hadapan | kristal bersegi | biru, putih | kiri
+- P0102-SilverBowl: mangkuk juara perak lebar | confetti jatuh ke dalam, kilau bergerak | pentas | hadapan | logam realistik | perak, baldu hijau | kiri
+- P0103-BronzeMedal: pingat timbul kayu bersilang pada reben | pingat berpusing penuh | latar studio | hadapan | emboss logam | gangsa, teal | kanan
+- P0104-TweedBag: beg golf kulit dan tweed lama dengan kayu | cahaya tingkap bergerak, habuk | sudut rumah kelab | sisi | still life minyak | coklat, hijau | kanan
+- P0105-IronMandala: kepala kayu besi tersusun bulat | putaran simetri berlawanan | latar polos | top-down | mandala simetri | perak, hitam, emas | tengah
+- P0106-BallFactory: kilang bola: acuan, cat dan pengering | tali sawat bergerak, penekan turun | kilang | isometrik | isometrik | putih, oren, biru | atas
+- P0107-PersimmonLathe: kepala driver kayu dilarik pada pelarik | berputar, serutan berpintal | bengkel lama | sisi | ukiran vintaj | coklat madu | atas
+- P0108-CartParade: perarakan kereta golf berhias reben | roda berputar, kereta melintas | laluan kelab | sisi | clay look | pastel | langit
+- P0109-HeadlightCart: kereta golf kosong merentas lapangan malam | lampu menyuluh, kelip-kelip | laluan malam | sisi | gradient malam | biru tua, kuning | atas
+- P0110-MowerStripes: mesin rumput autonomi membentuk jalur fairway | mesin bergerak, jalur bertukar warna | penyediaan padang | top-down | top-down grafik | dua hijau | tepi
+- P0111-ZenBunker: sikat menggaris pasir bunker seperti taman zen | garisan terbentuk mengelilingi batu | bunker kejohanan | top-down | tekstur pasir garis | pasir, kelabu | kanan
+- P0112-CupCutter: alat pemotong lubang mengangkat teras rumput | turun, putar, naik dengan teras | penyediaan pin | keratan | keratan rentas | hijau, coklat, merah | kiri
+- P0113-StimpRamp: tanjakan pengukur laju green melepaskan bola | bola turun dan berhenti di garis | ujian green | tiga suku | vektor teknikal | hijau, kuning | atas
+- P0114-FlagSewing: mesin jahit menjahit bendera golf | jarum naik turun, kain bergerak | bengkel bendera | dekat | ilustrasi retro | merah, krim | kiri
+- P0115-BallWasher: alat pencuci bola berbuih tepi tee | pemegang naik turun, buih terbang | tepi tee | hadapan | retro kartun | merah, sian | kanan
+- P0116-GlowBallRoll: bola bercahaya bergolek atas green gelap | jejak cahaya berwarna | golf malam | tinggi | neon | hitam, hijau, magenta | atas
+- P0117-LedRingCup: cawan bercincin LED dan bendera berlampu bawah Bima Sakti | cincin berlari, bintang berkelip | golf malam gurun | rendah | langit malam gradient | nila, sian | atas
+- P0118-WindmillMini: halangan kincir mini golf | bilah berputar, bola lalu | taman mini golf | hadapan | mainan plastik | merah, biru, putih | langit
+- P0119-CastleMini: istana mini golf dengan jambatan angkat | jambatan naik turun, bola masuk | taman mini golf | tiga suku | isometrik | ungu, kelabu | kiri
+- P0120-LoopMini: gelung penuh mini golf | bola naik gelung 360 | trek mini golf | sisi | vektor rata | jingga, teal | atas
+- P0121-TikiVolcano: gunung berapi tiki mini golf cahaya ultraungu | lava berdenyut, bola meletus | dewan blacklight | hadapan | blacklight | ungu, hijau pendar | atas
+- P0122-PirateMini: kapal lanun mini golf dengan meriam bola | kapal berayun, meriam menembak bola | kolam mini golf | sisi | buku cerita | kayu, biru | langit
+- P0123-WhaleMini: paus biru mini golf memancut bola | pancutan mengangkat bola | taman air mini golf | sisi | vinil mainan | biru, kuning | kiri
+- P0124-SquirrelDuel: tupai memukul buah oak dengan kayu kecil | ayunan, oak bergolek ke lubang | kejohanan hutan | sisi | kartun tebal | jingga, hijau | atas
+- P0125-PenguinPutt: penguin meluncur menolak bola atas ais | gelungsur perut, bola ke lubang ais | kejohanan kutub | sisi | vektor rata | biru, putih | atas
+- P0126-TortoiseCaddie: kura-kura membawa beg golf di atas cangkerang | melangkah perlahan, kayu bergoyang | rough | sisi | cat air | zaitun, merah | kanan
+- P0127-OtterRetriever: memerang terapung mengumpul bola dalam kolam | terapung telentang, bola bertambah | hazard air | tinggi | gouache | teal, coklat | atas
+- P0128-CrabBunker: ketam menolak bola keluar bunker pantai | jalan mengiring, pasir jatuh | pantai | rendah | komik | merah, pasir | atas
+- P0129-MolePopup: tikus tanah muncul dari lubang memegang bendera | muncul bergilir | green pagi | hadapan | claymation | hijau, coklat | langit
+- P0130-FrogLilypad: katak melompat daun teratai ke green pulau | lompatan lengkung, daun beriak | kolam | tinggi | papercut | hijau, merah jambu | kanan
+- P0131-FlamingoPutter: flamingo mengayun putter dengan paruh | leher berayun, bola bergolek | lagun | sisi | pop rata | merah jambu, pudina | kiri
+- P0132-FoxMoonlight: musang mencuri bola di green bawah bulan | musang berlari, ekor beralun | malam | sisi | woodcut | hitam, jingga | atas
+- P0133-RabbitCartRace: dua arnab dalam kereta golf berlumba | latar bergulung, telinga ditiup | laluan kereta | sisi | animasi klasik | kuning, biru | atas
+- P0134-MacawFlagPull: burung macaw mencabut bendera dari cawan dengan paruh | badan condong, tiang terangkat, kepak | padang Brazil | sisi | ilustrasi tekstur | merah, biru, hijau | atas
+- P0135-AntCrew: barisan semut mengangkat bola ke cawan | kaki berjalan, bola bergerak | aras tanah | makro sisi | makro gradient | tanah, putih | atas
+- P0136-ElephantDrive: gajah mainan mengayun kayu dengan belalai | ayunan, bola terbang | padang mainan | sisi | mainan kayu | kelabu, merah | kanan atas
+- P0137-TrolleyRobot: troli robot membawa beg mengikut laluan | roda bergerak, sensor mengimbas | fairway pintar | tiga suku | hologram | putih, sian | kanan
+- P0138-RangePicker: robot pemungut bola menyapu padang latihan | robot zigzag mengumpul bola | driving range | top-down serong | isometrik | hijau, kuning | atas
+- P0139-BallPyramid: piramid bola latihan atas tikar | bola bergilir menyala, bakul condong menuang | range pagi | hadapan | kanvas 3D | putih, kelabu | kiri
+- P0140-TeeForest: hutan tee kayu berwarna | kamera melintas, bayang bergerak | makro meja | aras rendah | macro kedalaman | pelangi lembut | atas
+- P0141-PlushHeadcovers: sarung kepala kayu haiwan plush dalam beg | mengangguk dan berpusing | tepi tee | dekat | plush kait | warna hangat | kiri
+- P0142-SpikedShoe: kasut golf dengan pepaku tapak terpisah | tapak dan pepaku terbuka tertutup | paparan alat | sisi | exploded view | putih, hijau | atas
+- P0143-BallPodium: tiga bola atas podium dengan sinar lampu | lampu menyapu, bola naik | pentas mini | hadapan | 3D lembut | emas, biru | atas
+- P0144-EngravingCup: mesin mengukir hiasan daun pada piala | piala berputar, garis ukiran tumbuh | bengkel trofi | dekat | logam tembaga | emas, hitam | kiri
+- P0145-MedalPress: penekan mencetak pingat golf satu demi satu | penekan turun, pingat jatuh ke dulang | kilang pingat | hadapan | poster industri | merah, krim, emas | atas
+- P0146-RangefinderView: pandangan teropong laser mengunci bendera | bulatan fokus mengunci, bar jarak | fairway | POV | HUD optik | hijau, merah | tepi gelap
+- P0147-IronForge: kepala besi ditempa atas andas | tukul turun, percikan | bengkel tempaan | sisi | cahaya bara | hitam, jingga | kanan atas
+- P0148-UmbrellaBloom: payung golf dua warna terbuka tertutup dari atas | kembang bergilir, berputar | laluan hujan | top-down | grafik radial | warna terang | penuh
+- P0149-LockerRoom: bilik loker kayu dengan kasut, topi dan kayu | pintu loker membuka bergilir, lampu | bilik loker kelab | hadapan | ilustrasi dalaman | walnut, hijau | atas
+- P0150-BucketDispenser: mesin pengeluar bola range menuang ke baldi | bola mengalir, paras baldi naik turun | lobi driving range | hadapan | kaca pop | merah, pastel | kanan

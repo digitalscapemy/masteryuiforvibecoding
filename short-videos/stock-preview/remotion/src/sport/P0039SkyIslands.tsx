@@ -1,0 +1,37 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Pulau terapung fantasi: setiap satu lubang golf, naik turun berlainan fasa, air terjun jatuh ke awan. */
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lp = (a: number, b: number, k: number) => a + (b - a) * k;
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const A = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+const LG: React.FC<{id: string; c: string[]; o?: number[]; x?: number; y?: number; u?: number[]}> = ({id, c, o, x = 0, y = 1, u}) => <linearGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', x1: u[0], y1: u[1], x2: u[2], y2: u[3]} : {x1: 0, y1: 0, x2: x, y2: y})}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+/** Kain bendera berkibar: tiang di x=0, lebar w (negatif = kiri), tinggi h; tri = panji segi tiga. */
+const flagD = (w: number, h: number, t: number, k = 2, am = 10, tri = false, ph = 0) => { const P: string[] = [], Q: string[] = []; for (let i = 0; i <= 14; i++) { const u = i / 14, y = am * Math.pow(u, 0.8) * Math.sin(TAU * (k * t - u * 1.15 + ph)), x = w * (u - 0.03 * u * Math.cos(TAU * (k * t - u + ph))); P.push(`${x.toFixed(1)} ${(y + (tri ? u * h * 0.5 : 0)).toFixed(1)}`); Q.unshift(`${x.toFixed(1)} ${(y * 0.9 + h - (tri ? u * h * 0.5 : 0)).toFixed(1)}`); } return `M${P.join('L')}L${Q.join('L')}Z`; };
+/** Lengkung Catmull-Rom melalui titik. */
+const spl = (p: number[][], closed = false) => { const n = p.length, g = (i: number) => (closed ? p[((i % n) + n) % n] : p[cl(i, 0, n - 1)]); let d = `M${p[0][0].toFixed(1)} ${p[0][1].toFixed(1)}`; for (let i = 0; i < (closed ? n : n - 1); i++) { const a = g(i - 1), b = g(i), c = g(i + 1), e = g(i + 2); d += `C${(b[0] + (c[0] - a[0]) / 6).toFixed(1)} ${(b[1] + (c[1] - a[1]) / 6).toFixed(1)} ${(c[0] - (e[0] - b[0]) / 6).toFixed(1)} ${(c[1] - (e[1] - b[1]) / 6).toFixed(1)} ${c[0].toFixed(1)} ${c[1].toFixed(1)}`; } return closed ? d + 'Z' : d; };
+/** Bentuk organik tertutup di sekitar (x,y). */
+const blob = (s: number, x: number, y: number, rx: number, ry: number, n = 9, j = 0.25) => { const r = mulberry32(s); return spl(A(n, (i) => { const a = (i / n) * TAU, k = 1 - j / 2 + r() * j; return [x + Math.cos(a) * rx * k, y + Math.sin(a) * ry * k]; }), true); };
+const Isl: React.FC<{x: number; y: number; s: number; k: number; t: number; f: string}> = ({x, y, s, k, t, f}) => { const r = mulberry32(k), n = 9, pt = A(n, (i) => [-210 + (i / (n - 1)) * 420, 60 + Math.sin((i / (n - 1)) * Math.PI) * (130 + r() * 130)]); return <g transform={`translate(${x} ${y + 20 * wave(t, 1, k * 0.17)}) scale(${s})`}><path d={`M-232 0${pt.map(([a, b]) => `L${a.toFixed(0)} ${b.toFixed(0)}`).join('')}L232 0Z`} fill="#8a5f8f" />{pt.slice(0, -1).map(([a, b], i) => <path key={i} d={`M${a * 1.05} 20L${a} ${b}L${pt[i + 1][0]} ${pt[i + 1][1]}L${pt[i + 1][0] * 1.05} 20Z`} fill={i < 3 ? '#b98bb0' : i < 6 ? '#9a6c9a' : '#6f4a80'} />)}<path d={`M-236 -4${A(9, (i) => `q${26} ${30 + ((i * 7 + k) % 4) * 9} 52.400 0`).join('')}Z`} fill="#3f9a78" /><ellipse cx={0} cy={-4} rx={236} ry={62} fill="#57bf83" /><ellipse cx={0} cy={-10} rx={222} ry={54} fill="#74d492" /><path d={blob(k + 4, 20, -12, 150, 34, 10, 0.25)} fill="#b6f0a0" /><path d={blob(k + 8, -140, 2, 42, 14, 8, 0.3)} fill="#fff0c8" /><ellipse cx={60} cy={-14} rx={12} ry={4.5} fill="#2b5a4c" /><rect x={57} y={-170} width={6} height={156} fill="#fff" /><path d={flagD(78, 46, t, 2, 8, k % 2 === 0, k * 0.1)} transform="translate(63 -168)" fill={f} /><circle cx={-20} cy={-16} r={9} fill="#fff" />{[[-120, -30, 1], [-170, -18, 0.75], [150, -28, 0.9]].map(([a, b, q], i) => <g key={i} transform={`translate(${a} ${b}) scale(${q})`}><rect x={-6} y={-30} width={12} height={34} fill="#8a5f6f" /><circle cy={-58} r={36} fill="#3f9a78" /><circle cx={-9} cy={-68} r={22} fill="#63c48c" /></g>)}</g>; };
+const Fl: React.FC<{x: number; y: number; h: number; w: number; t: number}> = ({x, y, h, w, t}) => <g><path d={`M${x - w / 2} ${y}H${x + w / 2}L${x + w * 0.8} ${y + h}H${x - w * 0.8}Z`} fill="url(#fl)" />{A(5, (i) => <path key={i} d={`M${x + (i - 2) * w * 0.2} ${y}L${x + (i - 2) * w * 0.33} ${y + h}`} stroke="#fff" strokeWidth={4} strokeDasharray="44 36" strokeDashoffset={-t * 80 * (5 + i)} opacity={0.6} />)}</g>;
+const Cl: React.FC<{x: number; y: number; s: number; c: string}> = ({x, y, s, c}) => <path transform={`translate(${x} ${y}) scale(${s})`} d="M-260 60Q-300 0 -230 -24Q-220 -90 -140 -84Q-90 -150 0 -116Q70 -160 130 -96Q210 -104 222 -30Q300 -10 264 60Z" fill={c} />;
+
+export const P0039SkyIslands: React.FC = () => {
+  const t = useT();
+  const b = (k: number) => 20 * wave(t, 1, k * 0.17);
+  return (
+    <AbsoluteFill style={{background: '#c9b8f2'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        <defs><LG id="s" c={['#6f6fd8', '#b79cf0', '#ffc9d8', '#ffe9c4']} /><LG id="fl" c={['#9fe3ff', '#dff6ffaa', '#ffffff00']} /></defs><rect width={W} height={H} fill="url(#s)" /><circle cx={420} cy={250} r={120} fill="#fff4d8" opacity={0.9} /><circle cx={420} cy={250} r={170 + 10 * wave(t, 1)} fill="#fff4d8" opacity={0.25} />{A(40, (i) => <path key={i} transform={`translate(${(i * 373) % W} ${(i * 151) % 480}) scale(${0.5 + 0.5 * Math.abs(wave(t, 1, i * 0.13))})`} d="M0 -9L2.500 -2.500L9 0L2.500 2.500L0 9L-2.500 2.500L-9 0L-2.500 -2.500Z" fill="#fff" />)}
+        {[[0, 700, 0.9], [0.33, 620, 0.6], [0.66, 740, 1.1]].map(([p, y, s], i) => <Cl key={i} x={fr(p + t) * 2600 - 340} y={y} s={s} c="#f3e2ff" />)}
+        <Fl x={1516} y={286 + b(5)} h={330} w={22} t={t} /><Isl x={1600} y={280} s={0.62} k={5} t={t} f="#ffb02e" /><Isl x={210} y={470} s={0.5} k={8} t={t} f="#7b61e8" /><Isl x={980} y={250} s={0.44} k={2} t={t} f="#ff5d7a" />
+        <path d={`M${1210} ${600 + b(3)}Q${1330} ${690 + (b(3) + b(7)) / 2} ${1410} ${640 + b(7)}`} stroke="#8a5f6f" strokeWidth={9} fill="none" /><path d={`M${1210} ${562 + b(3)}Q${1330} ${650 + (b(3) + b(7)) / 2} ${1410} ${602 + b(7)}`} stroke="#8a5f6f" strokeWidth={5} fill="none" />{A(11, (i) => { const u = (i + 0.5) / 11, x = (1 - u) ** 2 * 1210 + 2 * u * (1 - u) * 1330 + u * u * 1410, y = (1 - u) ** 2 * (600 + b(3)) + 2 * u * (1 - u) * (690 + (b(3) + b(7)) / 2) + u * u * (640 + b(7)); return <path key={i} d={`M${x} ${y}v-40`} stroke="#8a5f6f" strokeWidth={3} />; })}
+        <Fl x={690} y={612 + b(3)} h={440} w={46} t={t} /><Isl x={860} y={600} s={1.5} k={3} t={t} f="#ff5d5d" /><Fl x={1790} y={646 + b(7)} h={380} w={34} t={t} /><Isl x={1640} y={640} s={1.02} k={7} t={t} f="#2fa8e0" />
+        {(() => { const u = fr(t * 1 + 0.1), v = cl(u / 0.4), x = lp(1560, 950, v), y = lp(610, 570, v) - 900 * v * (1 - v); return u < 0.4 && <g>{A(10, (i) => { const q = v - i * 0.03; return q > 0 && <circle key={i} cx={lp(1560, 950, q)} cy={lp(610, 570, q) - 900 * q * (1 - q)} r={10 - i * 0.8} fill={['#fff', '#ffe08a', '#ffb3d0'][i % 3]} opacity={0.8 - i * 0.07} />; })}<circle cx={x} cy={y} r={13} fill="#fff" /></g>; })()}
+        {[[0.1, 1010, 1.3], [0.45, 1040, 1.5], [0.8, 1000, 1.2]].map(([p, y, s], i) => <Cl key={i} x={fr(p - t) * 2800 - 440} y={y} s={s} c="#fff" />)}{[[0.25, 1070, 1.5], [0.6, 1080, 1.6], [0.95, 1070, 1.5]].map(([p, y, s], i) => <Cl key={i} x={fr(p + t) * 2800 - 440} y={y} s={s} c="#ffeef4" />)}
+      </svg>
+    </AbsoluteFill>
+  );
+};

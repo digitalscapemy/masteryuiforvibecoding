@@ -1,0 +1,40 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Siluet senja: dua zirafah meragut akasia di belakang green, burung melintas, rumput beralun. */
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const A = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+const LG: React.FC<{id: string; c: string[]; o?: number[]; x?: number; y?: number; u?: number[]}> = ({id, c, o, x = 0, y = 1, u}) => <linearGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', x1: u[0], y1: u[1], x2: u[2], y2: u[3]} : {x1: 0, y1: 0, x2: x, y2: y})}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const RG: React.FC<{id: string; c: string[]; o?: number[]; cx?: number; cy?: number; r?: number; u?: number[]}> = ({id, c, o, cx = 0.5, cy = 0.5, r = 0.5, u}) => <radialGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', cx: u[0], cy: u[1], r: u[2]} : {cx, cy, r})}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+/** Kain bendera berkibar: tiang di x=0, lebar w (negatif = kiri), tinggi h; tri = panji segi tiga. */
+const flagD = (w: number, h: number, t: number, k = 2, am = 10, tri = false, ph = 0) => { const P: string[] = [], Q: string[] = []; for (let i = 0; i <= 14; i++) { const u = i / 14, y = am * Math.pow(u, 0.8) * Math.sin(TAU * (k * t - u * 1.15 + ph)), x = w * (u - 0.03 * u * Math.cos(TAU * (k * t - u + ph))); P.push(`${x.toFixed(1)} ${(y + (tri ? u * h * 0.5 : 0)).toFixed(1)}`); Q.unshift(`${x.toFixed(1)} ${(y * 0.9 + h - (tri ? u * h * 0.5 : 0)).toFixed(1)}`); } return `M${P.join('L')}L${Q.join('L')}Z`; };
+/** Lengkung Catmull-Rom melalui titik. */
+const spl = (p: number[][], closed = false) => { const n = p.length, g = (i: number) => (closed ? p[((i % n) + n) % n] : p[cl(i, 0, n - 1)]); let d = `M${p[0][0].toFixed(1)} ${p[0][1].toFixed(1)}`; for (let i = 0; i < (closed ? n : n - 1); i++) { const a = g(i - 1), b = g(i), c = g(i + 1), e = g(i + 2); d += `C${(b[0] + (c[0] - a[0]) / 6).toFixed(1)} ${(b[1] + (c[1] - a[1]) / 6).toFixed(1)} ${(c[0] - (e[0] - b[0]) / 6).toFixed(1)} ${(c[1] - (e[1] - b[1]) / 6).toFixed(1)} ${c[0].toFixed(1)} ${c[1].toFixed(1)}`; } return closed ? d + 'Z' : d; };
+/** Bentuk organik tertutup di sekitar (x,y). */
+const blob = (s: number, x: number, y: number, rx: number, ry: number, n = 9, j = 0.25) => { const r = mulberry32(s); return spl(A(n, (i) => { const a = (i / n) * TAU, k = 1 - j / 2 + r() * j; return [x + Math.cos(a) * rx * k, y + Math.sin(a) * ry * k]; }), true); };
+/** Garis bukit berkala dalam lebar W. */
+const ridge = (s: number, y: number, am: number, sh = 0, rough = 5) => { const r = mulberry32(s), q = A(rough, (i) => [1 + i, r() * TAU, 1 / (1 + i * 0.8)]); let d = `M0 ${H}`; for (let x = 0; x <= W; x += 24) { let v = 0; for (const [k, p, a] of q) v += a * Math.sin((TAU * k * (x + sh)) / W + p); d += `L${x} ${(y - v * am).toFixed(1)}`; } return `${d}L${W} ${H}Z`; };
+/** n helai rumput dari garis y, satu path. */
+const blades = (s: number, n: number, x0: number, x1: number, y: number, h: number, t: number, am = 8, w = 4, dy = 0) => { const r = mulberry32(s); let d = ''; for (let i = 0; i < n; i++) { const x = x0 + r() * (x1 - x0), g = h * (0.5 + r() * 0.7), yy = y + r() * dy, l = (r() - 0.5) * g * 0.5 + am * Math.sin(TAU * (2 * t - x / 900 + r() * 0.3)); d += `M${(x - w).toFixed(1)} ${yy.toFixed(1)}Q${(x - w * 0.4 + l * 0.25).toFixed(1)} ${(yy - g * 0.6).toFixed(1)} ${(x + l).toFixed(1)} ${(yy - g).toFixed(1)}Q${(x + w * 0.7 + l * 0.3).toFixed(1)} ${(yy - g * 0.5).toFixed(1)} ${(x + w).toFixed(1)} ${yy.toFixed(1)}Z`; } return d; };
+const Gir: React.FC<{x: number; y: number; s: number; n: number; j: number; tl: number; c: string}> = ({x, y, s, n, j, tl, c}) => <g transform={`translate(${x} ${y}) scale(${s})`} fill={c}><path d="M-92 -232Q-60 -262 20 -268Q84 -284 104 -262Q112 -214 84 -196L80 -150Q86 -80 76 0H62Q64 -80 54 -144L40 -150Q36 -80 34 0H20Q24 -90 14 -162Q-30 -156 -56 -170Q-64 -90 -58 0H-72Q-76 -90 -82 -150L-92 -144Q-96 -70 -92 0H-106Q-112 -90 -106 -170Q-112 -210 -92 -232Z" /><path d={`M-98 -226Q${-124 + tl} -180 ${-118 + tl * 1.6} -126`} stroke={c} strokeWidth={6} fill="none" /><circle cx={-118 + tl * 1.6} cy={-118} r={9} /><g transform={`rotate(${n} 84 -250)`}><path d="M46 -262Q100 -360 128 -500L156 -494Q146 -350 110 -222Z" /><path d="M128 -500Q120 -520 140 -528L176 -526Q204 -512 218 -492Q220 -480 204 -480L168 -484L154 -488Z" /><path d={`M170 -490Q196 -474 212 ${-480 + j}Q200 ${-468 + j} 178 -478Z`} /><path d="M140 -526L134 -552M152 -528L150 -554" stroke={c} strokeWidth={6} strokeLinecap="round" /><path d="M134 -518L108 -530L128 -508Z" />{A(8, (i) => <path key={i} d={`M${126 - i * 9} ${-496 + i * 29}l-9 8l14 10Z`} />)}</g></g>;
+
+export const P0013SavannaGolf: React.FC = () => {
+  const t = useT();
+  return (
+    <AbsoluteFill style={{background: '#ff9a3c'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        <defs><LG id="s" c={['#6b2a5a', '#d9483f', '#ff8a3a', '#ffd36b']} o={[0, 0.3, 0.55, 0.78]} /><RG id="sn" c={['#fffbe0', '#fff0b0', '#ffd36b00']} o={[0, 0.34, 1]} /><LG id="gr" c={['#4f6b2c', '#1d2b18']} /></defs><rect width={W} height={H} fill="url(#s)" />
+        <circle cx={700} cy={590} r={420} fill="url(#sn)" /><circle cx={700} cy={590} r={142} fill="#fff6cf" />{A(7, (i) => <path key={i} d={blob(i + 30, fr(t + i * 0.37) * 2900 - 490, 170 + i * 52, 330, 11 + i * 2, 11, 0.4)} fill={i % 2 ? '#ffb56b' : '#a8364a'} opacity={0.5} />)}
+        <path d={ridge(5, 700, 26)} fill="#b8452f" /><path d={ridge(13, 735, 14)} fill="#7c2c2c" />{[[120, 745, 0.34], [330, 752, 0.26], [980, 748, 0.3], [1840, 750, 0.4]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s})`} fill="#7c2c2c"><path d="M-12 0L-6 -130L-70 -210L-60 -214L0 -150L50 -216L62 -210L10 -130L12 0Z" /><path d="M-190 -206Q-150 -260 -20 -256Q150 -262 190 -206Q60 -226 -190 -206Z" /></g>)}
+        <g fill="#2b1220"><path d="M1480 860Q1500 720 1484 600L1390 470L1400 462L1500 560L1516 430H1530L1524 560L1650 448L1660 458L1534 606Q1536 730 1556 860Z" />{[[1450, 436, 220, 30, 3], [1690, 420, 210, 34, 4], [1560, 384, 250, 40, 21], [1400, 404, 120, 24, 7]].map(([x, y, a, b, k], i) => <path key={i} d={blob(k, x + 4 * wave(t, 1, i * 0.3), y, a, b, 14, 0.1)} />)}</g>{A(70, (i) => { const x = 1260 + ((i * 71) % 620), y = 372 + ((i * 37) % 76); return <circle key={i} cx={x + 4 * wave(t, 2, i * 0.1)} cy={y} r={8 + (i % 5) * 2} fill="#2b1220" />; })}
+        <Gir x={1110} y={862} s={1.0} n={6 + 5 * wave(t, 1)} j={9 * Math.max(0, wave(t, 6))} tl={12 * wave(t, 3)} c="#2b1220" /><Gir x={880} y={846} s={0.72} n={-4 + 7 * wave(t, 1, 0.4)} j={8 * Math.max(0, wave(t, 5, 0.3))} tl={-12 * wave(t, 2)} c="#3b1626" />
+        <path d="M0 850Q480 800 960 842T1920 836V1080H0Z" fill="#2b1220" /><ellipse cx={520} cy={902} rx={430} ry={60} fill="url(#gr)" /><ellipse cx={500} cy={892} rx={350} ry={36} fill="#7c8a3a" opacity={0.5} />
+        <ellipse cx={430} cy={890} rx={19} ry={6} fill="#10080f" /><rect x={426} y={560} width={8} height={330} fill="#1c0c18" /><path d={flagD(-150, 88, t, 2, 14)} transform="translate(426 562)" fill="#1c0c18" /><ellipse cx={640} cy={917} rx={18} ry={5} fill="#10080f" /><circle cx={640} cy={902} r={15} fill="#ffd9a0" /><path d="M627 910A15 15 0 0 0 654 908A20 20 0 0 1 627 910Z" fill="#8c3b2c" />
+        {A(9, (i) => { const x = fr(t + i * 0.035) * 2300 - 190, y = 300 + Math.abs(i - 4) * 26 + 10 * wave(t, 2, i * 0.1), f = 15 * wave(t, 10, i * 0.13); return <path key={i} d={`M${x - 26} ${y - f}Q${x - 10} ${y - 8} ${x} ${y}Q${x + 10} ${y - 8} ${x + 26} ${y - f}`} stroke="#3b1626" strokeWidth={5} fill="none" strokeLinecap="round" />; })}
+        <path d={blades(4, 240, -10, 1930, 1000, 110, t, 14, 4, 90)} fill="#1c0c18" /><path d={blades(8, 120, -10, 1930, 1090, 170, t, 20, 6)} fill="#10060e" />
+      </svg>
+    </AbsoluteFill>
+  );
+};

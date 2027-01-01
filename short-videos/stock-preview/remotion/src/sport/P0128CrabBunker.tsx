@@ -1,0 +1,41 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+
+/** Ketam komik berjalan mengiring menolak bola ulang-alik; kaki bergerak, sepit mengatup, pasir terpercik. */
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const A = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+/** Lekuk bola golf: titik Fibonacci pada sfera, diputar `a` (radian) ikut arah gerak `dir`, sebagai satu path. */
+const dimples = (r: number, a: number, dir = 0, n = 0, tilt = 0.4) => {
+  const N = n || (r > 150 ? 300 : r > 45 ? 190 : 90), s = r * (1.72 / Math.sqrt(N)), ca = Math.cos(a), sa = Math.sin(a), cd = Math.cos(dir), sd = Math.sin(dir), f = (v: number) => v.toFixed(r > 60 ? 1 : 2);
+  let d = '';
+  for (let i = 0; i < N; i++) {
+    const y0 = 1 - (2 * (i + 0.5)) / N, q = Math.sqrt(1 - y0 * y0), g = i * 2.399963 + tilt, x0 = q * Math.cos(g), z0 = q * Math.sin(g);
+    const u = x0 * ca + z0 * sa, z = -x0 * sa + z0 * ca; if (z < 0.12) continue;
+    const x = (u * cd - y0 * sd) * r * 0.985, y = (u * sd + y0 * cd) * r * 0.985, R = s * 0.94, e = R * z, h = Math.hypot(x, y) || 1, ux = x / h, uy = y / h;
+    d += `M${f(x - uy * R)} ${f(y + ux * R)}A${f(e)} ${f(R)} ${((Math.atan2(uy, ux) * 180) / Math.PI).toFixed(0)} 1 0 ${f(x + uy * R)} ${f(y - ux * R)}A${f(e)} ${f(R)} ${((Math.atan2(uy, ux) * 180) / Math.PI).toFixed(0)} 1 0 ${f(x - uy * R)} ${f(y + ux * R)}Z`;
+  }
+  return d;
+};
+const Ball: React.FC<{x: number; y: number; r: number; a?: number; dir?: number; id?: string; c?: string[]; dk?: string; lt?: string; n?: number; op?: number}> = ({x, y, r, a = 0, dir = 0, id = 'gb', c = ['#ffffff', '#eef2f4', '#b9c4cc', '#7e8c98'], dk = '#5d6d7c', lt = '#ffffff', n, op = 0.34}) => { const d = dimples(r, a, dir, n), o = r * 0.018; return <g transform={`translate(${x.toFixed(2)} ${y.toFixed(2)})`}><radialGradient id={id} cx={0.36} cy={0.3} r={0.78}>{c.map((k, i) => <stop key={i} offset={[0, 0.42, 0.8, 1][i] ?? 1} stopColor={k} />)}</radialGradient><circle r={r} fill={`url(#${id})`} /><path d={d} fill={lt} opacity={op * 1.7} transform={`translate(${o} ${o * 1.2})`} /><path d={d} fill={dk} opacity={op} /></g>; };
+/** Kain bendera berkibar: tiang di x=0, lebar w (negatif = kiri), tinggi h; tri = panji segi tiga. */
+const flagD = (w: number, h: number, t: number, k = 2, am = 10, tri = false, ph = 0) => { const P: string[] = [], Q: string[] = []; for (let i = 0; i <= 14; i++) { const u = i / 14, y = am * Math.pow(u, 0.8) * Math.sin(TAU * (k * t - u * 1.15 + ph)), x = w * (u - 0.03 * u * Math.cos(TAU * (k * t - u + ph))); P.push(`${x.toFixed(1)} ${(y + (tri ? u * h * 0.5 : 0)).toFixed(1)}`); Q.unshift(`${x.toFixed(1)} ${(y * 0.9 + h - (tri ? u * h * 0.5 : 0)).toFixed(1)}`); } return `M${P.join('L')}L${Q.join('L')}Z`; };
+
+export const P0128CrabBunker: React.FC = () => {
+  const t = useT();
+  const sg = Math.sin(TAU * t), x = 960 + 360 * sg, dir = Math.cos(TAU * t) > 0 ? 1 : -1, v = Math.abs(Math.cos(TAU * t)), lg = (i: number) => 17 * wave(t, 12, i * 0.25) * v, bx = x + 250 * 1, sn = 16 * Math.max(0, wave(t, 6)), y = 850 - 12 * Math.abs(wave(t, 12)) * v;
+  return (
+    <AbsoluteFill style={{background: '#6fd3ee'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        <defs><pattern id="h" width={24} height={24} patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx={12} cy={12} r={5} fill="#fff" opacity={0.35} /></pattern><pattern id="h2" width={20} height={20} patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx={10} cy={10} r={3.600} fill="#d98a2e" opacity={0.5} /></pattern></defs><rect width={W} height={H} fill="#4fc6ea" /><rect width={W} height={560} fill="url(#h)" /><circle cx={1560} cy={220} r={110} fill="#ffe04a" stroke="#1c2340" strokeWidth={9} />{A(12, (i) => <path key={i} d="M1550 78L1560 34L1570 78Z" fill="#ffe04a" stroke="#1c2340" strokeWidth={6} transform={`rotate(${i * 30 + t * 60} 1560 220)`} />)}{[0.1, 0.62].map((p, i) => <path key={i} transform={`translate(${fr(p + t) * 2500 - 290} ${180 + i * 110})`} d="M-160 30Q-190 -20 -130 -28Q-110 -90 -40 -66Q20 -110 74 -56Q140 -60 150 -4Q170 30 130 30Z" fill="#fff" stroke="#1c2340" strokeWidth={8} />)}
+        <path d="M-10 520H1930V760H-10Z" fill="#1f8fc4" stroke="#1c2340" strokeWidth={8} />{A(3, (i) => <path key={i} d={`M-200 ${560 + i * 50}${A(14, () => 'q40 -22 80 0t80 0').join('')}`} transform={`translate(${(i % 2 ? 1 : -1) * fr(t) * 160} 0)`} stroke="#bff0ff" strokeWidth={8} fill="none" strokeLinecap="round" />)}<path d="M-10 680Q480 620 960 670T1930 650V1090H-10Z" fill="#ffd27a" stroke="#1c2340" strokeWidth={9} /><path d="M-10 740Q480 690 960 730T1930 710V1090H-10Z" fill="url(#h2)" />
+        <path d="M240 800Q960 720 1700 800Q1820 940 1600 1010Q960 1070 340 1010Q120 940 240 800Z" fill="#f0b04f" stroke="#1c2340" strokeWidth={8} /><path d="M270 830Q960 760 1670 830Q1760 940 1580 990Q960 1040 360 990Q180 940 270 830Z" fill="#ffe2a0" />{A(26, (i) => <circle key={i} cx={360 + ((i * 191) % 1220)} cy={850 + ((i * 47) % 130)} r={5} fill="#d98a2e" opacity={0.7} />)}<rect x={1726} y={380} width={13} height={330} fill="#fff" stroke="#1c2340" strokeWidth={6} /><path d={flagD(-150, 90, t, 2, 13, true)} transform="translate(1726 388)" fill="#ff4f5e" stroke="#1c2340" strokeWidth={7} strokeLinejoin="round" />
+        <ellipse cx={x + 30} cy={958} rx={290} ry={22} fill="#b5742c" opacity={0.5} />{v > 0.2 && A(14, (i) => { const k = fr(t * 9 + i * 0.137); return <circle key={i} cx={x - dir * (120 + k * 200) + 40} cy={946 - 110 * Math.sin(Math.PI * k) * (0.4 + (i % 3) * 0.3)} r={11 * (1 - k) + 2} fill="#f0b04f" stroke="#1c2340" strokeWidth={3} opacity={v} />; })}
+        <g transform={`translate(${x} ${y})`} stroke="#1c2340" strokeWidth={10} strokeLinejoin="round" strokeLinecap="round">{[-1, 1].map((s) => [0, 1, 2].map((i) => <path key={`${s}${i}`} d={`M${s * (80 + i * 8)} ${20 - i * 8}L${s * (170 + i * 24) + lg(i + (s > 0 ? 2 : 0))} ${-24 + i * 20}L${s * (196 + i * 16) + lg(i + (s > 0 ? 2 : 0)) * 1.8} ${98 - Math.max(0, lg(i + (s > 0 ? 2 : 0)))}`} stroke="#1c2340" strokeWidth={31} fill="none" />))}{[-1, 1].map((s) => [0, 1, 2].map((i) => <path key={`c${s}${i}`} d={`M${s * (80 + i * 8)} ${20 - i * 8}L${s * (170 + i * 24) + lg(i + (s > 0 ? 2 : 0))} ${-24 + i * 20}L${s * (196 + i * 16) + lg(i + (s > 0 ? 2 : 0)) * 1.8} ${98 - Math.max(0, lg(i + (s > 0 ? 2 : 0)))}`} stroke="#ff6a4a" strokeWidth={15} fill="none" />))}
+          <path d="M-46 -84V-150M46 -84V-150" strokeWidth={17} /><circle cx={-46} cy={-166} r={31} fill="#fff" /><circle cx={46} cy={-166} r={31} fill="#fff" /><circle cx={-46 + 11 * dir} cy={-164} r={13} fill="#1c2340" stroke="none" /><circle cx={46 + 11 * dir} cy={-164} r={13} fill="#1c2340" stroke="none" /><path d="M-150 10Q-160 -96 0 -104Q160 -96 150 10Q110 74 0 76Q-110 74 -150 10Z" fill="#ff4f3a" /><path d="M-120 -24Q-100 -74 -20 -84" stroke="#ffb09c" strokeWidth={15} fill="none" /><path d="M-46 18Q0 58 46 18" fill="none" strokeWidth={8} /><circle cx={-92} cy={10} r={15} fill="#ff9a7a" stroke="none" /><circle cx={92} cy={10} r={15} fill="#ff9a7a" stroke="none" />
+          <g transform={`rotate(${-8 + 6 * wave(t, 6)} -130 -40)`}><path d="M-120 -30L-196 -96" stroke="#1c2340" strokeWidth={39} /><path d="M-120 -30L-196 -96" stroke="#ff6a4a" strokeWidth={21} /><path d="M-170 -110Q-170 -200 -250 -230Q-236 -180 -226 -164Q-276 -190 -296 -150Q-280 -86 -210 -80Q-180 -84 -170 -110Z" fill="#ff4f3a" transform={`rotate(${sn} -200 -110)`} /></g><path d="M120 -10L176 24" stroke="#1c2340" strokeWidth={39} /><path d="M120 -10L176 24" stroke="#ff6a4a" strokeWidth={21} /><path d="M160 60Q140 10 190 -12Q230 -18 244 6Q216 10 210 26Q234 36 240 62Q196 90 160 60Z" fill="#ff4f3a" transform={`rotate(${-sn * 0.4} 190 30)`} /></g>
+        <Ball x={bx + 42} y={886} r={60} a={(bx * 1) / 60} n={120} /><circle cx={bx + 42} cy={886} r={60} fill="none" stroke="#1c2340" strokeWidth={9} /><path d="M420 760l20 -46l20 46l48 4l-38 30l14 46l-44 -26l-44 26l14 -46l-38 -30Z" transform="translate(-180 200) rotate(14 440 780)" fill="#ff9a3c" stroke="#1c2340" strokeWidth={8} strokeLinejoin="round" />
+      </svg>
+    </AbsoluteFill>
+  );
+};

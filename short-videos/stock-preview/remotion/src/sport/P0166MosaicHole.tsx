@@ -1,0 +1,18 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+/** Kanvas 4,000 kepingan: warna ikut kawasan (matahari, laut, green, bendera), kilau bergerak dalam gelombang bulat. */
+const Cv: React.FC<{d: (c: CanvasRenderingContext2D) => void}> = ({d}) => { const ref = useRef<HTMLCanvasElement>(null); useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H); c.save(); d(c); c.restore(); }); return <canvas ref={ref} width={W * 2} height={H * 2} style={{position: 'absolute', left: 0, top: 0, width: W, height: H}} />; };
+const TC = 25, TS = (() => { const r = mulberry32(21), o: {x: number; y: number; a: number; s: number; h: number; c: number[]; p: number}[] = []; const hill = (x: number) => 850 - 190 * Math.exp(-(((x - 1330) / 430) ** 2)) - 40 * Math.sin(x / 260); for (let j = -1; j < 45; j++) for (let i = -1; i < 78; i++) { const x = i * TC + 12 + (j % 2) * 7, y = j * TC + 12 + 5 * Math.sin(i * 0.4), ds = Math.hypot(x - 470, y - 400), sea = 620 + 12 * Math.sin(x / 90), fx = x - 1345, fy = y - 250 - 22 * Math.sin(x / 48); let c: number[], a = 0; if (x > 1318 && x < 1343 && y > 236 && y < 690) c = [255, 250, 236]; else if (fx > 0 && fx < 262 && fy > 0 && fy < 150) { c = [214, 58, 44]; a = 0.15 * Math.cos(x / 48); } else if (y > hill(x)) { const e = Math.hypot((x - 1330) / 330, (y - 712) / 58); c = e < 0.13 ? [20, 52, 36] : e < 1 ? [168, 222, 110] : Math.hypot((x - 900) / 190, (y - 915) / 56) < 1 ? [244, 220, 160] : (Math.floor((y - hill(x)) / 50) % 2 ? [62, 146, 78] : [40, 116, 66]); a = -0.15; } else if (Math.hypot(x - 1180, y - 672) < 24) c = [255, 255, 255]; else if (ds < 140) { c = [255, 206, 72]; a = Math.atan2(y - 400, x - 470); } else if (y > sea) { const w = Math.floor((y + 16 * Math.sin(x / 60)) / 40) % 3; c = [[28, 96, 158], [44, 140, 190], [116, 200, 214]][w]; if (Math.abs(x - 470) < 90 && w !== 0) c = [248, 206, 110]; } else { const w = Math.floor((ds - 140) / 62); c = [[250, 176, 84], [240, 140, 96], [196, 118, 140], [124, 110, 168], [74, 98, 168], [48, 84, 150], [36, 70, 132]][Math.min(6, Math.floor(w * 0.72))]; a = Math.atan2(y - 400, x - 470); } const v = 0.84 + r() * 0.3; o.push({x, y, a: a + (r() - 0.5) * 0.22, s: TC - 4 - r() * 3, h: TC - 4 - r() * 3, c: c.map((q) => Math.min(255, q * v)), p: r()}); } return o; })();
+
+export const P0166MosaicHole: React.FC = () => {
+  const t = useT();
+  return (
+    <AbsoluteFill style={{background: '#1b3a5a'}}>
+      <Cv d={(c) => {
+        c.fillStyle = '#d9cdb4'; c.fillRect(0, 0, W, H); for (const q of TS) { const d = Math.hypot(q.x - 470, q.y - 400), s = Math.max(0, Math.sin(TAU * (2 * t - d / 900 + q.p * 0.18))) ** 6, g = Math.max(0, Math.sin(TAU * (3 * t + q.p))) ** 24, k = 0.45 * s + 0.6 * g; const ca = Math.cos(q.a), sa = Math.sin(q.a), w = q.s / 2, h = q.h / 2, pt = (x: number, y: number) => [q.x + x * ca - y * sa, q.y + x * sa + y * ca]; const draw = (col: string, e: number, ox: number, oy: number) => { c.fillStyle = col; c.beginPath(); const A0 = pt(-w * e, -h * e), A1 = pt(w * e, -h * e), A2 = pt(w * e, h * e), A3 = pt(-w * e, h * e); c.moveTo(A0[0] + ox, A0[1] + oy); c.lineTo(A1[0] + ox, A1[1] + oy); c.lineTo(A2[0] + ox, A2[1] + oy); c.lineTo(A3[0] + ox, A3[1] + oy); c.fill(); }; draw('rgba(70,54,36,0.5)', 1, 2, 2.5); draw(`rgb(${q.c.map((v) => Math.round(v + (255 - v) * k)).join(',')})`, 1, 0, 0); draw('rgba(255,255,255,0.13)', 0.62, -1.5, -2); }
+      }} />
+    </AbsoluteFill>
+  );
+};
