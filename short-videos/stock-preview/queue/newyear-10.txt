@@ -38,3 +38,8 @@ N0487-BalanceWheel
 N0488-TearTabs
 N0489-TubularChimes
 N0490-KitchenTimer
+N0491-ClockShardYear
+N0492-SpiralDroste
+N0493-BlockPrintCount
+N0494-ChalkHopscotch
+N0495-PlatformClockSnow

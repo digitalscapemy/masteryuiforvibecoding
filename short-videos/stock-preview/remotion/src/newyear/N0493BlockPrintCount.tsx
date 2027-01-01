@@ -1,0 +1,23 @@
+import React from 'react';
+import {mulberry32, useT, wave} from '../lib';
+import {dig, ez, fr, LG, lerp, row, Svg} from './N0401Kit';
+
+/** Blok lino turun dari kiri empat kali: 3 kuning, 2 merah, 1 biru bertindih lutsinar, akhirnya 2028 hitam di atas semua; kertas ditarik keluar dan helaian baru masuk. */
+const SP = (() => { const r = mulberry32(6); return Array.from({length: 260}, () => [r() * 1120 + 400, r() * 800 + 140, 1 + r() * 3.4]); })();
+export const N0493BlockPrintCount: React.FC = () => {
+  const t = fr(useT() + 0.72), K = [0.07, 0.2, 0.33, 0.48], C = ['#f5b81f', '#e23b2e', '#1f66c9', '#1a1714'], pull = ez(t, 0.86, 0.94), nw = ez(t, 0.92, 1), sh = t < 0.93 ? 1 : 0;
+  const print = (k: number) => k < 3 ? <path d={dig('R', '321'[k], 560 + k * 265, 220, 270, 560)} fill="none" stroke={C[k]} strokeWidth={122} strokeLinejoin="round" strokeLinecap="round" opacity={0.86} /> : <g>{row('O', '2028', 960, 380, 180, 280, 84).map((g) => <path key={g.i} d={g.d} fill="none" stroke={C[3]} strokeWidth={62} strokeLinejoin="round" />)}</g>;
+  const act = K.findIndex((k) => t > k - 0.07 && t < k + 0.06), u = act < 0 ? 0 : t < K[act] ? ez(t, K[act] - 0.065, K[act] - 0.004) : 1 - ez(t, K[act] + 0.012, K[act] + 0.058), pr = act < 0 ? 0 : Math.exp(-(((t - K[act]) / 0.008) ** 2));
+  const sheet = (x: number, pr2: boolean) => <g transform={`translate(${x} 0)`}><rect x={392} y={128} width={1136} height={824} fill="#3b2a18" opacity={0.25} transform="translate(12 16)" /><path d={`M390 126${Array.from({length: 28}, (_, i) => `l${1140 / 28} ${((i * 7) % 5) - 2}`).join('')}V954${Array.from({length: 28}, (_, i) => `l${-1140 / 28} ${((i * 11) % 5) - 2}`).join('')}Z`} fill="#fbf4e2" />{Array.from({length: 40}, (_, i) => <path key={i} d={`M${420 + ((i * 251) % 1060)} ${160 + ((i * 137) % 760)}q20 ${(i % 7) - 3} 44 ${(i % 5) - 2}`} stroke="#d9c9a0" strokeWidth={2} fill="none" opacity={0.6} />)}{pr2 && [0, 1, 2, 3].map((k) => t > K[k] && <g key={k} style={{}}>{print(k)}</g>)}{pr2 && t > K[0] && SP.map(([a, b, s], i) => <circle key={i} cx={a} cy={b} r={s} fill="#fbf4e2" opacity={0.85} />)}</g>;
+  return (
+    <Svg bg="#b98a5a">
+      <defs><LG i="tb" s={['#c99a68', '#a87646']} v={[0, 0, 1, 1]} /><LG i="ln" s={['#b9a78c', '#8f7d62']} v={[0, 0, 1, 1]} /><LG i="wd" s={['#d9ab74', '#a87240']} /></defs>
+      <rect width={1920} height={1080} fill="url(#tb)" />{[150, 330, 520, 720, 900].map((y, i) => <path key={y} d={`M0 ${y}Q960 ${y + (i % 2 ? 18 : -14)} 1920 ${y + 4}`} stroke="#8a5c30" strokeWidth={4} fill="none" opacity={0.5} />)}
+      {sheet(1900 * pull * sh + (sh ? 0 : 3000), true)}{t > 0.9 && sheet(-1700 * (1 - nw), false)}
+      {/* tiub dakwat + penggelek */}
+      {C.map((c, i) => <g key={c} transform={`translate(1690 ${240 + i * 190}) rotate(${-12 + i * 9})`}><rect x={-90} y={-36} width={170} height={78} rx={12} fill="#3b2a18" opacity={0.3} transform="translate(8 10)" /><path d="M-90 -36H60L84 -14V20L60 42H-90Z" fill="#e9e6df" /><path d="M-60 -36H20V42H-60Z" fill={c} /><rect x={80} y={-16} width={34} height={38} rx={6} fill="#2b2724" /><path d="M-90 -36H-76V42H-90Z" fill="#b9b4a8" /></g>)}
+      <g transform={`translate(${210 + 20 * wave(t, 2)} ${540 + 110 * wave(t, 3)}) rotate(8)`}><rect x={-120} y={-60} width={240} height={120} rx={50} fill="#3b2a18" opacity={0.3} transform="translate(10 16)" /><rect x={-120} y={-60} width={240} height={110} rx={46} fill="#3a3532" /><rect x={-104} y={-46} width={208} height={30} rx={15} fill={C[Math.max(0, K.filter((k) => t > k - 0.07).length - 1)]} opacity={0.9} /><path d="M-140 -6H-120M120 -6H150V120H10V150" stroke="#8d8a84" strokeWidth={13} fill="none" /><rect x={-14} y={148} width={50} height={210} rx={22} fill="url(#wd)" /></g>
+      {act >= 0 && u > 0.002 && <g transform={`translate(${lerp(-1500, 0, u)} ${-200 * Math.sin(Math.PI * u) * 0.6 - 30 * (1 - pr) * (u > 0.9 ? 1 : 1)}) rotate(${-8 * (1 - u)} 960 540) translate(960 540) scale(${1.06 - 0.06 * pr}) translate(-960 -540)`}><rect x={420} y={156} width={1080} height={770} rx={10} fill="#2b1d0e" opacity={0.35} transform={`translate(${30 * (1.2 - pr)} ${46 * (1.2 - pr)})`} /><rect x={420} y={150} width={1080} height={776} rx={10} fill="url(#wd)" /><rect x={420} y={150} width={1080} height={752} rx={8} fill="url(#ln)" />{Array.from({length: 44}, (_, i) => <path key={i} d={`M${440 + ((i * 173) % 1000)} ${170 + ((i * 97) % 690)}q30 -14 60 -4`} stroke="#6b5c44" strokeWidth={4} fill="none" opacity={0.45} strokeLinecap="round" />)}<g opacity={0.25} transform="translate(1920 0) scale(-1 1)">{act < 3 ? <g transform={`translate(${1920 - 2 * (560 + act * 265) - 270} 0)`}>{print(act)}</g> : print(3)}</g><circle cx={960} cy={196} r={16} fill="#5b4a30" /></g>}
+    </Svg>
+  );
+};
