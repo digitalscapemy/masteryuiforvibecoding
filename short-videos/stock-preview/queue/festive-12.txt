@@ -18,3 +18,13 @@ X0567-PaperDragonToy
 X0568-IncenseDragon
 X0569-DragonProfile
 X0570-StitchedDragon
+X0581-BurningFuse
+X0582-RedScrapSteps
+X0583-CrackerDisc
+X0584-CrackerAnatomy
+X0585-RedShredFall
+X0586-BambooPop
+X0587-CrackerPals
+X0588-PagodaFireworks
+X0589-PeonyBurst
+X0590-FireworkBattery
