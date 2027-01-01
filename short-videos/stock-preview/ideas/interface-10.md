@@ -26,10 +26,10 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - U0474-RollerRepaint: penggelek cat menukar tema kad | penggelek naik turun meninggalkan warna gelap | dinding | depan | flat tekstur | navy, pic | kiri
 - U0475-SunMoonWindow: tingkap kaca matahari dan bulan | sinar berputar, cahaya kaca berganti | dinding batu | depan | kaca warna | emas, biru | tepi
 - U0476-PeelingSkin: pelekat tema dikupas dari telefon | pelekat melengkung terkelupas, tema bawah muncul | meja | depan | bayang lembut | merah jambu, hijau | kiri
-- U0477-TokenAbacus: sempoa manik token warna | manik meluncur antara rod | meja | depan | kayu skeumorf | kayu, pelangi | atas
+- U0477-SwatchPegs: papan berlubang dengan pasak warna tema | pasak bertukar lubang tersusun gradien | dinding studio | depan | kayu skeumorf | kayu, pelangi | atas
 - U0478-SundialMenu: jam matahari dikelilingi petak tema | bayang berputar menyalakan petak | taman batu | atas | minimal bayang | batu pasir, biru | sudut
 - U0479-VoiceBlooms: gelombang suara menumbuhkan bunga | bar suara jadi tangkai dan bunga kembang | ladang hitam | sisi | botani rata | hitam, merah jambu | atas
-- U0480-GazeHeat: peta haba perhatian atas susun atur | gumpalan haba bergerak ikut halaman | halaman | depan | peta haba canvas | biru ke merah | tepi
+- U0480-ReachZones: zon capaian ibu jari atas telefon | lengkung zon mengembang ikut sudut | latar rata | depan | infografik lengkung | hijau ke merah | kanan
 - U0481-CaptionHorn: corong gramofon mengeluarkan bar kapsyen | piring berputar, bar mengalir dari corong | bilik | sisi | kolaj vintaj | sepia, teal | atas
 - U0482-TactilePaving: laluan jubin timbul menuju pintu | bonggol menyala beralun menunjuk arah | stesen | isometrik | isometrik | kuning, kelabu | atas
 - U0483-ArrowKeycaps: papan kekunci kosong menggerakkan fokus | kekunci tertekan, petak bergerak atas skrin | meja | tiga suku | render licin | krim, jingga | atas
@@ -41,9 +41,9 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - U0489-FoxCoat: musang menukar bulu ikut tema musim | bulu putih ke perang, latar bertukar | tundra | sisi | low-poly | salji, karat | kiri
 - U0490-StairToRamp: tangga bertukar jadi tanjakan untuk robot roda | anak tangga rata jadi cerun, robot naik | plaza | sisi | flat vektor | terakota, biru | atas
 - U0491-ReadingRuler: pembaris bacaan berwarna atas baris | jalur lutsinar turun baris demi baris | buku | atas | kertas tekstur | kuning, krim | kanan
-- U0492-MountainSlider: gunung dengan peluncur sebelum selepas | pembahagi bergerak menukar kontras | gunung | depan | cat air gradien | biru, kelabu | atas
+- U0492-TintedPanes: kepingan kaca penapis warna atas landskap | kepingan bergelongsor bertindih | pantai bukit | depan | cat air gradien | biru, koral | atas
 - U0493-SpringCards: kad antara muka tergantung pada spring | kad melantun, spring memampat | rangka mekanikal | depan | mekanikal flat | tembaga, pudina | kanan
-- U0494-FireflyJar: balang kelip-kelip sebagai lampu malam | kelip-kelip berlegar dan berkelip | tangga kayu | depan | storybook | hijau tua, kuning | kiri
+- U0494-HedgehogLantern: landak membawa tanglung dalam gelap | landak berjalan, bulatan cahaya ikut | hutan malam | sisi | storybook | hijau tua, kuning | atas
 - U0495-SeasonQuadrants: satu pokok dalam empat panel tema | pokok bergoyang, zarah musim jatuh | bingkai | depan | riso | empat warna | tepi
 - U0496-BoldWipes: peralihan bentuk geometri | bulatan, bilah dan segi tiga menyapu skrin | satah | depan | bauhaus | merah, biru, kuning, krim | penuh
 - U0497-GuideDogMaze: anjing pandu berjalan ikut laluan blok | anjing berjalan, jubin menyala di hadapan | labirin antara muka | sisi | pixel | ungu, hijau | atas
