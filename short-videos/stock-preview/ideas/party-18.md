@@ -36,7 +36,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - C0883-TumblerCage: sangkar bola cabutan bertuah | berputar, bola berguling | meja | 3/4 | wireframe 3D | emas, pelbagai | kiri
 - C0884-PrizeWheel: roda hadiah berwarna | berpusing, lidah menampar paku | pentas | depan | vektor berkilat | pelangi, navy | kanan
 - C0885-GachaCapsules: mesin kapsul kejutan | tombol dipusing, kapsul bergolek keluar | arked | depan | arked bercahaya | ungu, sian, pink | tiada
-- C0886-ShuffleboardGlide: cakera meluncur atas meja shuffleboard | cakera meluncur dan berlanggar | arked | atas | retro cetak | hitam, oren, hijau | tiada
+- C0886-AirHockey: meja hoki udara | cakera melantun, pemukul meluncur | arked | atas | retro cetak | hitam, oren, hijau | tiada
 - C0887-SkeeRamp: bola naik landasan ke gelang sasaran | bola bergolek, lompat, masuk lubang | arked | titik lenyap | perspektif rata | maroon, krim | sisi
 - C0888-BowlingStrike: bola boling menjatuhkan pin belang | bola bergolek, pin terpelanting, tersusun semula | lorong boling | depan | komik halftone | merah, kuning, biru | kanan
 - C0889-MagnetFishing: mainan pancing ikan bermagnet berputar | ikan membuka mulut, joran turun | lantai | atas | mainan plastik | biru, pelbagai | tepi
@@ -46,7 +46,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - C0893-SwanBoatTunnel: bot angsa masuk terowong hati | bot terapung ke dalam, hati berlapis | tasik | depan | papercut berlapis kedalaman | merah, pink | tiada
 - C0894-OctopusRide: wahana sotong gergasi | lengan naik turun berputar | pesta | 3/4 | poster retro | oren, teal, krim | atas
 - C0895-PirateSwingShip: kapal ayun taman tema | berayun besar | pesta laut | sisi | poster cetak lama | navy, pasir, merah | sisi
-- C0896-TokenFunnel: corong kaca dengan token berpusar turun | token mengelilingi corong makin laju | gerai | 3/4 | kaca 3D | teal, emas, putih | kiri
+- C0896-WaterRingToy: mainan air tekan butang dengan gelang | gelang berpusar dalam air masuk ke pacak | bilik permainan | depan | kaca berkilat | teal, emas, putih | kiri
 - C0897-HelterSkelter: menara gelongsor spiral | tikar meluncur turun berputar | pantai | 3/4 | low-poly 3D | merah, putih, biru | kanan
 - C0898-FortuneOrb: bola kristal khemah tilik | kabus berpusar, bintang muncul | khemah baldu | depan | cecair bercahaya | ungu, biru | tepi
 - C0899-PaperFortune: mainan lipat kertas tilik | membuka dan menutup dua arah | meja | atas | origami 3D | pastel empat warna | kiri

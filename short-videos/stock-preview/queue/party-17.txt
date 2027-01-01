@@ -8,3 +8,13 @@ C0807-PaperPolyhedra
 C0808-StreamerVortex
 C0809-FoilTasselSpin
 C0810-PaperSucculents
+C0811-CrepeTwist
+C0812-SpiralWindSpinner
+C0813-BearPaperCutout
+C0814-PhotoPropSticks
+C0815-TulleRuffle
+C0816-OrigamiSwanFleet
+C0817-HatNetBlueprint
+C0818-NeonPennants
+C0819-CrossStitchPatch
+C0820-FanStainedGlass
