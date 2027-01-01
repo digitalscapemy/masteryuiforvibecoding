@@ -18,3 +18,13 @@ U0767-AdapterStack
 U0768-SteppingStoneModules
 U0769-GatewayScannerBelt
 U0770-DripRateValve
+U0771-SpiceTrayFields
+U0772-TangleToTidy
+U0773-MixingConsoleApi
+U0774-InkPlugElephant
+U0775-HubOctopus
+U0776-SocketGarden
+U0777-CableKnotwork
+U0778-CoiledCordStretch
+U0779-AppIconOrrery
+U0780-ZipperedApps

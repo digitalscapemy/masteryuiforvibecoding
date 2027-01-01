@@ -1,0 +1,38 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, pulse, TAU, useT, W, wave} from '../lib';
+
+type N = number;
+const cl = (x: N, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const es = (x: N) => { const k = cl(x); return k * k * (3 - 2 * k); };
+const md = (x: N, m = 1) => ((x % m) + m) % m;
+const lp = (a: N, b: N, k: N) => a + (b - a) * k;
+const ra = <T,>(n: N, f: (i: N) => T) => Array.from({length: n}, (_, i) => f(i));
+/** 0..1 licin antara fasa a dan b; hold = naik a-b, turun c-d. */
+const seg = (t: N, a: N, b: N) => es((t - a) / (b - a));
+const hold = (t: N, a: N, b: N, c: N, d: N) => seg(t, a, b) - seg(t, c, d);
+const mx = (a: string, b: string, k: N) => { const p = (s: string, i: N) => parseInt(s.length < 6 ? s[i + 1] + s[i + 1] : s.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lp(p(a, i), p(b, i), cl(k))).toString(16).padStart(2, '0')).join(''); };
+const pg = (p: N[][], close = true) => 'M' + p.map((q) => q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join('L') + (close ? 'Z' : '');
+const Sv: React.FC<{bg?: string; children?: React.ReactNode}> = ({bg, children}) => <AbsoluteFill style={{background: bg}}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>{children}</svg></AbsoluteFill>;
+const LG: React.FC<{id: string; c: string[]; h?: boolean; o?: N[]}> = ({id, c, h, o}) => <linearGradient id={id} x1="0" y1="0" x2={h ? 1 : 0} y2={h ? 0 : 1}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const RG: React.FC<{id: string; c: string; a?: N; m?: string}> = ({id, c, a = 1, m}) => <radialGradient id={id}><stop offset="0" stopColor={m ?? c} stopOpacity={a} /><stop offset=".45" stopColor={c} stopOpacity={a * 0.4} /><stop offset="1" stopColor={c} stopOpacity="0" /></radialGradient>;
+
+/** Tekstur bintik pegun, dilukis sekali. */
+const Gr: React.FC<{a?: N; n?: N; c?: string[]; s?: N}> = ({a = 0.07, n = 26000, c = ['#000', '#fff'], s = 1.6}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null);
+  React.useLayoutEffect(() => { const g = ref.current!.getContext('2d')!, r = mulberry32(9); g.clearRect(0, 0, W, H); for (let i = 0; i < n; i++) { g.fillStyle = c[i % c.length]; g.globalAlpha = a * (0.4 + r()); const k = s * (0.5 + r()); g.fillRect(r() * W, r() * H, k, k); } }, []);
+  return <canvas ref={ref} width={W} height={H} style={{position: 'absolute', inset: 0}} />;
+};
+
+/** Ikon app generik dalam kotak 100x100 berpusat 0,0. */
+const GL = ['M-28 20L-8 -8L6 10L14 0L30 20ZM12 -22a7 7 0 1 0 .1 0Z', 'M-16 -24L26 0L-16 24Z', 'M-22 -28H10L24 -14V28H-22Z', 'M-28 26V4H-14V26ZM-7 26V-12H7V26ZM14 26V-28H28V26Z', 'M-28 -22H28V14H-4L-18 28V14H-28Z', 'M0 26C-40 -2 -24 -28 -8 -24C-3 -23 0 -18 0 -14C0 -18 3 -23 8 -24C24 -28 40 -2 0 26Z', 'M0 30C-14 10 -22 2 -22 -8A22 22 0 1 1 22 -8C22 2 14 10 0 30ZM0 -16a8 8 0 1 0 .1 0Z', 'M-10 20V-26L22 -32V12A9 8 0 1 1 14 5V-18L-2 -15V20A9 8 0 1 1 -10 13Z', 'M-30 -24H-20L-14 8H18L26 -14H-10ZM-10 16a6 6 0 1 0 .1 0ZM14 16a6 6 0 1 0 .1 0Z', 'M0 -30L8 -9L30 -8L12 6L19 28L0 15L-19 28L-12 6L-30 -8L-8 -9Z'];
+const Ap: React.FC<{x?: N; y?: N; s?: N; k: N; c: string; g?: string; r?: N; st?: string; sw?: N; a?: N}> = ({x = 0, y = 0, s = 1, k, c, g = '#fff', r = 22, st, sw = 4, a = 0}) => <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`}><rect x={-50} y={-50} width={100} height={100} rx={r} fill={c} stroke={st} strokeWidth={st ? sw : 0} /><path d={GL[md(k, 10)]} fill={g} fillRule="evenodd" /></g>;
+
+const gr = (n: N, r: N, k = 0.16) => { const p: N[][] = []; for (let i = 0; i < n; i++) for (const [o, q] of [[-0.27, 1 - k / 2], [-0.15, 1 + k / 2], [0.15, 1 + k / 2], [0.27, 1 - k / 2]]) { const a = TAU * (i + o) / n; p.push([Math.cos(a) * r * q, Math.sin(a) * r * q]); } return pg(p); };
+
+/** ikon app pada lengan orreri mekanikal mengelilingi teras. */
+export const U0779AppIconOrrery: React.FC = () => { const t = useT(); const cx = 760, cy = 500, q = 0.36; const A = [[250, 3, 0, '#d9473a', 0], [390, 2, 0.35, '#2f7fa8', 1], [520, -1, 0.7, '#e0a02e', 2], [640, 1, 0.12, '#3f9a6a', 3], [520, -1, 0.2, '#8a5cb5', 4]] as N[][]; const its = A.map(([r, s, p], i) => { const a = TAU * (s * t + p); return {i, x: cx + Math.cos(a) * r, y: cy + Math.sin(a) * r * q, z: Math.sin(a), h: [70, 130, 190, 90, 40][i], a}; }); const It = ({o}: {o: (typeof its)[0]}) => { const c = A[o.i][3] as unknown as string, s = 1 + o.z * 0.22, by = cy + 150 - o.i * 9, ty = o.y - o.h; return <g><path d={`M${cx} ${by}L${o.x} ${o.y + 150 - o.i * 9}`} stroke="#5f4216" strokeWidth={17} strokeLinecap="round" /><path d={`M${cx} ${by - 4}L${o.x} ${o.y + 146 - o.i * 9}`} stroke="#e8c26a" strokeWidth={6} strokeLinecap="round" /><path d={`M${o.x} ${o.y + 150 - o.i * 9}V${ty}`} stroke="#7a5820" strokeWidth={14} strokeLinecap="round" /><path d={`M${o.x - 3} ${o.y + 146 - o.i * 9}V${ty}`} stroke="#f3dc9a" strokeWidth={4} /><circle cx={o.x} cy={o.y + 150 - o.i * 9} r={15} fill="#c9973a" stroke="#5f4216" strokeWidth={4} /><g transform={`translate(${o.x} ${ty - 40}) scale(${s})`}><rect x={-62} y={-62} width={124} height={124} rx={32} fill="#7a5820" /><rect x={-60} y={-64} width={120} height={122} rx={31} fill="url(#br)" /><g transform="scale(1.02)"><Ap k={A[o.i][4]} c={c} g="#fff6e0" /></g><path d="M-36 -42Q0 -54 36 -42" stroke="#fff" strokeWidth={7} opacity={0.55} fill="none" strokeLinecap="round" /></g></g>; };
+  return <><Sv><defs><radialGradient id="b" cx=".4" cy=".45" r=".8"><stop offset="0" stopColor="#33485a" /><stop offset="1" stopColor="#111a24" /></radialGradient><LG id="br" c={['#fbe7ad', '#d1a044', '#8a6020']} /><LG id="bh" c={['#7a5418', '#f6dc97', '#b98532', '#5a3c0e']} h o={[0, 0.35, 0.65, 1]} /><radialGradient id="sun" cx=".36" cy=".3"><stop offset="0" stopColor="#fffbe0" /><stop offset=".4" stopColor="#f3c64f" /><stop offset="1" stopColor="#9a6212" /></radialGradient><RG id="gl" c="#ffcf6a" a={0.5} /><RG id="sh" c="#04080c" a={0.8} /></defs><rect width={W} height={H} fill="url(#b)" /><ellipse cx={cx} cy={940} rx={820} ry={150} fill="url(#sh)" /><circle cx={cx} cy={cy - 60} r={430} fill="url(#gl)" />
+    <ellipse cx={cx} cy={930} rx={330} ry={76} fill="#5a3c0e" /><ellipse cx={cx} cy={914} rx={330} ry={76} fill="url(#bh)" /><ellipse cx={cx} cy={908} rx={280} ry={60} fill="#3a2a10" /><g transform={`translate(${cx} 902) scale(1 .22)`}><g transform={`rotate(${t * 90})`}><path d={gr(24, 210, 0.13)} fill="#c9973a" /><circle r={150} fill="#7a5820" />{ra(4, (i) => <circle key={i} cx={Math.cos(i * TAU / 4) * 100} cy={Math.sin(i * TAU / 4) * 100} r={30} fill="#3a2a10" />)}</g></g><path d={`M${cx - 40} 900L${cx - 24} ${cy + 130}H${cx + 24}L${cx + 40} 900Z`} fill="url(#bh)" />{[0, 1, 2].map((i) => <ellipse key={i} cx={cx} cy={cy + 300 + i * 50} rx={46 + i * 5} ry={13} fill="url(#bh)" stroke="#5a3c0e" strokeWidth={3} />)}
+    {A.slice(0, 4).map(([r], i) => <ellipse key={i} cx={cx} cy={cy + 150 - i * 9} rx={r} ry={r * q} fill="none" stroke="#d1a044" strokeWidth={3} opacity={0.35} />)}{its.filter((o) => o.z < 0).sort((a, b) => a.z - b.z).map((o) => <It key={o.i} o={o} />)}<path d={`M${cx - 15} ${cy + 160}V${cy - 20}H${cx + 15}V${cy + 160}Z`} fill="url(#bh)" /><circle cx={cx} cy={cy - 70} r={104} fill="url(#sun)" /><circle cx={cx} cy={cy - 70} r={76} fill="none" stroke="#8a6020" strokeWidth={5} opacity={0.6} strokeDasharray="20 9.84" transform={`rotate(${t * 360 / 16 * 4} ${cx} ${cy - 70})`} /><path d="M-30 -14L0 -30L30 -14L0 2ZM-30 4L0 20L30 4M-30 20L0 36L30 20" fill="none" stroke="#7a4c0a" strokeWidth={9} strokeLinejoin="round" strokeLinecap="round" transform={`translate(${cx} ${cy - 72})`} />{its.filter((o) => o.z >= 0).sort((a, b) => a.z - b.z).map((o) => <It key={o.i} o={o} />)}
+  </Sv><Gr a={0.07} /></>; };
