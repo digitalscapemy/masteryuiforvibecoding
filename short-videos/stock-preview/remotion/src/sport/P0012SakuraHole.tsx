@@ -1,0 +1,44 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Gaya woodblock: dahan sakura membingkai green, kelopak gugur, air sungai mengalir bergaris. */
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lp = (a: number, b: number, k: number) => a + (b - a) * k;
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const A = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+const LG: React.FC<{id: string; c: string[]; o?: number[]; x?: number; y?: number; u?: number[]}> = ({id, c, o, x = 0, y = 1, u}) => <linearGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', x1: u[0], y1: u[1], x2: u[2], y2: u[3]} : {x1: 0, y1: 0, x2: x, y2: y})}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+/** Kain bendera berkibar: tiang di x=0, lebar w (negatif = kiri), tinggi h; tri = panji segi tiga. */
+const flagD = (w: number, h: number, t: number, k = 2, am = 10, tri = false, ph = 0) => { const P: string[] = [], Q: string[] = []; for (let i = 0; i <= 14; i++) { const u = i / 14, y = am * Math.pow(u, 0.8) * Math.sin(TAU * (k * t - u * 1.15 + ph)), x = w * (u - 0.03 * u * Math.cos(TAU * (k * t - u + ph))); P.push(`${x.toFixed(1)} ${(y + (tri ? u * h * 0.5 : 0)).toFixed(1)}`); Q.unshift(`${x.toFixed(1)} ${(y * 0.9 + h - (tri ? u * h * 0.5 : 0)).toFixed(1)}`); } return `M${P.join('L')}L${Q.join('L')}Z`; };
+/** Lengkung Catmull-Rom melalui titik. */
+const spl = (p: number[][], closed = false) => { const n = p.length, g = (i: number) => (closed ? p[((i % n) + n) % n] : p[cl(i, 0, n - 1)]); let d = `M${p[0][0].toFixed(1)} ${p[0][1].toFixed(1)}`; for (let i = 0; i < (closed ? n : n - 1); i++) { const a = g(i - 1), b = g(i), c = g(i + 1), e = g(i + 2); d += `C${(b[0] + (c[0] - a[0]) / 6).toFixed(1)} ${(b[1] + (c[1] - a[1]) / 6).toFixed(1)} ${(c[0] - (e[0] - b[0]) / 6).toFixed(1)} ${(c[1] - (e[1] - b[1]) / 6).toFixed(1)} ${c[0].toFixed(1)} ${c[1].toFixed(1)}`; } return closed ? d + 'Z' : d; };
+/** Bentuk organik tertutup di sekitar (x,y). */
+const blob = (s: number, x: number, y: number, rx: number, ry: number, n = 9, j = 0.25) => { const r = mulberry32(s); return spl(A(n, (i) => { const a = (i / n) * TAU, k = 1 - j / 2 + r() * j; return [x + Math.cos(a) * rx * k, y + Math.sin(a) * ry * k]; }), true); };
+/** Garis bukit berkala dalam lebar W. */
+const ridge = (s: number, y: number, am: number, sh = 0, rough = 5) => { const r = mulberry32(s), q = A(rough, (i) => [1 + i, r() * TAU, 1 / (1 + i * 0.8)]); let d = `M0 ${H}`; for (let x = 0; x <= W; x += 24) { let v = 0; for (const [k, p, a] of q) v += a * Math.sin((TAU * k * (x + sh)) / W + p); d += `L${x} ${(y - v * am).toFixed(1)}`; } return `${d}L${W} ${H}Z`; };
+const FL = (() => { const r = mulberry32(17); const o: number[][] = []; const br = [[0, 120, 620, 250], [180, 150, 420, 420], [1920, 60, 1380, 190], [1700, 110, 1560, 330], [0, 300, 260, 480]]; br.forEach(([a, b, c, d]) => { for (let i = 0; i < 34; i++) { const u = 0.15 + r() * 0.9, sp = 60; o.push([lp(a, c, u) + (r() - 0.5) * sp * 2, lp(b, d, u) + (r() - 0.5) * sp * 1.5, 15 + r() * 14, r() * TAU, r()]); } }); return o; })();
+const petal5 = (R: number) => A(5, (i) => { const a = (i / 5) * TAU, x = Math.cos(a), y = Math.sin(a), l = a - 0.5, m = a + 0.5; return `M0 0Q${Math.cos(l) * R * 1.05} ${Math.sin(l) * R * 1.05} ${Math.cos(a - 0.14) * R} ${Math.sin(a - 0.14) * R}L${x * R * 0.86} ${y * R * 0.86}L${Math.cos(a + 0.14) * R} ${Math.sin(a + 0.14) * R}Q${Math.cos(m) * R * 1.05} ${Math.sin(m) * R * 1.05} 0 0Z`; }).join('');
+
+export const P0012SakuraHole: React.FC = () => {
+  const t = useT();
+  return (
+    <AbsoluteFill style={{background: '#f2e2c8'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        <defs><LG id="s" c={['#2f5d8c', '#8fb6c4', '#f2d9b8', '#f2e2c8']} o={[0, 0.25, 0.55, 1]} /><LG id="m" c={['#3a5f86', '#7c9db3', '#cfd8d0']} /><LG id="g" c={['#7fae6a', '#3f7d55']} /><clipPath id="rv"><path d="M1180 640C1260 700 1000 740 980 800C950 880 1250 900 1330 1080H760C740 960 640 900 700 800C740 740 1120 700 1100 640Z" /></clipPath></defs>
+        <rect width={W} height={H} fill="url(#s)" />{A(26, (i) => <path key={i} d={`M0 ${14 + i * 14}H${W}`} stroke="#f2e2c8" strokeWidth={0.6 + i * 0.05} opacity={0.14} />)}<circle cx={1310} cy={262} r={76} fill="#d9483b" />
+        {[[0, 300], [0.4, 350], [0.72, 250]].map(([p, y], i) => { const x = fr(p + t) * 2700 - 400; return <g key={i} transform={`translate(${x} ${y})`} fill="#f7ecd6" stroke="#2d4a66" strokeWidth={3}><path d="M-260 0Q-270 -26 -230 -26H-90Q-90 -52 -50 -52H90Q130 -52 124 -26H240Q276 -24 262 0Z" /></g>; })}
+        <path d="M380 640Q700 560 860 330Q900 290 940 300L966 318L996 300Q1040 296 1070 340Q1230 560 1540 640Z" fill="url(#m)" stroke="#2d4a66" strokeWidth={4} /><path d="M860 330Q900 290 940 300L966 318L996 300Q1040 296 1070 340L1112 410L1082 396L1066 440L1030 400L1000 470L960 402L924 456L904 396L862 430L830 384Z" fill="#fdf8ec" stroke="#2d4a66" strokeWidth={3} />{A(11, (i) => <path key={i} d={`M${800 + i * 36} ${450 + Math.abs(5 - i) * 14}q${(i - 5) * 9} 60 ${(i - 5) * 20} ${120 - Math.abs(5 - i) * 8}`} stroke="#2d4a66" strokeWidth={2} fill="none" opacity={0.5} />)}
+        {[[3, 610, 20, '#8fb39a'], [8, 640, 16, '#6c9c7c']].map(([s, y, a, c], i) => <path key={i} d={ridge(+s, +y, +a)} fill={String(c)} stroke="#2d4a66" strokeWidth={3} />)}
+        <path d="M0 690Q500 620 960 660T1920 650V1080H0Z" fill="url(#g)" stroke="#2d4a66" strokeWidth={3} /><path d="M1180 640C1260 700 1000 740 980 800C950 880 1250 900 1330 1080H760C740 960 640 900 700 800C740 740 1120 700 1100 640Z" fill="#4b86a6" stroke="#22405c" strokeWidth={5} />
+        <g clipPath="url(#rv)">{A(20, (i) => { const y = 620 + fr(i / 20 + t) * 480, w = 20 + (y - 620) * 0.25; return <path key={i} d={`M600 ${y}${A(16, () => `q${w * 0.5} ${-w * 0.3} ${w} 0`).join('')}`} stroke={i % 3 ? '#dbe9e0' : '#22405c'} strokeWidth={2 + (y - 620) / 160} fill="none" />; })}</g>
+        <path d={blob(4, 480, 850, 380, 92, 10, 0.2)} fill="#2f6b48" stroke="#22405c" strokeWidth={4} /><path d={blob(4, 480, 840, 350, 78, 10, 0.2)} fill="#a9cf85" />{A(8, (i) => <path key={i} d={`M${230 + i * 20} ${800 + i * 12}H${690 - i * 14}`} stroke="#6ea866" strokeWidth={2} opacity={0.7} />)}
+        <g fill="none" stroke="#22405c"><path d="M640 800Q880 700 1120 806" stroke="#22405c" strokeWidth={36} /><path d="M640 800Q880 700 1120 806" stroke="#d9483b" strokeWidth={27} />{A(9, (i) => { const u = i / 8, x = lp(652, 1108, u), y = 801 - 100 * u * (1 - u) * 2 + 4; return <path key={i} d={`M${x} ${y}v-66`} stroke="#b8352d" strokeWidth={9} />; })}<path d="M640 738Q880 640 1120 744" stroke="#22405c" strokeWidth={15} /><path d="M640 738Q880 640 1120 744" stroke="#e8604f" strokeWidth={9} /></g>
+        <ellipse cx={420} cy={846} rx={17} ry={6} fill="#173a2a" /><path d="M420 846V604" stroke="#22405c" strokeWidth={11} /><path d="M420 846V604" stroke="#fdf8ec" strokeWidth={6} /><path d={flagD(112, 66, t, 2, 10)} transform="translate(424 606)" fill="#d9483b" stroke="#22405c" strokeWidth={4} /><circle cx={560} cy={866} r={13} fill="#fdf8ec" stroke="#22405c" strokeWidth={4} />
+        <path d={`${ridge(14, 1000, 24)}`} fill="#2f6b48" stroke="#22405c" strokeWidth={4} />{A(50, (i) => <path key={i} d={`M${i * 39} 1080q${6 + 6 * wave(t, 2, i * 0.07)} -40 ${14 + 8 * wave(t, 2, i * 0.07)} -74`} stroke="#8fbf74" strokeWidth={4} fill="none" />)}
+        <g fill="none" strokeLinecap="round" stroke="#22303f"><path d="M-20 90Q220 130 380 210T640 250M150 130Q260 240 420 430M-20 270Q140 330 270 490M1940 30Q1700 60 1600 140T1370 200M1730 90Q1620 180 1560 340" strokeWidth={30} /><path d="M-20 90Q220 130 380 210T640 250M150 130Q260 240 420 430M-20 270Q140 330 270 490M1940 30Q1700 60 1600 140T1370 200M1730 90Q1620 180 1560 340" stroke="#6a4a42" strokeWidth={20} strokeDasharray="60 4" /></g>
+        {FL.map(([x, y, r, a, k], i) => <g key={i} transform={`translate(${x.toFixed(0)} ${(y + 3 * wave(t, 2, k)).toFixed(1)}) rotate(${((a * 180) / Math.PI + 6 * wave(t, 1, k)).toFixed(1)})`}><path d={petal5(r)} fill={k > 0.55 ? '#f6b3bd' : k > 0.25 ? '#fbd3d3' : '#ef93a6'} stroke="#8c3b50" strokeWidth={1.6} /><circle r={r * 0.2} fill="#d9483b" /></g>)}
+        {A(46, (i) => { const p = fr(i * 0.618 + t * (1 + (i % 2))), x = ((i * 307) % 2100) - 90 + 110 * p + 50 * wave(t, 2, i * 0.1), y = p * 1160 - 40; return <path key={i} d="M0 -11Q12 -6 9 6L0 2L-4 9Q-13 -3 0 -11Z" fill={i % 2 ? '#fbd3d3' : '#f6b3bd'} stroke="#8c3b50" strokeWidth={1.3} transform={`translate(${x} ${y}) rotate(${i * 50 + 720 * t}) scale(1.35 ${1 + 0.5 * wave(t, 3, i * 0.2)})`} />; })}
+      </svg>
+    </AbsoluteFill>
+  );
+};

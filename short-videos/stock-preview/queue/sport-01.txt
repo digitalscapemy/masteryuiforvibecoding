@@ -8,3 +8,13 @@ P0007-DotLeaderboard
 P0008-MarqueeTents
 P0009-StadiumParThree
 P0010-NordicSnowGolf
+P0011-LavaFieldHole
+P0012-SakuraHole
+P0013-SavannaGolf
+P0014-AlpineCableCar
+P0015-BroadcastCrane
+P0016-BlankBlimp
+P0017-GalleryRopes
+P0018-RangeDusk
+P0019-PuttingClock
+P0020-StarterClock
