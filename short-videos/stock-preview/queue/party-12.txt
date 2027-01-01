@@ -38,3 +38,13 @@ C0587-CapBalloon
 C0588-BookSeaBoat
 C0589-StreamerBus
 C0590-LockerPop
+C0591-GlobeMortarboard
+C0592-BeeMedalists
+C0593-NeonWinnerCup
+C0594-TorchOfLearning
+C0595-PeacockPride
+C0596-StitchedCrest
+C0597-MazeToStar
+C0598-JarOfWins
+C0599-BookBridge
+C0600-TriumphBurst
