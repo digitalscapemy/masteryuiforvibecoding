@@ -20,9 +20,9 @@ const Sd: React.FC<{x: number; y: number; rx: number; ry: number; o?: number; c?
   return <><defs><radialGradient id={id}><stop offset={0} stopColor={c} /><stop offset={0.5} stopColor={c} stopOpacity={0.55} /><stop offset={1} stopColor={c} stopOpacity={0} /></radialGradient></defs><ellipse cx={x} cy={y} rx={rx} ry={ry} fill={`url(#${id})`} opacity={o} /></>;
 };
 
-const RO = N(2401).map((i) => { const a = (i / 2400) * TAU * 12, r = 190 + 92 * Math.cos(a * 17 / 12) + 34 * Math.cos(a * 5 / 12 * 7); return [Math.cos(a) * r, Math.sin(a) * r]; });
+const RO = N(2401).map((i) => { const a = (i / 2400) * TAU * 12, r = 196 + 112 * Math.cos(a * 29 / 12); return [Math.cos(a) * r, Math.sin(a) * r]; });
 const S0: React.FC = () => {
-  const t = (useT() + 0.55) % 1;
+  const t = (useT() + 0.84) % 1;
 const B = 0.88, k = Math.min(1, t / B), n = Math.floor(k * 2400), fade = 1 - ss(0.9, 0.99, t), T = (p: number[]) => [690 + p[0] * 1.06 - p[1] * 0.16, 560 + p[1] * 0.8 + p[0] * 0.06], P = T(t < B ? RO[n] : [mix(RO[2400][0], RO[0][0], ss(B, 1, t)), mix(RO[2400][1], RO[0][1], ss(B, 1, t))]), lift = t < B ? 0 : 26 * Math.sin(Math.PI * ss(B, 1, t)), IK = '#27307c';
 return <>
   <Bg c={['#f6ecd8', '#ead9b8']} /><Sd x={720} y={640} rx={720} ry={430} c="#5a4420" o={0.35} />

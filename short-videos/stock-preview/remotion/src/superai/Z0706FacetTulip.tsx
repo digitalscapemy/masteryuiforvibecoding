@@ -45,7 +45,8 @@ const TF: {p: number[][]; c: string; s: number[]; o: number}[] = (() => { const 
   for (let j = 0; j < 9; j++) for (let i = 0; i < 5; i++) { const q = (a: number, y: number) => [Math.cos(a / 5 * TAU) * 15 + 14 * Math.sin(y / 120), y - 430, Math.sin(a / 5 * TAU) * 15]; quad(q(i + 1, j * 48), q(i, j * 48), q(i, j * 48 + 48), q(i + 1, j * 48 + 48), '#4f9a52'); }
   for (const s of [-1, 1]) for (let j = 0; j < 7; j++) { const g = (v: number, e: number) => { const w = Math.sin(v * Math.PI) ** 0.7 * 46; return [s * (16 + v * 210 * (0.5 + v * 0.35)), -420 + v * 330 - v * v * 60, e * w + s * 20 * v]; }; quad(g(j / 7, -1), g(j / 7, 0), g((j + 1) / 7, 0), g((j + 1) / 7, -1), '#5fae57'); quad(g(j / 7, 0), g(j / 7, 1), g((j + 1) / 7, 1), g((j + 1) / 7, 0), '#3f8a48'); }
   return o; })();
-const draw0 = (c: CanvasRenderingContext2D, t: number) => {
+const draw0 = (c: CanvasRenderingContext2D, t0: number) => {
+  const t = (t0 + 0.5) % 1;
 bgc(c, ['#fbe9f1', '#f3d3e2', '#dfe9d6']); glc(c, 1280, 420, 760, '#ffffff', 0.85); c.save(); c.translate(1290, 1005); c.scale(1, 0.14); glc(c, 0, 0, 360, '#6a3a52', 0.55); c.restore();
 const k: Cam = {ry: TAU * t, rx: 0.2, x: 1290, y: 560, s: 1.06, d: 1800}, F: Fc[] = TF.map((f) => { const u = mod(t - f.o * 0.14 - 0.08), e = 1 - ss(0, 0.3, u) + ss(0.56, 0.86, u), m = f.p.reduce((a, v) => a.map((q, i) => q + v[i] / 3), [0, 0, 0]), a = e * (f.o * 9 + 3), C = Math.cos(a), S1 = Math.sin(a), D = e * 620; return {p: f.p.map((v) => { const d = v.map((q, i) => (q - m[i]) * (1 - e * 0.25)); return [m[0] + f.s[0] * D * 1.5 + d[0] * C - d[1] * S1, m[1] + f.s[1] * D * 1.1 + d[0] * S1 + d[1] * C, m[2] + f.s[2] * D + d[2]]; }), c: f.c, two: 1}; });
 D3(c, k, F, [-0.5, 0.65, 0.5]);
