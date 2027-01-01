@@ -5,7 +5,7 @@ import {fr, row, Svg} from './N0401Kit';
 /** Risograf dua dakwat: biru + oren (tindih = biru tua, lut sinar), halftone; letupan geometri berputar; 2028 tersasar daftar. */
 const BL = '#1f6fd6', OR = '#ff6a2a', DK = '#3b2a6a';
 const burst = (n: number, r0: number, r1: number, w: number) => Array.from({length: n}, (_, i) => { const a = (i * TAU) / n, b = w / r1; return `M${(r0 * Math.cos(a)).toFixed(1)} ${(r0 * Math.sin(a)).toFixed(1)}L${(r1 * Math.cos(a - b)).toFixed(1)} ${(r1 * Math.sin(a - b)).toFixed(1)}A${w} ${w} 0 0 1 ${(r1 * Math.cos(a + b)).toFixed(1)} ${(r1 * Math.sin(a + b)).toFixed(1)}Z`; }).join('');
-const E: [number, number, number, number, number, number][] = [[330, 330, 300, 20, 26, 1], [1640, 300, 270, 16, 30, -1], [960, 120, 210, 24, 16, 1], [150, 900, 230, 14, 30, -1], [1780, 880, 260, 22, 20, 1]];
+const E: [number, number, number, number, number, number][] = [[330, 330, 300, 20, 26, 1], [1730, 250, 250, 16, 28, -1], [960, 120, 210, 24, 16, 1], [150, 900, 230, 14, 30, -1], [1780, 880, 260, 22, 20, 1]];
 export const N0531RisoShells: React.FC = () => {
   const t = fr(useT());
   const G = row('R', '2028', 960, 440, 230, 360, 120);

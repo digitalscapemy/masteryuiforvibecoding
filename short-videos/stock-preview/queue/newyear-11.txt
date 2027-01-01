@@ -31,3 +31,5 @@ N0530-BaobabSavanna
 N0534-ShellBlueprint
 N0535-CrystalShatterYear
 N0536-LagoonRafts
+N0533-RocketCrate
+N0537-StoneCircle
