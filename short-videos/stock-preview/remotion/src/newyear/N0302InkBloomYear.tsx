@@ -1,0 +1,6 @@
+import {C, N, TAU, W, H, Y4, cos, exp, fbm, field, fill, grain, lazy, mk, ns, pix, sin, ss, vig, max, min} from './kit58';
+/** Dakwat mengembang dalam air membentuk 2028. */
+const F = lazy(() => field(Y4(W / 2, 430, 440, 0.33, 0.6), 8));
+export const N0302InkBloomYear = mk((c: C, t) => {
+  const A = TAU * t, f = F(), ca = cos(A), sa = sin(A), br = 0.5 + 0.5 * sin(A - 1.57); pix(c, 800, (x, y, o) => { const q1 = fbm(x * 0.004 + 0.5 * ca, y * 0.004 + 0.5 * sa, 4) - 0.5, q2 = fbm(x * 0.004 + 31 + 0.5 * sa, y * 0.004 + 7 - 0.5 * ca, 4) - 0.5, k = ss(300, 980, y), am = 74 + 26 * br + 130 * k, dx = q1 * am, dy = q2 * am - 110 * k, d = f(x + dx, y + dy), fil = fbm((x + dx * 2.4) * 0.009, (y + dy * 2.4) * 0.007, 4), wd = 30 + 16 * br + 70 * k; let v = exp(-((d / wd) ** 2)) * (0.72 + 0.7 * (fil - 0.35)) + 0.55 * exp(-d / (70 + 60 * br)) * max(0, fil - 0.36) * 2.4; v = min(1, max(0, v * (1 - 0.55 * k))); const u = min(1, v * 1.5), dk = v * v, p = max(0, min(1, fil * 1.6 - 0.4)), bg = 244 - 20 * (y / H) - 10 * ns(x * 0.002, y * 0.002); o[0] = bg * (1 - u) + u * ((70 + 90 * p) * (1 - dk) + 16 * dk); o[1] = (bg + 3) * (1 - u) + u * ((92 + 50 * p) * (1 - dk) + 22 * dk); o[2] = (bg + 8) * (1 - u) + u * (205 * (1 - dk) + 92 * dk); }); void N;
+}, (c) => fill(c, '#f2f4f8'), (c) => { grain(c, 0.035); vig(c, 0.16, '#2a3560'); });
