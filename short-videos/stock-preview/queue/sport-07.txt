@@ -38,3 +38,13 @@ P0327-SquirrelStash
 P0328-PenguinTeam
 P0329-HedgehogRoll
 P0330-KingPickle
+P0341-OctopusPaddles
+P0342-ElephantServe
+P0343-TossedSalad
+P0344-BrineBarrel
+P0345-BallRecycling
+P0346-GiftPaddle
+P0347-TrophyCabinet
+P0348-SprayStencil
+P0349-SnailShell
+P0350-PickleParade
