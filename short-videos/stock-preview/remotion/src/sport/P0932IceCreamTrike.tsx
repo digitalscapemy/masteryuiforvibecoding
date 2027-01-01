@@ -1,0 +1,27 @@
+import React from 'react';
+import {useT, wave} from '../lib';
+import {arr, Bike, blob, G, mod, rnd, S, sh} from './kit1720';
+
+/** Troli aiskrim tiga roda pastel gula dalam taman, payung jalur berputar, kon melantun keluar. */
+export const P0932IceCreamTrike: React.FC = () => {
+  const t = useT(), GY = 920, F = ['#ff9fb8', '#9fe3cf', '#fff3c9', '#c9a4e8', '#ffb98a'], open = 0.5 - 0.5 * Math.cos(t * Math.PI * 4);
+  const cone = (x: number, y: number, s: number, c: number, r: number, k: React.Key) => <g key={k} transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}><path d="M-44 0H44L0 128Z" fill="#e9b06a" />{[-26, 0, 26].map((u) => <path key={u} d={`M${u - 18} 0L${u * 0.3 + 10} ${70}M${u + 18} 0L${u * 0.3 - 10} 70`} stroke="#c98843" strokeWidth={4} />)}<path d="M-54 6Q-58 -66 0 -70Q58 -66 54 6Q40 24 27 6Q14 26 0 6Q-14 26 -27 6Q-40 24 -54 6Z" fill={F[c % 5]} /><path d="M-40 -56Q-38 -112 0 -116Q38 -112 40 -56Q20 -42 0 -56Q-20 -42 -40 -56Z" fill={F[(c + 1) % 5]} /><circle cy={-122} r={15} fill="#f2506e" /><path d="M0 -134Q6 -152 20 -156" stroke="#5d9a5a" strokeWidth={4} fill="none" />{[[-26, -30], [12, -38], [28, -14], [-8, -16], [-14, -86], [14, -88]].map(([u, v], i) => <rect key={i} x={u} y={v} width={14} height={5} rx={2} fill={['#f2506e', '#5cc0e0', '#fff'][i % 3]} transform={`rotate(${i * 50} ${u} ${v})`} />)}<ellipse cx={-26} cy={-44} rx={9} ry={15} fill="#fff" opacity={0.5} /></g>;
+  const N = 12, ua = t / 3;
+  return <S bg="#d6f5ec">
+    <defs><G id="s" s={[[0, '#bdeef2'], [1, '#fff6e2']]} /><G id="b" s={[[0, '#ffd3de'], [1, '#ff9db5']]} /></defs><rect width={1920} height={1080} fill="url(#s)" />
+    {arr(4, (i) => { const x = mod(i / 4 + t) * 2560 - 320, y = 130 + ((i * 71) % 200); return <g key={i} fill="#fff"><circle cx={x} cy={y} r={56} /><circle cx={x + 62} cy={y + 14} r={42} /><circle cx={x - 60} cy={y + 18} r={38} /><rect x={x - 98} y={y + 18} width={202} height={38} rx={19} /></g>; })}
+    <path d="M0 640Q300 540 620 620T1240 600T1920 630V1080H0Z" fill="#b9ead0" /><path d="M0 730Q420 640 900 720T1920 690V1080H0Z" fill="#9adfbd" />
+    {rnd(4, 9, (r, i) => { const x = 40 + i * 236, y = 690 - r() * 40, s = 0.8 + r() * 0.5; return <g key={i}><rect x={x - 9} y={y - 30} width={18} height={80} rx={8} fill="#d9a58a" /><path d={blob(i + 3, x, y - 84 * s, 74 * s, 82 * s, 9, 0.09)} fill={['#ffc4d2', '#a8e6c4', '#ffdcae'][i % 3]} transform={`rotate(${1.6 * wave(t, 2, r())} ${x} ${y})`} /></g>; })}
+    <path d="M-20 842Q960 800 1940 842V1100H-20Z" fill="#ffe9cf" /><path d="M-20 842Q960 800 1940 842V858Q960 816 -20 858Z" fill="#fff" />{rnd(8, 60, (r, i) => <circle key={i} cx={r() * 1920} cy={880 + r() * 180} r={5 + r() * 4} fill={F[i % 5]} opacity={0.8} />)}
+    <ellipse cx={1150} cy={GY + 12} rx={560} ry={22} fill="#e6c49f" />
+    <g transform={`translate(0 ${3 * wave(t, 4)})`}>
+      <Bike x={900} y={GY} s={1.5} kind="city" a={3 * wave(t, 2)} k={28} n={16} deep={9} fender="#fff" c={{f: '#7fd6c0', tire: '#fff8ec', rim: '#ff9fb8', sp: '#ffc9d6', seat: '#f2789a', bar: '#f2789a', metal: '#cfeee6'}} />
+      <g transform={`translate(1390 ${GY - 118})`}><circle r={109} fill="none" stroke="#fff8ec" strokeWidth={18} /><circle r={95} fill="none" stroke="#ff9fb8" strokeWidth={9} />{arr(16, (i) => <path key={i} d="M0 0V-90" stroke="#ffc9d6" strokeWidth={4} transform={`rotate(${i * 22.5 + 3 * wave(t, 2)})`} />)}<circle r={18} fill="#f2789a" /></g>
+      <path d="M1130 -470H1660L1630 -160Q1628 -140 1606 -140H1184Q1162 -140 1160 -160Z" transform={`translate(0 ${GY})`} fill="url(#b)" /><g transform={`translate(0 ${GY})`}><path d="M1120 -480H1670V-438H1120Z" fill="#fff8ec" />{arr(11, (i) => <path key={i} d={`M${1120 + i * 50} -438h50v20a25 25 0 0 1 -50 0z`} fill={i % 2 ? '#9fe3cf' : '#fff8ec'} />)}<g transform="translate(1395 -272)"><circle r={74} fill="#fff8ec" />{cone(0, 8, 0.52, 1, 0, 'l')}</g>{[1236, 1554].map((x) => <g key={x}><circle cx={x} cy={-272} r={30} fill="#fff8ec" opacity={0.75} /><circle cx={x} cy={-272} r={15} fill="#7fd6c0" /></g>)}</g>
+      <g transform={`translate(1130 ${GY - 480}) rotate(${-50 * open})`}><rect x={0} y={-22} width={264} height={22} rx={10} fill="#7fd6c0" /><circle cx={230} cy={-28} r={9} fill="#f2789a" /></g>
+      {/* payung */}<path d={`M1540 ${GY - 480}V300`} stroke="#fff8ec" strokeWidth={17} />{arr(N, (i) => { const x0 = Math.sin((i / N + ua) * 6.2832) * 360, x1 = Math.sin(((i + 1) / N + ua) * 6.2832) * 360, c0 = Math.cos(((i + 0.5) / N + ua) * 6.2832); return c0 < -0.02 ? null : <path key={i} d={`M1540 128Q${1540 + x0 * 0.86} 170 ${1540 + x0} 340Q${1540 + (x0 + x1) / 2} ${340 + 34} ${1540 + x1} 340Q${1540 + x1 * 0.86} 170 1540 128Z`} fill={['#ff9fb8', '#fff8ec', '#9fe3cf', '#fff8ec'][i % 4]} stroke="#fff" strokeWidth={2} />; })}<circle cx={1540} cy={122} r={17} fill="#f2789a" />
+    </g>
+    {arr(4, (i) => { const q = mod(t * 2 + i / 4), x = 1262 - q * (330 + i * 70) * (i % 2 ? 0.9 : 1), y = GY - 520 - 1290 * q * (1 - q) * (0.85 + 0.1 * i) + 520 * q * q * 0.9, s = Math.min(1, q * 7) * Math.min(1, (1 - q) * 6) * 0.78; return cone(x, y, Math.max(0.001, s), i, -34 * q * 2 + 20, 'c' + i); })}
+    {rnd(14, 26, (r, i) => { const a = r() * 6.28, d = 20 + r() * 1000, q = 0.5 + 0.5 * wave(t, 2, r()); return <path key={i} d="M0 -12Q2 -2 12 0Q2 2 0 12Q-2 2 -12 0Q-2 -2 0 -12Z" fill={sh(F[i % 5], 0.2)} transform={`translate(${mod(960 + d * Math.cos(a), 1920)} ${90 + r() * 480}) scale(${0.3 + q})`} />; })}
+  </S>;
+};

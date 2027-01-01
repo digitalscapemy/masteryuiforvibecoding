@@ -28,3 +28,13 @@ P0927-FlowerFloatBikes
 P0928-BikeFerris
 P0929-PicnicRide
 P0930-BeachKites
+P0931-FestiveTrishaw
+P0932-IceCreamTrike
+P0933-CoffeeBike
+P0934-BrassBandBike
+P0935-GlowWheels
+P0936-AutumnLeafPath
+P0937-BlossomTunnel
+P0938-SnowGlobeBike
+P0939-MonsoonKampung
+P0940-CamelConvoy
