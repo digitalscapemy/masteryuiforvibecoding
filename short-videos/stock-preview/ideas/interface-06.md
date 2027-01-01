@@ -10,7 +10,7 @@
 - U0259-UploadPaperCloud: dokumen naik ke awan kertas | helaian naik melalui lapisan, awan berayun | langit kertas | depan | papercut | biru, putih | kiri
 - U0260-DownloadWell: timba turun ke perigi membawa blok data | timba turun naik, tali menggulung | telaga batu | keratan | keratan rentas | batu, biru | kanan
 - U0261-TypingBubbleBalls: tiga bola menaip melompat dalam gelembung sembang getah | bola melompat bergilir, gelembung mengembang | studio | depan | 3D lembut | lilac, kuning | atas
-- U0262-RetryBoomerang: bumerang terbang bulat dan kembali sebagai cuba semula | bumerang berputar mengelilingi pokok, jejak putus | savana | atas | mekanikal flat | oren, navy | tengah
+- U0262-RetryYoyo: yoyo turun dan naik semula sebagai cuba semula | yoyo berputar pada tali, butang muat semula berputar | panel | depan | mekanikal flat | oren, navy | kiri
 - U0263-EpicyclicLoader: pemuat gear planet loyang | gear planet beredar mengelilingi pusat | meja gelap | atas | render logam | loyang, hitam | kanan
 - U0264-CheckoutStepper: langkah pesanan sebagai platform bersambung | bola cahaya melompat langkah ke langkah | ruang putih | isometrik | isometrik | ungu, kuning | kiri
 - U0265-PixelCatLoader: kucing piksel berlari atas bar muat berketul | bar bertambah, kucing berlari | bumbung malam piksel | sisi | pixel art | nila, jingga | atas

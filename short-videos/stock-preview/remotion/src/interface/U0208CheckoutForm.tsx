@@ -23,4 +23,4 @@ return <><B x={0} y={0} w={W} h={H} f="#2f6b4a" />{[0, 1, 2, 3].map((i) => <path
 <g transform={`rotate(${6 + 4 * wave(t, 1)} 1500 880)`}>{[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M1500 ${900 - i * 90}q${i % 2 ? 150 : -150} -30 ${i % 2 ? 190 : -190} -140q${i % 2 ? -170 : 170} 0 ${i % 2 ? -190 : 190} 140`} fill={['#8fc49d', '#79b58a', '#a6d3b0'][i % 3]} />)}<path d="M1500 940V470" stroke="#e9f5ea" strokeWidth={8} /></g></>;
 };
 
-export const U0208CheckoutForm = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;
+export const U0208CheckoutForm = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art((useT() + 0.7) % 1)}</svg>;

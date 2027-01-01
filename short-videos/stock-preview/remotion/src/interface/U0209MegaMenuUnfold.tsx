@@ -26,4 +26,4 @@ return <><B x={0} y={0} w={W} h={H} f="#fbfbff" /><g stroke="#3c35c9" strokeOpac
 <Cur x={700 + 20 * wave(t, 1)} y={188 + 8 * wave(t, 1, 0.25)} s={0.9} f="#fff" k="#3c35c9" /></>;
 };
 
-export const U0209MegaMenuUnfold = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;
+export const U0209MegaMenuUnfold = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art((useT() + 0.5) % 1)}</svg>;
