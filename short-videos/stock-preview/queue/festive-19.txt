@@ -38,3 +38,13 @@ X0937-YakSnowPass
 X0938-LingzhiForest
 X0939-InkWaterfall
 X0940-ScrollWaveOcean
+X0941-GinkgoCarpetWind
+X0942-MapleGorgeCreek
+X0943-CrescentSpringDunes
+X0944-YellowRiverBend
+X0945-GrasslandYurts
+X0946-RimeTreesRiver
+X0947-ScholarRockMist
+X0948-PenjingGrowth
+X0949-AzureDragonStars
+X0950-SunShaftPines
