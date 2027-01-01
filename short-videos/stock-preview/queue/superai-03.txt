@@ -38,3 +38,13 @@ Z0137-LensCompute
 Z0138-PixelFab
 Z0139-PapercutStrata
 Z0140-ExplodedPackage
+Z0141-WaferMoonrise
+Z0142-NeonProcessor
+Z0143-HermitChip
+Z0144-LinoSilicon
+Z0145-TapeReelFeeder
+Z0146-QuartzOscillator
+Z0147-WaferDicing
+Z0148-BreadboardBlink
+Z0149-CircuitCarpet
+Z0150-GlassDieShot
