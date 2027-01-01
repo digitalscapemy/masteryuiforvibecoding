@@ -8,3 +8,13 @@ Z0451-CompoundEye
 Z0452-HairCellMeadow
 Z0453-LidarCavern
 Z0460-KernelWindow
+Z0461-FeatureStack
+Z0462-OrigamiBat
+Z0463-SpectrogramRidge
+Z0464-ApertureGalaxy
+Z0465-SegmentStreet
+Z0466-TasteChip
+Z0467-FlowField
+Z0468-TwinPeriscopes
+Z0469-SpiderEightEyes
+Z0470-ConchReceiver
