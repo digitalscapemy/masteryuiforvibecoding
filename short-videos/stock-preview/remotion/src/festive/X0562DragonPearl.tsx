@@ -1,0 +1,50 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const mod = (v: number, m = 1) => ((v % m) + m) % m;
+const rng = (seed: number, n: number, fn: (r: () => number, i: number) => any): any[] => { const r = mulberry32(seed); return Array.from({length: n}, (_, i) => fn(r, i)); };
+const ar = (n: number, fn: (i: number) => any): any[] => Array.from({length: n}, (_, i) => fn(i));
+const mix = (a: string, b: string, k: number) => { const p = (c: string, i: number) => c.length < 5 ? parseInt(c[1 + i] + c[1 + i], 16) : parseInt(c.slice(1 + i * 2, 3 + i * 2), 16); return '#' + [0, 1, 2].map((i) => Math.round(lerp(p(a, i), p(b, i), clamp(k))).toString(16).padStart(2, '0')).join(''); };
+const f1 = (n: number) => Math.round(n * 100) / 100;
+const Cv: React.FC<{d: (c: CanvasRenderingContext2D, t: number) => void; bg?: string}> = ({d, bg}) => {
+  const ref = React.useRef<HTMLCanvasElement>(null), t = useT();
+  React.useLayoutEffect(() => { const c = ref.current!.getContext('2d', {willReadFrequently: true})!; c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); d(c, t); }, [t]);
+  return <AbsoluteFill style={{background: bg}}><canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} /></AbsoluteFill>;
+};
+const dot = (c: CanvasRenderingContext2D, x: number, y: number, r: number, f: string | CanvasGradient) => { c.fillStyle = f; c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); c.fill(); };
+const rad = (c: CanvasRenderingContext2D, x: number, y: number, r: number, s: [number, string][], r0 = 0) => { const g = c.createRadialGradient(x, y, r0, x, y, r); s.forEach(([o, k]) => g.addColorStop(o, k)); return g; };
+const lin = (c: CanvasRenderingContext2D, x0: number, y0: number, x1: number, y1: number, s: [number, string][]) => { const g = c.createLinearGradient(x0, y0, x1, y1); s.forEach(([o, k]) => g.addColorStop(o, k)); return g; };
+const rgba = (h: string, a: number) => `rgba(${parseInt(h.slice(1, 3), 16)},${parseInt(h.slice(3, 5), 16)},${parseInt(h.slice(5, 7), 16)},${Math.max(0, a).toFixed(3)})`;
+/** Titik elips (arah jam). */
+const el = (x: number, y: number, a: number, b: number, n = 40, s = 0, e = TAU) => ar(n + 1, (i) => { const q = s + ((e - s) * i) / n; return [x + Math.cos(q) * a, y + Math.sin(q) * b]; });
+/** Bulu: gerigi lembut di sebelah luar garisan titik p (arah jam), panjang l, n helai, condong s. */
+const tuft = (p: number[][], l: number, n: number, s = 0) => { const at = (u: number) => { const q = Math.min(0.99999, u) * (p.length - 1), m = Math.floor(q); return [lerp(p[m][0], p[m + 1][0], q - m), lerp(p[m][1], p[m + 1][1], q - m)]; }; let d = ''; for (let i = 0; i < n; i++) { const a = at(i / n), b = at((i + 1) / n), dx = b[0] - a[0], dy = b[1] - a[1], h = Math.hypot(dx, dy) || 1, X = dy / h, Y = -dx / h, k = l * (i % 2 ? 0.82 : 1); d += `${i ? '' : `M${f1(a[0])} ${f1(a[1])}`}Q${f1(a[0] + X * k * 0.6)} ${f1(a[1] + Y * k * 0.6)} ${f1((a[0] + b[0]) / 2 + X * k + (dx / h) * s)} ${f1((a[1] + b[1]) / 2 + Y * k + (dy / h) * s)}Q${f1(b[0] + X * k * 0.45)} ${f1(b[1] + Y * k * 0.45)} ${f1(b[0])} ${f1(b[1])}`; } return d + 'Z'; };
+/** Kepala naga pandang sisi (hadap kanan), asal di tengkuk; ~300 x 260. */
+const DH = {
+  skull: 'M-84 44C-112 -30 -70 -84 -6 -88C26 -104 62 -96 82 -66C112 -72 158 -74 180 -48C196 -26 184 0 152 4C118 10 86 6 60 18C20 34 -40 56 -84 44Z',
+  jaw: 'M-34 30C10 34 60 24 96 30C118 34 140 30 152 26C158 52 118 72 76 72C30 78 -30 74 -56 42Z',
+  mouth: 'M-20 34C20 14 90 6 156 4L150 30C100 36 40 30 -20 34Z',
+  horn: 'M-40 -78C-60 -120 -110 -140 -150 -136C-130 -150 -104 -152 -84 -146C-96 -172 -124 -186 -140 -188C-100 -192 -66 -168 -52 -130C-40 -116 -24 -100 -14 -88Z',
+  ear: 'M-58 -40C-100 -66 -140 -58 -158 -36C-130 -34 -96 -16 -66 -10Z',
+  brow: 'M14 -62C34 -88 76 -84 92 -58C66 -66 40 -60 22 -44Z',
+  teeth: 'M150 4l-8 22l-12 -20ZM112 8l-7 15l-11 -14ZM78 12l-7 13l-9 -11ZM128 32l-8 -18l-10 19Z',
+  beard: 'M60 70C56 100 30 124 4 130C14 112 8 96 2 76C-20 110 -50 118 -76 112C-56 98 -50 72 -56 44Z',
+  nose: 'M150 -58C164 -80 188 -74 186 -52C182 -40 166 -42 160 -50Z',
+};
+const dragC = (c: CanvasRenderingContext2D, C: string[], jaw: number, wh: number, lit?: (a: string) => any) => { const F = (d: string, f: string) => { c.fillStyle = lit ? lit(f) : f; c.fill(new Path2D(d)); }, L = lit ?? ((a: string) => a); F(tuft(el(-30, -8, 84, 84, 30, 1.2, 5.2), 74, 15, 10), C[2]); c.save(); c.translate(-40, 30); c.rotate(jaw); c.translate(40, -30); F(DH.beard, C[2]); F(DH.jaw, C[1]); F('M20 44C60 50 100 44 140 40C120 58 60 64 20 44Z', '#8a1424'); c.restore(); F(DH.mouth, '#5a0c1a'); F(DH.teeth, '#fff8e6'); F(DH.horn, C[3]); F(DH.ear, C[1]); F(DH.skull, C[0]); F(DH.nose, C[3]); dot(c, 52, -42, 22, '#fff8e6'); dot(c, 59, -40, 11, '#1a0c14'); dot(c, 63, -45, 4, '#fff'); F(DH.brow, C[3]); c.strokeStyle = L(C[3]); c.lineCap = 'round'; c.lineWidth = 6; c.stroke(new Path2D('M-20 10q-26 -6 -20 -30q20 -12 30 4q0 14 -14 12M80 -30q20 10 50 4')); c.lineWidth = 7; c.stroke(new Path2D(`M170 -30C220 ${-50 + wh * 20} 240 ${20 + wh * 30} 220 ${60 + wh * 40}S190 ${140 + wh * 20} 236 ${170 - wh * 20}`)); };
+
+const draw = (c: CanvasRenderingContext2D, t: number) => {
+  c.fillStyle = lin(c, 0, 0, 0, H, [[0, '#0a1640'], [0.55, '#1c3a80'], [1, '#4a6cb0']]); c.fillRect(0, 0, W, H); rng(3, 90, (r) => dot(c, r() * W, r() * 620, 0.8 + r() * 1.8, `rgba(255,255,255,${0.25 + 0.6 * (0.5 + 0.5 * wave(t, 1 + Math.floor(r() * 3), r()))})`));
+  const cloud = (y: number, s: number, sd: number, sp: number, a: string, o: number) => { const L = 2600; rng(sd, 7, (r, i) => { const x = mod(i / 7 + r() * 0.06 + sp * t) * L - 340, yy = y + r() * 60; for (let j = 0; j < 9; j++) { const q = (70 + r() * 70) * s, X = x + (j - 4) * 62 * s, Y = yy - Math.sin((j / 8) * Math.PI) * 60 * s + r() * 20; dot(c, X, Y, q, rad(c, X - q * 0.2, Y - q * 0.4, q * 1.2, [[0, rgba(mix(a, '#ffffff', 0.4), o)], [0.6, rgba(a, o * 0.8)], [1, rgba(a, 0)]])); } }); }; cloud(760, 1.3, 5, 1, '#6a88c8', 0.5);
+  const Q = (u: number) => { const a = TAU * u; return [1120 + Math.cos(a) * 470 + Math.cos(a * 2 + 1) * 120, 420 + Math.sin(a * 2) * 205 + Math.sin(a) * 60, Math.sin(a + 0.6) * 260 + Math.cos(a * 3) * 80]; }, N = 210, LEN = 0.74, head = t, O: {z: number; f: () => void}[] = [];
+  const pr = (p: number[]) => { const k = 1500 / (1500 - p[2]); return [960 + (p[0] - 960) * k, 540 + (p[1] - 540) * k, k]; };
+  for (let i = N; i >= 1; i--) { const u = head - (i / N) * LEN, p = Q(u), q = Q(u + 0.004), s = pr(p), e = pr(q), w = (i / N > 0.5 ? lerp(62, 9, (i / N - 0.5) * 2) : i < 20 ? lerp(50, 62, i / 20) : 62) * s[2], a = Math.atan2(e[1] - s[1], e[0] - s[0]), d = clamp(0.8 + p[2] / 1000, 0.55, 1); O.push({z: p[2] - 1, f: () => { const nx = Math.sin(a), ny = -Math.cos(a), up = ny < 0 ? 1 : -1, dk = (h: string) => mix('#14286a', h, d); c.fillStyle = dk(i % 2 ? '#e8502c' : '#ff8a3c'); c.beginPath(); c.moveTo(s[0] + nx * w * 0.8 * up + Math.cos(a) * 9, s[1] + ny * w * 0.8 * up + Math.sin(a) * 9); c.lineTo(s[0] + nx * w * 1.55 * up - Math.cos(a) * 16, s[1] + ny * w * 1.55 * up - Math.sin(a) * 16); c.lineTo(s[0] + nx * w * 0.8 * up - Math.cos(a) * 9, s[1] + ny * w * 0.8 * up - Math.sin(a) * 9); c.fill(); dot(c, s[0], s[1], w, rad(c, s[0] - w * 0.25, s[1] - w * 0.45, w * 1.35, [[0, dk('#fff0a8')], [0.35, dk('#f2b43c')], [0.75, dk('#b8701c')], [1, dk('#5a2c10')]])); if (i % 3 === 0) { c.strokeStyle = rgba(dk('#7a3c10'), 0.75); c.lineWidth = 2.4 * s[2]; for (let m = -2; m <= 2; m++) { const X = s[0] + nx * m * w * 0.36, Y = s[1] + ny * m * w * 0.36; c.beginPath(); c.arc(X, Y, w * 0.25, a - 1.4, a + 1.4); c.stroke(); } } c.fillStyle = rgba(dk('#ffe9b0'), 0.7); c.beginPath(); c.ellipse(s[0] - nx * w * 0.72 * up, s[1] - ny * w * 0.72 * up, w * 0.16, w * 0.26, a + Math.PI / 2, 0, TAU); c.fill(); }}); }
+  [0.16, 0.48].forEach((o, n) => { const u = head - o * LEN, p = Q(u), q = Q(u + 0.004), s = pr(p), e = pr(q), a = Math.atan2(e[1] - s[1], e[0] - s[0]), fl = Math.cos(a) < 0 ? -1 : 1; O.push({z: p[2] + 40, f: () => { c.save(); c.translate(s[0], s[1]); c.rotate(a); c.scale(s[2], s[2] * fl); c.rotate(wave(t, 3, n * 0.4) * 0.24); c.strokeStyle = mix('#14286a', '#d9962c', clamp(0.8 + p[2] / 1000, 0.55, 1)); c.lineWidth = 32; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); c.moveTo(0, 14); c.lineTo(-44, 96); c.lineTo(6, 136); c.stroke(); c.lineWidth = 9; c.strokeStyle = '#fff0c8'; for (const v of [-0.6, 0, 0.6]) { c.beginPath(); c.moveTo(6, 136); c.quadraticCurveTo(24 + v * 20, 140 + v * 20, 44 * Math.cos(v) + 6, 146 + 44 * Math.sin(v) + 10); c.stroke(); } c.restore(); }}); });
+  const h = Q(head), h2 = Q(head + 0.008), s = pr(h), e = pr(h2), a = Math.atan2(e[1] - s[1], e[0] - s[0]), fl = Math.cos(a) < 0 ? -1 : 1, hz = clamp(Math.cos(a) * 16, -1, 1); O.push({z: h[2] + 60, f: () => { c.save(); c.translate(s[0], s[1]); c.rotate(a); const sy = Math.abs(hz) < 0.35 ? 0.35 * fl : hz; c.scale(s[2] * 1.06, s[2] * 1.06 * sy); dragC(c, ['#f2b43c', '#ffdf8a', '#e8502c', '#fff0b0'], 0.12 + 0.1 * wave(t, 4), wave(t, 3)); c.restore(); }});
+  const pp = Q(head + 0.112), ps = pr(pp), pu = 1 + 0.06 * wave(t, 4); O.push({z: pp[2] + 30, f: () => { c.globalCompositeOperation = 'lighter'; dot(c, ps[0], ps[1], 210 * pu, rad(c, ps[0], ps[1], 210 * pu, [[0, 'rgba(190,230,255,0.9)'], [0.3, 'rgba(120,190,255,0.35)'], [1, 'rgba(80,140,255,0)']])); c.globalCompositeOperation = 'source-over'; dot(c, ps[0], ps[1], 42, rad(c, ps[0] - 12, ps[1] - 14, 60, [[0, '#ffffff'], [0.5, '#d8f0ff'], [1, '#6aa8e8']])); for (let i = 0; i < 9; i++) { const b = (i / 9) * TAU + t * TAU * 2 / 9 * 2, l = 60 + 16 * wave(t, 4, i * 0.3); c.fillStyle = 'rgba(255,190,90,0.75)'; c.beginPath(); c.ellipse(ps[0] + Math.cos(b) * l, ps[1] + Math.sin(b) * l, 17, 5, b + 0.6, 0, TAU); c.fill(); } }});
+  O.sort((x, y) => x.z - y.z).forEach((o) => o.f()); cloud(1020, 1.5, 9, 1, '#b8cdf0', 0.72);
+};
+export const X0562DragonPearl: React.FC = () => <Cv d={draw} />;
