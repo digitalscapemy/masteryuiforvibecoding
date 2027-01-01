@@ -38,3 +38,13 @@ Z0687-PlazaParasols
 Z0688-DuckCrosswalk
 Z0689-WaterTwinPipes
 Z0690-NightFreightDrone
+Z0691-WardrobeCarousel
+Z0692-GreenhouseKitchen
+Z0693-MolecularCarPaint
+Z0694-BusStopPrism
+Z0695-DeskLampHelper
+Z0696-BlueprintRobotHome
+Z0697-CableGondolas
+Z0698-ChocolateLine
+Z0699-ModularBusSplit
+Z0700-IsoSmartFarmTower

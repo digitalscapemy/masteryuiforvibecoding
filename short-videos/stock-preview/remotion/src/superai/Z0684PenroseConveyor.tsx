@@ -18,7 +18,7 @@ const Bg: React.FC<{c: string[]; r?: [number, number, number]; id?: string; a?: 
   </>
 );
 
-const U = 104, HI = 330, CT = [960, 610], NR = [0, 1, 2].map((k) => [Math.sin(k * TAU / 3), -Math.cos(k * TAU / 3)]);
+const U = 104, HI = 330, CT = [960, 650], NR = [0, 1, 2].map((k) => [-Math.sin(k * TAU / 3), Math.cos(k * TAU / 3)]);
 /** Titik daripada jarak (unit U) ke sisi i dan j segi tiga dalam. */
 const Pq = (i: number, a: number, j: number, b: number) => { const A = a * U + HI / 3, B = b * U + HI / 3, [x1, y1] = NR[i], [x2, y2] = NR[j], d = x1 * y2 - y1 * x2; return [CT[0] + (A * y2 - B * y1) / d, CT[1] + (x1 * B - x2 * A) / d]; };
 const S0: React.FC = () => {
