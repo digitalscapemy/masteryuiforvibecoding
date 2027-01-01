@@ -1,0 +1,30 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+type A = any;
+const arr = (n: number, f: A) => Array.from({length: n}, (_, i) => f(i));
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const S = ({bg = '#000', children}: A) => <AbsoluteFill style={{background: bg}}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>{children}</svg></AbsoluteFill>;
+const R = ({f, o, ...p}: A) => <rect x={0} y={0} width={W} height={H} fill={f} opacity={o} {...p} />;
+const speckD = (seed: number, n: number, r0 = 0.6, r1 = 2, b = [0, 0, W, H]) => { const r = mulberry32(seed); return arr(n, () => { const x = b[0] + r() * b[2], y = b[1] + r() * b[3], s = r0 + r() * (r1 - r0); return `M${x.toFixed(1)} ${y.toFixed(1)}h${s.toFixed(1)}v${s.toFixed(1)}h${(-s).toFixed(1)}z`; }).join(''); };
+const ell = (x: number, y: number, a: number, b: number, r = 0) => { const c = Math.cos(r) * a, s = Math.sin(r) * a, d = (r * 180) / Math.PI; return `M${(x - c).toFixed(1)} ${(y - s).toFixed(1)}A${a.toFixed(1)} ${b.toFixed(1)} ${d.toFixed(0)} 1 1 ${(x + c).toFixed(1)} ${(y + s).toFixed(1)}A${a.toFixed(1)} ${b.toFixed(1)} ${d.toFixed(0)} 1 1 ${(x - c).toFixed(1)} ${(y - s).toFixed(1)}Z`; };
+/** Lubang bola pickleball (n = 40 luar, 26 dalam dewan) pada sfera yang diputar a (menegak) dan b (mendatar). */
+const holesD = (x: number, y: number, r: number, a = 0, b = 0, n = 40, hr = 0.115) => arr(n, (i: number) => {
+  const v = 1 - (2 * (i + 0.5)) / n, q = Math.sqrt(1 - v * v), th = i * 2.399963 + a, X = q * Math.cos(th), Z0 = q * Math.sin(th), Y = v * Math.cos(b) - Z0 * Math.sin(b), Z = v * Math.sin(b) + Z0 * Math.cos(b);
+  return Z < 0.08 ? '' : ell(x + X * r * 0.985, y + Y * r * 0.985, Math.max(0.1, r * hr * Z), r * hr, Math.atan2(Y, X));
+}).join('');
+/** Garis luar muka paddle (unit 1/10 inci, pusat muka = 0,0): standard, panjang, lebar. Pemegang ke bawah. */
+const PADS = ['M-14 118C-20 104 -62 100 -74 78C-82 62 -80 -62 -76 -84C-70 -112 -46 -118 0 -118C46 -118 70 -112 76 -84C80 -62 82 62 74 78C62 100 20 104 14 118Z', 'M-14 128C-18 112 -52 108 -66 84C-74 68 -74 -84 -70 -106C-64 -128 -42 -132 0 -132C42 -132 64 -128 70 -106C74 -84 74 68 66 84C52 108 18 112 14 128Z', 'M-14 112C-22 98 -58 92 -76 62C-88 40 -88 -40 -76 -72C-64 -100 -40 -110 0 -110C40 -110 64 -100 76 -72C88 -40 88 40 76 62C58 92 22 98 14 112Z'];
+
+export const P0376BatikMotif = () => {
+  const t = useT(), CR = '#f4e3bf', fl = (x: number, y: number, s: number, r: number, c: string, k: A) => <g key={k} transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}>{arr(8, (i: number) => <g key={i} transform={`rotate(${i * 45})`}><path d="M0 -24C-34 -50 -26 -96 0 -112C26 -96 34 -50 0 -24Z" fill={c} stroke={CR} strokeWidth={6} /><path d="M0 -40V-88M-9 -56L0 -46L9 -56M-10 -74L0 -62L10 -74" stroke={CR} strokeWidth={4} fill="none" /></g>)}<circle r={32} fill="#e0a83c" stroke={CR} strokeWidth={6} /><path d={holesD(0, 0, 28, 0.4, 0.4, 16, 0.17)} fill="#5b2a12" /></g>;
+  const tile = (ox: number, oy: number, key: A) => <g key={key} transform={`translate(${ox} ${oy})`}>
+    <path d="M-60 320C120 180 200 460 380 320S640 180 820 320S1000 400 1020 320" stroke={CR} strokeWidth={9} fill="none" /><path d="M-60 320C120 180 200 460 380 320S640 180 820 320S1000 400 1020 320" stroke="#8a4a1c" strokeWidth={3} fill="none" />
+    {[[60, 262, -50], [140, 306, 130], [240, 384, -20], [330, 352, 160], [480, 268, -40], [570, 240, 140], [680, 250, -10], [770, 292, 150], [890, 352, -30]].map(([x, y, r], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${r + 9 * wave(t, 2, i / 9)})`}><path d="M0 0C10 -40 50 -66 96 -60C84 -20 50 8 0 0Z" fill={i % 2 ? '#2f6a7a' : '#a8581f'} stroke={CR} strokeWidth={5} /><path d="M6 -4Q40 -30 84 -54M30 -20l4 -22M44 -30l24 2" stroke={CR} strokeWidth={3.4} fill="none" /></g>)}
+    {[[240, 140, -28, 0], [720, 470, 152, 1]].map(([x, y, r, q], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${r + 5 * wave(t, 1, q * 0.5)}) scale(.94)`}><path d={PADS[0]} fill={q ? '#2f6a7a' : '#a8581f'} stroke={CR} strokeWidth={8} /><path d="M-15 104H15V204H-15Z" fill="#5b2a12" stroke={CR} strokeWidth={6} /><path d="M0 60C-10 20 -50 20 -46 -14C-40 -40 -10 -30 -14 -10M0 60C10 20 50 10 46 -24C40 -50 8 -46 12 -20M0 60V-76" stroke={CR} strokeWidth={6} fill="none" strokeLinecap="round" />{[[-30, -62], [30, -66], [0, -88], [-52, 44], [52, 44]].map(([a, b], m) => <circle key={m} cx={a} cy={b} r={6} fill={CR} />)}</g>)}
+    {fl(720, 130, 0.92, t * 90, '#8a2f1c', 'f1')}{fl(240, 480, 0.92, -t * 90, '#8a2f1c', 'f2')}{fl(480, 480, 0.46, t * 90, '#2f6a7a', 'f3')}{fl(0, 110, 0.5, -t * 90, '#2f6a7a', 'f4')}{fl(960, 110, 0.5, -t * 90, '#2f6a7a', 'f5')}
+    {[[480, 90], [40, 480], [960 + 40, 480], [940 - 20, 540]].slice(0, 2).map(([x, y], i) => <g key={i} transform={`translate(${x} ${y})`}><circle r={50} fill="#e0a83c" stroke={CR} strokeWidth={7} /><path d={holesD(0, 0, 44, t * TAU + i, 0.4, 20, 0.15)} fill="#5b2a12" />{arr(16, (m: number) => <circle key={m} cx={Math.cos((m / 16) * TAU + t * TAU / 16 * 4) * 70} cy={Math.sin((m / 16) * TAU + t * TAU / 16 * 4) * 70} r={6} fill={CR} />)}</g>)}</g>;
+  return <S bg="#14233f"><defs><pattern id="cc" width={46} height={46} patternUnits="userSpaceOnUse"><circle cx={11} cy={11} r={3.2} fill={CR} /><circle cx={34} cy={34} r={3.2} fill={CR} /><path d="M26 11h16M34 3v16M3 34h16M11 26v16" stroke={CR} strokeWidth={1.7} opacity={0.55} /></pattern></defs><R f="url(#cc)" o={0.34} />{[-540, 0, 540].map((y, j) => [-960, 0, 960].map((x, i) => tile(x + (j % 2 ? 0 : 480), y + fr(t) * 0, `${i}${j}`)))}
+    <path d={arr(60, (i: number) => { const r = mulberry32(i + 9), x = r() * W, y = r() * H; return `M${x} ${y}l${(r() - 0.5) * 120} ${(r() - 0.5) * 120}l${(r() - 0.5) * 90} ${(r() - 0.5) * 90}`; }).join('')} stroke="#0c1628" strokeWidth={2.4} fill="none" opacity={0.5} /><path d={speckD(3, 1600, 1, 2.6)} fill="#0c1628" opacity={0.35} /><path d={`M${-900 + fr(t) * 3700} -50q160 600 -60 1180h420q200 -600 60 -1180Z`} fill={CR} opacity={0.09} /></S>;
+};

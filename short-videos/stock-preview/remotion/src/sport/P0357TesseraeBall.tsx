@@ -1,0 +1,21 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, TAU, useT, W} from '../lib';
+
+type A = any;
+const arr = (n: number, f: A) => Array.from({length: n}, (_, i) => f(i));
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const mix = (p: string, q: string, k: number) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(p.slice(i, i + 2), 16) * (1 - cl(k)) + parseInt(q.slice(i, i + 2), 16) * cl(k)).toString(16).padStart(2, '0')).join('');
+const S = ({bg = '#000', children}: A) => <AbsoluteFill style={{background: bg}}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>{children}</svg></AbsoluteFill>;
+const RG = ({id, s, o, c = [0.5, 0.5, 0.5]}: A) => <radialGradient id={id} cx={c[0]} cy={c[1]} r={c[2]}>{s.map((k: A, i: number) => <stop key={i} offset={Array.isArray(k) ? k[0] : i / (s.length - 1)} stopColor={Array.isArray(k) ? k[1] : k} stopOpacity={Array.isArray(k) ? k[2] ?? 1 : o ? o[i] : 1} />)}</radialGradient>;
+const R = ({f, o, ...p}: A) => <rect x={0} y={0} width={W} height={H} fill={f} opacity={o} {...p} />;
+const Vig = ({c = '#000', o = 0.5}: A) => <><RG id="vig" s={[[0.45, c, 0], [1, c, 1]]} c={[0.5, 0.5, 0.75]} /><R f="url(#vig)" o={o} /></>;
+/** Kanvas 2D resolusi 4K, dilukis semula setiap frame. */
+const Cv = ({draw}: A) => { const r = React.useRef<A>(null); React.useLayoutEffect(() => { const g = r.current.getContext('2d', {willReadFrequently: true}); g.setTransform(2, 0, 0, 2, 0, 0); g.clearRect(0, 0, W, H); draw(g); }); return <canvas ref={r} width={W * 2} height={H * 2} style={{position: 'absolute', left: 0, top: 0, width: W, height: H}} />; };
+
+const TS = (() => { const r = mulberry32(357), o: A = [], CX = 1200, CY = 540; o.push([CX, CY, 20, '#c9ad2a', 0.4, 0]); for (let k = 1; k < 27; k++) { const R0 = k * 20, n = Math.round((TAU * R0) / 21); for (let i = 0; i < n; i++) { const a = (i / n) * TAU, x = CX + Math.cos(a) * R0, y = CY + Math.sin(a) * R0; let c; if (R0 < 330) { const nx = (x - CX) / 330, ny = (y - CY) / 330, l = -nx * 0.5 - ny * 0.7; c = l > 0.3 ? '#f6ec8a' : l > -0.1 ? '#e6d43f' : l > -0.5 ? '#c9ad2a' : '#a3821c'; } else if (R0 < 350) c = '#3a2a22'; else if (R0 < 390) c = '#efe3c6'; else if (R0 < 470) { const q = Math.sin(a * 12 + 0) * 30 + 430; c = R0 > q ? '#2f5f6b' : '#efe3c6'; if (Math.abs(R0 - q) < 12) c = '#6fa3a8'; } else if (R0 < 490) c = '#b5502f'; else if (R0 < 510) c = '#efe3c6'; else c = '#3a2a22'; o.push([x, y, (a * 180) / Math.PI, c, r(), R0]); } } for (let j = 0; j < 52; j++) for (let i = 0; i < 92; i++) { const x = i * 21 + 6, y = j * 21 + 6; if (Math.hypot(x - CX, y - CY) < 540) continue; const e = Math.min(x, y, 1920 - x, 1080 - y), c = e < 22 ? '#3a2a22' : e < 44 ? '#efe3c6' : e < 66 ? '#b5502f' : r() < 0.06 ? '#d9c7a0' : '#ece0c4'; o.push([x, y, (r() - 0.5) * 12, c, r(), 999]); } return o; })();
+export const P0357TesseraeBall = () => {
+  const t = useT(), CX = 1200, CY = 540, rot = 0.5 + t * TAU, H2: A = arr(36, (i: number) => { const v = 1 - (2 * (i + 0.5)) / 36, q = Math.sqrt(1 - v * v), th = i * 2.399963 + rot, X = q * Math.cos(th), Z0 = q * Math.sin(th), Y = v * Math.cos(0.4) - Z0 * Math.sin(0.4), Z = v * Math.sin(0.4) + Z0 * Math.cos(0.4); return [CX + X * 318, CY + Y * 318, Z]; }).filter((h: A) => h[2] > 0.1);
+  return <><S bg="#8a7a5e">{null}</S><Cv draw={(g: A) => { g.fillStyle = '#8f8064'; g.fillRect(0, 0, W, H); const sx = fr(t * 2) * 3200 - 700; TS.forEach(([x, y, a, c, q, R0]: A) => { let col = c; if (R0 < 330) { for (const h of H2) { const dx = x - h[0], dy = y - h[1], rr = Math.hypot(dx, dy); if (rr < 36) { const ang = Math.atan2(h[1] - CY, h[0] - CX), u = dx * Math.cos(ang) + dy * Math.sin(ang), v = -dx * Math.sin(ang) + dy * Math.cos(ang); if ((u / (34 * h[2])) ** 2 + (v / 34) ** 2 < 1) { col = '#3a2c12'; break; } } } } const gl = Math.exp(-(((x + y * 0.6 - sx - 300) / 130) ** 2)) * 0.5 + 0.13 * Math.max(0, Math.sin(TAU * (t * 2 + q))) ** 6 * 2; col = mix(mix(col, q > 0.5 ? '#ffffff' : '#4a3a20', Math.abs(q - 0.5) * 0.3), '#ffffff', cl(gl, 0, 0.7)); g.save(); g.translate(x, y); g.rotate((a * Math.PI) / 180); g.fillStyle = 'rgba(40,28,14,.35)'; g.fillRect(-8, -8, 18.5, 18.5); g.fillStyle = col; g.fillRect(-9, -9, 18, 18); g.restore(); }); }} /><S bg="transparent"><Vig c="#2a1a0a" o={0.35} /></S></>;
+};

@@ -1,0 +1,51 @@
+# sport-08: pickleball poster event, seni, festival (P0351–P0400)
+- P0351-RisoPoster: risograph event poster of overlapping paddles and ball | lapisan warna bergeser dan bertindih | poster | hadapan | risograph | fluoro pink, biru, kuning | bawah
+- P0352-PopRepeat: pop art four panel repeat of pickleball colorways | warna panel bertukar bergilir | poster galeri | grid | pop art | neon kontras | full frame
+- P0353-TubeSign: glowing glass tube sign of paddle and ball on brick | tiub menyala berurutan | dinding bar event | hadapan | neon | pink, hijau, bata gelap | tepi
+- P0354-BauhausCourt: bauhaus composition from court geometry | bulatan, separuh bulatan dan blok berputar | poster | hadapan | bauhaus | merah, biru, kuning, krim | sudut
+- P0355-IconWallpaper: diagonal scrolling wallpaper of pickleball icons | corak bergerak pepenjuru | kertas dinding | rata | corak ulang | mint, putih, oren | full frame
+- P0356-RoseWindow: cathedral rose window of paddles and balls | cahaya berputar melalui panel | dewan kejohanan | hadapan | kaca warna | rubi, kobalt, emas | full frame
+- P0357-TesseraeBall: roman tesserae mosaic medallion of ball | kilau melintas jubin | lantai vila | atas | mozek | terakota, lime, krim | sudut
+- P0358-StitchedPatch: embroidered club patch being stitched | jahitan bertambah mengikut jarum | kain denim | dekat | bordir | denim, kuning, merah | kanan
+- P0359-CarvedBlock: hand carved printing block rolling ink over paddle relief | roller dakwat melalui blok | studio cetak | atas | ukiran kayu | merah bata, krim | kiri
+- P0360-LinoLandscape: linocut mountain valley with community courts | matahari garis berputar, awan jalan | lembah | luas | linocut | hijau tua, krim, oren | langit
+- P0361-PaperRings: concentric paper cut tunnel revealing court | gelang kertas berputar ikut lapisan | abstrak | tengah | papercut | biru bertingkat, lime | tengah
+- P0362-TicketStub: blank perforated admission ticket tearing at edge | tiket terpisah dan bercantum | poster tiket | hadapan | vintaj kertas | krim, hijau, merah | tiket
+- P0363-InviteEnvelope: invitation envelope opening to pop up court card | penutup terbuka, kad gelanggang naik | meja kertas | atas serong | pop-up kertas | pic, hijau | kad
+- P0364-RoadBillboard: blank roadside billboard with giant ball sculpture | lampu billboard, kereta lalu, bola berputar | lebuh raya | sisi | flat grafik | senja ungu, kuning | billboard
+- P0365-FoodTrucks: community festival food trucks beside courts | tingkap gerai, asap, lampu | taman festival | isometrik | isometrik | merah, tosca, kuning | bawah kiri
+- P0366-PennantLawn: triangular pennant strings over neighbourhood lawn court | panji berkibar, belon rumput | halaman komuniti | hadapan | gouache | pastel, hijau | langit
+- P0367-MemphisShapes: memphis style squiggles with ball and paddle | bentuk menari berputar | latar belakang | hadapan | memphis | pink, teal, kuning, hitam | tengah
+- P0368-RetroGrid: synthwave sun with holed ball rolling on infinite grid | grid bergerak, bola-matahari berputar | ruang 80-an | horizon | synthwave | ungu, pink, oren | langit
+- P0369-DecoFrame: art deco gala frame with fan rays and paddles | sinar kipas menyala, garis emas mengalir | undangan gala | simetri | art deco | hitam, emas, zamrud | tengah
+- P0370-OpticalIllusion: op art bulging dot field forming a pickleball | titik membesar mengecil bergerak | abstrak | hadapan | op art | hitam putih, lime | full frame
+- P0371-OrigamiPaddle: origami sheet folding into paddle form | lipatan kertas membuka menutup | meja | atas | origami | koral, krim | kiri
+- P0372-CrossStitch: cross stitch sampler border with ball motif | silang muncul baris demi baris | kain aida | hadapan | bordir silang | krim, merah, hijau | tengah
+- P0373-StreetMural: community chalk mural blooming outward from ball | kelopak warna kapur berkembang | jalan festival | atas | kapur | asfalt, pelangi | tepi
+- P0374-SprayWall: graffiti spray wall with dripping ball icon | cat menyembur, titisan mengalir | lorong kota | hadapan | graffiti | konkrit, pink, sian, lime | kiri
+- P0375-AzulejoTiles: portuguese blue tile panel with court motifs | jubin berputar suku pusingan bergilir | dinding | hadapan | jubin seramik | biru, putih, kuning | full frame
+- P0376-BatikMotif: javanese wax batik with paddles and vines | garis canting mengalir, titik muncul | kain | rata | batik | soga, indigo, krim | full frame
+- P0377-GreatWave: ukiyo-e wave carrying pickleballs | ombak beralun, bola terapung | laut | sisi | ukiyo-e | indigo, krim, lime | langit
+- P0378-TravelPoster: vintage travel poster of island paddle resort | kapal layar, awan, bendera kosong | pulau | luas | vintage travel | tosca, oren, krim | langit
+- P0379-SwissGrid: swiss minimalist sliding court rectangles | blok warna meluncur ikut grid | poster | rata | swiss minimal | merah, putih, hitam | sebahagian besar
+- P0380-InkSplash: watercolor splash blooming into ball silhouette | tompok warna mengembang | kertas | hadapan | cat air | kuning, hijau, biru | tepi
+- P0381-StickerSheet: peeling vinyl sticker sheet of funny pickleball icons | sticker terangkat bergilir | kepingan sticker | atas | sticker vinil | putih, warna ceria | sudut
+- P0382-LeafFrame: botanical frame growing around blank event card | daun dill dan bunga timun tumbuh | undangan | hadapan | ilustrasi botani | hijau, krim, kuning | tengah
+- P0383-HalftoneSphere: giant halftone dot ball rotating | saiz titik berubah ikut cahaya | poster | hadapan | halftone | oren, biru tua | kiri
+- P0384-MandalaPaddles: rotating mandala made of paddles and balls | lapisan berputar bertentangan | abstrak | pusat | mandala garis | ungu, emas, mint | tepi
+- P0385-FacetPaddle: faceted crystal paddle with moving facets light | kilauan segi melintas | latar gradien | hadapan | low-poly | magenta, biru | kiri
+- P0386-ComicPanels: comic page of silent action panels | panel bergerak: bola, paddle, percikan | halaman | grid | komik pop | merah, biru, kuning | sebahagian panel
+- P0387-PatchworkQuilt: patchwork quilt blocks of court designs | kain beralun, blok bertukar cahaya | pameran kraf | serong | kain perca | merah jambu lama, biru, krim | full frame
+- P0388-KiteFestival: paddle shaped kites over beach courts | layang-layang menari dengan ekor | pantai festival | bawah | cat minyak | biru, merah, kuning | langit
+- P0389-BallArch: entrance arch built of pickleballs at festival gate | bola berputar berkilau, pintu gerbang | pintu masuk festival | hadapan | 3D lembut | pic, kuning, mint | tengah
+- P0390-ParadeFloat: carnival parade float with giant paddle and flowers | kenderaan hias bergerak, bunga berputar | jalan kota | sisi | boneka kertas | magenta, emas, tosca | langit
+- P0391-FerrisBalls: ferris wheel whose cabins are pickleballs | roda berputar, kabin kekal tegak | tapak pesta senja | sisi | siluet | oren, ungu | kiri
+- P0392-LemonadeStand: courtside lemonade stand with pouring jug | jus menuang, lemon berputar | taman komuniti | hadapan | gaya 1950-an | kuning, putih, biru | langit
+- P0393-KnockoutBracket: empty knockout bracket lines lighting toward champion cup | garis bercahaya maju ke trofi | grafik siaran | hadapan | infografik | navy, emas, sian | kotak
+- P0394-VenueMap: folded paper venue map with pins and dotted route | pin melompat, laluan mengalir | meja sukarelawan | atas serong | peta kertas | krim, hijau, merah | sudut
+- P0395-ChromeLiquid: liquid chrome morphing into pickleball orb | permukaan krom beralun | latar studio | hadapan | krom cecair | perak, ungu, biru | tepi
+- P0396-GradientOrbs: y2k grainy gradient blobs with translucent ball | tompok gradien bergerak | latar moden | hadapan | gradien mesh | pic, lilac, lime | kiri
+- P0397-SandDrawing: raked sand drawing of court and spiral ball | garis pasir terbentuk di belakang bola | taman zen | atas | seni pasir | pasir, arang | kanan
+- P0398-VoxelPark: voxel community sports park with tiny courts | air pancut, pokok, bola voxel | taman mini | isometrik | voxel | hijau, biru, oren | atas
+- P0399-KineticMobile: modernist kinetic mobile with paddle and ball plates | lengan mengimbang berputar perlahan | galeri | hadapan | arca kinetik | merah, hitam, kuning, putih | bawah
+- P0400-FestivalFinale: closing night fireworks reflected on wet court | bunga api berbentuk bola berlubang | gelanggang malam | rendah | partikel canvas | hitam, emas, lime, pink | tengah

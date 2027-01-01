@@ -1,0 +1,51 @@
+# sport-06: pickleball rali dan fizik (P0251–P0300)
+- P0251-DinkArc: soft dink trajectory crossing low net in championship final | bola melengkung ke kiri kanan dengan jejak titik | gelanggang akhir | elevasi sisi | flat grafik | hijau tua, lime | atas
+- P0252-MoonLob: sky high lob silhouetted by giant moon | bola naik melepasi bulan dan turun | malam kejohanan | sisi luas | siluet | biru malam, krim | kiri
+- P0253-StrobeBounce: stroboscopic multiple exposure bouncing ball | deretan imej bola menyala satu demi satu | studio gelap | sisi | fotografi strobo | hitam, kuning | atas
+- P0254-BallMachine: automatic ball feeder machine firing practice balls | roda pelontar berputar, bola keluar berkala | gelanggang latihan | tiga suku | realistik vektor | oren, arang, biru | kanan
+- P0255-MatchPoint: ball teetering on net tape at match point | bola bergoyang atas pita, lampu sorot berdenyut | arena akhir | makro hadapan | dramatik sinematik | hitam, kuning | kiri kanan
+- P0256-GhostPaddles: two levitating paddles rallying by themselves | paddle mengayun, bola berulang-alik | gelanggang indah | sisi serong | perspektif vektor | teal, koral | atas
+- P0257-SpinAirflow: wind tunnel smoke streamlines around spinning perforated ball | garis aliran melengkung, bola berputar | makmal terowong angin | sisi | visualisasi sains | hitam, sian ke merah | atas
+- P0258-AroundPost: around the post winning curve beyond net post | bola melengkung luar tiang, jejak | gelanggang akhir | udara tegak | infografik | biru, kuning | bawah
+- P0259-LineDust: ball kissing sideline with puff of dust | bola cecah garisan, debu gelang mengembang | gelanggang | makro rendah | makro | hijau, putih | atas
+- P0260-CoachChalkboard: coach strategy chalkboard with arrows and shot arcs | anak panah kapur dilukis berulang | bilik taktik | hadapan | kapur | papan hijau | tepi
+- P0261-SmashBurst: overhead smash impact comic explosion | paddle memukul, letusan bintang berdenyut | poster aksi | dekat | komik pop | merah, kuning, sian | tepi
+- P0262-SpiralFunnel: coin funnel well with balls spiralling inward | bola mengelilingi corong makin laju | galeri aktiviti event | atas serong | render 3D canvas | putih, pelbagai neon lembut | sudut
+- P0263-PracticeWall: painted practice wall with repeated rebound marks | bola melantun dinding, cincin muncul | taman kota | hadapan | tekstur mural | terakota, biru | kiri
+- P0264-BallSquash: ultra slow compression of plastic ball on paddle face | bola leper lalu kembali, gelombang kejut | studio | makro sisi | makro | grafit, kuning | kanan
+- P0265-LandingHeatmap: broadcast shot placement heatmap glowing on court | titik panas berdenyut, bola mendarat | analitik siaran | serong | visualisasi data | navy, merah, kuning | atas
+- P0266-RobotRally: two industrial robot arms playing pickleball exhibition | lengan berayun memukul bola | pameran teknologi | sisi | blueprint | biru, putih | atas
+- P0267-BallCradle: newtons cradle built of pickleballs | bola hujung berayun bergilir | meja trofi | hadapan | render kilat | krim, kuning, krom | atas
+- P0268-EndlessStairs: impossible penrose stair with ball hopping forever | bola menuruni tangga tak berkesudahan | tangga arena khayalan | isometrik | isometrik | pastel ungu, limau | tepi
+- P0269-DominoPaddles: curved line of standing paddles toppling like dominoes | jatuh beralun kemudian bangun semula | lantai gelanggang | serong atas | flat grafik | merah, putih, biru | tengah
+- P0270-LaserCrosscourt: crosscourt laser beams weaving over dark court | pancaran bertukar arah, titik bola | arena malam | serong | neon | hitam, hijau, magenta | atas
+- P0271-WindsockDrift: windsock and drifting ball on gusty tournament day | sarung angin mengembang, bola terpesong | tepi laut berangin | sisi | cat air | biru kelabu, oren | langit
+- P0272-ServeTargets: serving challenge cones knocked and popping back | bola kena kon, kon jatuh bangun | pertandingan servis | belakang | papercut | oren, teal | atas
+- P0273-MarbleRun: wooden marble run carrying tiny pickleballs | bola bergolek melalui laluan zigzag dan roda | dinding permainan event | hadapan | mainan kayu | kayu, warna asas | tepi
+- P0274-AirLevitation: fan jet levitating a pickleball inside clear tube | bola terapung naik turun berputar | demo sains | hadapan | keratan rentas | ungu tua, kuning | kanan
+- P0275-MetronomePaddle: metronome with paddle arm timing the rally | lengan berayun, bola kiri kanan | meja studio | hadapan | art deco | hitam, emas, hijau | tepi
+- P0276-PlanetBall: colossal perforated ball rotating like a planet with light inside | berputar perlahan, sinar keluar lubang | angkasa | dekat separuh | cahaya volumetrik | ungu, kuning | kiri
+- P0277-PopupHoles: balls popping from arcade court holes | bola melompat keluar masuk mengikut irama | gerai arked event | atas serong | claymation | pink, lime, biru | atas
+- P0278-RallyRibbon: silky ribbon tracing entire rally path | reben mengalir sepanjang laluan | ruang putih | tiga suku | reben 3D | putih, gradien hijau-biru | tepi
+- P0279-SkippingBall: ball skimming over mirror lake leaving rings | lompat-lompat, riak berkembang | tasik subuh | sisi rendah | gradien minimal | pic, biru | langit
+- P0280-NetCordRoll: ball rolling along full length of net cord | bola bergolek atas pita, jaring melendut | arena | hadapan panjang | line art | putih, hitam, lime | atas
+- P0281-PinballCourt: pinball machine themed as pickleball court | bola memantul bumper menyala, flipper bentuk paddle | mesin arked | atas | retro arked | merah, sian, emas | full frame
+- P0282-GravityRally: figure eight orbit around two planet paddles | bola mengikut laluan infiniti | angkasa | hadapan | spirograf | indigo, oren | tepi
+- P0283-CometServe: serve streaking like a comet above night stadium | ekor partikel mengalir | langit stadium | sisi | partikel canvas | biru gelap, putih panas | bawah
+- P0284-BalanceScale: brass balance scale weighing ball against feather | dulang naik turun | makmal peralatan rasmi | hadapan | ukiran antik | sepia, hijau pudar | tepi
+- P0285-BallRain: hundreds of balls raining and bouncing on show court | hujan bola melantun | arena pembukaan | serong | partikel canvas | biru, kuning | atas
+- P0286-LineReplay: electronic line call replay zoom with bounce ellipse | bola menghampiri garisan, elips tanda muncul | siaran | dekat rendah | wireframe | kelabu, hijau, merah | kiri
+- P0287-PlasticineRally: plasticine modelling clay court with stop motion volley | bola liat bergerak berlangkah | meja | serong | stop-motion | warna liat | atas
+- P0288-PixelVolley: eight bit one on one volley with power bar | bola pixel, percikan, bar cas | gelanggang malam | sisi | pixel art | navy, lime, pink | atas
+- P0289-ForceVectors: physics diagram of lift drag and gravity on topspin ball | anak panah berubah panjang ikut laluan | kertas graf | sisi | nota lakaran | kertas krim, dakwat biru | kiri
+- P0290-CatapultLob: wooden catapult flinging balls over castle style net | lengan melontar dan kembali | padang festival | sisi | ukiran kayu | perang, krim, hijau | langit
+- P0291-GyroscopeSpin: brass gyroscope rings around spinning ball | tiga gelang berputar paksi berlainan | podium gelap | hadapan | render kilat | tembaga, kuning | kiri
+- P0292-TrianglePass: three paddles passing in triangular drill | bola bergerak segi tiga, garis menyala | latihan pagi | udara tegak | abstrak geometri | krim, merah, biru | sudut
+- P0293-HandsBattle: lightning fast kitchen line volley blur between two paddle faces | bola kabur laju antara paddle | garis dapur | dekat sisi | garis laju | oren, putih, hitam | atas bawah
+- P0294-ShadowTheatre: lamp cast shadow puppets of paddles rallying | bayang bergerak di skrin kain | pentas wayang | hadapan | wayang kulit | amber, perang tua | atas
+- P0295-LongExposure: long exposure light painting of ball through night court | jalur cahaya melilit mengalir | gelanggang malam | serong | light painting | hitam, emas, biru | atas
+- P0296-FilmStrip: sports film strip frames showing bounce sequence | jalur filem bergerak mendatar | bilik siaran | hadapan | filem vintaj | sepia, hitam | tepi
+- P0297-BucketToss: balls arcing into wire collection basket | bola melengkung masuk bakul satu demi satu | tepi gelanggang | sisi | gouache | hijau sage, kuning | kiri
+- P0298-MirrorVolley: kaleidoscope reflections of paddles and ball | pola bercermin berputar | abstrak | pusat | kaleidoskop | pelbagai permata | full frame
+- P0299-EdgeBalance: ball spinning atop vertical paddle edge | bola berputar seimbang, paddle bergoyang kecil | podium pertunjukan | hadapan | low-poly | merah jambu, teal | tepi
+- P0300-DotRace: two columns of scoring lamps racing to eleven dots | titik menyala bergilir, bola penunjuk naik | papan mata arena | hadapan | papan lampu | hitam, amber, hijau | tengah

@@ -1,0 +1,51 @@
+# sport-07: pickleball trofi, peralatan, haiwan (P0301–P0350)
+- P0301-BallTrophy: gold cup cradling perforated ball on tournament plinth | trofi berputar, kilau bergerak | pentas anugerah | hadapan | render kilat | emas, hijau tua | kiri kanan
+- P0302-PaddleMedals: paddle shaped medals swaying on ribbons | tiga pingat berayun | rak anugerah | hadapan | logam grafik | emas perak gangsa, navy | atas
+- P0303-PaddleAnatomy: pickleball paddle exploded into carbon skin and polymer core | lapisan terpisah dan bercantum | studio | tiga suku | exploded view | grafit, putih, lime | kanan
+- P0304-BallMolding: injection molding press forming half shells | acuan membuka menutup, separuh bola jatuh ke tali sawat | kilang rasmi | sisi | keratan rentas | kelabu, kuning | atas
+- P0305-CoreHoneycomb: polypropylene honeycomb core cells under raking light | cahaya menyapu sel heksagon, denyut getaran | dalam paddle | makro | makro | biru ais, putih | full frame
+- P0306-GripWrap: overgrip tape winding around handle | pita melilit pemegang, pemegang berputar | meja bengkel event | dekat | line art | koral, hitam, krim | kiri
+- P0307-BagPacking: duffel bag swallowing gear for tournament trip | barang melompat masuk beg | bilik hotel | hadapan | flat grafik | teal, mustard | atas
+- P0308-DotScoreboard: portable flip scoreboard with dots instead of digits | kepingan berputar flip-flop | meja pengadil | hadapan | mekanikal 2.5D | hitam, putih, merah | tepi
+- P0309-GherkinDuel: two comic gherkins with paddles rallying over toothpick net | timun jeruk mengayun | papan keju | sisi | kartun | hijau, kuning | atas
+- P0310-BrineJar: glass jar of brine with floating pickleballs and dill | bola terapung naik turun, gelembung | kaunter dapur kelab | hadapan | realistik vektor | hijau zaitun, kuning | kanan
+- P0311-DuckDoubles: four ducks playing doubles at pond court | itik mengibas paddle dengan sayap | tepi kolam | serong | papercut | biru, kuning, putih | atas
+- P0312-KittenSwat: playful kitten swatting a holed ball | kucing menepis, bola berayun balik | lantai gelanggang | sisi rendah | cat air | jingga, krim | kanan
+- P0313-PaddleWall: pro shop pegboard display of colorful paddles | paddle miring bergilir, lampu menyapu | kedai kejohanan | hadapan | corak | pelbagai, kayu | full frame
+- P0314-HoleDrilling: indexing rig drilling holes around ball sphere | gerudi masuk keluar, bola berputar mengikut langkah | kilang | sisi | blueprint | biru, putih, kuning | kiri
+- P0315-CarbonLoom: carbon fiber tows weaving into twill face sheet | benang hitam bersilang | kilang komposit | makro serong | tekstil teknikal | hitam, grafit, lime | tepi
+- P0316-HeatPress: hydraulic hot press bonding paddle panels | plat turun naik, wap | kilang | hadapan | isometrik | merah bara, kelabu | kiri
+- P0317-CourtShoes: pair of court shoes shuffling sideways by themselves | kasut melangkah sisi, garis decit | gelanggang akhir | rendah | komik pop | lime, ungu | atas
+- P0318-VisorShades: sun visor and sunglasses reflecting a passing rally | pantulan bola melintas kanta | meja pemain tepi pantai | still life | gouache | pasir, sian, koral | kiri
+- P0319-IcedBottle: condensation covered sports bottle beside paddle | titisan mengalir, ais berpusing | bangku pemain | dekat | makro | biru sejuk, oren | kanan
+- P0320-BallLaundry: front load washer tumbling dirty pickleballs | bola berguling dalam dram sabun | bilik sokongan | hadapan | retro poster | pink, aqua, kuning | tepi
+- P0321-PickupTube: ball retriever tube swallowing balls in row | tiub turun, bola naik dalam tiub | gelanggang latihan | sisi | keratan rentas | oren, lutsinar, biru | kanan
+- P0322-NetKnotting: netting shuttle needle tying mesh knots | jarum bergerak, simpulan terbentuk | bengkel jaring | dekat | benang dan simpulan | rami, navy | tepi
+- P0323-BounceLab: certification drop tower measuring rebound height | bola jatuh melantun sebelah skala garis | makmal pengesahan | hadapan | infografik | putih, sian, oren | kiri
+- P0324-WeighStation: digital-free needle scale checking paddle weight | jarum naik turun, paddle dipasang | semakan peralatan | hadapan | gaya 1950-an | krim, merah, tosca | tepi
+- P0325-PlywoodVintage: sixties plywood paddle and wooden crate attic relic | habuk dalam cahaya, paddle bersandar, labah-labah | loteng | still life | ukiran kayu | perang, emas | kiri
+- P0326-FrogLob: tree frog lobbing ball from lily pad | katak memukul, teratai beriak | paya | sisi | claymation | hijau, magenta | atas
+- P0327-SquirrelStash: squirrel stuffing balls into oak hollow | tupai memasukkan bola satu demi satu | pokok oak | dekat | bordir | perang, hijau, kuning | kanan
+- P0328-PenguinTeam: penguin squad practicing volleys on ice floe court | penguin condong memukul, aurora | ais kutub | luas | low-poly | biru, putih, oren | langit
+- P0329-HedgehogRoll: hedgehog curling up beside rolling ball | landak bergolek bersama bola | padang rumput | sisi | bulu garis dakwat | perang, lumut | atas
+- P0330-KingPickle: crowned pickle on throne with scepter paddle | mahkota berkilau, jubah beralun, bola mengelilingi | dewan takhta juara | hadapan | karikatur diraja | ungu, emas, hijau | tepi
+- P0331-VeggieFinal: pickle versus tomato grand final match | sayur mengayun, bola berulang | gelanggang papan pemotong | sisi | pop flat | merah, hijau, krim | atas
+- P0332-PrintedTrophy: 3d printer building geometric paddle award layer by layer | kepala cetak bergerak, trofi naik | makmal pembuat | hadapan | wireframe | arang, oren | kiri
+- P0333-LockerBench: locker bay with swinging doors and gear | pintu loker membuka bergilir | bilik persalinan | hadapan | flat grafik | biru laut, kuning | atas
+- P0334-ColorSorter: optical sorter routing orange and yellow balls | pintu pengalih, bola ke lorong warna | kilang | serong | isometrik | kelabu, oren, kuning, hijau | atas
+- P0335-GearVending: vending machine dispensing paddles and balls | lingkaran berputar, barang jatuh | lobi arena | hadapan | lampu arked | magenta, sian | tepi
+- P0336-MedalMint: coin press striking medals with ball relief | penekan turun, pingat keluar | kilang pingat | sisi | steampunk | tembaga, perang | kiri
+- P0337-RosetteRibbon: pleated award rosette unfolding around ball centre | lipatan berkembang berputar | latar juara | hadapan | papercut | biru, putih, emas | tepi
+- P0338-GritTexture: raw carbon grit catching ball spin under microscope | butiran bergetar, bola melintas | makmal permukaan | makro melampau | partikel canvas | hitam, perak, kuning | atas
+- P0339-PaddleBand: festival band of paddle guitars and ball drums | alat muzik bergoyang, not bulat | pentas event | hadapan | kartun retro | oren, ungu, krim | atas
+- P0340-TurtleNet: turtle with net stretched over shell carrying match | penyu berjalan, bola melompat di belakang | pantai | sisi | mozek | turquoise, pasir | langit
+- P0341-OctopusPaddles: octopus juggling eight paddles | lengan beralun, bola berkeliling | arena bawah laut | hadapan | kaca warna | biru tua, koral | tepi
+- P0342-ElephantServe: elephant serving ball with trunk | belalai melambung bola dan memukul | savana | sisi | woodblock | kelabu ungu, jingga | langit
+- P0343-TossedSalad: wooden salad bowl tossing cucumber slices and pickleballs | bahan melambung dan jatuh | dapur jamuan kelab | sisi | gouache | hijau, kuning, kayu | atas
+- P0344-BrineBarrel: oak barrel winner fountain of pickles and balls | pancutan jeruk keluar masuk | pesta kemenangan | hadapan | partikel canvas | perang, hijau | atas
+- P0345-BallRecycling: cracked balls shredded and reborn through loop machine | kitaran bola pecah ke pelet ke bola baru | kilang hijau | bulatan atas | infografik | hijau, putih, kuning | tengah
+- P0346-GiftPaddle: gift box opening to raise a shiny paddle prize | penutup terangkat, paddle naik berputar | meja hadiah | hadapan | render kilat | merah, emas | tepi
+- P0347-TrophyCabinet: illuminated glass cabinet of club awards | lampu rak menyala bergilir, pantulan | rumah kelab | hadapan | cahaya volumetrik | mahogani, emas | kanan
+- P0348-SprayStencil: airbrush spraying stencil art on blank paddle | semburan warna bergerak, stensil terangkat | studio seni | atas | airbrush | putih, magenta, biru | kiri
+- P0349-SnailShell: snail whose shell is a pickleball crossing baseline | siput bergerak, jejak berkilat, cengkerang berputar | garis belakang | sisi makro | 3D lembut | hijau mint, kuning | atas
+- P0350-PickleParade: marching pickles carrying champion cup | jeruk berbaris beralun | jalan kemenangan | sisi | boneka kayu | hijau, merah, emas | langit

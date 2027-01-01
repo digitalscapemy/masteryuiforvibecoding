@@ -1,0 +1,41 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+
+type A = any;
+const arr = (n: number, f: A) => Array.from({length: n}, (_, i) => f(i));
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const ease = (k: number) => { const c = cl(k); return c * c * (3 - 2 * c); };
+/** Naik licin 0→1 antara fasa a dan b. */
+const win = (t: number, a: number, b: number) => ease((t - a) / (b - a));
+/** Naik a→b, kekal, turun c→d. */
+const hold = (t: number, a: number, b: number, c: number, d: number) => win(t, a, b) * (1 - win(t, c, d));
+const mix = (p: string, q: string, k: number) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(p.slice(i, i + 2), 16) * (1 - cl(k)) + parseInt(q.slice(i, i + 2), 16) * cl(k)).toString(16).padStart(2, '0')).join('');
+const S = ({bg = '#000', children}: A) => <AbsoluteFill style={{background: bg}}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>{children}</svg></AbsoluteFill>;
+const RG = ({id, s, o, c = [0.5, 0.5, 0.5]}: A) => <radialGradient id={id} cx={c[0]} cy={c[1]} r={c[2]}>{s.map((k: A, i: number) => <stop key={i} offset={Array.isArray(k) ? k[0] : i / (s.length - 1)} stopColor={Array.isArray(k) ? k[1] : k} stopOpacity={Array.isArray(k) ? k[2] ?? 1 : o ? o[i] : 1} />)}</radialGradient>;
+const R = ({f, o, ...p}: A) => <rect x={0} y={0} width={W} height={H} fill={f} opacity={o} {...p} />;
+const ell = (x: number, y: number, a: number, b: number, r = 0) => { const c = Math.cos(r) * a, s = Math.sin(r) * a, d = (r * 180) / Math.PI; return `M${(x - c).toFixed(1)} ${(y - s).toFixed(1)}A${a.toFixed(1)} ${b.toFixed(1)} ${d.toFixed(0)} 1 1 ${(x + c).toFixed(1)} ${(y + s).toFixed(1)}A${a.toFixed(1)} ${b.toFixed(1)} ${d.toFixed(0)} 1 1 ${(x - c).toFixed(1)} ${(y - s).toFixed(1)}Z`; };
+/** Lubang bola pickleball (n = 40 luar, 26 dalam dewan) pada sfera yang diputar a (menegak) dan b (mendatar). */
+const holesD = (x: number, y: number, r: number, a = 0, b = 0, n = 40, hr = 0.115) => arr(n, (i: number) => {
+  const v = 1 - (2 * (i + 0.5)) / n, q = Math.sqrt(1 - v * v), th = i * 2.399963 + a, X = q * Math.cos(th), Z0 = q * Math.sin(th), Y = v * Math.cos(b) - Z0 * Math.sin(b), Z = v * Math.sin(b) + Z0 * Math.cos(b);
+  return Z < 0.08 ? '' : ell(x + X * r * 0.985, y + Y * r * 0.985, Math.max(0.1, r * hr * Z), r * hr, Math.atan2(Y, X));
+}).join('');
+const Ball = ({x = 0, y = 0, r = 40, c = '#d9f03a', a = 0, b = 0, n = 40, hole, flat, line, o}: A) => { const id = 'bl' + c.slice(1), d = holesD(x, y, r, a, b, n); return (
+  <g opacity={o}>{!flat && <RG id={id} s={[mix(c, '#ffffff', 0.75), mix(c, '#ffffff', 0.15), c, mix(c, '#1a1408', 0.45)]} c={[0.36, 0.3, 0.75]} />}
+    <circle cx={x} cy={y} r={r} fill={flat ? c : `url(#${id})`} stroke={line} strokeWidth={line ? r * 0.07 : 0} />
+    {!flat && <path d={d} fill={mix(c, '#ffffff', 0.55)} transform={`translate(${r * 0.014} ${r * 0.02})`} />}
+    <path d={d} fill={hole ?? mix(c, '#1c1a08', 0.72)} /></g>); };
+
+const RT = [[1560, 930], [1560, 830], [1400, 800], [1240, 790], [1200, 700], [1210, 590], [1090, 540], [930, 520], [880, 420], [900, 310], [1010, 260], [1180, 250], [1330, 260], [1460, 300]];
+export const P0394VenueMap = () => {
+  const t = fr(useT() + 0.5), n = 420, pth = arr(n, (i: number) => { const v = (i / (n - 1)) * (RT.length - 1), a = Math.min(RT.length - 2, Math.floor(v)), f = v - a, g = (k: number) => RT[Math.max(0, Math.min(RT.length - 1, k))], h = (q: number) => 0.5 * (2 * g(a)[q] + (g(a + 1)[q] - g(a - 1)[q]) * f + (2 * g(a - 1)[q] - 5 * g(a)[q] + 4 * g(a + 1)[q] - g(a + 2)[q]) * f * f + (3 * g(a)[q] - g(a - 1)[q] - 3 * g(a + 1)[q] + g(a + 2)[q]) * f * f * f); return [h(0), h(1)]; }), k = ease(win(t, 0.05, 0.62)), fo = 1 - win(t, 0.9, 0.99), hd = pth[Math.min(n - 1, Math.floor(k * (n - 1)))];
+  const ct = (x: number, y: number, r: number, c: string, c2: string, key: A) => <g key={key} transform={`translate(${x} ${y}) rotate(${r})`}><rect x={-92} y={-50} width={184} height={100} rx={4} fill={c2} /><rect x={-77} y={-35} width={154} height={70} fill={c} /><path d="M-77 -35H77V35H-77ZM-24.5 -35V35M24.5 -35V35M-77 0H-24.5M24.5 0H77" stroke="#fff" strokeWidth={4} fill="none" /><path d="M0 -44V44" stroke="#22344a" strokeWidth={5} /></g>, tree = (x: number, y: number, s: number, i: A) => <g key={i} transform={`translate(${x} ${y}) scale(${s * (1 + 0.03 * wave(t, 2, (x % 97) / 97))})`}><circle cx={5} cy={7} r={28} fill="#3f6a4a" opacity={0.3} /><circle r={28} fill="#5fa86a" /><circle cx={-7} cy={-7} r={15} fill="#8fcf8a" /></g>;
+  const pin = (x: number, y: number, c: string, h: number, s: number, key: A) => <g key={key} transform={`translate(${x} ${y})`}><ellipse rx={24 * s * (1 - h / 120)} ry={9 * s * (1 - h / 120)} fill="#2b3a30" opacity={0.35} /><g transform={`translate(0 ${-h}) scale(${s})`}><path d="M0 0C-14 -40 -50 -58 -50 -98A50 50 0 0 1 50 -98C50 -58 14 -40 0 0Z" fill={c} /><circle cy={-98} r={34} fill="#fff" /><circle cy={-98} r={27} fill="#f4e53a" /><path d={holesD(0, -98, 24, t * TAU, 0.4, 14, 0.17)} fill="#8a6a10" /></g></g>;
+  const ar = hold(t, 0.6, 0.68, 0.86, 0.95);
+  return <S bg="#4f8fa8"><defs><RG id="bg" s={['#6fb0c4', '#3f7f98', '#2a5c74']} /><clipPath id="mp"><path d="M620 90L900 50L1180 90L1460 50L1760 90V990L1460 1030L1180 990L900 1030L620 990Z" /></clipPath></defs><R f="url(#bg)" /><path d="M620 90L900 50L1180 90L1460 50L1760 90V990L1460 1030L1180 990L900 1030L620 990Z" fill="#12303f" opacity={0.35} transform="translate(16 26)" />
+    <g clipPath="url(#mp)"><rect x={600} y={30} width={1200} height={1020} fill="#cfe8b0" /><path d="M600 700Q760 640 800 780T1000 960T1100 1060H600Z" fill="#7fcbe4" /><path d="M600 726Q744 668 780 796T980 980T1060 1060" stroke="#fff" strokeWidth={6} fill="none" opacity={0.7} strokeDasharray="40 26" strokeDashoffset={-t * 132} /><path d="M1560 1060V830Q1480 800 1240 790Q1180 740 1210 590Q1000 540 930 520Q860 420 900 310Q1020 240 1180 250T1480 300L1800 330M1210 590Q1420 570 1800 600M930 520L600 500" stroke="#f6ecd0" strokeWidth={54} fill="none" strokeLinejoin="round" /><path d="M1560 1060V830Q1480 800 1240 790" stroke="#fff" strokeWidth={4} fill="none" strokeDasharray="18 16" />
+      {ct(1480, 190, 0, '#2f7fc4', '#8fc4e0', 'a')}{ct(1690, 200, 0, '#ff8a5a', '#ffd0a8', 'b')}{ct(1450, 460, 0, '#3fa88a', '#a8e0c4', 'c')}{ct(1660, 470, 0, '#8f6ac4', '#d0b8ec', 'd')}{ct(740, 380, 90, '#e0566a', '#ffc0c4', 'e')}{ct(1040, 400, 0, '#2f7fc4', '#8fc4e0', 'f')}<path d="M1330 650h250v110h-250Z" fill="#e8c48a" /><path d="M1330 650h250l-40 44h-170Z" fill="#d9694a" /><path d="M1330 760h250l-40 -40h-170Z" fill="#c4553a" /><circle cx={980} cy={700} r={74} fill="#f4dca0" /><circle cx={980} cy={700} r={46} fill="#9fd8ec" /><circle cx={980} cy={700} r={20 + 8 * wave(t, 3)} fill="none" stroke="#fff" strokeWidth={5} />{[[680, 150], [760, 190], [850, 140], [1010, 150], [1100, 140], [1240, 150], [690, 580], [790, 600], [1300, 430], [1310, 510], [1100, 860], [1180, 900], [1270, 880], [1380, 900], [1460, 940], [1680, 700], [1710, 780], [1660, 880], [1710, 950], [830, 640]].map(([x, y], i) => tree(x, y, 0.9 + (i % 3) * 0.2, i))}
+      <path d="M620 90L900 50V1030L620 990ZM1180 90L1460 50V1030L1180 990Z" fill="#12303f" opacity={0.1} /><path d="M900 50L1180 90V990L900 1030ZM1460 50L1760 90V990L1460 1030Z" fill="#fff" opacity={0.13} /><path d="M900 50V1030M1180 90V990M1460 50V1030" stroke="#8aa070" strokeWidth={3} opacity={0.6} /></g>
+    <path d={pth.filter((_: A, i: number) => i % 10 === 0 && i / (n - 1) <= k).map(([x, y]: A) => ell(x, y, 8, 8)).join('')} fill="#e5322a" opacity={fo} />{pin(1560, 930, '#2f7fc4', 0, 0.75, 'p0')}{pin(740, 380, '#3fa88a', 16 * Math.abs(wave(t, 2)), 0.62, 'p1')}{pin(1660, 470, '#ff8a3a', 16 * Math.abs(wave(t, 2, 0.25)), 0.62, 'p2')}<g opacity={fo * (1 - ar)}><circle cx={hd[0]} cy={hd[1]} r={25} fill="#fff" /><Ball x={hd[0]} y={hd[1]} r={21} flat c="#f4e53a" hole="#8a6a10" a={k * 30} n={16} hr={0.16} /></g><circle cx={1480} cy={196} r={40 + 70 * fr(t * 3)} fill="none" stroke="#e5322a" strokeWidth={7} opacity={ar * (1 - fr(t * 3))} /><g opacity={Math.min(1, ar * 3)}>{pin(1480, 200, '#e5322a', 90 * (1 - ar) + 12 * Math.abs(wave(t, 3)) * ar, 1.15, 'p3')}</g></S>;
+};
