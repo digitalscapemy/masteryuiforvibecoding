@@ -1,0 +1,51 @@
+# sport-05: pickleball event, venue (P0201–P0250)
+- P0201-HangarCourt: pickleball championship court inside an aircraft hangar | pintu besi besar membuka dan menutup, cahaya siang menyapu lantai | hangar kapal terbang | satu titik lenyap | perspektif vektor | biru keluli, oren senja | atas
+- P0202-RooftopCourt: skyscraper rooftop pickleball court at dusk | lampu tingkap berkelip, bola melantun, kipas bumbung berputar | bumbung kota | isometrik | isometrik | ungu, koral | kiri
+- P0203-SeasideCourt: coral coast pickleball court beside surf | ombak berbuih naik turun pantai, bayang palma | tepi laut | atas ke bawah | gouache | turquoise, pasir | kanan pasir
+- P0204-ArenaSpotlights: indoor championship arena with crossing moving head beams | enam lampu menyapu gelanggang | arena dewan | sudut rendah | cahaya volumetrik | hitam, magenta, sian | tengah atas
+- P0205-LinePainting: line marking cart painting fresh white pickleball court stripes | kereta cat bergerak, garisan muncul di belakangnya | gelanggang baru | atas ke bawah serong | flat grafik | hijau, biru | kiri
+- P0206-FloodlightMoths: park floodlight pole with circling moths over night court | rama-rama mengelilingi lampu, kon cahaya | taman malam | sisi | siluet | biru malam, kuning | kiri
+- P0207-SnowBubble: inflatable air dome tennis-style pickleball hall in snowfall | kubah bernafas, salji jatuh | padang bersalji | keratan rentas | keratan rentas | putih, jingga hangat | langit
+- P0208-DuneCourt: desert dune pickleball court with bedouin style shade | pasir ditiup, kain teduh beralun | gurun | tiga suku tinggi | cat air | terakota, krim | langit
+- P0209-TapeRoll: masking tape roll laying temporary court line on school gym parquet | gulungan tape bergolek meninggalkan garisan | gimnasium sekolah | makro rendah | makro | kayu madu, tape biru | atas
+- P0210-ShipDeck: ocean liner sports deck with pickleball net | horizon condong, asap cerobong, laut beralun | dek kapal | belakang kapal | retro poster | navy, krim, merah | langit
+- P0211-TentVillage: exhibitor marquee village around tournament grounds | panji kosong berkibar pada puncak khemah | padang kejohanan | isometrik papercut | papercut | pastel | kanan bawah
+- P0212-PortableNet: folding portable net frame assembling itself | tiub bersambung, jaring terbuka kemudian berlipat | studio kosong | hadapan | line art | hitam atas krim | atas
+- P0213-SurfaceLayers: acrylic court surfacing layers floating apart | lapisan asfalt, kusyen, akrilik, garisan terpisah dan bercantum | studio | paparan pecah | exploded view | kelabu, biru, hijau | kanan
+- P0214-SixteenCourts: complex of sixteen courts with simultaneous bouncing balls | bola di setiap gelanggang bergerak ikut irama | kompleks kejohanan | udara tegak | minimal corak | biru, oren | full frame
+- P0215-FoldingSeats: empty stadium folding seats flipping in a wave | kerusi lipat turun naik beralun | tribun | hadapan | flat grafik | merah, arang | atas
+- P0216-BroadcastCamera: television broadcast camera panning beside courtside | kamera pan, lampu tally, skrin kecil | tepi gelanggang | bahu kamera | siluet | biru teal, merah | kanan
+- P0217-RainSqueegee: foam roller squeegee pushing rainwater off the court | roller menolak air, pantulan beriak | gelanggang selepas hujan | rendah | realistik vektor | kelabu biru, hijau | atas
+- P0218-LanternGarden: japanese garden evening court with stone lanterns and pine | kabus, cahaya tanglung batu, bola melantun | taman Jepun | sisi | woodblock | indigo, aprikot | langit
+- P0219-BallroomCourt: gilded palace ballroom converted to exhibition court | chandelier berputar berkilau, pantulan lantai | istana | simetri | art nouveau | emas, hijau botol | tengah
+- P0220-VineyardCourt: hillside vineyard court at golden hour | bayang awan melalui baris anggur, daun | ladang anggur | bukit | cat minyak | emas, zaitun | langit
+- P0221-AlpineCourt: cliff edge mountain court above sea of clouds | awan mengalir di bawah tebing, helang | pergunungan | luas | low-poly | biru ais, merah jambu | langit
+- P0222-LoftSkylight: brick warehouse loft court with dusty skylight shafts | debu terapung dalam lajur cahaya, jentera gear dinding | gudang bata | tepi | perspektif vektor | bata, teal | kiri
+- P0223-MallAtrium: shopping mall atrium popup court seen from upper floors | eskalator bergerak, lif kaca naik turun | atrium | tembus tingkat dari atas | perspektif vektor | putih, koral, biru | tengah gelanggang
+- P0224-UnderpassCourt: urban court under concrete flyover | jalur lampu kereta lalu di atas, hujan pinggir | bawah jejambat | rendah | halftone komik | kuning, hitam, sian | dinding
+- P0225-BambooPavilion: open bamboo pavilion court during tropical downpour | hujan tirai dari bumbung, daun pisang bergoyang | kampung tropika | hadapan | cat air | hijau, perang | bumbung
+- P0226-ChalkDriveway: sidewalk chalk drawn mini court on driveway | garisan kapur dilukis kemudian dipudar hujan | laman rumah | atas | kapur | kelabu, pastel | kiri
+- P0227-LedGlassFloor: video glass floor changing illuminated court markings | garisan LED bertukar pola, riak cahaya | arena kaca | serong | neon | hitam, lime | atas
+- P0228-PoolsideCourt: mid century motel pool and pickleball court | air kolam berkerlip, payung berputar | motel gurun | atas serong | retro poster | pink, aqua, mustard | langit
+- P0229-AutumnCourt: leaf strewn municipal court in october wind | daun maple berpusar merentas gelanggang | taman kota | serong | papercut | merah, jingga, hijau tua | kanan
+- P0230-AirshipView: blank advertising airship cruising over outdoor stadium | kapal udara melintas, bayangnya di atas stadium | langit | udara condong | low-poly | biru langit, kuning | langit
+- P0231-VelvetCurtain: velvet stage curtain parting to reveal center court | langsir terbuka tertutup | pentas | hadapan | teater 2.5D | merah baldu, emas | tengah
+- P0232-BannerDrop: tall blank banners unfurling from arena rafters | kain panjang terbuka bergelombang | arena | bawah ke atas | flat grafik | navy, oren, krim | banner
+- P0233-UmpireChair: high umpire chair with revolving parasol | payung berputar, bayang bergerak | tepi gelanggang | sisi | line art | oren, biru | kiri
+- P0234-ParasolCrowd: spectators replaced by dozens of parasols twirling around court | payung berpusing ikut rali | kejohanan musim panas | udara tegak | corak | pelangi lembut, hijau | tengah
+- P0235-TrussRig: stage lighting truss being hoisted above court | rangka naik turun pada motor rantai | dewan | elevasi teknikal | blueprint | biru, putih | kiri
+- P0236-GrandstandBlocks: modular grandstand building itself step by step | blok tribun jatuh pada tempatnya | tapak kosong | isometrik | isometrik | putih, oren, teal | atas kiri
+- P0237-NetShadow: crosshatch mesh shadow sliding over acrylic with one rolling ball | bayang jaring bergerak, bola bergolek | gelanggang tengah hari | makro tegak | makro | biru kobalt, kuning | kanan
+- P0238-CameraDrone: quadcopter filming drone orbiting court | dron terbang lapan angka, kon kamera | gelanggang luar | udara serong | flat grafik | teal, oren | sudut
+- P0239-RetractableRoof: stadium with retractable roof over pickleball court | bumbung membuka, cahaya masuk | stadium | keratan rentas | keratan rentas | indigo, emas | langit
+- P0240-PixelArena: sixteen bit arcade style tournament hall | bola rali, lampu dan penonton blok berkelip | dewan | sisi | pixel art | ungu, sian, lime | atas
+- P0241-PalmConservatory: victorian glasshouse conservatory court among ferns | sinar masuk kaca, pakis bergoyang | rumah kaca | satu titik | stained glass | hijau zamrud, krim | tengah
+- P0242-PlayerTunnel: entrance tunnel with running light strips toward bright court | jalur lampu bergerak ke hadapan | terowong stadium | satu titik | cahaya volumetrik | biru elektrik, putih | tengah
+- P0243-CheckinDesk: tournament check in counter with queue of colorful balls | bola beratur maju ikut pita pembahagi | lobi | hadapan | claymation | pic, hijau mint | dinding
+- P0244-CenterConfetti: winners confetti storm over blue show court | confetti berpusar jatuh dan hilang | arena | serong | partikel canvas | biru, emas | atas
+- P0245-FoamPaddles: giant foam cheering paddles waving from empty stands | paddle busa bergoyang beralun | tribun | hadapan | pop flat | lime, pink, biru | atas
+- P0246-LakeBarge: floating barge court on misty lake with hot air balloons | tongkang terapung, belon udara naik | tasik | luas | cat air | lavender, pic | langit
+- P0247-GeodesicDome: geodesic dome court under starry sky | panel segi tiga menyala bergilir, bintang berputar | bukit malam | hadapan | wireframe | biru tua, jingga | langit
+- P0248-DayCycle: time lapse of sun and shadow passing over one public court | siang ke malam dan kembali, bayang tiang berputar | taman | isometrik | diorama | berubah ikut masa | kiri
+- P0249-TourBus: vintage tournament tour bus with giant ball on roof | bas bergerak, roda berputar, latar lalu | jalan pantai | sisi | gaya 1950-an | krim, tosca, merah | langit
+- P0250-CourtsidePodium: three step podium beside net with hopping balls | tiga bola melompat bergilir, kerlipan | tepi jaring | hadapan rendah | claymation | kuning, biru, putih | atas
