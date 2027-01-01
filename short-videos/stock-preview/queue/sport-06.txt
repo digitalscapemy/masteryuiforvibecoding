@@ -38,3 +38,13 @@ P0287-PlasticineRally
 P0288-PixelVolley
 P0289-ForceVectors
 P0290-CatapultLob
+P0291-GyroscopeSpin
+P0292-TrianglePass
+P0293-HandsBattle
+P0294-ShadowTheatre
+P0295-LongExposure
+P0296-FilmStrip
+P0297-BucketToss
+P0298-MirrorVolley
+P0299-EdgeBalance
+P0300-DotRace
