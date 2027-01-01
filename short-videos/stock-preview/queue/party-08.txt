@@ -38,3 +38,13 @@ C0387-GrandStaircase
 C0388-BallroomFloor
 C0389-PantherCollar
 C0390-GoldenHarp
+C0391-TiffanyLilies
+C0392-GoldworkWreath
+C0393-NeonRose
+C0394-GoldLineRose
+C0395-GoldDustWaves
+C0396-SpeakeasyLounge
+C0397-BlackOrchid
+C0398-GalleryFrames
+C0399-ViolinBow
+C0400-TuftedVelvet
