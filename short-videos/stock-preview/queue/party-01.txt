@@ -28,3 +28,13 @@ C0027-RadialBlast
 C0028-CrossFountains
 C0029-GravityFlip
 C0030-ZeroGravityToys
+C0031-GustStripes
+C0032-SaturnRing
+C0033-GalaxySwirl
+C0034-PartingCurtain
+C0035-LiquidRipples
+C0036-ThreadStitches
+C0037-ClaySprinkles
+C0038-TrajectoryPlan
+C0039-StainedShards
+C0040-WoodVeneerChips
