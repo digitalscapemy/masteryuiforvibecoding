@@ -1,0 +1,17 @@
+import {H, TAU, useT, W} from '../lib';
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const pol = (x: number, y: number, r: number, a: number): [number, number] => [x + r * Math.cos(TAU * a), y + r * Math.sin(TAU * a)];
+const arc = (x: number, y: number, r: number, a: number, b: number) => { const n = Math.max(2, Math.ceil(Math.abs(b - a) * 90)); return 'M' + Array.from({length: n + 1}, (_, i) => pol(x, y, r, lerp(a, b, i / n)).map((v) => v.toFixed(1)).join(' ')).join('L'); };
+const heart = (x: number, y: number, s: number) => `M${x} ${y + s * 0.9}C${x - s * 1.5} ${y - s * 0.1} ${x - s * 0.9} ${y - s * 1.1} ${x} ${y - s * 0.35}C${x + s * 0.9} ${y - s * 1.1} ${x + s * 1.5} ${y - s * 0.1} ${x} ${y + s * 0.9}Z`;
+const LG = ({id, c, x1 = 0, y1 = 0, x2 = 0, y2 = 1, u}: any) => <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+const Sf = ({x, y, w, h, r = 20, d = 40, dy = 24, o = 0.22, c = '#000000'}: any) => <g fill={c} fillOpacity={o / 11}>{[1, 0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3, 0.2, 0.1, 0].map((k) => <rect key={k} x={x - d * k} y={y - d * k + dy} width={Math.max(0, w + 2 * d * k)} height={Math.max(0, h + 2 * d * k)} rx={r + d * k} />)}</g>;
+
+const art = (t: number) => {
+const R = [[440, '#ff7a62', '#ffb199', 0, 1], [960, '#3f7bff', '#8fd0ff', 0.33, 1.16], [1480, '#15b79e', '#a5ecd2', 0.66, 1]];
+return <><defs><LG id="bg" c={['#f5f7fb', '#e4e8f0']} x2={1} /><LG id="hi" c={['#ffffff', '#dfe4ed']} x2={1} /><LG id="lo" c={['#d5dbe6', '#ffffff']} x2={1} />{R.map((r: any, i) => <LG key={i} id={'g' + i} c={[r[2], r[1]]} x2={1} />)}</defs><B x={0} y={0} w={W} h={H} f="url(#bg)" />
+{R.map(([x, c, c2, ph, s]: any, i) => { const k = 0.52 + 0.4 * Math.sin(TAU * (t * (i === 1 ? 2 : 1) + ph)), e = pol(0, 0, 152, -0.25 + k), y = 400; return <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><Sf x={-210} y={-210} w={420} h={420} r={210} d={56} dy={38} o={0.26} c="#8795b0" /><Sf x={-210} y={-210} w={420} h={420} r={210} d={36} dy={-32} o={1} c="#ffffff" /><circle r={210} fill="url(#hi)" /><circle r={186} fill="url(#lo)" /><circle r={182} fill="#e6eaf1" /><path d={arc(0, 0, 152, -0.25, -0.25 + k)} fill="none" stroke={c} strokeOpacity={0.2} strokeWidth={56} strokeLinecap="round" /><path d={arc(0, 0, 152, -0.25, -0.25 + k)} fill="none" stroke={`url(#g${i})`} strokeWidth={42} strokeLinecap="round" /><circle cx={e[0]} cy={e[1]} r={13} fill="#fff" /><Sf x={-110} y={-110} w={220} h={220} r={110} d={22} dy={14} o={0.28} c="#8795b0" /><circle r={112} fill="url(#hi)" />{i === 0 && <path d={heart(0, 0, 40)} fill={c} />}{i === 1 && <path d="M12 -52L-34 8H-4L-12 52L34 -10H4Z" fill={c} strokeLinejoin="round" />}{i === 2 && <path d="M0 -48C30 -10 40 6 40 22A40 40 0 0 1 -40 22C-40 6 -30 -10 0 -48Z" fill={c} />}</g>; })}
+{R.map(([x, c, , ph]: any, i) => { const k = 0.52 + 0.4 * Math.sin(TAU * (t * (i === 1 ? 2 : 1) + ph)); return <g key={i}><B x={x - 170} y={720 + (i === 1 ? 30 : 0)} w={340} h={26} r={13} f="url(#lo)" /><B x={x - 166} y={724 + (i === 1 ? 30 : 0)} w={332 * k} h={18} r={9} f={c} /></g>; })}</>;
+};
+
+export const U0258SoftRingGauges = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;

@@ -1,0 +1,20 @@
+import {H, TAU, useT, W} from '../lib';
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mod = (a: number, n = 1) => ((a % n) + n) % n;
+const es = (x: number) => { x = cl(x); return x * x * (3 - 2 * x); };
+const seg = (t: number, a: number, b: number) => es((t - a) / (b - a));
+const back = (x: number) => { x = cl(x); return 1 + 2.70158 * (x - 1) ** 3 + 1.70158 * (x - 1) ** 2; };
+const pol = (x: number, y: number, r: number, a: number): [number, number] => [x + r * Math.cos(TAU * a), y + r * Math.sin(TAU * a)];
+const star = (x: number, y: number, R: number, r: number, n = 5, rot = -0.25) => 'M' + Array.from({length: n * 2}, (_, i) => pol(x, y, i % 2 ? r : R, rot + i / n / 2).map((v) => v.toFixed(1)).join(' ')).join('L') + 'Z';
+const heart = (x: number, y: number, s: number) => `M${x} ${y + s * 0.9}C${x - s * 1.5} ${y - s * 0.1} ${x - s * 0.9} ${y - s * 1.1} ${x} ${y - s * 0.35}C${x + s * 0.9} ${y - s * 1.1} ${x + s * 1.5} ${y - s * 0.1} ${x} ${y + s * 0.9}Z`;
+const LG = ({id, c, x1 = 0, y1 = 0, x2 = 0, y2 = 1, u}: any) => <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+const Sf = ({x, y, w, h, r = 20, d = 40, dy = 24, o = 0.22, c = '#000000'}: any) => <g fill={c} fillOpacity={o / 11}>{[1, 0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3, 0.2, 0.1, 0].map((k) => <rect key={k} x={x - d * k} y={y - d * k + dy} width={Math.max(0, w + 2 * d * k)} height={Math.max(0, h + 2 * d * k)} rx={r + d * k} />)}</g>;
+
+const art = (t: number) => {
+const N = 6, u = mod(t) * N, C = ['#3ecf8e', '#ffb02e', '#ff6464', '#4da3ff', '#b07cff', '#ff8fb8'], f = es((u - Math.floor(u)) / 0.32), b = Math.floor(u), ic = ['M-15 1L-4 12L16 -11', 'M0 -14V3M0 13V14', 'M-11 -11L11 11M11 -11L-11 11', 'M0 -14V-13M0 -3V14', heart(0, 0, 13), 'M-14 0A14 14 0 1 1 0 14M-14 0L-20 -7M-14 0L-7 -6'];
+return <><defs><LG id="bg" c={['#ffe3cf', '#ffc9a8']} /></defs><B x={0} y={0} w={W} h={H} f="url(#bg)" /><circle cx={280} cy={260} r={190} fill="#ffb78a" opacity={0.5} /><circle cx={1700} cy={200} r={120} fill="#fff" opacity={0.4} /><Sf x={360} y={250} w={1200} h={980} r={54} d={70} dy={20} o={0.2} c="#8a3c12" /><B x={360} y={250} w={1200} h={980} r={54} f="#fffaf6" /><B x={360} y={250} w={1200} h={980} r={54} stroke="#14463a" strokeWidth={10} /><circle cx={430} cy={320} r={22} fill="#14463a" /><B x={474} y={310} w={180} h={20} r={10} f="#14463a" /><B x={1380} y={300} w={120} h={40} r={20} f="#3ecf8e" />{[0, 1, 2].map((i) => <B key={i} x={420 + i * 370} y={380} w={340} h={200} r={26} f={['#e2f5ec', '#ffeeda', '#e6eefc'][i]} />)}<circle cx={590} cy={480} r={46} fill="#3ecf8e" opacity={0.6} /><path d="M830 560L920 430L1000 520L1040 480L1110 560Z" fill="#ffb02e" opacity={0.6} /><path d={star(1330, 480, 56, 26, 5)} fill="#4da3ff" opacity={0.6} />
+{[-1, 0, 1, 2, 3].map((d) => { const n = mod(b - d, N), s = d + f, y = 950 - (s) * 118, o = s < 0 ? 1 : 1 - seg(s, 2.4, 3.1), sc = 1 - Math.max(0, s) * 0.06; return s > -1 && o > 0 && <g key={d} transform={`translate(960 ${d === -1 ? 950 + (1 - back(f)) * 260 : y}) scale(${d === -1 ? 1 : sc})`} opacity={d === -1 ? 1 : o}>{<><Sf x={-440} y={-48} w={880} h={96} r={30} d={24} dy={16} o={0.3} c="#0b2a22" /><B x={-440} y={-48} w={880} h={96} r={30} f="#14463a" /><circle cx={-384} r={29} fill={C[n]} /><path d={ic[n]} transform="translate(-384 0)" fill={n === 4 ? '#fff' : 'none'} stroke="#fff" strokeWidth={n === 4 ? 0 : 7} strokeLinecap="round" strokeLinejoin="round" /><B x={-330} y={-18} w={[330, 260, 380, 300, 350, 280][n]} h={15} r={7} f="#eaf7f1" /><B x={-330} y={8} w={[220, 290, 200, 250, 180, 230][n]} h={11} r={5} f="#6b9a8c" /><B x={286} y={-8} w={90} h={16} r={8} f={C[n]} /></>}</g>; })}</>;
+};
+
+export const U0255SnackbarStack = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;
