@@ -1,0 +1,14 @@
+P0801-StartGantry
+P0802-VelodromeBanking
+P0803-SwitchbackClimb
+P0804-SprintFinish
+P0805-CobbleSector
+P0806-PelotonBird
+P0807-TeamPaddock
+P0808-TrialRamp
+P0809-CriteriumNight
+P0810-TunnelPass
+P0811-CliffCoastStage
+P0812-EchelonWind
+P0813-BridgeStream
+P0815-ChalkDowns
