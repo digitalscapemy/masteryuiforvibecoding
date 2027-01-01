@@ -28,3 +28,13 @@ Z0127-MarbleAdder
 Z0128-WaterLogic
 Z0129-BrassEngine
 Z0130-WaffleWafer
+Z0131-ScarabChip
+Z0132-EdgeConnector
+Z0133-SolderPearls
+Z0134-TraceRouting
+Z0135-CarbonNanotube
+Z0136-SpikingCores
+Z0137-LensCompute
+Z0138-PixelFab
+Z0139-PapercutStrata
+Z0140-ExplodedPackage
