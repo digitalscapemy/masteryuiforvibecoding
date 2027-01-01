@@ -1,0 +1,31 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, useT, W, wave} from '../lib';
+
+/** Mesin kaca penuh bola pastel; pintu membuka, bola mengalir melalui corong ke baldi yang naik turun isinya. */
+const cl = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const ss = (a: number, b: number, v: number) => { const k = cl((v - a) / (b - a)); return k * k * (3 - 2 * k); };
+const fr = (v: number) => ((v % 1) + 1) % 1;
+const A = <T,>(n: number, f: (i: number) => T): T[] => Array.from({length: n}, (_, i) => f(i));
+const LG: React.FC<{id: string; c: string[]; o?: number[]; x?: number; y?: number; u?: number[]}> = ({id, c, o, x = 0, y = 1, u}) => <linearGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', x1: u[0], y1: u[1], x2: u[2], y2: u[3]} : {x1: 0, y1: 0, x2: x, y2: y})}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const RG: React.FC<{id: string; c: string[]; o?: number[]; cx?: number; cy?: number; r?: number; u?: number[]}> = ({id, c, o, cx = 0.5, cy = 0.5, r = 0.5, u}) => <radialGradient id={id} {...(u ? {gradientUnits: 'userSpaceOnUse', cx: u[0], cy: u[1], r: u[2]} : {cx, cy, r})}>{c.map((k, i) => <stop key={i} offset={o ? o[i] : i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+const PC = [['#ffffff', '#c9d3e0'], ['#ffe27a', '#d9a52e'], ['#ff9fb4', '#d95f7e'], ['#a5e6d0', '#5fb396'], ['#b9c9ff', '#7f93dc']];
+const TK = (() => { const r = mulberry32(8), o: number[][] = []; for (let j = 0; j < 8; j++) for (let i = 0; i < 8; i++) o.push([720 + i * 62 + (j % 2) * 31 + (r() - 0.5) * 9, 590 - j * 54 + (r() - 0.5) * 9, Math.floor(r() * 5), r()]); return o; })();
+const B2: React.FC<{x: number; y: number; r: number; k: number; a?: number}> = ({x, y, r, k, a = 0}) => <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a})`}><circle r={r} fill={PC[k][0]} /><path d={`M${-r} 0A${r} ${r} 0 0 0 ${r} 0A${r * 1.25} ${r * 0.95} 0 0 1 ${-r} 0Z`} fill={PC[k][1]} opacity={0.75} transform={`rotate(${-a})`} />{[[-0.4, -0.45], [0.1, -0.55], [-0.1, -0.1], [0.45, -0.15], [-0.55, 0.05], [0.2, 0.3]].map(([p, q], i) => <circle key={i} cx={p * r} cy={q * r} r={r * 0.1} fill={PC[k][1]} opacity={0.7} />)}</g>;
+
+export const P0150BucketDispenser: React.FC = () => {
+  const t = useT();
+  const u = fr(t + 0.36), fl = ss(0.06, 0.1, u) * (1 - ss(0.66, 0.7, u)), lv = ss(0.12, 0.72, u) * (1 - ss(0.86, 0.98, u)), sk = fl * 3 * wave(t, 40), bx = 980, n = Math.round(lv * 30);
+  return (
+    <AbsoluteFill style={{background: '#ffd3dc'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        <defs><RG id="b" cx={0.5} cy={0.4} r={0.85} c={['#fff0f2', '#ffd0da', '#f4a5b8']} /><LG id="r" x={1} y={0} c={['#a81f34', '#ff5f6e', '#f0384c', '#8a1428']} /><LG id="gl" x={1} y={0} c={['#ffffffaa', '#ffffff22', '#ffffff00', '#ffffff55']} /><LG id="mt" x={1} y={0} c={['#8f9fb0', '#ffffff', '#c3cedb', '#7f8fa2']} /><LG id="bk" x={1} y={0} c={['#2f9a8a', '#7fe0cc', '#4fc4b0', '#1f7468']} /></defs><rect width={W} height={H} fill="url(#b)" />{A(9, (j) => A(15, (i) => <circle key={`${i}-${j}`} cx={i * 140 + (j % 2) * 70} cy={j * 110} r={13} fill="#fff" opacity={0.4} />))}<path d="M0 900H1920V1080H0Z" fill="#e5809a" /><path d="M0 900H1920V914H0Z" fill="#ffd0da" /><ellipse cx={960} cy={1010} rx={470} ry={34} fill="#a84a68" opacity={0.4} />
+        <g transform={`translate(${sk} 0)`}><path d="M680 180H1240Q1270 180 1270 210V640H650V210Q650 180 680 180Z" fill="#fff3f5" />{TK.map(([x, y, k, p], i) => { const s = fl * 12 * Math.abs(wave(t, 9, p)), d = ss(0.1, 0.7, u) * (1 - ss(0.84, 0.97, u)) * 62; return y + d > 214 && y + d < 626 && <B2 key={i} x={x + sk * (p - 0.5) * 2} y={Math.min(600, y + d + s * 0.4)} r={31} k={k} a={p * 360 + d * 2} />; })}<path d="M680 180H1240Q1270 180 1270 210V640H650V210Q650 180 680 180Z" fill="url(#gl)" stroke="#fff" strokeWidth={9} /><path d="M690 230Q696 210 720 208H800" stroke="#fff" strokeWidth={13} fill="none" strokeLinecap="round" />
+          <path d="M610 90H1310Q1340 90 1340 120V190H580V120Q580 90 610 90Z" fill="url(#r)" /><path d="M620 106H1290" stroke="#ffb0b8" strokeWidth={9} strokeLinecap="round" />{A(11, (i) => <circle key={i} cx={630 + i * 66} cy={150} r={12} fill={wave(t, 4, i * 0.18) > 0 ? '#fff3b0' : '#c9304a'} />)}<path d="M610 630H1310V920Q1310 940 1290 940H630Q610 940 610 920Z" fill="url(#r)" /><path d="M610 630H1310V654H610Z" fill="#ffb0b8" opacity={0.7} /><path d="M880 690H1090V790Q1090 810 1070 810H900Q880 810 880 790Z" fill="#4a0c18" /><path d={`M880 690H1090V${790 - 84 * fl}H880Z`} fill="url(#mt)" /><path d="M870 800H1100L1076 842H894Z" fill="url(#mt)" />
+          <g transform={`translate(1210 760) rotate(${360 * ss(0, 0.1, u)})`}><circle r={54} fill="url(#mt)" /><path d="M-40 0H40" stroke="#5f6f80" strokeWidth={17} strokeLinecap="round" /><circle r={12} fill="#f0384c" /></g><rect x={676} y={706} width={120} height={84} rx={14} fill="#4a0c18" />{A(5, (i) => <rect key={i} x={690 + i * 20} y={770 - 10 * (i + 1)} width={13} height={10 * (i + 1)} rx={3} fill={lv * 5 > i ? '#ffe27a' : '#7a2436'} />)}<circle cx={736} cy={830} r={13} fill={fl > 0.5 ? '#7fffb0' : '#ffb0b8'} /></g>
+        {A(15, (i) => { const k = fr(t * 7 + i / 15 * 3), o = fl; return o > 0.1 && <g key={i} opacity={o}><B2 x={960 + ((i * 37) % 70) + 40 * (k - 0.5) * (i % 2 ? 1 : -1) - 10} y={800 + 20 * k + 130 * k * k} r={25} k={i % 5} a={k * 300 + i * 40} /></g>; })}
+        <g>{A(n, (i) => { const c = i % 9, r = Math.floor(i / 9); return <B2 key={i} x={bx - 140 + c * 35 + (r % 2) * 12} y={930 - r * 26 + Math.abs(c - 4) * 3} r={25} k={(i * 3) % 5} a={i * 53} />; })}<path d={`M${bx - 176} 900H${bx + 176}L${bx + 140} 1048H${bx - 140}Z`} fill="url(#bk)" /><path d={`M${bx - 186} 890H${bx + 186}V916H${bx - 186}Z`} fill="#a5f0e0" /><path d={`M${bx - 120} 960Q${bx} 984 ${bx + 120} 960`} stroke="#fff" strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.6} /><path d={`M${bx - 178} 904Q${bx - 230} 990 ${bx - 120} 1034`} stroke="#c3cedb" strokeWidth={9} fill="none" /></g>{[[420, 980, 1], [500, 1016, 2], [1540, 990, 3], [1620, 1020, 0], [1470, 1030, 4]].map(([x, y, k], i) => <B2 key={i} x={x} y={y} r={33} k={k} a={i * 60 + 8 * wave(t, 1, i * 0.2)} />)}
+      </svg>
+    </AbsoluteFill>
+  );
+};
