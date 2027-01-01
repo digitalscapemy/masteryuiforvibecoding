@@ -8,3 +8,13 @@ Z0757-PlumbTower
 Z0758-WillowBend
 Z0759-GentleElephant
 Z0760-SandboxOrb
+Z0761-GlassClockwork
+Z0762-OnionLens
+Z0763-CraneCounterweight
+Z0764-SeatbeltOrb
+Z0765-StethoscopeOrb
+Z0766-SignalGarden
+Z0767-PointsLever
+Z0768-SeedSieve
+Z0769-SpiritLevel
+Z0770-ForgedHeart
