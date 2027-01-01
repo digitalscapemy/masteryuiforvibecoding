@@ -18,3 +18,13 @@ C0519-GalaTables
 C0520-SummitTable
 C0515-PlaqueUnveil
 C0518-PlainPennants
+C0524-MusicStands
+C0525-CarpetStarsPath
+C0526-LowFogStage
+C0527-SilkProductReveal
+C0528-OperaBalconies
+C0529-PaperProscenium
+C0530-LaserCanopy
+C0521-LanyardBadges
+C0522-GuestBookQuill
+C0523-ChairStackers
