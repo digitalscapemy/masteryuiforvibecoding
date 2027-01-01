@@ -237,7 +237,7 @@
    "maple"
   ],
   "adobe": 15,
-  "shutterstock": "Nature,Culture"
+  "shutterstock": "Nature,Objects"
  },
  {
   "id": "G0509-CrankWinnower",
@@ -297,7 +297,7 @@
    "agriculture"
   ],
   "adobe": 15,
-  "shutterstock": "Vintage,Culture"
+  "shutterstock": "Vintage,Industrial"
  },
  {
   "id": "G0511-DragonBonePump",
@@ -417,7 +417,7 @@
    "ethnic design"
   ],
   "adobe": 15,
-  "shutterstock": "Vintage,Culture"
+  "shutterstock": "Vintage,Food and drink"
  },
  {
   "id": "G0515-TwinPestles",
@@ -447,7 +447,7 @@
    "rural africa"
   ],
   "adobe": 15,
-  "shutterstock": "Vintage,Culture"
+  "shutterstock": "Vintage,Food and drink"
  },
  {
   "id": "G0516-CalabashBowls",
@@ -477,7 +477,7 @@
    "heritage"
   ],
   "adobe": 15,
-  "shutterstock": "Objects,Culture"
+  "shutterstock": "Objects,Backgrounds/Textures"
  },
  {
   "id": "G0517-ButterWorkerTable",
@@ -777,7 +777,7 @@
    "circles"
   ],
   "adobe": 1,
-  "shutterstock": "Animals/Wildlife,Culture"
+  "shutterstock": "Animals/Wildlife,Nature"
  },
  {
   "id": "G0527-KozolecHayrack",
@@ -958,5 +958,125 @@
   ],
   "adobe": 7,
   "shutterstock": "Food and drink,Vintage"
+ },
+ {
+  "id": "G0533-GrainMeasures",
+  "title": "Soft 3D nested wooden grain measures being filled with wheat and levelled by a strickle on a plum background, traditional market measuring vessels, seamless loop with copy space",
+  "keywords": [
+   "grain measure",
+   "wooden bushel",
+   "wheat grains",
+   "pouring grain",
+   "market",
+   "traditional measurement",
+   "strickle",
+   "nested boxes",
+   "soft 3d",
+   "plum background",
+   "heritage",
+   "trade",
+   "cereal",
+   "filling",
+   "harvest",
+   "commodity",
+   "wooden container",
+   "vintage tools",
+   "granary",
+   "fair trade",
+   "minimal",
+   "rustic"
+  ],
+  "adobe": 10,
+  "shutterstock": "Objects,Vintage"
+ },
+ {
+  "id": "G0534-SteelyardScale",
+  "title": "Woodcut silhouette of a steelyard balance beam weighing a basket of red chillies with a sliding counterweight, traditional market scale, seamless loop with copy space",
+  "keywords": [
+   "steelyard",
+   "balance scale",
+   "chillies",
+   "market",
+   "weighing",
+   "counterweight",
+   "woodcut",
+   "silhouette",
+   "traditional trade",
+   "spice",
+   "hanging basket",
+   "red and black",
+   "asian market",
+   "commerce",
+   "old scale",
+   "harvest",
+   "vendor tool",
+   "equilibrium",
+   "folk print",
+   "heritage",
+   "minimal",
+   "measurement"
+  ],
+  "adobe": 15,
+  "shutterstock": "Objects,Vintage"
+ },
+ {
+  "id": "G0535-QuipuHarvest",
+  "title": "Andean quipu of naturally dyed knotted cords waving as knots slide into place to record the harvest on a stone wall, Inca counting system, seamless loop with copy space",
+  "keywords": [
+   "quipu",
+   "inca",
+   "knots",
+   "cords",
+   "record keeping",
+   "andean",
+   "peru",
+   "harvest count",
+   "textile",
+   "natural dyes",
+   "ancient accounting",
+   "stone wall",
+   "fiber art",
+   "heritage",
+   "data history",
+   "colorful strings",
+   "archaeology",
+   "thread",
+   "hand spun",
+   "indigenous knowledge",
+   "museum",
+   "counting"
+  ],
+  "adobe": 15,
+  "shutterstock": "Vintage,Abstract"
+ },
+ {
+  "id": "G0536-ConicalHats",
+  "title": "Pattern of woven conical farm hats spinning in drifting rows with concentric op art rings on jade, Southeast Asian field hat motif, seamless loop, full frame background",
+  "keywords": [
+   "conical hat",
+   "farm hat",
+   "non la",
+   "woven hat",
+   "pattern",
+   "top view",
+   "op art",
+   "jade green",
+   "straw",
+   "southeast asia",
+   "vietnam style",
+   "rice farming",
+   "concentric circles",
+   "rotation",
+   "textile design",
+   "bamboo craft",
+   "cultural",
+   "tropical",
+   "geometric",
+   "handicraft",
+   "seamless pattern",
+   "sun hat"
+  ],
+  "adobe": 8,
+  "shutterstock": "Backgrounds/Textures,Objects"
  }
 ]
