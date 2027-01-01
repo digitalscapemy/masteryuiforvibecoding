@@ -38,3 +38,13 @@ N0137-FoilPress
 N0138-CrystalClink
 N0139-BronzeBell
 N0140-TinPouring
+N0141-MessageBottle
+N0142-GeodeHalves
+N0143-DecoSunburst
+N0144-GlassFloats
+N0145-TiaraSparkle
+N0146-SingingBowl
+N0147-DecanterCaustics
+N0148-GlassFurnace
+N0149-SpringCoils
+N0150-GemKaleido

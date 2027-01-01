@@ -1,0 +1,25 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {TAU, wave} from '../lib';
+import {rgba, Cv, Gl, mix, mod} from './kit0104';
+/** Dekanter kaca potong di tingkap petang; jaring kaustik ambar menari di meja. */
+const draw = (c: CanvasRenderingContext2D, t: number) => {
+  const X = 1330, B = 800; c.save(); c.translate(X, B); const P: [number, number][] = [[62, -560], [52, -520], [58, -420], [112, -350], [188, -240], [214, -110], [196, 0]], body = () => { c.beginPath(); P.forEach(([x, y]) => c.lineTo(x, y)); [...P].reverse().forEach(([x, y]) => c.lineTo(-x, y)); c.closePath(); };
+  c.fillStyle = 'rgba(255,246,228,.4)'; body(); c.fill(); c.save(); body(); c.clip(); const wy = -236 + 4 * wave(t, 1), lg = c.createLinearGradient(-210, 0, 210, 0); lg.addColorStop(0, '#7a3208'); lg.addColorStop(0.3, '#e08a1e'); lg.addColorStop(0.55, '#ffc95a'); lg.addColorStop(0.8, '#c9660f'); lg.addColorStop(1, '#5c2206'); c.fillStyle = lg; c.fillRect(-230, wy, 460, 260); c.fillStyle = 'rgba(255,232,160,.85)'; c.beginPath(); c.ellipse(0, wy, 190, 13, 0, 0, TAU); c.fill();
+  for (let j = 0; j < 5; j++) for (let i = -4; i <= 4; i++) { const y = -210 + j * 48, w = 190 + 14 * Math.sin(j * 1.2), x = Math.sin(((i + (j % 2) * 0.5) / 5) * 1.5) * w, sx = Math.cos(((i + (j % 2) * 0.5) / 5) * 1.5) * 25 + 2, l = 0.5 + 0.5 * Math.sin(TAU * (t + i * 0.14 + j * 0.21)); for (const [k, q] of [[0, -1], [1, 1]] as const) { c.fillStyle = k ? `rgba(80,26,4,${0.2 + 0.3 * (1 - l)})` : `rgba(255,248,214,${0.16 + 0.6 * l * l})`; c.beginPath(); c.moveTo(x, y - 26); c.lineTo(x + q * sx, y); c.lineTo(x, y + 26); c.fill(); } } c.restore();
+  c.lineJoin = 'round'; for (const [w, a] of [[11, 0.22], [4.5, 0.95]]) { c.strokeStyle = `rgba(255,252,240,${a})`; c.lineWidth = w; body(); c.stroke(); } c.strokeStyle = 'rgba(255,255,255,.85)'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(-146, -262); c.quadraticCurveTo(-188, -180, -184, -90); c.stroke(); c.lineWidth = 7; c.beginPath(); c.moveTo(-34, -500); c.lineTo(-36, -424); c.stroke();
+  for (const y of [-520, -420, -350]) { const w = y === -520 ? 52 : y === -420 ? 58 : 112; c.strokeStyle = 'rgba(255,252,240,.8)'; c.lineWidth = 5; c.beginPath(); c.ellipse(0, y, w, w * 0.14, 0, 0, TAU); c.stroke(); } const S: [number, number][] = [[-34, -560], [-66, -622], [-46, -690], [0, -716], [46, -690], [66, -622], [34, -560]]; for (let i = 0; i < S.length - 1; i++) { const l = 0.5 + 0.5 * Math.sin(TAU * (t + i * 0.19)); c.fillStyle = `rgba(255,${Math.round(214 + 40 * l)},${Math.round(160 + 80 * l)},${0.4 + 0.5 * l})`; c.beginPath(); c.moveTo(0, -630); c.lineTo(S[i][0], S[i][1]); c.lineTo(S[i + 1][0], S[i + 1][1]); c.fill(); } c.strokeStyle = 'rgba(255,252,240,.95)'; c.lineWidth = 4; c.beginPath(); S.forEach((p) => c.lineTo(p[0], p[1])); c.closePath(); c.stroke();
+  for (let i = 0; i < 8; i++) { const k = Math.max(0, wave(t, 2, i * 0.23)) ** 7 * 54, x = [-120, 90, -30, 150, 20, -160, 50, -60][i], y = [-180, -130, -60, -210, -640, -60, -300, -470][i]; if (k < 1) continue; c.fillStyle = '#fffdf0'; c.beginPath(); for (let m = 0; m < 8; m++) { const z = (m / 8) * TAU, d = m % 2 ? k * 0.09 : k; c.lineTo(x + Math.cos(z) * d, y + Math.sin(z) * d); } c.fill(); } c.restore();
+};
+export const N0147DecanterCaustics: React.FC = () => (
+  <AbsoluteFill>
+    <Gl res={1.3} body={`
+float cs(vec2 p){float v=0.;vec2 a=vec2(cos(TAU*T),sin(TAU*T));for(int i=0;i<3;i++){float k=float(i);vec2 q=p*(1.+k*.45)+a*(mod(k,2.)*2.-1.)*.16+k*3.1;q+=.28*vec2(sin(q.y*2.3+TAU*T+k),cos(q.x*2.1-TAU*T+k));vec2 i2=floor(q),f=fract(q);float m1=9.,m2=9.;for(int y=-1;y<2;y++)for(int x=-1;x<2;x++){vec2 g=vec2(x,y);float l=length(g+vec2(h2(i2+g),h2(i2+g+5.))-f);if(l<m1){m2=m1;m1=l;}else if(l<m2)m2=l;}v+=pow(1.-sat((m2-m1)*2.3),7.)*(1.-.22*k);}return v;}
+void mainImage(out vec4 o,vec2 p){float hz=-.16;vec3 c;
+if(p.y>hz){c=mix(vec3(.60,.36,.22),vec3(.86,.62,.40),smoothstep(1.9,-.6,length(p-vec2(-.5,.3))));float ws=p.x*1.0+p.y*.28;for(int i=0;i<3;i++){float x0=-1.35+float(i)*.62;float m=smoothstep(0.,.03,ws-x0)*smoothstep(.52,.49,ws-x0)*smoothstep(-.05,.02,p.y)*smoothstep(.92,.88,p.y)*(1.-smoothstep(.02,.0,abs(p.y-.42)-.01));c+=vec3(.55,.36,.16)*m*.62;}c*=.97+.04*ns(p*130.);}
+else{float z=1./(hz-p.y+.16);vec2 w=vec2((p.x-.69)*z*.42,z*.9);float g=fbm(vec2(w.x*2.4+3.,w.y*13.))*.7+.3*ns(vec2(w.x*9.,w.y*70.));c=mix(vec3(.20,.085,.035),vec3(.55,.29,.13),g);c+=vec3(.35,.20,.08)*smoothstep(1.6,.0,length(p-vec2(-.5,-.5)))*.6;
+vec2 k=p-vec2(.69,-.46);float sw=k.x*.52+k.y*1.;vec2 L=vec2(-k.x,0.);float along=-k.x;float wd=.13+.34*sat(along);float cen=-.18*along;float m=smoothstep(wd,wd*.35,abs(k.y-cen))*smoothstep(-.18,.10,along)*smoothstep(2.1,.5,along);float ca=cs(vec2(along*3.1,(k.y-cen)/wd*1.9));c*=1.-.32*m;c+=vec3(1.,.62,.20)*ca*m*1.05*(1.-.3*along);c+=vec3(1.,.90,.62)*pow(ca,2.5)*m*.42;c+=vec3(1.,.5,.12)*.22*m;c*=1.-.55*smoothstep(.34,.08,length(k*vec2(1.,2.6)-vec2(.02,.03)));}
+c*=1.-.55*smoothstep(.02,0.,abs(p.y-hz))*.5;o=vec4(pow(c,vec3(.9)),1);}`} />
+    <Cv draw={draw} />
+  </AbsoluteFill>
+);
