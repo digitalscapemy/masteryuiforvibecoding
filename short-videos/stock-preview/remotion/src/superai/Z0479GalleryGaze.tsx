@@ -1,0 +1,42 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W, mulberry32, useT, wave} from '../lib';
+
+const RGB = (h: string) => { const s = h.slice(1), f = s.length === 3 ? s.replace(/./g, '$&$&') : s; return [0, 2, 4].map((i) => parseInt(f.slice(i, i + 2), 16)); };
+const clamp = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const ss = (a: number, b: number, x: number) => { const k = clamp((x - a) / (b - a)); return k * k * (3 - 2 * k); };
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const al = (h: string, a: number) => `rgba(${RGB(h).join(',')},${clamp(a)})`;
+const stops = (g: any, s: any[]) => { s.forEach((v, i) => (Array.isArray(v) ? g.addColorStop(v[0], v[1]) : g.addColorStop(i / (s.length - 1), v))); return g; };
+const lin = (c: any, x0: number, y0: number, x1: number, y1: number, ...s: any[]) => stops(c.createLinearGradient(x0, y0, x1, y1), s);
+const rad = (c: any, x: number, y: number, r: number, ...s: any[]) => stops(c.createRadialGradient(x, y, 0, x, y, r), s);
+const fill = (c: any, f: any) => { c.fillStyle = f; c.fillRect(0, 0, W, H); };
+const paint = (c: any, f?: any, s?: any, w = 2) => { if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const poly = (c: any, p: any[], f?: any, s?: any, w?: number) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.closePath(); paint(c, f, s, w); };
+const line = (c: any, p: any[], s: any, w = 2) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); paint(c, null, s, w); };
+const circ = (c: any, x: number, y: number, r: number, f?: any, s?: any, w?: number) => { c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); paint(c, f, s, w); };
+const ell = (c: any, x: number, y: number, rx: number, ry: number, a = 0, f?: any, s?: any, w?: number) => { c.beginPath(); c.ellipse(x, y, Math.max(0, rx), Math.max(0, ry), a, 0, TAU); paint(c, f, s, w); };
+const arc = (c: any, x: number, y: number, r: number, a: number, b: number, s: any, w = 2) => { c.beginPath(); c.arc(x, y, Math.max(0, r), a, b); paint(c, null, s, w); };
+const rr = (c: any, x: number, y: number, w: number, h: number, r: number, f?: any, s?: any, lw?: number) => { c.beginPath(); c.roundRect(x, y, w, h, r); paint(c, f, s, lw); };
+const path = (c: any, d: string, f?: any, s?: any, w = 2) => { const p = new Path2D(d); if (f) { c.fillStyle = f; c.fill(p); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(p); } };
+const clip = (c: any, shape: () => void, fn: () => void) => { c.save(); shape(); c.clip(); fn(); c.restore(); };
+const smooth = (c: any, p: any[], f?: any, s?: any, w?: number, closed = true) => { const n = p.length, m = (i: number) => { const a = p[i % n], b = p[(i + 1) % n]; return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; }; c.beginPath(); if (closed) { c.moveTo(...m(0)); for (let i = 1; i <= n; i++) { const e = m(i); c.quadraticCurveTo(p[i % n][0], p[i % n][1], e[0], e[1]); } c.closePath(); } else { c.moveTo(p[0][0], p[0][1]); for (let i = 1; i < n - 1; i++) { const e = i === n - 2 ? p[n - 1] : m(i); c.quadraticCurveTo(p[i][0], p[i][1], e[0], e[1]); } } paint(c, f, s, w); };
+const drop = (c: any, a = 0.35, b = 18, x = 6, y = 10, h = '#000000') => { c.shadowColor = al(h, a); c.shadowBlur = b * 2; c.shadowOffsetX = x * 2; c.shadowOffsetY = y * 2; };
+const undrop = (c: any) => { c.shadowColor = 'transparent'; c.shadowBlur = 0; c.shadowOffsetX = 0; c.shadowOffsetY = 0; };
+const Scene: React.FC<{bg: (c: any) => void; draw: (c: any, t: number) => void}> = ({bg, draw}) => {
+  const t = useT(), a = useRef<HTMLCanvasElement>(null), b = useRef<HTMLCanvasElement>(null);
+  const begin = (r: any) => { const c = r.current.getContext('2d', {willReadFrequently: true}); c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); c.lineJoin = 'round'; c.lineCap = 'round'; return c; };
+  useLayoutEffect(() => bg(begin(a)), [bg]);
+  useLayoutEffect(() => draw(begin(b), t), [draw, t]);
+  return <AbsoluteFill>{[a, b].map((r, i) => <canvas key={i} ref={r} width={W * 2} height={H * 2} style={{position: 'absolute', width: W, height: H}} />)}</AbsoluteFill>;
+};
+
+/** peta haba perhatian di atas lukisan pemandangan; titik haba merayau. Teknik: fotorealistik gradient. */
+const pt_ = (c: any) => { fill(c, '#000000'); c.fillStyle = lin(c, 0, 210, 0, 520, '#f4c88a', '#f8e4c0'); c.fillRect(430, 200, 900, 560); const r = mulberry32(6); for (let i = 0; i < 90; i++) ell(c, 430 + r() * 900, 210 + r() * 260, 50 + r() * 120, 8 + r() * 20, -0.1, al(['#f6b07a', '#fff0d0', '#c9a0a8'][i % 3], 0.24)); circ(c, 1130, 330, 46, '#fff6dc'); for (const [y, h, s] of [[470, '#8fa4b8', 3], [520, '#6f8f8a', 5], [580, '#5f8050', 9]] as any[]) { const q = mulberry32(s), p: any[] = [[300, 900]]; for (let i = 0; i <= 9; i++) p.push([400 + i * 110, y - (i % 2) * (40 + q() * 80)]); p.push([1500, 900]); smooth(c, p, h); } path(c, 'M700 760 Q820 660 900 600 Q960 560 940 540 L1000 540 Q1020 570 980 620 Q940 690 1020 760Z', '#cfe0e8'); for (let i = 0; i < 300; i++) { const x = 430 + r() * 900, y = 600 + r() * 160; if (x > 700 && x < 1000 && y < 760) continue; ell(c, x, y, 10 + r() * 26, 3 + r() * 6, r() - 0.5, al(['#7a9a4a', '#3f6030', '#c9b04a', '#d8705a'][i % 4], 0.6)); } path(c, 'M1120 610 L1120 540 L1190 490 L1260 540 L1260 610Z', '#f4e6cc'); path(c, 'M1104 546 L1190 478 L1276 546 L1260 556 L1190 502 L1120 556Z', '#b8482f'); rr(c, 1172, 566, 30, 44, 3, '#6a4028'); for (const [x, s] of [[540, 1], [610, 0.8]]) { rr(c, x - 6, 560, 12, 90 * s, 3, '#4a3020'); for (let i = 0; i < 26; i++) { const q = mulberry32(i + x); ell(c, x + (q() - 0.5) * 110 * s, 530 - q() * 100 * s, 26, 15, q(), ['#3f6a3a', '#5a8a44', '#7aa850'][i % 3]); } } };
+const BG = (c: any) => { fill(c, lin(c, 0, 0, W, 0, '#123528', [0.45, '#1f5a44'], '#0e2a20')); c.fillStyle = rad(c, 880, 420, 900, al('#fff0c0', 0.24), al('#000000', 0)); c.fillRect(0, 0, W, 920); c.fillStyle = lin(c, 0, 920, 0, H, '#5a3a24', '#2a1a10'); c.fillRect(0, 930, W, 150); rr(c, 0, 900, W, 34, 0, '#e8e0cc'); drop(c, 0.6, 46, 10, 26); rr(c, 340, 110, 1080, 740, 6, lin(c, 340, 110, 1420, 850, '#f4d68a', [0.5, '#b0802a'], '#7a5414')); undrop(c); for (let k = 0; k < 5; k++) rr(c, 352 + k * 12, 122 + k * 12, 1056 - k * 24, 716 - k * 24, 4, null, k % 2 ? '#f8e4a8' : '#8a6220', 5); for (let i = 0; i < 27; i++) for (const y of [158, 802]) circ(c, 386 + i * 38, y, 7, '#f8e4a8'); clip(c, () => { c.beginPath(); c.rect(430, 200, 900, 560); }, () => pt_(c)); rr(c, 430, 200, 900, 560, 0, null, al('#2a1a08', 0.7), 8); rr(c, 1500, 500, 150, 100, 4, '#f4efe2'); for (let i = 0; i < 4; i++) rr(c, 1516, 518 + i * 18, [100, 80, 110, 60][i], 7, 3, '#8a8a80'); for (const x of [600, 880, 1160]) { rr(c, x - 24, 0, 48, 44, 8, '#1a1a1a'); ell(c, x, 46, 20, 7, 0, '#fff6d0'); } };
+const DR = (c: any, t: number) => {
+  const PT = [[1190, 540], [1130, 330], [570, 520], [860, 650], [960, 560]], n = PT.length, q = fr(t) * n, k = Math.floor(q), e = ss(0.62, 1, q - k), A = PT[k], B = PT[(k + 1) % n], x = lerp(A[0], B[0], e), y = lerp(A[1], B[1], e) - 60 * Math.sin(e * Math.PI); clip(c, () => { c.beginPath(); c.rect(434, 204, 892, 552); }, () => { const ht = (X: number, Y: number, a: number, R: number) => { c.fillStyle = rad(c, X, Y, R, al('#ff2a1a', 0.72 * a), [0.28, al('#ff8a1a', 0.6 * a)], [0.52, al('#ffe83a', 0.42 * a)], [0.76, al('#3ae08a', 0.24 * a)], al('#2a5aff', 0)); c.fillRect(X - R, Y - R, R * 2, R * 2); }; PT.forEach((p, i) => { const d = fr(t - i / n); ht(p[0], p[1], Math.exp(-d * 3.4) * ss(0, 0.05, d) * ss(1, 0.93, d) * 0.9, 190); }); ht(x, y, 0.75, 150); });
+  for (let i = 0; i < n; i++) { const d = fr(t - i / n), a = ss(0, 0.05, d) * ss(1, 0.85, d); circ(c, PT[i][0], PT[i][1], 20 * a, al('#ffffff', 0.25 * a), al('#ffffff', 0.9 * a), 3); if (i && d < 0.9) line(c, [PT[i - 1], PT[i]], al('#ffffff', 0.5 * a), 2.5); } circ(c, x, y, 44 + 5 * wave(t, 10), null, '#ffffff', 5); circ(c, x, y, 7, '#ffffff'); for (let i = 0; i < 4; i++) { const a = (i * Math.PI) / 2; line(c, [[x + Math.cos(a) * 44, y + Math.sin(a) * 44], [x + Math.cos(a) * 64, y + Math.sin(a) * 64]], '#ffffff', 5); } for (const X of [600, 880, 1160]) poly(c, [[X - 18, 50], [X + 18, 50], [X + 250, 860], [X - 250, 860]], al('#fff6d0', 0.045 + 0.01 * wave(t, 2, X)));
+};
+export const Z0479GalleryGaze: React.FC = () => <Scene bg={BG} draw={DR} />;
