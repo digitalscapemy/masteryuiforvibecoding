@@ -18,3 +18,13 @@ P0717-TortoiseHare
 P0718-CheetahSprint
 P0719-SnailFinish
 P0720-CorgiRelay
+P0721-PenguinFunRun
+P0722-ZebraMassStart
+P0723-AntsLeafRelay
+P0724-HamsterWheelRace
+P0725-SlothLastPlace
+P0726-FoxNightTrail
+P0727-GiraffeTape
+P0728-CrabBeachDash
+P0729-LlamaAndes
+P0730-UltraMoonRidge
