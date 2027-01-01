@@ -18,3 +18,13 @@ U0517-LedPulseRack
 U0518-ChassisLayers
 U0519-TapeCarousel
 U0520-ReelMainframe
+U0521-ClosetCat
+U0522-RackForest
+U0523-BladeAccordion
+U0524-ConsoleDrawer
+U0525-SocketStrip
+U0526-BatteryCabinet
+U0527-CableRamen
+U0528-StripeRebuild
+U0529-PlatterSeek
+U0530-FlashCells
