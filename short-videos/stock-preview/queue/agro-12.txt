@@ -9,3 +9,6 @@ G0558-RotatingGrowTower
 G0559-PlantFerrisWheel
 G0560-ContainerFarmDoors
 G0562-UnderwaterBiospheres
+G0561-PhotonRain
+G0563-SkyscraperFarm
+G0564-RooftopGlasshouse

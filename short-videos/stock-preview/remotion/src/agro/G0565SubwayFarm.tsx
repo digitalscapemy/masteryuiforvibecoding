@@ -66,7 +66,7 @@ const DRAW = (c, t) => {
   const X = 960, Y = 500, FL = 620, NZ = 16, adv = t * 4, z = (i) => 0.62 + (i - fr(adv)) * 0.62, n0 = floor(adv); // 4 segmen satu gelung; corak berulang setiap 4
   c.fillStyle = '#0a0812'; c.fillRect(0, 0, W, H); const pj = (x, y, zz) => [X + x * FL / zz, Y + y * FL / zz]; const fog = (zz) => cl((zz - 0.8) / 8.4);
   const RA = 1.18, prof = (a) => [cos(a) * RA, sin(a) * RA * 0.98 - 0.1]; const fk = (k, zz) => mix(k, '#f9d9f4', pow(fog(zz), 1.25) * 0.92);
-  for (let i = NZ; i >= 0; i--) { const z0 = max(0.34, z(i)), z1 = z(i + 1); if (z1 < 0.36) continue; const id = (((i + n0) % 4) + 4) % 4, m = (z0 + z1) / 2, pu = 0.62 + 0.38 * sin(TAU * (2 * t - (i + n0) / 4) );
+  for (let i = NZ; i >= -1; i--) { const z0 = max(0.34, z(i)), z1 = z(i + 1); if (z1 < 0.36) continue; const id = (((i + n0) % 4) + 4) % 4, m = (z0 + z1) / 2, pu = 0.62 + 0.38 * sin(TAU * (2 * t - (i + n0) / 4) );
     // dinding bata melengkung
     const NA = 18; for (let q = 0; q < NA; q++) { const a0 = PI * 0.86 + (q / NA) * PI * 1.28, a1 = PI * 0.86 + ((q + 1) / NA) * PI * 1.28, p0 = prof(a0), p1 = prof(a1), k = sh(['#4a3a5a', '#53425f', '#43344f', '#5a4866'][(q * 3 + id) % 4], -0.1); for (let b = 0; b < 2; b++) { const u0 = lp(z0, z1, b / 2), u1 = lp(z0, z1, (b + 1) / 2); P(c, [pj(...p0, u0), pj(...p1, u0), pj(...p1, u1), pj(...p0, u1)], fk(sh(k, ((q + b) % 2) * 0.07), (u0 + u1) / 2), fk('#2a1f38', m), max(0.6, 2.4 / m)); } }
     // lantai
