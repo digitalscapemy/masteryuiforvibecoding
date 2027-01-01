@@ -26,7 +26,7 @@
 - N0575-GlassSlipperStair: kasut berkilau dan tali leher kupu-kupu di tangga | kilau bergerak, konfeti turun | tangga marmar | dekat | dongeng | biru perak | kiri
 - N0576-HarpSelfPlay: kecapi besar memetik sendiri | dawai bergetar bergilir, cahaya naik | pentas kabaret | depan | ilustrasi jazz | merah, emas, hitam | kiri
 - N0577-MugsCheersCircle: cawan dan gelas pelbagai bertemu di tengah | gelas masuk berlaga keluar | meja kayu | top-down | tangan-lukis tekstur | kayu, warna campur | sudut
-- N0578-TrampolineYear: angka 2028 melantun atas trampolin | melantun bergilir, kain melentur | taman belakang | depan | 3D mainan | merah, biru, kuning | atas
+- N0578-ParadeInflatable: belon gergasi 2028 dalam perarakan, diikat tali pada pemberat | melambung beralun, bendera kecil | jalan bandar lama | depan rendah | 3D mainan | merah, biru, kuning | atas
 - N0579-FoilYearFloat: belon foil 2028 bertali terapung | belon terapung, kilau meluncur | bilik putih | depan | 3D belon | perak, biru muda | atas
 - N0580-SnapCracker: keropok kertas ditarik putus | tarik, letup, hadiah kecil terbang | meja | sisi | kolaj kertas | hijau, merah jambu | atas
 - N0581-AirTubeDancers: tiub kain berangin menari di gerbang 2028 | tiub melentur beralun | tapak pesta | depan | 3D lembut | oren, biru langit | atas

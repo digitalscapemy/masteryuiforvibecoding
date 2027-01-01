@@ -22,7 +22,7 @@
 - N0421-LetterpressPlaten: mesin cetak huruf menekan 2028 | platen tutup buka, dakwat digelek | bengkel | sisi | ukiran garis | hitam, krim, merah | kanan
 - N0422-WallLadder: tangga merentas tembok dari musim sejuk ke padang cerah | belon kertas kecil panjat anak tangga | tembok panjang | sisi | surreal minimal | kelabu, hijau | atas
 - N0423-SnowmeltCrocus: salji cair, bunga krokus keluar | salji surut, kelopak buka | tanah hutan | makro rendah | cat air | ungu, putih | kanan
-- N0424-KintsugiBowl: mangkuk pecah bercantum dengan jalur emas | serpihan berkumpul, emas mengalir | meja gelap | depan | seramik realistik | biru seladon, emas | kiri
+- N0424-FrozenFountain: air pancut taman beku lalu cair mengalir semula | ais surut, air melengkung turun | taman bandar | depan | render gradient 3D | biru ais, hijau | kiri
 - N0425-BlindSlats: bidai tingkap bertukar bandar malam ke laut pagi | bilah berputar bergelombang | tingkap | depan | jalur grafik | nila, emas | penuh
 - N0426-SnowPlowReveal: jentolak salji menyodok jalan, 2028 tercat di bawah | trak lalu, salji terbang | jalan kampung | udara | top-down | putih, oren, arang | atas
 - N0427-FilmStripRoll: jalur filem bergerak dari bingkai 2027 ke 2028 | filem meluncur, lampu projektor | meja suntingan | dekat serong | filem vintaj | sepia, teal | bawah
