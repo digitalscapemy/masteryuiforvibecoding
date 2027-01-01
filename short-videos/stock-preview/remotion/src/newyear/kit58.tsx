@@ -147,7 +147,8 @@ export const GL2 = (d: number, th = 0.2, w = 0.62, rd = false): P2[][] => {
   const s = res(DG(2, w - th).map(([x, y]) => [x + th / 2, th / 2 + y * (1 - th)] as P2), 90), L: P2[] = [], Rr: P2[] = [];
   const kn = s.findIndex((p, i) => i > 50 && abs(p[2]) < 0.02);
   s.forEach(([x, y, g], i) => { const nx = -sin(g) * th / 2, ny = cos(g) * th / 2; if (i < kn - 1) { if (y + ny < 1 - th) L.push([x + nx, y + ny]); if (true) Rr.push([x - nx, min(y - ny, 1 - th)]); } });
-  return [[...Rr.reverse().filter((p, i, z) => !(p[1] >= 1 - th && i + 1 < z.length && z[i + 1][1] >= 1 - th)), ...L, [0, 1 - th * 0.95], [0, 1], [w, 1], [w, 1 - th]]];
+  const o2: P2[] = [...Rr.reverse().filter((p, i, z) => !(p[1] >= 1 - th && i + 1 < z.length && z[i + 1][1] >= 1 - th)), ...L, [0, 1 - th * 0.95], [0, 1], [w, 1], [w, 1 - th]]; let A = 0; o2.forEach((p, i) => { const b = o2[(i + 1) % o2.length]; A += p[0] * b[1] - b[0] * p[1]; });
+  return [A > 0 ? o2 : o2.reverse()];
 };
 /** Path2D kontur digit ke-i daripada 2028, kiri x, atas y, tinggi h. */
 export const gp = (k: P2[][], x: number, y: number, h: number) => { const p = new Path2D(); k.forEach((q) => { q.forEach((a, i) => (i ? p.lineTo(x + a[0] * h, y + a[1] * h) : p.moveTo(x + a[0] * h, y + a[1] * h))); p.closePath(); }); return p; };
@@ -211,3 +212,7 @@ export const life = (u: number, a = 0.12, b = 0.75) => ss(0, a, u) * (1 - ss(b, 
 /** Salji/zarah jatuh berkala: k pusingan integer. */
 export const fall = (c: C, n: number, seed: number, t: number, col: string, r0: number, r1: number, sp: number, a = 0.9, drift = 40) => { const r = R(seed); c.fillStyle = col; for (let i = 0; i < n; i++) { const x = r() * (W + 200) - 100, y0 = r(), s = r0 + r() * r() * (r1 - r0), k = max(1, round(sp * (0.5 + s / r1))), p = r(), y = fr(y0 + k * t) * (H + 60) - 30; c.globalAlpha = a * (0.45 + 0.55 * r()); c.beginPath(); c.arc(x + sin(TAU * (t * (1 + (i % 2)) + p)) * drift, y, s, 0, TAU); c.fill(); } c.globalAlpha = 1; };
 export {H, TAU, W};
+/** Kepala skru/cakera logam. */
+export const ring58 = (c: C, x: number, y: number, r: number, col: string) => { circ(c, x + 2, y + 4, r, '#00000066'); circ(c, x, y, r, lg(c, x - r, y - r, x + r, y + r, [sh(col, 1.6), col, sh(col, 0.4)])); circ(c, x, y, r * 0.78, lg(c, x + r, y + r, x - r, y - r, [sh(col, 1.4), col, sh(col, 0.5)])); };
+/** Denyut Gauss tanpa pusingan. */
+export const pulse58 = (x: number, c: number, w: number) => exp(-(((x - c) / w) ** 2));
