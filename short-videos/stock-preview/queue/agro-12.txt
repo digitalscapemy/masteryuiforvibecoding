@@ -6,3 +6,6 @@ G0555-KratkyJar
 G0556-RaftPondHarvest
 G0557-EbbAndFlow
 G0558-RotatingGrowTower
+G0559-PlantFerrisWheel
+G0560-ContainerFarmDoors
+G0562-UnderwaterBiospheres
