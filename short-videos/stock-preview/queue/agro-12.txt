@@ -15,3 +15,5 @@ G0564-RooftopGlasshouse
 G0567-LunarGreenhouse
 G0568-AuroraGreenhouse
 G0570-LakeGreenhouseBarge
+G0565-SubwayFarm
+G0566-OrbitLettuce
