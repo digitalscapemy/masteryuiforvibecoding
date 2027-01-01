@@ -66,7 +66,7 @@ const X = 960, Y = 860;
 const BG = (c) => { c.fillStyle = '#bfe3d2'; c.fillRect(0, 0, W, H); const r = mulberry32(3); for (let i = 0; i < 90; i++) { c.fillStyle = al(i % 2 ? '#ffffff' : '#7fb8a0', 0.07); c.fillRect(0, i * 12, W, 6); } shadow(c, 'rgba(30,70,56,0.5)', 26, 0, -6, () => { c.fillStyle = '#e9d3b0'; c.fillRect(-20, Y, W + 40, 260); }); for (let i = 0; i < 70; i++) { c.fillStyle = al(i % 2 ? '#c9a877' : '#fff2da', 0.25); c.fillRect(i * 28, Y, 14, 260); } R(c, -20, Y, W + 40, 9, '#f7e8cd'); grain(c, 0.4); };
 const FI = (() => { const r = mulberry32(8); return N(420, () => [r() * 2 - 1, r(), r() * 6, r(), r()]); })();
 const DRAW = (c, tt) => { const t0 = fr(tt + 0.4);
-  const f = 60, q = floor(t0 * f + 1e-6), t = q / f, j = (s) => { const r = mulberry32(q * 31 + s); return (r() - 0.5); }; // berlangkah 6 fps
+  const f = 120, q = floor(t0 * f + 1e-6), t = q / f, j = (s) => { const r = mulberry32(q * 31 + s); return (r() - 0.5); }; // berlangkah 6 fps
   const g = 0.5 - 0.5 * cos(TAU * ss(0, 1, t)), h = lp(150, 400, g), w = lp(560, 640, g);
   E(c, X + 20, Y + 24, w * 0.62, 30, al('#8a6a3c', 0.35));
   // bata: kotak kadbod bertingkat
