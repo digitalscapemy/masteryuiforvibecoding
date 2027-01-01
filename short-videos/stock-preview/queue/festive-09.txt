@@ -8,3 +8,8 @@ X0407-CactusHat
 X0408-CamelBells
 X0409-TumbleweedLights
 X0410-FennecDune
+X0411-OrbitWindow
+X0412-RingStation
+X0413-RocketFir
+X0414-LunarRover
+X0415-AlienAntenna
