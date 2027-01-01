@@ -65,7 +65,7 @@ const Scene = ({bg, d, fg}) => {
 let NS2; const DRAW = (c, t) => {
   c.fillStyle = LG(c, 0, 0, 0, H, '#0f3b44', '#0a2a33', '#06181f'); c.fillRect(0, 0, W, H); N(3, (i) => { const x = [420, 960, 1520][i]; c.fillStyle = RG(c, x, 90, 900, al('#7fe0d2', 0.24 + 0.04 * wave(t, 1, i * 0.33)), al('#3f9fa0', 0.1), al('#3f9fa0', 0)); c.fillRect(0, 0, W, H); });
   // tekstur kabus berulang (jubin)
-  NS2 ??= (() => { const m = mk(2560, 240, 1), r = mulberry32(9); for (let i = 0; i < 110; i++) { const x = r() * 640, y = 50 + r() * 140, s = 26 + r() * 66, a = 0.05 + r() * 0.1; [-640, 0, 640, 1280, 1920, 2560].forEach((o) => { m.fillStyle = RG(m, x + o, y, s, `rgba(226,250,246,${a})`, `rgba(200,240,236,${a * 0.5})`, 'rgba(200,240,236,0)'); m.fillRect(x + o - s, y - s, s * 2, s * 2); }); } return m.canvas; })();
+  NS2 ??= (() => { const m = mk(2560, 240, 1), r = mulberry32(9); for (let i = 0; i < 110; i++) { const x = r() * 640, s = 26 + r() * 66, y = s + 1 + r() * (238 - 2 * s), a = 0.05 + r() * 0.1; [-640, 0, 640, 1280, 1920, 2560].forEach((o) => { m.fillStyle = RG(m, x + o, y, s, `rgba(226,250,246,${a})`, `rgba(200,240,236,${a * 0.5})`, 'rgba(200,240,236,0)'); m.fillRect(x + o - s, y - s, s * 2, s * 2); }); } return m.canvas; })();
   const fog = (y, h, v, a, sc) => { const w = W * sc, o = fr(v * t) * w; ga(c, a, () => { c.imageSmoothingQuality = 'high'; c.drawImage(NS2, o - w, y + 22 * wave(t, 1, y * 0.001), w * 4, h); }); };
   fog(260, 620, 1, 0.5, 1.5);
   // akar: 7 tumbuhan, lapisan belakang pudar

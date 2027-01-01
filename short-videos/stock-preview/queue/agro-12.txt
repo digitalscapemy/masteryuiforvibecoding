@@ -44,3 +44,7 @@ G0595-PotSpacingRobot
 G0597-CactusNursery
 G0598-FodderMatUnroll
 G0569-SeawaterGreenhouse
+G0594-FogponicRoots
+G0596-DrumSeeder
+G0599-HeatingPipeLoops
+G0600-GreenhouseSnowGlobe
