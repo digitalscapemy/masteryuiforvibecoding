@@ -18,3 +18,13 @@ Z0967-GreekVaseBull
 Z0968-SunBargeOrb
 Z0969-StoneWheels
 Z0970-FolkBirds
+Z0971-CarpetCourier
+Z0972-ShadowCrane
+Z0973-WalnutWorkshop
+Z0974-FrogWell
+Z0975-NightingaleCage
+Z0976-GingerbreadServer
+Z0977-LinocutHeron
+Z0978-RisoOrbits
+Z0979-PixelAltar
+Z0980-VoxelIsland
