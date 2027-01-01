@@ -38,3 +38,13 @@ U0787-FloatingServiceIsles
 U0788-MonolithSplitCubes
 U0789-ElasticMeshSheet
 U0790-CarillonServices
+U0791-JugglingServiceBot
+U0792-FireflyDiscovery
+U0793-BreakerPanelTrip
+U0794-CopperStillTransform
+U0795-AntTileMigration
+U0796-SchemaLinkCards
+U0797-ScaleSumCubes
+U0798-JukeboxSnapshot
+U0799-ColorMarbleSorter
+U0800-WaterMillWebhook
