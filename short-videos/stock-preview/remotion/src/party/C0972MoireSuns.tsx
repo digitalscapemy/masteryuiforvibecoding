@@ -23,7 +23,7 @@ const ry = (a: number) => (p: V3): V3 => { const s = Math.sin(a), k = Math.cos(a
 export const C0972MoireSuns: React.FC = () => {
   const t = useT();
   const draw = (c: C2) => {
-    full(c, '#fbf8f1'); const A = [820 + 120 * wave(t, 1), 540 + 90 * wave(t, 1, 0.25)], D = [1100 - 120 * wave(t, 1), 540 - 90 * wave(t, 1, 0.25)], sp = 24; E(c, 960 + 60 * wave(t, 1, 0.5), 540, 330 + 18 * wave(t, 2), 330 + 18 * wave(t, 2), '#e8342a'); for (const [q, d] of [[A, 1], [D, -1]] as [number[], number][]) { c.beginPath(); for (let i = -2; i < 62; i++) { const r = i * sp + (d > 0 ? mod(t * 4) : 1 - mod(t * 4)) * sp; if (r <= 0) continue; const w = sp * 0.25; c.moveTo(q[0] + r + w, q[1]); c.arc(q[0], q[1], r + w, 0, TAU); if (r > w) { c.moveTo(q[0] + r - w, q[1]); c.arc(q[0], q[1], r - w, 0, TAU, true); } } c.fillStyle = '#0f0d12'; c.fill(); } grain(c, 0.035);
+    full(c, '#fbf8f1'); const A = [820 + 120 * wave(t, 1), 540 + 90 * wave(t, 1, 0.25)], D = [1100 - 120 * wave(t, 1), 540 - 90 * wave(t, 1, 0.25)], sp = 24; E(c, 960 + 60 * wave(t, 1, 0.5), 540, 330 + 18 * wave(t, 2), 330 + 18 * wave(t, 2), null, '#e8342a', 150); for (const [q, d] of [[A, 1], [D, -1]] as [number[], number][]) { c.beginPath(); for (let i = -2; i < 62; i++) { const r = i * sp + (d > 0 ? mod(t * 4) : 1 - mod(t * 4)) * sp; if (r <= 0) continue; const w = sp * 0.25; c.moveTo(q[0] + r + w, q[1]); c.arc(q[0], q[1], r + w, 0, TAU); if (r > w) { c.moveTo(q[0] + r - w, q[1]); c.arc(q[0], q[1], r - w, 0, TAU, true); } } c.fillStyle = '#0f0d12'; c.fill(); } grain(c, 0.035);
   };
   return <AbsoluteFill><Cv draw={draw} /></AbsoluteFill>;
 };

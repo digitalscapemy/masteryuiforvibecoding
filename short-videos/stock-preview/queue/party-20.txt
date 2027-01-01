@@ -8,3 +8,17 @@ C0957-OrbitConfettiRing
 C0958-TruchetFlip
 C0959-CausticGlow
 C0960-HalftoneWave
+C0961-HexPulse
+C0963-CandyPoleStripes
+C0964-TriMeshGlow
+C0965-ConfettiWreath
+C0966-DecoCornerFrame
+C0967-FlowStreaks
+C0968-VoxelEqualizer
+C0969-RickrackTrims
+C0970-PaperLayersFlow
+C0973-IsoCubeFlip
+C0977-SquiggleDance
+C0978-TerrazzoDrift
+C0979-ScallopScales
+C0980-PleatedRainbow
