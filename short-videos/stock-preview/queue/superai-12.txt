@@ -28,3 +28,13 @@ Z0577-PollinatorBots
 Z0578-LightBuckets
 Z0579-MetronomeConsensus
 Z0580-PuzzleWalkers
+Z0581-JellyfishChoir
+Z0582-BeaconChain
+Z0583-DelegationTree
+Z0584-GeeseLead
+Z0585-TelescopeAssembly
+Z0586-NeonCouriers
+Z0587-GlassToolRosette
+Z0588-LaceBobbins
+Z0589-PixelAssembly
+Z0590-ChalkPlaybook
