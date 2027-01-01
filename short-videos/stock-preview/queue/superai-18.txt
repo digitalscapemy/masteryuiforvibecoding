@@ -18,3 +18,13 @@ Z0867-QuartzCluster
 Z0868-GlassBlobs
 Z0869-TideOrb
 Z0870-SplitSphereCore
+Z0871-OrbPhases
+Z0872-StirrerVortex
+Z0873-HexLiquidCells
+Z0874-OpalFire
+Z0875-LeidenfrostDrops
+Z0876-ClearGears
+Z0877-WatercolorOrbs
+Z0878-BismuthHopper
+Z0879-MirrorCubeDesert
+Z0880-EmulsionCells
