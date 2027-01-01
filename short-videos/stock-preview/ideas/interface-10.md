@@ -5,7 +5,7 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - U0453-BraillePins: paparan pin sentuh bergerak | pin timbul tenggelam bergelombang | makro alat | condong | render licin | perak, hitam | atas
 - U0454-ContrastSteps: tangga kontras daripada pudar ke tajam | bola melompat naik tangga kontras | ruang kosong | isometrik | isometrik | kelabu, kuning | kiri
 - U0455-DotPlateStar: plat titik warna menyembunyikan bintang | warna bintang muncul dan hilang | plat bulat | depan | titik ujian warna | hijau, jingga | kanan
-- U0456-FocusHop: cincin fokus melompat antara komponen | cincin meregang dari butang ke kad | halaman | depan | flat vektor | biru kobalt, krim | penuh
+- U0456-PageOutlineTree: struktur halaman sebagai pokok hierarki | dahan tumbuh, nod dibaca berurutan | latar krim | depan | flat vektor | biru kobalt, krim | kiri
 - U0457-PageToSound: blok halaman bertukar jadi gelombang suara | garis bacaan turun, bar suara keluar | halaman | sisi | infografik | nila, koral | bawah
 - U0458-LoupeIcons: kanta pembesar atas barisan ikon | kanta bergerak, ikon membesar | meja kertas | atas | skeumorf | tembaga, kertas | atas
 - U0459-BigButtons: butang bulat besar penyesuaian | butang ditekan bergilir oleh bola getah | meja | tiga suku | claymation | merah, biru, kuning | atas

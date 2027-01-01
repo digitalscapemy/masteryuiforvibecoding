@@ -10,9 +10,9 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - U0408-BurgerKiosk: kiosk pesan burger sendiri | lapisan burger jatuh bertindan pada skrin | restoran | tiga suku | pop art titik | merah, kuning | kanan
 - U0409-SeatbackRoute: skrin belakang kerusi kapal terbang | pesawat kecil ikut lengkung laluan, awan di tingkap | kabin | depan | flat vektor | biru, kelabu | atas
 - U0410-FlapBoard: papan kepak stesen berbentuk ikon warna | kepingan berselak bergelombang | dewan stesen | depan | retro mekanikal | hitam, kuning | penuh
-- U0411-MowerMap: robot pemotong rumput memetakan laman | robot zigzag meninggalkan jalur | pelan laman | atas | pelan infografik | hijau, putih | kanan
+- U0411-PoolRobotMap: robot pembersih dasar kolam | robot zigzag, jubin jadi bersih, kaustik | kolam rumah | atas | pelan infografik | aqua, putih | kanan
 - U0412-FridgeDoor: peti sejuk pintar dengan skrin bahan | pintu terbuka tertutup, ikon bahan menyala | dapur | depan | gouache | pudina, merah jambu | kiri
-- U0413-LiftPanel: panel lif tembaga dengan lampu tingkat | cahaya naik turun tingkat, pintu buka tutup | lobi | depan | art deco | emas, hijau tua | kiri
+- U0413-EscalatorArrows: eskalator dengan panel arah | anak tangga bergerak, anak panah mengalir | stesen mewah | sisi | art deco | emas, hijau tua | atas
 - U0414-SteamMirror: cermin bilik air pintar dengan widget | wap mengembang dan jernih | bilik air | depan | cat air gradien | biru, putih | kiri
 - U0415-CatSwipe: kucing bermain tablet ikan | kaki kucing mengejar ikan skrin | lantai rumah | atas | claymation | jingga, biru | kanan
 - U0416-ForestWindows: tetingkap aplikasi terapung dalam hutan | tetingkap beralun, daun gugur | hutan berkabus | paralaks | kaca | hijau, putih | tengah
@@ -33,8 +33,8 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - U0431-LedStairs: tangga dengan skrin pada setiap anak | air terjun titik mengalir turun tangga | lobi gelap | depan | matriks titik | biru, hitam | atas
 - U0432-CarConfigurator: kereta jaring berputar di bilik pamer | kereta berputar, warna panel bertukar | pentas pamer | tiga suku | jaring 3D | sian, hitam | atas
 - U0433-AttitudeIndicator: ufuk tiruan kokpit kaca | ufuk berguling dan angguk | kokpit | depan | instrumen skeumorf | biru, coklat | sisi
-- U0434-RadioTuner: radio digital dengan jalur penala | jarum penala meluncur, gelombang bertukar | meja | depan | bauhaus | merah, kuning, biru | kiri
-- U0435-SlideProjector: projektor slaid memaparkan rekaan antara muka | karusel berputar, slaid bertukar pada dinding | bilik | sisi | poster 70an | jingga, coklat | kanan
+- U0434-WallIntercom: panel interkom dinding berbentuk geometri | bar suara berdenyut, butang menyala | dinding | depan | bauhaus | merah, kuning, biru | kiri
+- U0435-TransparencyStack: projektor atas kepala dengan lapisan lutsinar | lapisan rekaan bergelongsor bertindih pada dinding | bilik | sisi | poster 70an | jingga, coklat | kanan
 - U0436-FoldingPhone: telefon lipat terbuka jadi tablet | engsel membuka, kad merentas lipatan | studio | tiga suku | gradien 3D | biru, pic | kiri
 - U0437-InkReader: pembaca e-ink di atas tuala pantai | gambar titik dakwat bertukar halaman | pantai | atas | dither hitam putih | pasir, hitam | kiri
 - U0438-SewingPanel: mesin jahit digital dengan skrin corak | jarum naik turun, jahitan bergerak | meja jahit | sisi | flat vektor | limau, navy | kiri
@@ -48,5 +48,5 @@ Format: subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - U0446-RoomScan: bilik diimbas jadi titik | garis imbas menyapu titik | bilik kerja | orbit | titik awan | hijau, hitam | atas
 - U0447-BaggageLoop: karusel bagasi dengan skrin anak panah | bagasi beredar, anak panah mengalir | lapangan terbang | tiga suku | riso | merah jambu, hijau | atas
 - U0448-SeatZones: kerusi kereta dengan zon haba | zon haba menyala berurutan | studio | sisi | line art | jingga, hitam | kanan
-- U0449-InfinityTable: meja cermin tak terhingga dengan lampu | gelang lampu surut ke dalam, warna beralih | bilik permainan | condong | geometri cahaya | ungu, teal | atas
-- U0450-RemoteLayers: alat kawalan jauh terurai berlapis | lapisan renggang rapat, isyarat merebak | studio | isometrik | exploded view | putih, ungu | kanan
+- U0449-CoveStrips: jalur lampu siling mengubah suasana bilik | warna mengalir sepanjang jalur | bilik tamu kosong | perspektif | geometri cahaya | ungu, teal | tengah
+- U0450-EarbudCase: kes fon telinga tanpa wayar terurai | lapisan renggang rapat, lampu cas berdenyut | studio | isometrik | exploded view | putih, ungu | kanan
