@@ -1,0 +1,23 @@
+import React from 'react';
+import {useT, wave} from '../lib';
+import {arr, Bike, blob, mod, rnd, S} from './kit1720';
+
+/** Panel komik pop: belakang basikal menggelincir brek, jejak tayar, awan debu bulat dan titik tona bergerak. */
+const K = '#111114', R = '#e8262b', W = '#ffffff';
+export const P0998SkidComic: React.FC = () => {
+  const t = useT(), j = 5 * wave(t, 12), sl = 7 * wave(t, 2), GY = 830;
+  const puff = (x: number, y: number, s: number, k: number, q: number) => <g key={k} transform={`translate(${x} ${y}) scale(${s})`} opacity={Math.min(1, (1 - q) * 4)}><path d="M-90 30C-130 20 -128 -36 -88 -38C-86 -84 -26 -94 -6 -62C22 -92 82 -74 78 -34C122 -30 122 26 82 32C60 62 14 58 -2 40C-24 64 -74 60 -90 30Z" fill={W} stroke={K} strokeWidth={9 / Math.max(0.4, s)} strokeLinejoin="round" /><path d="M-54 14Q-30 34 -6 14M30 -30Q56 -30 56 -6" stroke={K} strokeWidth={6 / Math.max(0.4, s)} fill="none" strokeLinecap="round" /></g>;
+  return <S bg={W}>
+    <defs><pattern id="d" width={26} height={26} patternUnits="userSpaceOnUse" patternTransform={`translate(${-t * 26 * 6} 0) rotate(45)`}><circle cx={13} cy={13} r={6.6} fill={R} /></pattern><pattern id="e" width={20} height={20} patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx={10} cy={10} r={4.2} fill={K} /></pattern><linearGradient id="f" x1="0" x2="1"><stop offset="0.25" stopColor={W} stopOpacity={1} /><stop offset="0.9" stopColor={W} stopOpacity={0} /></linearGradient></defs>
+    <rect width={1920} height={1080} fill="url(#d)" opacity={0.9} /><rect width={1920} height={1080} fill="url(#f)" />
+    {/* garis laju menumpu */}{rnd(4, 64, (r, i) => { const a = (i / 64) * 6.2832 + 0.05 * (r() - 0.5), r0 = 620 + r() * 260 + 50 * wave(t, 6, r()), w = 0.006 + r() * 0.013; return <path key={i} d={`M${1120 + r0 * Math.cos(a)} ${520 + r0 * 0.75 * Math.sin(a)}L${1120 + 1900 * Math.cos(a - w)} ${520 + 1900 * Math.sin(a - w)}L${1120 + 1900 * Math.cos(a + w)} ${520 + 1900 * Math.sin(a + w)}Z`} fill={K} />; })}
+    {/* ledakan belakang basikal */}<path d={'M' + arr(28, (i) => { const a = (i / 28) * 6.2832, q = i % 2 ? 300 : 440 + 34 * ((i * 7) % 5) / 4 + 15 * wave(t, 6, i * 0.13); return `${1150 + q * 1.3 * Math.cos(a)} ${500 + q * 0.86 * Math.sin(a)}`; }).join('L') + 'Z'} fill={W} stroke={K} strokeWidth={13} strokeLinejoin="round" /><path d={'M' + arr(28, (i) => { const a = (i / 28) * 6.2832, q = i % 2 ? 250 : 360 + 15 * wave(t, 6, i * 0.13 + 0.3); return `${1150 + q * 1.3 * Math.cos(a)} ${500 + q * 0.86 * Math.sin(a)}`; }).join('L') + 'Z'} fill={R} />
+    {/* jalan */}<path d={`M-20 ${GY - 30}H1940V1100H-20Z`} fill={W} stroke={K} strokeWidth={11} /><path d={`M-20 ${GY + 120}H1940V1100H-20Z`} fill="url(#e)" opacity={0.55} />{arr(9, (i) => <path key={i} d={`M${mod(i * 260 - t * 1560, 2340) - 300} 1002h150l-22 26h-150z`} fill={K} />)}
+    {/* jejak tayar melengkung */}<path d={`M-40 ${GY + 96}Q300 ${GY + 110} 560 ${GY + 52}T${880 + j} ${GY + 4}L${900 + j} ${GY + 22}Q720 ${GY + 50} 580 ${GY + 96}T-40 ${GY + 156}Z`} fill={K} /><path d={`M-40 ${GY + 126}Q320 ${GY + 134} 570 ${GY + 74}T${880 + j} ${GY + 14}`} stroke={W} strokeWidth={8} strokeDasharray="12 18" strokeDashoffset={t * 30 * 24} fill="none" />
+    <g transform={`translate(${sl} ${-Math.abs(j) * 0.4}) rotate(${5 + 0.5 * wave(t, 12)} 1330 ${GY})`}><g transform="translate(0 6)"><Bike x={1120} y={GY} s={1.9} kind="bmx" a={t * 360 * 2} k={20} n={10} deep={10} c={{f: K, tire: K, rim: K, sp: K, seat: K, bar: K, metal: K}} /></g><Bike x={1120} y={GY} s={1.9} kind="bmx" a={t * 360 * 2} k={20} n={10} deep={10} c={{f: W, f2: R, tire: K, rim: W, sp: K, seat: K, bar: K, metal: '#8b8b92'}} /></g>
+    {/* awan debu */}{arr(9, (i) => { const q = mod(t * 3 + i / 9), o = ((i * 5) % 9) / 9; return {i, q, x: 850 - q * (420 + o * 240), y: GY - 6 - q * (60 + o * 210) + 30 * o, s: 0.35 + q * (0.8 + o * 0.7)}; }).sort((a, b) => b.q - a.q).map((p) => puff(p.x, p.y, p.s * Math.min(1, p.q * 9), p.i, p.q))}
+    {rnd(9, 22, (r, i) => { const q = mod(r() + t * (4 + (i % 2))), x = 880 - q * (200 + r() * 520), y = GY + 10 - 420 * q * (1 - q) * (0.5 + r()), s = 6 + r() * 11; return <path key={i} d={blob(i + 3, 0, 0, s, s, 6, 0.3)} fill={i % 3 ? K : R} stroke={K} strokeWidth={3} transform={`translate(${x} ${y}) rotate(${q * 400})`} opacity={Math.min(1, (1 - q) * 5)} />; })}
+    {arr(3, (i) => <path key={i} d={`M${1500 + i * 34} ${300 + i * 74 + 6 * wave(t, 6, i * 0.2)}q70 -24 90 -74`} stroke={K} strokeWidth={13} fill="none" strokeLinecap="round" />)}
+    <rect x={18} y={18} width={1884} height={1044} fill="none" stroke={K} strokeWidth={22} /><rect x={4} y={4} width={1912} height={1072} fill="none" stroke={W} strokeWidth={9} />
+  </S>;
+};

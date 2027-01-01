@@ -18,3 +18,13 @@ P0967-PowerSkyline
 P0968-FingerprintTrail
 P0969-StageTiles
 P0970-CogTessellation
+P0971-CelticChain
+P0972-BikeWallpaper
+P0973-HandlebarAntlers
+P0974-SpokeMandala
+P0975-NeonBikeSign
+P0976-RimTunnel
+P0977-GlassPeloton
+P0978-TileMosaicWheel
+P0979-StitchedBike
+P0980-KnitPattern
