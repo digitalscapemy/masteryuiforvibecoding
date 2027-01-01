@@ -38,3 +38,13 @@ U0687-TrajectoryConsole
 U0688-ReleaseMetronomes
 U0689-JackBoxRelease
 U0690-GearboxStages
+U0691-FeatureFlagRow
+U0692-LanderTouchdown
+U0693-PaceCarRegatta
+U0694-EmbroideredLiftoff
+U0695-LeadlightRocket
+U0696-GreatSwellRocket
+U0697-ContainerWeavePattern
+U0698-OneLineTruck
+U0699-ArchimedesLift
+U0700-ForkliftPallets
