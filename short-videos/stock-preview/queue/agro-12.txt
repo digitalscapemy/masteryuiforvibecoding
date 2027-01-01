@@ -40,3 +40,6 @@ G0592-UpsideDownTomatoes
 G0593-BottleWindowFarm
 G0587-ColdFrameLids
 G0588-OrangeryArches
+G0595-PotSpacingRobot
+G0597-CactusNursery
+G0598-FodderMatUnroll

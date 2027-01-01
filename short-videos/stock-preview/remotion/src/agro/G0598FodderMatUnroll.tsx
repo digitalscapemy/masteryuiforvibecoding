@@ -80,6 +80,6 @@ const DRAW = (c, t) => {
   C(c, cx, cy, RC - 2, null, '#e2d2ab', 6); // jumbai rumput luar? akar di luar
   N(40, (i) => { const a = i * TAU / 40 + PI / 2 * 0 + ph, x = cx + cos(a) * (RC + 1), y = cy + sin(a) * (RC + 1); if (y > FY - 8) return; L(c, x, y, x + cos(a + 0.5) * 9, y + sin(a + 0.5) * 9, '#d3bd92', 3.4); });
   // butir air felt
-  N(12, (i) => { const k = fr(2 * t + i * 0.618), x = X0 + 60 + fr(i * 0.377) * max(40, ex - X0 - RC - 120), y = lp(470, FY - TH - 110, k * k); ga(c, sin(PI * k), () => { M(c, [[x, y - 17], [x + 10, y + 2], [x, y + 12], [x - 10, y + 2]], '#8fc9e6', al('#3f7fa4', 0.6), 2.5); }); });
+  N(14, (i) => { const q9 = mulberry32(i * 5 + 4), k = fr(2 * t + q9()), x = X0 + 60 + q9() * max(40, ex - X0 - RC - 120), y = lp(470, FY - TH - 110, k * k); ga(c, sin(PI * k), () => { M(c, [[x, y - 17], [x + 10, y + 2], [x, y + 12], [x - 10, y + 2]], '#8fc9e6', al('#3f7fa4', 0.6), 2.5); }); });
 };
 export const G0598FodderMatUnroll = () => <Scene bg={BG} d={DRAW} fg={FG} />;
