@@ -28,3 +28,13 @@ U0027-DragReorder
 U0028-PetalMenu
 U0029-MushroomTooltips
 U0030-LaserCheckmark
+U0031-ClayCodeBoxes
+U0032-HoldWeight
+U0033-GooeyTabBar
+U0034-SegmentPill
+U0035-HamburgerSculpture
+U0036-NeonPlayPause
+U0037-StitchedBookmark
+U0038-KnifeSwitch
+U0039-TunerDial
+U0040-DirectionPad
