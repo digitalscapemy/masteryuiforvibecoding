@@ -62,7 +62,7 @@ const Scene = ({bg, d, fg}) => {
   return <canvas ref={ref} width={W * Q} height={H * Q} style={{width: W, height: H, display: 'block'}} />;
 };
 /* ---- scene ---- */
-const X = 960, Y = 560, F = 620; const pj = (x, y, z) => [X + x * F / z, Y - y * F / z];
+const X = 960, Y = 930, F = 800; const pj = (x, y, z) => [X + x * F / z, Y - y * F / z];
 const DRAW = (c, t) => {
   c.fillStyle = LG(c, 0, 0, 0, H, '#2f8fd6', '#7cc4ee', '#dff2f4'); c.fillRect(0, 0, W, H);
   N(5, (i) => { const x = fr(t + i * 0.2) * 2700 - 400, y = 110 + (i * 73) % 300; N(5, (m) => E(c, x + m * 74, y + 10 * sin(m * 2), 92 - abs(m - 2) * 15, 42 - abs(m - 2) * 7, al('#ffffff', 0.5))); });
@@ -74,6 +74,6 @@ const DRAW = (c, t) => {
     // kekuda melintang
     const yb = 0.9, l = pj(-3.9, yb, z0), r = pj(3.9, yb, z0), w = 15 / z0; R(c, l[0], l[1] - w, r[0] - l[0], w * 2, '#3f9a68'); R(c, l[0], l[1] - w, r[0] - l[0], w * 0.6, '#8fd6a4'); const pt2 = []; for (let m = 0; m <= 52; m++) pt2.push(pj(-3.9 + m * 0.15, m % 2 ? yb : yb - 0.13, z0)); P(c, pt2, null, '#3f9a68', max(2, 7 / z0), true); const lb = pj(-3.9, yb - 0.13, z0), rb = pj(3.9, yb - 0.13, z0); L(c, ...lb, ...rb, '#2f7a50', max(2, 11 / z0)); }
   // tiang dan tanaman di hujung bawah (melihat ke atas): daun besar di tepi bawah
-  N(34, (i) => { const x = i * 60 - 30, h = 150 + 90 * abs(sin(i * 1.7)) + 90 * pow(abs(x - 960) / 960, 2), s = 0.07 * wave(t, 2, i * 0.07); N(5, (m) => leaf(c, x, H + 30, -PI / 2 + (m - 2) * 0.34 + s, h * (1 - abs(m - 2) * 0.1), 27, ['#1f6f4a', '#2f8a56', '#4faa66', '#17583c'][(i + m) % 4], al('#b9e6a9', 0.5))); });
+  N(34, (i) => { const x = i * 60 - 30, h = 130 + 90 * abs(sin(i * 1.7)) + 90 * pow(abs(x - 960) / 960, 2), s = 0.07 * wave(t, 2, i * 0.07); N(5, (m) => leaf(c, x, H + 30, -PI / 2 + (m - 2) * 0.34 + s, h * (1 - abs(m - 2) * 0.1), 27, ['#1f6f4a', '#2f8a56', '#4faa66', '#17583c'][(i + m) % 4], al('#b9e6a9', 0.5))); });
 };
 export const G0574ThermalScreens = () => <Scene d={DRAW} />;
