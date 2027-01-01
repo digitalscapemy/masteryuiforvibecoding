@@ -73,14 +73,14 @@ const DRAW = (c, t) => {
   const GY = 850, SP = 190, n = 4, mv = fr(t * n) * SP; // mesin diam, tanah ke kiri, mesin menghadap kanan
   const soil = (y, k, a, ph) => { const p = N(98, (i) => [i * 20, y + a * sin((i * 20 + t * n * SP) / (n * SP) * TAU * 2 + ph)]); c.save(); c.translate(0, -5); P(c, [[0, H], ...p, [W, H]], al('#3a2412', 0.25)); c.restore(); P(c, [[0, H], ...p, [W, H]], k); c.setLineDash([16, 12]); c.lineDashOffset = fr(t) * 28 * 27; P(c, p.map(([x, yy]) => [x, yy + 16]), null, al('#fff3d6', 0.55), 4, true); c.setLineDash([]); }; soil(GY, '#e3bd84', 6, 0);
   // tanaman berdiri di kanan
-  for (let i = -1; i < 6; i++) { const x = 1180 + i * SP - mv + SP; if (x > 1160) plant(c, x, GY - 4, 0, 1, t, i - floor(t * n) * 0 + 0.3); }
+  for (let i = -1; i < 6; i++) { const x = 1180 + i * SP - mv + SP; if (i >= 0) plant(c, x, GY - 4, 0, 1, t, 0.3); }
   // laluan angkat: (1160,GY) -> naik -> puncak (760, 430) -> terbalik -> baris windrow (420, GY-40)
   const path = (u) => { const p = [[1180, GY - 4, 0], [1030, GY - 110, -0.25], [880, GY - 250, -0.5], [730, GY - 385, -0.9], [590, GY - 395, -1.9], [500, GY - 260, -2.8], [470, GY - 92, -PI]]; const q = cl(u, 0, 0.9999) * (p.length - 1), i = floor(q), f = q - i; return [0, 1, 2].map((k) => lp(p[i][k], p[i + 1][k], f)); };
   // longgokan windrow ke kiri
-  for (let i = 0; i < 4; i++) { const x = 470 - (i + fr(t * n)) * SP; plant(c, x, GY - 92, PI, 1.02, t, 0.3); }
+  for (let i = 0; i < 4; i++) { const x = 470 - (i + fr(t * n)) * SP; plant(c, x, GY - 92, PI, 1, t, 0.3); }
   // penghantar
   const A = [1120, GY - 20], B = [690, GY - 440], an = atan2(B[1] - A[1], B[0] - A[0]), ln = hypot(B[0] - A[0], B[1] - A[1]); at(c, A[0], A[1], an, 1, () => { c.save(); c.translate(-6, 10); R(c, -40, -26, ln + 80, 52, al('#3a2412', 0.3), 26); c.restore(); R(c, -40, -26, ln + 80, 52, '#c8453a', 26); R(c, -28, -14, ln + 56, 28, '#7f2620', 14); N(19, (i) => { const x = fr(i / 19 + t * n) * (ln + 30) - 15; L(c, x, -26, x, -48, '#f2c65a', 7); }); c.setLineDash([14, 11]); R(c, -34, -20, ln + 68, 40, null, 20, '#fff0dc', 3); c.setLineDash([]); [0, ln].forEach((x) => { C(c, x, 0, 24, '#f2c65a'); C(c, x, 0, 9, '#7f2620'); N(4, (i) => C(c, x + cos(TAU * n * t + i * 1.57) * 16, sin(TAU * n * t + i * 1.57) * 16, 3.5, '#7f2620')); }); });
-  const K = 5; N(K, (i) => { const u = (i + fr(t * n)) / K, [x, y, a] = path(u); plant(c, x, y - 34, a, 1, t, 0.3); N(3, (q) => { const k = fr(2 * n * t + q / 3 + i * 0.2); if (u < 0.75) C(c, x + (q - 1) * 22, y + 50 + k * k * 260, 7 * (1 - k * 0.4), al('#c99a5c', 1 - k)); }); });
+  const K = 5; N(K, (i) => { const u = (i + fr(t * n)) / K, [x, y, a] = path(u); plant(c, x, y - 34 * ss(0, 0.15, u) * (1 - ss(0.85, 1, u)), a, 1, t, 0.3); N(3, (q) => { const k = fr(2 * n * t + q / 3); if (u < 0.75) C(c, x + (q - 1) * 22, y + 50 + k * k * 260, 7 * (1 - k * 0.4), al('#c99a5c', 1 - k)); }); });
   // mata penggali
   P(c, [[1130, GY + 34], [1270, GY + 50], [1275, GY + 62], [1110, GY + 60]], '#8fa3ad'); L(c, 1140, GY + 44, 1090, GY - 170, '#7f2620', 20); 
   sPp(c, t, GY); soil(GY + 70, '#cf9f62', 7, 1.4); soil(GY + 140, '#b07f48', 6, 3);

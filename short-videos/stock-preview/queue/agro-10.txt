@@ -34,3 +34,5 @@ G0485-UvNightStrawberry
 G0486-BirdLaserSweep
 G0487-VinePruningArms
 G0488-LaserLandLevelling
+G0479-PotatoPlanterCups
+G0484-MushroomPickerCup

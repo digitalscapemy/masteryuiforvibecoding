@@ -67,7 +67,7 @@ const rock = (c, x, y, s, a, k) => at(c, x, y, a, s, () => { M(c, [[-34, 4], [-2
 const KR = ['#a9a4b4', '#8f8a9c', '#c4bdc9', '#b5a89a'];
 const DRAW = (c, t) => {
   const GY = 850, n = 4, SP = 230, mv = fr(t * n) * SP, RX = 1180, RY = GY - 120;
-  P(c, [[0, H], ...N(97, (i) => { const x = i * 20; return [x, GY + (x > RX - 40 ? 8 * sin((x + t * n * SP) / (SP) * TAU) : 3 * sin((x + t * n * SP) / SP * TAU * 2))]; }), [W, H]], LG(c, 0, GY, 0, H, '#c98a5c', '#9c6240', '#7d4a30')); N(40, (i) => { const x = fr(i / 40 - t * 0.46 * 0 - t * n * SP / (40 * 57.5)) * (40 * 57.5) - 180; E(c, x, GY + 40 + (i * 47) % 170, 15 + (i % 4) * 7, 9 + (i % 3) * 3, al(i % 2 ? '#dba077' : '#7d4a30', 0.55)); });
+  P(c, [[0, H], ...N(97, (i) => { const x = i * 20; return [x, GY + (x > RX - 40 ? 8 * sin((x + t * n * SP) / (SP) * TAU) : 3 * sin((x + t * n * SP) / SP * TAU * 2))]; }), [W, H]], LG(c, 0, GY, 0, H, '#c98a5c', '#9c6240', '#7d4a30')); N(40, (i) => { const x = fr(i / 40 - t * 0.46 * 0 - t * n * SP / (40 * 57.5)) * (40 * 57.5) - 180; E(c, x, GY + 40 + ((i % 8) * 47) % 170, 15 + (i % 4) * 7, 9 + (i % 4) * 2, al(i % 2 ? '#dba077' : '#7d4a30', 0.55)); });
   // batu di tanah (kanan)
   for (let i = 0; i < 5; i++) { const x = RX + 60 + (i + 1) * SP - mv; if (x < RX + 78) continue; rock(c, x, GY - 12, 1.15, 0.2 + i * 0 , KR[0]); rock(c, x + 92, GY - 4, 0.7, 1, KR[2]); }
   // hopper (kiri) + batu masuk
