@@ -21,7 +21,7 @@ export const C0301RexCake: React.FC = () => {
 const b = wave(t, 4) * 8, arm = wave(t, 6) * 24, tl = wave(t, 2) * 9, hd = wave(t, 2, 0.15) * 4, jw = Math.max(0, wave(t, 4, 0.1)) * 9, G = '#8bcf3f';
   return <AbsoluteFill><Svg>
     <defs><Lg id="bg" s={[[0, '#ffd1e3'], [0.7, '#ffe9c9'], [1, '#ffe9c9']]} /></defs><rect width={W} height={H} fill="url(#bg)" /><Cl d="M-40 760L180 420Q230 380 290 430L560 760Z" c="#c08ae0" /><path d="M180 420Q230 380 290 430L330 480Q250 520 140 480Z" fill="#ff8a5a" />{[0, 1, 2].map((i) => { const u = md(t + i / 3); return <circle key={i} cx={236 + Math.sin(u * 6) * 20} cy={400 - u * 260} r={26 + u * 50} fill="#fff" opacity={(1 - u) * 0.6 * Math.min(1, u * 5)} />; })}
-    <Cl d="M0 760Q480 690 960 744T1920 730V1100H0Z" c="#6fbf6a" /><Cl d="M0 900Q500 850 1000 890T1920 880V1100H0Z" c="#4fa65a" />
+    <Cl d="M-80 760Q480 690 960 744T2000 730V1160H-80Z" c="#6fbf6a" /><Cl d="M-80 900Q500 850 1000 890T2000 880V1160H-80Z" c="#4fa65a" />
     {[[90, 800], [640, 790], [1840, 800]].map((p, i) => <g key={i} transform={`translate(${p[0]} ${p[1]})`}>{[-60, -30, 0, 30, 60].map((a, j) => <path key={j} d="M-9 0Q-26 -90 0 -150Q26 -90 9 0Z" fill={j % 2 ? '#2f8a50' : '#3da35c'} transform={`rotate(${a + wave(t, 2, i * 0.3 + j * 0.05) * 5})`} />)}</g>)}
     <Sh x={1180} y={948} r={330} k={0.12} o={0.45} c="#1c4a24" />
     <g transform={`translate(0 ${b})`}><g transform={`rotate(${tl} 1330 740)`}><Cl d="M1290 640C1420 640 1560 700 1700 620C1740 600 1752 624 1730 656C1640 780 1460 860 1300 830Z" c={G} />{[0, 1, 2, 3].map((i) => <path key={i} d={`M${1400 + i * 76} ${662 - i * 2}l26 -46l28 42Z`} fill="#ff8a3a" />)}</g>

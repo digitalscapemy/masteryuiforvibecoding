@@ -24,7 +24,7 @@ export const C0304HatchParty: React.FC = () => {
   const t = useT();
 const K = '#26304a';
   return <AbsoluteFill><Svg>
-    <rect width={W} height={H} fill="#ffe79a" /><g fill="#ffdc70">{Array.from({length: 18}, (_, i) => <path key={i} d={pl([[960, 900], [960 + 2200 * Math.cos((i / 18) * TAU + t * TAU / 18 * 2), 900 + 2200 * Math.sin((i / 18) * TAU + t * TAU / 18 * 2)], [960 + 2200 * Math.cos(((i + 0.5) / 18) * TAU + t * TAU / 18 * 2), 900 + 2200 * Math.sin(((i + 0.5) / 18) * TAU + t * TAU / 18 * 2)]])} />)}</g><path d="M0 850Q480 800 960 846T1920 836V1080H0Z" fill="#3fc0b4" stroke={K} strokeWidth={10} />
+    <rect width={W} height={H} fill="#ffe79a" /><g fill="#ffdc70">{Array.from({length: 18}, (_, i) => <path key={i} d={pl([[960, 900], [960 + 2200 * Math.cos((i / 18) * TAU + t * TAU / 18 * 2), 900 + 2200 * Math.sin((i / 18) * TAU + t * TAU / 18 * 2)], [960 + 2200 * Math.cos(((i + 0.5) / 18) * TAU + t * TAU / 18 * 2), 900 + 2200 * Math.sin(((i + 0.5) / 18) * TAU + t * TAU / 18 * 2)]])} />)}</g><path d="M-40 850Q480 800 960 846T1960 836V1120H-40Z" fill="#3fc0b4" stroke={K} strokeWidth={10} />
     {E.map(([x, c, sp, dc, p], i) => { const u = md(t * 2 + p), o = hold(u, 0.16, 0.26, 0.72, 0.84), sh = (pulse(u, 0.08, 0.04) + pulse(u, 0.14, 0.03)) * wave(t, 44) * 5, up = o * 170 + o * Math.abs(wave(t, 8, p)) * 12, bl = 1 - pulse(u, 0.5, 0.02); const zz = 'L-96 -18L-64 16L-30 -20L4 16L38 -20L70 16L104 -18'; return <g key={i} transform={`translate(${x} 850)`}>
       <ellipse cy={70} rx={200} ry={40} fill={K} opacity={0.2} />
       <g transform={`rotate(${sh})`} stroke={K} strokeWidth={9} strokeLinejoin="round">
