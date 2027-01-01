@@ -17,3 +17,6 @@ G0568-AuroraGreenhouse
 G0570-LakeGreenhouseBarge
 G0565-SubwayFarm
 G0566-OrbitLettuce
+G0571-BumblebeeBox
+G0572-HighwireTomatoTruss
+G0573-PipeRailTrolley
