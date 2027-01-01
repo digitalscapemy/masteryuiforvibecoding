@@ -38,3 +38,13 @@ P0087-GrassLevelRoll
 P0088-TumblingIron
 P0089-GiantScreenReplay
 P0090-PuttCollision
+P0091-DuneRoll
+P0092-PixelPutt
+P0093-HeartbeatPutt
+P0094-SeesawBeam
+P0095-OrigamiBirdie
+P0096-ThunderDriver
+P0097-TeeMagnetField
+P0098-PortalShot
+P0099-BallCoreLayers
+P0100-LastLightPutt
