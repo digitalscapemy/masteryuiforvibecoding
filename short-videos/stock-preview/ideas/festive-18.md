@@ -1,0 +1,51 @@
+# festive-18: seni dan kraf CNY (X0851–X0900)
+- X0851-FoldedSnowflakeCut: kertas merah berlipat digunting | lipatan membuka jadi bunga simetri dan melipat semula | meja kraf | atas | kirigami bergerak | merah, putih | penjuru
+- X0852-WindowButterflyCut: guntingan kertas rama-rama di kaca tingkap | sayap kertas mengepak perlahan, salji di luar | tingkap berbingkai kayu | dalam ke luar | papercut lut cahaya | merah, biru salji | kanan
+- X0853-CobaltVaseTurn: pasu biru putih | pasu berpusing, sulur biru mengelilingi badan | pelantar studio | paras mata | render 3D kanvas | kobalt, putih, kelabu | kiri kanan
+- X0854-WheelThrownBowl: tanah liat di roda tembikar | bongkah naik jadi mangkuk, jadi pasu, kembali rata | bengkel tembikar | sisi dekat | profil putaran 3D | tanah liat, coklat | atas
+- X0855-DragonKilnFire: relau naga memanjang di lereng | api menjalar dari bilik ke bilik | bukit tembikar | keratan rentas sisi | keratan rentas ilustrasi | bata, api | langit
+- X0856-CeladonCrackle: sepuh seladon retak seribu | garis retak menjalar dan pudar | permukaan mangkuk | makro | tekstur kanvas prosedur | hijau jed pucat | full frame
+- X0857-PlateWallSpin: sembilan pinggan porselin berbeza corak | pinggan berpusing bergilir arah | dinding pameran | depan grid | grafik simetri radial | biru, putih, merah | jalur tepi
+- X0858-GaiwanStack: menara cawan teh bertutup | cawan bertimbun berayun seimbang, tutup terangkat | meja dapur | sisi | claymation | pastel pudina, pic | kiri
+- X0859-SilkBoltCascade: gulungan sutera terbuka | kain mengalir bergelombang menuruni tangga rak | kedai sutera | depan dekat | kain 3D kanvas | merah, emas, teal | bawah
+- X0860-DancingRibbon: reben tarian panjang dengan batang | reben menulis gelung dan lapan di udara | pentas kosong | depan | reben kaligrafi 3D | merah atas gading | sekeliling
+- X0861-DyedClothYard: kain celup nila di ampaian tinggi | helaian kain mengembung ditiup angin | halaman pencelup | rendah | batik rintang rata | nila, putih | langit
+- X0862-BrocadeDrawloom: kain brokat ditenun | torak meluncur, corak awan tumbuh baris demi baris | alat tenun tinggi | atas serong | tenunan grid benang | merah, emas | kiri
+- X0863-PomegranateHoop: sulaman delima dalam bingkai bulat | jarum menyulam jahitan satu demi satu | riba meja kain | atas | sulaman satin | merah, hijau, krim | kanan
+- X0864-TigerShoesStep: sepasang kasut bayi berwajah harimau | kasut melangkah sendiri dan mengibas telinga | lantai kayu | sisi rendah | felt lembut | merah, kuning | atas
+- X0865-FrogButtonLoop: butang simpul kain cheongsam | simpul masuk ke gelung dan tertutup turun barisan | kain satin | makro atas | tekstil close-up | hijau zamrud, emas | kanan
+- X0866-SilkPurseScent: uncang wangi sulam berbentuk labu | uncang berayun, serbuk herba wangi keluar | latar polos | depan | tekstil satin vektor | teal, merah, emas | kiri kanan
+- X0867-CinnabarBoxLayers: kotak lacquer bulat bertingkat | tingkat naik berpusing mendedahkan manisan | meja gelap | tiga suku | exploded 3D | merah sinabar, hitam | kanan
+- X0868-CarvedLacquerLight: ukiran lacquer merah dalam | cahaya sisi mengelilingi ukiran bunga | permukaan dulang | makro rata | relief berlampu kanvas | sinabar | full frame
+- X0869-PearlInlayScreen: skrin lipat hitam bertatah kulit mutiara | kilau pelangi bergerak atas burung dan bunga | bilik tetamu | depan empat panel | tatahan mutiara | hitam, pelangi | panel kosong
+- X0870-InkShrimpPond: udang dakwat lut sinar | sesungut dan kaki beralun, udang meluncur ke depan | kertas xuan kosong | atas | dakwat basah lut sinar | hitam kelabu, gading | kanan
+- X0871-BrushSweepCircle: berus besar melukis bulatan | berus bergerak sendiri, sapuan kering pudar | kertas xuan | atas | sapuan dakwat bulu berus | hitam, satu mohor merah bercorak | tengah bulatan
+- X0872-InkstoneGrind: batang dakwat digiling atas batu dakwat | batang berputar, kolam dakwat berkilat mengumpul | meja cendekiawan | dekat serong | lukisan realis gelap | hitam, kayu, emas | kiri
+- X0873-FlowerSealPress: mohor jed bercorak bunga | mohor menekan bergilir meninggalkan cap bunga merah | kertas krim | atas serong | cap tekstur tinta | merah, krim, jed | kanan
+- X0874-BlueGreenHandscroll: gulungan lanskap biru hijau | gulungan berpusing, gunung mengalir tanpa henti | meja panjang | depan rata | lukisan mineral biru hijau | azurit, malakit, emas | langit gulungan
+- X0875-FoldingFanPleats: kipas lipat bercorak gunung | bilah membuka dan menutup seperti ekor | latar polos | depan | mekanik lipatan vektor | merah, emas | atas
+- X0876-RoundSilkFanMoth: kipas sutera bulat lut cahaya | kipas mengipas, rama-rama malam terbang dari lukisannya | taman malam | depan | lukisan gongbi halus | gading, hijau lembut | kanan
+- X0877-FanWheelFormation: dua belas kipas membentuk roda | kipas membuka berturutan seperti bunga mekar | pentas hitam | depan simetri | koreografi geometri | merah, putih | tepi
+- X0878-OperaMaskCarousel: topeng opera berwarna tergantung di rak | topeng berpusing bergilir depan dan belakang | bengkel topeng | depan | poster grafik tebal | merah, biru, putih, hitam | atas
+- X0879-MaskColorFill: topeng putih dicat | zon warna simetri mengalir masuk satu demi satu dan luntur | meja pelukis | depan dekat | cat titis vektor | putih, merah, hitam, emas | kiri kanan
+- X0880-PhoenixCrownPearls: mahkota opera bertatah | rambu mutiara bergetar, burung logam mengepak | kotak kostum | depan | permata dan filigri | biru bulu, emas, mutiara | kiri kanan
+- X0881-WaterSleevesRack: jubah opera di rak dengan lengan panjang | lengan sutera putih terbang membentuk gelung | belakang pentas | depan | fesyen ilustrasi cat air | putih, merah jambu, biru | sisi
+- X0882-GiltWoodCarving: panel kayu ukir tembus bersalut emas | lapisan burung, daun dan sangkar beralih dengan cahaya lilin | balai leluhur | depan | ukiran kayu berlapis | emas, merah gelap | panel sisi
+- X0883-CarpPrintBlocks: blok kayu cetakan tahun baru ikan dan labu | blok warna turun bergilir menyiapkan cetakan | bengkel cetak | atas | cetak berlapis tersasar | merah jambu, hijau, kuning | kanan
+- X0884-CloisonneWires: dawai enamel cloisonne | sel dawai terisi enamel warna demi warna | permukaan bulat | makro atas | enamel sel | biru turquoise, emas | kiri
+- X0885-InkStickMolds: batang dakwat hitam bertimbul emas | batang berpusing menunjukkan lukisan emas gunung | latar krim | depan | render kanvas matte | hitam, emas, krim | kanan
+- X0886-BronzeBellRack: set loceng gangsa purba pada rangka kayu | pemukul mengetuk loceng, cincin bunyi mengembang | dewan muzik | depan panjang | gangsa berkarat hijau | patina, merah | atas
+- X0887-ZitherStrings: kecapi panjang bertali | tali bergetar berturutan, gelombang cahaya melintas | lantai gelap | makro menyusur | garis bergetar kanvas | kayu gelap, emas | atas
+- X0888-LuteSoundWaves: kecapi pir berdiri | bulatan bunyi menjadi bukit dan awan di belakang | pentas grafik | depan | art deco | hitam, emas, teal | kanan
+- X0889-SugarRooster: ayam jantan daripada gula cair | sudu titis melukis garis ambar di atas marmar | gerai jalanan | atas | garis sirap berkilat | ambar, putih marmar | kanan
+- X0890-ClayWhistleBirds: wisel burung tanah liat rakyat | burung mengangguk bergilir mengeluarkan gelung bunyi | rak pasar | depan | tanah liat bercat | hitam, merah jambu, hijau | atas
+- X0891-BurntGourdArt: labu kering dihias pena panas | garis bakar melukis lanskap mengelilingi labu, asap halus | meja kraf | depan | pirografi tekstur kayu | madu, coklat | kanan
+- X0892-DiaboloString: yoyo cina diabolo di atas tali | berputar melambung dan jatuh semula ke tali | latar terang | depan | grafik gerakan pegun | merah, kuning, biru | atas kiri
+- X0893-CeramicPillowCloud: bantal seramik berbentuk awan | sepuh hijau mengalir menutup badan putih | pelantar muzium | sisi | sepuh cair | hijau seladon, krim | atas
+- X0894-StrawInlayPheasant: burung kuang emas daripada jerami gandum | jalur jerami berkilau ikut arah, ekor beralun | panel hitam | sisi | tatahan jerami | emas jerami, hitam | kanan
+- X0895-StoneRubbingTap: gosokan batu berelief | pad dakwat mengetuk, relief rusa dan pokok muncul | dinding muzium | depan | gosokan arang bertekstur | hitam, kertas | kanan
+- X0896-HundredPatchQuilt: selimut seratus cantuman | tampalan berkibar dan bertukar corak seperti ombak | katil kang | atas | kain tampal | merah, biru, hijau bunga | full frame
+- X0897-FoldingStoolInlay: kerusi bulat ladam berukir | bahagian kayu bersendi tanggul tebuk tercantum | bengkel tukang | tiga suku | kapur pastel atas kertas gelap | kayu ros, emas | atas
+- X0898-InnerPaintedBottle: botol kaca kecil dilukis dari dalam | berus halus melukis landskap di dalam kaca | meja cahaya | makro depan | kaca pembiasan | kaca jernih, hijau dakwat | kanan
+- X0899-SilverFiligreeBoat: perahu naga perak dawai halus kecil | berlayar atas ombak dawai, bendera kosong berkibar | latar biru tua | sisi | filigri perak | perak, biru | atas
+- X0900-FiligreeHairpin: cucuk sanggul emas berambu rama-rama | spring halus bergetar dan rambu berayun | kotak baldu | dekat depan | dawai emas | emas, merah tua | kiri
