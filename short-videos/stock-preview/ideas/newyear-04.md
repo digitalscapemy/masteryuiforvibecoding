@@ -21,7 +21,7 @@
 - N0169-MacrameRope: tali makrame bersimpul 2028 | jumbai berayun | kayu apung | depan | tali pilin | krim, terracotta | bawah
 - N0170-LaceDoily: renda halus 2028 | corak renda berputar belakang | satin | depan | renda | putih, biru debu | tepi
 - N0171-LoomWeave: alat tenun menenun 2028 | torak lalu, baris naik | bengkel tenun | depan | tenunan grid | merah, kuning air | tepi
-- N0172-SilkBanner: kain sutera 2028 berkibar | gelombang kain | langit cerah | depan | shader kain | merah delima, emas | tepi
+- N0172-SilkBanner: kain sutera 2028 beralun | gelombang kain | penuh bingkai | dekat | shader kain | merah delima, emas | tepi
 - N0173-PlaneTrail: kapal terbang kertas melukis 2028 | terbang, jejak putus | langit biru | depan | ilustrasi buku kanak | biru, putih | bawah
 - N0174-FoldedBook: lipatan muka buku membentuk 2028 | helaian berkipas | rak kayu | depan | jalur halaman | krim, hijau | atas
 - N0175-PostageStamp: setem bergerigi 2028 pada sampul | cop pos menekan, setem goyang | meja | atas | vintaj dua warna | biru, merah | kanan
