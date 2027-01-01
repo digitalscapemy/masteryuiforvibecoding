@@ -8,3 +8,13 @@ U0407-SofaTelevision
 U0408-BurgerKiosk
 U0409-SeatbackRoute
 U0410-FlapBoard
+U0411-PoolRobotMap
+U0412-FridgeDoor
+U0413-EscalatorArrows
+U0414-SteamMirror
+U0415-CatSwipe
+U0416-ForestWindows
+U0417-HumidifierTouch
+U0418-ParkingArcs
+U0419-BridgeConsole
+U0420-SofaPlacement
