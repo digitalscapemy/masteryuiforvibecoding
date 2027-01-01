@@ -28,3 +28,13 @@ N0127-NutsBolts
 N0128-MirrorShards
 N0129-AmberResin
 N0130-PatinaMonument
+N0131-GemBurst
+N0132-GyroRings
+N0133-TypewriterKeys
+N0134-PaperclipChain
+N0135-ChandelierDrops
+N0136-CharmBracelet
+N0137-FoilPress
+N0138-CrystalClink
+N0139-BronzeBell
+N0140-TinPouring
