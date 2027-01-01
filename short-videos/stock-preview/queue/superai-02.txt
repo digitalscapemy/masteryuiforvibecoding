@@ -28,3 +28,13 @@ Z0077-TangramShapes
 Z0078-PianolaRoll
 Z0079-MindPattern
 Z0080-GlassCortex
+Z0081-DreamWhale
+Z0082-HydraNerveNet
+Z0083-SynapseBridge
+Z0084-FoldedCortex
+Z0085-ClayNeuron
+Z0086-RippleReservoir
+Z0087-HopfieldBowls
+Z0088-NeuronSnowflake
+Z0089-BrainIsland
+Z0090-MetronomeSync
