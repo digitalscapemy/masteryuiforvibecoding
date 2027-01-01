@@ -1,0 +1,17 @@
+import {H, TAU, wave, useT, W} from '../lib';
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mod = (a: number, n = 1) => ((a % n) + n) % n;
+const smooth = (p: number[][], closed = false) => { const n = p.length, g = (i: number) => closed ? p[mod(i, n)] : p[cl(i, 0, n - 1)]; let d = `M${p[0][0].toFixed(1)} ${p[0][1].toFixed(1)}`; for (let i = 0; i < (closed ? n : n - 1); i++) { const a = g(i - 1), b = g(i), c = g(i + 1), e = g(i + 2); d += `C${(b[0] + (c[0] - a[0]) / 6).toFixed(1)} ${(b[1] + (c[1] - a[1]) / 6).toFixed(1)} ${(c[0] - (e[0] - b[0]) / 6).toFixed(1)} ${(c[1] - (e[1] - b[1]) / 6).toFixed(1)} ${c[0].toFixed(1)} ${c[1].toFixed(1)}`; } return d + (closed ? 'Z' : ''); };
+const LG = ({id, c, x1 = 0, y1 = 0, x2 = 0, y2 = 1, u}: any) => <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const RG = ({id, c, x = 0.5, y = 0.5, r = 0.5}: any) => <radialGradient id={id} cx={x} cy={y} r={r}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+
+const art = (t: number) => {
+const C = ['#3dffb0', '#35e6c8', '#46c4ff', '#8a8bff', '#c56bff'], h = C.map((_, i) => 150 + 210 * (0.5 + 0.5 * Math.sin(TAU * (t * 5 - i * 0.13))));
+return <><defs><LG id="bg" c={['#050b22', '#0b1f42', '#1c4a63']} />{C.map((c, i) => <g key={i}><LG id={'b' + i} c={['#ffffff', c, c]} /><RG id={'f' + i} c={[c + '66', c + '22', c + '00']} /><LG id={'u' + i} c={[c + '00', c + '55']} /></g>)}<LG id="au" c={['rgba(61,255,176,0)', 'rgba(61,255,176,.26)', 'rgba(61,255,176,0)']} /><LG id="sn" c={['#dff1ff', '#6fa0c4']} /></defs><B x={0} y={0} w={W} h={H} f="url(#bg)" />{Array.from({length: 120}, (_, i) => <circle key={i} cx={(i * 277) % 1920} cy={(i * 131) % 760} r={1 + i % 3 * 0.8} fill="#fff" opacity={0.35 + 0.35 * wave(t, 2, i / 13)} />)}
+{[0, 1, 2].map((j) => { const P = Array.from({length: 13}, (_, i) => [i * 160, 250 + j * 90 + 50 * Math.sin(i * 0.9 + TAU * (t + j / 3)) + 26 * Math.sin(i * 1.7 - TAU * t * 2)]); return <path key={j} d={smooth(P) + smooth(P.slice().reverse().map(([x, y]) => [x, y - 230])).replace('M', 'L') + 'Z'} fill="url(#au)" />; })}
+<polygon points="0,800 220,640 380,760 620,560 860,790 1060,650 1290,800 1500,610 1730,780 1920,680 1920,1080 0,1080" fill="#33648a" /><polygon points="620,560 560,612 610,640 650,620 700,648 716,650" fill="url(#sn)" /><polygon points="1500,610 1444,660 1490,684 1530,662 1580,690 1592,678" fill="url(#sn)" /><polygon points="220,640 176,674 214,694 250,676 286,690" fill="url(#sn)" /><path d="M0 860Q480 800 960 850T1920 830V1080H0Z" fill="#d3e8f5" /><path d="M0 860Q480 800 960 850T1920 830V1080H0Z" fill="#1b4a78" opacity={0.5} />
+{C.map((c, i) => { const x = 660 + i * 150, y = 620 - h[i] / 2; return <g key={i}><ellipse cx={x} cy={620} rx={150} ry={h[i] / 2 + 110} fill={`url(#f${i})`} /><B x={x - 30} y={y} w={60} h={h[i]} r={30} f={`url(#b${i})`} /><B x={x - 14} y={y + 16} w={10} h={h[i] - 60} r={5} f="#fff" opacity={0.6} /><ellipse cx={x} cy={930} rx={60 + h[i] * 0.12} ry={14} fill={c} opacity={0.2 + h[i] / 1400} /></g>; })}</>;
+};
+
+export const U0272AuroraEqualLoader = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;

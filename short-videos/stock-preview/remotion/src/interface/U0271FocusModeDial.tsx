@@ -1,0 +1,26 @@
+import {H, TAU, wave, useT, W} from '../lib';
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mod = (a: number, n = 1) => ((a % n) + n) % n;
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const es = (x: number) => { x = cl(x); return x * x * (3 - 2 * x); };
+const seg = (t: number, a: number, b: number) => es((t - a) / (b - a));
+const hold = (t: number, a: number, b: number, c: number, d: number) => { const m = mod(t); return seg(m, a, b) * (1 - seg(m, c, d)); };
+const hx = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const mix = (a: string, b: string, k: number) => { const A = hx(a), C = hx(b); return '#' + A.map((v, i) => Math.round(lerp(v, C[i], cl(k))).toString(16).padStart(2, '0')).join(''); };
+const pol = (x: number, y: number, r: number, a: number): [number, number] => [x + r * Math.cos(TAU * a), y + r * Math.sin(TAU * a)];
+const LG = ({id, c, x1 = 0, y1 = 0, x2 = 0, y2 = 1, u}: any) => <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const RG = ({id, c, x = 0.5, y = 0.5, r = 0.5}: any) => <radialGradient id={id} cx={x} cy={y} r={r}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</radialGradient>;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+const Sf = ({x, y, w, h, r = 20, d = 40, dy = 24, o = 0.22, c = '#000000'}: any) => <g fill={c} fillOpacity={o / 11}>{[1, 0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3, 0.2, 0.1, 0].map((k) => <rect key={k} x={x - d * k} y={y - d * k + dy} width={Math.max(0, w + 2 * d * k)} height={Math.max(0, h + 2 * d * k)} rx={r + d * k} />)}</g>;
+
+const art = (t: number) => {
+const n = hold(t, 0.1, 0.38, 0.62, 0.92), a = -60 + 120 * n, cx = 1300, cy = 560, sky = [mix('#ffb36b', '#0e1238', n), mix('#ffd9a8', '#3b2f78', n)];
+return <><defs><LG id="bg" c={sky} /><LG id="kn" c={[mix('#fff6e6', '#8f86d8', n), mix('#f0c79a', '#3d3486', n)]} x2={1} /><RG id="gl" c={['rgba(255,250,220,.7)', 'rgba(255,240,200,0)']} /></defs><B x={0} y={0} w={W} h={H} f="url(#bg)" />{Array.from({length: 90}, (_, i) => <circle key={i} cx={(i * 263) % 1920} cy={(i * 151) % 900} r={1.5 + i % 3} fill="#fff" opacity={n * (0.5 + 0.5 * wave(t, 2, i / 9))} />)}<path d="M0 900Q480 780 960 880T1920 840V1080H0Z" fill={mix('#f28b5c', '#1c1a4e', n)} /><path d="M0 980Q560 880 1100 980T1920 940V1080H0Z" fill={mix('#d96a4a', '#12113a', n)} />
+<circle cx={cx} cy={cy} r={430} fill={mix('#ffe7c4', '#2a2566', n)} opacity={0.55} />{Array.from({length: 41}, (_, i) => { const q = -0.5 + 0.02 - 0.145 + i / 40 * 0.79, on = i / 40 < n + 0.01; return <path key={i} d={`M${pol(cx, cy, 372, q)}L${pol(cx, cy, i % 5 ? 396 : 410, q)}`} stroke={on ? mix('#ff7a45', '#b9a8ff', n) : mix('#e0a878', '#554b9c', n)} strokeWidth={i % 5 ? 6 : 10} strokeLinecap="round" />; })}
+<g transform={`translate(${cx - 395} ${cy + 220}) scale(${1 + 0.15 * (1 - n)})`} opacity={1 - 0.6 * n}><circle r={34} fill="#ffcf4a" />{Array.from({length: 8}, (_, i) => <path key={i} d={`M${pol(0, 0, 46, i / 8)}L${pol(0, 0, 60, i / 8)}`} stroke="#ffcf4a" strokeWidth={9} strokeLinecap="round" />)}</g><path d={`M${cx + 400} ${cy + 176}a44 44 0 1 0 34 62a36 36 0 0 1 -34 -62Z`} fill="#ece6ff" opacity={0.35 + 0.65 * n} />
+<Sf x={cx - 300} y={cy - 300} w={600} h={600} r={300} d={60} dy={50} o={0.45} c={mix('#8a3c12', '#05061c', n)} /><circle cx={cx} cy={cy} r={300} fill="url(#kn)" /><circle cx={cx} cy={cy} r={296} fill="none" stroke="#fff" strokeOpacity={0.5} strokeWidth={5} /><g transform={`rotate(${a} ${cx} ${cy})`}>{Array.from({length: 60}, (_, i) => <path key={i} d={`M${pol(cx, cy, 276, i / 60)}L${pol(cx, cy, 292, i / 60)}`} stroke="#000" strokeOpacity={0.16} strokeWidth={6} />)}<circle cx={cx} cy={cy} r={236} fill={mix('#ffe9cc', '#5b50ac', n)} /><B x={cx - 13} y={cy - 272} w={26} h={110} r={13} f={mix('#ff6a35', '#f2ecff', n)} /></g><circle cx={cx} cy={cy} r={150} fill={mix('#fff4df', '#2a2566', n)} />
+<g transform={`translate(${cx} ${cy})`}><g opacity={1 - n} transform={`rotate(${8 * wave(t, 6) * (1 - n)})`}><path d="M0 -80C-44 -80 -58 -44 -60 -6C-62 30 -72 38 -82 52H82C72 38 62 30 60 -6C58 -44 44 -80 0 -80Z" fill="#ff7a45" /><path d="M-24 64A24 24 0 0 0 24 64Z" fill="#ff7a45" /></g><path d="M20 -78A80 80 0 1 0 78 30A66 66 0 0 1 20 -78Z" fill="#f2ecff" opacity={n} /></g>
+{Array.from({length: 9}, (_, i) => { const p = mod(t * 3 + i * 0.37), x = 180 + (i * 191) % 640, y = 220 + (i * 137) % 560, k = (1 - n) * Math.sin(Math.PI * p); return <g key={i} transform={`translate(${x} ${y - 40 * p}) scale(${k})`}><B x={-58} y={-40} w={116} h={80} r={24} f={['#fff', '#ff6a5a', '#fff', '#3fa7f0'][i % 4]} /><path d="M-30 36L-38 64L-4 38Z" fill={['#fff', '#ff6a5a', '#fff', '#3fa7f0'][i % 4]} />{[0, 1, 2].map((j) => <circle key={j} cx={-24 + j * 24} r={7} fill={i % 2 ? '#fff' : '#ff9a6b'} />)}</g>; })}</>;
+};
+
+export const U0271FocusModeDial = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art((useT() + 0.42) % 1)}</svg>;

@@ -1,0 +1,28 @@
+import {H, TAU, wave, useT, W} from '../lib';
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mod = (a: number, n = 1) => ((a % n) + n) % n;
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const es = (x: number) => { x = cl(x); return x * x * (3 - 2 * x); };
+const seg = (t: number, a: number, b: number) => es((t - a) / (b - a));
+const hx = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const mix = (a: string, b: string, k: number) => { const A = hx(a), C = hx(b); return '#' + A.map((v, i) => Math.round(lerp(v, C[i], cl(k))).toString(16).padStart(2, '0')).join(''); };
+const sh = (h: string, k: number) => mix(h, k > 0 ? '#ffffff' : '#000000', Math.abs(k));
+const pts = (a: number[][]) => a.map((p) => `${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(' ');
+const LG = ({id, c, x1 = 0, y1 = 0, x2 = 0, y2 = 1, u}: any) => <linearGradient id={id} x1={x1} y1={y1} x2={x2} y2={y2} gradientUnits={u ? 'userSpaceOnUse' : undefined}>{c.map((k: string, i: number) => <stop key={i} offset={i / (c.length - 1)} stopColor={k} />)}</linearGradient>;
+const B = ({x, y, w, h, r = 0, f = 'none', ...p}: any) => <rect x={x} y={y} width={Math.max(0, w)} height={Math.max(0, h)} rx={r} fill={f} {...p} />;
+const Sh = ({x, y, rx, ry, o = 0.3, c = '#000000'}: any) => <g fill={c} fillOpacity={o / 13}>{[1, 0.94, 0.88, 0.82, 0.76, 0.7, 0.64, 0.57, 0.5, 0.42, 0.34, 0.25, 0.15].map((k) => <ellipse key={k} cx={x} cy={y} rx={rx * k} ry={ry * k} />)}</g>;
+const iso = (o: number[], s: number, x: number, y: number, z = 0): [number, number] => [o[0] + (x - y) * 0.866 * s, o[1] + (x + y) * 0.5 * s - z * s];
+
+const art = (t: number) => {
+const o = [960, 560], s = 1.5, R = 285, K = mod(t), q = (x: number, y: number, z = 0) => iso(o, s, x, y, z), cp = (a: number, r = R, z = 0) => q(r * Math.cos(TAU * a), r * Math.sin(TAU * a), z), ringp = (r: number, a: number, b: number, z: number) => 'M' + Array.from({length: 91}, (_, i) => cp(lerp(a, b, i / 90), r, z).map((v) => v.toFixed(1)).join(' ')).join('L');
+const a0 = -0.25 + t, items: any[] = []; const box = (an: number, w: number, d: number, h: number, z: number, f: string) => { const cs = Math.cos(TAU * an), sn = Math.sin(TAU * an), C = (u: number, v: number, Z: number) => q((R + v) * cs - u * sn, (R + v) * sn + u * cs, Z), P = [[-w, -d], [w, -d], [w, d], [-w, d]], ed = P.map((p, i) => { const e = P[(i + 1) % 4], m = [(p[0] + e[0]) / 2, (p[1] + e[1]) / 2], nx = m[1] * cs - m[0] * sn, ny = m[1] * sn + m[0] * cs; return {p, e, dp: nx + ny, l: nx - ny}; }).filter((v) => v.dp > 0); return <g>{ed.map((v, i) => <polygon key={i} points={pts([C(v.p[0], v.p[1], z), C(v.e[0], v.e[1], z), C(v.e[0], v.e[1], z + h), C(v.p[0], v.p[1], z + h)])} fill={sh(f, v.l > 0 ? -0.34 : -0.16)} />)}<polygon points={pts(P.map((p) => C(p[0], p[1], z + h)))} fill={f} /></g>; };
+const tree = (x: number, y: number, k: number, i: number) => { const p = q(x, y), w = 2 * wave(t, 1, i / 5); return <g key={'t' + i}><ellipse cx={p[0] + 14} cy={p[1] + 4} rx={36 * k} ry={14 * k} fill="#1f5a36" opacity={0.35} /><B x={p[0] - 6} y={p[1] - 40 * k} w={12} h={42 * k} f="#8a5a36" /><path d={`M${p[0] - 42 * k} ${p[1] - 30 * k}L${p[0] + w} ${p[1] - 150 * k}L${p[0] + 42 * k} ${p[1] - 30 * k}Q${p[0]} ${p[1] - 12 * k} ${p[0] - 42 * k} ${p[1] - 30 * k}Z`} fill="#3f9a5a" /><path d={`M${p[0] + w} ${p[1] - 150 * k}L${p[0] + 42 * k} ${p[1] - 30 * k}Q${p[0] + 20 * k} ${p[1] - 20 * k} ${p[0] + 4} ${p[1] - 20 * k}Z`} fill="#2c7a46" /></g>; };
+[[-120, -60, 1], [-60, -140, 1.1], [60, -110, 0.9], [-150, 60, 0.9], [130, -20, 1], [-40, 130, 1.1], [110, 110, 0.85]].forEach(([x, y, k], i) => items.push([x + y, tree(x, y, k, i)]));
+const cars = [[0, '#e2483a', 42], [-0.056, '#f6c244', 30], [-0.108, '#3f8fd6', 30], [-0.16, '#f6c244', 30]].map(([d, f, h]: any, i) => { const an = a0 + d, x = R * Math.cos(TAU * an), y = R * Math.sin(TAU * an); return [x + y, <g key={'c' + i}>{box(an, 36, 19, 10, 8, '#2b3a44')}{i === 0 ? <>{box(an - 0.0095, 15, 18, 50, 18, '#c93528')}{box(an + 0.009, 19, 14, 28, 18, f)}{box(an - 0.0095, 18, 21, 6, 68, '#2b3a44')}{box(an + 0.016, 5, 5, 20, 46, '#2b3a44')}</> : box(an, 32, 17, h, 18, f)}</g>]; }); items.push(...cars); items.sort((a, b) => a[0] - b[0]);
+const ch = cp(a0 + 0.016, R, 70);
+return <><defs><LG id="bg" c={['#cdeaf5', '#eef6e4']} /></defs><B x={0} y={0} w={W} h={H} f="url(#bg)" /><Sh x={960} y={640} rx={720} ry={380} o={0.25} c="#1f5a6a" /><path d={ringp(372, 0, 1, -44) + 'Z'} fill="#8a5a3a" /><path d={ringp(372, 0, 1, -22) + 'Z'} fill="#a87248" /><path d={ringp(372, 0, 1, 0) + 'Z'} fill="#8fcf7a" /><path d={ringp(R, 0, 1, 0)} fill="none" stroke="#d9c6a0" strokeWidth={78} />{Array.from({length: 60}, (_, i) => <path key={i} d={`M${cp(i / 60, R - 23)}L${cp(i / 60, R + 23)}`} stroke="#7a5638" strokeWidth={9} />)}
+<path d={ringp(R, -0.25, -0.25 + K, 2)} fill="none" stroke="#ffe15a" strokeWidth={22} opacity={0.85 * (1 - seg(K, 0.93, 1))} strokeLinecap="round" />{[-13, 13].map((d) => <path key={d} d={ringp(R + d, 0, 1, 3)} fill="none" stroke="#56646e" strokeWidth={6} />)}<path d={ringp(66, 0, 1, 1) + 'Z'} fill="#4fb3d9" stroke="#e9f7e0" strokeWidth={8} /><path d={ringp(20 + 40 * mod(t * 3), 0, 1, 1)} fill="none" stroke="#fff" strokeWidth={4} opacity={1 - mod(t * 3)} />
+{items.map((v) => v[1])}{[0, 1, 2, 3].map((i) => { const e = mod(t * 12 + i / 4); return <circle key={i} cx={ch[0] - 20 * e} cy={ch[1] - 20 - e * 110} r={10 + e * 26} fill="#fff" opacity={0.85 * (1 - e)} />; })}</>;
+};
+
+export const U0280RingTrackTrain = () => <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', inset: 0}}>{art(useT())}</svg>;
