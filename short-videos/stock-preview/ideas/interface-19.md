@@ -6,47 +6,47 @@
 - U0904-ApiaryBoxes: kotak sarang lebah bertingkat menerima lebah pembawa paket | lebah keluar masuk, lalang bergoyang | padang bunga | sisi | flat vektor | kuning madu, biru | atas
 - U0905-AppCarriages: kereta api gerabak berbeza membawa aplikasi | landskap bergerak, roda berputar | pergunungan | sisi | poster retro | hijau tua, krem, merah | atas
 - U0906-Houseboats: rumah bot berlabuh pada jeti soket | bot terapung, pantulan beralun | terusan | sisi | risograph | koral, teal | atas
-- U0907-TreehouseNodes: rumah pokok disambung jambatan tali | tanglung berayun, daun gugur | hutan | sisi | buku cerita | hijau zaitun, ambar | kanan
-- U0908-LockerBank: dinding loker sewa terbuka dan tutup | pintu berayun mendedahkan cahaya | stesen | isometrik | isometrik | biru, kuning | atas
+- U0907-CliffDwellings: rumah tebing batu bertangga dan berlampu | lampu bergilir, burung berlalu | ngarai | sisi | buku cerita | terakota, ambar | kanan
+- U0908-StorageUnits: lorong stor sewa dengan pintu gulung | pintu bergulung naik mendedahkan isi bercahaya | kompleks stor | isometrik | isometrik | biru, oren | atas
 - U0909-StagingCamp: khemah bercahaya sebagai tapak ujian sementara | khemah menyala bergilir, api unggun | tepi tasik | hadapan | low-poly | nila, jingga | atas
 - U0910-BirdhouseTenants: deretan rumah burung dengan penyewa kecil | burung menjenguk keluar masuk | dahan | hadapan | clay | pastel | atas
 - U0911-StreetMailboxes: barisan peti surat alamat laman | bendera naik, sampul masuk | tepi jalan | hadapan | pop art halftone | merah, biru, kuning | atas
 - U0912-DomePods: kubah pod tumbuhan berasingan disambung tiub | tumbuhan berdenyut, titik mengalir dalam tiub | planet merah | serong | 3D lembut | merah karat, hijau | atas
 - U0913-SiteMovers: van pindah membawa tetingkap laman | van melaju, kotak melantun, jalan bergerak | pinggir bandar | sisi | kartun flat | aqua, oren | atas
-- U0914-IglooArchive: iglu arkib sejuk dengan lampu dalam | cahaya bernafas, salji berterbangan | tundra | sisi | gradient mesh | biru ais, ungu | kanan
+- U0914-IceCavern: gua ais menyimpan bongkah arkib bercahaya | cahaya bernafas dalam bongkah, serbuk ais melayang | gua | perspektif | gradient mesh | biru ais, ungu | tengah
 - U0915-HarbourBerths: dermaga petak menerima kapal kecil | kapal masuk dan keluar petak, ombak belakang | pelabuhan | atas | flat vektor | biru laut, putih, merah | kiri
 - U0916-AnemoneHost: buran laut menjadi hos ikan badut | sesungut beralun, ikan keluar masuk | terumbu | makro | lukisan gradient | ungu, oren | kanan
-- U0917-BurrowRooms: lubang arnab bawah tanah dengan bilik berasingan | arnab mengintai, lampu bilik | bawah padang | keratan rentas | buku cerita | tanah, hijau | atas
+- U0917-HollowTreeTenants: pokok besar berongga dihuni burung hantu, tupai dan cengkerik | penghuni menjenguk, daun gugur | hutan luruh | hadapan | buku cerita | tanah, hijau | kiri
 - U0918-NightStalls: gerai pasar malam berderet sebagai laman kedai | lampu berkelip, awning beralun, wap | lorong | isometrik | isometrik | ungu malam, merah, kuning | tepi
-- U0919-CarTower: menara letak kereta automatik menyimpan kereta | pelantar lif berpusing dan menyimpan | bandar | hadapan | line art | putih, nila, merah | kiri
+- U0919-BoatRack: rak simpanan bot bertingkat dengan kren | kren mengangkat bot ke slot | limbungan | hadapan | line art | putih, nila, merah | kiri
 - U0920-WindmillTiles: kampung kincir pada jubin seramik biru | bilah berputar, awan bergerak | jubin | hadapan | seramik lukis | biru kobalt, putih | atas
 - U0921-OrbitalHotel: stesen penginapan gelang berputar | gelang berputar, tingkap berkelip | orbit | serong | 3D lembut | hitam, putih, jingga | kiri
-- U0922-DollhouseOpen: rumah anak patung membuka hadapan | fasad terbuka, lampu bilik menyala | bilik kanak-kanak | hadapan | clay | merah jambu, pudina | kanan
-- U0923-SnailCarrier: siput membawa rak mudah alih sebagai cangkerang | siput merayap, lampu cangkerang, rumput bergerak | lantai hutan | sisi | kartun flat | hijau, ungu | atas
-- U0924-HermitMigration: umang-umang berpindah ke cangkerang lebih besar | berjalan keluar, masuk cangkerang baru | pantai | sisi | cat air | pasir, biru, merah | atas
+- U0922-TrunkApartment: peti pengembara terbuka menjadi pangsapuri mini | penutup terbuka, laci dan lampu keluar | lantai kayu | hadapan | clay | merah jambu, pudina | atas
+- U0923-BackpackBear: beruang kembara membawa rumah galas | beruang berjalan, tanglung berayun, hutan bergerak | denai | sisi | kartun flat | hijau, ungu | atas
+- U0924-HouseTrailer: rumah penuh diangkut atas treler ke tapak baru | treler bergerak perlahan, pokok lalu | jalan desa | sisi | cat air | pasir, biru, merah | atas
 - U0925-SharedTerrace: rumah teres berkongsi dinding dan paip | lampu, pintu dan asap bergilir | jalan bata | elevasi | ukiran garis | bata, krim, hitam | atas
 - U0926-PrivateVilla: vila persendirian berpagar dengan kolam | pagar terbuka, air kolam beriak, sprinkler | bukit | isometrik | isometrik | putih, hijau, aqua | kanan
 - U0927-ReceptionKeys: rak kunci bilik hotel berayun | kunci berayun, loceng meja bergetar | kaunter penerimaan | hadapan | art deco | hijau zamrud, emas | kanan
 - U0928-BarrelCellar: bilik bawah tanah tong simpanan berlorong | kamera perlahan maju, lilin berkelip | bawah tanah | perspektif | ukiran garis | sepia | tengah
-- U0929-PlanVending: mesin layan diri menjual pod hosting | gegelung berputar, kapsul jatuh | koridor | hadapan | neon | magenta, biru | kiri
+- U0929-JukeboxSlots: kotak lagu menukar piring bagi setiap aplikasi | lengan mengangkat piring, tiub cahaya berlari | bar gelap | hadapan | neon | magenta, biru | kiri
 - U0930-CloudGondolas: gondola kabel antara rumah atas awan | gondola bergerak, awan hanyut | atas awan | sisi | papercut | pic, putih, teal | atas
-- U0931-ToadstoolVillage: kampung cendawan berlampu | pintu bercahaya, spora naik | hutan kabus | sisi | buku cerita | merah, hijau tua | atas
+- U0931-BootHouses: kampung rumah but getah bertingkap | asap cerobong, pintu cahaya, bunga bergoyang | kebun hujan | sisi | buku cerita | merah, hijau tua, kuning | atas
 - U0932-StiltVillage: rumah tiang atas air senja | pantulan beralun, perahu lalu | teluk tropika | sisi | siluet | jingga, ungu | atas
 - U0933-RoadsideMotel: motel tepi jalan dengan papan anak panah tiub | tiub berkejaran, pintu menyala | gurun malam | sisi | neon | merah jambu, turquoise | atas
-- U0934-LaundromatRuntimes: barisan mesin dobi berputar sebagai runtime | dram berputar, buih | kedai dobi | hadapan | flat vektor | kuning, biru langit | atas
+- U0934-PotteryWheels: barisan roda tembikar berputar sebagai runtime | tanah liat naik jadi bekas dan turun | studio | hadapan | flat vektor | kuning, biru langit | atas
 - U0935-GateJetways: pesawat mainan berlabuh di gate terminal | jambatan memanjang, pesawat masuk | lapangan terbang | atas | papercut | kelabu, biru, oren | bawah
-- U0936-BeaverBuild: memerang membina empangan kayu | memerang mengayun ekor, kayu hanyut tiba | sungai | sisi | woodcut | hijau, hitam, krem | atas
-- U0937-WeaverbirdNest: burung tempua menganyam sarang | burung bergerak, sarang berayun | dahan | sisi | dakwat basuh | hitam, kuning | kiri
+- U0936-RooftopTanks: tangki air kayu atas bumbung kota dikongsi penyewa | paras air bergerak, burung berlalu, paip menitis | bumbung | sisi | woodcut | hijau, hitam, krem | kiri
+- U0937-KoalaBranches: koala tidur seekor setiap dahan | badan bernafas, telinga bergerak, daun eukaliptus berayun | dahan kabus | sisi | dakwat basuh | hitam, hijau kelabu | kiri
 - U0938-TinyPlanetPlots: planet kecil berkeliling rumah dan kedai | planet berputar, awan kecil | angkasa pastel | hadapan | planet kecil | pudina, pic | sudut
 - U0939-EggCarton: telur dalam karton sebagai instance terasing | telur bergoyang bergilir, satu bercahaya | meja | makro serong | 3D lembut | kelabu kertas, krim | atas
 - U0940-SortingCubbies: petak isih surat pejabat pos | sampul meluncur ke petak masing-masing | bilik isih | hadapan | vintan gradient | kayu, krem, merah | kiri
-- U0941-DovecoteWindow: rumah merpati sebagai tingkap kaca berwarna | sinaran bergerak, merpati mengepak | menara | hadapan | kaca warna | biru, putih, emas | tiada
+- U0941-ApartmentPanes: menara pangsapuri sebagai tingkap kaca berwarna | sinaran bergerak dari bilik ke bilik | menara | hadapan | kaca warna | biru, putih, emas | tiada
 - U0942-CaravanPark: karavan tiba dan pergi di tapak pacak kuasa | karavan bergerak, lampu menyala | tepi laut | sisi | pixel art | senja, turquoise | atas
 - U0943-ColdStartKettle: cerek sejuk dipanaskan hingga berwap | api menyala, wap naik, penutup bergetar | dapur | sisi | line art | krem, merah, hitam | kanan
-- U0944-FoundationRacks: rumah dengan asas pelayan bawah tanah | garis kabel mengalir dari asas ke bilik | pelan | keratan rentas | blueprint | biru, putih | kanan
+- U0944-CruiseCabins: kapal pesiar dengan kabin setiap pelanggan | ombak bergerak, lampu kabin bergilir | pelan | keratan rentas | blueprint | biru, putih | atas
 - U0945-AddressDoors: deretan pintu berwarna sebagai domain | pintu terbuka bergilir memancar cahaya | fasad | elevasi | flat minimal | pelbagai pastel | atas
 - U0946-BambooSpouts: pancur buluh mengagih air ke kolam rumah | buluh mengangguk, air tumpah | taman | sisi | ukiyo-e | hijau, indigo, krem | kanan
-- U0947-TerrariumApp: terarium balang dengan ekosistem aplikasi sendiri | pakis bernafas, titisan pekat turun | tingkap | still life | kaca telus | hijau, cahaya pagi | kanan
+- U0947-AquariumRack: rak akuarium bertingkat dengan ikan berasingan | ikan berenang, buih naik | dinding gelap | hadapan | kaca telus | aqua, hitam | kanan
 - U0948-OrigamiTown: bandar origami berlipat naik dari kertas rata | bangunan berdiri dan rebah bergilir | meja | serong | origami | putih, koral, biru | atas
-- U0949-BalloonCottage: rumah kecil diangkut belon udara panas ke awan | terapung, awan bergerak | langit | sisi | ukiran poster | krem, merah bata, biru | kiri
+- U0949-AirshipHamlet: kapal udara membawa dusun kecil | terapung, baling-baling berputar, awan bergerak | langit | sisi | ukiran poster | krem, merah bata, biru | kiri
 - U0950-ServerHeatPool: haba pelayan memanaskan kolam renang komuniti | haba naik melalui paip, wap kolam | bawah bangunan | keratan rentas | infografik | putih, merah, biru | atas
