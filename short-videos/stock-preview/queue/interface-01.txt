@@ -38,3 +38,13 @@ U0037-StitchedBookmark
 U0038-KnifeSwitch
 U0039-TunerDial
 U0040-DirectionPad
+U0041-PinchFrames
+U0042-TemperatureSlider
+U0043-VectorArrowField
+U0044-ButtonStampLine
+U0045-SwitchField
+U0046-SewnButtons
+U0047-FocusRingBlueprint
+U0048-MicAurora
+U0049-SpringToggle
+U0050-PowerMosaic
