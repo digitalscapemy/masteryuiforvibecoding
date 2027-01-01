@@ -79,3 +79,5 @@ const draw = (p: P, t: number) => {
   for (let i = -5; i <= 5; i++) { const on = Math.abs(i / 5 - s) < 0.16; p.circ(px + i * 46, 800 - 0, on ? 11 : 7, on ? '#7fe0b2' : al('#fbf1df', 0.0)); }
 };
 export const U0801LoadSeesaw = () => <Cv draw={draw} />;
+/** Denyut gauss berkala (fasa c, lebar w). */
+export const pulse0 = (t: number, c: number, w: number) => { const d = ((((t - c) % 1) + 1.5) % 1) - 0.5; return Math.exp(-((d / w) ** 2)); };
