@@ -28,3 +28,13 @@ C0377-TopHatCane
 C0378-InkMarbleGold
 C0379-JeweledEgg
 C0380-PenFlourish
+C0381-TaperCandles
+C0382-FrozenRose
+C0383-GoldSmoke
+C0384-BowTieFlatlay
+C0385-StilettoGlam
+C0386-VanityMirror
+C0387-GrandStaircase
+C0388-BallroomFloor
+C0389-PantherCollar
+C0390-GoldenHarp
