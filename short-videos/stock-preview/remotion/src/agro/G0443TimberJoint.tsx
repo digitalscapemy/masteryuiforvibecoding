@@ -71,7 +71,7 @@ const DRAW = (c, t0) => {
   // A (kiri, bawah): hujung bertingkat; B (kanan, atas)
   const A = [[-4.6, 0], [1.6, 0], [1.9, 0.38], [0.3, 0.62], [0.3, 0.88], [-1.5, 1.12], [-1.2, 1.5], [-4.6, 1.5]], B = [[1.6, 0], [5.6, 0], [5.6, 1.5], [-1.2, 1.5], [-1.5, 1.12], [0.3, 0.88], [0.3, 0.62], [1.9, 0.38]];
   const shd = [I(-4.6, d, -0.6), I(5.6, d, -0.6), I(5.6, 0, -0.6), I(-4.6, 0, -0.6)].map(([x, y]) => [x + 50, y + 40]); P(c, shd, al('#8a7a5e', 0.18));
-  ext(c, A.slice().reverse(), -sl, 0, 0, d, '#dcae7c'); ext(c, B.slice().reverse(), sl * 1.1, 0, lift, d, '#efcfa0');
+  ext(c, A, -sl, 0, 0, d, '#dcae7c'); ext(c, B, sl * 1.1, 0, lift, d, '#efcfa0');
   // pasak
   const px = 0.3, py = d + 0.05 + (1 - pg) * 1.9, zz = 0.75; if (e < 0.9) { const pgA = 1 - ss(0.05, 0.7, e); ga(c, pgA, () => { const q = (a, b, cc) => I(px + a, b, zz + cc); const y0 = d, y1 = py + 0.28; const bx = [q(-0.14, y1, -0.13), q(0.14, y1, -0.13), q(0.14, y1, 0.13), q(-0.14, y1, 0.13)], bb = (y) => [q(-0.14, y, -0.13), q(0.14, y, -0.13), q(0.14, y, 0.13), q(-0.14, y, 0.13)], s0 = bb(max(y0, py - 1.2)); P(c, [s0[3], s0[2], bx[2], bx[3]], '#a8683a', LN, 2.5); P(c, [s0[1], s0[2], bx[2], bx[1]], '#7c4a26', LN, 2.5); P(c, bx, '#c98a54', LN, 3); }); }
   // garis panduan putus-putus

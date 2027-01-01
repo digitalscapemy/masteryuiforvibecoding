@@ -66,7 +66,7 @@ const CV = (i, x) => i * 74 + 90 * sin((x / W) * TAU) + 34 * sin((x / W) * TAU *
 const BG = (c) => { c.fillStyle = '#6e4a30'; c.fillRect(0, 0, W, H); const r = mulberry32(3); N(3000, () => E(c, r() * W, r() * H, 2 + r() * 9, 1 + r() * 3, al(r() > 0.5 ? '#8f6341' : '#4f321f', 0.3), null, 0, r())); for (let i = -4; i < 20; i++) for (let q = 0; q < 4; q++) P(c, N(49, (k) => [k * 40, CV(i, k * 40) + q * 18.5]), null, al(q % 2 ? '#573622' : '#865a3a', 0.6), 5, true); };
 const leafy = (c, x, y, s, k) => { E(c, x + 3, y + 4, 9 * s, 7 * s, al('#2a170b', 0.35)); E(c, x, y, 8 * s, 6 * s, k); E(c, x - 2 * s, y - 2 * s, 4 * s, 3 * s, sh(k, 0.3)); };
 const DRAW = (c, t) => {
-  const row = 6, X = lp(-260, W + 260, t), ang = (x) => atan2(CV(row, x + 6) - CV(row, x - 6), 12);
+  t = fr(t + 0.45); const row = 6, X = lp(-260, W + 260, t), ang = (x) => atan2(CV(row, x + 6) - CV(row, x - 6), 12);
   // barisan tanaman: telah disemai (atas) lebat, baris semasa tumbuh di belakang traktor
   for (let i = -4; i < 20; i++) { const age = i - row; for (let q = 0; q < 4; q++) for (let k = 0; k < 49; k++) { const x = k * 40 + (q % 2) * 20, y = CV(i, x) + q * 18.5 + 2; if (y < -10 || y > H + 10) continue; let s = age < 0 ? 1.15 + 0.12 * wave(t, 2, k * 0.06 + i * 0.1) : 0; if (age === 0) s = ss(0, 260, X - 150 - x) * (1 - ss(0.9, 1, t)) * 0.95; if (age === -1) s *= 1; if (s > 0.05) leafy(c, x, y, s, age === 0 ? '#9be04a' : (q + k) % 3 ? '#5fa83a' : '#4a8f35'); } }
   // garisan panduan
