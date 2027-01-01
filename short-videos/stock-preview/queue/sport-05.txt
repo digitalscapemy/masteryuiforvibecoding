@@ -38,3 +38,13 @@ P0237-NetShadow
 P0238-CameraDrone
 P0239-RetractableRoof
 P0240-PixelArena
+P0241-PalmConservatory
+P0242-PlayerTunnel
+P0243-CheckinDesk
+P0244-CenterConfetti
+P0245-FoamPaddles
+P0246-LakeBarge
+P0247-TensileCanopy
+P0248-DayCycle
+P0249-TourBus
+P0250-CourtsidePodium

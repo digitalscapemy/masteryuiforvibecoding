@@ -25,7 +25,7 @@ const Ball = ({x = 0, y = 0, r = 40, c = '#d9f03a', a = 0, b = 0, n = 40, hole, 
     <path d={d} fill={hole ?? mix(c, '#1c1a08', 0.72)} /></g>); };
 
 export const P0250CourtsidePodium = () => {
-  const t = useT(), hp = (ph: number, k = 3) => { const u = fr(t * k + ph); return u < 0.72 ? Math.sin((Math.PI * u) / 0.72) : 0; }, sq = (h: number, ph: number) => { const u = fr(t * 3 + ph); return h > 0.02 ? 1 + 0.05 * h : 1 - 0.14 * Math.sin((Math.PI * (u - 0.72)) / 0.28); };
+  const t = useT(), hp = (ph: number, k = 3) => { const u = fr(t * k + ph); return u < 0.72 ? Math.sin((Math.PI * u) / 0.72) : 0; }, sq = (h: number, ph: number) => { const u = fr(t * 3 + ph); return u < 0.72 ? 1 + 0.05 * h : 1 - 0.14 * Math.sin((Math.PI * (u - 0.72)) / 0.28); };
   const B0 = [[960, 560, '#ffd23f', 0, 210], [640, 660, '#dfe7f0', 0.33, 120], [1280, 710, '#f0945a', 0.66, 90]];
   return <S bg="#8ecdf2"><defs><LG id="bg" s={['#5fb4ea', '#a8dcf6', '#dff3fb']} /><LG id="fl" s={['#3f86d6', '#2a62b0']} />{[['y', '#ffe27a', '#f2b52c'], ['w', '#ffffff', '#cfdbe8'], ['o', '#ffb98a', '#e0783c']].map(([i, a, b]) => <LG key={i} id={`p${i}`} s={[a, b]} />)}</defs><R f="url(#bg)" />{[[260, 200, 1], [1600, 160, 1.2], [1180, 90, 0.7]].map(([x, y, k], i) => <g key={i} transform={`translate(${x + wave(t, 1, i / 3) * 24} ${y}) scale(${k})`}><path d="M-130 30Q-160 -20 -96 -28Q-84 -84 -20 -66Q30 -104 72 -52Q136 -56 134 0Q150 34 110 36H-110Z" fill="#fff" /><path d="M-110 36Q-140 20 -128 0Q-60 24 120 14Q140 30 110 36Z" fill="#d5ebf7" /></g>)}
     <rect y={820} width={W} height={260} fill="url(#fl)" /><path d="M0 838H1920V852H0Z" fill="#fff" /><path d="M-40 1080L230 820H262L40 1080Z" fill="#fff" />
