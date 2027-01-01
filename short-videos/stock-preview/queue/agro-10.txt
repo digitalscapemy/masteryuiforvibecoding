@@ -21,3 +21,8 @@ G0473-VirtualFence
 G0474-DraftingGate
 G0475-PoultryHouseRover
 G0476-SmartHiveScale
+G0471-GroundRadar
+G0477-PaddyDuckRobot
+G0478-VacuumSeedDisc
+G0480-BaleWrapper
+G0481-HydrogenTractor
