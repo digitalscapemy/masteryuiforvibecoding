@@ -12,7 +12,7 @@
 - Z0661-SidewalkCourier: robot penghantar kecil di bawah hujan | roda, hujan | kaki lima | sisi dekat | 3D lembut | teal-merah | kiri
 - Z0662-VacuumSpiral: robot pembersih meninggalkan jalur lingkaran atas permaidani | laluan lingkaran | ruang tamu | atas | top-down | krim-hijau | bawah kanan
 - Z0663-DarkFactory: kilang gelap tanpa lampu, garis penghantar bercahaya | produk bergerak | kilang | sisi | neon | magenta-sian | atas
-- Z0664-CanalPrinter: jambatan dicetak 3D merentasi terusan | muncung, jambatan memanjang | bandar air | sisi | line art | nila-oren | langit
+- Z0664-FloatingGardenBarges: tongkang pandu sendiri membawa kebun terapung | tongkang lalu, daun | terusan | sisi | line art | nila-oren | langit
 - Z0665-RecycleJets: mesin isih kitar semula, jet udara tolak botol ke tong | jatuh, tolak | loji | sisi | bauhaus | hijau-biru-kuning | atas
 - Z0666-LiftShaftTower: menara keratan dengan banyak lif bergerak pintar | naik turun | bangunan | keratan | keratan rentas | koral-navy | kiri
 - Z0667-FlyoverKnot: jejambat berjalin seperti simpul dengan titik kenderaan | aliran | poster | atas | bauhaus | merah-biru-kuning | tepi
@@ -23,20 +23,20 @@
 - Z0672-BalconyParcels: pesawat kertas menghantar bungkusan ke balkoni | terbang lalu | apartmen | depan | papercut | terakota-biru | langit
 - Z0673-SockSorter: mesin memadankan stoking berpasangan | stoking melompat, padan | bilik dobi | depan | claymation | lavender-kuning | kiri
 - Z0674-BowlDispenser: pemberi makan haiwan pintar dan kucing menunggu | biji jatuh, ekor | dapur | sisi | flat vector | mustard-biru | kanan
-- Z0675-PneumaticPost: bungkusan laju dalam tiub pneumatik bawah bandar | kapsul meluncur | bawah tanah | keratan | keratan rentas | tanah-kuning | langit atas
+- Z0675-MoleMaintenance: robot tikus tanah membaiki paip bawah jalan | gali, lampu kepala | bawah tanah | keratan | keratan rentas | tanah-kuning | langit atas
 - Z0676-PlatoonHighway: konvoi trak jarak rapat di lebuh raya | jalan mengalir | lebuh raya senja | belakang tinggi | low-poly | jingga-ungu | langit
 - Z0677-PixelDistrict: bandar piksel dengan dron, tren, lampu | tren, dron | bandar | sisi | pixel art | biru malam-merah jambu | langit
 - Z0678-SnowPloughFleet: armada jentolak salji berderet membersih jalan | gerak formasi | bandar salji | atas | low-poly | putih-oren | kiri
 - Z0679-BaggageRings: karusel bagasi lapangan terbang diisih | bagasi beredar | terminal | atas | top-down | kelabu-pelangi | tengah
 - Z0680-AssemblingHouse: rumah memasang dirinya dari bahagian | meletup, bercantum | tapak kosong | 3/4 | exploded view | putih-kayu-hijau | kiri
 - Z0681-ThermostatRings: dail suhu dengan gelang haba menyelubungi rumah kecil | gelang kembang | dinding | depan | neumorfik lembut | oren-biru | kanan
-- Z0682-RailYardSwitch: limbungan kereta api, gerabak diisih | gerabak bergerak | limbungan | atas | engraving | sepia-merah | tepi
+- Z0682-FunicularPair: dua kereta funikular mengimbangi satu sama lain di bukit | satu naik satu turun | bukit bandar | sisi | engraving | sepia-merah | langit
 - Z0683-FogFreighter: kapal kargo tanpa kru membelah kabus dengan sapuan radar | kapal beralun, sapu | laut kabus | sisi | cat air | kelabu-teal | atas
 - Z0684-PenroseConveyor: penghantar mustahil segi tiga membawa kotak tanpa henti | kotak beredar | latar polos | isometrik | ilusi optik | kuning-ungu | tepi
 - Z0685-BottleTown: bandar kecil hijau tumbuh dalam botol | pokok, kereta gantung | meja | depan | 3D lembut | hijau-amber | kanan
 - Z0686-RingMetropolis: bandar gelang sepusat, setiap gelang berputar | gelang putar | angkasa | atas | canvas permukaan 3D | emas-biru tua | tiada
 - Z0687-PlazaParasols: payung plaza adaptif buka tutup beralun | buka tutup | plaza | atas | corak geometri | merah-krim-teal | tiada
-- Z0688-BricklayerCable: robot kabel menyusun bata dinding melengkung | bata naik | tapak bina | depan | riso | merah bata-biru | langit
+- Z0688-DuckCrosswalk: lintasan pejalan menyala untuk keluarga itik | itik melintas, jalur menyala | jalan | atas serong | riso | merah bata-biru | atas
 - Z0689-WaterTwinPipes: rangkaian paip bandar, kebocoran ditutup sendiri | air mengalir | bawah jalan | depan | line art tebal | biru-merah | atas
 - Z0690-NightFreightDrone: dron kargo besar di atas ladang awan cahaya bandar | rotor, awan lalu | malam | atas serong | siluet | ungu-emas | atas
 - Z0691-WardrobeCarousel: almari berputar memilih baju ikut cuaca | penyangkut beredar | bilik | depan | pop art | pic-hijau | atas
