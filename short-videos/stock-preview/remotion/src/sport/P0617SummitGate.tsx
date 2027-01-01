@@ -10,9 +10,9 @@ export const P0617SummitGate: React.FC = () => {
   const t = useT(), gx = [1130, 1560], cordY = (u: number) => 330 + 70 * 4 * u * (1 - u);
   return (
     <Sv bg="#fbfaf4">
-      <defs><G id="m" s={[[0, '#6f9dbb'], [1, '#dcebf0']]} /><G id="m2" s={[[0, '#3f7195'], [0.8, '#c9e0ea']]} /><G id="rk" a={[0, 0, 1, 1]} s={[[0, '#7c8a93'], [0.5, '#546672'], [1, '#33444f']]} /><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation={10} /></filter>
+      <defs><G id="m" s={[[0, '#6f9dbb'], [1, '#dcebf0']]} /><G id="m2" s={[[0, '#3f7195'], [0.8, '#c9e0ea']]} /><G id="rk" a={[0, 0, 1, 1]} s={[[0, '#7c8a93'], [0.5, '#546672'], [1, '#33444f']]} />{['#9ccbe3', '#c9e2ee', '#f6e3d4', '#b5d7e6'].map((c, i) => <radialGradient key={i} id={`q${i}`}><stop offset={0.55} stopColor={c} /><stop offset={1} stopColor={c} stopOpacity={0} /></radialGradient>)}
         <radialGradient id="wd"><stop offset={0} stopColor="#fff" stopOpacity={0.95} /><stop offset={0.75} stopColor="#fff" stopOpacity={0.8} /><stop offset={0.92} stopColor="#cfe3ee" stopOpacity={0.55} /><stop offset={1} stopColor="#cfe3ee" stopOpacity={0} /></radialGradient></defs>
-      <g filter="url(#soft)">{WASH.map((w, i) => <ellipse key={i} cx={w.x} cy={w.y} rx={w.a} ry={w.b} fill={w.c} opacity={0.32} />)}</g>
+      <g>{WASH.map((w, i) => <ellipse key={i} cx={w.x} cy={w.y} rx={w.a} ry={w.b * 1.2} fill={`url(#q${['#9ccbe3', '#c9e2ee', '#f6e3d4', '#b5d7e6'].indexOf(w.c)})`} opacity={0.36} />)}</g>
       <circle cx={700} cy={270} r={86} fill="#f7b38c" opacity={0.55} /><circle cx={704} cy={266} r={80} fill="#f9cba6" opacity={0.6} />
       <path d={range(3, 620, 210, 11)} fill="url(#m)" opacity={0.55} /><path d={range(8, 720, 260, 8)} fill="url(#m2)" opacity={0.6} />
       {PUFF.map((row, k) => <g key={k}>{row.map(([a, b, q], i) => { const x = fr(a + (k % 2 ? -1 : 1) * t) * 2500 - 290, e = Math.min(1, Math.min(x + 290, 2210 - x) / 200); return <ellipse key={i} cx={x} cy={735 + k * 66 + b} rx={q * 2.1} ry={q * 0.72} fill="url(#wd)" opacity={0.85 * e} />; })}</g>)}

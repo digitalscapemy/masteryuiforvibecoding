@@ -12,8 +12,8 @@ export const P0639MoorlandRun: React.FC = () => {
   const P: [number, number][] = [[520, 1110], [640, 980], [560, 880], [760, 800], [720, 735], [880, 690], [900, 650], [1010, 612]];
   return (
     <Sv bg="#f6f3ec">
-      <defs><filter id="f" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation={11} /></filter><G id="h1" s={[[0, '#8fa5bb'], [1, '#d5dde0']]} /><G id="h2" s={[[0, '#7f93a0'], [1, '#c6d0c4']]} /><G id="h3" s={[[0, '#8f9f78'], [1, '#b9bb92']]} /><G id="mi" s={[[0, '#f6f3ec', 0], [0.5, '#f8f6f0', 0.85], [1, '#f6f3ec', 0]]} /></defs>
-      <g filter="url(#f)">{BL.map((b, i) => <ellipse key={i} cx={b.x} cy={b.y} rx={b.a} ry={b.b} fill={b.c} opacity={0.4} />)}</g>
+      <defs>{['#b9c7d6', '#d8dee2', '#e7dcd9', '#a9bccd'].map((c, i) => <radialGradient key={i} id={`q${i}`}><stop offset={0.55} stopColor={c} /><stop offset={1} stopColor={c} stopOpacity={0} /></radialGradient>)}<G id="h1" s={[[0, '#8fa5bb'], [1, '#d5dde0']]} /><G id="h2" s={[[0, '#7f93a0'], [1, '#c6d0c4']]} /><G id="h3" s={[[0, '#8f9f78'], [1, '#b9bb92']]} /><G id="mi" s={[[0, '#f6f3ec', 0], [0.5, '#f8f6f0', 0.85], [1, '#f6f3ec', 0]]} /></defs>
+      <g>{BL.map((b, i) => <ellipse key={i} cx={b.x} cy={b.y} rx={b.a} ry={b.b * 1.2} fill={`url(#q${['#b9c7d6', '#d8dee2', '#e7dcd9', '#a9bccd'].indexOf(b.c)})`} opacity={0.45} />)}</g>
       <path d={sm([[-60, 520], [160, 430], [380, 470], [600, 340], [800, 420], [1010, 300], [1240, 400], [1500, 330], [1740, 430], [1980, 380]]) + 'V800H-60Z'} fill="url(#h1)" opacity={0.75} /><path d={sm([[-60, 570], [220, 500], [520, 560], [820, 480], [1120, 540], [1460, 460], [1760, 530], [1980, 500]]) + 'V800H-60Z'} fill="url(#h2)" opacity={0.85} />
       {seq(2, (k) => seq(6, (i) => { const u = fr(i / 6 + (k ? -t : t)), x = u * 2700 - 390; return <ellipse key={`${k}${i}`} cx={x} cy={560 + k * 70} rx={420} ry={52} fill="url(#mi)" opacity={Math.sin(Math.PI * u) * 0.9} />; }))}
       <path d={sm([[-60, 660], [300, 610], [700, 650], [1010, 606], [1400, 590], [1980, 570]]) + 'V1100H-60Z'} fill="url(#h3)" />
