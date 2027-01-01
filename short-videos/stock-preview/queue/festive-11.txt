@@ -29,3 +29,13 @@ X0528-PersimmonLamps
 X0529-StoneSteps
 X0530-WaterStreaks
 X0531-LanternBlur
+X0532-DecoLanternPattern
+X0533-PixelMarket
+X0534-TubeLantern
+X0535-CandleSection
+X0536-HelixStack
+X0537-RollingGlobes
+X0538-LanternBalloon
+X0539-CatInLantern
+X0540-GroveFireflies
+X0541-ViaductTrain
