@@ -1,0 +1,18 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W, wave} from '../lib';
+import {mod, ss, mix, arr, Shuttle, Racket, Grain, Svg} from './bm';
+
+export const P0588EventCalendarPage: React.FC = () => {
+  const t = useT(), d = mod(t + 0.3), f = ss(0.5, 0.86, d), vis = f < 1 && f > 0, K = '#35524a', lift = Math.sin(Math.PI * Math.min(1, f));
+  const Pg: React.FC<{v: number}> = ({v}) => { const C = v ? '#ff8f7a' : '#57c2a2', ev = v ? [[2, 1], [3, 1], [5, 3]] : [[4, 1], [1, 2], [5, 2]]; return <g><rect width={820} height={720} rx={10} fill="#fffdf6" /><rect width={820} height={150} rx={10} fill={C} /><rect y={100} width={820} height={50} fill={C} /><rect x={60} y={56} width={300} height={34} rx={17} fill="#fff" opacity={0.85} /><circle cx={720} cy={74} r={27} fill="#fff" opacity={0.4} /><circle cx={650} cy={74} r={27} fill="#fff" opacity={0.25} />{arr(7, (i) => <rect key={i} x={66 + i * 102} y={184} width={54} height={12} rx={6} fill={i > 4 ? C : '#bccfc6'} />)}{arr(35, (i) => { const x = i % 7, y = Math.floor(i / 7), e = ev.some((q) => q[0] === x && q[1] === y); return <g key={i} transform={`translate(${44 + x * 104} ${218 + y * 96})`}><rect width={98} height={88} rx={13} fill={e ? mix(C, '#ffffff', 0.72) : '#eef5ef'} /><rect x={12} y={12} width={18} height={9} rx={4} fill="#c2d3ca" /></g>; })}{ev.map(([x, y], i) => { const p = 1 + 0.08 * wave(t, 2, i / 3); return <g key={i} transform={`translate(${93 + x * 104} ${264 + y * 96})`}><circle r={54 * p} fill="none" stroke={i ? C : '#ff6f5a'} strokeWidth={7} /><Shuttle x={2} y={4} s={0.58 * p} rot={60} tilt={0.3} spin={0.2} line={1.4} pal={{ln: K, th: K, band: '#ff6f5a'}} /></g>; })}</g>; };
+  const a = f * 176, sk = Math.cos((a * Math.PI) / 180);
+  return (
+    <AbsoluteFill><Svg bg="#bfe6d6">
+      <rect width={W} height={H} fill="#bfe6d6" />{arr(16, (i) => <rect key={i} x={i * 120} width={60} height={H} fill="#b5dfce" />)}<rect y={930} width={W} height={150} fill="#f2b6a2" /><rect y={930} width={W} height={18} fill="#ffd0bf" /><path d="M0 0L620 0L180 930H0Z" fill="#fff" opacity={0.16} /><path d="M760 0H980L540 930H320Z" fill="#fff" opacity={0.16} />
+      <g transform="translate(930 150)"><path d="M26 32H846V752H26Z" fill="#35524a" opacity={0.18} /><rect x={6} y={10} width={820} height={720} rx={10} fill="#e8e2d0" /><Pg v={1} /><g opacity={f < 1 ? 1 : 0}>{f < 0.001 ? <Pg v={0} /> : sk > 0 ? <g transform={`matrix(1 0 ${(-0.22 * lift).toFixed(4)} ${sk.toFixed(4)} 0 0)`}><Pg v={0} /><rect width={820} height={720} rx={10} fill="#35524a" opacity={0.22 * lift} /></g> : <g transform={`matrix(1 0 ${(0.16 * lift).toFixed(4)} ${sk.toFixed(4)} 0 0)`} opacity={1 - ss(0.86, 0.99, f)}><rect width={820} height={720} rx={10} fill="#f3eedd" /><rect width={820} height={720} rx={10} fill="#35524a" opacity={0.12} /></g>}{vis && null}</g>
+        <rect y={-26} width={820} height={44} rx={10} fill={K} />{arr(14, (i) => <g key={i}><circle cx={44 + i * 56} cy={18} r={9} fill="#35524a" opacity={0.5} /><path d={`M${44 + i * 56} 18C${34 + i * 56} -50 ${54 + i * 56} -50 ${46 + i * 56} 10`} stroke="#8fa8a0" strokeWidth={6} fill="none" /></g>)}</g>
+      <g transform={`translate(430 760)`}><Racket x={-60} y={-250} s={0.78} rot={-9} n={14} fw={12} pal={{fr: '#ff6f5a', gr: K, gr2: '#57c2a2', sh: '#fff'}} /><path d="M-130 0H130L104 176H-104Z" fill="#ff8f7a" /><path d="M-142 -26H142V16H-142Z" fill="#ffa896" />{arr(7, (i) => <path key={i} d="M0 0C-24 -50 -22 -120 0 -170C22 -120 24 -50 0 0Z" fill={i % 2 ? '#3f9f7f' : '#57b894'} transform={`translate(${20 + i * 14} -20) rotate(${-24 + i * 15 + 2.5 * wave(t, 1, i / 7)})`} />)}</g>
+    </Svg><Grain a={0.05} /></AbsoluteFill>
+  );
+};

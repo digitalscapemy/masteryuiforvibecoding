@@ -1,0 +1,15 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, pulse, TAU, useT, W, wave} from '../lib';
+import {mod, mix, arr, F, pts, Shuttle, Racket, Grain, Svg, LG} from './bm';
+
+export const P0590TeamPennantRow: React.FC = () => {
+  const t = useT(), C = ['#a8452f', '#d99a3a', '#3f5f4a', '#7a3b4f', '#c9b48a', '#2f4f63', '#b8653a'], ic = (i: number, c: string) => [<Shuttle key={0} x={0} y={0} s={1.15} rot={90} tilt={0.3} spin={0.2} line={2.4} pal={{v: c, v2: c, ln: '#3a241a', th: '#3a241a', cork: c, cork2: c, band: '#3a241a'}} />, <Racket key={1} x={0} y={-36} s={0.44} rot={0} n={8} sw={3.6} fw={16} pal={{fr: c, fr2: c, st: c, sh: c, gr: c, gr2: '#3a241a'}} />, <path key={2} d="M0 -62L16 -20L60 -18L26 10L38 54L0 28L-38 54L-26 10L-60 -18L-16 -20Z" fill={c} />][i % 3];
+  return (
+    <AbsoluteFill><Svg bg="#e6d6bb">
+      <defs><LG id="w" s={[[0, '#efe2ca'], [1, '#d9c5a2']]} /><LG id="wd" s={[[0, '#8a5a38'], [1, '#6a4226']]} /></defs><rect width={W} height={H} fill="url(#w)" />{arr(33, (i) => <path key={i} d={`M${i * 60} 0V780`} stroke="#cdb78f" strokeWidth={3} opacity={0.55} />)}<rect y={790} width={W} height={290} fill="url(#wd)" /><rect y={776} width={W} height={26} fill="#a87046" />{arr(9, (i) => <g key={i}><rect x={18 + i * 214} y={836} width={178} height={190} rx={5} fill="#7a4c2e" stroke="#54321c" strokeWidth={5} /><path d={`M${20 + i * 214} 838H${194 + i * 214}`} stroke="#b8804f" strokeWidth={4} /></g>)}<path d="M0 1046H1920V1080H0Z" fill="#54321c" />
+      <path d={`M-20 152Q960 ${196} 1940 152`} stroke="#3a241a" strokeWidth={8} fill="none" />
+      {arr(7, (i) => { const x = 180 + i * 260, y = 152 + 44 * (1 - ((x - 960) / 980) ** 2) * 0.5, g = 0.35 + 0.65 * pulse(mod(t - i / 9), 0.4, 0.17), sw = (14 * wave(t, 2, -i * 0.12) * g), c = C[i], n = 12, E = (k: number) => arr(n + 1, (j) => { const v = j / n; return [k * 104 * (1 - v) + sw * v * v * 3.2 + 9 * g * v * Math.sin(TAU * (v * 1.1 - t * 2 - i * 0.12)) , v * 430]; }), P = pts([...E(-1), ...E(1).reverse()]), mid = (v: number) => sw * v * v * 3.2; return <g key={i} transform={`translate(${x} ${F(y)})`}><path d={P} fill="#3a241a" opacity={0.2} transform="translate(16 20)" /><path d={P} fill={c} /><path d={P} fill="none" stroke={mix(c, '#000000', 0.25)} strokeWidth={5} /><path d={pts(E(-1).map((p, j) => [p[0] * 0.8 + 3, p[1] * 0.86 + 26 + j * 0]), false) + pts(E(1).map((p) => [p[0] * 0.8, p[1] * 0.86 + 26]), false)} stroke="#fff3d6" strokeWidth={4} strokeDasharray="13 9" fill="none" opacity={0.85} /><path d="M-116 -12H116V34H-116Z" fill={mix(c, '#fff3d6', 0.75)} stroke={mix(c, '#000000', 0.25)} strokeWidth={4} /><path d="M-106 0H106M-106 22H106" stroke={c} strokeWidth={3} strokeDasharray="11 8" /><g transform={`translate(${F(mid(0.36))} 142) rotate(${F(-sw * 0.5)})`}>{ic(i, i === 4 ? '#7a3b2a' : '#fff3d6')}</g><circle cx={-92} cy={-8} r={8} fill="#d9b25a" /><circle cx={92} cy={-8} r={8} fill="#d9b25a" /></g>; })}
+    </Svg><Grain a={0.18} k={0.5} fib={250} dark="#5a3a22" /></AbsoluteFill>
+  );
+};
