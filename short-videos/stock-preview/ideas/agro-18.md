@@ -18,9 +18,9 @@
 - G0867-FlapBoardCrops: split flap board with crop icons | flaps flip in waves changing crops and arrows | trading hall | front | split flap mechanical | black, amber, white | none, full frame
 - G0868-BullBearVane: bull and bear weather vanes over grain silo | vanes turn with wind as clouds trade places | farm roof | low | bold linocut | ink blue, straw | left
 - G0869-BarnBank: barn shaped money box receiving coins | roof slot opens, plain coins drop, doors glow | table | front | toy 3D | barn red, cream, brass | right
-- G0870-WaxSealDeal: wax seal with wheat emblem on folded contract | wax melts in, seal presses, ribbon waves | desk | top down | still life realism | burgundy, parchment | corner
+- G0870-SeedPacketRack: rotating rack of blank illustrated seed packets | rack turns, packets lean, one pops out and back | garden shop | front | vintage botanical print | cream, sage, poppy | left
 - G0871-CoopPuzzle: farm fields as jigsaw pieces joining | pieces float in, lock, separate | landscape board | isometric | papercraft | greens, ochre, sky | top
-- G0872-PriceEscalator: cocoa pods, cotton and wheat riding escalators up and down | steps roll, crops ride up one side and down the other | abstract mall | side | folk art | cacao, turquoise, yellow | top
+- G0872-CropBalloons: hot air balloons shaped like cocoa, cotton, corn and tomato | balloons rise and sink at different levels, burners flare | altitude sky with level lines | front | folk art | cacao, turquoise, yellow | top
 - G0873-MilkFloat: small electric milk van on dawn street | bottles jiggle, wheels turn, terrace houses scroll, lamps fade | town street | side | flat mid century | powder blue, cream, butter | top
 - G0874-CargoBikeVeg: cargo bike with box of vegetables riding itself | wheels spin, leaves flutter, lane tiles scroll | green city lane | side | bold line cartoon | mint, orange, ink | top right
 - G0875-CrateTram: old freight tram carrying vegetable crates through city at night | wheels spark, street scrolls, lamps pass, crates jiggle | night city street | side | flat city night | midnight, lamp yellow, lime | top
@@ -43,7 +43,7 @@
 - G0892-CoffeeSling: rope net of coffee sacks lifted from dock | sling rises and turns, pulley spins, ropes creak | old quay | low front | scratchboard | black, white, coffee | right
 - G0893-FoodFuelSeesaw: seesaw with corn cob and fuel barrel | plank tips back and forth, drop and kernel bounce | flat stage | front | constructivist | red, black, cream, yellow | top
 - G0894-AsparagusArrow: asparagus spears building rising growth arrow | spears slide up forming arrow, tips glow | clean space | front | minimal 3D | fresh green, blush | left
-- G0895-ReceiptRoll: long paper receipt unrolling with vegetable icons | paper feeds and curls, icons and bars print, tear line | shop counter | front | thermal print minimal | white paper, tomato, mint | left
+- G0895-FruitStickers: roll of blank oval stickers landing on fruit | sticker strip advances, labels hop onto pears, kiwis and plums | packing bench | front | clean vector minimal | white, tomato, mint | left
 - G0896-TillDrawer: vintage cash register with vegetables popping from drawer | keys dip, drawer springs, leeks and carrots pop | grocer counter | front | rubber hose cartoon | mustard, teal, brown | left
 - G0897-AuctionGavel: wooden gavel striking among prize pumpkins | gavel strikes, sound rings, pumpkins hop | county fair | 3/4 | stop motion felt | felt orange, moss, walnut | right
 - G0898-CrateLabels: vintage fruit crate ends with blank labels | carousel of crates turns, sunburst rotates | packing house | front | vintage label art | tangerine, royal blue, leaf | center blank

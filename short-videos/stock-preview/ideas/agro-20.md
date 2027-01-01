@@ -19,7 +19,7 @@
 - G0968-OrigamiTractor: origami tractor with turning paper wheels | folds crease, wheels turn, paper fields roll | paper desk | side | origami | scarlet, kraft, sky | top
 - G0969-TunnelBook: layered tunnel book of farm scene | layers shift with viewpoint, lamp glows at the end | paper box | one point | paper tunnel | plum, rose, apricot, cream | center
 - G0970-PixelPlots: pixel crop plots growing through stages | sprites grow stage by stage, watering tick, harvest sparkle | game field | top down | pixel art | grass, brown, bright crops | corner
-- G0971-FlipDotTractor: flip dot board showing tractor and field | dots flip to scroll tractor through rows | dark wall | front | flip dot | lemon, black | top
+- G0971-BeadedCorn: glass seed bead panel of corn and birds | beads string in row by row, glint sweeps | bead loom | front macro | beadwork | turquoise, maize, coral, black | border
 - G0972-MarquetryPears: wood inlay panel of pears and leaves | veneer pieces slide into place, grain shimmer sweeps | cabinet panel | front | marquetry | walnut, maple, cherry, olive wood | left
 - G0973-WireRooster: wire sculpture rooster rotating | continuous wire turns in 3D, shadow on wall | gallery | front | 3D wire | copper, white wall | left
 - G0974-MarbledFields: ebru marbled paint combed into furrows | comb sweeps, ink stretches and returns | marbling tray | top down | marbling | ochre, teal, oxblood, ivory | none, full frame
@@ -38,13 +38,13 @@
 - G0987-RobotScarecrow: friendly robot scarecrow with birds perched | arms tilt, screen eyes blink, birds hop | corn field dusk | front | cute 3D vector | tin blue, corn gold, dusk | left
 - G0988-VeggieVillage: cottages made from vegetables | windows glow in turn, chimney smoke, snail cart | garden at night | front | fairy tale illustration | pumpkin, aubergine, moss | sky
 - G0989-FarmInBottle: ship in bottle style tiny farm | tiny windmill turns, cork, waves of wheat inside | shelf | side | glass still life | glass green, wheat, mahogany | top
-- G0990-SundialHerbs: stone sundial ringed by herb wedges | shadow blade circles, each wedge blooms as it passes | walled garden | top down | stone relief render | limestone, sage, lavender, gold | outer corners
+- G0990-KnotParterre: renaissance knot garden of clipped herb hedges | light follows interlaced hedges, beds bloom in turn | walled garden | top down | 3D relief render | box green, lavender, santolina, gravel | outer corners
 - G0991-BookFields: open book whose pages become fields | pages turn as rolling furrows, paper trees pop | desk at sky | 3/4 | surreal paper | cream, green, sky | top
 - G0992-CupPaddy: teacup holding tiny paddy landscape | steam clouds rain, tea ripples, boat circles | tea table | 3/4 | porcelain miniature | celadon, white, tea gold | left
 - G0993-PeckingToy: wooden paddle toy with pecking hens | weighted ball swings below, strings pull hens to peck in turn | toy table | 3/4 | painted wood toy | birch, red, yellow, mint | corner
-- G0994-PinballHarvest: pinball table with fruit bumpers | ball bounces, fruits light up, flippers kick | arcade | tilted top | arcade neon | violet, hot pink, lime | top
-- G0995-ChessGarden: chess board with vegetable pieces | pieces slide and hop moves | garden table | isometric | low poly | basil, cream, tomato | top
-- G0996-ZoetropeHen: zoetrope drum with running hen strip | drum spins, slits flash, hen appears running | antique table | 3/4 | victorian toy | black, cream, vermilion | top
+- G0994-NeonGrocer: wall of neon vegetable signs | tubes flicker on in turn, buzz, reflections on wet street | brick wall | front | neon sign | hot pink, lime, orange, brick | center wall
+- G0995-CucumberSubmarine: cucumber submarine exploring kelp and lettuce reef | propeller spins, periscope turns, radish fish dart | underwater garden | side | low poly | sea teal, cucumber green, radish pink | top
+- G0996-StampSheetCrops: sheet of perforated blank farm stamps | stamps tear off one by one, flip and settle back | album page | top down | engraved philatelic | rust, bottle green, navy, cream | corner
 - G0997-CornRocket: corn cob rocket launching from field | husk peels as flames, smoke rolls, stars | farm launchpad | low front | comic retro space | navy, corn, flame | left
 - G0998-VegPlanets: solar system of vegetables | planets orbit, onion rings as saturn, moons spin | space | tilted plane | orrery render | space black, vivid veg | corners
 - G0999-BroccoliWoods: broccoli and cauliflower woodland with mist | mist slides, tiny train passes between stems | plate landscape | low wide | miniature photo look | broccoli green, cream fog | top
