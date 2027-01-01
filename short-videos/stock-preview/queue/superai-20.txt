@@ -28,3 +28,13 @@ Z0977-LinocutHeron
 Z0978-RisoOrbits
 Z0979-PixelAltar
 Z0980-VoxelIsland
+Z0981-BrassBathysphere
+Z0982-PulpSaucer
+Z0983-SynthPyramid
+Z0984-MemphisParade
+Z0985-HalftoneBolt
+Z0986-ChalkCosmos
+Z0987-CharcoalMill
+Z0988-BatikCircuit
+Z0989-HoopRocket
+Z0990-FeltRadioHill
