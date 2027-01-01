@@ -18,3 +18,13 @@ Z0617-BubbleReactor
 Z0618-MoleculeForge
 Z0619-CycloneTwin
 Z0620-ChalkGlassware
+Z0621-ColumnBands
+Z0622-MassSpecFan
+Z0623-QuasicrystalTiles
+Z0624-HistoneSpool
+Z0625-IonGate
+Z0626-VialCarousel
+Z0627-SphericalFlame
+Z0628-ShakenGrains
+Z0629-SoapCatenoid
+Z0630-FractalTree
