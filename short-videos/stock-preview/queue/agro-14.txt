@@ -18,3 +18,13 @@ G0667-BokashiBucket
 G0668-CompostBays
 G0669-WindrowTurner
 G0670-LeafMouldSink
+G0671-CompostTea
+G0672-RollerCrimper
+G0673-TerraPreta
+G0674-SoilPigments
+G0675-SlakeTest
+G0676-GullyErosion
+G0677-KeylineContours
+G0678-ClayLattice
+G0679-LimeStripes
+G0680-NutrientTriad
