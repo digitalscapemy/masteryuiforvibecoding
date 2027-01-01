@@ -15,7 +15,7 @@ const GW = 64, GH = 36, GEN: Uint8Array[] = (() => { let g = new Uint8Array(GW *
 
 const draw = (c: Ctx, t: number) => {
   BG(c, '#2c331c'); const s = t * 30, k = Math.floor(s) % 30, f = sm((s - Math.floor(s)) / 0.55), a = GEN[(k + 29) % 30], b = GEN[k], Z = 30;
-  for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) { const i = y * GW + x, v = mx(a[i], b[i], f), X = x * Z + 15, Y = y * Z + 15, w = 0.5 + 0.5 * Math.sin(x * 0.16 + y * 0.22 - TAU * t); R(c, X - 13, Y - 13, 26, 26, 6, M('#39422533'.slice(0, 7), '#465130', w)); if (v > 0.01) { const born = b[i] && !a[i], die = a[i] && !b[i], h = 13 * v; R(c, X - h + 1, Y - h + 3, h * 2, h * 2, 6, '#141809'); R(c, X - h, Y - h, h * 2, h * 2, 6, born ? '#fff4b0' : die ? '#e2763a' : M('#c9d24a', '#f2cf3d', w)); R(c, X - h * 0.6, Y - h * 0.68, h * 0.9, h * 0.28, 3, '#ffffff77'); } }
+  for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) { const i = y * GW + x, v = mx(a[i], b[i], f), X = x * Z + 15, Y = y * Z + 15, w = 0.5 + 0.5 * Math.sin(x * 0.16 + y * 0.22 - TAU * t); R(c, X - 13, Y - 13, 26, 26, 6, M('#39422533'.slice(0, 7), '#465130', w)); if (v > 0.01) { const born = b[i] && !a[i], die = a[i] && !b[i], h = 13 * v; R(c, X - h + 1, Y - h + 3, h * 2, h * 2, 6, '#141809'); R(c, X - h, Y - h, h * 2, h * 2, 6, born ? M('#fff4b0', M('#c9d24a', '#f2cf3d', w), s - Math.floor(s)) : die ? M(M('#c9d24a', '#f2cf3d', w), '#e2763a', f * 1.6) : M('#c9d24a', '#f2cf3d', w)); R(c, X - h * 0.6, Y - h * 0.68, h * 0.9, h * 0.28, 3, '#ffffff77'); } }
   const v = c.createRadialGradient(960, 540, 420, 960, 540, 1180); v.addColorStop(0, '#00000000'); v.addColorStop(1, '#10130acc'); c.fillStyle = v; c.fillRect(0, 0, W, H);
 };
 
