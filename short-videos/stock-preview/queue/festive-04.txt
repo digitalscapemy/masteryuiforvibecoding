@@ -28,3 +28,13 @@ X0177-ApartmentWindows
 X0178-HouseSection
 X0179-SnowStation
 X0180-LightTram
+X0181-LighthouseWreath
+X0182-CoveredBridge
+X0183-FrozenFountain
+X0184-LakeCabin
+X0185-MateraNight
+X0186-TrulliVillage
+X0187-LavvuCamp
+X0188-GasLamp
+X0189-TownFromAbove
+X0190-PopupVillage
