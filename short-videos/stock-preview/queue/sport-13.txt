@@ -18,3 +18,13 @@ P0617-SummitGate
 P0618-CobbleTown
 P0619-PaddyCauseway
 P0620-HarbourDawnRun
+P0621-CanyonSwitchback
+P0622-LighthouseFinish
+P0623-VineyardHalf
+P0624-TempleStairRace
+P0625-TowerStairRun
+P0626-FrozenLakeRace
+P0627-VolcanoUltra
+P0628-AutumnParkRun
+P0629-RainyStartLine
+P0630-DroneWingShow
