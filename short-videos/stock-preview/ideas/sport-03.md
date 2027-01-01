@@ -32,7 +32,7 @@
 - P0131-FlamingoPutter: flamingo mengayun putter dengan paruh | leher berayun, bola bergolek | lagun | sisi | pop rata | merah jambu, pudina | kiri
 - P0132-FoxMoonlight: musang mencuri bola di green bawah bulan | musang berlari, ekor beralun | malam | sisi | woodcut | hitam, jingga | atas
 - P0133-RabbitCartRace: dua arnab dalam kereta golf berlumba | latar bergulung, telinga ditiup | laluan kereta | sisi | animasi klasik | kuning, biru | atas
-- P0134-BeaverTeeDam: memerang Kanada membina empangan daripada tee gergasi | ekor menepuk, tee disusun, air mengalir | anak sungai padang | sisi | ilustrasi tekstur | coklat, teal | atas
+- P0134-MacawFlagPull: burung macaw mencabut bendera dari cawan dengan paruh | badan condong, tiang terangkat, kepak | padang Brazil | sisi | ilustrasi tekstur | merah, biru, hijau | atas
 - P0135-AntCrew: barisan semut mengangkat bola ke cawan | kaki berjalan, bola bergerak | aras tanah | makro sisi | makro gradient | tanah, putih | atas
 - P0136-ElephantDrive: gajah mainan mengayun kayu dengan belalai | ayunan, bola terbang | padang mainan | sisi | mainan kayu | kelabu, merah | kanan atas
 - P0137-TrolleyRobot: troli robot membawa beg mengikut laluan | roda bergerak, sensor mengimbas | fairway pintar | tiga suku | hologram | putih, sian | kanan
