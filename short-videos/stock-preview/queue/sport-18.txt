@@ -11,3 +11,14 @@ P0860-PaintBooth
 P0863-TeamCarRoof
 P0864-ServiceTruck
 P0865-WindTunnel
+P0861-ExplodedBike
+P0862-MechanicTent
+P0866-SlipstreamField
+P0867-BmxGateDrop
+P0868-TripleJump
+P0869-BowlPendulum
+P0870-PumpTrackLoop
+P0871-RockGarden
+P0872-ForkDamper
+P0873-GravelDust
+P0874-PineSingletrack

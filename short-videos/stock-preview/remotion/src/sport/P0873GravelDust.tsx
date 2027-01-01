@@ -1,0 +1,18 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {al, arr, bike3, cam, clipP, Ctx, Cv, draw3, lg, mod, P3, poly, rg} from './kit1720';
+
+/** Dua basikal gravel dari belakang meninggalkan awan debu di dataran tinggi petang. */
+const draw = (c: Ctx, t: number) => {
+  c.fillStyle = lg(c, 0, 0, 0, 560, [[0, '#6d9cc0'], [0.55, '#d9d3b8'], [1, '#ffe3a8']]); c.fillRect(0, 0, W, H); c.fillStyle = rg(c, 560, 470, 560, [[0, '#fffbe6'], [0.12, '#fff0c0'], [1, '#ffdf9a00']]); c.fillRect(0, 0, W, 900);
+  for (const [y, col, a] of [[470, '#a9a08e', 60], [510, '#8f7f63', 40]] as const) poly(c, [[0, 640], ...arr(33, (i) => [i * 60, y - a * Math.abs(Math.sin(i * 0.37 + a)) - 14 * Math.sin(i * 1.1)] as [number, number]), [1920, 640]], col);
+  c.fillStyle = lg(c, 0, 520, 0, H, [[0, '#c9a862'], [1, '#8a6a34']]); c.fillRect(0, 525, W, 560); const cm = cam([0, 0, 120], Math.PI + 0.22 + 0.05 * wave(t, 1), 0.07, 1050, 1080, 960, 600), g = (p: P3[]) => clipP(cm, p);
+  poly(c, g([[-900, -420, 0], [22000, -420, 0], [22000, 420, 0], [-900, 420, 0]]), lg(c, 0, 520, 0, H, [[0, '#ead5a3'], [1, '#c9ad76']])); for (const y of [-190, 190]) poly(c, g([[-900, y - 46, 0], [22000, y - 46, 0], [22000, y + 46, 0], [-900, y + 46, 0]]), '#b9985f55');
+  const r = mulberry32(6); for (let i = 0; i < 420; i++) { const x = mod(r() * 6000 - t * 6000 * 3, 6000) - 800, y = (r() - 0.5) * 820, s = 3 + r() * 11, p = cm([x, y, 0]); if (p[3] < 60) continue; c.fillStyle = i % 2 ? '#8a7048' : '#f4e6c2'; c.beginPath(); c.ellipse(p[0], p[1], s * p[2], s * 0.5 * p[2], 0, 0, TAU); c.fill(); }
+  for (let i = 0; i < 90; i++) { const x = mod(r() * 9000 - t * 9000 * 2, 9000) - 700, sd = r() > 0.5 ? 1 : -1, y = sd * (500 + r() * 1400), p = cm([x, y, 0]), h = (60 + r() * 90) * p[2]; if (p[3] < 120) continue; c.strokeStyle = i % 2 ? '#a5863f' : '#7d6a34'; c.lineWidth = 5 * p[2]; c.lineCap = 'round'; c.beginPath(); for (let k = -2; k <= 2; k++) { c.moveTo(p[0], p[1]); c.quadraticCurveTo(p[0] + k * h * 0.1, p[1] - h * 0.6, p[0] + k * h * 0.26 + 5 * wave(t, 4, x / 9000), p[1] - h); } c.stroke(); }
+  const bs = [[760, -170, '#d95f3b'], [90, 130, '#2f6f73']] as const;
+  const dust = (bx: number, by: number, n: number, seed: number) => { const q = mulberry32(seed); for (let i = 0; i < n; i++) { const k = mod(q() + t * (4 + Math.floor(q() * 3))), x = bx - 130 - k * 620, y = by + (q() - 0.5) * 240 * (0.3 + k), z = 10 + k * (40 + q() * 260), p = cm([x, y, z]); if (p[3] < 120) continue; const R = (40 + 210 * k) * p[2], o = 0.14 * (1 - k) * Math.min(1, k * 8); c.fillStyle = rg(c, p[0], p[1], R, [[0, al(i % 4 ? '#f2dfb4' : '#fff4d6', o)], [1, '#f2dfb400']]); c.fillRect(p[0] - R, p[1] - R, 2 * R, 2 * R); } };
+  bs.forEach(([x0, y0, f], i) => { const x = x0 + 60 * wave(t, 1, i * 0.4), y = y0 + 40 * wave(t, 1, 0.2 + i * 0.3); poly(c, g([[x - 200, y - 24, 1], [x + 250, y - 24, 1], [x + 300, y + 130, 1], [x - 150, y + 130, 1]]), '#5a431f66'); draw3(c, bike3({x, y, z: 3 * Math.abs(wave(t, 14, i * 0.3)), s: 1.2, kind: 'gravel', lean: 0.05 * wave(t, 3, i * 0.3), a: t * 360 * 12, k: t * 360 * 5 + i * 90, c: {f, tire: '#3a2f22', rim: '#6d6250', sp: '#f4e6c2', seat: '#5a3a22', bar: '#5a3a22'}, n: 12}), cm, {hi: 0.45}); dust(x, y, 120, 20 + i); });
+  for (let i = 0; i < 110; i++) { const s = r(), q = mod(s + t * (3 + (i % 3))), x = W * 0.5 + (r() - 0.5) * W * (0.3 + q * 1.5), y = 640 + (r() - 0.5) * 500 * (0.3 + q * 1.6); c.fillStyle = al('#fff4d6', 0.6 * Math.sin(Math.PI * q)); c.beginPath(); c.arc(x, y, 1 + q * 3.4, 0, TAU); c.fill(); }
+};
+export const P0873GravelDust: React.FC = () => <Cv draw={draw} s={1.5} />;
