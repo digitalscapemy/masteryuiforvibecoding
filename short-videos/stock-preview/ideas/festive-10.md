@@ -31,7 +31,7 @@
 - X0479-BoxWave: medan kotak hadiah naik turun | gelombang ketinggian | grid | isometrik | isometrik | merah putih hijau | atas
 - X0480-EmbossedDrift: kertas putih timbul beralun dengan bintang cetak dalam | alun bergerak, bayang | kertas | depan | relief kertas | putih biru | atas
 - X0481-PenFlourish: mata pen celup melukis lingkaran hiasan | garis dakwat mengalir | kertas | makro | makro | hijau krim | kiri
-- X0482-WashiStrips: jalur pita washi disusun tirus | pita terbentang | buku skrap | atas | kolaj | pelbagai | kanan
+- X0482-TornStrata: lapisan kertas koyak membentuk bukit | lapisan bergeser, bulan naik | kolaj | depan | kolaj | pelbagai | kanan
 - X0483-ChalkWreathSketch: lakaran kapur reben dan lonceng | garis dilukis dan dipadam | papan hitam | depan | kapur | hitam putih | tengah
 - X0484-OrigamiSquirrel: tupai kertas lipat memegang buah oak | ekor berlipat terbuka | meja | sisi | origami | jingga krim | kiri
 - X0485-QuilledScrolls: gulungan quilling membentuk ranting | gegelung membuka | kertas | atas | quilling | hijau merah | kanan
@@ -40,7 +40,7 @@
 - X0488-FrostFern: pakis fros tumbuh pada kaca | hablur bercabang membesar cair | tingkap | dekat | fraktal | biru | tengah
 - X0489-FuseBeads: manik lebur pada papan pin | manik mengisi warna | papan pin | atas | manik | pelangi merah | corak penuh
 - X0490-SequinWave: kain sequin dua warna | sequin terbalik berombak | kain | dekat | sequin | merah emas | corak penuh
-- X0491-PearlSwag: untaian mutiara bersilang atas baldu | kilau menjalar | baldu | makro | makro | putih maroon | kanan
+- X0491-NeedleDew: titisan embun pada jarum pain | titisan membesar dan menitis, bias cahaya | hutan pagi | makro | makro | hijau merah | kanan
 - X0492-JigsawWinter: puzzle pemandangan musim sejuk | keping masuk dan keluar | meja | atas | puzzle | biru merah | kiri
 - X0493-ButtonField: butang baju pelbagai berlubang | butang berpusing bergilir | linen | atas | still life vektor | krim merah hijau | corak penuh
 - X0494-MarquetryTiles: jubin kayu marquetry bintang | jubin berputar | panel kayu | atas | marquetry | coklat madu | corak penuh
