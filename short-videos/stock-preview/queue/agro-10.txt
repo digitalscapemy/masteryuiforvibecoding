@@ -26,3 +26,6 @@ G0477-PaddyDuckRobot
 G0478-VacuumSeedDisc
 G0480-BaleWrapper
 G0481-HydrogenTractor
+G0472-PatrolRobotDog
+G0482-RubberTrackBelt
+G0483-SatelliteFix
