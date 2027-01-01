@@ -8,3 +8,13 @@ Z0857-SeleniteCave
 Z0858-BellJarStar
 Z0859-ObsidianSphere
 Z0860-OrbPedestal
+Z0861-IceCubeOrb
+Z0862-LiquidCrystalFilm
+Z0863-InkPlume
+Z0864-PrismMobile
+Z0865-GlassPyramidNest
+Z0866-LiquidMirror
+Z0867-QuartzCluster
+Z0868-GlassBlobs
+Z0869-TideOrb
+Z0870-SplitSphereCore
