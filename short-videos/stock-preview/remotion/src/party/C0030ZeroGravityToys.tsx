@@ -1,0 +1,16 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {at, Cv, el, fillAll, grain, lg, put, rg, sh, X} from './C0001TissueSquares';
+
+/** Bentuk plastisin terapung, bersentuh dan melantun lembut; cap jari halus. */
+const P = ['#ff9fb0', '#ffd27a', '#8fd8c8', '#a9b8ff', '#ffb38a', '#d7a6f0'];
+const S = [[210, 250, 120, 0], [480, 120, 74, 1], [150, 620, 92, 2], [420, 880, 128, 3], [760, 960, 76, 0], [1130, 930, 90, 1], [1460, 850, 138, 0], [1760, 640, 104, 3], [1720, 240, 132, 1], [1380, 130, 84, 2], [1040, 110, 64, 0], [640, 300, 50, 2], [1550, 480, 56, 0], [330, 470, 48, 0]];
+const tex = (c: X, R: number, sd: number) => { const q = mulberry32(sd); c.save(); c.clip(); for (let i = 0; i < 26; i++) { const x = (q() - 0.5) * 2 * R, y = (q() - 0.5) * 2 * R, a = q() * TAU, s = R * (0.1 + q() * 0.22); c.strokeStyle = i % 2 ? 'rgba(255,255,255,.16)' : 'rgba(90,30,60,.07)'; c.lineWidth = R * 0.02; for (let j = 0; j < 3; j++) { c.beginPath(); c.arc(x, y, s * (0.5 + j * 0.3), a, a + 1.6); c.stroke(); } } c.restore(); };
+const toy = (c: X, R: number, k: number, col: string, sd: number) => { const g = (rx: number, ry: number) => { const q = c.createRadialGradient(-rx * 0.35, -ry * 0.45, R * 0.05, 0, 0, Math.max(rx, ry) * 1.1); q.addColorStop(0, sh(col, 0.5)); q.addColorStop(0.45, sh(col, 0.04)); q.addColorStop(1, sh(col, -0.28)); return q; };
+  if (k === 0) { el(c, 0, 0, R, R * 0.98, g(R, R)); tex(c, R, sd); } else if (k === 1) { c.beginPath(); c.ellipse(0, 0, R, R * 0.9, 0, 0, TAU); c.ellipse(0, 0, R * 0.36, R * 0.3, 0, 0, TAU, true); c.fillStyle = g(R, R); c.fill('evenodd'); tex(c, R, sd); c.lineWidth = R * 0.07; c.strokeStyle = sh(col, -0.3, 0.5); c.beginPath(); c.ellipse(0, 0, R * 0.4, R * 0.34, 0, Math.PI * 1.05, Math.PI * 1.95); c.stroke(); c.strokeStyle = sh(col, 0.5, 0.6); c.beginPath(); c.ellipse(0, 0, R * 0.4, R * 0.34, 0, 0.2, Math.PI - 0.2); c.stroke(); } else if (k === 2) { c.beginPath(); c.roundRect(-R * 1.15, -R * 0.52, R * 2.3, R * 1.04, R * 0.52); c.fillStyle = lg(c, 0, -R * 0.52, 0, R * 0.52, sh(col, 0.42), sh(col, 0.02), sh(col, -0.26)); c.fill(); tex(c, R * 1.2, sd); } else { c.beginPath(); c.moveTo(-R * 0.16, -R * 0.95); c.quadraticCurveTo(0, -R * 1.15, R * 0.16, -R * 0.95); c.lineTo(R * 0.9, R * 0.62); c.quadraticCurveTo(R * 0.85, R * 0.98, 0, R); c.quadraticCurveTo(-R * 0.85, R * 0.98, -R * 0.9, R * 0.62); c.closePath(); c.fillStyle = lg(c, -R * 0.9, 0, R * 0.9, 0, sh(col, 0.38), sh(col, 0.05), sh(col, -0.3)); c.fill(); tex(c, R * 1.1, sd); } };
+export const C0030ZeroGravityToys: React.FC = () => <Cv d={(c, t) => {
+  put(c, 'b', (k) => { fillAll(k, rg(k, W / 2, 360, 1500, '#fdf1ec', '#f6dcdc', '#e3bccb')); grain(k, 0.05); });
+  // frame stop-motion 12 fps untuk getaran bentuk sahaja
+  const st = Math.floor(t * 120) / 120;
+  S.forEach(([x0, y0, R, k], i) => { const kx = 1 + (i % 2), x = x0 + 62 * wave(t, kx, i * 0.37), y = y0 + 54 * wave(t, 1, i * 0.23 + 0.1), rot = (k === 0 ? 0 : 1) * (i % 2 ? 1 : -1) * TAU * t + i, sq = 1 + 0.05 * wave(st, 4, i * 0.3); const bx = x + 60, by = y + 110; el(c, bx, by, R * 1.35, R * 1.35, rg(c, bx, by, R * 1.35, 'rgba(150,80,110,.16)', 'rgba(150,80,110,0)')); at(c, x, y, rot, 1, () => { c.scale(sq, 2 - sq); toy(c, R, k, P[i % 6], i + 1); }); });
+}} />;

@@ -1,0 +1,19 @@
+import React from 'react';
+import {H, mulberry32, TAU, W, wave} from '../lib';
+import {bit, Cv, el, fillAll, lg, mk, mod, poly, put, rg, rr, sm} from './C0001TissueSquares';
+
+/** Pengering dinding krom menghembus kertas warna atas lantai berjubin. */
+const X0 = 640, K = ['#ff7a59', '#ffd24d', '#35b7a5', '#ffffff', '#5a7be0', '#f48fb1'];
+const A = mk(430, 631, (r) => ({p: r(), o: r() + r() - 1, c: K[Math.floor(r() * 6)], a: r() * TAU, f: 2 + Math.floor(r() * 5), k: Math.floor(r() * 4), s: 8 + r() * 8, v: r(), d: r() < 0.5 ? -1 : 1})), P = mk(360, 632, (r) => { const u = r() + r() + r() - 1.5; return {x: X0 + u * 420, y: 1010 + r() * 42 - 66 * Math.exp(-((u / 0.55) ** 2)) * r(), c: K[Math.floor(r() * 6)], a: r() * TAU, k: Math.floor(r() * 4), s: 9 + r() * 8, q: r()}; }).sort((a, b) => a.y - b.y);
+export const C0063HandDryer: React.FC = () => <Cv d={(c, tt) => {
+  const t = tt + 0.2;
+  put(c, 'b', (k) => { fillAll(k, '#1f8f8c'); const r = mulberry32(2); for (let j = 0; j < 11; j++) for (let i = -1; i < 17; i++) { const v = r(); k.fillStyle = `rgb(${34 + v * 16},${150 + v * 20},${146 + v * 18})`; rr(k, i * 124 + (j % 2) * 62 + 3, j * 92 - 20, 118, 86, 6); k.fill(); k.fillStyle = 'rgba(255,255,255,.14)'; rr(k, i * 124 + (j % 2) * 62 + 9, j * 92 - 14, 106, 7, 3); k.fill(); } k.fillStyle = '#f3ede1'; k.fillRect(0, 930, W, 22); k.fillStyle = lg(k, 0, 950, 0, H, '#d9d2c4', '#f0eadf'); k.fillRect(0, 952, W, 128); for (let i = -14; i < 15; i++) { k.strokeStyle = 'rgba(120,105,90,.35)'; k.lineWidth = 3; k.beginPath(); k.moveTo(W / 2 + i * 110, 952); k.lineTo(W / 2 + i * 190, H); k.stroke(); } k.beginPath(); k.moveTo(0, 1004); k.lineTo(W, 1004); k.stroke(); fillAll(k, rg(k, 560, 260, 1500, 'rgba(255,255,240,.3)', 'rgba(0,40,50,0)', 'rgba(0,30,40,.45)')); rr(k, X0 - 170, 196, 380, 330, 40, 'rgba(0,40,45,.35)'); });
+  // kitar: dua hembusan
+  const on = (v: number) => { const q = mod(v * 2); return sm(0, 0.08, q) * (1 - sm(0.6, 0.72, q)); }, E = on(t);
+  const g = c.createLinearGradient(0, 540, 0, 960); g.addColorStop(0, `rgba(255,255,255,${0.4 * E})`); g.addColorStop(1, 'rgba(255,255,255,0)'); poly(c, [[X0 - 36, 540], [X0 + 36, 540], [X0 + 190, 960], [X0 - 190, 960]], g);
+  for (const o of P) { const u = (o.x - X0) / 300, lf = E * Math.exp(-u * u) * 10 * (0.5 + 0.5 * wave(t, 8, o.q)); bit(c, o.x + 3, o.y + 4, o.a, 1.1, o.s, '#3a3a3a', o.k, 0.25); bit(c, o.x, o.y - lf, o.a, 1.05 + 0.3 * lf * 0.1, o.s, o.c, o.k); }
+  for (const o of A) { const q = mod(t * 2 + o.p), born = on(t - q / 2); if (born < 0.3) continue; const u = q; let x, y; if (u < 0.42) { const e = u / 0.42; x = X0 + o.o * (26 + 150 * e); y = 545 + 430 * e; } else { const e = (u - 0.42) / 0.58; x = X0 + o.o * 176 + o.d * (80 + 520 * o.v) * (1 - (1 - e) ** 1.6); y = 975 - Math.sin(e * Math.PI) * (70 + 260 * o.v) + 30 * e; } bit(c, x, y, o.a + q * 6, TAU * o.f * q, o.s, o.c, o.k, sm(0, 0.03, q) * (1 - sm(0.92, 1, q))); }
+  const vb = E * 2.2 * wave(t, 60); c.save(); c.translate(vb, 0);
+  rr(c, X0 - 190, 170, 380, 320, 58, lg(c, X0 - 190, 0, X0 + 190, 0, '#8fa3ad', '#f6fbfd', '#c3d1d8', '#ffffff', '#7e929d')); c.lineWidth = 4; c.strokeStyle = 'rgba(40,70,80,.35)'; c.stroke(); rr(c, X0 - 150, 196, 300, 90, 40, 'rgba(255,255,255,.55)'); el(c, X0, 372, 60, 60, '#5f747f'); el(c, X0, 370, 54, 54, rg(c, X0 - 16, 352, 74, '#ffffff', '#d5e0e5', '#93a7b1')); el(c, X0, 370, 15, 15, E > 0.3 ? '#39e08a' : '#e06a5a'); if (E > 0.3) el(c, X0, 370, 44, 44, rg(c, X0, 370, 44, 'rgba(57,224,138,.5)', 'rgba(57,224,138,0)'));
+  for (let i = 0; i < 6; i++) rr(c, X0 - 120 + i * 42, 448, 26, 8, 4, 'rgba(40,70,80,.4)'); c.beginPath(); c.moveTo(X0 - 62, 486); c.lineTo(X0 + 62, 486); c.lineTo(X0 + 44, 548); c.lineTo(X0 - 44, 548); c.closePath(); c.fillStyle = lg(c, X0 - 60, 0, X0 + 60, 0, '#7e929d', '#eef5f8', '#8fa3ad'); c.fill(); el(c, X0, 548, 44, 9, '#22343c'); c.restore();
+}} />;

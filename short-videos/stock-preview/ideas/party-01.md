@@ -1,0 +1,52 @@
+# party-01 (C0001–C0050)
+
+- C0001-TissueSquares: kertas tisu segi empat lutsinar | melayang turun, warna bercampur bila bertindih | latar putih gading | depan | kolaj tisu lutsinar | koral, kuning, biru langit | tengah
+- C0002-FoilShimmer: serpihan kerajang emas berkedut | berguling 3D, kilat menyala bila mengadap cahaya | studio hitam | depan rendah | render lembut 3D | emas, hitam | kiri
+- C0003-StarSequinPile: labuci bintang | jatuh dan melantun atas timbunan berkilau | lantai ungu gelap | paras lantai | render lembut 3D | ungu, perak, merah jambu | atas
+- C0004-WingedHearts: hati kertas berlipat dua | mengepak seperti sayap sambil naik | langit merah jambu | depan | papercut | merah, pic, krim | tengah
+- C0005-EucalyptusPunch: daun kering ditebuk jadi bulatan mesra alam | berpusar turun dari daun besar berlubang | meja linen | dari atas | botani lukisan tangan | hijau sage, krim | kanan
+- C0006-SerpentineCoils: gulungan pita serpentin | terlempar, terungkai jadi gelungan panjang | latar kuning | depan | vektor rata tebal | merah, biru, kuning | bawah
+- C0007-MemphisTriangles: segi tiga, zigzag dan separuh bulatan | jatuh bergilir ikut rentak | latar pudina | depan | Memphis | pudina, hitam, koral | tengah
+- C0008-HalftoneDots: bulatan kertas tersusun grid | membesar mengecil dalam gelombang percikan dari sudut | poster | rata | halftone pop art | merah jambu, kuning, biru | kiri
+- C0009-HoloHexagons: heksagon filem holografik | berputar, warna pelangi berubah ikut sudut | ruang perak | depan | iridescent gradient | perak, sian, lilac | tengah
+- C0010-RainbowFeathers: bulu pelepah berwarna | berayun kiri kanan seperti buaian sambil turun | latar biru lembut | depan | cat air | pelangi pastel | tengah
+- C0011-CrepeCurls: lingkaran keriting kertas krep | memanjang dan memendek seperti spring, berputar | dinding pic | rata dari atas | papercut bayang dalam | pic, merah, putih | tengah
+- C0012-HelixStreamers: reben logam berpilin skru | berputar pada paksi, pilinan merambat ke bawah | ruang zamrud | depan | reben 3D canvas | zamrud, emas, tembaga | kanan
+- C0013-PaperRotors: baling-baling kertas berbilah dua | berputar autogiro semasa turun | padang awan | sisi | poster retro | jingga, teal, krim | atas
+- C0014-OrigamiCranes: burung bangau kertas kecil | terbang turun dalam formasi, sayap mengepak | langit subuh | sisi | low-poly lipatan | pic, biru, putih | bawah
+- C0015-GlitterSmoke: debu kelip halus | berpusar ikut medan angin seperti asap | ruang gelap | depan | zarah canvas | emas ros, biru malam | kiri
+- C0016-PaperPods: kelopak buah kertas berbentuk tanglung kecil | merekah bergilir dan melepaskan isi berwarna | dahan kabur | depan | render lembut 3D | lilac, hijau, kuning | tengah
+- C0017-PaperBlossoms: bunga kertas ditebuk lima kelopak | terbang menuju kamera dari titik lenyap | terowong putih | satu titik lenyap | papercut | fuchsia, jingga, putih | tengah
+- C0018-ButterflyFlakes: rama-rama kertas | keluar berpusar dari satu titik bawah, mengepak | latar krim | depan | cat air | biru, ungu, jingga | atas
+- C0019-PixelRain: blok piksel empat warna | jatuh berlangkah dan berkelip | langit malam 8-bit | rata | pixel art | biru tua, magenta, kuning | tengah
+- C0020-IsoCubelets: kiub kecil | jatuh berkala dan melantun pada pelantar bertingkat | ruang isometrik | isometrik | isometrik | pic, teal, kuning | kiri atas
+- C0021-SingleLineShapes: bintang, hati, bulatan, petir | dilukis satu garis berterusan yang mengalir | kertas kraf | rata | line art | coklat, merah | bawah
+- C0022-InkBlots: titisan cat air bulat | mekar, kering dan pudar bertindih | kertas kasar | dari atas | cat air | sian, magenta, kuning | tengah
+- C0023-RisoShapes: bulatan dan silang dua dakwat | dua lapisan cetakan bergelongsor dan bertindih | kertas kelabu | rata | risograph | merah neon, biru | kanan
+- C0024-NeonShapes: tiub neon segi tiga, bintang dan bulat | menyala bergilir seperti letusan | dinding bata gelap | depan | neon | sian, magenta, kuning | tengah
+- C0025-TumblingGems: permata bersegi berwarna | berguling dan membias cahaya | ruang nila | depan | low-poly | delima, zamrud, nilam | tengah
+- C0026-TornadoFunnel: serpihan kertas dalam puting beliung | corong berputar, beralun dari bawah ke atas | dataran kosong | sisi | zarah canvas 3D | jingga, kuning, biru | kanan
+- C0027-RadialBlast: gelang letupan kertas | letupan demi letupan mengembang dari tengah | latar merah | depan | vektor rata tebal | merah, putih, emas | tengah
+- C0028-CrossFountains: dua pancutan dari sudut bawah | lengkung parabola bersilang di puncak | dewan gelap | depan | zarah canvas | emas, putih, biru | atas
+- C0029-GravityFlip: serpihan empat segi | jatuh, berhenti di udara, naik semula ikut graviti terbalik | bilik dua warna | depan | Bauhaus | merah, biru, kuning | tengah
+- C0030-ZeroGravityToys: bentuk tebal bola, donat, kapsul, kon | terapung dan berlanggar lembut | ruang studio | depan | claymation | pastel gula | tengah
+- C0031-GustStripes: tiupan angin sisi | helai kertas condong melintas bergelombang, garis angin | padang rumput dan langit | sisi | buku cerita | biru, hijau, merah | atas
+- C0032-SaturnRing: ribuan cebisan kertas | membentuk gelang planet dari bola kertas renyuk | ruang ungu | serong | zarah canvas 3D | ungu, emas, pic | kiri
+- C0033-GalaxySwirl: cebisan berwarna membentuk lengan galaksi | berputar perlahan | angkasa | serong atas | zarah canvas 3D | nila, magenta, sian | kanan bawah
+- C0034-PartingCurtain: tirai cebisan lebat | jatuh seperti air terjun dan terbelah di tengah | pentas merah wain | depan | render lembut 3D | wain, emas | tengah
+- C0035-LiquidRipples: cebisan mendarat atas cecair berkilat | setiap satu buat riak bulat dan tenggelam | permukaan cecair merah jambu | serong atas | glossy gradient | merah jambu, putih | kanan
+- C0036-ThreadStitches: bentuk kecil dijahit benang satin | jarum menjahit setiap bentuk bergilir | kain linen | rata | sulaman | biru denim, merah, kuning | tengah
+- C0037-ClaySprinkles: batang dan bola tanah liat | bergolek dan melompat stop-motion | meja pic | tiga suku atas | claymation | pelangi pastel | tengah
+- C0038-TrajectoryPlan: satu cebisan kertas jatuh | laluan ayunan, sudut dan pusaran dilukis garis ukur | kertas pelan | sisi | blueprint | biru, putih | kanan
+- C0039-StainedShards: serpihan kaca warna | bergerak keluar masuk dari pusat, cahaya lalu di belakang | tingkap bulat | depan | kaca warna | delima, kobalt, ambar | tengah
+- C0040-WoodVeneerChips: kepingan venir kayu bulat dan hati | berguling jatuh, ira kayu nampak | latar putih hangat | depan | tekstur kayu realistik | walnut, oak, ceri | tengah
+- C0041-PaperLoops: gelung jalur kertas majalah | bergolek seperti roda menuruni cerun | cerun kertas | sisi | kolaj majalah | hitam putih, merah | kiri atas
+- C0042-FeltCircles: bulatan felt tebal | diletak bertindih satu demi satu dengan bayang | meja kraf | dari atas | tekstil felt | mustard, teal, merah bata | kanan
+- C0043-MirrorFlakes: kepingan cermin segi empat | berpusing memantul dua lampu warna ke dinding | studio | depan | pantulan gradient | perak, biru, jingga | tengah
+- C0044-DandelionRelease: kepala dandelion | benih bertukar jadi cebisan warna ditiup angin | padang senja | makro sisi | minimal botani | hijau tua, putih, pelangi | kanan
+- C0045-AlliumGlobe: bunga allium bulat bertangkai | kuntum kecil tercabut jadi cebisan warna ditiup angin | padang senja | makro sisi | minimal botani | hijau tua, ungu, pelangi | kanan
+- C0046-NoirGoldEdge: kepingan hitam matt bertepi emas | berputar perlahan, tepi menyala | ruang hitam | depan | art deco | hitam, emas | tengah
+- C0047-CometTails: cebisan dengan ekor pita panjang | melengkung ikut lintasan komet dari sudut | langit teal | depan | gouache grafik | teal, krim, merah | bawah kiri
+- C0048-CrayonScraps: bentuk dilukis krayon | bergetar tangan dan jatuh berayun | kertas lukisan | rata | krayon | merah, hijau, ungu | tengah
+- C0049-MosaicSparks: tesera kecil | gelombang warna meletup dalam lantai tesera | dinding jubin | rata | mozek | biru laut, emas, merah | tengah
+- C0050-WoodcutBurst: letusan bentuk berukir | garis ukiran memancar dan bentuk berputar | cetakan kertas | depan | woodcut | hitam, merah, krim | tengah

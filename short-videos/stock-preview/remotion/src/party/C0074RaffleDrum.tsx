@@ -1,0 +1,19 @@
+import React from 'react';
+import {H, TAU, W, wave} from '../lib';
+import {bit, Cv, el, fillAll, lerp, mk, mod, poly, put, rr, sh, sm} from './C0001TissueSquares';
+
+/** Dram cabutan dawai: isi diangkat dinding lalu jatuh berguling. */
+const CX = 700, CY = 500, R = 320, K = ['#ff5d5d', '#ffcb3d', '#3aa7e8', '#49c08a', '#ffffff', '#a06be0'];
+const A = mk(460, 741, (r, i) => ({p: r(), k: 1 + Math.floor(r() * 3), l: 0.42 + r() * 0.52, c: K[i % 6], a: r() * TAU, sh: Math.floor(r() * 4), s: 11 + r() * 10, q: r(), rel: 0.44 + r() * 0.14})), TK = mk(26, 742, (r) => ({x: 180 + r() * 1100, a: r() * 3, c: K[Math.floor(r() * 6)], k: Math.floor(r() * 4), y: 948 + r() * 90, s: 12 + r() * 8}));
+export const C0074RaffleDrum: React.FC = () => <Cv d={(c, t) => {
+  put(c, 'b', (k) => { fillAll(k, '#2b5fd9'); for (let i = 0; i < 13; i++) { k.fillStyle = i % 2 ? '#2b5fd9' : '#3a6de4'; k.fillRect(i * 160, 0, 160, 860); } for (let i = 0; i < 13; i++) { k.beginPath(); k.moveTo(i * 160, 0); k.lineTo(i * 160 + 160, 0); k.lineTo(i * 160 + 160, 70); k.arc(i * 160 + 80, 70, 80, 0, Math.PI); k.closePath(); k.fillStyle = i % 2 ? '#ff5d5d' : '#ffffff'; k.fill(); k.fillStyle = 'rgba(10,30,90,.18)'; k.fillRect(i * 160, 0, 160, 16); } k.fillStyle = '#ffcb3d'; k.fillRect(0, 860, W, 220); k.fillStyle = '#e8ad17'; k.fillRect(0, 860, W, 16); el(k, CX + 20, 966, 480, 34, 'rgba(150,95,0,.3)'); });
+  TK.forEach((o) => { bit(c, o.x + 4, o.y + 6, o.a, 0.9, o.s, '#8a5a00', o.k, 0.3); bit(c, o.x, o.y, o.a, 0.9, o.s, o.c, o.k); });
+  // kaki
+  for (const s of [-1, 1]) { c.lineWidth = 34; c.strokeStyle = '#17306f'; c.beginPath(); c.moveTo(CX, CY); c.lineTo(CX + s * 300, 950); c.stroke(); } rr(c, CX - 380, 936, 760, 34, 12, '#17306f');
+  el(c, CX, CY, R + 6, R + 6, 'rgba(255,255,255,.16)');
+  for (const o of A) { // satu kitaran: naik di dinding kiri-atas, jatuh, gelongsor balik
+    const q = mod(o.p + o.k * 2 * t), a0 = 0.55 * Math.PI, rel = a0 + o.rel * TAU * 0.78; let x, y, f; if (q < 0.5) { const a = a0 + (rel - a0) * (q / 0.5); x = R * o.l * 1.02 * Math.cos(a); y = R * o.l * 1.02 * Math.sin(a); f = a; } else { const u = (q - 0.5) / 0.5, x0 = R * o.l * 1.02 * Math.cos(rel), y0 = R * o.l * 1.02 * Math.sin(rel), x1 = R * o.l * 1.02 * Math.cos(a0), y1 = R * o.l * 1.02 * Math.sin(a0), vx = 190 * (1 - o.q * 0.6); x = lerp(x0, x1, u) + vx * 4 * u * (1 - u) * (x0 < 0 ? 1 : 0.3); y = lerp(y0, y1, u * u * 0.75 + u * 0.25); f = rel + u * 9; } const d = Math.hypot(x, y); if (d > R - 18) { x *= (R - 18) / d; y *= (R - 18) / d; } bit(c, CX + x, CY + y, o.a + f, f * 2, o.s, o.c, o.sh); }
+  const th = TAU * 2 * t; c.strokeStyle = 'rgba(255,255,255,.9)'; for (const rr0 of [R, R * 0.68, R * 0.36]) { c.lineWidth = rr0 === R ? 16 : 5; c.beginPath(); c.arc(CX, CY, rr0, 0, TAU); c.stroke(); } for (let i = 0; i < 24; i++) { const a = th + (i / 24) * TAU; c.lineWidth = i % 6 ? 4 : 11; c.beginPath(); c.moveTo(CX + 42 * Math.cos(a), CY + 42 * Math.sin(a)); c.lineTo(CX + R * Math.cos(a), CY + R * Math.sin(a)); c.stroke(); } for (let i = 0; i < 12; i++) { const a = th + ((i + 0.5) / 12) * TAU; el(c, CX + R * Math.cos(a), CY + R * Math.sin(a), 11, 11, '#ffcb3d'); } { const a = th + 0.13; c.save(); c.translate(CX + R * 0.84 * Math.cos(a), CY + R * 0.84 * Math.sin(a)); c.rotate(a); rr(c, -48, -58, 96, 116, 10); c.lineWidth = 9; c.strokeStyle = '#ffcb3d'; c.stroke(); rr(c, 20, -12, 22, 24, 5, '#ff5d5d'); c.restore(); }
+  el(c, CX, CY, 46, 46, '#ff5d5d'); el(c, CX, CY, 24, 24, '#ffffff'); const hx = CX + 190 * Math.cos(th + 0.8), hy = CY + 190 * Math.sin(th + 0.8); c.lineWidth = 26; c.strokeStyle = '#17306f'; c.beginPath(); c.moveTo(CX, CY); c.lineTo(hx, hy); c.stroke(); el(c, hx, hy, 40, 40, '#ff5d5d'); el(c, hx - 11, hy - 12, 12, 12, '#ffb0b0');
+  for (let i = 0; i < 13; i++) el(c, i * 160, 158, 10 + 3 * wave(t, 3, i / 6.5), 10 + 3 * wave(t, 3, i / 6.5), sh('#ffcb3d', 0.25 + 0.25 * wave(t, 3, i / 6.5))); void poly; void sm; void H;
+}} />;

@@ -1,0 +1,23 @@
+import React from 'react';
+import {H, mulberry32, TAU, W} from '../lib';
+import {Cv, el, fillAll, lg, mk, mod, poly, put, rg, sh, sm} from './C0001TissueSquares';
+
+/** Popper beku di udara, kamera mengorbit satu pusingan; unjuran perspektif 3D sebenar. */
+const K = ['#ff2e88', '#ffc400', '#15171c', '#ff7ab5', '#ffe28a', '#ffffff'], D = [0.28, 0.9, 0.18];
+const A = mk(620, 841, (r) => { const d = 90 + 560 * r() ** 0.8, sp = 0.62, a = r() * TAU, b = (r() + r() - 1) * sp * 1.5, v = [D[0] + Math.cos(a) * b, D[1] + (r() - 0.5) * 0.3, D[2] + Math.sin(a) * b], m = Math.hypot(...v), e = mulberry32(Math.floor(r() * 1e6)), n1 = e() * TAU, n2 = Math.acos(2 * e() - 1), u = [Math.cos(n1) * Math.sin(n2), Math.cos(n2), Math.sin(n1) * Math.sin(n2)], w0 = [u[1], -u[0], 0], wm = Math.hypot(w0[0], w0[1]) || 1, w = [w0[0] / wm, w0[1] / wm, 0], x = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]]; return {p: v.map((q) => (q / m) * d), w, x, n: u, c: K[Math.floor(r() * 6)], s: 8 + r() * 13, k: Math.floor(r() * 3)}; });
+const ST = mk(9, 842, (r) => ({a: r() * TAU, b: 0.2 + r() * 0.5, L: 380 + r() * 220, c: K[Math.floor(r() * 2)], n: 3 + r() * 3}));
+export const C0084BulletTimePop: React.FC = () => <Cv d={(c, t) => {
+  put(c, 'b', (k) => { fillAll(k, rg(k, W / 2, 420, 1300, '#ffffff', '#f6f6f8', '#dcdde3')); });
+  const th = TAU * t, ct = Math.cos(th), sn = Math.sin(th), F = 1500, pr = (p: number[]): [number, number, number] => { const x = p[0] * ct + p[2] * sn, z = -p[0] * sn + p[2] * ct, y = p[1], s = F / (1500 - z); return [W / 2 + x * s, 800 - y * s * 0.985 - z * 0.12 * s, z]; }, rot = (n: number[]) => [n[0] * ct + n[2] * sn, n[1], -n[0] * sn + n[2] * ct];
+  // grid lantai berputar
+  c.lineWidth = 2; for (let i = 1; i < 7; i++) { c.strokeStyle = `rgba(40,42,60,${0.16 - i * 0.02})`; c.beginPath(); for (let j = 0; j <= 60; j++) { const a = (j / 60) * TAU, p = pr([i * 130 * Math.cos(a), -130, i * 130 * Math.sin(a)]); c.lineTo(p[0], p[1]); } c.stroke(); } for (let i = 0; i < 24; i++) { const a = (i / 24) * TAU, p = pr([60 * Math.cos(a), -130, 60 * Math.sin(a)]), q = pr([780 * Math.cos(a), -130, 780 * Math.sin(a)]); c.strokeStyle = lg(c, p[0], p[1], q[0], q[1], 'rgba(40,42,60,.14)', 'rgba(40,42,60,0)'); c.beginPath(); c.moveTo(p[0], p[1]); c.lineTo(q[0], q[1]); c.stroke(); }
+  for (const o of A) { const q = pr([o.p[0], -130, o.p[2]]), s = 1 - o.p[1] / 900; if (s > 0.1) { c.save(); c.translate(q[0], q[1]); c.scale(1, 0.25); el(c, 0, 0, o.s * 1.5, o.s * 1.5, `rgba(30,30,50,${0.045 * s})`); c.restore(); } }
+  const IT: {z: number; f: () => void}[] = [];
+  for (const o of A) { const ctr = pr(o.p); if (ctr[2] > 1300) continue; const n = rot(o.n), l = Math.abs(n[2] * 0.6 + n[1] * 0.6 + n[0] * 0.3), col = sh(o.c, o.c === '#15171c' ? l * 0.3 : -0.28 + 0.42 * l); const pts = o.k === 1 ? Array.from({length: 14}, (_, i) => [Math.cos((i / 14) * TAU) * 0.8, Math.sin((i / 14) * TAU) * 0.8]) : o.k === 2 ? [[-1.5, -0.35], [1.5, -0.35], [1.5, 0.35], [-1.5, 0.35]] : [[-1, -0.65], [1, -0.65], [1, 0.65], [-1, 0.65]]; IT.push({z: ctr[2], f: () => poly(c, pts.map(([u, v]) => { const q = pr([0, 1, 2].map((i) => o.p[i] + o.s * (u * o.w[i] + v * o.x[i]))); return [q[0], q[1]]; }), col)}); }
+  const m = Math.hypot(...D), dn = D.map((q) => q / m), e1 = [dn[1], -dn[0], 0].map((q, _, a) => q / Math.hypot(a[0], a[1])), e2 = [dn[1] * e1[2] - dn[2] * e1[1], dn[2] * e1[0] - dn[0] * e1[2], dn[0] * e1[1] - dn[1] * e1[0]], AX = (d: number, R: number, a: number) => [0, 1, 2].map((i) => dn[i] * d + R * (e1[i] * Math.cos(a) + e2[i] * Math.sin(a)));
+  // pita berpilin beku
+  for (const s of ST) for (let i = 0; i < 60; i++) { const g = (v: number) => { const d = 70 + s.L * v, q = AX(d, d * s.b * 0.7, s.a), h = AX(0, 26, v * s.n * TAU); return [0, 1, 2].map((j) => q[j] + h[j]); }, a = pr(g(i / 60)), b = pr(g((i + 1.1) / 60)); IT.push({z: a[2], f: () => { c.lineWidth = 9 * (F / (1500 - a[2])); c.strokeStyle = sh(s.c, 0.15 * Math.sin((i / 60) * s.n * TAU)); c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.stroke(); }}); }
+  // tiub popper: 28 jalur sisi
+  const N = 28; for (let j = 0; j < 6; j++) for (let i = 0; i < N; i++) { const a0 = (i / N) * TAU, a1 = ((i + 1.05) / N) * TAU, d0 = -190 + j * 40, d1 = d0 + 40.5, R0 = 36 + j * 3.4, R1 = 36 + (j + 1) * 3.4, P = [AX(d0, R0, a0), AX(d0, R0, a1), AX(d1, R1, a1), AX(d1, R1, a0)].map(pr), nn = rot(AX(0, 1, (a0 + a1) / 2)), l = nn[2] * 0.55 + nn[1] * 0.3 - nn[0] * 0.35; IT.push({z: (P[0][2] + P[2][2]) / 2 - (nn[2] < 0 ? 40 : 0), f: () => poly(c, P.map((q) => [q[0], q[1]]), nn[2] < -0.25 ? '#3a0b22' : sh(j % 2 ? '#ffffff' : '#ff2e88', l * 0.3 - 0.1))}); }
+  IT.sort((a, b) => a.z - b.z).forEach((o) => o.f()); void mod; void sm; void H;
+}} />;

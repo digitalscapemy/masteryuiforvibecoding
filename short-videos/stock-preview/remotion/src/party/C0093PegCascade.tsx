@@ -1,0 +1,21 @@
+import React from 'react';
+import {H, TAU, W, wave} from '../lib';
+import {Cv, el, fillAll, lerp, mk, mod, put, rg, sm} from './C0001TissueSquares';
+
+/** Papan pasak neon: cakera warna jatuh melantun antara pasak ke petak bawah. */
+const NR = 9, SX = 96, SY = 88, X0 = 1240, Y0 = 170, C = ['32,230,255', '255,70,190', '255,176,50', '150,110,255'], rgb = (s: string, a: number) => `rgba(${s},${a})`;
+const px = (j: number, i: number) => X0 + (i - j / 2) * SX, py = (j: number) => Y0 + j * SY;
+// setiap cakera: urutan kiri/kanan tetap supaya gelung sempurna
+const A = mk(54, 931, (r, i) => { const w = Array.from({length: NR}, () => (r() < 0.5 ? 0 : 1)); return {p: i / 54, w, c: i % 4, k: i % 3, a: r() * TAU}; });
+const hits: {j: number; i: number; t: number; c: number}[] = []; A.forEach((o) => { let i = 0; for (let j = 0; j < NR; j++) { hits.push({j, i, t: mod((j + 1) / (NR + 2.4) - o.p), c: o.c}); i += o.w[j]; } });
+export const C0093PegCascade: React.FC = () => <Cv d={(c, t) => {
+  put(c, 'b', (k) => { fillAll(k, rg(k, X0, 520, 1300, '#251048', '#120825', '#08040f')); k.strokeStyle = 'rgba(130,90,230,.14)'; k.lineWidth = 2; for (let i = 0; i < 40; i++) { k.beginPath(); k.moveTo(i * 60 - 200, 0); k.lineTo(i * 60 - 500, H); k.stroke(); } });
+  c.globalCompositeOperation = 'lighter';
+  const tube = (d: () => void, col: string, v: number, w = 1) => { for (const [lw, a] of [[30, 0.08], [18, 0.16], [9, 0.55]]) { c.beginPath(); d(); c.lineWidth = lw * w; c.strokeStyle = rgb(col, a * v); c.stroke(); } c.beginPath(); d(); c.lineWidth = 3 * w; c.strokeStyle = `rgba(255,255,255,${0.9 * v})`; c.stroke(); };
+  const BT = py(NR) + 20, fr = () => { c.moveTo(X0 - 54, 50); c.lineTo(X0 - 70, 110); c.lineTo(px(NR - 1, 0) - 100, py(NR - 1) + 10); c.lineTo(px(NR - 1, 0) - 100, BT + 120); c.lineTo(px(NR - 1, NR - 1) + 100, BT + 120); c.lineTo(px(NR - 1, NR - 1) + 100, py(NR - 1) + 10); c.lineTo(X0 + 70, 110); c.lineTo(X0 + 54, 50); }; tube(fr, C[3], 0.8 + 0.2 * wave(t, 4));
+  for (let i = 0; i < NR + 1; i++) { if (i > 0 && i < NR) { const x = px(NR - 1, i) - SX / 2; tube(() => { c.moveTo(x, BT + 10); c.lineTo(x, BT + 116); }, C[3], 0.65, 0.7); } }
+  const lit = new Map<number, [number, number]>(); for (const h of hits) { const d = mod(t - h.t); const v = d < 0.09 ? (1 - d / 0.09) ** 1.5 : 0; const q = h.j * 20 + h.i, o = lit.get(q); if (!o || v > o[0]) lit.set(q, [v, h.c]); }
+  for (let j = 0; j < NR; j++) for (let i = 0; i <= j; i++) { const [v, hc] = lit.get(j * 20 + i) ?? [0, 0], x = px(j, i), y = py(j), col = v > 0.05 ? C[hc] : C[(i + j) % 3]; el(c, x, y, 52, 52, rg(c, x, y, 52, rgb(col, 0.22 + 0.6 * v), rgb(col, 0))); el(c, x, y, 11 + 4 * v, 11 + 4 * v, rgb(col, 0.9)); el(c, x, y, 5, 5, 'rgba(255,255,255,.95)'); if (v > 0) { c.lineWidth = 3; c.strokeStyle = rgb(C[hc], 0.7 * v); c.beginPath(); c.arc(x, y, 16 + 44 * (1 - v), 0, TAU); c.stroke(); } }
+  for (const o of A) { const v = mod(o.p + t) * (NR + 2.4), n = Math.floor(v), f = v - n; let x, y; const ix = (m: number) => { let i = 0; for (let j = 0; j < Math.min(m, NR); j++) i += o.w[j]; return i; }; if (n < 1) { x = X0; y = lerp(-60, py(0) - 26, v * v); } else if (n <= NR) { const i0 = ix(n - 1), x0 = px(n - 1, i0), nx = n < NR ? px(n, ix(n)) : x0 + (o.w[n - 1] ? 1 : -1) * SX * 0.5, y0 = py(n - 1) - 26, y1 = n < NR ? py(n) - 26 : BT + 20; x = lerp(x0, nx, f); y = y0 + (y1 - y0) * f - 46 * 4 * f * (1 - f) * 0.62; } else { x = px(NR - 1, ix(NR - 1)) + (o.w[NR - 1] ? 1 : -1) * SX * 0.5; y = BT + 20 + 70 * Math.min(1, (v - NR - 1) * 2); } const al = sm(0, 0.3, v) * (1 - sm(NR + 1.5, NR + 2.4, v)), col = C[o.c]; el(c, x, y, 40, 40, rg(c, x, y, 40, rgb(col, 0.5 * al), rgb(col, 0))); c.save(); c.translate(x, y); c.rotate(o.a + v * 1.6); c.beginPath(); if (o.k === 0) c.arc(0, 0, 14, 0, TAU); else if (o.k === 1) c.rect(-14, -9, 28, 18); else { c.moveTo(0, -16); c.lineTo(15, 11); c.lineTo(-15, 11); c.closePath(); } c.fillStyle = rgb(col, 0.95 * al); c.fill(); c.lineWidth = 2.5; c.strokeStyle = `rgba(255,255,255,${0.8 * al})`; c.stroke(); c.restore(); }
+  el(c, X0, BT + 130, 620, 620, rg(c, X0, BT + 130, 620, 'rgba(255,70,190,.16)', 'rgba(255,70,190,0)')); c.globalCompositeOperation = 'source-over'; void H; void W;
+}} />;

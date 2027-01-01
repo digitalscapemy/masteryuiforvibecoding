@@ -1,0 +1,52 @@
+# party-04 (C0151–C0200)
+
+- C0151-MacaronCone: menara kon makaron | makaron berputar setiap aras berlawanan arah | meja pencuci mulut | depan | render lembut 3D | pastel, emas | kiri kanan
+- C0152-ChocolateFountain: air pancut coklat tiga tingkat | tirai coklat mengalir, strawberi dicelup | bufet | depan | glossy gradient | coklat, merah | kanan
+- C0153-GummyBears: gula-gula beruang lutsinar | menari bergoyang ikut rentak, cahaya tembus | lantai cahaya | depan | render lutsinar | merah, hijau, kuning | atas
+- C0154-LollipopMeadow: padang lolipop lingkaran | lingkaran berputar seperti bunga | padang gula | sisi | buku cerita | merah jambu, pudina, kuning | atas
+- C0155-SundaeGlass: gelas sundae tinggi | skop jatuh, sos mengalir, ceri melantun | kedai soda | depan | pop art | turquoise, merah, krim | kiri
+- C0156-IcePopMelt: aiskrim batang tiga warna | mencair menitis ke lopak, muncul semula | latar kuning panas | depan | vektor rata tebal | merah, putih, biru | kanan
+- C0157-GelatoTubs: bekas gelato dalam kaunter | sudu spade mengukir gelombang bergilir | gelateria | serong atas | lukisan minyak | pistachio, mangga, beri | atas
+- C0158-CakePopStand: kek pop atas dirian | berputar dan dicelup salutan, butir melekat | latar lilac | depan | claymation | lilac, pudina, putih | atas
+- C0159-CupcakeCrossSection: kek cawan dibelah | inti jem mengisi, krim dipaip, kertas acuan | latar krim | keratan depan | keratan rentas | vanila, merah, ungu | kanan
+- C0160-MuffinLiners: acuan kertas berlipat dari atas | mekar dan menguncup seperti bunga | corak meja | dari atas | papercut | pic, teal, kuning | tengah
+- C0161-ButtercreamWaves: krim mentega diratakan | spatula membentuk gelombang seperti laut | permukaan krim | makro | makro DOF | vanila, merah jambu | atas
+- C0162-CupcakeRocket: kek cawan berlepas | lilin jadi api enjin, krim awan, bintang gula | langit malam | sisi | retro grafik | nila, merah, krim | kiri
+- C0163-ChocolateTempering: coklat cair atas papak marmar | pengikis menolak dan melipat coklat | bengkel coklat | dari atas | realistik gradient | coklat, putih | kanan
+- C0164-TruffleRoll: bola trufel | bergolek melalui koko, kelapa dan pistachio | dulang | dari atas serong | render lembut 3D | coklat, hijau, putih | atas
+- C0165-RockCandyCrystals: kayu gula kristal dalam balang | kristal membesar, gelembung naik | rak makmal manisan | depan | low-poly | sian, magenta, kuning | atas
+- C0166-SugarNest: sarang gula tarik berisi telur coklat | benang gula keemasan berpusar membina sarang | pinggan putih | tiga suku | render lutsinar | emas, hijau | kiri
+- C0167-CaramelFlan: puding karamel | terbalik dari acuan, sos mengalir ke pinggan, bergegar | meja biru | sisi | kartun garis bersih | kuning, karamel, biru | kanan
+- C0168-MarshmallowCampfire: marshmallow atas ranting | perlahan berputar jadi keemasan, api berderak | hutan malam | sisi | papercut | hitam, jingga, putih | atas
+- C0169-SmoresStack: biskut, coklat, marshmallow | terhimpit, keju putih menegang dan naik semula | papan kayu | sisi dekat | exploded view | perang, putih, coklat | kanan
+- C0170-JawbreakerLayers: gula keras berlapis dibelah | lapisan warna sepusat membesar dari teras tanpa henti | latar merah | depan | poster retro | merah, pelangi | kiri
+- C0171-LicoriceCoils: gulungan likuoris | terbuka dan bergulung semula, bersalut warna | latar terang | dari atas | Bauhaus | hitam, merah jambu, kuning | tengah
+- C0172-CandyNecklace: gelung manik gula | manik meluncur sepanjang tali lentur | kotak perhiasan | dari atas | pastel airbrush | pastel, putih | tengah
+- C0173-CaramelWrapping: karamel dibungkus kertas | mesin memilin hujung bungkusan atas sawat | kilang gula | sisi | line art | coklat, merah, krim | atas
+- C0174-DessertTable: meja pencuci mulut panjang | dulang bertingkat, balang, kain beralun, lampu | dinding panel | depan simetri | gouache grafik | sage, pic, putih | atas
+- C0175-PetitFours: kotak kek kecil berkilat | disusun grid, bunga gula muncul bergilir | dulang cermin | isometrik | isometrik | ros, biru, lemon | tepi
+- C0176-EclairIcing: deretan eclair | muncung melapik aising berkilat satu demi satu | dulang | dari atas | vektor berkilat | coklat, pistachio, merah | bawah
+- C0177-ChurroDip: churro bersalut gula | mencelup dalam coklat panas dan naik | gerai malam | sisi | komik | jingga, coklat, kuning | kiri
+- C0178-GlazeWaterfall: donat lalu bawah air terjun glaze | rantai dawai bergerak, glaze menutup | kilang donat | sisi | keratan rentas | merah jambu, kelabu, perang | atas
+- C0179-DonutPlanet: donat sebagai planet bercincin | berputar, butir gula mengorbit, bulan kacang | angkasa | serong | surreal gradient | ungu, merah jambu | kiri
+- C0180-WaffleConeMaker: besi wafel | plat terbuka, kepingan digulung jadi kon | kaunter | tiga suku | blueprint | biru, putih | kanan
+- C0181-IceCreamTruck: trak aiskrim | bergerak di tempat, awning dan kon gergasi bergoyang, kedai berlalu | jalan pantai | sisi | vektor bertekstur | pudina, pic, putih | atas
+- C0182-SprinkleShaker: botol penabur | menggoncang, butir pelangi jatuh ke krim | latar biru | sisi | stiker garis putih | biru, pelangi, putih | kanan
+- C0183-HoneycombToffee: kepingan gula sarang | retak jadi serpihan dan bercantum, gelembung dalaman | latar gelap | dekat | low-poly | ambar, hitam | kiri
+- C0184-ChocolateBarSnap: papan coklat petak | petak patah bergilir dengan serpih, kembali | kerajang emas | serong atas | render lembut 3D | coklat, emas | kanan
+- C0185-FonduePot: periuk fondu | garpu berbuah berputar dalam coklat, api kecil | kabin ski | sisi | woodcut | hitam, merah, krim | atas
+- C0186-ButtonCandyPaper: gula butang atas jalur kertas | jalur bergulung keluar, butang menyala warna | latar kertas | rata | risograph | merah jambu, kuning, biru | tepi
+- C0187-JellyBeanPour: kekacang jeli | mengalir dari senduk ke bukit warna | kedai gula | dekat sisi | zarah canvas | pelangi, putih | kiri
+- C0188-TowerMilkshake: susu kocak berhias melampau | krim berputar, pretzel, lolipop, titisan | kaunter diner | depan | kartun whimsical | merah jambu, biru, kuning | kanan
+- C0189-SandwichScoops: sandwic aiskrim | biskut naik turun menghimpit, tepi bergolek butir | latar pudina | depan | stiker garis putih | coklat, krim, pudina | kiri
+- C0190-KuihLapisPeel: kuih lapis kukus | lapisan dikupas satu demi satu dan melekat semula | daun pisang | dekat sisi | vektor rata tebal | merah jambu, putih, hijau | atas
+- C0191-OndehBurst: ondeh-ondeh | bola hijau terbelah, gula melaka mengalir, kelapa | pinggan seramik | dekat | claymation | hijau, gula melaka, putih | kiri
+- C0192-MochiPounding: lesung kayu dan pemukul | pemukul menghentak mochi yang menegang | halaman kuil | sisi | dakwat Jepun | putih, indigo, merah | kanan
+- C0193-DangoSkewers: dango tiga warna | bergolek atas panggangan arang, sos berkilat | gerai sakura | dekat | minimal Jepun | merah jambu, putih, hijau | atas
+- C0194-NougatSlab: papan nougat kacang | pisau memotong jalur, hirisan jatuh berpusing | papan marmar | serong atas | cat air | putih, pistachio, ros | atas
+- C0195-CannoliRow: barisan cannoli | krim ricotta mengisi dari hujung bergilir, cip jatuh | jubin majolika | rata | mozek | biru, kuning, krim | tepi
+- C0196-CustardTarts: tart kastard Portugis | permukaan menggelembung dan jadi perang, kayu manis | dulang | dari atas | top-down realistik | kuning, perang, biru | kanan
+- C0197-SugarCookieIcing: biskut bunga dan bintang | garis aising mengalir mengisi biskut | meja tepung | dari atas | sulaman | putih, merah jambu, biru | tepi
+- C0198-FortuneCookies: biskut nasib | terbelah, jalur kertas kosong keluar beralun | latar merah | depan | low-poly lipatan | emas, merah, putih | atas
+- C0199-CandyArchipelago: pulau gula-gula dalam laut soda | buih, jambatan likuoris, kapal biskut belayar | laut | serong atas | pixel art | sian, merah jambu, putih | atas
+- C0200-TrifleBowl: mangkuk trifle kaca | lapisan span, jeli, kastard dan krim memenuhi bergilir | meja pesta | depan | kaca warna | merah, kuning, putih | kanan

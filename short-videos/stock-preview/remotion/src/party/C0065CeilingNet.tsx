@@ -1,0 +1,18 @@
+import React from 'react';
+import {H, TAU, W, wave} from '../lib';
+import {Cv, el, fillAll, mk, mod, poly, put, sm} from './C0001TissueSquares';
+
+/** Line art: mendongak ke kubah dewan, jaring terbuka dua kelepak. */
+const CX = 960, CY = 540, INK = '#16161a', A = mk(300, 651, (r) => ({x: (r() - 0.5) * 2, y: (r() - 0.5) * 2, d: r() * 0.16, a: r() * TAU, k: Math.floor(r() * 4), f: 1 + Math.floor(r() * 3), red: r() < 0.55, s: 0.8 + r() * 0.5}));
+export const C0065CeilingNet: React.FC = () => <Cv d={(c, tt) => {
+  const t = mod(tt + 0.5);
+  put(c, 'b', (k) => { fillAll(k, '#fbfaf7'); k.strokeStyle = INK; for (const [R, w] of [[150, 4], [170, 2], [300, 2.5], [470, 2.5], [490, 1.5], [680, 2.5], [930, 3], [955, 1.5]]) { k.lineWidth = w; k.beginPath(); k.arc(CX, CY, R, 0, TAU); k.stroke(); } for (let i = 0; i < 24; i++) { const a = (i / 24) * TAU, b = a + TAU / 48; k.lineWidth = 2.5; k.beginPath(); k.moveTo(CX + 170 * Math.cos(a), CY + 170 * Math.sin(a)); k.lineTo(CX + 1150 * Math.cos(a), CY + 1150 * Math.sin(a)); k.stroke(); for (const [r0, r1] of [[320, 450], [510, 660], [700, 910]]) { k.lineWidth = 1.6; const q = 0.72 * TAU / 48; k.beginPath(); k.arc(CX, CY, r0, b - q, b + q); k.arc(CX, CY, r1, b + q, b - q, true); k.closePath(); k.stroke(); } const x = CX + 585 * Math.cos(b), y = CY + 585 * Math.sin(b); k.lineWidth = 2; k.beginPath(); k.arc(x, y, 13, 0, TAU); k.stroke(); for (let m = 0; m < 8; m++) { const g = (m / 8) * TAU; k.beginPath(); k.moveTo(x + 18 * Math.cos(g), y + 18 * Math.sin(g)); k.lineTo(x + 25 * Math.cos(g), y + 25 * Math.sin(g)); k.stroke(); } } });
+  // jaring: dua kelepak segi empat berengsel di tepi, terbuka ke arah penonton
+  const op = sm(0.06, 0.2, t) * (1 - sm(0.78, 0.94, t)), hw = 470, hh = 300;
+  const A2 = A.map((o) => ({...o, q: (t - 0.07 - o.d) / 0.72}));
+  const dr = (o: (typeof A2)[0], z: number, al: number) => { const sc = 0.55 + z * 2.6, x = CX + o.x * (hw - 40) * (0.8 + z * 1.9) + 18 * Math.sin(z * 9 + o.a), y = CY + o.y * (hh - 36) * (0.8 + z * 1.9), a = o.a + z * 4, f = Math.cos(TAU * o.f * z), s = 15 * sc * o.s; c.save(); c.globalAlpha = al; c.translate(x, y); c.rotate(a); c.scale(1, Math.abs(f) < 0.12 ? 0.12 : f); c.beginPath(); if (o.k === 0) c.rect(-s, -s * 0.6, s * 2, s * 1.2); else if (o.k === 1) c.arc(0, 0, s * 0.8, 0, TAU); else if (o.k === 2) { c.moveTo(0, -s); c.lineTo(s, s * 0.7); c.lineTo(-s, s * 0.7); c.closePath(); } else { for (let i = 0; i <= 12; i++) c.lineTo((i - 6) * s * 0.3, s * 0.45 * Math.sin(i * 1.05)); } if (o.k < 3) { c.fillStyle = o.red ? '#e5262b' : '#fbfaf7'; c.fill(); } c.lineWidth = o.k === 3 ? 4.5 : 3; c.strokeStyle = o.k === 3 && o.red ? '#e5262b' : INK; c.stroke(); c.restore(); };
+  const inN = sm(0.95, 1, t) + (1 - sm(0.06, 0.2, t)) > 0 && t < 0.25 ? 1 : sm(0.93, 1, t); for (const o of A2) if (o.q < 0) dr(o, 0, inN);
+  for (const o of A2) if (t > 0.93) dr(o, 0, inN);
+  for (const s of [-1, 1]) { const ang = op * 1.9, P = (u: number, v: number) => { const d = hw * u, z = d * Math.sin(ang), x = hw - d * Math.cos(ang), f = 1 + z / 1100; return [CX + s * x * f + 0, CY + (v * 2 - 1) * hh * f + 6 * wave(t, 3, u + v) * op]; }; c.strokeStyle = INK; c.lineWidth = 2.6; for (let i = 0; i <= 12; i++) { c.beginPath(); for (let j = 0; j <= 10; j++) { const p = P(j / 10, i / 12); c.lineTo(p[0], p[1]); } c.stroke(); } for (let j = 0; j <= 10; j++) { c.lineWidth = j === 0 || j === 10 ? 6 : 2.6; c.beginPath(); for (let i = 0; i <= 12; i++) { const p = P(j / 10, i / 12); c.lineTo(p[0], p[1]); } c.stroke(); } }
+  A2.sort((a, b) => a.q - b.q).forEach((o) => { if (o.q >= 0 && o.q < 1) dr(o, o.q ** 1.6, 1 - sm(0.82, 1, o.q)); }); void el; void poly; void H; void W;
+}} />;
