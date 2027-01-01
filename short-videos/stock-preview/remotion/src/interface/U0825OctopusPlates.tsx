@@ -1,0 +1,19 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, fr, lp, P, rng} from './U0801LoadSeesaw';
+const r = rng(825), BU = Array.from({length: 40}, () => [r() * 1920, r(), 6 + r() * 20, 1 + Math.floor(r() * 2)]);
+const PC = ['#ffd166', '#ff7b9c', '#7ae7c7', '#ffffff', '#ff9f5a', '#8fb8ff'];
+const draw = (p: P, t: number) => {
+  p.bg('#3fd0d8', '#1784b4', '#124a8f'); for (let i = 0; i < 6; i++) p.poly([[200 + i * 300, -10], [330 + i * 300, -10], [160 + i * 330 + wave(t, 1, i * 0.17) * 50, 1090], [-60 + i * 330 + wave(t, 1, i * 0.17) * 50, 1090]], al('#ffffff', 0.06));
+  p.curve([[-50, 1100], [-50, 930], [300, 900], [760, 960], [1250, 900], [1700, 950], [1980, 910], [1980, 1100]], '#f3d08a'); [[140, 920, 1], [1740, 930, 1.3], [1560, 925, 0.8]].forEach(([x, y, s], q) => { for (let k = -2; k < 3; k++) { const c: any = []; for (let j = 0; j < 7; j++) c.push([x + k * 26 * s + Math.sin(j * 0.6 + k + TAU * t) * (j * 5), y - j * 38 * s]); p.curve(c, null, q % 2 ? '#ff6f91' : '#2fb58a', 17 * s); } });
+  BU.forEach(([x, ph, R, k]) => { const u = fr(ph + t * k); p.circ(x + Math.sin(u * 12 + ph * 8) * 14, 1120 - u * 1240, R, al('#ffffff', 0.16), al('#ffffff', 0.6), 3); });
+  const cx = 960, cy = 700 + wave(t, 2) * 12, C1 = '#8a4fe0', C2 = '#b07bff';
+  const T = [[-700, -210], [-510, -400], [-270, -520], [270, -520], [510, -400], [700, -210]];
+  // dua lengan di lantai
+  [-1, 1].forEach((s) => p.curve([[cx + s * 110, cy + 90], [cx + s * 230, cy + 230 + wave(t, 1, 0.1) * 10], [cx + s * 380, cy + 200], [cx + s * 430, cy + 130 + wave(t, 1) * 16]], null, '#7440c6', 54));
+  T.forEach(([dx, dy], i) => { const w = wave(t, 1, i * 0.17), ex = cx + dx + w * 22, ey = cy + dy + 150 + wave(t, 2, i * 0.23) * 16, s = Math.sign(dx), n = 18; let prev: any = null; const pts: any = []; for (let j = 0; j <= n; j++) { const k = j / n; const bx = lp(cx + s * (40 + (5 - Math.min(i, 5 - i)) * 12), ex, k), by = lp(cy + 70, ey, k) + Math.sin(Math.PI * k) * (170 - Math.abs(dx) * 0.1) + Math.sin(k * TAU + TAU * t + i) * 20 * Math.sin(Math.PI * k); pts.push([bx, by]); } pts.forEach((q: any, j: number) => { if (prev) p.line([prev, q], j % 2 ? C1 : '#8148d6', lp(64, 22, j / n)); prev = q; }); pts.forEach((q: any, j: number) => { if (j > 2 && j % 2) p.circ(q[0], q[1] + 9 - j * 0.3, lp(9, 4, j / n), '#e2c8ff'); });
+    const px = ex, py = ey - 150, rot = TAU * (t * 6 + i * 0.3), tilt = wave(t, 3, i * 0.19) * 0.12; p.line([[ex, ey + 8], [px, py]], '#ffe9c2', 9); p.at(px, py, tilt, 1, () => { p.ell(0, 7, 96, 19, 0, al('#0b2d55', 0.35)); p.ell(0, 0, 98, 20, 0, PC[i]); p.ell(0, -4, 82, 14, 0, al('#ffffff', 0.45)); for (let k = 0; k < 5; k++) p.ell(Math.cos(rot + k * TAU / 5) * 70, -3 + Math.sin(rot + k * TAU / 5) * 11, 9, 3.5, 0, al('#27306a', 0.55)); p.at(0, -6, 0, 1, () => { if (i % 3 === 0) { p.rect(-30, -50, 60, 48, 8, '#27306a'); [0, 1].forEach((q) => p.rect(-20, -40 + q * 16, 28, 7, 3, '#7ae7c7')); p.circ(18, -18, 5, '#ffd166'); } else if (i % 3 === 1) { p.circ(0, -28, 27, '#ff5c5c'); p.ell(-9, -38, 7, 5, -0.6, al('#fff', 0.7)); } else p.poly([[0, -66], [32, -4], [-32, -4]], '#ffd166'); }); }); });
+  p.ell(cx, cy - 60, 190, 220, 0, p.rad(cx - 60, cy - 170, 330, '#c79bff', C1, '#5d2fb0')); p.ell(cx, cy + 100, 180, 70, 0, C1);
+  [[-60, -200, 20], [70, -215, 14], [110, -150, 18], [-120, -140, 13]].forEach(([x, y, q]) => p.ell(cx + x, cy + y, q, q * 0.8, 0, al('#e2c8ff', 0.5)));
+  const bl = Math.abs(((t * 2) % 1) - 0.5) < 0.025 ? 0.1 : 1, lk = wave(t, 1) * 16; [-1, 1].forEach((s) => { p.ell(cx + s * 72, cy - 20, 50, 56 * bl, 0, '#ffffff'); p.ell(cx + s * 72 + lk, cy - 26, 25, 31 * bl, 0, '#1d1740'); p.ell(cx + s * 72 + lk - 8, cy - 36, 8, 9 * bl, 0, '#fff'); p.ell(cx + s * 124, cy + 54, 26, 14, 0, al('#ff8fb0', 0.7)); }); p.curve([[cx - 34, cy + 56], [cx, cy + 86], [cx + 34, cy + 56]], null, '#3a1a78', 9); void C2;
+};
+export const U0825OctopusPlates = () => <Cv draw={draw} />;

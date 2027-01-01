@@ -1,0 +1,13 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, gate, mix, P, rng, sh} from './U0801LoadSeesaw';
+const CX = 1240, r = rng(881), DU = [[520, '#eecb8f', 1.1, 0], [640, '#e2b574', 0.8, 2], [790, '#d09a58', 1.3, 4]] as const; void r;
+const LY = [['#1f9a94', 360], ['#33b9a8', 275], ['#7fd6b8', 190], ['#ffb25c', 105]] as const;
+const draw = (p: P, t: number) => {
+  p.bg('#7fd0d6', '#cdeee0', '#fbe6bb'); p.circ(420, 300, 120, '#fff3cf'); p.glow(420, 300, 420, '#fff3cf', 0.6);
+  DU.forEach(([y, c, k, f], j) => { const pts: [number, number][] = Array.from({length: 11}, (_, i) => [i * 200 - 40, y + Math.sin(i * k + f) * 50]); for (let i = 0; i < 10; i++) { const a = pts[i], b = pts[i + 1], m: [number, number] = [(a[0] + b[0]) / 2 + 30, (a[1] + b[1]) / 2 + 110 + (i % 3) * 30]; p.poly([a, b, m], sh(c, a[1] > b[1] ? 0.12 : -0.08), sh(c, a[1] > b[1] ? 0.12 : -0.08), 1); p.poly([a, m, [m[0] - 40, 1100], [a[0], 1100]], sh(c, -0.03), sh(c, -0.03), 1); p.poly([b, m, [m[0] - 40, 1100], [b[0], 1100]], sh(c, -0.13), sh(c, -0.13), 1); } void j; });
+  const rot = (TAU / 4) * t, K = 0.34, V = (R: number, y: number) => Array.from({length: 4}, (_, i) => { const a = rot + (i * TAU) / 4; return [CX + Math.cos(a) * R, y + Math.sin(a) * R * K, Math.cos(a), Math.sin(a)]; });
+  p.shade(CX + 90, 900, 560, 110, 0.38, '#6b431a'); let base = 880; LY.forEach(([c, R], i) => { const e = gate(t, 0.04 + i * 0.1, 0.18 + i * 0.1, 0.66 + (3 - i) * 0.05, 0.8 + (3 - i) * 0.05), H = i === 3 ? 130 : 118, y0 = base - (1 - e) * (760 - i * 60), R1 = i === 3 ? 2 : R - 72, a = Math.min(1, e * 5); base -= H + 10; if (e < 0.01) return; const B = V(R, y0), T = V(R1, y0 - H);
+    p.a(a, () => { B.map((b, k) => ({k, d: (b[3] + B[(k + 1) % 4][3]) / 2, n: (b[2] + B[(k + 1) % 4][2]) / 2})).filter((q) => q.d > 0).forEach(({k, n}) => { const q = (k + 1) % 4, col = mix(sh(c, 0.28), sh(c, -0.42), 0.5 + n * 0.72), P4 = (u: number, v: number): [number, number] => { const bx = B[k][0] + (B[q][0] - B[k][0]) * u, by = B[k][1] + (B[q][1] - B[k][1]) * u, tx = T[k][0] + (T[q][0] - T[k][0]) * u, ty = T[k][1] + (T[q][1] - T[k][1]) * u; return [bx + (tx - bx) * v, by + (ty - by) * v]; }; p.poly([P4(0, 0), P4(1, 0), P4(1, 1), P4(0, 1)], col, col, 1.5); p.poly([P4(0, 0), P4(0.5, 0.0), P4(0.28, 1), P4(0, 1)], al('#ffffff', 0.07)); const nn = [5, 4, 3, 1][i]; for (let s = 0; s < nn; s++) { const u = (s + 0.5) / nn, w = 0.3 / nn, on = wave(t, 4, s * 0.2 + i * 0.3 + k * 0.25) > -0.3; if (i < 3) p.poly([P4(u - w, 0.38), P4(u + w, 0.38), P4(u + w, 0.62), P4(u - w, 0.62)], on ? '#fff6d8' : al('#0d4f4c', 0.5)); } }); if (i < 3) p.poly(T.map((q) => [q[0], q[1]] as any), sh(c, 0.4)); });
+  });
+};
+export const U0881TestPyramid = () => <Cv draw={draw} />;

@@ -1,0 +1,11 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, fr, lp, P, rng, ss} from './U0801LoadSeesaw';
+// Zarah persegi jatuh -> mengunci pada baris token -> larut naik
+const CO = ['#7df9ff', '#ff9de6', '#fff59d', '#a5ffb0', '#c4a8ff'], r = rng(879), T: {x: number; y: number; c: string; k: number; s: number; sy: number; d: number}[] = []; for (let y = 0; y < 15; y++) { const ind = [0, 1, 2, 2, 1, 0, 0, 1, 2, 3, 3, 2, 1, 0, 0][y]; let x = 170 + ind * 70; const n = y === 5 || y === 13 ? 0 : 2 + Math.floor(r() * 3); for (let w = 0; w < n; w++) { const c = CO[Math.floor(r() * 5)], m = 4 + Math.floor(r() * 12); for (let i = 0; i < m; i++) for (let j = 0; j < 2; j++) T.push({x: x + i * 14, y: 150 + y * 56 + j * 14, c, k: r(), s: (r() - 0.5) * 460, sy: 260 + r() * 800, d: y / 15 * 0.16 + (x + i * 14) / 1300 * 0.14 + r() * 0.05}); x += m * 14 + 24; } }
+const AM = Array.from({length: 240}, () => [r() * 1920, r(), 1 + Math.floor(r() * 3), Math.floor(r() * 5), r()]);
+const draw = (p: P, t: number) => {
+  p.bg('#05060f', '#0b0d22'); p.glow(620, 540, 900, '#3a2f8f', 0.35); const c = p.c; AM.forEach(([x, y, k, q, s]) => { const u = fr(y + t * k); c.fillStyle = al(CO[q], 0.1 + 0.28 * s); c.fillRect(x, u * 1140 - 40, 5, 10 + k * 12); });
+  T.forEach((q) => { const a = ss(0.02 + q.d, 0.2 + q.d, t), b = ss(0.62 + q.d * 0.7, 0.82 + q.d * 0.7, t), i = a * (1 - b); if (i < 0.004) return; const e = 1 - (1 - a) ** 2; const x = q.x + q.s * (1 - a) * (1 - a) + Math.sin(TAU * (q.k + t * 2)) * 60 * b, y = b > 0 ? q.y + b * b * 420 : lp(q.y - q.sy, q.y, e), s = 11; const lit = Math.max(0, 1 - Math.abs(t - 0.2 - q.d) * 22); c.fillStyle = al(q.c, i * (0.8 + 0.2 * wave(t, 3, q.k))); c.fillRect(x, y, s, s); if (a < 1) { c.fillStyle = al(q.c, 0.22 * i); c.fillRect(x + 3, y - 50 * (1 - a) - 6, 5, 50 * (1 - a)); } if (lit > 0.05) { c.fillStyle = al('#ffffff', lit); c.fillRect(x, y, s, s); } });
+  for (let y = 0; y < 15; y++) p.rect(110, 158 + y * 56, 18, 10, 5, al('#ffffff', 0.18)); const sy = 150 + 15 * 56 * fr(t); p.a(Math.sin(Math.PI * t) ** 0.5, () => p.rect(90, sy - 20, 1160, 56, 8, p.lin(90, 0, 1250, 0, al('#7df9ff', 0.1), al('#7df9ff', 0)))); p.vig(0.4);
+};
+export const U0879TokenRain = () => <Cv draw={draw} />;

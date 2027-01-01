@@ -1,0 +1,16 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, fr, mix, P, rng, sh} from './U0801LoadSeesaw';
+const r = rng(843), DB = Array.from({length: 70}, () => [r() * 1920, r() * 1080, 60 + r() * 190, r()]), FL = Array.from({length: 90}, () => [r() * 2 - 1, r() * 2 - 1, r()]);
+const loaf = (p: P, x: number, y: number, k: number, steam: number, t: number) => p.at(x, y, 0, 1, () => { const q = k % 3, c = ['#d08a3e', '#b9702c', '#dda052'][q]; p.shade(0, 4, 130, 16, 0.4, '#3b2410'); if (q === 1) { p.rect(-112, -118, 224, 120, [60, 60, 18, 18], p.lin(0, -118, 0, 0, sh(c, 0.18), c, sh(c, -0.25))); for (let i = -2; i < 3; i++) p.curve([[i * 38 - 14, -104], [i * 38, -86], [i * 38 + 16, -98]], null, '#f3d19a', 9); } else if (q === 0) { p.ell(0, -58, 122, 62, 0, p.lin(0, -120, 0, 0, sh(c, 0.25), c, sh(c, -0.3))); for (let i = -1; i < 2; i++) p.curve([[i * 52 - 22, -98], [i * 52 + 4, -74], [i * 52 + 14, -40]], null, '#f6dcae', 12); } else { p.circ(0, -74, 78, p.lin(0, -150, 0, 0, sh(c, 0.3), c, sh(c, -0.3))); p.line([[-36, -106], [36, -46]], '#f8e3ba', 12); p.line([[36, -106], [-36, -46]], '#f8e3ba', 12); } FL.slice(q * 30, q * 30 + 30).forEach(([a, b, s]) => p.circ(a * 84, -70 + b * 38, 1.5 + s * 2.5, al('#fff8e6', 0.6)));
+  for (let i = 0; i < 3; i++) { const u: any = []; for (let j = 0; j < 7; j++) u.push([(i - 1) * 46 + Math.sin(TAU * (j * 0.17 - t * 3) + i + k) * (4 + j * 2), -150 - j * 22]); p.curve(u, null, al('#ffffff', 0.34 * steam), 12); } });
+const draw = (p: P, t: number) => {
+  p.bg('#b9c9a5', '#a3b78f'); DB.forEach(([x, y, R, a]) => p.ell(x, y, R, R * 0.35, a * 0.5, al(a > 0.5 ? '#c9d6b6' : '#93aa7f', 0.25)));
+  // ketuhar kiri
+  p.rect(-40, 330, 380, 620, [0, 60, 20, 0], '#8c5a3c'); for (let j = 0; j < 11; j++) for (let i = 0; i < 5; i++) p.rect(-40 + i * 84 + (j % 2) * 40 - 20, 342 + j * 56, 76, 48, 6, mix('#9a6444', '#7d4d31', ((i * 7 + j * 5) % 9) / 9)); p.rect(20, 560, 300, 250, [120, 20, 10, 10], '#2c1710'); p.glow(210, 720, 260, '#ff9a3d', 0.75 + 0.12 * wave(t, 5)); for (let k = 0; k < 7; k++) { const h = 60 + 34 * wave(t, 4 + (k % 3), k * 0.2); p.curve([[60 + k * 36, 800], [52 + k * 36, 780 - h * 0.5], [66 + k * 36, 800 - h], [84 + k * 36, 780 - h * 0.4], [86 + k * 36, 800]], k % 2 ? '#ffb648' : '#f2702a'); }
+  // rak atas kabur
+  [0, 1].forEach((s) => { p.rect(560, 250 + s * 0 + 150, 1240, 22, 6, '#8a6a44'); }); for (let i = 0; i < 9; i++) p.ell(630 + i * 138, 364, 56, 36, 0, mix('#c08a4c', '#a9bd94', 0.35));
+  p.rect(300, 812, 1660, 42, 12, p.lin(0, 812, 0, 854, '#f3e6c8', '#c7ab7c')); p.rect(300, 854, 1660, 250, 0, '#6f8a63'); for (let i = 0; i < 12; i++) p.rect(330 + i * 140, 884, 112, 200, 10, '#7e9a70'); for (let i = 0; i < 30; i++) { const x = 320 + fr(i / 30 + t / 30 * 6) * 1640; p.rect(x, 818, 5, 30, 2, al('#9a7d4f', 0.55)); }
+  for (let k = 0; k < 6; k++) { const f = fr(t * 6), x = 250 + (k + f) * 320 - 0, id = (((k - Math.floor(t * 6)) % 3) + 3) % 3; const st = Math.max(0.1, 1 - (k + f) * 0.17); p.clip(() => { p.c.beginPath(); p.c.rect(322, 300, 1600, 560); }, () => loaf(p, x + 60, 814, id, st, t)); }
+  p.rect(310, 560, 26, 262, [6, 20, 4, 4], '#5b3422'); DB.slice(0, 30).forEach(([x, y, R, a]) => p.ell(x, y, R * 0.8, 5, a, al('#ffffff', 0.05))); p.grain(0.1, 320, 43);
+};
+export const U0843DailyLoaves = () => <Cv draw={draw} />;

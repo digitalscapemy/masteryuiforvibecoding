@@ -1,0 +1,20 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, fr, lp, P, sh, ss} from './U0801LoadSeesaw';
+const cut = (p: P, fn: (c: string) => void, c: string, d = 8) => { p.at(d * 0.7, d, 0, 1, () => fn(al('#16321f', 0.25))); fn(c); };
+const bug = (p: P, x: number, y: number, a: number, s: number, c: string, t: number) => p.at(x, y, a, s, () => { const w = 0.5 + 0.5 * Math.abs(Math.sin(TAU * t * 20)); [-1, 1].forEach((q) => { cut(p, (k) => p.at(-4, 0, q * 0.5, [1, w], () => p.ell(0, q * 34, 20, 34, 0, k)), al('#ffffff', 0.9), 3); }); for (let j = -1; j < 2; j++) p.line([[j * 14, -22], [j * 16, 22]], '#2b2420', 5); cut(p, (k) => p.ell(0, 0, 36, 20, 0, k), c, 4); for (let j = -1; j < 2; j++) p.line([[j * 14 - 4, -16], [j * 14 - 4, 16]], sh(c, -0.35), 5); cut(p, (k) => p.circ(36, 0, 14, k), '#2b2420', 3); p.circ(40, -5, 3.5, '#fff'); p.circ(40, 5, 3.5, '#fff'); });
+const draw = (p: P, t: number) => {
+  p.bg('#f7eed6'); cut(p, (c) => p.circ(1500, 240, 130, c), '#f4c86a'); const hill = (y: number, c: string, f: number) => cut(p, (q) => { const s: any = [[-60, 1140]]; for (let i = 0; i <= 10; i++) s.push([-60 + i * 210, y + Math.sin(i * 1.1 + f) * 46]); s.push([2040, 1140]); p.curve(s, q); }, c, -7); hill(660, '#cfe0b0', 1); hill(770, '#a5c98a', 3);
+  // ayunan jaring: lengan mekanikal dari tanah
+  const PX = 1180, PY = 800, u = fr(t * 2), a = -0.25 - 0.95 * Math.cos(TAU * u) , L = 560, va = Math.sin(TAU * u), hx = PX + Math.sin(a - 0.35) * L, hy = PY - Math.cos(a - 0.35) * L;
+  const C = ['#e2563b', '#6a5acd', '#e2563b', '#2f8f8a', '#6a5acd', '#e2563b'];
+  for (let k = 0; k < 6; k++) { const v = fr(t * 1 + k / 6), cap = 0.62, x = lp(-120, hx, Math.min(1, v / cap)), y0 = 330 + ((k * 137) % 300), y = y0 + Math.sin(TAU * (t * 4 + k * 0.3)) * 34; if (v < cap) { const q = ss(0.5, cap, v); bug(p, lp(x, hx - 30, q), lp(y, hy + 30, q), Math.sin(TAU * (t * 4 + k * 0.3 + 0.25)) * 0.35, 1 - q * 0.45, C[k], t + k * 0.03); for (let j = 1; j < 9; j++) { const xx = x - j * 26; p.circ(xx, y0 + Math.sin(TAU * (t * 4 + k * 0.3) - j * 0.3) * 34, 3.4, al('#2b2420', 0.3 * (1 - j / 9) * (1 - q))); } } }
+  // kantung jaring
+  const N = (g: number, e: number): [number, number] => { const c = Math.cos(a - 0.35), s = Math.sin(a - 0.35), bx = g * 120, by = 0; const sx = (190 - va * 110) * e, sy = 40 * e; const k = 1 - e * 0.72; return [hx + (bx * k) * c - by * s + sx, hy + (bx * k) * s + sy + Math.sin(e * Math.PI) * 30]; };
+  for (let i = -5; i <= 5; i++) { const q: any = []; for (let j = 0; j <= 8; j++) q.push(N(i / 5, j / 8)); p.curve(q, null, al('#fffdf4', 0.95), 4); p.at(4, 6, 0, 1, () => p.curve(q, null, al('#16321f', 0.15), 4)); } for (let j = 1; j <= 8; j++) { const q: any = []; for (let i = -5; i <= 5; i++) q.push(N(i / 5, j / 8)); p.curve(q, null, al('#fffdf4', 0.95), 4); }
+  [[-0.2, 0.72, 0], [0.2, 0.6, 1], [0, 0.86, 3]].forEach(([g, e, k]) => { const [x, y] = N(g, e); bug(p, x, y, k + wave(t, 6, k * 0.3) * 0.3, 0.52, C[k], t); });
+  p.at(hx, hy, a - 0.35, 1, () => { p.ell(5, 8, 124, 44, 0, null, al('#16321f', 0.25), 16); p.ell(0, 0, 124, 44, 0, null, '#c8743a', 16); });
+  cut(p, (c) => p.line([[PX, PY], [hx, hy + 22]], c, 24), '#8a5a34'); cut(p, (c) => p.line([[PX, PY], [lp(PX, hx, 0.4), lp(PY, hy, 0.4)]], c, 40), '#2f6e6a');
+  cut(p, (c) => p.rect(PX - 130, 810, 260, 190, 24, c), '#2f6e6a'); cut(p, (c) => p.circ(PX, PY, 62, c), '#e9b44c'); for (let k = 0; k < 8; k++) p.at(PX, PY, a + (k * TAU) / 8, 1, () => p.rect(-9, -74, 18, 24, 4, '#e9b44c')); p.circ(PX, PY, 22, '#f7eed6'); [0, 1, 2].forEach((k) => p.circ(PX - 50 + k * 50, 920, 13, wave(t, 4, k / 3) > 0 ? '#f4c86a' : '#1d4a47'));
+  hill(940, '#5f9a5b', 5); for (let i = 0; i < 15; i++) { const x = 60 + i * 132, y = 950 + (i % 3) * 26; p.line([[x, y + 60], [x + wave(t, 1, i * 0.2) * 6, y - 34]], '#3b7040', 7); cut(p, (c) => { for (let q = 0; q < 5; q++) p.circ(x + wave(t, 1, i * 0.2) * 6 + Math.cos(q * TAU / 5) * 16, y - 36 + Math.sin(q * TAU / 5) * 16, 14, c); }, ['#ffffff', '#f4c86a', '#ef8f7a'][i % 3], 4); p.circ(x + wave(t, 1, i * 0.2) * 6, y - 36, 9, '#c8743a'); }
+};
+export const U0855NetSweep = () => <Cv draw={draw} />;

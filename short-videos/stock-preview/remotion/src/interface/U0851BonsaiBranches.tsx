@@ -1,0 +1,16 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, fr, P, rng} from './U0801LoadSeesaw';
+// Bonsai dakwat: cabang rekursif, nod mekar bergilir
+type B = {p: [number, number][]; w: number; d: number}; const r = rng(851), BR: B[] = [], ND: [number, number, number][] = [], PAD: [number, number, number][] = [];
+const grow = (x: number, y: number, a: number, L: number, w: number, d: number) => { const q: [number, number][] = [[x, y]]; let X = x, Y = y, A = a; for (let i = 0; i < 5; i++) { A += (r() - 0.5) * 0.5; X += Math.cos(A) * L / 5; Y += Math.sin(A) * L / 5; q.push([X, Y]); if (d > 0 && i % 2) ND.push([X, Y, r()]); } BR.push({p: q, w, d}); if (d >= 3) { PAD.push([X, Y, 46 + r() * 34]); return; } const s = r() < 0.5 ? -1 : 1; grow(X, Y, A + s * 0.25 - 0.12, L * 0.78, w * 0.62, d + 1); grow(q[3][0], q[3][1], A - s * (0.8 + r() * 0.35), L * 0.66, w * 0.5, d + 1); };
+grow(640, 800, -1.3, 260, 52, 0); const LF = Array.from({length: 900}, () => [Math.floor(r() * PAD.length), r() * TAU, Math.sqrt(r()), r()]), FL = Array.from({length: 12}, () => [r(), r(), r()]);
+const draw = (p: P, t: number) => {
+  p.bg('#f3f1e8', '#e4e2d5'); p.circ(620, 440, 330, al('#c9cfbd', 0.35)); [[1500, 900, 600], [200, 200, 500]].forEach(([x, y, R]) => p.glow(x, y, R, '#c7cbb8', 0.45));
+  p.shade(660, 985, 520, 34, 0.4, '#1d211c'); p.poly([[300, 940], [1020, 940], [980, 990], [340, 990]], '#3a3f3b'); p.rect(280, 924, 760, 24, 6, '#555b55'); p.poly([[420, 812], [880, 812], [826, 926], [474, 926]], p.lin(420, 0, 880, 0, '#55736c', '#33504a', '#1f3631')); p.rect(400, 794, 500, 28, 10, '#45635c'); p.ell(650, 796, 226, 24, 0, '#3d3a2a'); LF.slice(0, 140).forEach(([, a, d, k]) => p.circ(650 + Math.cos(a) * d * 210, 792 + Math.sin(a) * d * 16, 5 + k * 7, al(k > 0.5 ? '#71803d' : '#4d5c2c', 0.9)));
+  const sway = (x: number, y: number): any => [x + wave(t, 1, y * 0.0006) * (800 - y) * 0.012, y];
+  BR.forEach(({p: q, w}) => { for (let i = 0; i < 5; i++) { const a = sway(...q[i]), b = sway(...q[i + 1]), k = w * (1 - i * 0.08); p.line([a, b], '#1b1a17', k + 3); } }); BR.forEach(({p: q, w}) => { for (let i = 0; i < 5; i++) { const a = sway(...q[i]), b = sway(...q[i + 1]); p.line([[a[0] - w * 0.2, a[1]], [b[0] - w * 0.2, b[1]]], al('#8d887a', 0.5), w * 0.22); } });
+  LF.slice(140).forEach(([k, a, d, s]) => { const [x, y, R] = PAD[k], q = sway(x, y), f = wave(t, 2, a) * 3; p.ell(q[0] + Math.cos(a) * d * R * 1.5 + f, q[1] + Math.sin(a) * d * R * 0.6 - R * 0.3, 7 + s * 9, 4 + s * 4, a, al(['#2f3f26', '#4f6235', '#728447', '#1f2b1b'][Math.floor(s * 4)], 0.8)); });
+  ND.forEach(([x, y, k], i) => { const q = sway(x, y), u = fr(t - i / ND.length), e = Math.min(1, u * 9) * (1 - Math.max(0, (u - 0.75) * 4)); p.circ(q[0], q[1], 13, '#f3f1e8', '#1b1a17', 5); p.circ(q[0], q[1], 8 * e, '#c8402f'); if (u < 0.12) p.circ(q[0], q[1], 13 + u * 260, null, al('#c8402f', 0.7 * (1 - u / 0.12)), 4); void k; });
+  FL.forEach(([a, b, c], i) => { const u = fr(a + t), x = 360 + b * 640 + Math.sin(TAU * (u * 2 + c)) * 60, y = 300 + u * 640; p.at(x, y, TAU * (u * 2 + c), Math.min(1, u * 10) * Math.min(1, (1 - u) * 10), () => p.ell(0, 0, 12, 5, 0, i % 3 ? '#5a6d3a' : '#c8402f')); }); p.grain(0.1, 320, 51);
+};
+export const U0851BonsaiBranches = () => <Cv draw={draw} />;

@@ -1,0 +1,10 @@
+import {TAU} from '../lib';
+import {al, Cv, mix, P, rng, sh} from './U0801LoadSeesaw';
+// Penrose P3 melalui penghalusan segi tiga Robinson
+type T3 = [number, [number, number], [number, number], [number, number]]; const PHI = (1 + Math.sqrt(5)) / 2; let TR: T3[] = []; for (let i = 0; i < 10; i++) { const b: [number, number] = [Math.cos(((2 * i - 1) * Math.PI) / 10), Math.sin(((2 * i - 1) * Math.PI) / 10)], c: [number, number] = [Math.cos(((2 * i + 1) * Math.PI) / 10), Math.sin(((2 * i + 1) * Math.PI) / 10)]; TR.push(i % 2 ? [0, [0, 0], b, c] : [0, [0, 0], c, b]); } const mid = (a: [number, number], b: [number, number]): [number, number] => [a[0] + (b[0] - a[0]) / PHI, a[1] + (b[1] - a[1]) / PHI]; for (let k = 0; k < 6; k++) { const o: T3[] = []; TR.forEach(([c, A, B, C]) => { if (c === 0) { const Q = mid(A, B); o.push([0, C, Q, B], [1, Q, C, A]); } else { const Q = mid(B, A), R = mid(B, C); o.push([1, R, C, A], [1, Q, R, B], [0, R, Q, A]); } }); TR = o; }
+const R0 = 1330, r = rng(984), TL = TR.map(([c, A, B, C]) => ({c, q: [A, B, C].map(([x, y]) => [960 + x * R0, 540 + y * R0] as [number, number]), k: r()})).filter(({q}) => q.some(([x, y]) => x > -60 && x < 1980 && y > -60 && y < 1140));
+const draw = (p: P, t: number) => {
+  p.bg('#efe8d6'); TL.forEach(({c, q}) => { const mx = (q[1][0] + q[2][0]) / 2, my = (q[1][1] + q[2][1]) / 2, d = Math.hypot(mx - 960, my - 540), a = Math.atan2(my - 540, mx - 960), v = 0.5 + 0.5 * Math.sin(d * 0.011 - TAU * t * 2 + 0.6 * Math.sin(a * 5)), col = c ? mix('#56662f', '#a8b56a', v) : mix('#c98a2c', '#fbf3df', v); const cx = (q[0][0] + q[1][0] + q[2][0]) / 3, cy = (q[0][1] + q[1][1] + q[2][1]) / 3; void cx; void cy; p.poly(q, col, col, 1.5); });
+  TL.forEach(({q, c}) => { p.line([q[1], q[0], q[2]], '#f8f3e6', 7); void c; }); TL.forEach(({q, k}) => { p.line([[q[0][0] + 1, q[0][1] + 4], [q[1][0] + 1, q[1][1] + 4]], al('#5a4a28', 0.16), 2.5); if (k > 0.86) { const mx = (q[0][0] + q[1][0]) / 2, my = (q[0][1] + q[1][1]) / 2; p.circ(q[0][0], q[0][1], 6, '#5a4a28'); void mx; void my; } }); p.grain(0.09, 300, 84); void sh;
+};
+export const U0984AperiodicRhombs = () => <Cv draw={draw} />;

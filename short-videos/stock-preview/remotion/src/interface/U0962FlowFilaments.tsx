@@ -1,0 +1,8 @@
+import {TAU} from '../lib';
+import {al, Cv, fr, mix, P, rng} from './U0801LoadSeesaw';
+// Filamen: garis aliran medan statik; kilat bergerak sepanjang garis
+const r = rng(962), F = (x: number, y: number) => 1.15 * Math.sin(x * 0.0021 + 0.6) + 1.3 * Math.sin(y * 0.0031 - x * 0.0009) + 0.5 * Math.sin((x + y) * 0.0043), LN = Array.from({length: 430}, () => { let x = -200 + r() * 2200, y = -120 + r() * 1320; const q: [number, number][] = []; for (let i = 0; i < 46; i++) { q.push([x, y]); const a = F(x, y); x += Math.cos(a) * 15; y += Math.sin(a) * 15; } return {q, k: r(), v: 1 + Math.floor(r() * 2), w: 0.9 + r() * 1.9}; });
+const draw = (p: P, t: number) => {
+  p.bg('#08070c', '#130d14'); p.glow(1250, 480, 900, '#7a3a44', 0.35); LN.forEach(({q, k, v, w}) => { const c = mix('#b9705f', '#ffd9b8', k); p.curve(q.map(([x, y], i) => [x + Math.sin(TAU * t + i * 0.12 + k * 6) * 5, y + Math.cos(TAU * t + i * 0.1 + k * 6) * 5] as [number, number]), null, al(c, 0.17), w); const h = fr(t * v + k) * 62 - 8; for (let s = 0; s < 4; s++) { const a = Math.max(0, Math.floor(h - s * 3.5)), b = Math.min(45, Math.floor(h - s * 3.5 + 4)); if (b - a < 2 || a > 44) continue; const g = Math.sin(Math.PI * Math.min(1, Math.max(0, (h + 2) / 50))); p.curve(q.slice(a, b + 1).map(([x, y], i) => [x + Math.sin(TAU * t + (i + a) * 0.12 + k * 6) * 5, y + Math.cos(TAU * t + (i + a) * 0.1 + k * 6) * 5] as [number, number]), null, al('#fff0dc', (0.8 - s * 0.19) * g), w * 1.5); } }); p.c.fillStyle = p.lin(0, 0, 900, 0, al('#08070c', 0.85), al('#08070c', 0)); p.c.fillRect(0, 0, 900, 1080); p.vig(0.4, '#000');
+};
+export const U0962FlowFilaments = () => <Cv draw={draw} />;

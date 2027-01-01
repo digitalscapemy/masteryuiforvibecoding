@@ -1,0 +1,52 @@
+# interface-20: abstrak, corak, isometrik, neon, latar teknologi (U0951–U1000)
+
+- U0951-IsoRibbonFold: reben isometrik berlipat membentuk labirin | reben mengalir sepanjang lipatan | latar penuh | isometrik | isometrik | tiga ton nila, koral | tiada
+- U0952-RotoCircles: bulatan luar pusat berputar memberi ilusi kedalaman | cakera berputar perlahan, kon timbul tenggelam | putih | hadapan | op art | putih, hitam, merah | tepi
+- U0953-DotOcean: lautan titik beralun dalam perspektif | gelombang bergerak ke depan | gelap | rendah | canvas zarah | nila, pic | atas
+- U0954-BentTubes: tiub cahaya berbentuk sudut bulat bertingkat | cahaya mengejar dalam tiub | dinding bata gelap | hadapan | neon | biru elektrik, pink | tengah
+- U0955-ArrowTessellation: teselasi anak panah saling mengunci beralih arah | anak panah meluncur bertentangan | latar penuh | atas | geometri jubin | hijau tua, krem | tiada
+- U0956-CellularPanes: sel kaca tidak sekata berubah bentuk | sempadan sel bergerak | tingkap | hadapan | kaca warna | pelangi permata | tiada
+- U0957-BauhausControls: bentuk bulat separuh bulat seperti kawalan | bentuk berputar dan bertukar | poster | hadapan | bauhaus | merah, biru, kuning, krem | tiada
+- U0958-KolamLoops: garis gelung mengelilingi grid titik gaya kolam | garis dilukis berterusan | lantai tanah | atas | kapur | merah tanah, putih | tepi
+- U0959-HalftoneTides: titik halftone membesar mengecil berombak | ombak saiz titik melintas | latar penuh | hadapan | pop art halftone | biru, merah jambu | tiada
+- U0960-SoftCapsules: kapsul gradient lembut terapung bertindih | kapsul hanyut dan berputar perlahan | kosong | hadapan | gradient mesh | lilac, pic, biru | penuh
+- U0961-NeckerCubes: kiub ilusi berbalik dalam dan luar | muka kiub bertukar cahaya bergelombang | latar penuh | isometrik | isometrik | arang, teal | tiada
+- U0962-FlowFilaments: filamen halus mengikut medan aliran | garis mengalir dan berpusar | gelap | hadapan | canvas cahaya | hitam, emas mawar | kiri
+- U0963-PixelCascade: blok pixel bergelombang turun seperti air terjun | blok jatuh berlangkah | latar penuh | hadapan | pixel art | biru, aqua, putih | kanan
+- U0964-CursorPhyllotaxis: anak panah kursor tersusun spiral | spiral berputar, saiz berdenyut | putih | hadapan | flat vektor | putih, biru, jingga | sudut
+- U0965-PleatedPaper: lipatan kertas berwarna beralun | lipatan buka tutup dengan bayang | latar penuh | hadapan | papercut | oren ke merah jambu | tiada
+- U0966-GlassSlabs: kepingan kaca beku bertindih meluncur | kepingan bersilang atas orb warna | studio | hadapan | glassmorphism | biru, ungu, jingga | kanan
+- U0967-WireHyperboloid: hiperboloid garis lurus berpintal | pinggang mengecil dan membuka sambil berputar | kosong | hadapan | wireframe 3D | putih, biru laut | kiri
+- U0968-CamshaftRipple: aci sesondol mengangkat barisan rod beralun | sesondol berputar, rod naik turun | bangku automata | hadapan | mekanikal | kayu, hitam, tembaga | atas
+- U0969-StitchedGlyphs: ikon antara muka disulam dalam petak kain | jahitan berjalan keliling ikon | kain | hadapan | bordir | krem, biru, merah | tiada
+- U0970-WoodGrainFlow: ira kayu beralun mengelilingi buku kayu | garis ira mengalir perlahan | papan | atas | tekstur kayu | madu, coklat | penuh
+- U0971-SpectrumWaterfall: penganalisis spektrum dengan air terjun isyarat | puncak menari, jejak turun | alat ukur | hadapan | CRT fosfor | hijau, kelabu | kiri
+- U0972-PinScreen: skrin pin logam menimbulkan bentuk bergerak | pin tertolak ke depan belakang | plat logam | hadapan | logam gradient | keluli, biru | tiada
+- U0973-TriangleFacets: faset segi tiga berubah cahaya | sudut cahaya berkitar | latar penuh | hadapan | low-poly | biru petrol, aqua | penuh
+- U0974-MarbledInk: dakwat marbling berpusar pada air | garis bergelora perlahan | dulang air | atas | marbling | biru, emas, putih | tiada
+- U0975-VoxelHills: bukit voxel berubah ketinggian | bukit beralun, awan kiub | dunia kiub | isometrik | voxel | hijau, lilac | atas
+- U0976-SquareTunnel: terowong segi empat berpintal | terbang masuk berterusan | ruang | tengah | wireframe 3D | ungu, sian | tengah
+- U0977-LedPanelMacro: panel diod makro memaparkan gelombang warna | diod berubah terang | panel | makro serong | makro | RGB gelap | tiada
+- U0978-DecoGrille: jeriji radiator art deco berjalur bertingkat | cahaya menuruni jalur menegak | latar penuh | hadapan | art deco | hitam, emas, hijau | tiada
+- U0979-MemphisScatter: zigzag, separuh bulat dan grid titik terapung | berputar dan melantun | latar penuh | hadapan | memphis | kuning, pink, turquoise | tengah
+- U0980-GlazedPorts: jubin berglasir motif soket dan kabel | motif berputar bergilir | dinding | hadapan | seramik lukis | biru, kuning, putih | tiada
+- U0981-DraftedCircles: pembinaan geometri bulatan oleh jangka | bulatan dilukis lengkap lalu pudar | kertas pelan | atas | blueprint | biru, putih | kanan
+- U0982-SoftKeysWave: kekunci lembut timbul beralun | tenggelam timbul bergelombang | panel | atas | neumorphic | kelabu lilac | tiada
+- U0983-MetaballMerge: titisan cecair bercantum dan berpisah | titisan mengorbit | kosong | hadapan | cecair | hitam atas krem, merah | kiri
+- U0984-AperiodicRhombs: jubin belah ketupat tak berulang dari pusat | warna merebak keluar | lantai | atas | mozek | zaitun, oker, putih | tiada
+- U0985-NightGridCity: grid cahaya kota abstrak dari udara | titik trafik mengalir pada jalan | malam | atas serong | canvas cahaya | hitam, ambar, putih | atas
+- U0986-SilkSpectrum: pita sutera gradient berombak | pita mengalir bersilang | gelap | hadapan | canvas cahaya | merah jambu, ungu, biru | atas
+- U0987-BreezeBlocks: dinding blok angin berlubang dengan bayang matahari bergerak | bayang menyapu lubang | fasad | hadapan | brutalist | kelabu konkrit, terakota | tiada
+- U0988-WovenStrips: jalur kertas warna dianyam atas bawah | jalur meluncur melalui anyaman | latar penuh | atas | tekstil | nila, kuning, putih | tiada
+- U0989-SlicedSphere: sfera daripada hirisan garis mendatar | hirisan bergeser berombak | kosong | hadapan | line art | hitam, putih, jingga | kiri
+- U0990-EngravedKnobs: barisan tombol terukir berputar | tombol berpusing berselang arah | kertas | hadapan | ukiran garis | hijau, krem | tepi
+- U0991-BubbleWrapPop: gelembung plastik meletus bergelombang | gelembung kempis dan kembung | permukaan | makro atas | plastik telus | biru pucat, putih | tiada
+- U0992-CarvedLayers: lubang berlapis kertas mendalam | tepi lapisan bernafas | latar penuh | atas | papercut | biru laut ke pasir | tengah
+- U0993-IsoStairBounce: bola menuruni tangga isometrik bersilang | bola melantun dari anak tangga ke anak tangga | kosong | isometrik | isometrik | lavender, kuning, nila | kanan
+- U0994-RakedSand: penggaris pasir membentuk alur sekeliling batu | alur beralun, sikat bergerak | taman batu | atas | tekstur pasir | pasir, kelabu | kanan
+- U0995-NacreSwirl: permukaan kulit mutiara berombak berkilau | warna berganjak dalam lapisan nakar | permukaan | makro | cahaya optik | perak, pastel spektrum | penuh
+- U0996-GridCanyon: ngarai grid bertingkat dengan kenderaan cahaya | grid bergerak ke arah penonton | gurun digital | hadapan | retro grid | ungu, oren | atas
+- U0997-PegboardBands: gelang getah warna meregang pada papan paku | gelang beralih antara paku | papan kayu | atas | kayu mainan | kayu, merah, biru, hijau | tepi
+- U0998-KineticSpheres: ratusan bola bertali naik turun menjadi gelombang | bola turun naik mengikut ombak | atrium | serong | mekanikal | hitam, kuning | atas
+- U0999-HatchedSwells: garisan arsir menebal dan menipis membentuk alunan | ketebalan mengalir | latar penuh | hadapan | ukiran kayu | krem, biru tua | tiada
+- U1000-KaleidoWidgets: kaleidoskop bentuk kawalan antara muka | cermin berputar, bentuk berubah | latar penuh | hadapan | kaleidoskop | pelbagai terang | tiada

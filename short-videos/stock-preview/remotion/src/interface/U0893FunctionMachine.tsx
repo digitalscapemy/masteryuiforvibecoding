@@ -1,0 +1,17 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, fr, lp, P, ss} from './U0801LoadSeesaw';
+const star = (R: number, k = 0.48, n = 5) => Array.from({length: n * 2}, (_, i) => { const a = -Math.PI / 2 + (i * Math.PI) / n, q = i % 2 ? R * k : R; return [Math.cos(a) * q, Math.sin(a) * q] as [number, number]; });
+const IN = [(p: P) => p.circ(0, 0, 50, '#39a96b', '#1f5f3c', 7), (p: P) => p.rect(-46, -46, 92, 92, 12, '#3f8fe0', '#1d4a80', 7), (p: P) => p.poly([[0, -54], [54, 44], [-54, 44]], '#e2483d', '#8a1f18', 7)];
+const OUT = [(p: P) => { p.poly(star(62), '#39a96b', '#1f5f3c', 7); p.circ(0, 4, 13, '#fff'); }, (p: P) => { p.rect(-46, -28, 92, 74, 12, '#3f8fe0', '#1d4a80', 7); p.poly([[-58, -28], [58, -28], [0, -74]], '#ffc83d', '#8a5d10', 7); p.rect(-14, 6, 28, 40, 5, '#fff'); }, (p: P) => { p.path('M0 50 C-90 -14 -48 -70 0 -28 C48 -70 90 -14 0 50Z', '#e2483d', '#8a1f18', 7); p.ell(-24, -18, 11, 7, -0.6, al('#fff', 0.8)); }];
+const draw = (p: P, t: number) => {
+  p.bg('#fff2dc', '#ffe6c2'); for (let i = 0; i < 9; i++) p.rect(i * 230 - 20, 0, 115, 820, 0, al('#ffd79a', 0.35)); p.rect(0, 820, 1920, 260, 0, '#7cc08b'); p.rect(0, 820, 1920, 14, 0, '#5ba36d'); for (let i = 0; i < 12; i++) p.ell(100 + i * 170, 960 + (i % 3) * 30, 60, 12, 0, al('#5ba36d', 0.5));
+  const N = 3, u = fr(t * N), k = Math.floor(t * N), bz = ss(0.3, 0.36, u) * (1 - ss(0.6, 0.66, u)), sh = bz * Math.sin(TAU * t * 90) * 5, sq = 1 + bz * 0.02 * Math.sin(TAU * t * 30);
+  // tali sawat masuk dan keluar
+  const BY = 700; [[-20, 720], [1200, 760]].forEach(([x, w]) => { p.rect(x, BY, w, 44, 22, '#4a4f63', '#2b2f40', 7); for (let i = 0; i < w / 60; i++) p.rect(x + ((i * 60 + (t * 1020) % 1e9 * 1) % w), BY + 12, 26, 8, 4, '#7c8299'); for (let i = 0; i < w / 110; i++) { p.circ(x + 40 + i * 110, BY + 22 + 56, 0, '#000'); } [x + 110, x + w - 130].forEach((q) => p.rect(q, BY + 44, 24, 150, 5, '#4a4f63')); });
+  // bentuk: masuk, hilang dalam mesin, keluar
+  for (let j = -2; j < 4; j++) { const v = u + j, id = (((k - j) % 3) + 3) % 3; if (v < 0.34) p.at(Math.min(730, 690 - 340 * (0.34 - v)), BY - 54, 0, 1 - 0.7 * ss(0.22, 0.34, v), () => IN[id](p)); if (v > 0.62) { const w = v - 0.62, s = ss(0, 0.1, w); p.at(1210 + w * 340, BY - 58 - Math.sin(Math.PI * Math.min(1, w / 0.2)) * 50, (1 - s) * 2, s, () => OUT[id](p)); } }
+  // mesin
+  p.at(960 + sh, 770, 0, [1 / sq, sq], () => { p.shade(0, 60, 380, 34, 0.3, '#234a2c'); [-200, 160].forEach((x) => p.rect(x, -20, 44, 84, 8, '#2b2f40')); p.rect(-290, -500, 580, 490, 60, '#ff8a2b', '#8f430c', 10); p.rect(-262, -474, 524, 60, 30, al('#ffffff', 0.28)); p.rect(-326, -190, 90, 150, 20, '#4a4f63', '#2b2f40', 8); p.rect(236, -190, 90, 150, 20, '#4a4f63', '#2b2f40', 8); p.rect(-330, -176, 40, 122, 10, '#1d2130'); p.rect(290, -176, 40, 122, 10, '#1d2130');
+    p.circ(0, -270, 124, '#ffffff', '#8f430c', 10); p.circ(0, -270, 98, '#dff3e5'); p.at(0, -270, TAU * t * 6 * 1, 1, () => { for (let q = 0; q < 8; q++) p.at(0, 0, (q * TAU) / 8, 1, () => p.rect(-13, -78, 26, 30, 5, '#39a96b')); p.circ(0, 0, 58, '#39a96b'); p.circ(0, 0, 22, '#dff3e5'); }); [0, 1, 2].forEach((q) => p.circ(-70 + q * 70, -92, 20, wave(t, 12, q / 3) > 0 || bz > 0.5 ? ['#ffe14d', '#7df0a4', '#8fd0ff'][q] : '#a8520f', '#8f430c', 7)); p.rect(-30, -566, 60, 76, 10, '#4a4f63', '#2b2f40', 8); for (let q = 0; q < 4; q++) { const s = fr(t * 9 + q / 4); p.circ(Math.sin(q * 4) * 26 + s * 30, -580 - s * 150, 14 + s * 30, al('#ffffff', 0.85 * (1 - s) * (0.35 + 0.65 * bz))); } });
+};
+export const U0893FunctionMachine = () => <Cv draw={draw} />;

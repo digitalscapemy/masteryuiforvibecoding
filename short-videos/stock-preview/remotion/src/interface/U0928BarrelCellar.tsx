@@ -1,0 +1,21 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, fr, P} from './U0801LoadSeesaw';
+// Ukiran: lorong tong, kamera maju satu petak setiap kitar
+const K = '#2b1d10', PA = '#ecd9b0', VX = 960, VY = 470, D0 = 620, pj = (x: number, y: number, z: number): [number, number, number] => { const s = D0 / z; return [VX + x * s, VY + y * s, s]; };
+const lw = (s: number, w: number) => Math.max(0.8, Math.min(9, w * s));
+const barrel = (p: P, x: number, y: number, z: number, R: number, t: number, k: number, fog: number) => { const [X, Y, s] = pj(x, y, z), r = R * s, ink = al(K, 0.25 + 0.75 * fog); if (X + r < -50 || X - r > 1970) return; p.circ(X, Y, r, PA, ink, lw(s, 8)); p.clip(() => { p.c.beginPath(); p.c.arc(X, Y, r, 0, TAU); }, () => { p.circ(X, Y, r, al('#b5803f', 0.5 * fog)); for (let i = -4; i <= 4; i++) p.line([[X + (i * r) / 4.6, Y - r], [X + (i * r) / 4.6, Y + r]], al(K, 0.5 * fog), lw(s, 3.5)); const sd = x < 0 ? -1 : 1; for (let i = 0; i < 11; i++) { const o = (i / 11) * r * 0.9; p.line([[X + sd * (r - o), Y - r], [X + sd * (r - o) , Y + r]], al(K, 0.42 * fog * (1 - i / 11)), lw(s, 2.5)); } }); p.circ(X, Y, r * 0.84, null, ink, lw(s, 4)); p.rect(X - r * 0.9, Y - r * 0.1, r * 1.8, r * 0.2, r * 0.03, al('#8f5f2c', 0.9 * fog + 0.1), ink, lw(s, 4)); p.circ(X, Y + r * 0.5, r * 0.1, PA, ink, lw(s, 4)); p.rect(X - r * 0.3, Y - r * 0.56, r * 0.6, r * 0.26, r * 0.04, PA, ink, lw(s, 3.5)); p.rect(X - r * 0.22, Y - r * 0.48, r * 0.3, r * 0.05, 1, ink); if (s > 0.35) [0, 1, 2].forEach((q) => p.circ(X + r * (-0.16 + q * 0.16), Y - r * 0.37, r * 0.035, wave(t, 3, q / 3 + k * 0.17) > 0 ? '#c2451f' : ink)); };
+const draw = (p: P, t: number) => {
+  p.bg(PA); const ST = 520, off = fr(t * 2) * ST, N = 13; p.glow(VX, VY, 560, '#fff6da', 0.9);
+  for (let n = N; n >= 0; n--) { const z = n * ST + 260 - off + ST * 0.5; if (z < 180) continue; const fog = Math.max(0, Math.min(1, 1.15 - z / 5200)) * Math.min(1, (z - 180) / 160), ink = al(K, 0.2 + 0.8 * fog), z2 = z + ST * 0.55;
+    // gerbang: arka + bata
+    const ar = (zz: number, rr: number) => { const q: [number, number][] = [pj(-rr, 420, zz).slice(0, 2) as any]; for (let i = 0; i <= 20; i++) { const a = Math.PI + (i / 20) * Math.PI, v = pj(Math.cos(a) * rr, -60 + Math.sin(a) * rr * 0.72, zz); q.push([v[0], v[1]]); } q.push(pj(rr, 420, zz).slice(0, 2) as any); return q; };
+    const A = ar(z, 760), B = ar(z, 850), s = D0 / z; p.a(Math.min(1, fog * 1.3), () => { p.poly([...B, ...A.slice().reverse()], '#d9bf8c', ink, lw(s, 6)); for (let i = 1; i < A.length - 1; i++) p.line([A[i], B[i]], ink, lw(s, 4)); for (const side of [0, 1]) for (let j = 0; j < 6; j++) { const y = 420 - j * 80; p.line([pj(side ? 760 : -760, y, z).slice(0, 2) as any, pj(side ? 850 : -850, y, z).slice(0, 2) as any], ink, lw(s, 4)); } });
+    // jubin lantai
+    for (let j = 0; j < 2; j++) { const a = pj(-850, 420, z + j * ST / 2), b = pj(850, 420, z + j * ST / 2); p.line([[a[0], a[1]], [b[0], b[1]]], al(K, 0.4 * fog), lw(a[2], 4)); }
+    // tong kiri & kanan, 2 tingkat
+    p.a(Math.min(1, fog * 1.4), () => [-1, 1].forEach((d) => { barrel(p, d * 540, 250, z2, 165, t, 1 + d, fog); barrel(p, d * 610, -70, z2, 145, t, 3 + d, fog); const c = pj(d * 540, 420, z2), e = pj(d * 380, 420, z2); void e; p.rect(c[0] - 190 * c[2], c[1] - 24 * c[2], 380 * c[2], 24 * c[2], 2, '#8f5f2c', ink, lw(c[2], 4)); const g = pj(d * 760, -250, z2); void g; }));
+    // lilin gantung
+    const l = pj(0, -430, z + ST * 0.2), m = pj(0, -300, z + ST * 0.2), fl = 0.75 + 0.25 * wave(t, 6 + (n % 2), 0.3); void n; p.a(Math.min(1, fog * 1.5), () => { p.line([[l[0], l[1] - 300 * l[2]], [m[0], m[1]]], ink, lw(m[2], 5)); p.ell(m[0], m[1], 70 * m[2], 14 * m[2], 0, '#8f5f2c', ink, lw(m[2], 4)); [-1, 0, 1].forEach((q) => { p.rect(m[0] + q * 42 * m[2] - 8 * m[2], m[1] - 50 * m[2], 16 * m[2], 46 * m[2], 2, PA, ink, lw(m[2], 3)); p.ell(m[0] + q * 42 * m[2], m[1] - 66 * m[2], 7 * m[2], 17 * m[2] * fl, 0, '#e8912c', ink, lw(m[2], 2)); }); p.glow(m[0], m[1] - 50 * m[2], 260 * m[2], '#ffc96b', 0.5 * fl); }); }
+  for (const side of [-1, 1]) for (let j = 0; j < 7; j++) { const a = pj(side * 850 * (1 - j * 0.15), 420, 200), b = pj(side * 850 * (1 - j * 0.15), 420, 6500); p.line([[a[0], a[1]], [b[0], b[1]]], al(K, 0.14), 3); } p.vig(0.55, '#2b1606'); p.grain(0.12, 300, 28);
+};
+export const U0928BarrelCellar = () => <Cv draw={draw} />;

@@ -1,0 +1,18 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, fr, lp, P, rng} from './U0801LoadSeesaw';
+// Papan gores: garis putih atas hitam
+const WT = '#f4efe2', OR = '#ff8a3c', r = rng(849), SC = Array.from({length: 420}, () => [r() * 1920, r() * 1080, r() * TAU, 10 + r() * 34, r()]);
+const LX = 620, RX = 1300, SY = 900;
+const ik = (bx: number, by: number, hx: number, hy: number, a: number, b: number, s: number): [number, number] => { const dx = hx - bx, dy = hy - by, d = Math.min(a + b - 1, Math.hypot(dx, dy)), A = Math.atan2(dy, dx), c = Math.acos(Math.max(-1, Math.min(1, (a * a + d * d - b * b) / (2 * a * d)))); return [bx + Math.cos(A + c * s) * a, by + Math.sin(A + c * s) * a]; };
+const hat = (p: P, a: [number, number], b: [number, number], w: number) => { const A = Math.atan2(b[1] - a[1], b[0] - a[0]), L = Math.hypot(b[0] - a[0], b[1] - a[1]); p.at(a[0], a[1], A, 1, () => { p.rect(-w / 2, -w / 2, L + w, w, w / 2, '#0d0d10', WT, 4); for (let i = 0; i < L / 9; i++) p.line([[i * 9, w * 0.42], [i * 9 + 7, w * (0.42 - 0.55 * (0.5 + 0.5 * Math.sin(i * 0.4)))]], al(WT, 0.8), 2.5); p.line([[0, -w * 0.26], [L, -w * 0.26]], al(WT, 0.35), 2); }); };
+const draw = (p: P, t: number) => {
+  p.bg('#0d0d10'); SC.forEach(([x, y, a, l, k]) => { const d = Math.hypot(x - 960, y - 420); if (d < 480) return; p.line([[x, y], [x + Math.cos(Math.atan2(y - 420, x - 960)) * l, y + Math.sin(Math.atan2(y - 420, x - 960)) * l]], al(WT, 0.1 + k * 0.16), 2); void a; });
+  for (let i = 0; i < 40; i++) p.line([[200 + i * 40, 985 + (i % 3) * 8], [320 + i * 40, 985 + (i % 3) * 8]], al(WT, 0.45), 3);
+  // kitar: setiap tangan berputar 2x sesaat kitar B=5 balingan
+  const B = 5, hand = (s: number): [number, number] => { const a = TAU * (t * B + (s > 0 ? 0.5 : 0)); const cx = s < 0 ? LX + 60 : RX - 60; return [cx + Math.cos(a) * 74 * -s, 660 + Math.sin(a) * 42]; };
+  [-1, 1].forEach((s) => { const bx = s < 0 ? LX - 190 : RX + 190, h = hand(s), e = ik(bx, SY - 40, h[0], h[1] + 34, 230, 240, s < 0 ? -1 : 1); p.poly([[bx - 110, 980], [bx + 110, 980], [bx + 66, SY - 50], [bx - 66, SY - 50]], '#0d0d10', WT, 5); for (let i = 0; i < 12; i++) p.line([[bx + 10 + i * 7, SY - 40 + i * 3], [bx + 2 + i * 9, 974]], al(WT, 0.7), 2.5); hat(p, [bx, SY - 50], e, 56); hat(p, e, [h[0], h[1] + 40], 42); [[bx, SY - 50, 36], [e[0], e[1], 30]].forEach(([x, y, q]) => { p.circ(x, y, q, '#0d0d10', WT, 5); p.circ(x, y, q * 0.4, OR); }); p.curve([[h[0] - 58, h[1] - 14], [h[0] - 44, h[1] + 30], [h[0], h[1] + 42], [h[0] + 44, h[1] + 30], [h[0] + 58, h[1] - 14]], null, WT, 12); });
+  // 3 bola kaskad: tempoh = 3 balingan -> 2*T ; guna fasa supaya setiap tangan melepaskan pada puncak ayunan
+  const n = 5; for (let k = 0; k < n; k++) { const u = fr(t * 2 + k / n), leg = u < 0.5 ? 0 : 1, v = fr(u * 2), air = 0.8; const s = leg ? 1 : -1, x0 = s < 0 ? LX + 110 : RX - 110, x1 = s < 0 ? RX - 20 : LX + 20; let x, y; if (v < air) { const q = v / air; x = lp(x0, x1, q); y = 640 - 4 * q * (1 - q) * 500; for (let j = 1; j < 7; j++) { const q2 = Math.max(0, q - j * 0.02); p.circ(lp(x0, x1, q2), 640 - 4 * q2 * (1 - q2) * 500, 30 - j * 3, null, al(OR, 0.4 - j * 0.055), 3); } } else { const q = (v - air) / (1 - air), nx = s < 0 ? RX - 110 : LX + 110; x = lp(x1, nx, q); y = 640 + Math.sin(Math.PI * q) * 54; } p.circ(x, y, 38, '#0d0d10', OR, 5); p.clip(() => { p.c.beginPath(); p.c.arc(x, y, 36, 0, TAU); }, () => { for (let i = 0; i < 12; i++) p.line([[x - 30 + i * 7, y + 40], [x + 6 + i * 7 - 10, y - 40 + i * 5]], OR, 3.2); }); p.circ(x - 12, y - 14, 6, WT); }
+  p.grain(0.06, 260, 49); void wave;
+};
+export const U0849JugglingArm = () => <Cv draw={draw} />;

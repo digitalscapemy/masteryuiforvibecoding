@@ -1,0 +1,17 @@
+import {wave} from '../lib';
+import {al, Cv, gate, lp, P} from './U0801LoadSeesaw';
+// Zip: kepala bergerak x; di kiri bercantum, di kanan terbuka
+const draw = (p: P, t: number) => {
+  const sx = lp(330, 1560, gate(t, 0.05, 0.45, 0.55, 0.95)), op = (x: number) => { const d = Math.max(0, x - sx - 40); return 240 * (1 - Math.exp(-((d / 420) ** 1.5))); };
+  p.bg('#f6ead8', '#eedbc0'); p.glow(1700, 540, 700, '#fff8ea', 0.9); for (let i = 0; i < 9; i++) p.circ(1440 + (i % 3) * 150, 430 + Math.floor(i / 3) * 110, 7, al('#c9a57a', 0.5));
+  const cloth = (s: number, a: string, b: string, th: string) => { const e: any = []; for (let x = -20; x <= 1940; x += 20) e.push([x, 540 + s * (op(x) + 24)]); const q = [...e, [1940, s < 0 ? -20 : 1100], [-20, s < 0 ? -20 : 1100]]; p.at(0, s > 0 ? -10 : 14, 0, 1, () => p.poly(q as any, al('#3a1d12', 0.28))); p.poly(q as any, p.lin(0, 540, 0, s < 0 ? 0 : 1080, b, a)); p.clip(() => { p.c.beginPath(); q.forEach((v: any, i: number) => (i ? p.c.lineTo(v[0], v[1]) : p.c.moveTo(v[0], v[1]))); p.c.closePath(); }, () => { for (let i = 0; i < 128; i++) { const x = i * 16 - 40; p.line([[x, s < 0 ? -20 : 540], [x + 60, s < 0 ? 560 : 1100]], al('#000', 0.1), 3); p.line([[x + 5, s < 0 ? -20 : 540], [x + 65, s < 0 ? 560 : 1100]], al('#fff', 0.08), 2.5); } });
+    const st = (o: number) => { for (let x = 0; x < 1920; x += 34) { const y = 540 + s * (op(x + 8) + o), y2 = 540 + s * (op(x + 24) + o); p.line([[x + 4, y + 3], [x + 24, y2 + 3]], al('#000', 0.25), 7); p.line([[x + 4, y], [x + 24, y2]], th, 6); } }; st(84); st(104); p.at(0, 0, 0, 1, () => { const tp = (o: number, w: number, c: string) => p.line(e.map(([x, y]: any) => [x, y + s * o]), c, w); tp(18, 44, s < 0 ? '#22306e' : '#b8432f'); tp(38, 4, al('#ffffff', 0.25)); });
+    // tampal ikon cabang
+    [[300, 300], [820, 250], [1340, 300]].forEach(([x, y], k) => { const Y = 540 + s * (op(x) * 0.55 + y), c = th; p.at(x, Y, (k - 1) * 0.06, 1, () => { p.rect(-90, -46, 180, 92, 18, al('#000', 0.14)); p.rect(-94, -52, 180, 92, 18, s < 0 ? '#3f54b0' : '#ef8a6d', c, 4); p.rect(-70, -28, 90, 13, 6, c); p.rect(-70, -4, 60, 13, 6, al('#ffffff', 0.55)); p.circ(52, -6, 17, null, c, 7); }); }); };
+  cloth(-1, '#2c3c8c', '#36479e', '#ffd27a'); cloth(1, '#d9573d', '#e8694d', '#fff0d2');
+  // gigi
+  for (let i = 0; i < 74; i++) { const x = i * 27 - 20, s = i % 2 ? 1 : -1, o = op(x), k = (op(x + 10) - op(x - 10)) / 20, y = 540 + s * (o + (o > 4 ? 14 : 5)); p.at(x, y, s * Math.atan(k), 1, () => { p.rect(-10, -24 - (s > 0 ? 0 : 0) + 3, 22, 48, 7, al('#2a1608', 0.35)); p.rect(-12, -24, 22, 46, 7, p.lin(-12, 0, 10, 0, '#fff0c0', '#d6a445', '#8d6119')); p.rect(-5, s > 0 ? -18 : 6, 8, 12, 3, al('#5c3c0c', 0.7)); }); }
+  // kepala zip
+  const sw = wave(t, 4) * 0.05 + (t > 0.5 && t < 0.97 ? -0.05 : 0) * 0; p.at(sx, 540, 0, 1, () => { p.shade(10, 26, 140, 100, 0.5, '#2a1608'); p.curve([[-100, -44], [-40, -64], [60, -92], [104, -70], [84, 0], [104, 70], [60, 92], [-40, 64], [-100, 44]], p.lin(0, -90, 0, 90, '#fff2c8', '#d9a847', '#a8741f', '#e6bd64'), '#7a5213', 5, true); p.rect(-60, -24, 110, 48, 22, p.lin(0, -24, 0, 24, '#f6d98c', '#b98429'), '#7a5213', 4); p.at(-40, 0, sw, 1, () => { p.rect(-270, -38, 250, 76, 32, p.lin(0, -38, 0, 38, '#fff2c8', '#dcae50', '#a8741f'), '#7a5213', 5); p.rect(-240, -16, 120, 32, 16, '#36479e', '#7a5213', 4); p.circ(-52, 0, 15, '#7a5213'); }); });
+};
+export const U0857MergeZipper = () => <Cv draw={draw} />;

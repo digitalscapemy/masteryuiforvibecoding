@@ -1,0 +1,15 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, fr, lp, mix, P, ss} from './U0801LoadSeesaw';
+const ACC = ['#7c6cff', '#ff6fae', '#2fc6c0', '#ffa63d'], RAD = [14, 60, 36, 6], LN = [[0, 90, 140], [1, 120, 70], [2, 80, 160], [2, 140, 60], [2, 70, 110], [1, 60, 0], [1, 110, 90], [2, 130, 70], [0, 70, 0]];
+const draw = (p: P, t: number) => {
+  p.bg('#20165c', '#133a7a'); const s = Math.floor(t * 4), f = fr(t * 4), e = ss(0.34, 0.46, f), c = mix(ACC[s], ACC[(s + 1) % 4], e), R = lp(RAD[s], RAD[(s + 1) % 4], e), pop = Math.exp(-(((f - 0.46) / 0.09) ** 2));
+  p.glow(420 + wave(t, 1) * 80, 260, 760, '#8a5bff', 0.6); p.glow(1500, 860 + wave(t, 1, 0.3) * 60, 800, '#22a6d6', 0.55); p.glow(1420, 420, 620, c, 0.45);
+  const glass = (x: number, y: number, w: number, h: number, r: number) => { p.rect(x + 10, y + 18, w, h, r, al('#070a26', 0.25)); p.rect(x, y, w, h, r, p.lin(x, y, x + w, y + h, al('#ffffff', 0.26), al('#ffffff', 0.07)), al('#ffffff', 0.42), 2.5); };
+  glass(140, 130, 760, 820, 44); [0, 1, 2].forEach((k) => p.circ(196 + k * 34, 184, 10, al('#ffffff', 0.5 - k * 0.1)));
+  LN.forEach(([i, a, b], k) => { const y = 260 + k * 72, ed = k === 3; if (ed) { p.rect(150, y - 25, 740, 62, 14, al(c, 0.28)); } p.rect(188, y, 20, 12, 6, al('#fff', 0.25)); let x = 250 + i * 54; p.rect(x, y - 4, a, 20, 10, al('#ffffff', 0.75)); x += a + 18; if (ed) { const dl = ss(0.06, 0.16, f), ty = ss(0.18, 0.33, f), w = f < 0.17 ? 190 * (1 - dl) : 190 * ty; p.rect(x, y - 4, w, 20, 10, f < 0.17 ? ACC[s] : ACC[(s + 1) % 4]); p.rect(x + w + 8, y - 16, 5, 44, 2, '#fff'); } else if (b) p.rect(x, y - 4, b + 60, 20, 10, al(['#a9b8ff', '#ffd0e6', '#a8efe9'][k % 3], 0.75)); });
+  // denyut dari editor ke pratonton
+  const u = ss(0.33, 0.46, f); if (f > 0.32 && f < 0.62) { const k = 1 - ss(0.46, 0.62, f); p.line([[900, 476], [lp(900, 1020, u), 476]], al('#ffffff', 0.8 * k), 7); p.circ(lp(900, 1020, u), 476, 12, al('#ffffff', k)); }
+  glass(1020, 130, 760, 820, 44); p.at(1400, 540, 0, 1 + pop * 0.018, () => { const X = -320, W = 640; p.rect(X, -350, W, 270, R, p.lin(X, -350, X + W, -80, c, mix(c, '#ffffff', 0.45))); p.circ(X + 130, -215, 66, al('#ffffff', 0.85)); p.poly([[X + 250, -110], [X + 390, -270], [X + 500, -160], [X + 560, -220], [X + 620, -110]], al('#ffffff', 0.5)); p.rect(X, -40, 400, 30, 15, al('#ffffff', 0.92)); p.rect(X, 14, 560, 18, 9, al('#ffffff', 0.45)); p.rect(X, 48, 470, 18, 9, al('#ffffff', 0.45)); p.rect(X, 110, 240, 78, Math.min(39, R + 6), c); p.rect(X + 62, 141, 116, 16, 8, '#ffffff'); p.rect(X + 264, 110, 200, 78, Math.min(39, R + 6), null, al('#ffffff', 0.8), 4); [0, 1, 2].forEach((k) => { p.rect(X + k * 220, 230, 200, 130, Math.min(48, R), al('#ffffff', 0.2), al('#ffffff', 0.35), 2); p.circ(X + 50 + k * 220, 280, 22, c); p.rect(X + 86 + k * 220, 272, 84, 14, 7, al('#fff', 0.7)); p.rect(X + 30 + k * 220, 322, 130, 11, 5, al('#fff', 0.35)); }); });
+  if (pop > 0.02) p.rect(1020 - pop * 12, 130 - pop * 12, 760 + pop * 24, 820 + pop * 24, 50, null, al('#ffffff', pop * 0.7), 5); void TAU;
+};
+export const U0887HotReload = () => <Cv draw={draw} />;

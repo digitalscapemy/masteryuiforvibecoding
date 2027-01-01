@@ -1,0 +1,10 @@
+import {Cv, P, rng} from './U0801LoadSeesaw';
+// Air terjun piksel 20 px, berlangkah 12 fps
+const S = 20, r = rng(963), C = 96, CL = Array.from({length: C}, () => ({v: 1 + Math.floor(r() * 2), o: Math.floor(r() * 60)})), NS = Array.from({length: C * 60}, () => r()), PL = ['#0b2f5e', '#12549a', '#1f86c9', '#49b9e2', '#9be4f2', '#ffffff'];
+const draw = (p: P, tt: number) => {
+  const n = Math.floor(tt * 120), c = p.c, px = (x: number, y: number, col: string, w = 1, h = 1) => { c.fillStyle = col; c.fillRect(x * S, y * S, w * S, h * S); }; px(0, 0, '#0a1f42', 96, 54); for (let i = 0; i < 60; i++) px((i * 31) % 96, (i * 17) % 30, (i + Math.floor(n / 10)) % 4 ? '#173a6b' : '#7fb8e6');
+  const edge = (x: number) => 6 + Math.round(3 * Math.sin(x * 0.17) + 2 * Math.sin(x * 0.41)); for (let x = 34; x < 96; x++) { const e = edge(x); for (let y = e; y < 46; y++) { const q = CL[x], k = NS[x * 60 + ((((y - n * q.v + q.o) % 60) + 60) % 60)], k2 = NS[((x >> 1) * 2) * 60 + ((((y - n + 7) % 60) + 60) % 60)], v = k * 0.55 + k2 * 0.45 + 0.1 * Math.sin(x * 0.5); px(x, y, PL[Math.min(5, Math.max(0, Math.floor(v * 5.4 - 0.2 + (y - e < 2 ? 2 : 0))))]); } px(x, e - 1, '#dff6ff'); px(x, e - 2, (x + Math.floor(n / 6)) % 5 ? '#1f4a7c' : '#9be4f2'); }
+  for (let x = 0; x < 34; x++) { const h = 15 + Math.round(4 * Math.sin(x * 0.3) + 3 * Math.sin(x * 0.13)) + Math.max(0, 8 - x * 0.0); for (let y = h + 8; y < 54; y++) px(x, y, ['#16315a', '#1b3d6e', '#122a4e'][(x * 3 + y * 5) % 3]); if (x > 28) for (let y = edge(34) + (34 - x) * 3; y < 50; y++) px(x, y, ['#234d80', '#1b3d6e', '#16315a'][(x + y * 3) % 3]); }
+  for (let y = 46; y < 54; y++) for (let x = 0; x < 96; x++) { const v = Math.sin((x - n * (y % 2 ? 0.2 : -0.2) * 1) * 0.5236 + y * 1.3); px(x, y, v > 0.6 ? '#9be4f2' : v > -0.2 ? '#2b93cf' : '#1763a8'); } for (let i = 0; i < 90; i++) { const u = (n + i * 7) % 20, x = 34 + ((i * 29) % 62), y = 46 - Math.round(Math.sin((u / 20) * Math.PI) * (2 + (i % 6))); if (u < 19) px(x + Math.round((i % 3 - 1) * u * 0.16), y, i % 3 ? '#ffffff' : '#bfeefa'); }
+};
+export const U0963PixelCascade = () => <Cv draw={draw} />;

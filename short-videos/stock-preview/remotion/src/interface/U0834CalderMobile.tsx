@@ -1,0 +1,12 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, P} from './U0801LoadSeesaw';
+type Nd = {L: number; R: number; d: number; k: number; ph: number; l: any; r: any};
+const S = (w: number, c: string, kind: number) => ({w, c, kind});
+const TREE: Nd = {L: 250, R: 430, d: 130, k: 1, ph: 0, l: {L: 130, R: 200, d: 110, k: -1, ph: 0.3, l: S(96, '#d6281f', 0), r: {L: 80, R: 110, d: 90, k: 2, ph: 0.1, l: S(52, '#111', 1), r: S(40, '#d6281f', 2)}}, r: {L: 230, R: 150, d: 120, k: -1, ph: 0.7, l: {L: 90, R: 150, d: 100, k: 1, ph: 0.5, l: S(70, '#111', 2), r: S(38, '#f0b323', 1)}, r: {L: 70, R: 120, d: 90, k: 2, ph: 0.9, l: S(56, '#d6281f', 1), r: S(34, '#111', 0)}}};
+const shape = (p: P, x: number, y: number, n: any, sx: number, off: boolean) => { const w = n.w, f = (k: number) => 0.3 + 0.7 * Math.abs(Math.cos(k)); p.at(x, y, 0, [f(sx), 1], () => { const c = off ? al('#1a1a1a', 0.08) : n.c; if (n.kind === 0) p.rect(-w, 20, w * 2, w * 1.3, w * 0.3, c); else if (n.kind === 1) p.circ(0, 20 + w, w, c); else p.curve([[0, 14], [w * 1.2, 20 + w * 0.5], [w * 0.7, 20 + w * 1.7], [-w * 0.6, 20 + w * 1.6], [-w * 1.1, 20 + w * 0.6]], c, null, 0, true); if (!off) [0, 1].forEach((q) => p.rect(-w * 0.45, 20 + w * (0.45 + q * 0.34), w * (q ? 0.55 : 0.85), w * 0.13, w * 0.06, al('#ffffff', 0.88))); }); p.line([[x, y], [x, y + 24]], off ? al('#1a1a1a', 0.08) : '#111', 4); };
+const arm = (p: P, x: number, y: number, n: any, t: number, rot: number, off: boolean) => { if (n.w) return shape(p, x, y, n, rot, off); const c = off ? al('#1a1a1a', 0.08) : '#111', a = rot * 0 + Math.sin(TAU * (t * n.k + n.ph)) * 0.95, k = Math.cos(a), tl = wave(t, 2, n.ph) * 0.05, y2 = y + n.d, lx = x - n.L * k * Math.cos(tl), ly = y2 - n.L * Math.sin(tl) + 26, rx = x + n.R * k, ry = y2 + n.R * Math.sin(tl) + 26; p.line([[x, y], [x, y2]], c, 4); p.curve([[lx, ly], [x - n.L * k * 0.5, y2 - 6], [x, y2], [x + n.R * k * 0.5, y2 - 6], [rx, ry]], null, c, 8); p.circ(x, y2, 9, c); arm(p, lx, ly, n.l, t, a * 1.3 + n.ph * 2, off); arm(p, rx, ry, n.r, t, a * 1.3 + n.ph * 3, off); };
+const draw = (p: P, t: number) => {
+  p.bg('#ffffff', '#f0efec'); p.rect(0, 920, 1920, 160, 0, p.lin(0, 920, 0, 1080, '#dcdad5', '#efede9')); p.glow(400, 200, 900, '#ffffff', 1);
+  p.at(120, 46, 0, 1, () => arm(p, 900, -60, TREE, t, 0, true)); arm(p, 900, -60, TREE, t, 0, false); p.shade(900, 985, 560, 34, 0.14, '#222');
+};
+export const U0834CalderMobile = () => <Cv draw={draw} />;

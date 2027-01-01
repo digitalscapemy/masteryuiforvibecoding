@@ -1,0 +1,7 @@
+import {TAU, wave} from '../lib';
+import {al, Cv, P} from './U0801LoadSeesaw';
+const draw = (p: P, t: number) => {
+  p.bg('#ffffff', '#f4f2ee'); const N = 27, R = 400, CX = 1190, CY = 530; p.shade(CX, 985, 470, 30, 0.2, '#20160c'); for (let i = N - 1; i >= 0; i--) { const v = (i + 0.5) / N * 2 - 1, y = CY + v * R, w = R * Math.sqrt(1 - v * v), o = 92 * Math.sin(TAU * (t - i * 0.045)) * Math.sin(Math.PI * (i + 0.5) / N), h = 19, tl = w * 0.17, or = i % 9 === 4, c = or ? '#ff6a1f' : '#111111', X = CX + o; p.c.beginPath(); p.c.moveTo(X - w, y); p.c.lineTo(X - w, y + h); p.c.ellipse(X, y + h, w, tl, 0, Math.PI, 0, true); p.c.lineTo(X + w, y); p.c.closePath(); p.pen(or ? '#ff6a1f' : '#ffffff', c, 4); p.clip(() => { p.c.beginPath(); p.c.moveTo(X - w, y); p.c.lineTo(X - w, y + h); p.c.ellipse(X, y + h, w, tl, 0, Math.PI, 0, true); p.c.lineTo(X + w, y); p.c.closePath(); }, () => { for (let k = 0; k < 24; k++) { const a = 0.05 + k * 0.045, x = X + Math.cos(a) * w, yy = y + Math.sin(a) * tl; p.line([[x, yy - 4], [x, yy + h + 4]], or ? al('#ffffff', 0.7) : '#111111', 1 + (1 - k / 24) * 3.4); } }); p.ell(X, y, w, tl, 0, or ? '#ff8a4a' : '#ffffff', c, 4); p.c.beginPath(); p.c.ellipse(X, y, w * 0.82, tl * 0.82, 0, 0.2, 1.3); p.pen(null, al(c, 0.5), 3); }
+  for (let k = 0; k < 9; k++) p.rect(210, 400 + k * 32, 60 + 130 * (0.5 + 0.5 * wave(t, 1, -k * 0.11)), 8, 4, k === 4 ? '#ff6a1f' : '#111111');
+};
+export const U0989SlicedSphere = () => <Cv draw={draw} />;
