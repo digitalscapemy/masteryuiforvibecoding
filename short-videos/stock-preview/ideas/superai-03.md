@@ -1,0 +1,52 @@
+# superai-03: cip, wafer, pemproses, pengiraan (Z0101–Z0150)
+
+- Z0101-WaferStepper: mesin litografi mendedah wafer petak demi petak | pentas melangkah, pancaran turun | bilik bersih kuning | isometrik | isometrik | kuning, putih, kelabu | atas kiri
+- Z0102-IngotPull: jongkong hablur silikon ditarik dari leburan | jongkong berputar dan naik | relau | keratan rentas | keratan rentas | jingga, kelabu, arang | kanan
+- Z0103-FinTransistor: transistor bersirip skala nano | elektron mengalir melalui sirip | nano | tiga suku | 3D faset | teal, tembaga, putih | atas
+- Z0104-GoldWireBond: dawai emas dijahit dari die ke kaki cip | kapilari naik turun melengkung dawai | meja pengikat | makro | makro realistik | emas, hijau tua | atas
+- Z0105-ChipletPuzzle: ciplet meluncur masuk ke pakej | empat kepingan berkumpul dan berpisah | latar warna | atas | flat grafik | koral, navy, krim | tepi
+- Z0106-SystolicArray: tatasusunan sistolik bergelombang pepenjuru | nilai mengalir, sel menyala | grid | atas | visualisasi data | nila, limau | tepi
+- Z0107-SandToSilicon: pasir pantai mengalir jadi kiub silikon | butir jatuh membina bongkah | gurun surreal | sisi | canvas zarah | pasir, biru, perak | kanan
+- Z0108-EtchingBath: wafer dicelup dalam takungan warna | naik turun, warna filem bertukar | bangku basah | sisi | iridesen | ungu, hijau, kelabu | kanan
+- Z0109-SpinCoater: wafer berputar disalut cecair fotoresis | cecair merebak berpusar, titisan tercampak | mangkuk putaran | atas | makro realistik | amber, perak | sudut
+- Z0110-EuvMirrors: pancaran ungu melantun antara cermin lengkung | denyut cahaya bergerak cermin ke cermin | ruang vakum | sisi | optik gelap | ungu, hitam, perak | kiri atas
+- Z0111-TinDroplets: titisan timah dipancar laser jadi plasma | titisan jatuh sebaris, kilat bulat | vakum | makro sisi | fotografi kelajuan tinggi | biru gelap, putih, merah | kiri
+- Z0112-ProbeNeedles: jarum kuar menyentuh pad die | jarum turun serentak, pad menyala | stesen ujian | makro atas | makro realistik | tembaga, ungu | tengah
+- Z0113-HeatSinkBreeze: sirip penyejuk aluminium ditiup angin | garis udara sejuk ke panas lalu sirip | studio | tiga suku | render produk | perak, biru, merah | atas
+- Z0114-VacuumTubes: deretan tiub vakum berfilamen | filamen menyala bergelombang | casis lama | depan | retro still life | jingga, walnut, hitam | atas
+- Z0115-RelayClicks: geganti elektromekanikal membuat logik | angker tertarik, sentuhan tertutup | panel | sisi | flat mekanikal | hijau pudar, tembaga, krim | atas
+- Z0116-CoreMemoryWeave: cincin ferit dianyam dawai tembaga | arus memilih satu cincin bergilir | bingkai | makro | tenunan dawai | hitam, tembaga, merah | tepi
+- Z0117-PhotonicRings: gelang pandu gelombang cahaya atas cip | cahaya berkeliling gelang dan berpindah | cip foton | atas | garis cahaya | merah, putih, arang | kanan
+- Z0118-CrossbarGrid: palang silang dawai dengan sel memristor | sel bertukar rintangan, arus turun | nano | isometrik | isometrik | pic, biru, ungu | atas
+- Z0119-MemoryElevator: memori bertingkat dengan lif data | lif kecil naik turun antara tingkat | menara cip | keratan rentas | keratan rentas | krim, biru, jingga | kanan
+- Z0120-LogicGateLine: litar get logik bersambung | denyut melalui bentuk get | kertas putih | rata | line art | putih, hitam, merah | atas
+- Z0121-ClockTree: pokok jam bercabang H | denyut tiba serentak di semua hujung | satah | atas | fraktal generatif | zamrud, emas | tiada
+- Z0122-SiliconLattice: kekisi hablur silikon bola dan batang | kekisi berputar | ruang | tiga suku | model molekul | biru kelabu, putih | kiri
+- Z0123-WaferHandler: lengan robot memindahkan wafer dari kotak | lengan memanjang, pusing, letak | bilik bersih | sisi | flat mekanikal | putih, biru, kuning | atas
+- Z0124-CeilingPods: pod wafer meluncur di rel siling | pod lalu pada rel, lampu bergerak | kilang cip | perspektif | perspektif satu titik | putih, kuning lembut | bawah
+- Z0125-IonImplant: pancaran ion ditanam dalam silikon | ion menembusi dan berhenti berlapis | vakum | keratan sisi | infografik bulat | hijau, merah jambu, navy | kiri
+- Z0126-JunctionDiode: simpang dua bahan dengan pembawa cas | bola cas bertemu dan memancar cahaya | hablur | sisi | gradien pastel | pic, biru, putih | atas
+- Z0127-MarbleAdder: penambah binari guli kayu | guli jatuh membalik suis | mainan | depan | mainan kayu | maple, biru, merah | kanan
+- Z0128-WaterLogic: litar logik air dalam tiub kaca | air warna mengalir dan bercampur | makmal | depan | cat air | sian, magenta, krim | kanan
+- Z0129-BrassEngine: enjin kira loyang bertiang roda | roda berputar berpilin | bengkel | depan | steampunk loyang | loyang, mahogani | kiri
+- Z0130-WaffleWafer: wafel berpetak disiram sirap | sirap mengisi petak seperti data | pinggan | atas | ilustrasi makanan | emas, coklat, biru telur | kanan
+- Z0131-ScarabChip: kumbang skarab membawa cip emas | sayap membuka, cip berkilau | panel hiasan | atas | art deco | biru lapis, emas, hitam | tepi
+- Z0132-EdgeConnector: jari emas kad masuk ke slot | kad turun, kilat menyapu jari emas | papan induk | dekat sisi | render produk | emas, hijau, hitam | atas
+- Z0133-SolderPearls: bola pateri mencair dan menjajarkan cip | bola berkilat membulat, cip turun | oven alir semula | makro sisi | makro realistik | perak, merah tua | atas
+- Z0134-TraceRouting: penghala litar automatik melukis jejak | jejak tumbuh antara pad | papan | atas | blueprint | biru, putih, sian | kanan
+- Z0135-CarbonNanotube: tiub nano karbon heksagon | tiub berputar, elektron meluncur dalam | nano | dalam tiub | jaring 3D | hitam, turquoise | tengah
+- Z0136-SpikingCores: cip neuromorf dengan teras berdetik | kilat merebak antara teras | papan hitam | atas | grid jubin | hitam, merah, kelabu | tepi
+- Z0137-LensCompute: kanta dan topeng mendarab cahaya | berkas menyempit dan mengembang | bangku optik | sisi | line art | navy, kuning, putih | atas
+- Z0138-PixelFab: kilang cip dengan tali sawat | cip bergerak, lampu kelip, asap | kilang | sisi | pixel art | ungu, kuning, sian | atas
+- Z0139-PapercutStrata: lapisan logam cip sebagai lurah kertas | cahaya turun melalui via | lurah | atas serong | papercut | lilac, teal, koral | tengah
+- Z0140-ExplodedPackage: pakej pemproses terurai berlapis | lapisan naik dan bercantum | studio | isometrik | exploded view | perak, hijau, biru | kanan
+- Z0141-WaferMoonrise: wafer silikon terbit seperti bulan | wafer naik turun, pantulan tasik | tasik gunung | jauh | landskap surreal | ungu, pic, perak | kiri
+- Z0142-NeonProcessor: papan neon pemproses berkaki | kaki menyala berlari keliling | dinding konkrit | depan | neon | kuning, biru, konkrit | kiri
+- Z0143-AntCarrier: semut mengangkat cip kecil | kaki berjalan, daun bergoyang | ranting | makro sisi | gouache | hijau, merah bata, emas | atas
+- Z0144-LinoSilicon: cip sebagai matahari atas ladang | sinar berputar, ladang beralun | desa | depan | linocut | merah, hitam, krim | atas tepi
+- Z0145-TapeReelFeeder: gegelung komponen menyuap pita | pita bergerak, muncung mengambil | mesin SMT | sisi | flat grafik | mint, jingga, navy | atas
+- Z0146-QuartzOscillator: hablur kuarza bergetar memberi denyut | hablur melentur, gelombang keluar | ruang gelap | depan | lutsinar hablur | putih, ungu pudar | kanan
+- Z0147-WaferDicing: bilah berlian memotong wafer | bilah berputar, air menyembur | mesin potong | makro | fotografi kelajuan tinggi | pelangi filem, kelabu | atas
+- Z0148-BreadboardBlink: papan roti litar dengan LED berlari | LED menyala berturutan | meja | atas | flatlay | putih, merah, hijau | kanan
+- Z0149-CircuitCarpet: permaidani bermotif jejak litar | motif berkilau dari pusat, jumbai bergoyang | lantai | atas | tenunan tekstil | merah delima, navy, krim | tiada
+- Z0150-ChipGlassRose: tingkap mawar daripada pelan lantai cip | segmen menyala berpusing | dinding gelap | depan | kaca warna | biru, emas, merah | sudut

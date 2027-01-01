@@ -1,0 +1,52 @@
+# superai-01: kelahiran kecerdasan (Z0001–Z0050)
+
+- Z0001-FlintSpark: dua batu api berlaga | batu bertembung, percikan jadi bintang | gua gelap | sisi | linocut | hitam, krim, jingga | atas
+- Z0002-CosmicEgg: telur kosmik berkulit plat | plat cangkerang terbuka, cahaya keluar | angkasa | depan | volumetrik gelap | nila, emas | kiri
+- Z0003-DataBigBang: letupan titik data dari satu titik | zarah memancar keluar tanpa henti | ruang kosong | depan | canvas zarah | putih, magenta, biru | tepi
+- Z0004-SeedCircuit: biji benih berakar jejak litar | akar tembaga memanjang, denyut mengalir | tanah | keratan rentas | keratan rentas | coklat, tembaga, hijau | kanan atas
+- Z0005-ChrysalisLight: kepompong kupu-kupu bersayap cahaya di dalam | berayun pada ranting, sayap bergerak | hutan lembut | dekat | gouache | hijau zaitun, pic | kanan
+- Z0006-FirstDrop: titisan pertama jatuh ke kolam gelap | riak bulat bertukar poligon | permukaan air | serong | makro minimal | biru dakwat, putih | atas
+- Z0007-PrimordialPond: kolam purba berisi gelembung membran | membran bercantum dan berputar | dataran lumpur | atas | cat air | hijau teal, oker | kanan
+- Z0008-DividingCell: satu sel membelah jadi dua | membran menggenting dan berpisah | medan mikroskop | dekat | mikroskop pendarfluor | hijau, ungu, hitam | sudut
+- Z0009-GeodeAwake: batu geod terbelah dengan hablur dalam | hablur menyala bergilir | pedestal | depan | low-poly | ungu, arang, pic | kiri
+- Z0010-PixelPlanet: planet kecil ditumbuhi pokok pertama | planet berputar, pokok tumbuh | angkasa piksel | depan | pixel art | biru, hijau limau, merah jambu | kanan
+- Z0011-OrigamiBloom: bunga kertas lipat terbuka dengan kiub cahaya | kelopak melipat keluar masuk | meja pastel | atas | origami | koral, krim, mint | kanan
+- Z0012-StellarNursery: tiang debu nebula melahirkan bintang | bintang menyala, debu hanyut | angkasa | jauh | canvas zarah | karat, teal, emas | kanan
+- Z0013-RobotHatchling: anak robot bulat dalam cangkerang telur pecah | menjenguk, kelip mata, antena goyang | jerami | depan | claymation | kuning, turquoise, krim | atas
+- Z0014-AmmoniteCode: fosil amonit dengan ruang bertitik data | ruang menyala berpilin dari pusat | batu kapur | depan | stipple titik | pasir, hitam, biru | kiri
+- Z0015-ClockworkTulip: bunga tulip mekanikal | kelopak loyang membuka, gear berputar | meja gelap | sisi | steampunk loyang | loyang, hijau botol | kiri
+- Z0016-ThoughtThreads: benang aliran lahir dari satu titik | benang beralun keluar seperti rambut cahaya | ruang krim | depan | garis generatif | krim, merah, navy | kanan
+- Z0017-IncubatorCube: kiub cahaya dalam kotak pengeram kaca | kiub bernafas, lampu pemanas berayun hangat | makmal mini | isometrik | isometrik | pic, teal, putih | atas
+- Z0018-VentBubbles: corong air panas dasar laut | kepulan dan buih bercorak naik | laut dalam | sisi | papercut | biru laut, jingga | kanan
+- Z0019-SparkFlask: kelalang kaca dengan nyahcas elektrik | arka, wap dan titisan beredar dalam tiub | makmal | depan | line art | putih, biru, merah | kanan
+- Z0020-MarbleEmerge: ikosahedron muncul dari bongkah marmar | serpihan terangkat, bentuk berputar | studio | tiga suku | 3D faset | putih, kelabu, emas | kiri
+- Z0021-DandelionNodes: bunga dandelion berbiji nod | biji terlepas ditiup angin | padang senja | sisi | siluet | ungu, jingga, hitam | kanan
+- Z0022-FractalInk: dendrit dakwat bercabang dari titisan | cabang menjalar keluar dan pudar | kertas basah | atas | dakwat | hitam, krim, vermilion | sudut
+- Z0023-LoomGenesis: alat tenun menghasilkan corak pertama | anak torak melintas, kain turun | bengkel | depan | tenunan tekstil | indigo, krim, kunyit | atas
+- Z0024-FrogspawnEyes: gumpalan telur katak jeli bernukleus bintik | nukleus berpusing, jeli bergetar | kolam | makro | makro lutsinar | hijau lumut, kuning | atas
+- Z0025-NeonSprout: papan neon tunas dengan dua daun | tiub menyala dari akar ke daun | dinding jubin | depan | neon | hijau, merah jambu, navy | kanan
+- Z0026-SparkPlugPlan: palam pencucuh dalam lukisan teknikal | arka menyala, garis dimensi dilukis | kertas pelan | sisi | blueprint | biru, putih, kuning | kanan
+- Z0027-PopUpTree: buku pop-up terbuka berpokok bulat cahaya | lapisan pokok berdiri, helaian bergoyang | meja | depan | papercut | merah bata, krim, hijau | atas
+- Z0028-GlassBlowpipe: gelembung kaca cair di hujung paip tiup | membesar, berputar, menyala | bengkel gelap | sisi | realistik gradien | jingga, hitam | kanan
+- Z0029-PolygonCampfire: unggun api berbentuk poligon | lidah api bertukar, percikan naik | padang salji malam | depan | low-poly | jingga, biru malam | atas
+- Z0030-SignalFromNoise: osiloskop bulat hingar jadi gelombang teratur | garis hingar bertukar sinus | panel instrumen | depan | retro CRT | hijau fosfor, kelabu | kanan
+- Z0031-TuringTape: pita kertas bertitik melalui kepala pembaca | pita bergerak, lengan menaip titik | meja mesin | sisi | flat mekanikal | kuning, merah, krim | atas
+- Z0032-CribMobile: mainan gantung buaian planet dan cip felt | berputar perlahan | bilik bayi | depan | felt lembut | pastel biru, kuning | bawah
+- Z0033-SilkCocoon: kokun sutera dipintal filamen | filamen melilit membentuk bujur | ranting | dekat | filamen halus | gading, perang, hijau tua | kiri
+- Z0034-TerrariumBuild: dunia voxel dalam balang kaca | blok tanah, pokok dan air naik turun | meja | isometrik | voxel | hijau, biru, kayu | kanan
+- Z0035-LavaNetwork: kerak basalt dengan rekahan lahar | cahaya lahar menjalar di rekahan | dataran lava | atas | tekstur Voronoi | hitam, merah, jingga | gelap sudut
+- Z0036-PianoFirstNote: satu kekunci piano ditekan | kekunci turun, gelung bunyi naik | piano | rendah serong | minimal grafik | hitam, putih, kuning | atas
+- Z0037-BubbleWand: gelembung sabun lahir dari gelung | selaput warna bergelora, gelembung terlepas | udara pagi | sisi | iridesen | biru muda, pelangi lembut | kiri
+- Z0038-BulbNest: sarang burung berisi mentol lampu | mentol menyala bergilir, daun bergoyang | dahan | depan | kolaj kertas | biru pucat, jerami, kuning | atas
+- Z0039-SporePuff: cendawan bola debu menyembur spora | topi mengempis, spora menyembur | lantai hutan | sisi | gouache | hijau tua, emas | atas
+- Z0040-TuringPattern: corak bintik dan jalur lahir dari medan kelabu | jalur bergerak dan bertukar | permukaan penuh | atas | simulasi corak | koral, teal tua | tiada
+- Z0041-LifeAutomaton: sel automaton hidup mati ikut jiran | pulsar dan pengayun bertukar generasi | grid | atas | grid jubin | hijau zaitun, kuning, hitam | tepi
+- Z0042-StitchSeedling: empat peringkat anak benih disulam | benang menjahit tunas berikutnya | kain linen | depan | sulaman | linen, hijau, merah | atas
+- Z0043-PhoenixGlass: burung api bangkit | cahaya menyapu sayap dan ekor | tingkap | depan | kaca warna | merah, jingga, biru | sudut
+- Z0044-MosaicTetrapod: ikan bersirip kaki naik ke darat | badan mengensot, air beralun jubin | pantai purba | sisi | mozek | terakota, aqua, krim | atas
+- Z0045-RobotWaking: robot kotak dengan mata mula menyala | mata terbuka, meter bergerak, sinar berputar | latar sinaran | depan | poster retro | merah, krim, teal | tepi
+- Z0046-PotterWheel: pasu tanah liat terbentuk di atas roda | dinding naik turun, roda berputar | studio tembikar | sisi | realistik gradien | terakota, kelabu hangat | kanan
+- Z0047-EphyraBuds: polip obor-obor melepaskan anak | cakera bergetar lalu berenang naik | laut gelap | sisi | bioluminesen | ungu, aqua, hitam | kanan
+- Z0048-FissionCascade: nukleus membelah berantai | neutron kena, belahan merebak berganda | latar rata | sisi | infografik bulat | krim, merah, biru | atas
+- Z0049-SparkWave: ombak besar berbuih jadi burung dan titik | ombak bergulung, burung terbang | laut | sisi | ukiyo-e | indigo, krim, merah | atas kanan
+- Z0050-ZoetropeBird: zoetrop berputar menghidupkan burung | dram bercelah berputar, burung mengepak | meja kayu | depan | stop-motion | kayu, hijau, krim | atas

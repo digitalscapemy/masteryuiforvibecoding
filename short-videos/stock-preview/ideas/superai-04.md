@@ -1,0 +1,52 @@
+# superai-04: pusat data, tenaga AI, penyejukan, fusion (Z0151–Z0200)
+
+- Z0151-StellaratorTwist: stellarator berpilin dengan gegelung | plasma mengalir dalam gelung berpilin | dewan gelap | tiga suku | jaring 3D | merah jambu, tembaga, hitam | sudut
+- Z0152-LaserIgnition: ratusan laser menumpu pada kapsul kecil | pancaran berdenyut ke pusat, kilat | kebuk sfera | depan | garis cahaya | biru, putih, hitam | tepi
+- Z0153-SubseaPod: kapsul data di dasar laut | ikan lalu, buih, lampu kelip | dasar laut | sisi | gouache | biru, kuning, pasir | atas
+- Z0154-MountainHall: dewan pelayan di dalam gunung | udara sejuk mengalir, lampu rak | gunung salji | keratan rentas | keratan rentas | biru salji, arang, jingga | atas
+- Z0155-HeatGreenhouse: haba pelayan memanaskan rumah hijau | udara hangat masuk, tanaman bergoyang | atap bandar | isometrik | isometrik | hijau, pic, putih | atas
+- Z0156-WarmVillage: paip haba menghidupkan kampung salji | denyut jingga dalam paip, asap dan salji | kampung | depan | papercut | biru malam, jingga, putih | atas
+- Z0157-ColdPlate: plat sejuk bersaluran mikro | cecair biru jadi merah berliku | studio | atas | makro lutsinar | biru, merah, akrilik | kanan
+- Z0158-WaterCurtain: tirai air penyejuk pada dinding berlubang | air mengalir, kabus | dinding luar | depan | simulasi air | aqua, konkrit, putih | kanan
+- Z0159-ReactorModule: reaktor modular kecil dalam silo | air beredar naik turun, teras menyala | bawah tanah | keratan rentas | infografik bulat | biru, kuning, kelabu | kanan
+- Z0160-FuelCellStack: timbunan sel bahan api terurai | plat renggang rapat, titisan air keluar | studio | isometrik | exploded view | hijau, perak, putih | kanan
+- Z0161-FlywheelVault: roda tenaga berat berputar dalam vakum | roda berputar, kilau bergerak | bilik bawah tanah | tiga suku | render produk | keluli, merah, kelabu | kiri
+- Z0162-MoltenSalt: dua tangki garam lebur panas dan sejuk | garam mengalir antara tangki | loji gurun | isometrik | voxel | jingga, biru, pasir | atas
+- Z0163-GravityBlocks: kren menyimpan tenaga dengan blok berat | blok diangkat dan diturunkan | padang | sisi | flat grafik | mustard, teal, krim | atas
+- Z0164-PumpedLakes: dua tasik atas bawah bersambung paip | air turun memutar turbin, naik semula | gunung | keratan rentas | cat air | biru, hijau sage, krim | atas
+- Z0165-TidalKites: layang-layang turbin berenang lapan | melayang bentuk lapan dalam arus | laut | bawah air | flat grafik | nila, aqua, kuning | atas
+- Z0166-OrbitBeam: panel solar orbit memancar tenaga ke bumi | panel berputar, pancaran berdenyut | orbit | jauh | angkasa realistik | hitam, biru, emas | kiri
+- Z0167-FrostLevitation: magnet terapung atas superkonduktor beku | terapung berputar, kabus sejuk melimpah | meja makmal | dekat | makro realistik | putih ais, hitam, emas | kanan
+- Z0168-FieldTransformer: pengubah kuasa dengan garis medan | garis medan berdenyut antara gegelung | latar kertas | depan | line art | krim, tembaga, biru | kanan
+- Z0169-CopperBusbars: palang bas tembaga membawa arus besar | cahaya arus meluncur sepanjang palang | lorong kuasa | perspektif | perspektif satu titik | tembaga, arang | tengah
+- Z0170-PowerOrgan: organ paip yang memainkan tenaga | paip menyala dan naik ikut irama | dewan | depan | surreal gradien | emas, ungu, biru | tepi
+- Z0171-RackCathedral: katedral gotik daripada rak pelayan | cahaya menyusur lengkung ke altar | nave | perspektif | garis generatif | nila, emas | tengah
+- Z0172-RackEqualizer: rak audio retro menunjuk beban kira | bar LED naik turun, tombol berputar | bilik kayu | depan | retro still life | walnut, hijau, amber | atas
+- Z0173-PenguinCooling: penguin berarak lalu stesen pelayan kutub | berjalan terhuyung, salji bertiup | Antartika | sisi | flat comel | biru ais, hitam, oren | atas
+- Z0174-DragonForge: naga meniup relau yang memberi kuasa cip | api menghembus, roda berputar | gua | sisi | ukiran kayu | krim, hitam, merah | atas
+- Z0175-SolarLeaf: daun dengan sel suria antara urat | cahaya menyapu, elektron turun tangkai | langit | makro | botani hibrid | hijau, biru suria | kanan
+- Z0176-AerostatTurbine: belon bercincin dengan turbin di langit | turbin berputar, awan lalu, tali tegang | awan | sisi | kolaj kertas | putih, merah, biru | kanan
+- Z0177-WaveBuoys: pelampung tenaga ombak turun naik | pelampung mengangguk ikut ombak | laut | sisi | ukiyo-e | biru prusia, krim, merah | atas
+- Z0178-MeterDisc: cakera meter elektrik berputar | cakera aluminium berputar, tanda lalu | kotak kaca | dekat | retro still life | hitam, perak, krim | kanan
+- Z0179-TeslaArcs: gegelung tesla memancar arka | arka bercabang berubah | makmal gelap | depan | canvas kilat | ungu, putih, tembaga | tepi
+- Z0180-CableBraider: mesin menjalin kabel kuasa | gelendong menari berselang, jalinan naik | kilang | atas | flat mekanikal | merah, kuning, biru, kelabu | sudut
+- Z0181-AislePlan: pelan aliran udara panas sejuk | anak panah udara mengalir antara rak | pelan | atas | blueprint | biru, merah, putih | kanan
+- Z0182-NeonPlug: papan neon palam dengan kilat | wayar menyala menuju palam | dinding jubin | depan | neon | hijau, kuning, ungu | kanan
+- Z0183-PixelDataFarm: ladang dengan kincir, rak dan lembu | bilah berputar, lampu kelip, lembu kunyah | desa | sisi | pixel art | biru langit, hijau, merah | atas
+- Z0184-SolarMosaic: panel lantai matahari dengan jubin tenaga | sinar jubin berputar warna | lantai | atas | mozek | emas, jingga, biru | tepi
+- Z0185-StitchPylons: menara talian disulam atas bukit felt | benang arus berlari antara menara | kain felt | depan | sulaman | hijau, krim, kuning | atas
+- Z0186-ClayReactor: loji kuasa tanah liat comel | wap gulung keluar, badan mengembang | bukit tanah liat | depan | claymation | pastel kuning, biru, merah | atas
+- Z0187-LiquidBattery: bateri kaca diisi cahaya cair | cecair naik turun beralun, buih | meja | depan | minimal kaca | limau, putih, kelabu | kanan
+- Z0188-ThermosiphonLoop: gelung cecair beredar sendiri | cecair panas naik, sejuk turun | dinding paip | depan | infografik paip | merah, biru, krim | kanan
+- Z0189-IceVault: bilik simpanan ais untuk penyejukan | kipas udara sejuk, bongkah ais berkilau | gudang ais | tiga suku | low-poly | biru ais, putih, navy | atas
+- Z0190-AquiferWells: telaga sejuk dan panas dalam lapisan tanah | air naik satu telaga, turun satu lagi | bawah tanah | keratan rentas | gradien berlapis | oker, biru, merah bata | atas
+- Z0191-SprayLagoon: kolam penyejuk dengan pancutan tersusun | pancutan mengembang, riak bertindih | loji | atas | landskap udara | teal, putih, konkrit | kiri
+- Z0192-PlasmaBottle: plasma dalam botol magnet | zarah berpilin ulang-alik antara cermin magnet | vakum | sisi | canvas zarah | ungu, jingga, hitam | atas
+- Z0193-AcceleratorRing: gelang pemecut zarah di bawah ladang | denyut berkeliling gelang | desa waktu senja | udara serong | landskap udara | hijau senja, putih, jingga | atas
+- Z0194-DecoTurbineHall: dewan turbin gaya deco | pemutar berputar, sinar menyapu | dewan | depan simetri | art deco | hijau, emas, krim | atas
+- Z0195-WireBirds: burung berbaris atas talian kuasa seperti not muzik | melompat bergilir, wayar melentur | langit petang | depan | siluet | pic, hitam, merah | bawah
+- Z0196-SteamCompute: lokomotif wap menarik gerabak pelayan | roda dan rod berputar, asap | padang | sisi | poster retro | merah, hijau tua, krim | atas
+- Z0197-HeatBalloons: belon udara diisi haba dari bumbung pelayan | belon mengembang dan naik berayun | bandar | sisi | gradien pastel | pic, lilac, kuning | atas
+- Z0198-HamsterWheel: hamster berlari dalam roda menjana mentol | roda berputar, mentol menyala | meja | sisi | 3D kartun lembut | krim, biru, kuning | kanan
+- Z0199-KelpTurbines: rumpai gergasi dengan turbin arus kecil | rumpai beralun, rotor berputar | hutan kelp | bawah air | siluet | hijau emas, teal tua | tengah
+- Z0200-SunDraper: kain suria digulung dari gelendong besar | kain panel terbuka beralun | gurun | tiga suku | simulasi kain | nila, emas, pasir | atas
