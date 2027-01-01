@@ -1,0 +1,51 @@
+# festive-13: bunga dan buah CNY (X0601–X0650)
+- X0601-PlumBranch: dahan bunga plum mei hua | kuntum mekar satu demi satu, kelopak gugur | latar kertas beras | sisi | dakwat cina | hitam, merah, krim | kiri
+- X0602-PeonyUnfold: bunga peoni besar berlapis | kelopak membuka dan menutup perlahan | ruang merah gelap | tiga suku atas | 3D lembut | merah jambu, maroon | kanan
+- X0603-NarcissusBowl: narsisus air dalam mangkuk batu kerikil | bunga mengangguk, riak air | meja tingkap pagi | sisi dekat | 3D seramik | putih, kuning, biru | kiri
+- X0604-KumquatTree: pokok kumquat berpasu | pokok berputar, buah berkilat | pentas bulat merah | isometrik | isometrik 3D | oren, hijau, merah | kiri
+- X0605-MandarinPeel: kulit limau mandarin terbuka berlingkar | kulit terbuka, ulas terserlah, tutup semula | latar oren pastel | hadapan | claymation 3D | oren, krim | kanan
+- X0606-PomeloRoll: limau bali pomelo diikat reben | bergolek pada landai berliku | rak kayu | sisi | kinetik 3D | hijau kuning, merah | kiri atas
+- X0607-LuckyBamboo: menara dracaena lingkaran tiga tingkat | berputar pada pasu | dinding hijau tua | hadapan | 3D berkilat | hijau, emas | kanan
+- X0608-PussyWillow: ranting willow berbulu perak | tunas berbulu pecah dari sarung | latar kelabu hangat | makro | makro bulu kanvas | perak, perang, merah | kanan
+- X0609-LotusLayers: teratai di kolam bertingkat | kelopak papercut buka, daun beralun | kolam malam | hadapan | papercut berlapis | merah jambu, teal | atas
+- X0610-PhalaenopsisSpray: orkid rama-rama berjurai | tangkai mengangguk, warna merebak | kertas putih | sisi | cat air | ungu, putih | kiri
+- X0611-CherryRaft: kelopak ceri hanyut menjadi rakit di sungai | arus membawa kelopak keliling batu | anak sungai | atas | top-down zarah | merah jambu, biru tua | tengah kanan
+- X0612-PeachValley: lembah pokok pic berbunga dengan sampan kosong | skrol lukisan bergerak, kabus lalu | pergunungan | panorama | lukisan skrol mineral | biru hijau, merah jambu | langit
+- X0613-MumDeco: kekwa emas berjejari | lapisan kelopak berputar berlawanan | panel hitam | hadapan simetri | art deco | emas, hitam | sekeliling
+- X0614-PomegranateJewel: delima merekah berbiji permata | dua belah terbuka, biji berkelip | latar teal | hadapan | low-poly 3D | merah, teal | kiri
+- X0615-PersimmonStrings: kesemak dikeringkan pada tali | tali berayun lembut | beranda kayu | hadapan | linocut | oren, indigo | tengah
+- X0616-LycheeBranch: gugusan laici | satu buah terkupas menampakkan isi | daun gelap | dekat | gouache | merah, putih, hijau | kanan
+- X0617-PineapplePop: nanas berguling tuah ong lai | nanas menari dengan denyut titik | panel warna | hadapan | pop art halftone | kuning, magenta, biru | kiri
+- X0618-CamelliaSnow: kamelia merah gugur sekuntum ke salji | bunga jatuh, salji tersembur | taman batu | sisi | cetakan blok kayu | merah, putih, indigo | atas
+- X0619-GladiolusSpire: gladiol tumbuh menegak | kuntum membuka dari bawah ke atas | latar merah | hadapan | garis emas | emas, merah | kiri kanan
+- X0620-CelosiaVelvet: balung ayam celosia berkerut baldu | lipatan beralun seperti karang | latar ungu tua | makro | felt fiber kanvas | magenta, emas | atas
+- X0621-ThreeFriends: pain, buluh dan plum tiga sahabat musim sejuk | angin lalu, salji turun | siluet di bukit | sisi | siluet | merah senja, hitam | langit
+- X0622-MagnoliaWallpaper: magnolia putih kertas dinding chinoiserie | burung kecil hinggap, kelopak membuka | dinding teal | hadapan | chinoiserie gouache | teal, putih, emas | tengah
+- X0623-AzaleaSteps: pasu azalea di anak tangga | bunga berkembang ikut anak tangga | tangga batu halaman | isometrik | isometrik 3D | merah jambu, kelabu | kanan
+- X0624-MarigoldMandala: hamparan bunga tahi ayam | gelang bunga berputar berselang | lantai | atas | top-down corak | kuning, oren, merah | penuh
+- X0625-LongevityPeach: pic panjang umur di dahan berawan | pic bergoyang, awan lalu | langit emas | sudut rendah | toon 3D | merah jambu, emas | kanan
+- X0626-WintersweetIce: wintersweet kuning dalam ais cair | ais mencair menitis dan membeku semula | pagi beku | makro | makro refraksi | kuning, biru ais | kiri
+- X0627-DahliaKaleido: dahlia dalam kaleidoskop | cermin berputar enam lipatan | abstrak | hadapan | kaleidoskop | merah, ungu, emas | penuh
+- X0628-LonganBowl: longan jatuh ke mangkuk | buah melantun satu satu | meja | sisi | pixel art | coklat, krim, merah | kiri
+- X0629-GourdVine: labu botol hulu pada sulur | sulur tumbuh melingkar | panel biru | hadapan | cloisonne enamel | biru, emas, hijau | kanan
+- X0630-WisteriaVeil: juraian wisteria | juntai beralun seperti tirai | pergola | sudut rendah | sulaman benang | ungu, hijau sage | bawah
+- X0631-BambooGrove: hutan buluh berlapis | batang bergoyang, sinar cahaya bergerak | laluan hutan | paras mata | paralaks kabus | hijau, emas | tengah
+- X0632-BambooShoot: rebung menolak keluar dari salji | tumbuh dan kelupas sarung | tanah bersalji | dekat rendah | time-lapse 3D | coklat, putih, hijau | kanan
+- X0633-PeaceApple: epal merah bersepuh daun emas | berputar, serpihan emas melekat | meja hitam | hadapan | lacquer maki-e 3D | merah, hitam, emas | kiri
+- X0634-AnthuriumHeart: anthurium hati merah berkilat | kelopak mendongak bergilir | latar merah jambu | hadapan | minimal flat vektor | merah, pink | kiri
+- X0635-CoralBonsai: bonsai permata jed dan batu karnelian | berputar atas dulang | almari gelap | hadapan | jed lut cahaya 3D | hijau jed, merah | kiri
+- X0636-WinterberryBokeh: beri musim sejuk ilex pada dahan | titis air menitis, bokeh bernafas | tingkap malam | dekat | bokeh realis | merah, emas, gelap | kanan
+- X0637-HyacinthRoots: bebawang lili air gondok wangi hyacinth dalam balang kaca | akar memanjang dalam air | ambang tingkap | sisi | keratan rentas | ungu, biru muda | kiri
+- X0638-LotusPod: kepala biji teratai | diurai dan dicantum, biji terapung | kertas teknikal | tiga suku | blueprint | biru, putih | kanan
+- X0639-OsmanthusDrift: bunga osmanthus kecil emas ditiup | ribuan kuntum membentuk pusaran | halaman senja | abstrak | zarah kanvas | emas, hijau gelap | kiri
+- X0640-FlowerBicycle: basikal kaunter bunga pasar tahun baru | roda berputar, jalan berlalu | jalan kedai | sisi | poster retro | merah, krim, hijau | atas
+- X0641-FloatingFlowerBoat: perahu kayu penuh pasu bunga kuning | perahu terapung, pantulan beralun | delta sungai | sudut tinggi | impasto lukisan minyak | kuning, hijau air | kanan
+- X0642-ApricotMarquetry: bunga aprikot mai kuning | kuntum tersusun dari kepingan kayu | panel kayu | hadapan | marquetry | madu, walnut, kuning | kiri
+- X0643-TangerineRun: limau tangerin dalam litar bola | bergolek, naik lif, turun semula | mesin mainan kayu | sisi | kinetik 3D | oren, kayu, merah | kanan atas
+- X0644-BromeliadRosette: bromeliad lingkaran | roset membuka dari tengah | latar gelap | atas | low-poly 3D | merah, hijau | kiri
+- X0645-RosetteWall: dinding kipas kertas berbentuk bunga | setiap roset berputar dan mengembang | dinding pesta | hadapan | kertas lipat 3D | merah, emas, pink | tengah
+- X0646-KusudamaBall: bola bunga kusudama | berputar, kelopak kertas buka | latar biru muda | hadapan | origami | merah, putih, emas | kiri
+- X0647-JujubeRiso: kurma merah jujube dan biji teratai | berputar jatuh dalam grid | abstrak | atas | risograph | merah, kuning, teal | penuh
+- X0648-CymbidiumLacquer: orkid rumput cymbidium | daun panjang melambai, kilau emas menyapu | panel lacquer hitam | hadapan | mother-of-pearl | hitam, emas, mutiara | kanan
+- X0649-FruitTower: menara buah persembahan | cahaya melalui kaca, buah menyala bergilir | tingkap | hadapan | kaca warna | oren, hijau, merah | tepi
+- X0650-SeasonWheel: cakera empat musim magnolia, teratai, kekwa, plum | roda berputar dan berhenti setiap musim | dinding krim | hadapan | paper quilling | pelbagai, krim | kanan
