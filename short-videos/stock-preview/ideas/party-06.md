@@ -18,7 +18,7 @@
 - C0266-TissueNest: kotak terbuka dengan kertas tisu dan cahaya | tisu beralun, bintang naik | lantai kayu | atas tegak | top-down gradient | pink pucat, emas | kiri
 - C0267-BagHop: beg kertas hadiah melompat beratur | melompat, tisu bergoyang | pentas warna | sisi | kartun garis tebal | oren, biru, hijau | atas
 - C0268-WashiRoll: gulungan pita washi membentang jalur | gulungan berputar bentangkan pita bercorak | papan putih | atas | grafik rata | pastel Jepun | kanan
-- C0269-RibbonLoom: mesin tenun reben jacquard | benang naik turun, torak melintas, reben keluar | bengkel tenun | 3/4 | isometrik mekanikal | nila, merah, gading | atas
+- C0269-GiftCoaster: hadiah menaiki roller coaster mini | gerabak naik turun gelung landasan | taman hiburan mainan | 3/4 | isometrik | cyan, magenta, kuning | atas
 - C0270-BoxTown: bandar daripada kotak hadiah | kereta kotak lalu, tudung terangkat seperti bumbung | bandar mini | isometrik | isometrik | pastel | kanan
 - C0271-RibbonPeak: gunung diikat reben dengan simpul di puncak | awan lalu, hujung reben berkibar | banjaran fajar | lebar | papercut berlapis | ungu, pic, merah | langit
 - C0272-WrappedPlanet: planet dibalut kertas hadiah | berputar, reben orbit beralun | angkasa | depan | 3D sfera canvas | merah, emas, navy | kiri
