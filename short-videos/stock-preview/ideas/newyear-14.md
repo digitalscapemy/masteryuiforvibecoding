@@ -6,23 +6,23 @@
 - N0655-SuitcaseBelt: Y suitcases with digit decals riding baggage carousel | tali pusing | lapangan terbang | depan | flat vector | mustard, teal | atas
 - N0656-PassportStamp: Y rubber stamp pressing digits on passport page | menekan, dakwat | meja | atas | risograph | biru, merah | tepi
 - N0657-JetWindow: aircraft cabin window with wing and sunrise above clouds | awan lalu, cahaya | kabin | dalam | gradient realism | pic, biru | kiri
-- N0658-SubwayMap: Y metro network diagram lines spelling digits with trains | tren bergerak | peta | atas | line art | putih, warna terang | bawah
+- N0658-HopscotchStone: Y hopscotch chalk grid with painted stone skipping between digits | batu melompat, rama-rama | halaman | atas | line art | konkrit, kapur pastel | bawah
 - N0659-SailRegatta: Y four sailing dinghies with digit sails | oleng ombak | laut | sisi | low-poly | turkuois, putih | atas
 - N0660-VintageCoupe: Y rear of vintage coupe with embossed digit number plate on coastal road | jalan surut, ekzos | pesisir | belakang | retro poster | hijau pudar, krim | atas
 - N0661-GantrySign: Y highway gantry signs with digits approaching in tail light traffic | gantri menghampiri | lebuh raya malam | pemandu | perspective vector | navy, hijau | tepi
 - N0662-ShoeLaces: Y sneaker lace weaving itself into digits | tali menganyam | lantai | atas | macro | putih, oren | bawah
-- N0663-TentRidge: glowing tent on ridge under turning milky way | bintang berputar | gunung | luas | canvas particles | indigo, jingga | atas
-- N0664-MountainGondolas: Y cable cars with digits crossing alpine valley | kabin bergerak | Alps | sisi | retro poster | biru, merah | atas
+- N0663-HammockPines: hammock rocking between two pines under circling star trails | buai berayun, bintang berputar | hutan | luas | canvas particles | indigo, jingga | atas
+- N0664-AirshipFleet: Y four zeppelin airships with digit hulls cruising above clouds | meluncur, kipas | langit | sisi | retro poster | biru, merah | atas
 - N0665-SlidingTiles: Y fifteen style sliding tile puzzle shifting into digits | jubin meluncur | meja | atas | top-down | hijau, koral | tepi
 - N0666-KnittingRows: Y knitting needles growing fabric with digit pattern | jarum menganyam, baris naik | pangkuan | dekat | knitted texture | merah, krim | penuh
 - N0667-EaselCanvas: Y paintbrush filling digits on studio easel | berus menyapu | studio | depan | watercolor | pelbagai cat | kiri
 - N0668-PianoRoll: Y piano roll notes forming digits falling onto keys | nota jatuh, kekunci tekan | sequencer | depan | flat vector | gelap, ungu | tepi
-- N0669-MarbleRun: wooden zigzag track with glass balls rolling down ramps | bola turun zigzag | bilik hobi | sisi | clay look | terakota, teal | kanan
+- N0669-YoyoTrick: glossy yoyo travelling down and up its string with spin | turun naik, pusing | studio | depan | clay look | terakota, teal | kanan
 - N0670-FishingBobber: fishing float dipping on misty lake at dawn | pelampung, riak | tasik | rendah | ink wash | kelabu, merah | atas
 - N0671-KiteQuartet: Y four diamond kites carrying digits with ribbon tails | melayang, ekor beralun | padang | bawah | papercut | biru, pelangi | bawah
 - N0672-PaperPlanePath: Y paper plane loops dashed trail into digits | kapal terbang menulis | kertas grid | depan | line art | putih, navy | atas
 - N0673-SubmarinePorts: Y yellow submarine cutaway with digit portholes | bebaling, buih | dasar laut | sisi | cross-section | kuning, teal | atas
-- N0674-LighthouseKeeper: lighthouse beam sweeping over ship and rocks | cahaya berpusing | pelabuhan | sisi | woodcut | biru tua, krim | kiri
+- N0674-PaddleSteamer: riverboat with turning stern paddle wheel and smoke stacks | roda dayung, asap | sungai | sisi | woodcut | biru tua, krim | kiri
 - N0675-TramAzulejo: Y hillside tram passing blue glazed tiles with digits | tram lalu | lorong curam | depan | mosaic | biru, kuning | penuh
 - N0676-RickshawStitch: decorated auto rickshaw rolling along garland road | roda, jumbai | jalan | sisi | embroidery | kuning, hijau, fuchsia | atas
 - N0677-BowlingStrike: Y bowling ball knocking pins with digits | bola gelek, pin jatuh bangun | lorong | depan | 3D render look | maple, merah | atas
@@ -32,20 +32,20 @@
 - N0681-HalfPipe: skateboard rolling alone across a half pipe with spin | berayun, pusing | taman skate | sisi | risograph | merah jambu, biru | atas
 - N0682-ClimbingWall: Y climbing holds bolted in digit shapes with swinging quickdraws | rope bergoyang, hold menyala | gim | depan | flat vector | kelabu, terang | tepi
 - N0683-BarbellPlates: Y loaded barbell with plates marked 20 and 28 lifting | naik turun, habuk | gim | depan | 3D render look | arang, kuning | atas
-- N0684-PoolFloats: Y inflatable digit floats drifting on swimming pool | terapung, kaustik | kolam | atas | 3D render look | aqua, merah jambu | tepi
+- N0684-TableTennis: Y table tennis balls with digits bouncing over a net in sequence | melantun bergilir | meja | sisi | 3D render look | hijau, oren | atas
 - N0685-ApertureReveal: Y camera iris blades opening to show digits | bilah membuka | dalam lensa | dekat | macro | hitam, ambar | tepi
 - N0686-PolaroidTrip: travel snapshots fluttering on a string map | foto bergoyang, pin | dinding | depan | paper collage | krim, pastel | tepi
 - N0687-SleeperTrain: countryside sliding past sleeper train window with tea glass | landskap lalu, sudu bergetar | koc | dalam | gouache | hijau, kayu | atas
 - N0688-DesertSidecar: motorcycle with sidecar crossing dunes at dusk | roda, habuk | gurun | sisi | silhouette | jingga, ungu | atas
 - N0689-CompassRose: antique compass rose engraving with swinging needle | jarum berayun, cincin putar | peta lama | atas | engraving | sepia | tepi
 - N0690-FlightArcs: dotted globe spinning with flight route arcs | glob berputar | angkasa | depan | canvas particles | biru, emas | kiri
-- N0691-ContainerStacks: Y container ship with stacks arranged as digits | kapal alun, kren | laut | isometrik | isometric | merah, biru | atas
+- N0691-ParkingBays: Y colourful cars parked in bays arranged as digits while one circles | kereta bergerak | tempat letak kereta | isometrik | isometric | asfalt, warna terang | tepi
 - N0692-GondolaCanal: moored gondolas nodding in quiet canal | oleng, pantulan | Venice | sisi | watercolor | pic, teal | atas
 - N0693-CamperPixels: Y camper van on endless road with digit mile boards | latar parallax | jalan desa | sisi | pixel art | senja | atas
 - N0694-BackpackPatches: Y sewn travel patches with digits on canvas backpack | jahitan berlari, zip bergoyang | beg | dekat | embroidery | khaki, oren | tepi
 - N0695-PaperBoatStream: fleet of folded paper boats drifting down a rain stream | hanyut, riak | longkang taman | atas | origami | biru, merah | tepi
 - N0696-BoardGamePath: Y board game path in digit shape with hopping pawn | pawn melompat | meja | isometrik | isometric | kuning, biru | tepi
 - N0697-ModelSprue: Y plastic model kit sprue with digits twisting free | digit tertanggal dan kembali | tikar potong | atas | 3D render look | kelabu, hijau | tepi
-- N0698-PinballRun: Y pinball machine bumpers flashing around digits | bola melantun | meja pinball | atas | neon | magenta, cyan | penuh
+- N0698-SlotRacers: Y slot car raceway bent into glowing digits with tiny racers | kereta berlumba | trek mainan | atas | neon | magenta, cyan | penuh
 - N0699-GalleonGlass: tall ship crossing waves in leaded coloured glass | kapal alun, cahaya | tingkap | depan | stained glass | biru, ambar | penuh
 - N0700-BicycleBell: bicycle handlebar basket with flowers and ringing bell rolling forward | loceng berdering, jalan lalu | lorong bunga | penunggang | engraving | hijau, krim | atas

@@ -5,7 +5,7 @@
 - N0604-HedgehogLeaves: Y hedgehog carrying autumn leaves shaped 2028 on its spines | berjalan, daun bergoyang | hutan | rendah | gouache | oker, hijau tua | atas
 - N0605-SeahorseCoral: Y seahorses wrapping tails around coral branches grown as digits | melentur, sirip bergetar | terumbu | depan | flat vector | ungu, koral | tepi
 - N0606-SnailTrail: Y snail leaving silver slime trail digits on a leaf | merayap, kilau bergerak | daun embun | dekat | makro | hijau malam, perak | bawah
-- N0607-FireflyMeadow: Y fireflies gathering into glowing digits over tall grass | berkumpul dan bersurai | padang malam | luas | canvas particles | hijau gelap, kuning | atas
+- N0607-PlanktonEels: Y garden eels swaying beneath glowing plankton specks gathered into digits | belut berayun, plankton berkumpul | dasar laut malam | luas | canvas particles | biru gelap, toska | atas
 - N0608-HamsterWheel: Y hamster running in wheel powering bulb sign 2028 | roda berputar, mentol menyala | bengkel | sisi | cutaway machine | merah bata, krim | atas
 - N0609-ToucanBranch: Y four toucans on a branch with digit chest feathers | menoleh, mengangguk | hutan hujan | depan | papercut | hitam, tropika | atas
 - N0610-DachshundSweater: Y stretchy dachshund in sweater knitted with digits | badan memanjang | karpet | sisi | knitted texture | merah jambu, navy | atas
@@ -24,7 +24,7 @@
 - N0623-MolePop: Y moles popping from garden holes wearing digit helmets | timbul tenggelam | lawn keratan | sisi | flat vector | hijau, coklat | atas
 - N0624-ChameleonTongue: chameleon changing colour and catching confetti with tongue | lidah meluncur, warna bertukar | dahan | sisi | mosaic | pelangi | atas
 - N0625-SealBalls: Y seals balancing beach balls marked with digits on noses | mengimbang, bola berputar | pentas ais | depan | clay look | biru, merah | atas
-- N0626-CrabSand: Y crab drawing digits in beach sand before tide erases them | menggores pasir, ombak | pantai | atas | top-down | pasir, turkuois | bawah
+- N0626-MantaShoal: Y shoal of manta rays gliding in formation as digits over reef | sayap mengepak, bayang | laut cetek | atas | top-down | turkuois, biru tua | bawah
 - N0627-DucklingPuddle: ducklings in rain boots splashing behind mother duck | berbaris, percikan | lorong hujan | sisi | crayon | kuning, biru | atas
 - N0628-LemurTails: row of ring tailed lemurs swaying striped tails on a log | ekor berayun bergilir | hutan kering | depan | embroidery | fuchsia, teal | atas
 - N0629-BearDen: bear sleeping in underground den while sprout opens above the snow | bernafas, tunas terbuka | sarang bawah tanah | keratan | cross-section | coklat, putih | atas

@@ -4,7 +4,7 @@
 - N0753-RingedPlanet: Y digits orbiting as ring around striped planet | mengorbit depan belakang | angkasa | depan | 3D render look | pic, ungu | tepi
 - N0754-StarSwirl: Y spiral galaxy arms condensing into digits of stars | pusaran, kumpul | angkasa | luas | canvas particles | ungu, biru | tepi
 - N0755-MarsDome: crops and water tank under pressurised dome on red planet | kipas, tumbuh | Marikh | keratan | cross-section | merah, hijau | atas
-- N0756-RouterMill: Y milling spindle carving digits into metal plate with coolant chips | spindle bergerak, serpihan | bengkel | isometrik | isometric | putih, oren | tepi
+- N0756-PickPlace: Y pick and place machine head setting microchips on board as digits | kepala bergerak, cip diletak | kilang elektronik | isometrik | isometric | hijau, oren | tepi
 - N0757-CircuitPulse: Y circuit board traces routing digits with pulses | nadi elektrik | papan litar | atas | line art | hijau, emas | tepi
 - N0758-HelixCode: Y double helix rotating beside base pair digits | heliks berputar | makmal | sisi | 3D render look | teal, magenta | atas
 - N0759-ElementTiles: Y periodic table tiles flipping up digits | jubin berbalik | carta | depan | flat vector | pastel sains | penuh
@@ -18,10 +18,10 @@
 - N0767-RadarBlips: Y radar sweep lighting up digits blips | sapuan berputar | konsol | atas | vector phosphor | hijau teal | penuh
 - N0768-OrbitalClouds: electron orbital lobes morphing around nucleus | lobus bertukar | kuantum | depan | canvas particles | ungu, emas | tepi
 - N0769-IronFilings: Y iron filings turning along field lines to shape digits | serbuk berpusing | kertas | atas | canvas particles | putih, arang | penuh
-- N0770-PrismBench: white beam through prism splitting to coloured bands | prisma berpusing | meja optik | atas | gradient realism | hitam, spektrum | tepi
+- N0770-LensFocus: optical lenses sliding along a rail converging coloured beams | kanta bergerak, sinar menumpu | meja optik | sisi | gradient realism | hitam, spektrum | tepi
 - N0771-PixelLaunch: Y pixel rocket lifting off past digit clouds | roket naik | pelancaran | sisi | pixel art | biru, jingga | tepi
-- N0772-FlipDots: Y flip disc display turning digits | cakera berbalik gelombang | papan | depan | halftone dots | hitam, kuning | penuh
-- N0773-PunchedCard: Y vintage punched card with holes forming digits fed through reader | kad bergerak, lampu | pengira lama | depan | retro poster | krim, biru | atas
+- N0772-TrivisionSlats: Y rotating three sided slats turning picture to digits | bilah segi tiga berpusing | papan iklan | depan | halftone dots | hitam, kuning | penuh
+- N0773-FloppyDisks: Y floppy disks with digit labels sliding into drive | disket masuk keluar, lampu | komputer lama | depan | retro poster | krim, biru | atas
 - N0774-TapeReels: mainframe cabinet tape reels spinning with blinking lamps | gelendong | bilik komputer | depan | risograph | teal, oren | atas
 - N0775-SolarSail: solar sail probe unfolding and tilting near the sun | layar membuka | angkasa | sisi | origami | emas, hitam | kiri
 - N0776-AsteroidDigits: Y tumbling asteroids carved as digits with mining sparks | berguling | tali asteroid | depan | low-poly | kelabu, jingga | atas
@@ -29,16 +29,16 @@
 - N0778-ObservatoryDome: observatory dome slit opening toward shooting stars | kubah berpusing | puncak bukit | sisi | woodcut | biru tua, kuning | kanan
 - N0779-GasGiantBands: banded gas giant clouds swirling with storm spot | jalur mengalir | angkasa | dekat | watercolor | pic, biru | kiri
 - N0780-TimeCapsule: Y buried steel capsule opening with digits inside | kapsul terbuka | tanah | keratan | cross-section | tanah, perak | atas
-- N0781-SkyGardens: floating garden towers linked by sky bridges | pod terbang, awan | bandar masa depan | luas | papercut | mint, pic | atas
+- N0781-KelpCity: domed underwater city among giant seaweed with pods | pod bergerak, rumpai beralun | laut | luas | papercut | mint, pic | atas
 - N0782-VacuumTrain: capsule train in glass vacuum tube | kapsul meluncur | bawah laut | sisi | gradient realism | teal, putih | atas
 - N0783-ParcelDrone: quadcopter lowering parcel to balcony pad | turun, bilah | kediaman | sisi | flat vector | kuning, biru | kanan
 - N0784-HelioFlowers: solar panel flowers opening petals with sun | kelopak mengikut matahari | padang | sisi | origami | biru, kuning | atas
 - N0785-CrystalGrowth: Y mineral crystals sprouting into digits under light | kristal tumbuh | batu | depan | 3D render look | ametis, teal | atas
 - N0786-VoxelWaves: Y field of cubes rising in waves to show digits | kiub naik turun | abstrak | isometrik | isometric | ungu, pic | penuh
-- N0787-FiberTips: Y fibre optic tips glowing as digits | denyut cahaya | gelap | dekat | macro | biru, putih | tepi
+- N0787-InkCapsules: Y electronic paper microcapsules flipping pigment to show digits | pigmen bertukar | paparan | dekat | macro | kelabu kertas | tepi
 - N0788-LoadingYear: Y progress bar filling beneath outlined digits | bar penuh, digit terisi | skrin | depan | flat vector | putih, biru | atas
 - N0789-StaticSphere: van de graaff globe lifting silk streamers with static sparks | reben terangkat, percikan | makmal lama | depan | engraving | tembaga, krim | kiri
-- N0790-PendulumWave: row of pendulums drifting in and out of phase | ayunan gelombang | makmal | depan | gradient realism | gelap, warna | atas
+- N0790-TuningForks: row of tuning forks ringing with expanding sound rings | getaran, gelang bunyi | makmal | depan | gradient realism | gelap, warna | atas
 - N0791-NanoHexes: Y hexagonal nanobots docking into digits | dok dan pisah | mikroskopik | atas | hexagon mosaic | biru, hijau | penuh
 - N0792-CosmicRoseGlass: planets and comet arranged in rose window | roda berpusing | tingkap | depan | stained glass | biru, ruby | penuh
 - N0793-MissionPatch: Y embroidered space mission patch with digits and orbit | jahitan, roket mengorbit | kain | dekat | embroidery | navy, merah | tepi
