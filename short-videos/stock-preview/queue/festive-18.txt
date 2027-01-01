@@ -1,0 +1,10 @@
+X0851-FoldedSnowflakeCut
+X0852-WindowButterflyCut
+X0853-CobaltVaseTurn
+X0854-WheelThrownBowl
+X0855-DragonKilnFire
+X0856-CeladonCrackle
+X0857-PlateWallSpin
+X0858-GaiwanStack
+X0859-SilkBoltCascade
+X0860-DancingRibbon
