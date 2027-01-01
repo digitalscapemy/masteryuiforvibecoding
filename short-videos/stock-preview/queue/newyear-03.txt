@@ -18,3 +18,13 @@ N0117-SilverFiligree
 N0118-IronFilings
 N0119-HoloFoil
 N0120-AnodizedTitanium
+N0121-GlassMarbles
+N0122-OpalInlay
+N0123-GemScatter
+N0124-GoldCasting
+N0125-FrostedPane
+N0126-DamascusSteel
+N0127-NutsBolts
+N0128-MirrorShards
+N0129-AmberResin
+N0130-PatinaMonument
