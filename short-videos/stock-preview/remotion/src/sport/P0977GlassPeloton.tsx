@@ -1,0 +1,19 @@
+import React from 'react';
+import {TAU, useT, wave} from '../lib';
+import {arr, Bike, mod, P2, rnd, S, sh} from './kit1720';
+
+/** Kaca warna: tiga basikal plumbum di bawah matahari permata, sapuan cahaya merentas setiap kepingan. */
+const LD = '#17141c';
+export const P0977GlassPeloton: React.FC = () => {
+  const t = useT(), lit = (x: number, y: number, e = 0) => { const q = mod(t - (x + y * 0.5) / 2600), g = Math.exp(-(((Math.min(q, 1 - q)) / 0.09) ** 2)); return -0.16 + 0.44 * g + 0.07 * wave(t, 2, e); };
+  const pc = (p: P2[], c: string, k: React.Key, e = 0) => { const x = p.reduce((a, b) => a + b[0], 0) / p.length, y = p.reduce((a, b) => a + b[1], 0) / p.length; return <path key={k} d={'M' + p.map((q) => q.map((v) => v.toFixed(1)).join(' ')).join('L') + 'Z'} fill={sh(c, lit(x, y, e))} stroke={LD} strokeWidth={9} strokeLinejoin="round" />; };
+  const SX = 960, SY = 400, NR = 20, at = (r: number, a: number): P2 => [SX + r * Math.cos(a), SY + r * Math.sin(a)], hill = (x: number) => 700 - 60 * Math.sin(x / 420 + 0.6), hl2 = (x: number) => 812 - 20 * Math.sin(x / 300 + 2);
+  const RS = [150, 290, 470, 700, 1180], BL = ['#2f6fd0', '#3f9fe0', '#2450a8', '#5fc0e8', '#3a56c8'], WR = ['#ffb52e', '#ff8a2a', '#ffd35c', '#f2622a'];
+  return <S bg={LD}>
+    {arr(4, (j) => arr(NR, (i) => { const a = (i / NR) * TAU + (j % 2 ? TAU / NR / 2 : 0), b = a + TAU / NR, o = rnd(i * 7 + j, 1, (r) => r())[0]; return pc([at(RS[j], a), at(RS[j + 1], a + (j % 2 ? -1 : 1) * TAU / NR / 4), at(RS[j + 1], b + (j % 2 ? -1 : 1) * TAU / NR / 4), at(RS[j], b)], j < 2 ? WR[(i + j * 2) % 4] : j === 2 ? ['#ff9f7a', '#f77f9a', '#c96fc8'][i % 3] : BL[(i * 2 + j) % 5], `${j}-${i}`, o); }))}
+    {arr(10, (i) => pc([[SX, SY], at(150, (i / 10) * TAU), at(150, ((i + 0.5) / 10) * TAU), at(150, ((i + 1) / 10) * TAU)], i % 2 ? '#ffe680' : '#ffd23f', 's' + i, i / 10))}<circle cx={SX} cy={SY} r={54} fill={sh('#fff3b0', 0.2 + 0.15 * wave(t, 2))} stroke={LD} strokeWidth={9} />
+    {arr(13, (i) => { const x = i * 160 - 80, e = x + 160; return <g key={'h' + i}>{pc([[x, hill(x)], [(x + e) / 2, hill((x + e) / 2) - 26], [e, hill(e)], [e, hl2(e)], [x, hl2(x)]], ['#2f9a5a', '#57b84a', '#1f7a56', '#8fcf4a'][i % 4], 'a', i / 13)}{pc([[x, hl2(x)], [e, hl2(e)], [e - 40, 1100], [x - 40, 1100]], ['#8a4fc0', '#5f3aa8', '#b06ad0', '#6f4ac0'][(i * 3) % 4], 'b', i / 7)}{pc([[x - 20, 930], [e - 20, 930], [e - 40, 1100], [x - 40, 1100]], ['#c0392f', '#e0632a', '#a8283a'][i % 3], 'c', i / 5)}</g>; })}
+    {[[430, 918, 1.28, '#e8323a', 0], [970, 930, 1.42, '#ffd23f', 0.3], [1510, 918, 1.28, '#2fb5d8', 0.6]].map(([x, y, s, c, p], i) => { const W3 = (cx: number) => arr(10, (k) => { const a = ((k / 10) * 360 + t * 360 * 2) * Math.PI / 180, b = a + TAU / 10, R = 92; return <path key={cx + '-' + k} d={`M${cx} 0L${cx + R * Math.cos(a)} ${R * Math.sin(a)}A${R} ${R} 0 0 1 ${cx + R * Math.cos(b)} ${R * Math.sin(b)}Z`} fill={sh(k % 2 ? '#bfe9f5' : '#7fc6e8', lit((x as number) + cx, 760, k / 10))} stroke={LD} strokeWidth={4} />; }); return <g key={i}><Bike x={x as number} y={y as number} s={s as number} kind="road" noWheel k={t * 360 * 2 + (p as number) * 360} c={{f: LD, tire: LD, rim: LD, sp: LD, seat: LD, bar: LD, metal: LD}} back={<g>{W3(-119)}{W3(127)}{[-119, 127].map((cx) => <g key={cx}><circle cx={cx} r={95} fill="none" stroke={LD} strokeWidth={12} /><circle cx={cx} r={15} fill={sh(c as string, 0.1)} stroke={LD} strokeWidth={6} /></g>)}<path d="M-50 -112L96 -122L4 16Z" fill={sh(c as string, lit(x as number, 640))} /><path d="M-119 0L-50 -112L0 20Z" fill={sh(c as string, lit((x as number) - 90, 700) - 0.1)} /></g>} /></g>; })}
+    <rect x={12} y={12} width={1896} height={1056} fill="none" stroke={LD} strokeWidth={26} /><rect x={28} y={28} width={1864} height={1024} fill="none" stroke="#5a5566" strokeWidth={3} />
+  </S>;
+};

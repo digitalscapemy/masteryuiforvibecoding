@@ -8,3 +8,13 @@ P0957-BauhausAssemble
 P0958-ChainringDots
 P0959-SeventiesStripes
 P0960-MemphisVelo
+P0961-OneLineBike
+P0962-QuilledWheel
+P0963-IsoTownRace
+P0964-SpringToyTrack
+P0965-CrankieScroll
+P0966-TransitLines
+P0967-PowerSkyline
+P0968-FingerprintTrail
+P0969-StageTiles
+P0970-CogTessellation
