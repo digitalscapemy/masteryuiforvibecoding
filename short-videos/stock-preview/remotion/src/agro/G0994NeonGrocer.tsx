@@ -1,0 +1,21 @@
+// @ts-nocheck
+import React from 'react';
+import {W, H, TAU, mulberry32} from '../lib';
+import {Scene, mk, sin, floor, fr, ss, win, mix, al, LG, M, E, R, L, at, glow, N, once, rn, fill, vig} from './G0801CaneRollers';
+
+/* papan neon sayur pada dinding bata, pantulan jalan basah */
+const P2 = (d) => new Path2D(d);
+const SG = [
+  [300, 250, [['#ff3d5a', 'M0-70C60-96 120-60 116 6C112 72 58 104 0 100C-58 104-112 72-116 6C-120-60-60-96 0-70Z'], ['#5dff6a', 'M0-70L-44-104M0-70L44-104M0-70L-60-64M0-70L60-64M0-70L6-120'], ['#ffb3c0', 'M-76-14C-72-40-54-52-40-52']]],
+  [300, 590, [['#ff8a1f', 'M-96-52C-60-84-20-70-6-40L96 92C70 90-40 60-96 20C-116 0-114-34-96-52ZM-50-8L-22-26M-6 26L20 8M34 52L54 38'], ['#5dff6a', 'M-96-52C-140-60-150-100-140-116M-96-52C-116-96-96-124-84-130M-96-52C-150-40-166-60-172-74']]],
+  [1620, 260, [['#ffe03a', 'M0-116C44-100 52-30 46 30C42 70 20 92 0 96C-20 92-42 70-46 30C-52-30-44-100 0-116ZM-42-50H42M-48-10H48M-46 30H46M-16-108V92M16-108V92'], ['#5dff6a', 'M0 108C-60 100-92 40-86-36C-64-10-54 20-46 50M0 108C60 100 92 40 86-36C64-10 54 20 46 50']]],
+  [1620, 600, [['#b86aff', 'M-20-70C10-90 50-70 62-30C80 30 70 96 0 104C-76 104-96 40-72-6C-58-34-44-54-20-70Z'], ['#5dff6a', 'M-20-70L-62-84M-20-70L-34-32M-20-70L16-44M-20-70L32-90M-20-70C-16-100 0-118 20-124'], ['#e6ccff', 'M-50 30C-50 60-36 78-20 82']]],
+  [700, 170, [['#ff3dbe', 'M-104-30C-60 40 30 64 112 30C60 20 0-10-50-56C-70-74-110-62-104-30Z'], ['#5dff6a', 'M-84-64C-96-84-96-104-84-118']]],
+  [1220, 170, [['#3df0ff', 'M-100 10C-100-60-50-92 0-92C50-92 100-60 100 10C60 24-60 24-100 10ZM-30 20C-34 60-38 84-30 96H30C38 84 34 60 30 20'], ['#ffffff', 'M-54-30A12 12 0 1 0-53-30M10-58A12 12 0 1 0 11-58M50-16A10 10 0 1 0 51-16']]]].map(([x, y, l]) => [x, y, l.map(([k, d]) => [k, P2(d)])]);
+const on = (t, i) => { const u = fr(t - i / 6), b = ss(0, 0.02, u) * 0.6 + ss(0.035, 0.045, u) * 0.4 - 0.55 * win(u, 0.02, 0.026, 0.03, 0.038); return (0.1 + 0.9 * b * (1 - ss(0.86, 0.9, u))) * (0.95 + 0.05 * sin(TAU * (t * 40 + i * 0.3))); };
+const BG = (c) => { fill(c, '#1a0d12'); const r = mulberry32(4); for (let j = 0; j < 25; j++) for (let i = -1; i < 21; i++) { const x = i * 98 + (j % 2) * 49, y = j * 33; if (y > 800) continue; R(c, x + 3, y + 3, 92, 27, mix(['#4a2026', '#5a2a2c', '#3f1c24', '#52252c'][floor(r() * 4)], '#1a0d12', r() * 0.3), 3); L(c, x + 5, y + 5, x + 92, y + 5, 'rgba(255,190,180,0.06)', 2); } R(c, 0, 800, W, 26, '#2a2230'); R(c, 0, 824, W, 256, LG(c, 0, 824, 0, H, '#17121f', '#0c0a14')); SG.forEach(([x, y]) => { [-60, 60].forEach((d) => { R(c, x + d - 4, y - 6, 8, 12, '#5a5560'); }); L(c, x, y + 100, x, 800, 'rgba(10,6,10,0.5)', 4); }); R(c, 560, 330, 800, 330, 'rgba(0,0,0,0.16)', 20); };
+const sign = (c, t, i) => { const [, , l] = SG[i], o = on(t, i); l.forEach(([k, p]) => { c.strokeStyle = al(k, 0.1 * o); c.lineWidth = 46; c.stroke(p); c.strokeStyle = al(k, 0.16 * o); c.lineWidth = 26; c.stroke(p); c.strokeStyle = mix('#3a3038', k, 0.25 + 0.75 * o); c.lineWidth = 10; c.stroke(p); c.strokeStyle = mix('#5a4f58', '#ffffff', 0.1 + 0.85 * o); c.lineWidth = 3.8; c.stroke(p); }); };
+const RF = once(() => mk(W, 260, 0.5));
+const DRAW = (c, t) => { SG.forEach(([x, y, l], i) => { const o = on(t, i); glow(c, x, y, 420, l[0][0], 0.38 * o); at(c, x, y, 0, 1, () => sign(c, t, i)); }); const s = RF(); s.clearRect(0, 0, W, 260); s.save(); SG.forEach(([x, y, l], i) => { at(s, x, y < 400 ? 176 : 74, 0, [1, -0.62], () => sign(s, t, i)); glow(s, x, y < 400 ? 176 : 74, 230, l[0][0], 0.28 * on(t, i)); }); s.restore(); for (let y = 0; y < 250; y += 3) { const a = 10 * sin(y / 9 + TAU * t * 3) * (y / 250 + 0.3) + 7 * sin(y / 23 - TAU * t * 2); c.globalAlpha = 0.72 * (1 - y / 420); c.drawImage(s.canvas, 0, y * 0.5, W * 0.5, 1.5, a, 828 + y, W, 3.2); } c.globalAlpha = 1; N(16, (i) => { const u = fr(i * 0.37 + t * 2), x = (i * 331) % W, y = 850 + (i * 71) % 210; E(c, x, y, 70 * u, 15 * u, null, al('#c9b6e0', 0.4 * (1 - u)), 2); }); rn(90, 5).forEach((d) => { const u = fr(d.a + t * (6 + (d.i % 3))), x = d.b * (W + 100) - 50 * u, y = u * 1100 - 40; L(c, x, y, x - 3, y + 34, 'rgba(200,210,255,0.16)', 2); }); };
+const FG = (c) => vig(c, 0.5, '#05020a');
+export const G0994NeonGrocer = () => <Scene bg={BG} d={DRAW} fg={FG} />;
