@@ -1,0 +1,25 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W} from '../lib';
+import {Ctx, Cv, mod, rnd} from './kit1720';
+
+/** Pixel art: basikal trials melompat dari gelendong ke gelendong di arena berkerumun pokok. */
+const PX = 8, LW = 240, LH = 135, LG = [14, 24, 18, 30, 20, 26, 16, 32];
+const draw = (c: Ctx, t0: number) => {
+  const t = Math.floor(t0 * 120 + 1e-6) / 120, R = (x: number, y: number, w: number, h: number, f: string) => { c.fillStyle = f; c.fillRect(Math.round(x) * PX, Math.round(y) * PX, Math.round(w) * PX, Math.round(h) * PX); }, disc = (x: number, y: number, r: number, f: string) => { for (let j = -r; j <= r; j++) { const w = Math.floor(Math.sqrt(r * r + r * 0.8 - j * j)); R(x - w, y + j, 2 * w + 1, 1, f); } }, line = (x0: number, y0: number, x1: number, y1: number, f: string, w = 1) => { const n = Math.ceil(Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0))); for (let i = 0; i <= n; i++) R(x0 + ((x1 - x0) * i) / n, y0 + ((y1 - y0) * i) / n, w, w, f); };
+  const SK = ['#3f7fc4', '#5b9bd8', '#7fb9e6', '#a9d6ef', '#d5ecf3']; SK.forEach((k, i) => R(0, i * 16, LW, 17, k)); disc(196, 24, 11, '#fff2b8'); disc(196, 24, 8, '#ffe07a');
+  for (let i = 0; i < 4; i++) { const x = mod(i * 70 - t * 280, 280) - 36, y = 14 + ((i * 11) % 24); R(x, y, 30, 5, '#fff'); R(x + 5, y - 4, 16, 4, '#fff'); R(x + 3, y + 5, 24, 2, '#c5e3f2'); }
+  for (let i = 0; i < 12; i++) { const x = mod(i * 40 - t * 480, 480) - 60, h = 24 + ((i * 7) % 5) * 5; for (let k = 0; k < h; k++) R(x - (k >> 1) + 20, 80 - h + k, (k >> 1) * 2 + 1, 1, k < 7 ? '#eef7fb' : '#7a9cc0'); } R(0, 78, LW, 20, '#5f93a8');
+  for (let i = 0; i < 20; i++) { const x = mod(i * 24 - t * 960, 480) - 20, h = 26 + ((i * 5) % 4) * 5; R(x + 5, 92, 3, 10, '#5a3b22'); for (let k = 0; k < h; k++) { const w = 1 + (k % 9) * 1.1 + k * 0.12; R(x + 6.5 - w, 94 - h + k, w * 2, 1, k % 9 > 6 ? '#1f5a3a' : '#2f7d4c'); } }
+  // pita arena
+  for (let i = 0; i < 16; i++) { const x = mod(i * 20 - t * 1600, 320) - 20; R(x, 92, 10, 3, '#e8413a'); R(x + 10, 92, 10, 3, '#fff'); } for (let i = 0; i < 6; i++) R(mod(i * 60 - t * 1440, 360) - 20, 88, 2, 14, '#f2e2b8');
+  R(0, 102, LW, 33, '#6b4a2b'); R(0, 102, LW, 4, '#58a03c'); R(0, 106, LW, 1, '#3f7a2c'); rnd(3, 60, (r) => { const x = mod(r() * 320 - t * 320 * 5, 320) - 10; R(x, 110 + r() * 22, 2 + r() * 4, 1, r() > 0.5 ? '#8a6238' : '#4f351d'); }); for (let i = 0; i < 40; i++) { const x = mod(i * 8 - t * 320 * 5, 320) - 8; R(x, 101 - (i % 3 === 0 ? 1 : 0), 1, 2, '#7cc454'); }
+  // gelendong: 8 setiap pusingan, jarak 40
+  const SP = 46, sc = t * SP * 8, lg = (i: number) => { const h = LG[mod(i, 8)]; return h; }; for (let i = -1; i < 8; i++) { const b = Math.floor(sc / SP), id = i + b, x = id * SP - sc + 40, h = lg(id), top = 104 - h; R(x - 9, top, 19, h, '#9a6a3a'); R(x - 9, top, 3, h, '#b98550'); R(x + 6, top, 4, h, '#6f4a26'); for (let k = 3; k < h; k += 5) R(x - 6 + ((k * 3) % 8), top + k, 4, 1, '#7d5530'); R(x - 11, top - 3, 23, 4, '#e0b67a'); R(x - 11, top, 23, 1, '#b98550'); R(x - 5, top - 2, 11, 1, '#c4935a'); R(x - 1, top - 2, 3, 1, '#9a6a3a'); }
+  // basikal: roda belakang mendarat di puncak gelendong setiap langkah
+  const st = sc / SP, k0 = Math.floor(st), f = st - k0, hold = 0.34, u = f < hold ? 0 : (f - hold) / (1 - hold), h0 = lg(k0 + 2), h1 = lg(k0 + 3), base = 101 - (h0 + (h1 - h0) * u) - 4 * 20 * u * (1 - u), sq = f < hold ? Math.sin((f / hold) * Math.PI) * 3 : 0, x = (k0 + 2 + u) * SP - sc + 40, an = -0.35 - 0.5 * (f < hold ? f / hold : 1 - u) + 0.34 * Math.sin(Math.PI * u), ca = Math.cos(an), sa = Math.sin(an), P = (a: number, b: number): [number, number] => [x + a * ca - b * sa, base - 8 + sq * 0.4 + a * sa + b * ca];
+  const wh = (a: number, b: number, sp: number) => { const [wx, wy] = P(a, b); for (let q = 0; q < 40; q++) { const g = (q / 40) * TAU; R(wx + 8 * Math.cos(g), wy + 8 * Math.sin(g), 1.6, 1.6, '#17181f'); R(wx + 6.4 * Math.cos(g), wy + 6.4 * Math.sin(g), 1, 1, '#c9d3e0'); } for (let q = 0; q < 3; q++) { const g = (q / 3) * Math.PI + sp; line(wx - 5 * Math.cos(g), wy - 5 * Math.sin(g), wx + 5 * Math.cos(g), wy + 5 * Math.sin(g), '#8794a8'); } R(wx - 1, wy - 1, 3, 3, '#f2c230'); };
+  wh(0, 0, 0.4 * Math.sin(TAU * f)); wh(29, 0, t * TAU * 8); const L2 = (a: [number, number], b: [number, number], col: string, w = 2) => { const A = P(...a), B = P(...b); line(A[0], A[1], B[0], B[1], col, w); }; L2([0, 0], [12, 0], '#d8342c'); L2([0, 0], [9, -8], '#d8342c'); L2([12, 0], [24, -12], '#ff5a47'); L2([9, -8], [24, -13], '#ff5a47'); L2([9, -8], [12, 0], '#d8342c'); L2([24, -13], [29, 0], '#e9eef5'); L2([24, -13], [22, -20], '#17181f'); L2([22, -20], [18, -21], '#17181f'); L2([6, -9], [12, -10], '#17181f'); { const a = P(12, 0); R(a[0] - 1, a[1] - 1, 3, 3, '#c9d3e0'); }
+  if (f < 0.2) for (let i = 0; i < 6; i++) R(x + (i - 2.5) * (4 + f * 34), base - 1 - f * 22 * (1 + (i % 3)) + f * f * 90, 2, 2, i % 2 ? '#e0b67a' : '#fff');
+};
+export const P0900TrialsLogs: React.FC = () => { useT(); return <AbsoluteFill style={{background: '#3f7fc4', width: W, height: H}}><Cv draw={draw} s={1} /></AbsoluteFill>; };

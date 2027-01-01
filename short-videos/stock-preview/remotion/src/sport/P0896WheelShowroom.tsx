@@ -1,0 +1,20 @@
+import React from 'react';
+import {TAU, useT, wave} from '../lib';
+import {arr, G, mod, S, sh, Wheel} from './kit1720';
+
+/** Dewan ekspo: roda lumba pelbagai profil berputar atas tapak bercahaya. */
+const WH: [number, number, string, number, string | undefined][] = [[330, 7, '#ff4d4d', 24, undefined], [750, 22, '#37c6ff', 18, undefined], [1170, 40, '#ffd23f', 12, undefined], [1590, 0, '#9b6bff', 0, '#15181f']];
+export const P0896WheelShowroom: React.FC = () => {
+  const t = useT();
+  const one = (x: number, dp: number, c: string, n: number, disc: string | undefined, i: number) => { const a = t * 360 * (i % 2 ? -2 : 2) + 20, R = 168; return <g transform={`translate(${x} 500)`}><Wheel r={R} a={a} tw={12} n={n || 8} deep={Math.max(7, dp)} disc={disc} c={{tire: '#07080b', rim: disc ? '#1c2029' : '#171a21', sp: '#dfe6ef', metal: c}}>{dp > 14 && arr(3, (k) => <path key={k} d={`M${-(R - 14 - dp / 2) * Math.sin(0.3)} ${-(R - 14 - dp / 2) * Math.cos(0.3)}A${R - 14 - dp / 2} ${R - 14 - dp / 2} 0 0 1 ${(R - 14 - dp / 2) * Math.sin(0.3)} ${-(R - 14 - dp / 2) * Math.cos(0.3)}`} stroke={c} strokeWidth={dp * 0.34} fill="none" transform={`rotate(${k * 120})`} />)}{disc && <><circle r={118} fill="none" stroke={c} strokeWidth={5} strokeDasharray="150 97" /><circle r={74} fill="none" stroke={c} strokeWidth={5} strokeDasharray="80 75" /></>}{dp === 7 && arr(6, (k) => <rect key={k} x={-3} y={-R + 13} width={6} height={13} fill={c} transform={`rotate(${k * 60})`} />)}</Wheel><circle r={15} fill={c} /><path d={`M${-R * 0.86} ${-R * 0.48}A${R} ${R} 0 0 1 ${-R * 0.3} ${-R * 0.95}`} stroke="#fff" strokeWidth={5} strokeLinecap="round" fill="none" opacity={0.75} /></g>; };
+  return <S bg="#0b0d12">
+    <defs><G id="b" s={[[0, '#1b2029'], [0.6, '#10131a'], [1, '#07080b']]} /><G id="fl" s={[[0, '#1d222c'], [1, '#07080b']]} /><G id="t" s={[[0, '#39414f'], [1, '#14171e']]} />{WH.map(([, , c], i) => <React.Fragment key={i}><G id={'s' + i} s={[[0, '#ffffff', 0.34], [1, c, 0]]} /><G id={'p' + i} r s={[[0, c, 0.5], [1, c, 0]]} /></React.Fragment>)}<G id="fd" s={[[0, '#0b0d12', 0.35], [1, '#0b0d12', 1]]} /></defs>
+    <rect width={1920} height={1080} fill="url(#b)" />{arr(17, (i) => <rect key={i} x={i * 120 - 10} y={130} width={104} height={560} fill="#fff" opacity={0.018 + 0.014 * (i % 3)} />)}
+    <rect y={740} width={1920} height={340} fill="url(#fl)" /><rect y={738} width={1920} height={3} fill="#59657a" opacity={0.6} />
+    <rect x={60} y={66} width={1800} height={12} rx={6} fill="#39414f" />
+    {WH.map(([x], i) => { const k = 0.75 + 0.25 * wave(t, 1, i / 4); return <g key={i}><path d={`M${x - 26} 92L${x - 230} 730H${x + 230}L${x + 26} 92Z`} fill={`url(#s${i})`} opacity={k} /><path d={`M${x - 34} 66H${x + 34}L${x + 26} 98H${x - 26}Z`} fill="#2b313d" /><ellipse cx={x} cy={97} rx={26} ry={5} fill="#fff" /></g>; })}
+    {WH.map(([x, dp, c, n, d], i) => <g key={i}><g transform="translate(0 1496) scale(1 -1)" opacity={0.22}>{one(x, dp, c, n, d, i)}</g></g>)}<rect y={800} width={1920} height={280} fill="url(#fd)" />
+    {WH.map(([x, dp, c, n, d], i) => <g key={i}><ellipse cx={x} cy={790} rx={230} ry={54} fill={`url(#p${i})`} /><path d={`M${x - 150} 716L${x - 176} 790H${x + 176}L${x + 150} 716Z`} fill="url(#t)" /><ellipse cx={x} cy={716} rx={150} ry={22} fill={sh('#39414f', 0.12)} /><ellipse cx={x} cy={790} rx={176} ry={26} fill="#14171e" /><path d={`M${x - 176} 790A176 26 0 0 0 ${x + 176} 790`} stroke={c} strokeWidth={6} fill="none" opacity={0.7 + 0.3 * wave(t, 2, i * 0.25)} /><path d={`M${x - 46} 716L${x - 18} 664H${x + 18}L${x + 46} 716Z`} fill="#2b313d" />{one(x, dp, c, n, d, i)}</g>)}
+    {arr(4, (i) => { const k = mod(t - i / 4), o = k < 0.25 ? Math.sin(Math.PI * (k / 0.25)) : 0, x = WH[i][0]; return <circle key={i} cx={x} cy={500} r={186 + 26 * (k / 0.25)} fill="none" stroke={WH[i][2]} strokeWidth={4} opacity={o * 0.8} />; })}{arr(26, (i) => <circle key={i} cx={mod(i * 0.618) * 1920} cy={130 + mod(i * 0.377) * 560 + 20 * Math.sin(TAU * (t + i * 0.1))} r={1.5} fill="#fff" opacity={0.3} />)}
+  </S>;
+};
