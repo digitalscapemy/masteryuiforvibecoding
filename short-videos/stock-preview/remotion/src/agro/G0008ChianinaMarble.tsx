@@ -35,8 +35,8 @@ export const G0008ChianinaMarble: React.FC = () => {
       if (!HM) { HM = heights(LAY, w, h); VN = new Float32Array(w * h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const u = x / 190, v = y / 190, n = Math.sin(u * 1.7 + Math.sin(v * 2.3 + Math.sin(u * 2.1) * 1.4) * 1.6 + Math.sin(v * 5.1 + u * 3.3) * 0.5); VN[y * w + x] = Math.exp(-Math.abs(n) * 13) * 0.16 + Math.sin(u * 0.9 + v * 0.6) * 0.02 + Math.exp(-Math.abs(Math.sin(u * 0.8 - v * 1.9 + Math.sin(v * 3)))* 22) * 0.1; } }
       const im = c.createImageData(w, h), D = im.data, a = t * TAU, lx = Math.cos(a) * 0.72, ly = -0.55 + Math.sin(a) * 0.3, lz = 0.62, sx = (0.5 + 0.42 * Math.cos(a)) * w, sy = h * 0.3;
       for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-        const i = y * w + x, gx = (HM[y * w + Math.min(w - 1, x + 1)] - HM[y * w + Math.max(0, x - 1)]) * 0.34, gy = (HM[Math.min(h - 1, y + 1) * w + x] - HM[Math.max(0, y - 1) * w + x]) * 0.34, m = 1 / Math.sqrt(gx * gx + gy * gy + 1);
-        const df = Math.max(0, (-gx * lx - gy * ly + lz) * m), q = Math.hypot(x - sx, y - sy) / w, fall = 1.12 - q * 0.62, sp = Math.pow(Math.max(0, (-gx * lx * 0.6 - gy * ly * 0.6 + 0.9) * m), 26) * 0.1, l = (0.34 + df * 0.88) * fall + sp, v = 1 - VN![i];
+        const i = y * w + x, gx = (HM[y * w + Math.min(w - 1, x + 1)] - HM[y * w + Math.max(0, x - 1)]) * 0.2, gy = (HM[Math.min(h - 1, y + 1) * w + x] - HM[Math.max(0, y - 1) * w + x]) * 0.2, m = 1 / Math.sqrt(gx * gx + gy * gy + 1);
+        const df = Math.max(0, (-gx * lx - gy * ly + lz) * m), q = Math.hypot(x - sx, y - sy) / w, fall = 1.12 - q * 0.62, sp = Math.pow(Math.max(0, (-gx * lx * 0.6 - gy * ly * 0.6 + 0.9) * m), 26) * 0.1, l = (0.5 + df * 0.66) * fall + sp, v = 1 - VN![i];
         D[i * 4] = Math.min(255, 250 * l * v + 4); D[i * 4 + 1] = Math.min(255, 243 * l * v + 5); D[i * 4 + 2] = Math.min(255, 232 * l * (v * 0.94 + 0.06) + 12); D[i * 4 + 3] = 255;
       }
       c.putImageData(im, 0, 0);

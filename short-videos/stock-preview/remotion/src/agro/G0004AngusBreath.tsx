@@ -17,7 +17,7 @@ export const G0004AngusBreath: React.FC = () => {
     <AbsoluteFill style={{background: '#0d1830'}}><Svg>
       <defs>{lg('s', [[0, '#0b1733'], [0.55, '#2c3f66'], [0.78, '#b98a66'], [1, '#3b3a4e']])}{rg('g', [[0, '#ffdf9b', 0.95], [0.35, '#ffb765', 0.5], [1, '#ffb765', 0]])}{rg('v', [[0, '#ffeccb', 0.5], [0.6, '#dfe3f0', 0.2], [1, '#dfe3f0', 0]])}{lg('bk', [[0, '#1a1b24'], [0.5, '#0a0b12'], [1, '#05060b']])}{lg('f', [[0, '#cdd3e6', 0], [0.5, '#cdd3e6', 0.45], [1, '#cdd3e6', 0]])}</defs>
       <rect width={W} height={H} fill="url(#s)" /><ellipse cx={760} cy={820} rx={1200} ry={620} fill="url(#g)" opacity={0.8} />
-      {R(3, 26, (r, i) => <path key={i} d={`M${i * 78 - 20} 860l${20 + r() * 20} -${90 + r() * 140}l${24 + r() * 20} ${90 + r() * 150}Z`} fill="#26304d" opacity={0.75} />)}
+      {R(3, 26, (r, i) => <path key={i} d={`M${i * 78 - 20} 880L${i * 78 + 14} ${820 - r() * 170}L${i * 78 + 52} 880Z`} fill="#26304d" opacity={0.75} />)}
       {[0, 1, 2].map((i) => <rect key={i} x={-400 + wave(t, 1, i / 3) * 160} y={680 + i * 90} width={2800} height={190} fill="url(#f)" />)}
       <g transform={`rotate(${nod} 1700 900)`}>
         <path d={sm(FACE, true, 0.16)} fill="url(#bk)" />

@@ -27,7 +27,7 @@ export const G0010HungarianGrey: React.FC = () => {
       <path d={`M${bx - 30} ${by - 14}l60 ${-16}l10 54l-60 14Z`} fill={K} /><path d={`M${tx} ${ty}C${tx + sway} ${ty + 100} ${tx + sway} ${ty + 180} ${tx} ${bk - 46}`} {...S(4)} />
       <g><path d={`M${tx - 24} ${bk - 46}H${tx + 24}L${tx + 18} ${bk}H${tx - 18}Z`} fill={BG} stroke={K} strokeWidth={6} strokeLinejoin="round" />{d < 0.9 && d > 0.02 && t > 0.45 && [0, 1, 2].map((i) => { const u = (t * 10 + i / 3) % 1; return <circle key={i} cx={tx - 10 + i * 10} cy={bk + u * 120} r={5 * (1 - u)} fill={RD} />; })}</g>
       <path d={`M${px + 300} 880V770H${px + 510}V880Z`} fill={BG} stroke={K} strokeWidth={7} strokeLinejoin="round" /><path d={`M${px + 300} 806h210M${px + 300} 842h210M${px + 350} 770v36M${px + 430} 806v36M${px + 380} 842v38M${px + 470} 842v38`} {...S(4)} /><path d={`M${px + 284} 770h242`} {...S(14)} />
-      {cow(1290, 905, 1.35, 0, 0)}{cow(1690, 870, -0.72, 0.3, 1)}{cow(1050, 842, 0.42, 0.6, 1)}
+      {cow(1290, 905, 1.35, 0, 0)}{cow(1690, 870, -0.72, 0.3, 1)}
       <path d={GR.map(([x, y, h, p]) => { const s = wave(t, 2, p) * 4; return `M${x} ${y}q${s * 0.4} ${-h * 0.5} ${s} ${-h}M${x + 9} ${y}q3 ${-h * 0.3} ${8 + s} ${-h * 0.7}`; }).join('')} {...S(4)} />
     </Svg></AbsoluteFill>
   );
