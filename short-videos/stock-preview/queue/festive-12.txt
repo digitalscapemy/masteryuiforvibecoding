@@ -28,3 +28,13 @@ X0587-CrackerPals
 X0588-PagodaFireworks
 X0589-PeonyBurst
 X0590-FireworkBattery
+X0591-BambooClappers
+X0592-DragonKite
+X0593-PaperFireworks
+X0594-InkBursts
+X0595-DroneFan
+X0596-SparklerCloud
+X0597-ParadeFloat
+X0598-NianBeast
+X0599-LionMaskMosaic
+X0600-DrumStars
