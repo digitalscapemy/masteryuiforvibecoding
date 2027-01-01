@@ -28,3 +28,13 @@ Z0527-BowlCascade
 Z0528-OrigamiFrogs
 Z0529-RadialPhylogeny
 Z0530-CratePusher
+Z0531-UnicycleBot
+Z0532-PegDistribution
+Z0533-WeightPulleys
+Z0534-DialWall
+Z0535-RiverDelta
+Z0536-ParallelSlopes
+Z0537-EggParachutes
+Z0538-KiteLearning
+Z0539-ArrowCluster
+Z0540-TopiaryShears
