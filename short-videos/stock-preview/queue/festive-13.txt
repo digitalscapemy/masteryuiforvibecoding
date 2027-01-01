@@ -43,3 +43,8 @@ X0642-ApricotMarquetry
 X0643-TangerineRun
 X0644-BromeliadRosette
 X0645-PopupGarden
+X0646-KusudamaBall
+X0647-JujubeRiso
+X0648-CymbidiumLacquer
+X0649-FruitTower
+X0650-SeasonWheel

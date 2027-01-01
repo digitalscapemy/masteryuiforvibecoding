@@ -1,0 +1,17 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, W, wave} from '../lib';
+import {C2, Cv, fr, Grain, ring, rnd, TAU} from './k13';
+const r = rnd(39), CW = 240, CH = 270, GR = ring(9).flatMap((i) => ring(6).map((j) => ({i, j, k: (i * 2 + j) % 4, a: r(TAU), p: r(), q: r() > 0.5 ? 1 : -1})));
+const date = (c: C2, o: number, ink: boolean, a: number) => { c.beginPath(); c.ellipse(o, o, 62, 88, 0, 0, TAU); c.fill(); if (ink) { c.lineWidth = 6; c.lineCap = 'round'; for (let i = 0; i < 7; i++) { const x = -42 + i * 14; c.beginPath(); c.moveTo(x, -50 + Math.abs(i - 3) * 9); c.bezierCurveTo(x + 9, -18, x - 10, 12, x * 0.9 + 3, 52 - Math.abs(i - 3) * 9); c.stroke(); } c.beginPath(); c.ellipse(0, -84, 12, 6, 0, 0, TAU); c.fill(); } void a; };
+const seed = (c: C2, o: number, ink: boolean) => { c.beginPath(); c.ellipse(o, o, 48, 56, 0, 0, TAU); c.fill(); if (ink) { c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); c.moveTo(0, -56); c.bezierCurveTo(10, -20, -10, 20, 0, 56); c.stroke(); c.beginPath(); c.arc(0, -56, 9, 0, TAU); c.fill(); } };
+/** tiga pinggan warna dengan salah jajar + halftone */
+export const X0647JujubeRiso: React.FC = () => (
+  <AbsoluteFill style={{background: '#f6efdf'}}><Cv draw={(c, t) => {
+    const each = (f: (g: (typeof GR)[0]) => void) => { for (const g of GR) { const x = fr((g.i + (g.j % 2) * 0.5) / 9) * 9 * CW - 120, y = fr(g.j / 6 + t) * 6 * CH - 200; c.save(); c.translate(x, y); c.rotate(g.a + g.q * TAU * t); const s = 1 + 0.06 * wave(t, 2, g.p); c.scale(s, s); f(g); c.restore(); } };
+    c.fillStyle = '#ffd23c'; for (let i = 0; i < 9; i++) { c.beginPath(); c.arc(fr((i + 0.25) / 9) * 9 * CW - 120, 270 + (i % 3) * 270, 150 + 16 * wave(t, 1, i / 9), 0, TAU); c.fill(); }
+    c.fillStyle = 'rgba(0,150,140,.55)'; for (let y = 0; y < 62; y++) for (let x = 0; x < 110; x++) { const px = x * 18 + (y % 2) * 9, py = y * 18, v = 0.5 + 0.5 * Math.sin(px / 300 + py / 210 - TAU * t); if (v > 0.42) { c.beginPath(); c.arc(px, py, (v - 0.42) * 8.5, 0, TAU); c.fill(); } }
+    each((g) => { c.fillStyle = g.k < 2 ? '#f0403a' : g.k === 2 ? '#fff8e6' : '#ffc21e'; if (g.k < 2) date(c, 0, false, 0); else if (g.k === 2) seed(c, 0, false); else { for (let i = 0; i < 6; i++) { c.beginPath(); c.ellipse(Math.cos(i * 1.047) * 42, Math.sin(i * 1.047) * 42, 40, 24, i * 1.047, 0, TAU); c.fill(); } } });
+    each((g) => { c.save(); c.translate(7, -6); c.fillStyle = c.strokeStyle = 'rgba(20,80,110,.86)'; if (g.k < 2) { c.globalAlpha = 1; c.save(); c.beginPath(); c.ellipse(0, 0, 62, 88, 0, 0, TAU); c.clip(); for (let y = -5; y < 6; y++) for (let x = 0; x < 6; x++) { const d = (x - 1) * 1.1; if (d > 0) { c.beginPath(); c.arc(4 + x * 13 + (y % 2 ? 6 : 0), y * 15, Math.min(6.2, d * 1.3), 0, TAU); c.fill(); } } c.restore(); c.save(); c.strokeStyle = 'rgba(20,80,110,.9)'; c.fillStyle = 'rgba(20,80,110,0)'; date(c, 0, true, 0); c.restore(); c.beginPath(); c.ellipse(0, -84, 13, 7, 0, 0, TAU); c.fill(); } else if (g.k === 2) { c.fillStyle = 'rgba(20,80,110,0)'; seed(c, 0, true); c.lineWidth = 6; c.beginPath(); c.ellipse(0, 0, 48, 56, 0, 0, TAU); c.stroke(); } else { c.fillStyle = 'rgba(240,64,58,.9)'; c.beginPath(); c.arc(-7, 6, 20, 0, TAU); c.fill(); c.lineWidth = 5; for (let i = 0; i < 6; i++) { c.beginPath(); c.moveTo(Math.cos(i * 1.047) * 26, Math.sin(i * 1.047) * 26); c.lineTo(Math.cos(i * 1.047) * 60, Math.sin(i * 1.047) * 60); c.stroke(); } } c.restore(); });
+  }} /><Grain o={0.22} s={450} /><Grain o={0.1} dark />{void [H, W]}</AbsoluteFill>
+);
