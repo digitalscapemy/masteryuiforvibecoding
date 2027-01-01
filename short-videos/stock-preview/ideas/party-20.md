@@ -36,7 +36,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - C0983-RippleDotGrid: grid titik 3D beriak | riak sepusat merambat | ruang | perspektif | grid titik 3D | oren, pink, navy | atas
 - C0984-FlutedGlassGlow: kaca bergalur memesong cahaya warna | bulatan cahaya bergerak di belakang kaca | penuh | depan | kaca bergalur | jingga, biru, pink | tiada
 - C0985-PinArtBoard: papan ribuan pin logam | bentuk gelombang menolak pin | penuh | 3/4 | pin logam 3D | perak, pic | tiada
-- C0986-GlowStickSwirl: batang cahaya parti berpusar | berputar dalam lingkaran meninggalkan kilau | malam | depan | cahaya kimia bersinar | biru, oren | bawah
+- C0986-UvPaintSplatter: percikan cat pendarfluor bawah lampu UV | percikan berkembang dan menitis bercahaya | malam | depan | cat UV bercahaya | biru, oren, hijau neon | bawah
 - C0987-SunriseChevron: sinar dan chevron bertingkat naik | chevron bergerak ke atas | penuh | depan | geometri 70-an | oren, mustard, coklat | atas
 - C0988-PetalMandala: mandala kelopak berlapis | lapisan berputar berlawanan | tengah | depan | mandala | magenta, teal, emas | tepi
 - C0989-AcrylicStrokes: sapuan berus akrilik tebal | sapuan muncul dan surut | kanvas | depan | cat berus | koral, biru, kuning | tengah
@@ -44,7 +44,7 @@ subjek | gerakan | tempat | sudut | teknik | palet | copy space
 - C0991-RainbowArches: gerbang separuh bulat bersusun | jalur mengalir melalui gerbang | penuh | depan | corak mid-century | terakota, biru, krim | tiada
 - C0992-RhinestoneGrid: grid batu permata berfaset | kilau menyapu serong | penuh | dekat | faset permata | perak, pink | tiada
 - C0993-ColorSandLayers: lapisan pasir warna dalam kaca | pasir mengalir membentuk gelombang lapisan | penuh | sisi | butiran pasir canvas | biru, putih, emas | tengah
-- C0994-BeadCurtain: tirai manik kaca berwarna | untaian manik beralun bergelombang | penuh | depan | manik kaca canvas | merah, pink, emas | tiada
+- C0994-LanyardBraid: anyaman tali plastik boondoggle | tali berkilat menyilang dan bergerak naik | penuh | dekat | plastik berkilat canvas | merah, pink, emas | tiada
 - C0995-PendulumWave: barisan bandul berfasa | corak gelombang bandul | studio | depan | fizik minimal | pelangi, kelabu | bawah
 - C0996-ShapeFirecracker: bentuk minimal memancar dari titik | bulatan, garis, segi tiga memancar | polos | depan | grafik gerakan rata | kuning, biru, koral | atas kiri
 - C0997-PearlescentSwirl: lapisan mutiara nipis berpusar | warna filem nipis mengalir | penuh | makro | cecair mutiara | mutiara, pink, hijau muda | tiada
