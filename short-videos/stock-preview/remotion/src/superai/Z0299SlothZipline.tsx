@@ -1,0 +1,28 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, pulse, useT, W, wave} from '../lib';
+
+
+
+/** Kongkang robot meluncur perlahan pada kabel di kanopi, risograph dua warna. */
+export const Z0299SlothZipline: React.FC = () => {
+  const t = useT();
+  const P0 = 2400, sc = t * P0, sw = 6 * wave(t, 2), sg = 7 * wave(t, 4), lk = 9 * wave(t, 1), bl = pulse(t, 0.2, 0.03) > 0.5;
+  const Lf = ({x, y, a, s, c}) => <path transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`} d="M0 0Q70 -70 210 -30Q300 -6 330 10Q210 70 90 50Q20 36 0 0Z" fill={c} />;
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+<defs><pattern id="b" width={13} height={13} patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><circle cx={6} cy={6} r={3.3} fill="#2d62c9" /></pattern><pattern id="b2" width={10} height={10} patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><circle cx={5} cy={5} r={2} fill="#2d62c9" /></pattern><pattern id="p" width={12} height={12} patternUnits="userSpaceOnUse" patternTransform="rotate(70)"><circle cx={6} cy={6} r={3} fill="#ff6f9c" /></pattern></defs>
+<rect width={W} height={H} fill="#fdf5e8" /><circle cx={1380} cy={400} r={250} fill="#ff6f9c" /><circle cx={1390} cy={409} r={250} fill="url(#b2)" opacity={0.5} />
+{[0, 1, 2, 3, 4, 5].map((i) => { const x = ((i * 400 - sc / 3 * 1) % P0 + P0) % P0 - 260, h = i % 2 ? 560 : 460; return <g key={i}><path d={`M${x - 15} 1090V${h}H${x + 15}V1090Z`} fill="url(#b)" /><ellipse cx={x} cy={h - 20} rx={190} ry={110} fill="url(#b)" /><ellipse cx={x + 90} cy={h + 70} rx={130} ry={74} fill="url(#b2)" /></g>; })}
+{[0, 1, 2].map((i) => { const x = ((i * 800 + 100 - sc) % P0 + P0) % P0 - 260; return <g key={i}><path d={`M${x - 34} 1090Q${x - 20} 500 ${x - 26} -20H${x + 30}Q${x + 26} 500 ${x + 44} 1090Z`} fill="#2d62c9" /><path d={`M${x - 14} 1090Q${x - 4} 500 ${x - 8} -20`} stroke="#fdf5e8" strokeWidth={6} strokeDasharray="46 26" fill="none" />{[[-60, 1], [20, 0.8], [190, 1.1], [150, 0.9]].map(([a, s], j) => <Lf key={j} x={x} y={40 + j * 46} a={a + 4 * wave(t, 2, j * 0.2)} s={s} c={j % 2 ? '#ff6f9c' : '#2d62c9'} />)}<rect x={x - 46} y={236} width={92} height={34} fill="#fdf5e8" stroke="#2d62c9" strokeWidth={8} /></g>; })}
+<path d={`M-10 ${252}Q960 ${292 + sg} 1930 252`} stroke="#2d62c9" strokeWidth={11} fill="none" /><path d={`M-10 ${252}Q960 ${292 + sg} 1930 252`} stroke="#fdf5e8" strokeWidth={3} fill="none" strokeDasharray="16 14" />
+<g transform={`translate(940 ${272 + sg * 0.5}) rotate(${sw})`}>{[-96, 96].map((x) => <g key={x}><path d={`M${x} 0V60`} stroke="#2d62c9" strokeWidth={15} /><g transform={`translate(${x} -8) rotate(${t * 360 * 12})`}><circle r={37} fill="#ff6f9c" stroke="#2d62c9" strokeWidth={9} /><path d="M-22 0H22M0 -22V22" stroke="#2d62c9" strokeWidth={8} /></g></g>)}<path d="M-120 56H120V80H-120Z" fill="#2d62c9" />
+{[[-96, -150, 190], [96, 150, 190]].map(([x, bx, by], i) => <g key={i} fill="none" strokeLinecap="round"><path d={`M${x} 70Q${x * 1.9} 130 ${bx * 0.8} ${by}`} stroke="#2d62c9" strokeWidth={64} /><path d={`M${x} 70Q${x * 1.9} 130 ${bx * 0.8} ${by}`} stroke="#fdf5e8" strokeWidth={46} /><path d={`M${x} 70Q${x * 1.9} 130 ${bx * 0.8} ${by}`} stroke="url(#p)" strokeWidth={46} />{[-16, 0, 16].map((o) => <path key={o} d={`M${x + o} 78Q${x + o - 4} 30 ${x + o + 14} 44`} stroke="#2d62c9" strokeWidth={9} />)}</g>)}
+<path d="M-170 190Q-240 330 -130 440Q0 500 130 440Q240 330 170 190Q0 130 -170 190Z" fill="#fdf5e8" stroke="#2d62c9" strokeWidth={10} /><path d="M-170 190Q-240 330 -130 440Q0 500 130 440Q240 330 170 190Q0 130 -170 190Z" fill="url(#p)" /><path d="M-90 250Q-110 380 0 420Q110 380 90 250Q0 210 -90 250Z" fill="#fdf5e8" stroke="#2d62c9" strokeWidth={8} />{[280, 312, 344].map((y, i) => <rect key={y} x={-40} y={y} width={80} height={18} rx={9} fill={pulse(t * 2 % 1, i / 3, 0.2) > 0.4 ? '#ff6f9c' : '#2d62c9'} />)}
+{[-1, 1].map((s) => <g key={s} fill="none" strokeLinecap="round"><path d={`M${s * 110} 430Q${s * 180} ${520 + 10 * wave(t, 2, 0.3)} ${s * 120 + sw * 3} ${580 + 8 * wave(t, 2, 0.1)}`} stroke="#2d62c9" strokeWidth={60} /><path d={`M${s * 110} 430Q${s * 180} ${520 + 10 * wave(t, 2, 0.3)} ${s * 120 + sw * 3} ${580 + 8 * wave(t, 2, 0.1)}`} stroke="#fdf5e8" strokeWidth={42} />{[-15, 0, 15].map((o) => <path key={o} d={`M${s * 120 + sw * 3 + o} ${596 + 8 * wave(t, 2, 0.1)}q-2 30 8 40`} stroke="#2d62c9" strokeWidth={9} />)}</g>)}
+<g transform={`translate(0 190) rotate(${lk - sw})`}><path d="M-142 0Q-150 -112 0 -116Q150 -112 142 0Q130 92 0 96Q-130 92 -142 0Z" fill="#fdf5e8" stroke="#2d62c9" strokeWidth={10} /><path d="M-110 -70Q-50 -112 0 -104Q60 -112 110 -70Q60 -84 0 -74Q-60 -84 -110 -70Z" fill="url(#p)" />{[-1, 1].map((s) => <g key={s}><path d={`M${s * 20} -28Q${s * 66} -56 ${s * 122} 16Q${s * 90} 40 ${s * 40} 16Z`} fill="#2d62c9" />{bl ? <path d={`M${s * 46 - 14} -6q14 10 28 0`} stroke="#fdf5e8" strokeWidth={7} fill="none" /> : <g><circle cx={s * 50} cy={-6} r={19} fill="#fdf5e8" /><circle cx={s * 50 + lk * 0.6} cy={-4} r={9} fill="#2d62c9" /></g>}</g>)}<ellipse cy={24} rx={26} ry={17} fill="#ff6f9c" stroke="#2d62c9" strokeWidth={7} /><path d="M-44 56Q0 88 44 56" stroke="#2d62c9" strokeWidth={9} fill="none" strokeLinecap="round" /></g></g>
+{[0, 1, 2, 3].map((i) => { const x = ((i * 600 + 300 - sc * 2) % P0 + P0) % P0 - 340; return <g key={i}><Lf x={x} y={1090} a={-70 + 4 * wave(t, 2, i * 0.2)} s={1.1} c="#2d62c9" /><Lf x={x + 20} y={1100} a={-30 + 4 * wave(t, 2, i * 0.2)} s={0.9} c="#ff6f9c" /><Lf x={x} y={1090} a={-125 + 4 * wave(t, 2, i * 0.2)} s={0.9} c="#2d62c9" /></g>; })}
+    </svg></AbsoluteFill>
+  );
+};

@@ -1,0 +1,28 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, mulberry32, pulse, useT, W, wave} from '../lib';
+
+/** Kekunci berkala: kf(t, [masa, nilai], ...) dengan smoothstep, balik ke kekunci pertama di hujung. */
+const kf = (t, ...k) => { t = ((t % 1) + 1) % 1; let i = k.length - 1; for (let j = 0; j < k.length; j++) if (k[j][0] <= t) i = j; if (t < k[0][0]) i = k.length - 1; const a = k[i], b = k[(i + 1) % k.length]; const d = (b[0] - a[0] + 1) % 1 || 1; let u = ((t - a[0] + 1) % 1) / d; u = u * u * (3 - 2 * u); return a[1] + (b[1] - a[1]) * u; };
+const ez = (u) => { u = Math.min(1, Math.max(0, u)); return u * u * (3 - 2 * u); };
+const r = mulberry32(244), IT = Array.from({length: 92}, () => ({x: r(), y: r(), a: r() * 360, k: Math.floor(r() * 5), s: 0.7 + r() * 0.7})), K = '#17120f', P0 = '#f2e6cf';
+const It = ({k, c = P0}) => k === 0 ? <g><path d="M-9 -30H9V30H-9Z" fill={c} /><path d="M-20 -42H20V-24H-20Z" fill={c} /><path d="M-9 -14H9M-9 -2H9M-9 10H9" stroke={K} strokeWidth={4} /></g> : k === 1 ? <path fillRule="evenodd" d="M0 -32L28 -16V16L0 32L-28 16V-16ZM12 0A12 12 0 1 0 -12 0A12 12 0 1 0 12 0Z" fill={c} /> : k === 2 ? <g><circle r={28} fill="none" stroke={c} strokeWidth={13} strokeDasharray="17 5" /><circle r={17} fill="none" stroke={c} strokeWidth={9} /></g> : k === 3 ? <path d="M-54 -9H54V9H30V4H-30V9H-54Z" fill={c} /> : <path d="M-36 22Q-46 -30 0 -32Q46 -30 36 22H18Q26 -14 0 -14Q-26 -14 -18 22Z" fill={c} />;
+/** Kren elektromagnet mengangkat besi buruk ke gerabak, cetakan lino. */
+export const Z0244MagnetCrane: React.FC = () => {
+  const t = useT();
+  const mx = kf(t, [0, 620], [0.3, 620], [0.48, 1480], [0.66, 1480], [0.86, 620]), my = kf(t, [0, 430], [0.13, 690], [0.19, 690], [0.34, 420], [0.5, 470], [0.56, 510], [0.68, 400], [0.9, 400]), on = t > 0.145 && t < 0.58, up = ez((t - 0.145) / 0.035), dr = (t - 0.58) / 0.07, sw = 7 * wave(t, 4) * (0.3 + pulse(t, 0.44, 0.12) + pulse(t, 0.78, 0.12));
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+<rect width={W} height={H} fill={P0} /><circle cx={1060} cy={470} r={330} fill="#c8492b" />{Array.from({length: 26}, (_, i) => <path key={i} d={`M${40 + ((i * 197) % 1700)} ${60 + i * 24}h${120 + ((i * 67) % 260)}l-16 5h-${90 + ((i * 53) % 200)}Z`} fill={i % 3 ? '#c8492b' : K} opacity={i % 3 ? 0.55 : 0.5} />)}
+<path d={`M0 840H1920V1080H0Z`} fill={K} />{Array.from({length: 40}, (_, i) => <path key={i} d={`M${(i * 211) % 1900} ${890 + ((i * 37) % 180)}l70 -5l-64 12Z`} fill={P0} opacity={0.8} />)}
+<g><path d="M150 1000L210 60H270L330 1000H286L262 640H218L194 1000Z" fill={K} /><path d="M222 560H258M224 480H256M226 400H254M228 320H252M230 240H250M216 760L270 690M210 860L276 780" stroke={P0} strokeWidth={9} /><path d={`M60 130H1700L1690 176H60Z`} fill={K} />{Array.from({length: 24}, (_, i) => <path key={i} d={`M${300 + i * 57} 168L${328 + i * 57} 138L${356 + i * 57} 168`} stroke={P0} strokeWidth={6} fill="none" />)}<path d="M240 20L1100 130M240 20L80 132" stroke={K} strokeWidth={9} /><rect x={50} y={160} width={120} height={130} fill={K} /><path d="M66 190H154M66 216H154M66 242H154" stroke={P0} strokeWidth={6} /><path d="M276 190H390V310H276Z" fill={K} /><path d="M294 206H372V262H294Z" fill="#f0b33a" /></g>
+<g transform="translate(1480 830)"><path d="M-260 -170H260L236 40H-236Z" fill={K} />{Array.from({length: 8}, (_, i) => <path key={i} d={`M${-214 + i * 61} -150L${-204 + i * 58} 22`} stroke={P0} strokeWidth={8} />)}{[-150, 150].map((q) => <g key={q} transform={`translate(${q} 60)`}><circle r={46} fill={K} stroke={P0} strokeWidth={8} /><circle r={14} fill={P0} /></g>)}</g><path d="M1130 936H1920" stroke={P0} strokeWidth={12} />
+<g>{IT.map((q, i) => { const a = (q.x - 0.5) * 2, h = (1 - a * a) * 250, x = 620 + a * 360, y = 900 - q.y * h; return <g key={i}><g transform={`translate(${x} ${y}) rotate(${q.a}) scale(${q.s * 1.3})`}><g transform="scale(1.24)"><It k={q.k} c={K} /></g><It k={q.k} c={i % 4 === 0 ? '#c8492b' : P0} /></g></g>; })}</g>
+<g transform={`translate(${mx} 176)`}><rect x={-60} y={-64} width={120} height={60} fill="#c8492b" stroke={K} strokeWidth={9} /><circle cx={-34} cy={2} r={13} fill={K} /><circle cx={34} cy={2} r={13} fill={K} /></g>
+<g transform={`rotate(${sw} ${mx} 180)`}><path d={`M${mx - 24} 180L${mx - 10} ${my - 120}M${mx + 24} 180L${mx + 10} ${my - 120}`} stroke={K} strokeWidth={8} /><path d={`M${mx - 110} ${my - 26}L${mx} ${my - 124}L${mx + 110} ${my - 26}`} stroke={K} strokeWidth={12} fill="none" /><path d={`M${mx - 156} ${my - 30}H${mx + 156}V${my + 30}H${mx - 156}Z`} fill={K} /><path d={`M${mx - 130} ${my - 30}L${mx - 90} ${my - 66}H${mx + 90}L${mx + 130} ${my - 30}Z`} fill={K} /><path d={`M${mx - 140} ${my - 14}H${mx + 140}M${mx - 140} ${my + 2}H${mx + 140}`} stroke={P0} strokeWidth={6} /><path d={`M${mx - 156} ${my + 18}H${mx + 156}V${my + 32}H${mx - 156}Z`} fill={on ? '#f0b33a' : '#c8492b'} />
+{(on || (dr > 0 && dr < 1)) && IT.slice(0, 20).map((q, i) => { const X = (q.x - 0.5) * 280, Y = 58 + q.y * 78 * (1 - Math.abs(q.x - 0.5)), g0 = (1 - up) * (60 + q.y * 90), f = dr > 0 ? dr * dr * 250 : 0; return <g key={i} transform={`translate(${mx + X} ${my + Y + g0 + f}) rotate(${q.a + (dr > 0 ? dr * 60 : 0)}) scale(${q.s * 1.15})`}><g transform="scale(1.24)"><It k={q.k} c={K} /></g><It k={q.k} c={i % 3 ? P0 : '#c8492b'} /></g>; })}</g>
+{on && up < 1 && Array.from({length: 7}, (_, i) => <path key={i} d={`M${mx - 120 + i * 40} ${my + 70}v${40 + (i % 2) * 20}`} stroke="#f0b33a" strokeWidth={9} />)}<g transform="translate(1480 830)"><path d="M-260 -170H260L256 -130H-256Z" fill={K} /><path d="M-250 -160H250" stroke={P0} strokeWidth={7} /></g>
+    </svg></AbsoluteFill>
+  );
+};

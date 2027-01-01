@@ -1,0 +1,51 @@
+# superai-05: robot dan tangan mekanikal bekerja (Z0201–Z0250)
+- Z0201-PourOverArm: lengan mekanikal menuang air ke penapis kopi | air bergelung, kopi menitis, wap | bar kopi | sisi | vektor rata | krim, terakota, hijau pudar | kiri
+- Z0202-WatchmakerPincers: penyepit mikro memasang roda imbang jam poket | roda imbang berayun, gear berputar | meja tukang jam | atas makro | logam realistik | loyang, biru malam | kanan
+- Z0203-BonsaiPruner: lengan nipis memangkas bonsai | gunting buka tutup, daun jatuh | tray seramik | sisi | dakwat basah | kelabu, merah cap | kanan
+- Z0204-GlazeDipper: penyepit mencelup pasu ke dalam tong sepuh | pasu turun putih naik berwarna, titisan | studio seramik | sisi | claymation | terakota, sage, biru | kiri
+- Z0205-HarpPluckers: jari mekanikal memetik harpa | tali bergetar bergilir, gelombang emas | pentas | depan | art deco | emas, hitam, burgundi | kiri
+- Z0206-SushiAssembler: lengan meletak topping atas nasi sushi | tali sawat bulat, lengan turun naik | dapur mini | isometrik | isometrik | salmon, hijau laut, krim | kanan atas
+- Z0207-EggJuggler: penggenggam lembut melambung tiga biji telur | telur melengkung di udara | studio | depan | gradient studio | biru langit, putih, kuning | atas
+- Z0208-ArcWelder: lengan mengimpal kelim keluli | percikan api memancut, cahaya berkelip | kilang gelap | rendah | canvas zarah | hitam, biru elektrik, jingga | kiri
+- Z0209-CableSpider: platform digantung lapan kabel | platform meluncur, takal berputar | bengkel kosong | perspektif | line art | putih, dakwat biru, merah | bawah
+- Z0210-DeltaPicker: robot delta tiga kaki mengasing gula-gula ikut warna | kaki mengait pantas, tali sawat | kilang gula-gula | depan | pop art halftone | pink, kuning, toska | atas
+- Z0211-TapestryLoomArm: kepala robot menyisip benang pakan pada permaidani | sisir mengetuk, barisan benang naik | alat tenun tegak | depan | tekstil tenunan | nila, kunyit, merah bata | kanan
+- Z0212-FerrofluidGrip: magnet penggenggam mengangkat cecair ferro berduri | duri tumbuh dan surut | dulang kaca | makro sisi | logam realistik | hitam, ungu, perak | kiri
+- Z0213-BridgePrinter: dua robot mencetak jambatan logam merentas terusan | lapisan bertambah, air beriak | terusan | sisi | papercut | biru laut, jingga, krim | atas
+- Z0214-BrickWave: robot rel menyusun dinding bata beralun | bata diletak berturut | tapak bina | isometrik | isometrik | bata merah, pasir, hijau gelap | kiri atas
+- Z0215-ZenRaker: robot kecil menyikat pasir taman batu | alur pasir bergerak mengikuti penyikat | taman batu | atas | top-down tekstur pasir | pasir, kelabu batu, lumut | kanan
+- Z0216-CardTower: penggenggam membina menara daun kosong segi tiga | kad dipasang, menara bergoyang | meja baldu | depan | vektor rata | hijau baldu, putih, merah | kiri
+- Z0217-BoatFolder: dua pencengkam melipat bot kertas | kertas melipat menjadi bot dan terbuka | meja | 3/4 | origami | biru, putih, kuning | atas
+- Z0218-RivetCrawler: robot magnet merangkak memaku rivet pada badan kapal | langkah roda magnet, rivet menyala | limbungan | sisi | risograph | merah, biru, kertas | atas
+- Z0219-SiliconeTentacle: sesungut pneumatik mengangkat guli kaca | sesungut bergelung dan meluru | studio pastel | sisi | gradient studio | koral, lavender, pudina | kanan
+- Z0220-FacadeWasher: robot bertapak lekat mencuci dinding kaca pencakar langit | bergerak zigzag, sabun hilang, awan terpantul | fasad | depan | vektor rata | biru, aqua, kuning | kanan
+- Z0221-MarimbaMallets: pemukul mekanikal bermain marimba | pemukul turun berturut, bar bergetar | pentas | atas condong | noir kontras tinggi | hitam, putih, merah | atas
+- Z0222-PowerlineTrolley: robot berjalan atas kabel voltan tinggi memeriksa penebat | roda berputar, kabel melendut, awan | lembah senja | sisi | cat air | peach, ungu, biru | atas
+- Z0223-PipeCrawler: robot bercincin lampu merayap dalam paip | gelang cahaya menyapu dinding | dalam paip | satu titik lenyap | perspektif canvas | teal gelap, ambar | tengah
+- Z0224-MirrorPolisher: kepala penggilap menyapu cermin teleskop besar | kepala bergerak lisaju, kilau pelangi | bilik bersih | 3/4 | logam realistik | perak, ungu, biru | atas
+- Z0225-SorterFloor: armada troli pengasing bungkusan di lantai lubang | troli berjalan dalam grid, kotak jatuh | gudang | isometrik | pixel art | jingga, biru, kelabu | atas
+- Z0226-GripStudy: kajian penggenggam tiga jari memegang silinder | jari buka tutup, garis ukur dilukis | kertas pelan | sisi | blueprint | biru pelan, putih | kanan
+- Z0227-GripperLayers: penggenggam selari terurai | komponen berpisah bercantum | studio | isometrik | exploded view | kelabu muda, oren | kiri
+- Z0228-TendonForearm: lengan robot berurat kabel dan takal | kabel ditarik, pergelangan mengangguk | plat buku teknikal | sisi | etsa garis | sepia, hitam | atas
+- Z0229-StrainWaveGear: gear gelombang harmonik | penjana bujur berputar, gigi bertaut | latar teknikal | depan | vektor teknikal | grafit, kuning, putih | kanan
+- Z0230-GimbalWrist: sendi pergelangan bercincin bersarang | tiga cincin berputar | ruang gelap | 3/4 | render 3D canvas | tembaga, biru tua | kiri
+- Z0231-WeldingTunnel: empat lengan mengimpal rangka kereta | titik kimpal berkelip, rangka maju | terowong kilang | sisi | neon | magenta, sian, hitam | atas
+- Z0232-CanoeSprayer: robot menyembur warna pada perahu kayu | semburan kabus, jalur warna meluas | bengkel perahu | sisi | risograph | oren, teal, kertas | atas
+- Z0233-MoltenLadle: lengan menuang logam lebur ke acuan | aliran bercahaya, bara | faundri | depan | woodcut | hitam, jingga, krim | kanan
+- Z0234-FacetGrinder: lengan mengasah permata pada cakera | permata berpusing, percik cahaya | meja pengasah | 3/4 | low-poly | zamrud, ungu gelap | kiri
+- Z0235-SwitchTester: jari penguji menekan suis lampu gergasi | tekan, gelombang halftone mengembang | panel | depan | pop art halftone | kuning, merah, biru | atas
+- Z0236-CreamPiper: muncung robot memerah krim ros atas barisan cupcake | cupcake bergerak, pusaran krim tumbuh | dapur pastri | sisi | claymation | pink, krim, pistachio | atas
+- Z0237-NoodlePuller: dua lengan menarik mi panjang | untaian berayun, berganda | dapur | depan | ukiyo-e | nila, kuning air, merah | atas
+- Z0238-TesseraSetter: robot memasang jubin mozek matahari | jubin turun satu demi satu, kilau | dinding | depan | mozek | emas, biru, putih | kiri
+- Z0239-NeedleRobot: kepala jarum menyulam bunga pada fabrik | jarum naik turun, jahitan bertambah | gelung sulam | atas | sulaman | linen, merah, hijau | kanan
+- Z0240-MarbleCarver: pemotong robot mengukir tiang marmar berpilin | tiang berpusing, serbuk jatuh | studio ukir | sisi | arang pensel | putih marmar, kelabu, biru | kanan
+- Z0241-ValveTurner: cakar besi memusing roda injap wap | injap berpusing, tolok bergerak, wap | bilik dandang | depan | poster retro | merah, teal, krim | kiri
+- Z0242-TrussBuilders: robot panjat memasang menara kekuda | robot memanjat, batang disambung | langit | rendah | line art | kertas kuning, hitam, oren | kiri
+- Z0243-WreckDiver: robot selam berlengan meneliti bangkai kapal | lampu suluh menyapu, buih, ikan | dasar laut | sisi | cahaya volumetrik | biru gelap, hijau, ambar | atas
+- Z0244-MagnetCrane: kren elektromagnet mengangkat besi buruk | magnet turun, skru melompat | ladang besi | sisi | woodcut | merah karat, hitam, kertas | atas
+- Z0245-LaserEngraver: gantri laser mengukir corak pusaran pada papan kayu | titik laser menelusuri garis, asap | meja laser | atas | top-down tekstur kayu | maple, merah laser | kanan
+- Z0246-BottleInspector: kamera cincin memeriksa botol kaca | botol lalu, imbasan menyala, satu ditolak | tali sawat | depan | kaca warna | hijau botol, ambar, biru | atas
+- Z0247-ToolCarousel: karusel penukar alat | karusel berputar, lengan menukar hujung | dinding bengkel | atas | geometri bauhaus | merah, kuning, biru, krim | kiri
+- Z0248-ShadowBird: dua penggenggam membentuk bayang burung di dinding | bayang mengepak sayap | bilik berlampu | depan | siluet cahaya | ambar, coklat | atas
+- Z0249-HookedClaws: dua cakar berlainan saling mengait | berayun, terkunci dan membuka | latar poster | depan | geometri bauhaus | kobalt, jingga, pink | atas
+- Z0250-BatonArm: lengan konduktor mengetuai gelombang cahaya | baton melukis angka lapan, tirai gelombang | pentas | belakang | gelombang canvas | ungu, emas, hitam | kanan

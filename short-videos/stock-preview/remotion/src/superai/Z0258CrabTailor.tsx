@@ -1,0 +1,28 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W, wave} from '../lib';
+
+const ez = (u) => { u = Math.min(1, Math.max(0, u)); return u * u * (3 - 2 * u); };
+
+/** Ketam robot menggunting kain berbunga sambil berjalan, risograph tiga warna. */
+export const Z0258CrabTailor: React.FC = () => {
+  const t = useT();
+  const N = 10, T = t * N, k = Math.floor(T), u = T - k, op = u < 0.5 ? ez(u / 0.5) : 1 - ez((u - 0.5) / 0.35), sc = (k + ez((u - 0.45) / 0.5)) * 192, X = 850, ed = X + 300;
+  const dot = (i, j) => { const P0 = 1920, x = ((i * 120 + (j % 2) * 60 - sc) % P0 + P0) % P0; return x; };
+  return (
+    <AbsoluteFill><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+<defs><pattern id="b" width={12} height={12} patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><circle cx={6} cy={6} r={3.1} fill="#2456c9" /></pattern><pattern id="p" width={11} height={11} patternUnits="userSpaceOnUse" patternTransform="rotate(70)"><circle cx={5} cy={5} r={2.8} fill="#ff6fa3" /></pattern></defs>
+<rect width={W} height={H} fill="#fbf4e6" /><path d="M0 0H1920V500H0Z" fill="url(#p)" opacity={0.35} />{[200, 560, 1000, 1420, 1740].map((x, i) => <g key={x} transform={`translate(${x} 0) rotate(${4 * wave(t, 2, i * 0.2)})`}><path d={`M0 0V${120 + (i % 3) * 40}`} stroke="#2456c9" strokeWidth={6} /><g transform={`translate(0 ${170 + (i % 3) * 40})`}><path d="M-34 -50H34V-36H-34ZM-34 36H34V50H-34Z" fill="#ff7a2f" /><path d="M-26 -36H26V36H-26Z" fill={i % 2 ? '#2456c9' : '#ff6fa3'} />{[-24, -12, 0, 12, 24].map((y) => <path key={y} d={`M-26 ${y}L26 ${y - 7}`} stroke="#fbf4e6" strokeWidth={4} />)}</g></g>)}
+<path d="M0 760H1920V1080H0Z" fill="#2456c9" /><path d="M0 760H1920V800H0Z" fill="url(#p)" opacity={0.7} /><path d="M0 980H1920V1080H0Z" fill="url(#b)" />{Array.from({length: 48}, (_, i) => <path key={i} d={`M${i * 42} 1000v${i % 5 ? 20 : 40}`} stroke="#fbf4e6" strokeWidth={5} />)}
+<path d={`M${ed} 812H1930V950H${ed}Z`} fill="#ff6fa3" /><path d={`M-10 ${792}Q400 ${770 + 8 * wave(t, 3)} ${ed} 872V812Q600 ${712} -10 722Z`} fill="#ff6fa3" /><path d={`M-10 972Q500 ${1006 + 8 * wave(t, 3, 0.3)} ${ed} 888V950Q700 1056 -10 1046Z`} fill="#ff6fa3" transform="translate(0 -20)" />
+{Array.from({length: 16}, (_, i) => { const x = dot(i, 0); return x > ed + 20 ? [0, 1].map((j) => <g key={i + '-' + j} transform={`translate(${x + j * 60 - 30} ${846 + j * 68})`}>{[0, 72, 144, 216, 288].map((a) => <circle key={a} cx={Math.cos((a * Math.PI) / 180) * 12} cy={Math.sin((a * Math.PI) / 180) * 12} r={9} fill="#fbf4e6" />)}<circle r={7} fill="#ff7a2f" /></g>) : <g key={i}>{[[x, 800 - (ed - x) * 0.075 + 24 - 0.00002 * (ed - x) ** 2, 1], [x + 30, 935 + (ed - x) * 0.055, 2]].map(([a, b, q]) => <g key={q} transform={`translate(${a} ${b})`}>{[0, 72, 144, 216, 288].map((c) => <circle key={c} cx={Math.cos((c * Math.PI) / 180) * 11} cy={Math.sin((c * Math.PI) / 180) * 11} r={8} fill="#fbf4e6" />)}<circle r={6} fill="#ff7a2f" /></g>)}</g>; })}
+<path d={`M${ed} 880H1930`} stroke="#fbf4e6" strokeWidth={6} strokeDasharray="26 18" strokeDashoffset={sc % 44} />
+<g transform={`translate(${X} ${560 + 7 * wave(t, 10)})`}>{[[-250, 0], [-170, 0.5], [-90, 0.25], [90, 0.75], [170, 0.1], [250, 0.6]].map(([x, p], i) => { const s = Math.sign(x), st = wave(t, 10, p) * 22, up = Math.max(0, wave(t, 10, p + 0.25)) * 26; return <g key={i}><path d={`M${x * 0.72} 60L${x + s * 70} ${20 - up}L${x + s * 60 + st} ${232 - up}`} stroke="#2456c9" strokeWidth={30} fill="none" strokeLinejoin="round" strokeLinecap="round" /><circle cx={x + s * 70} cy={20 - up} r={17} fill="#fbf4e6" stroke="#2456c9" strokeWidth={7} /></g>; })}
+<path d="M-270 20Q-250 -130 0 -136Q250 -130 270 20Q230 130 0 136Q-230 130 -270 20Z" fill="#ff7a2f" /><path d="M-270 20Q-230 130 0 136Q230 130 270 20Q160 76 0 76T-270 20Z" fill="url(#b)" /><path d="M-270 20Q-250 -130 0 -136Q250 -130 270 20Q230 130 0 136Q-230 130 -270 20Z" fill="none" stroke="#2456c9" strokeWidth={9} transform="translate(5 4)" />{[-130, -70, 70, 130].map((x) => <circle key={x} cx={x} cy={-56} r={11} fill="#2456c9" />)}<path d="M-36 20Q0 50 36 20" stroke="#2456c9" strokeWidth={9} fill="none" strokeLinecap="round" />
+{[-60, 60].map((x, i) => <g key={x} transform={`translate(${x} -124) rotate(${6 * wave(t, 5, i * 0.3)})`}><path d="M0 0V-70" stroke="#2456c9" strokeWidth={15} /><circle cy={-96} r={36} fill="#fbf4e6" stroke="#2456c9" strokeWidth={9} /><circle cx={9} cy={-90} r={15} fill="#2456c9" /></g>)}
+<path d="M-240 -40L-380 -120L-420 -250" stroke="#2456c9" strokeWidth={34} fill="none" strokeLinejoin="round" strokeLinecap="round" /><g transform={`translate(-424 -270) rotate(${-10 + 8 * wave(t, 2)})`}><path d="M0 30Q-70 10 -60 -90Q-30 -40 -4 -36Q30 -50 50 -100Q80 10 0 30Z" fill="#ff7a2f" stroke="#2456c9" strokeWidth={9} /><path d="M-22 -30L40 -128" stroke="#fbf4e6" strokeWidth={9} /><path d={`M40 -128q60 10 ${70 + 14 * wave(t, 3)} 60`} stroke="#ff6fa3" strokeWidth={6} fill="none" /></g></g>
+<path d={`M${X + 230} 540L${ed + 20} 600L${ed - 90} 800`} stroke="#2456c9" strokeWidth={40} fill="none" strokeLinejoin="round" strokeLinecap="round" /><g transform={`translate(${ed - 90} 850)`}><g transform={`rotate(${-op * 24} 20 0)`}><path d="M-20 -44Q70 -74 190 -4L186 10Q80 -14 0 10Z" fill="#ff7a2f" stroke="#2456c9" strokeWidth={9} strokeLinejoin="round" /></g><g transform={`rotate(${op * 24} 20 30)`}><path d="M-20 74Q70 104 190 34L186 20Q80 44 0 20Z" fill="#ff7a2f" stroke="#2456c9" strokeWidth={9} strokeLinejoin="round" /></g><circle cx={6} cy={15} r={32} fill="#fbf4e6" stroke="#2456c9" strokeWidth={9} /></g>
+    </svg></AbsoluteFill>
+  );
+};
