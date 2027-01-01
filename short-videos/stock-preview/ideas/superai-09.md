@@ -5,7 +5,7 @@
 - Z0404-SpeechLoom: alat tenun menenun buih pertuturan jadi kain | torak ulang-alik, kain bergerak | bengkel | depan | tekstil | nila, koral, gading | atas
 - Z0405-SymbolPond: simbol abstrak menitis ke kolam jadi riak | titisan jatuh, riak berkembang | kolam berkabus | serong | dakwat ink wash | hitam kelabu, merah cop | kanan atas
 - Z0406-PageSphere: halaman terbang dari buku terbuka membentuk sfera | halaman berputar naik dan kembali | meja gelap | depan | 3D canvas | krim, biru gelap | kiri
-- Z0407-WoodpeckerScribe: belatuk mekanikal memahat corak pada batang pokok | kepala mematuk, serpihan jatuh, corak menyala | hutan | sisi | ukiran kayu | hitam, krim, merah | kanan
+- Z0407-LibraryTortoise: kura-kura gergasi membawa perpustakaan di cengkerang | kaki melangkah, cahaya tingkap berkelip | padang | sisi | ukiran kayu | hitam, krim, merah | kanan atas
 - Z0408-CardCatalog: almari laci katalog kayu | laci terbuka bergilir, cahaya keluar | bilik arkib | depan | fotorealistik gradient | walnut, loyang, ambar | bawah kanan
 - Z0409-ShelfRetriever: robot rel mengambil buku dari gudang rak | troli bergerak, buku dihantar | gudang | isometrik | isometrik | putih, ungu, kuning | kiri atas
 - Z0410-SpiralTower: menara lingkaran bahasa dengan tingkat berwarna | bola cahaya mendaki lingkaran | dataran | depan | low-poly | terakota, turquoise, pasir | kiri

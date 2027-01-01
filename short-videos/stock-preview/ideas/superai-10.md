@@ -17,7 +17,7 @@
 - Z0466-TasteChip: lima titisan rasa jatuh atas cip perasa | titisan jatuh, petak berubah warna | dapur makmal | serong | claymation | pink, kuning, pudina | atas
 - Z0467-FlowField: medan anak panah aliran optik mengikuti daun berpusar | anak panah berpusing, daun hanyut | latar cerah | atas | medan vektor | krim, teal, karat | sudut
 - Z0468-TwinPeriscopes: dua periskop melihat satu pulau dalam 3D | periskop menoleh, ombak | laut | sisi | poster retro | teal, merah, krim | atas
-- Z0469-MantisShrimp: udang mantis dengan mata berputar dan jalur spektrum | mata berputar, kaki bergerak | terumbu | sisi | gouache | pirus, jingga, magenta | kanan
+- Z0469-SpiderEightEyes: labah-labah pelompat robot dengan lapan kanta | kanta berputar dan memfokus | dahan | depan dekat | gouache | pirus, jingga, magenta | atas
 - Z0470-ConchReceiver: cengkerang kerang dengan litar mendengar laut | gelombang masuk lingkaran, cahaya bergerak | pantai | sisi | ukiran tembaga | krim, sepia, biru | kiri
 - Z0471-PoseHorse: kuda berlari dengan titik sendi dan rangka | kaki berlari, titik berkesan | padang kelabu | sisi | line art | putih, hitam, hijau terang | atas
 - Z0472-EventHummingbird: burung kelip-kelip dilihat kamera peristiwa | titik perubahan di sayap sahaja | gelap | sisi | pointillisme | hitam, merah, biru | kiri

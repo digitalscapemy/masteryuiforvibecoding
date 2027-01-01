@@ -1,5 +1,5 @@
 # superai-11: latihan dan pembelajaran (Z0501–Z0550)
-- Z0501-BeadMaze: permainan manik di dawai berliku | manik meluncur mengikut dawai | bilik | depan | mainan kayu | merah, biru, kuning, kayu | kanan
+- Z0501-KendamaTrainer: mainan kendama belajar menangkap bola | bola berayun dan hinggap di cawan | bilik | depan | mainan kayu | merah, biru, kayu | kanan
 - Z0502-LossValley: bola menuruni landskap kehilangan | bola bergolek, permukaan berputar perlahan | ruang | perspektif | wireframe 3D canvas | gelap, teal ke pink | atas
 - Z0503-CheckerGarden: papan dam dengan buah batu bermain sendiri | buah melompat | taman | isometrik | isometrik | hijau, gading, hitam | kiri atas
 - Z0504-InfluenceStones: batu hitam putih menyebar pengaruh di grid | batu muncul berselang, wilayah berubah | papan kayu | atas | fotorealistik gradient | kayu kuning, hitam, putih | kanan
@@ -25,13 +25,13 @@
 - Z0524-CurveFitting: lengkung kapur menyesuaikan titik | lengkung bergerak ke padanan | papan hitam | depan | papan kapur | hitam, putih, pink | atas
 - Z0525-BatchBakery: dulang biskut bentuk melalui ketuhar | dulang bergerak, biskut menguning | dapur kilang | isometrik | isometrik | krim, teal, perang | atas
 - Z0526-CheckpointRegatta: kapal layar melepasi boya berbendera kosong | kapal belayar, ombak | laut | sisi | poster retro | navy, merah, krim | langit
-- Z0527-NestingOwls: burung hantu bersusun dari besar ke kecil berkongsi cahaya | bahagian atas terangkat bergilir | rak | depan | kilat lakuer | merah, hijau, emas | atas
+- Z0527-BowlCascade: mangkuk besar mencurah cahaya ke mangkuk lebih kecil | aliran menitis berperingkat | rak | depan | kilat lakuer | merah, hitam, emas | atas
 - Z0528-OrigamiFrogs: katak kertas besar melompat ditiru katak kecil | lompatan berturut | kolam kertas | sisi | origami | hijau, putih, pink | atas
 - Z0529-RadialPhylogeny: pokok evolusi radial bercabang | cabang tumbuh, cahaya mengalir | latar hitam | depan | ilustrasi saintifik | hitam, spektrum lembut | sudut
 - Z0530-CratePusher: robot kecil menolak peti ke petak | robot bergerak berlangkah | gudang | atas | pixel art | biru, jingga, kelabu | kanan
 - Z0531-UnicycleBot: robot roda satu belajar imbang di atas tali | badan condong, tali melentur | bandar senja | sisi | pop art | kuning, pink, biru | atas
 - Z0532-PegDistribution: bebola jatuh melalui paku membentuk taburan | bebola melantun, lajur terisi | papan | depan | steampunk | kayu, loyang, biru | kiri
-- Z0533-WeightAbacus: sempoa menala pemberat | manik meluncur | meja | depan | fotorealistik gradient | kayu gelap, jed, merah | atas
+- Z0533-WeightPulleys: takal dan pemberat menala keseimbangan | pemberat naik turun, takal berputar | dinding | depan | fotorealistik gradient | keluli, kayu, merah | atas
 - Z0534-DialWall: dinding tombol penala bertumpu ke satu arah | tombol berpusing | panel | depan | panel synth | krem, oren, hitam | bawah
 - Z0535-RiverDelta: sungai mempelajari saluran ke laut | aliran bercabang, warna bergerak | delta | atas | udara abstrak | hijau, turquoise, tanah | kiri
 - Z0536-ParallelSlopes: banyak kereta luncur mainan di cerun selari | kereta meluncur, jejak | grid pulau salji | isometrik | isometrik | putih, biru, merah | atas
@@ -47,5 +47,5 @@
 - Z0546-SoftSwimmers: makhluk lembut berevolusi berenang lebih laju | badan mengembang, tentakel | laut dalam | sisi | gradient fantasi | biru gelap, koral, limau | atas
 - Z0547-PlateLifter: mesin mengangkat cakera pemberat | bar naik turun, hidraulik | gim industri | depan | industri realistik | arang, kuning, krom | atas
 - Z0548-PatternBlocks: blok corak geometri membina bunga heksagon | blok bergerak ke tempatnya | latar | atas | flat geometri | enam warna, krim | kanan
-- Z0549-YarnPathfinder: bebola benang bergolek melukis laluan | bebola berputar, benang membentuk gelung | lantai | serong | tali gradient | nila, ambar, krim | atas
+- Z0549-LassoLoop: tali laso berputar sendiri belajar menjerat sasaran | gelung berputar dan membesar | padang senja | depan | tali gradient | nila, ambar, krim | sudut
 - Z0550-TowerDiscs: cakera berpindah antara tiga tiang | cakera diangkat dan diletak | meja | depan | mainan kayu | walnut, pelangi lembut | atas

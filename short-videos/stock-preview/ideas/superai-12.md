@@ -17,7 +17,7 @@
 - Z0566-CanalLocks: pintu air berperingkat bekerjasama menaikkan bot | air naik turun, pintu terbuka | terusan | isometrik | isometrik | batu, biru, merah | kiri atas
 - Z0567-SchoolAsOne: ikan kecil membentuk ikan besar | kawanan berenang, bentuk beralun | laut | sisi | linocut | biru, putih, merah | atas
 - Z0568-SatelliteRelay: satelit menyerah baton cahaya mengelilingi planet | satelit mengorbit, cahaya melompat | angkasa | serong | fotorealistik gradient | hitam, biru, ambar | atas kiri
-- Z0569-BeaverBots: memerang robot membina empangan | kayu dihantar, air mengalir | sungai | keratan | keratan rentas | biru, perang, hijau | langit
+- Z0569-TunnelDrills: dua mesin korek terowong bertemu di tengah | kepala gerudi berputar, tanah diangkut | bukit | keratan | keratan rentas | biru, perang, kuning | langit
 - Z0570-SphereBallet: sfera menari dalam formasi | formasi bertukar | lantai | atas | minimal 3D | pink, putih, burgundy | tepi
 - Z0571-HexReconfigure: jubin heksagon bertukar susunan | heksagon berpusing mengelilingi jiran | lantai | atas | geometri hex | hijau tua, pudina, emas | kanan
 - Z0572-BarterStalls: gerai robot bertukar barang di pasar | barang melompat antara gerai | pasar | depan | kertas kraf | kraft, merah, teal | atas
