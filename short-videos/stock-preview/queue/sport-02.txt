@@ -1,0 +1,10 @@
+P0051-LipOutCurl
+P0052-HoleInOneArc
+P0053-BunkerBlast
+P0054-SkimmingBall
+P0055-PondCrown
+P0056-MagnusStreamlines
+P0057-ImpactSquash
+P0058-ClubStrobe
+P0059-BreakContour
+P0060-DoglegChase
