@@ -1,0 +1,51 @@
+# newyear-07: 2028 cecair, asap, salji, pasir, api (N0301–N0350)
+- N0301-PaintPourYear: cat pekat dituang mengisi alur 2028 | cat mengalir penuh kemudian surut | kanvas putih | serong atas | 3D cecair | koral, teal | atas
+- N0302-InkBloomYear: dakwat mengembang dalam air membentuk 2028 | awan dakwat berputar | tangki air | depan | fluid abstrak | nila, putih | bawah
+- N0303-SmokeWispYear: 2028 daripada asap putih berpintal | asap naik dari digit | latar hitam | depan | asap zarah | putih, hitam | tepi
+- N0304-ZenRakeYear: garis garu pasir mengelilingi 2028 dan batu | garu bergerak, garisan muncul | taman batu | atas | top-down | krim, kelabu | tepi
+- N0305-SnowDriftYear: digit 2028 besar di padang salji, salji menimbun atasnya | salji turun | hutan pain | depan | 3D salji | putih, biru | atas
+- N0306-BlazeYear: 2028 dijilat api | lidah api naik dari digit | latar malam | depan | api zarah | jingga, hitam | atas
+- N0307-StreetSteamYear: jeriji besi jalan berlubang 2028 mengeluarkan wap bercahaya | wap bergulung naik | jalan malam hujan | serong atas | 3D lilin gelap | jingga, arang | atas
+- N0308-WaterCurtainYear: tirai air digital, titisan jatuh membentuk 2028 | titisan jatuh bercorak | pusat pameran | depan | air zarah | biru, emas | atas
+- N0309-IceBlockYear: 2028 beku dalam bongkah ais, air menitis | cahaya bergerak dalam ais, titisan | meja gelap | depan | lut sinar berlapis | biru ais | atas
+- N0310-LavaCrackYear: rekahan batu lava bercahaya berbentuk 2028 | lava berdenyut, bara naik | dataran gunung berapi | atas | tekstur prosedural | merah, hitam | tepi
+- N0311-FerrofluidYear: bendalir magnet hitam berduri membentuk 2028 | duri tumbuh dan surut | pinggan putih | dekat | 3D cecair | hitam, putih, merah | tepi
+- N0312-SoapBubbleYear: buih sabun berkumpul jadi 2028 | buih bergoyang, ada pecah | langit taman | depan | 3D kaca lembut | pastel pelangi | atas
+- N0313-LiquidMercuryYear: titisan merkuri bercantum jadi 2028 | metaball bergabung dan berpisah | permukaan putih | atas | metaball | perak, merah jambu | tepi
+- N0314-SandStencilYear: pasir warna ditabur melalui stensil 2028 | pasir jatuh bertukar lapisan warna | meja biru | atas | pointillisme | pelangi tanah | tepi
+- N0315-FrostPaneYear: kristal fros tumbuh ikut 2028 pada tingkap | fros merebak dan cair | tingkap kabin | depan | makro bokeh | biru ais, ambar | atas
+- N0316-PuddleSignYear: papan cahaya 2028 dan pantulan dalam lopak hujan | riak memecahkan pantulan | jalan basah | rendah | noir | merah, biru malam | bawah
+- N0317-EbruYear: marbling atas air dengan 2028 dan corak sikat | sikat menarik warna | dulang ebru | atas | marbling | biru, merah bata, krim | tepi
+- N0318-FoggedGlassYear: 2028 ditulis pada cermin berkabus | titisan meleleh, kabus kembali | tingkap bandar malam | depan | fotoreal lembut | kelabu biru, bokeh | atas
+- N0319-TideSandYear: 2028 dikorek di pasir pantai, ombak datang | ombak menyapu dan surut | pantai | udara | cat air | aqua, krim | atas
+- N0320-LavaLampYear: lampu lava, gumpalan membentuk 2028 | gumpalan naik turun | rak retro | depan | psychedelic 70an | ungu, oren | tepi
+- N0321-PowderBurstYear: letupan serbuk warna di belakang 2028 | serbuk mengembang dan hilang | studio hitam | depan | zarah serbuk | magenta, kuning, sian | tepi
+- N0322-CrevasseYear: rekahan glasier berbentuk 2028, air biru di dalam | air mengalir, salji tertiup | glasier | udara | low-poly | putih, biru turquoise | atas
+- N0323-LiquidTubeYear: tiub kaca 2028 diisi cecair warna dari bawah | paras naik turun, buih | makmal cerah | depan | infografik teknikal | putih, hijau, ungu | atas
+- N0324-ChromeDripYear: 2028 krom cair meleleh | titisan krom memanjang dan jatuh | latar lilac | depan | Y2K krom | perak, lilac | atas
+- N0325-SnowballTrackYear: bola salji bergolek tinggalkan alur 2028 | bola membesar sepanjang laluan | bukit salji | atas | kartun tebal | putih, biru, merah | tepi
+- N0326-EmberEdgeYear: kertas terbakar tinggalkan lubang 2028 bercahaya | tepi bara merebak | latar gelap | depan | bakaran kertas | coklat, jingga | tepi
+- N0327-DryIceYear: kabus ais kering mengalir melepasi digit 2028 hitam berkilat | kabus bergulung di lantai | pentas | rendah | kabus berlapis | biru tua, putih | atas
+- N0328-WatercolorBleedYear: warna air merebak dalam bentuk 2028 basah | pigmen merebak dan bercampur | kertas cat air | atas | cat air | ungu, biru, kuning | tepi
+- N0329-BubbleColumnYear: gelembung udara naik melalui lubang 2028 bawah laut | gelembung naik, sinar laut | laut | depan | ilustrasi laut | teal, putih | atas
+- N0330-DuneBuriedYear: digit batu 2028 separuh tertimbus pasir gurun | angin menggerakkan pasir | gurun | rendah | matte painting | jingga, biru | atas
+- N0331-SandPendulum: bandul pasir melukis corak Lissajous | bandul berayun, garis pasir terbentuk | meja hitam | serong atas | line art | hitam, putih | tepi
+- N0332-SmokeRingTrio: tiga gelung asap terapung naik | gelung mengembang dan berpusing | latar nila | sisi | asap zarah | putih, nila | kanan
+- N0333-IcicleThaw: tirusan ais menitis di bumbung ketika matahari terbit | titisan jatuh, kilau | cucur bumbung | dekat | fotoreal lembut | biru, emas | bawah
+- N0334-SplashCrownGold: mahkota percikan cecair emas | titis jatuh, mahkota naik | permukaan emas | dekat | 3D cecair | emas, putih | atas
+- N0335-IceFloeDrift: kepingan ais pecah terapung atas laut gelap | kepingan hanyut dan berputar | laut kutub | atas | tekstur prosedural | putih, biru hitam | tepi
+- N0336-GeyserDawn: geiser meletus waktu subuh di dataran mineral | air memancut dan wap | kawasan geoterma | jauh | matte painting | pic, biru | tepi
+- N0337-CampfireSnowNight: unggun api di tengah salji dengan kayu | api, bara, salji cair | hutan | depan | low-poly | jingga, biru | atas
+- N0338-LavaMeetsSea: lava mengalir masuk laut, wap naik | lava menitis, ombak | tebing | sisi | woodblock | merah, biru tua | atas
+- N0339-GoldWhirlpool: pusaran cecair emas dan biru berputar | lengan pusaran berputar | penuh | atas | fluid abstrak | emas, biru diraja | tengah
+- N0340-InkDropTrio: tiga titis dakwat warna jatuh dalam air | cincin dan lentera dakwat turun | tangki putih | sisi | dakwat minimal | sian, magenta, kuning | atas
+- N0341-GlitterTubeCalm: tiub sensori berisi kerlipan logam turun perlahan dalam cecair | kerlipan berpusar turun | ambang tingkap | depan | vektor rata | ungu, perak | kanan
+- N0342-CaveDripPool: stalaktit menitis ke kolam gua turquoise | titisan dan riak cahaya | gua kapur | depan | ilustrasi lembut | turquoise, ungu | tengah
+- N0343-MistPineValley: kabus mengalir antara lapisan hutan pain | kabus bergerak berlapis, burung | lembah subuh | jauh | papercut | lavender, pic | atas
+- N0344-FireBowlTerrace: mangkuk api besi atas teres menghadap laut | api menari, bara | teres | depan | gouache | jingga, teal | kiri
+- N0345-PaintDropRipple: titisan cat warna jatuh dan riak bertindih | titisan dan riak konsentrik | permukaan cat | atas | op art | koral, biru, kuning | tiada
+- N0346-IceFallGlow: air terjun separuh beku dengan cahaya dari belakang | air mengalir di celah ais | tebing | depan | lukisan langit | biru, ungu | kanan
+- N0347-SnowPlumeRidge: angin menerbangkan salji dari rabung puncak | bulu salji bertiup | puncak gunung | jauh | minimal grafik | biru, putih, merah | atas
+- N0348-SparklingSeltzer: gelembung naik dalam cecair champagne makro | gelembung naik melengkung | dalam gelas | makro | makro bokeh | emas, krim | tengah
+- N0349-OilFilmRainbow: lapisan minyak pelangi berputar atas air gelap | warna interferens mengalir | penuh | atas | psychedelic 70an | pelangi, hitam | tiada
+- N0350-BathBombFizz: bebola mandi berbuih larut mengeluarkan jalur warna | buih dan warna merebak | air putih | atas | 3D serong | merah jambu, biru, kuning | kiri

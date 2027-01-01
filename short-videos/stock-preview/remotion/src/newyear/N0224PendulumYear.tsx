@@ -1,0 +1,9 @@
+import {C, GL2, N, TAU, W, H, YS, at, circ, fill, gp, grain, lazy, lg, line, mk, rr, sh, sin, vig, rg} from './kit58';
+/** Empat digit tergantung sebagai bandul dengan bayang lembut. */
+const h = 250, TY = 90, LN = 430, X = [420, 780, 1140, 1500], CL = ['#f2c230', '#3b3f45', '#f2c230', '#3b3f45'], P = lazy(() => YS.map((d) => gp(GL2(d, 0.235, 0.68, true), -0.34 * h, 0, h)));
+export const N0224PendulumYear = mk((c: C, t) => {
+  const A = X.map((_, i) => 0.24 * sin(TAU * (4 * t + i * 0.125)));
+  c.save(); c.globalAlpha = 0.5; X.forEach((x, i) => [[70, 60, 0.25], [64, 54, 0.3], [58, 48, 0.35]].forEach(([dx, dy, a]) => at(c, x + dx, TY + dy, A[i], 1, () => { c.globalAlpha = a; line(c, [[-28, 0], [-28, LN]], '#8b8377', 5); line(c, [[28, 0], [28, LN]], '#8b8377', 5); c.translate(0, LN - 4); c.fillStyle = '#8b8377'; c.fill(P()[i], 'evenodd'); }))); c.restore();
+  X.forEach((x, i) => at(c, x, TY, A[i], 1, () => { line(c, [[-28, 0], [-28, LN + 20]], '#2a2c30', 4); line(c, [[28, 0], [28, LN + 20]], '#2a2c30', 4); c.translate(0, LN); c.save(); c.translate(7, 6); c.fillStyle = sh(CL[i], 0.66); c.fill(P()[i], 'evenodd'); c.restore(); c.fillStyle = lg(c, -60, 0, 80, h, [sh(CL[i], 1.22), CL[i], sh(CL[i], 0.9)]); c.fill(P()[i], 'evenodd'); circ(c, -28, 24, 7, '#e9e5dc'); circ(c, 28, 24, 7, '#e9e5dc'); }));
+  rr(c, 250, TY - 26, W - 500, 30, 15, lg(c, 0, TY - 26, 0, TY + 4, ['#f1c98d', '#d9a866', '#a87a40'])); X.forEach((x) => [-28, 28].forEach((d) => circ(c, x + d, TY - 10, 9, '#2a2c30')));
+}, (c) => { fill(c, lg(c, 0, 0, W, H, ['#efebe3', '#ddd6ca', '#c9c1b3'])); fill(c, rg(c, 420, 120, 1300, ['#ffffffcc', '#ffffff00'])); c.fillStyle = lg(c, 0, 950, 0, H, ['#cfc5b4', '#b9ad99']); c.fillRect(0, 950, W, 130); rr(c, -10, 936, W + 20, 16, 0, '#f5f2ec'); rr(c, 320, 117, W - 500, 20, 10, '#8b837755'); [250, W - 276].forEach((x) => rr(c, x, -10, 26, 110, 4, '#2a2c30')); N(2, () => 0); grain(c, 0.05); vig(c, 0.2, '#4a3b25'); });

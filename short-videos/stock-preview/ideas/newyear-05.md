@@ -1,0 +1,51 @@
+# newyear-05: 2028 mekanikal (N0201–N0250)
+- N0201-GearboxYear: 2028 kosong berisi gear loyang yang bersambung gigi | gear berputar | plat keluli gelap | depan | rangka jam skeleton | loyang, biru gelap | atas
+- N0202-DominoYear: domino berdiri ikut laluan 2028 | gelombang rebah dan bangun | lantai kayu | serong atas | 3D serong | merah, krim | atas
+- N0203-WoodenTrainYear: kereta api kayu mainan atas landasan berbentuk 2028 | gerabak jalan mengelilingi landasan | karpet bilik | atas | top-down | hijau, kayu | tepi
+- N0204-RobotArmYear: lengan robot industri pasang blok digit | lengan letak dan angkat blok | kilang cerah | depan | vektor rata | oren, kelabu | atas
+- N0205-PistonField: medan omboh petak naik membentuk 2028 | omboh naik turun | dalam mesin | isometrik | isometrik | ungu, emas | tepi
+- N0206-LouverBoardYear: papan bilah prisma menegak berputar mendedahkan 2028 | bilah berputar bergelombang | dinding stesen | depan | matriks titik | kuning, hitam | tepi
+- N0207-ConveyorStamp: digit atas tali sawat dicop mesin tekan | tali sawat gerak, omboh turun | kilang mainan | sisi | retro mid-century | teal, mustard | atas
+- N0208-MarbleTubeYear: guli bergolek dalam tiub jernih berbentuk 2028 | guli mengalir | dinding putih | depan | 3D kaca lembut | putih, pelangi | bawah
+- N0209-RollerChainYear: rantai roller mengelilingi sproket membentuk 2028 | rantai bergerak | bengkel | depan | 3D logam | grafit, oren | atas
+- N0210-TowerCraneYear: kren menara turunkan digit 8 ke sebelah 202 | kabel turun dan naik | tapak bina senja | rendah | siluet lapis | jingga, ungu | atas
+- N0211-SpinSliceYear: digit dipotong hirisan mendatar yang berpusing lalu sejajar | hirisan berputar | pentas kosong | depan | 3D hirisan | pic, koral | keliling
+- N0212-PenPlotterYear: mesin plotter lukis 2028 dengan garis selari | pen bergerak, garis muncul | meja lukis | atas | line art | putih, biru dakwat | bawah
+- N0213-LayerPrinterYear: pencetak 3D bina 2028 lapis demi lapis | nozel ulang-alik, digit meninggi | meja pencetak | depan rendah | 3D lapisan | hitam, hijau limau | atas
+- N0214-RobotMowerYear: robot pemotong rumput tinggalkan 2028 pada lawn | robot jalan ikut garis | halaman rumah | atas | top-down | hijau, kuning | tepi
+- N0215-SpringDigitYear: digit gemuk atas spring gegelung | melantun bergilir | pentas pastel | depan | claymation-look | merah jambu, pudina | atas
+- N0216-CamAutomatonYear: automaton kayu, sesondol angkat empat papan digit | aci engkol berputar, papan naik turun | meja tukang kayu | depan keratan | kayu keratan rentas | maple, biru | atas
+- N0217-PipeworkYear: paip kuprum membentuk 2028 dengan tolok tekanan dan injap | jarum tolok bergerak, wap keluar | dinding bata | depan | steampunk | kuprum, hijau tua | tepi
+- N0218-CncCarveYear: bit router ukir 2028 pada papan walnut | bit bergerak, habuk kayu terbang | mesin CNC | serong atas | makro 3D | walnut, krim | atas
+- N0219-HexNutYear: nat heksagon disusun jadi 2028 | nat berputar bergilir | plat berlubang | atas | knolling | zink, biru langit | tepi
+- N0220-MagnetBallYear: bebola keluli magnet berkumpul membentuk 2028 | bebola terbang masuk dan keluar | ruang studio | depan | zarah 3D | perak, merah | keliling
+- N0221-TinRobotParade: empat robot timah mainan julang digit 2 0 2 8 | berjalan di tempat, kunci belakang berputar | lantai papan dam | depan | litho tin toy retro | merah, biru, kuning | atas
+- N0222-TurbineZeroYear: 2028 keluli, angka 0 ialah turbin jet | bilah berputar | hangar gelap | depan | 3D logam berus | biru ais, perak | atas
+- N0223-RotorTileYear: jubin bulat berputar sejajar mendedahkan 2028 | jubin pusing suku bulatan | dinding penuh | depan | op art | hitam, putih, merah | tepi
+- N0224-PendulumYear: empat digit tergantung sebagai bandul | ayunan berfasa | bilik galeri | depan | minimal bayang lembut | kelabu hangat, kuning | bawah
+- N0225-TiltMazeYear: labirin kayu condong dengan dinding 2028 dan bola keluli | papan condong, bola bergolek | meja kayu | serong atas | 3D vintaj | kayu, merah | tepi
+- N0226-ScissorLiftYear: empat lif gunting angkat digit | lif memanjang dan memendek | gudang | depan | vektor garis tebal | kuning amaran, biru laut | atas
+- N0227-GimbalYear: 2028 di tengah gelang gimbal giroskop | tiga gelang berputar | ruang gelap | depan | 3D gelang | emas, zamrud gelap | tepi
+- N0228-AbacusYear: manik abakus meluncur membentuk 2028 | manik bergerak ke tempatnya dan kembali | rangka kayu | depan | risograph | biru, oren riso | atas
+- N0229-HydraulicPressYear: penekan hidraulik timbulkan 2028 pada plat merah | penekan turun naik | bengkel gelap | depan | emboss | merah, besi | tepi
+- N0230-PrintDrumYear: dram percetakan berputar cetak 2028 berulang atas jalur | dram dan jalur gerak | kilang cetak | sisi dekat | linocut | hitam, kuning | atas
+- N0231-GearMacroGold: gear jam emas besar dan kecil dengan debu berkilau | gear bergigi bersambung | dalam mekanisme | makro | makro bokeh | emas, hitam | kiri
+- N0232-ConfettiMachine: mesin corong kilang menghasilkan confetti warna | piston, corong, confetti terpancut | studio kuning | sisi | vektor rata | kuning, biru | kanan
+- N0233-MetronomeRow: barisan lima metronom kayu berdetik berfasa | lengan berayun | meja marmar | depan | 3D pantulan | walnut, emas | atas
+- N0234-PowerLeverStart: tuil kuasa besar ditarik, barisan mentol hidup | tuil turun naik | dinding konkrit | depan | poster konstruktivis | merah, krim, hitam | kanan
+- N0235-RocketPackLine: lengan pengisi muat roket mercun ke dalam kotak | roket dan kotak bergerak | kilang mercun | isometrik | isometrik | koral, pudina | atas
+- N0236-RobotToast: dua tangan robot laga gelas tinggi | gelas berlaga, buih naik | latar studio | sisi | 3D licin | krom, champagne | atas
+- N0237-ClockworkSongbird: burung loyang berkunci mengepak atas dahan logam | sayap, ekor, gear dada | taman malam | sisi | ukiran emas | loyang, hijau botol | kanan
+- N0238-TimeBallMast: bola faset turun tiang atas bangunan | bola turun naik, tiang berkilau | bumbung malam | rendah | art deco | emas, biru malam | tepi
+- N0239-LocomotiveRods: roda pemacu lokomotif wap dengan rod penyambung | roda dan rod berputar, wap | landasan bersalji | sisi dekat | ukiran kayu | hitam, merah, krim | atas
+- N0240-BalloonPumpBench: pam mekanikal kembungkan belon bergilir | engkol, belon membesar | bengkel pesta | sisi | kartun tebal | ungu, kuning | atas
+- N0241-BeamEngine: enjin rasuk wap lama dengan roda tenaga | rasuk mengangguk, roda berputar | rumah enjin bata | sisi | 3D lilin gelap | hijau tua, loyang | atas
+- N0242-EngineCutaway: keratan enjin empat silinder percikan warna | omboh, aci engkol, nyalaan | latar putih | keratan sisi | infografik teknikal | putih, merah, biru | atas
+- N0243-GiftClawCrane: mesin pengapit ambil hadiah | pengapit turun, ambil, naik | kotak kaca arked | depan | neon | ungu, sian | tepi
+- N0244-SteamOrganPuff: organ wap berpaip tembak confetti dan wap | paip berdenyut bergilir | pentas karnival | depan | poster sarkas vintaj | merah, emas pudar | atas
+- N0245-RobotDrummer: robot kecil pukul dram snare | dua lengan pukul, dram bergetar | pentas bulat | depan | claymation-look | oren, teal | tepi
+- N0246-KineticRain: titisan kuprum tergantung bergerak macam ombak | beratus titisan naik turun | atrium | depan | arca kinetik | kuprum, kelabu muda | bawah
+- N0247-ZoetropeDrum: dram zoetrope berputar, letusan dilihat pada celah | dram berputar | meja kayu malam | serong | 3D vintaj | hitam, jingga | atas
+- N0248-IrisShutterDawn: bilah iris mekanikal membuka lubang cahaya keemasan | bilah terbuka dan tertutup | dinding keluli | depan | 3D dramatik | keluli, emas | tengah
+- N0249-GearSunrise: matahari bergigi terbit atas bukit gear | matahari dan bukit gear berputar | landskap | depan | papercut | koral, krim, indigo | atas
+- N0250-RobotSweeper: robot pembersih bulat sapu confetti pada lantai dewan | robot jalan, confetti hilang | lantai parket | atas | top-down | kayu, biru pastel | tepi
