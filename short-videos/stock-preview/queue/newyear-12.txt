@@ -42,3 +42,6 @@ N0591-SilkCanopy
 N0592-OrbitingTrays
 N0594-PixelPartyRoom
 N0596-BrassFanfare
+N0597-CoatCheckRail
+N0598-CargoBikeBar
+N0600-MorningAfter
