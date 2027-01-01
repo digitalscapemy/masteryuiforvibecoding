@@ -1,0 +1,22 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {mix, rnd, arr, Shuttle, Racket, rally, swing, Grain, Svg, LG, netFront} from './bm';
+
+export const P0520RhinoBeetleSmash: React.FC = () => {
+  const t = useT(), n = 2, s = rally(t, n * 1, 700, 1450, 430, 260, 0.16), a = swing(t, 2, 0, 0.16), b = swing(t, 2, 1, 0.16);
+  const Bt: React.FC<{x: number; y: number; f: number; w: number; c: string; c2: string}> = ({x, y, f, w, c, c2}) => <g transform={`translate(${x} ${y + 5 * wave(t, 4)}) scale(${f} 1)`}>
+    <g stroke="#2a150a" strokeWidth={15} fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M-70 40L-110 90L-132 130M0 52L-20 104L-36 134M70 40L84 94L74 134" /></g>
+    <g transform={`translate(112 -24) rotate(${-16 - 44 * w})`}><path d="M0 0C40 -20 80 -60 86 -112" stroke="#2a150a" strokeWidth={22} fill="none" strokeLinecap="round" /><path d="M86 -112L64 -140M86 -112L112 -134" stroke="#2a150a" strokeWidth={13} strokeLinecap="round" /><g transform="translate(88 -140) rotate(16)"><Racket x={0} y={-205} s={0.56} n={9} sw={3.4} fw={17} pal={{fr: c2, gr: '#5a2f14', gr2: '#3a1c0a', sh: '#5a2f14', st: '#fff6dc'}} /></g></g>
+    <ellipse cx={-26} cy={-6} rx={122} ry={82} fill={c} /><path d="M-140 -26C-110 -90 20 -104 92 -34C40 -28 -60 -20 -140 -26Z" fill="#fff" opacity={0.18} /><path d="M-30 -88C-40 -30 -40 30 -30 76" stroke="#2a150a" strokeWidth={5} opacity={0.6} /><path d="M-146 4Q-30 22 94 4" stroke="#2a150a" strokeWidth={4} opacity={0.35} fill="none" /><ellipse cx={96} cy={-8} rx={58} ry={56} fill={mix(c, '#000000', 0.25)} /><circle cx={124} cy={-20} r={16} fill="#fff" /><circle cx={129} cy={-20} r={9} fill="#1a0c04" /><path d="M112 22Q132 30 146 16" stroke="#1a0c04" strokeWidth={5} fill="none" strokeLinecap="round" /></g>;
+  return (
+    <AbsoluteFill><Svg bg="#cfe3b2">
+      <defs><LG id="s" s={[[0, '#f6f0c8'], [1, '#a9cf8f']]} /><LG id="l" s={[[0, '#8a5a34'], [1, '#4f2f18']]} /></defs><rect width={W} height={H} fill="url(#s)" />{arr(7, (i) => <path key={i} d={`M${i * 300 - 60} 0C${i * 300 - 30} 400 ${i * 300 - 70} 700 ${i * 300 - 90} 1080H${i * 300 + 60}C${i * 300 + 30} 700 ${i * 300 + 40} 300 ${i * 300 + 30} 0Z`} fill="#8fb87a" opacity={0.5} />)}{arr(5, (i) => <path key={i} d={`M${200 + i * 380} -20L${60 + i * 380 + 40 * wave(t, 1, i / 5)} 900H${240 + i * 380 + 40 * wave(t, 1, i / 5)}L${300 + i * 380} -20Z`} fill="#fffbe0" opacity={0.28} />)}
+      <path d="M0 860C400 820 1500 820 1920 870V1080H0Z" fill="#5f8f4a" /><g><path d="M200 640H1720C1790 640 1800 760 1720 850C1660 960 260 960 200 850C130 760 130 640 200 640Z" fill="url(#l)" /><ellipse cx={960} cy={650} rx={790} ry={76} fill="#e0b47a" />{[0.84, 0.66, 0.48, 0.3].map((k) => <ellipse key={k} cx={960} cy={650} rx={790 * k} ry={76 * k} fill="none" stroke="#b5803f" strokeWidth={5} opacity={0.55} />)}<path d="M330 650H1590M560 606L470 694M1360 606L1450 694" stroke="#fff8e0" strokeWidth={8} /><path d={arr(15, (i) => `M${230 + i * 106} ${760 + (i % 3) * 20}v${80 - (i % 4) * 14}`).join('')} stroke="#3a200e" strokeWidth={7} opacity={0.5} /></g>
+      <path d="M944 660V470H976V660Z" fill="#6b4a24" /><path d="M960 480C900 520 900 580 950 610C1010 580 1020 520 960 480Z" fill="#7fb04f" /><path d={netFront(925, 995, 470, 110, t, 2, 7, 7, 2).mesh} stroke="#3a200e" strokeWidth={3} fill="none" /><rect x={918} y={458} width={84} height={20} rx={7} fill="#fffbe6" />
+      <Bt x={480} y={540} f={1} w={a} c="#7a3a1a" c2="#e0482f" /><Bt x={1450} y={540} f={-1} w={b} c="#2f5a3a" c2="#3f78d0" />
+      <Shuttle x={s.x} y={s.y - 130} s={1.35} rot={s.rot} tilt={0.3} spin={TAU * t * 2} pal={{v2: '#dbe0c4', ln: '#a5ad86', band: '#e0482f'}} />
+      {arr(12, (i) => { const q = rnd(i + 8), x = q() * W, h = 90 + q() * 150, w = 12 * wave(t, 1, q()); return <path key={i} d={`M${x - 14} 1090Q${x - 10 + w * 0.4} ${1090 - h * 0.6} ${x + w * 1.6 + 26} ${1090 - h}Q${x + 14 + w * 0.5} ${1090 - h * 0.5} ${x + 16} 1090Z`} fill={i % 2 ? '#3f6f35' : '#4f8340'} />; })}{[[130, 960], [1790, 950], [1640, 990]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y})`}><path d="M-14 60Q-8 0 -12 -40H12Q8 0 16 60Z" fill="#fff3dc" /><path d="M-62 -34C-54 -96 54 -96 62 -34Q0 -14 -62 -34Z" fill="#e0482f" /><circle cx={-22} cy={-56} r={9} fill="#fff" /><circle cx={18} cy={-64} r={11} fill="#fff" /></g>)}
+    </Svg><Grain a={0.07} /></AbsoluteFill>
+  );
+};

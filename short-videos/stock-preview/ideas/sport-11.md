@@ -19,7 +19,7 @@
 - P0518-MedalRibbonWeaver: mesin menenun reben pingat berjalur | benang turun naik, reben keluar bergulung | kilang majlis | sisi | mekanikal vektor | grafit, merah, emas | kiri
 - P0519-GlowNylonShuttle: bola nilon LED untuk main malam | warna LED beralih, bola berputar | taman malam festival | dekat | neon | pink, cyan | kiri
 - P0520-RhinoBeetleSmash: kumbang badak menghayun raket di tunggul kayu | tanduk menghayun, bola melambung | arena hutan | sisi | buku cerita | coklat, hijau | atas
-- P0521-MantisServe: cengkadak memegang raket daun | kaki depan servis, antena bergerak | gelanggang rumput embun | sisi | botanikal vintaj | hijau, krim | kanan
+- P0521-ChameleonTongueServe: sesumpah menolak bola dengan lidah panjang dari dahan | lidah menjulur dan menggulung, warna kulit beralih | taman botani acara | sisi | botanikal vintaj | hijau, krim | kanan
 - P0522-AntTeamCarry: pasukan semut mengusung bola ke podium gula | semut berbaris berjalan, bola terangguk | lantai taman | sisi | siluet | oren senja, hitam | atas
 - P0523-ButterflyGardenShuttle: rama-rama hinggap pada bola seperti bunga | sayap mengepak, putik terbuka | taman | dekat | cat air | lilac, kuning | atas
 - P0524-CatWatchingRally: kucing mengikut bola dengan mata di belakang net | kepala dan ekor bergerak ikut bola | halaman rumah | depan | kartun tebal | oren, hijau | atas
@@ -42,7 +42,7 @@
 - P0541-XrayLuggageRacket: beg sukan melalui pengimbas lapangan terbang | beg bergerak dalam pengimbas, warna x-ray | perjalanan pasukan | sisi | x-ray | oren, biru, hijau | atas
 - P0542-WhistleBurst: wisel logam ditiup sendiri dengan letupan bunyi | wisel bergegar, sinar pop art berputar | isyarat mula | dekat | pop art | merah, putih, biru | atas
 - P0543-KitFlatlay: susunan rapi peralatan perlawanan | setiap barang berputar ke tempat ikut grid | atas meja | atas | knolling top-down | mustard, putih | kanan
-- P0544-AbacusPointCounter: sempoa manik sebagai pengira mata | manik meluncur satu demi satu | meja penjaga mata kampung | depan | kayu | kayu, merah, biru | atas
+- P0544-CongkakPointBoard: papan congkak kayu sebagai pengira mata perlawanan kampung | guli melompat dari lubang ke lubang | meja penjaga mata | atas | kayu | kayu, merah, biru | atas
 - P0545-TossCoinSpin: syiling undian berukir bola berputar | lambungan berputar, kilau | sebelum sepak mula | dekat | 3D kanvas | perak, hijau | kanan
 - P0546-FeatherCaliperCheck: angkup loyang mengukur panjang bulu | rahang membuka menutup, skala garis meluncur | pemeriksaan rasmi | dekat | ukiran vintaj | loyang, krim | atas
 - P0547-StringReelSpools: gelendong tali pelbagai warna berputar | tali ditarik melintas membentuk jalur | kedai servis | depan | pop art | warna terang | bawah

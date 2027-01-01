@@ -1,0 +1,22 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, pulse, TAU, useT, W, wave} from '../lib';
+import {mod, lerp, ss, hold, rnd, arr, F, pts, Shuttle, Racket, Svg} from './bm';
+
+export const P0540RobotArmRacketLab: React.FC = () => {
+  const t = useT(), n = 3, u = mod(t * n + 0.2), sw = u < 0.34 ? lerp(-1, 1, ss(0.12, 0.34, u)) : lerp(1, -1, ss(0.45, 0.98, u)), a1 = -8 + 16 * sw, a2 = -38 + 50 * sw, a3 = -30 + 74 * sw, hit = pulse(u, 0.27, 0.025), O = '#f2762e';
+  const J = ({r}: {r: number}) => <g><circle r={r} fill="#3a444f" /><circle r={r * 0.68} fill={O} /><circle r={r * 0.3} fill="#fff" /></g>;
+  return (
+    <AbsoluteFill><Svg bg="#eef3f6">
+      <rect width={W} height={H} fill="#eaf1f5" />{arr(9, (i) => <rect key={i} x={i * 240 - 110} y={-10} width={228} height={850} rx={6} fill={i % 2 ? '#f6fafc' : '#e1eaf0'} />)}<rect y={840} width={W} height={240} fill="#c3d0d9" /><path d="M0 840H1920" stroke="#9fb0bd" strokeWidth={6} /><path d={arr(20, (i) => `M${i * 110 - 60} 1080l80 -60`).join('')} stroke="#f2b632" strokeWidth={26} /><path d="M-20 1020H1940" stroke="#3a444f" strokeWidth={6} />
+      <g transform="translate(150 130)"><rect width={620} height={400} rx={28} fill="#2a333d" /><rect x={22} y={22} width={576} height={356} rx={16} fill="#101920" /><path d={arr(6, (i) => `M50 ${70 + i * 52}H570`).join('') + arr(9, (i) => `M${60 + i * 62} 50V350`).join('')} stroke="#23323d" strokeWidth={2} />{arr(36, (i) => { const k = i / 36, v = Math.sin(k * 9) * 0.3 + k * 0.5, on = mod(t * 1 - k * 0.5) < 0.72; return <circle key={i} cx={64 + k * 500} cy={290 - v * 210 + (rnd(i + 2)() - 0.5) * 50} r={on ? 9 : 4} fill={i % 3 ? '#ff9a5c' : '#5fe0c0'} opacity={on ? 1 : 0.35} />; })}<path d={pts(arr(60, (i) => [64 + (i / 59) * 500, 290 - (Math.sin((i / 59) * 9) * 0.3 + (i / 59) * 0.5) * 210]), false)} stroke="#fff" strokeWidth={4} fill="none" opacity={0.75} strokeDasharray="900" strokeDashoffset={900 * (1 - hold(t, 0.02, 0.5, 0.86, 0.98))} /></g>
+      <g transform="translate(150 590)">{[0.8, 0.55, 0.92].map((v, i) => <g key={i} transform={`translate(0 ${i * 62})`}><rect width={420} height={30} rx={15} fill="#cfdbe3" /><rect width={420 * (v - 0.14 + 0.1 * wave(t, 3, i / 3))} height={30} rx={15} fill={[O, '#3fb8a0', '#5f8fd0'][i]} /></g>)}</g>
+      <ellipse cx={1290} cy={990} rx={250} ry={24} fill="#3a444f" opacity={0.25} /><path d="M1110 980L1150 860H1430L1470 980Z" fill="#3a444f" /><path d="M1150 860H1430L1440 890H1140Z" fill="#5f6d7a" /><rect x={1200} y={790} width={180} height={80} rx={22} fill={O} />
+      <g transform={`translate(1290 790) scale(0.8) rotate(${F(a1)})`}><path d="M-52 0L-36 -250H36L52 0Z" fill="#ffffff" stroke="#b9c7d2" strokeWidth={5} /><path d="M10 0L14 -250H36L52 0Z" fill="#d5dfe6" /><path d="M-24 -40V-210" stroke={O} strokeWidth={13} strokeLinecap="round" />
+        <g transform={`translate(0 -260) rotate(${F(a2)})`}><path d="M-40 0L-28 -210H28L40 0Z" fill="#ffffff" stroke="#b9c7d2" strokeWidth={5} /><path d="M8 0L10 -210H28L40 0Z" fill="#d5dfe6" /><path d={`M-52 -30C-90 -90 -84 -160 -30 -190`} stroke="#3a444f" strokeWidth={9} fill="none" />
+          <g transform={`translate(0 -216) rotate(${F(a3)})`}><rect x={-26} y={-96} width={52} height={96} rx={12} fill="#5f6d7a" /><rect x={-40} y={-120} width={80} height={38} rx={10} fill={O} /><g transform="translate(0 -400)"><Racket x={0} y={0} s={0.62} n={13} sw={2} fw={12} pal={{fr: '#2a333d', fr2: O, gr: '#3a444f', gr2: '#5f6d7a', sh: '#2a333d', st: '#8fa3b2'}} /><g opacity={hit}>{arr(8, (i) => <path key={i} d="M0 -90V-130" stroke={O} strokeWidth={11} strokeLinecap="round" transform={`rotate(${i * 45})`} />)}</g></g><J r={34} /></g><J r={46} /></g><J r={58} /></g>
+      {(() => { const k = u < 0.27 ? u / 0.27 : (u - 0.27) / 0.4, hx = 1066, hy = 128; if (u >= 0.67) return null; const x = u < 0.27 ? hx : lerp(hx, 2060, k), y = u < 0.27 ? lerp(-150, hy, k) : lerp(hy, 420, k * k); return <Shuttle x={x} y={y} s={1.35} rot={u < 0.27 ? 90 : 12 + k * 30} tilt={0.3} spin={TAU * t * 3} pal={{band: O, v2: '#b9c9d6', ln: '#8fa3b2'}} />; })()}
+      <g transform="translate(1730 780)"><rect x={-60} y={-90} width={130} height={150} rx={18} fill="#2a333d" /><circle cy={-20} r={42} fill="#101920" /><circle cy={-20} r={26} fill="#3f6fa5" /><circle cx={-9} cy={-30} r={8} fill="#fff" opacity={0.8} /><circle cx={44} cy={-72} r={7} fill="#ff4a3c" opacity={0.5 + 0.5 * wave(t, 5)} /><path d="M0 60L-50 260M0 60L50 260M0 60V260" stroke="#2a333d" strokeWidth={13} /></g>
+    </Svg></AbsoluteFill>
+  );
+};
