@@ -30,6 +30,7 @@ export const N0426SnowPlowReveal: React.FC = () => {
         <rect x={-54} y={-100} width={170} height={200} rx={22} fill="url(#tk)" /><path d="M56 -84Q92 -60 92 0T56 84L28 74V-74Z" fill="#22303c" /><path d="M60 -70Q84 -46 84 -10L50 -14V-62Z" fill="#6f93ab" /><rect x={-30} y={-80} width={36} height={160} rx={8} fill="#ffb05a" opacity={0.6} />
         {[-50, 50].map((y) => <circle key={y} cx={-14} cy={y} r={13} fill={Math.sin(TAU * (t * 16 + (y > 0 ? 0.5 : 0))) > 0 ? '#fff3b0' : '#c95a04'} />)}<path d="M112 -60H150V60H112" fill="none" stroke="#22262c" strokeWidth={14} />
         <path d="M150 -262Q196 -130 196 0T150 262L176 268Q226 130 226 0T176 -268Z" fill="url(#bl)" stroke="#8a6400" strokeWidth={4} /><path d="M206 -262Q262 -130 262 0T206 262Q300 200 300 0T206 -262Z" fill="#fff" /><path d="M222 -210Q276 -100 274 0T222 210" stroke="#cfdde9" strokeWidth={12} fill="none" /></g>}
+      {[0, 1].map((k) => <g key={k} transform={`translate(${fr(t + k * 0.5) * 3000 - 560} ${300 + k * 420})`} fill="#1f3550" opacity={0.1}><ellipse rx={420} ry={130} /><ellipse cx={-120} cy={-90} rx={210} ry={120} /><ellipse cx={170} cy={-70} rx={240} ry={130} /></g>)}
       {FL.map(([a, b, s, k, p], i) => { const v = fr(p + t * 3 * k); return <circle key={i} cx={a + 60 * v} cy={b} r={s * (2.4 - 1.5 * v)} fill="#fff" stroke="#c9d9e6" strokeWidth={1} opacity={sn * Math.sin(Math.PI * v)} />; })}
     </Svg>
   );

@@ -23,3 +23,8 @@ N0422-WallLadder
 N0423-SnowmeltCrocus
 N0424-FrozenFountain
 N0425-BlindSlats
+N0426-SnowPlowReveal
+N0427-FilmStripRoll
+N0428-WallSwitch
+N0429-CandlePassing
+N0430-SunMoonGate
