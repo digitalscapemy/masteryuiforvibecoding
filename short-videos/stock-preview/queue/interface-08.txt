@@ -18,3 +18,13 @@ U0367-RuleOfThirds
 U0368-TypeScaleStairs
 U0369-PaintTubeSqueeze
 U0370-InkOverlapCircles
+U0371-PlateRegistration
+U0372-SqueegeePull
+U0373-OpacityVeils
+U0374-BooleanOverlap
+U0375-MaskWindowReveal
+U0376-SnapMagnet
+U0377-CompassDrafts
+U0378-EraserClears
+U0379-PigmentBowls
+U0380-ContrastDiscs
