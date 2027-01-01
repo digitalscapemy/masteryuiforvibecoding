@@ -1,0 +1,51 @@
+# party-09: minuman dan makanan majlis (C0401–C0450)
+- C0401-ChampagneTower: menara gelas coupe disiram dari atas | air emas melimpah turun dari gelas ke gelas | ballroom gelap | depan | render gradient | hitam, emas | kiri
+- C0402-SunriseMocktail: mocktail berlapis grenadine dan oren | sirap merah berpusar turun, ais terapung | bar tepi laut senja | sisi dekat | render gradient | oren, merah jambu, biru | kiri
+- C0403-MartiniDeco: gelas martini dengan lidi zaitun | zaitun berpusing, sinar kipas berputar | poster | depan | art deco | zamrud, emas, gading | kanan
+- C0404-PunchBowlCitrus: mangkuk punch kristal dengan hirisan sitrus terapung | sitrus berpusing, senduk mengacau | meja linen | atas | top-down still life | ceri, krim, daun | kanan
+- C0405-FizzMacro: gelembung soda naik melekat pada kaca | buih terbentuk, membesar dan naik | dalam gelas | makro | canvas zarah | ambar, madu | tengah tenang
+- C0406-ToastOneLine: dua gelas tulip berlaga dalam satu garisan | garis melukis diri, gelas berlaga dan percik | kertas | depan | line art | krim, biru laut, emas | atas
+- C0407-MojitoGlass: gelas mojito pudina dan limau nipis | pudina beralun, buih naik, warna merebak | kertas cat air | depan | cat air | hijau pudina, putih | kanan
+- C0408-CoconutUmbrella: minuman kelapa berpayung kertas | payung berputar, ombak dan nyiur | pantai tropika | rendah | poster retro | turquoise, karang, pasir | atas kiri
+- C0409-SmoothieRow: lima balang smoothie pelangi | setiap balang terisi naik bergilir | rak dapur ceria | depan | flat vektor | pelangi pastel | atas
+- C0410-IceSwanLuge: ukiran ais angsa mengalirkan minuman biru | cecair mengalir dalam saluran ais, kilauan | meja banquet | sisi | low-poly | biru ais, perak | kanan
+- C0411-PizzaCheesePull: hirisan piza terangkat dengan keju meleleh | tali keju meregang dan putus lembut | papan kayu | sisi | kartun garis tebal | kuning, merah, teal | atas kiri
+- C0412-PizzaPinwheel: piza dibahagi lapan hirisan kembang kuncup | hirisan keluar masuk sambil berputar | meja terakota | atas | flat vektor | tomato, basil, krim | kanan
+- C0413-WoodOvenDome: ketuhar kayu kubah dengan api | api menjilat, piza berputar di lantai batu | dapur luar malam | depan | lukisan minyak | jingga bara, biru malam | kiri
+- C0414-BarbecueKettle: dapur barbeku bulat penuh daging dan sayur | sosej bergolek, api dan asap | laman | atas | top-down still life | arang, merah, hijau | kiri
+- C0415-KebabRotisserie: lidi kebab berputar atas bara | lidi berpusing, titis lemak memercik | gerai | sisi | woodcut | hitam, merah bata, krim | atas
+- C0416-BurgerLayers: lapisan burger terapung | lapisan naik turun terpisah dan bercantum | studio | depan | exploded view | kuning, hijau, merah tomato | kiri
+- C0417-TacoDance: tiga taco menari di atas pinggan | melompat bergilir, topping memantul | pentas plastisin | depan | claymation | merah jambu, kuning, biru | atas
+- C0418-SushiBelt: sushi atas tali sawat bulat | pinggan bergerak keliling kaunter | kedai sushi mini | isometrik | isometrik | salmon, putih, arang | sudut
+- C0419-CheeseBoardKnoll: papan keju, anggur dan kraker | kepingan keju menggelongsor ke tempat masing-masing | marmar | atas | knolling | krim, ungu anggur, kayu | kanan
+- C0420-FonduePot: periuk fondue dengan roti dicelup | garpu masuk keluar, keju meleleh | kabin musim sejuk | depan | gouache | merah, kuning mustard, kayu | atas
+- C0421-ChafingBuffet: deretan bekas pemanas buffet perak | penutup roll-top terbuka bergilir, wap naik | dewan hotel | 3/4 sisi | render gradient | perak, burgundi | atas
+- C0422-CanapeCarousel: dulang kanape tiga tingkat | tingkat berputar bertentangan | lampu sorot | depan atas | 3D canvas | pic, hijau, gading | kiri
+- C0423-SatayCharcoal: cucuk satay atas bara panjang | satay berpusing, kipas mengipas asap | gerai malam | atas serong | batik | coklat soga, indigo, jingga | atas
+- C0424-TumpengCone: nasi tumpeng kuning dikelilingi lauk | dulang berputar, daun beralun | tampah anyaman | depan atas | papercut | kunyit, hijau daun, merah cili | kiri
+- C0425-PaellaPan: kuali paella besar menggelegak | buih saffron, kerang membuka | api kayu | atas | mozek | saffron, merah, biru laut | kanan
+- C0426-PretzelMustard: pretzel dan botol mustard | pretzel berpusing, mustard beralun | corak | atas | risograph | kuning, biru, krim | tiada
+- C0427-NachoDip: cip nacho dicelup ke tiga sos | cip melompat masuk sos, percikan | latar titik | depan | pop art | merah, kuning, hijau, biru | atas
+- C0428-HotDogRoller: penggelek hot dog | penggelek berpusing, haba beralun | diner | sisi | mid-century | teal, mustard, karat | atas
+- C0429-ButterCorn: jagung bakar digolek mentega | tongkol berpusing, mentega mencair menitis | latar hangat | makro | fotorealistik gradient | kuning, jingga tua | atas
+- C0430-MelonBasket: bakul tembikai berukir penuh bebola buah | bebola buah melambung, tembikai berputar | taman | depan | low-poly | merah melon, hijau, langit | kiri
+- C0431-TehTarikPull: teh ditarik antara dua cawan logam | aliran teh naik turun, buih | gerai mamak malam | sisi | komik | jingga teh, biru malam | kiri
+- C0432-SangriaPitcher: jag sangria buah | aliran dituang, buah berputar | jendela | depan | kaca warna | merah wain, oren, hijau | tiada
+- C0433-ShakerCutaway: shaker koktel keratan rentas | ais melantun, shaker bergoncang | kertas pelan | depan | blueprint | biru, putih | kanan
+- C0434-NeonHighball: papan neon gelas highball berpayung | tiub menyala bergilir, paras air naik | dinding bata | depan | neon | magenta, cyan, kuning | kanan
+- C0435-JuiceDispenser: mesin jus sejuk tiga tangki | bilah berputar, jus beralun | kaunter | isometrik | isometrik | ungu anggur, oren, limau | sudut
+- C0436-IceCubePlunge: kiub ais jatuh ke dalam minuman | percikan mahkota, riak | gelas batu rendah | makro sisi | fotorealistik gradient | ambar, hitam | atas
+- C0437-CorkPop: gabus botol meletup | gabus melayang, buih menyembur | latar sinar | sisi serong | pop art | emas, merah jambu, hitam | kanan
+- C0438-SaladToss: salad dilambung dalam mangkuk kayu | daun, tomato dan timun berputar di udara | dapur cerah | depan | gouache | hijau, merah, krim | atas
+- C0439-SeafoodTower: menara makanan laut atas ais | tingkat berputar, ais berkilau, wap sejuk | bistro | depan | ukiran vintaj | sepia, karang | kanan
+- C0440-ClocheReveal: serkup perak terangkat mendedah cahaya | serkup naik turun, wap berpusar | meja gelap | depan | render gradient | hitam, perak, emas | kiri
+- C0441-PlaceSetting: pinggan, sudu dan garpu menyusun diri | alatan menggelongsor ke kedudukan | linen | atas | minimalis | putih, sage, emas | kanan
+- C0442-NapkinOrigami: napkin melipat menjadi kipas dan teratai | lipatan buka tutup | pinggan | depan | origami | merah jambu lembut, putih | kiri
+- C0443-PancakeFlip: lempeng melambung ke atas timbunan | lempeng berpusing di udara, sirap menitis | dapur piksel | sisi | pixel art | mentega, sirap, biru | atas
+- C0444-BentoGrid: kotak bento terisi petak demi petak | makanan muncul dalam petak bergilir | grid | atas | bauhaus geometri | merah, hitam, krim, hijau | tiada
+- C0445-KuihLapisRibbon: kuih lapis pelangi dikupas lapisan | lapisan beralun terbuka dan bercantum | daun pisang | 3/4 | 3D canvas | merah jambu, hijau pandan, putih | kanan
+- C0446-RibsGlaze: rusuk bakar disapu sos berkilat | berus menyapu, kilauan bergerak, asap | papan gelap | atas serong | lukisan minyak | mahogani, madu | atas
+- C0447-StrawSpiral: penyedut minuman berjalur berputar | jalur gula berpilin naik | penuh bingkai | depan | abstrak geometri | merah, putih, turquoise | tiada
+- C0448-CitrusKaleidoscope: kaleidoskop hirisan limau, oren dan gedung | hirisan berputar simetri | penuh bingkai | atas | kaleidoskop | limau, oren, merah jambu | tiada
+- C0449-PenguinWaiter: penguin pelayan membawa dulang minuman | berjalan bergoyang, gelas bergelincir | lantai ais majlis | sisi | buku cerita | biru ais, hitam, kuning | kiri
+- C0450-GlassHarp: gelas berair berbunyi sebagai alat muzik | gelombang bunyi dan riak naik bergilir | meja gelap | depan | line art bercahaya | indigo, aqua, emas | atas

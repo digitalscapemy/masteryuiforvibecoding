@@ -1,0 +1,51 @@
+# party-12: graduasi, anugerah, kejayaan (C0551–C0600)
+- C0551-CapHopBooks: topi graduasi melompat naik tangga buku | melompat buku demi buku | studio pastel | sisi | claymation | koral, teal, kuning | atas
+- C0552-ScrollPyramid: gulungan ijazah bergolek membentuk piramid | gulungan bergolek dan bertindih | rak | depan | kartun garis tebal | krim, merah, biru | atas
+- C0553-TrophyTurntable: piala emas generik berputar | kilauan mengelilingi badan, serbuk emas | pedestal gelap | depan | 3D canvas | emas, hitam | kiri
+- C0554-CoinMedalFlip: pingat bintang berpusing seperti syiling | pingat berputar, reben beralun | langit warna | depan | flat geometri | emas, biru, putih | kanan
+- C0555-CrystalObelisk: anugerah kristal obelisk | pembiasan cahaya bergerak | meja hitam | 3/4 | fotorealistik gradient | kristal, cyan, ungu | kiri
+- C0556-StarColumns: tiang anugerah bintang timbul bergilir | tiang naik turun, bintang berpusing | dewan | isometrik | isometrik | ungu, emas | sudut
+- C0557-GlowStaircase: tangga lingkaran menuju bintang | anak tangga menyala satu demi satu | angkasa gelap | rendah | wireframe bercahaya | indigo, emas | kiri
+- C0558-LadderToMoon: tangga tali pensel ke bulan kertas | bulan bergoyang, awan berlalu | malam | depan | papercut | biru malam, kuning krim | kiri
+- C0559-SummitPennant: panji polos di puncak gunung | panji berkibar, awan mengalir | puncak | jauh | low-poly | biru, putih, jingga | kiri
+- C0560-PencilRocket: roket pensel melancar | pensel naik, serbuk serutan jadi asap | langit buku nota | depan | doodle | kuning, biru dakwat, putih | kanan
+- C0561-ScholarOwl: burung hantu bertopi graduasi membelek buku | mata berkelip, halaman membelek | dahan perpustakaan | depan | buku cerita | coklat, hijau, kuning | kanan
+- C0562-CosmicBook: buku terbuka mengeluarkan planet dan bintang | planet mengorbit atas halaman | meja malam | depan | gouache | ungu, turquoise, emas | atas
+- C0563-GownRack: jubah graduasi pada rak beroda | jubah berayun, rak bergolek | bilik persalinan | depan | tekstil | maroon, navy, zaitun | atas
+- C0564-HonorStoles: selempang kepujian beralun | jalur selempang beralun bersilang | penuh bingkai | depan | 3D kain | emas, putih, biru laut | tiada
+- C0565-PaperFanFirework: bunga api daripada kipas kertas | kipas kertas mengembang dan kuncup | dinding biru | depan | origami | merah, kuning, putih | bawah
+- C0566-StreamerCannons: meriam reben kertas di padang kampus | reben spiral melancar dan jatuh | halaman kampus | depan | poster retro | bata, hijau, krim | atas
+- C0567-BellTower: menara jam kampus dengan loceng | loceng berayun, burung berputar, daun gugur | kampus musim luruh | rendah | cat air | bata merah, jingga, langit | kanan
+- C0568-FlaskEruption: kelalang makmal memuntahkan confetti | cecair menggelegak, confetti melonjak | bangku makmal | depan | flat vektor | ungu, limau, putih | atas
+- C0569-RosettePinwheels: roset anugerah berputar sebagai corak | roset berputar seperti kincir | penuh bingkai | depan | risograph | merah jambu, biru, kuning | tiada
+- C0570-TortoiseChampion: kura-kura di puncak podium, arnab di tempat kedua | kura-kura melambai pingat, arnab tertidur | padang | depan | kartun lembut | hijau, kuning, langit | atas
+- C0571-PawnToQueen: bidak catur bertukar jadi permaisuri | bidak meluncur, bersinar dan berubah | papan catur | 3/4 rendah | render gradient | gading, ebony, emas | atas
+- C0572-LastPuzzlePiece: kepingan jigsaw terakhir melengkapkan bintang | kepingan masuk, cahaya merebak | meja | atas | 3D timbul | teal, kuning | kanan
+- C0573-DoorOfLight: pintu masa depan terbuka | pintu membuka, cahaya dan burung keluar | dataran kosong | depan | surreal gradient | jingga, biru tua | kiri
+- C0574-AcornScholar: biji oak tumbuh jadi pokok ilmu | tunas naik jadi pokok, buku sebagai daun | bukit | depan | line art | hijau tua, emas, krim | kiri
+- C0575-OrigamiButterflies: kertas ijazah melipat jadi rama-rama | rama-rama kertas terbang berputar | ruang cerah | depan | origami | putih, lilac, kuning | kanan
+- C0576-GoldfishLeap: ikan emas melompat ke balang lebih besar | lompatan lengkung, percikan | rak minimal | sisi | minimalis | oren, biru muda | atas
+- C0577-MarbleRunBell: guli melalui litar hingga loceng bintang | guli bergolek, gear berputar, loceng bergetar | dinding kayu | depan | mainan kayu | kayu, merah, biru | kanan
+- C0578-PixelLevelUp: peti harta piksel membuka piala bintang | peti membuka, bintang berputar, bar penuh | dunia permainan | sisi | pixel art | ungu, kuning, hijau | atas
+- C0579-StarStamp: cop getah bintang di atas kertas | cop turun naik, bintang dakwat muncul | meja | 3/4 | cetakan linocut | merah, krim, hitam | kanan
+- C0580-GuillocheCertificate: sijil dengan rosette guilloche | garisan guilloche melukis dan berputar | kertas sijil | atas | guilloche | hijau mint, emas, biru | tengah
+- C0581-MedalMint: kilang menempa pingat | penekan menghentak, pingat bergerak di sawat | kilang | sisi | mid-century | tembaga, teal, krim | atas
+- C0582-TrophyCabinet: almari kaca penuh piala | kamera menyusur rak, pantulan kaca | koridor sekolah | depan | vintaj gradient | kayu, emas, hijau | tiada
+- C0583-KintsugiCup: piala seramik retak dibaiki emas | retakan bercahaya emas bergerak | latar arang | depan | seramik kintsugi | putih tulang, emas, arang | kiri
+- C0584-TrophyTopiary: pokok hiasan berbentuk piala | gunting memangkas, daun terbang, rama-rama | taman istana | depan | gouache | hijau, ros, langit | kanan
+- C0585-TrophyExploded: bahagian piala terapung dalam pandangan terurai | bahagian berpisah dan bercantum | kertas teknikal | depan | exploded view | putih, biru, loyang | kanan
+- C0586-StarNetDock: jala menangkap bintang dari jeti | jala berayun, bintang melompat | tasik malam | sisi | siluet berlapis | biru tua, perak | atas
+- C0587-CapBalloon: belon udara berbumbung topi graduasi | terapung, awan dan kampus di bawah | langit | depan | buku cerita | kuning, merah, biru langit | kiri
+- C0588-BookSeaBoat: perahu kertas belayar atas laut halaman buku | ombak halaman beralun, perahu terangguk | laut kertas | sisi | papercut | krim, biru, merah | atas
+- C0589-StreamerBus: bas sekolah kuning berhias reben | roda berputar, reben dan belon berkibar | jalan pinggir bandar | sisi | kartun garis tebal | kuning, hijau, biru | atas
+- C0590-LockerPop: loker sekolah membuka berwarna-warni | pintu loker buka tutup, bola dan buku melompat | koridor | depan | bauhaus geometri | biru, oren, merah jambu | tiada
+- C0591-GlobeMortarboard: glob dunia bertopi graduasi | glob berputar, kapal terbang kertas mengelilingi | meja | depan | mozek | biru, hijau, emas | kanan
+- C0592-BeeMedalists: lebah membawa pingat madu | lebah terbang, pingat berayun | sarang | sisi | kartun lembut | madu, hitam, langit | kiri
+- C0593-NeonWinnerCup: neon piala dengan bintang | tiub menyala, bintang berkelip | dinding konkrit | depan | neon | kuning, merah jambu, ungu | kiri
+- C0594-TorchOfLearning: obor ilmu dalam kaca warna | api berkelip, sinar bergerak | jendela universiti | depan | kaca warna | biru, jingga, hijau | tiada
+- C0595-PhoenixRise: burung cenderawasih api bangkit | sayap mengepak, bara naik | langit gelap | depan | mozek | jingga, merah, ungu | tengah
+- C0596-StitchedCrest: lencana perisai bersulam | jahitan mengisi bentuk, jarum bergerak | kain denim | depan | sulaman | navy, emas, putih | kanan
+- C0597-MazeToStar: garis menyelesaikan labirin ke bintang | garis cahaya menyusur laluan | papan labirin | isometrik | isometrik | teal, putih, kuning | kiri
+- C0598-StarHourglass: jam pasir menitis bintang | pasir jadi bintang, berkilau | meja senja | depan | vintaj gradient | ungu senja, emas | kanan
+- C0599-BookBridge: jambatan buku merentas jurang | buku menyusun diri, kereta mainan melintas | jurang | isometrik sisi | diorama | terakota, biru, hijau | atas
+- C0600-TriumphBurst: letusan sinar dan bintang kejayaan | sinar berputar, bintang keluar berterusan | penuh bingkai | depan | abstrak geometri | jingga, kuning, putih, merah | tengah
