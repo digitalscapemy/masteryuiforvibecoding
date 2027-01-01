@@ -36,3 +36,6 @@ G0487-VinePruningArms
 G0488-LaserLandLevelling
 G0479-PotatoPlanterCups
 G0484-MushroomPickerCup
+G0493-CabWindscreenOverlay
+G0494-SkycraneCrates
+G0495-SeedPodDrone
