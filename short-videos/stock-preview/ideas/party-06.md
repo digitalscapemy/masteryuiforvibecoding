@@ -1,24 +1,24 @@
 # party-06 (C0251–C0300): hadiah, kotak, reben, kad, sampul, kejutan
 
-- C0251-JackBoxBear: kotak kejutan engkol dengan kepala beruang spring | engkol berputar, tudung terbuka, beruang melompat | bilik mainan | depan | vektor mainan retro | merah, teal, krem | kiri
+- C0251-ExplosionBox: kotak letupan kad, empat dinding rebah terbuka berlapis | dinding jatuh dan tegak semula, hati naik | meja | atas tegak | kertas skrapbuk | kraft, merah jambu, hijau | tepi
 - C0252-CurlingStreamers: jalur kertas hadiah bergulung spring | spiral memanjang memendek | latar rata | sisi | 3D spiral canvas | pelangi metalik | tengah
 - C0253-BowPress: mesin menekan reben simpul pada kotak | sawat bergerak, omboh turun | kilang hadiah | sisi | keratan mesin flat | kuning, pink, navy | atas
 - C0254-PopUpCity: kad timbul terbuka menjadi kek dan rumah | lapisan kertas bangun dan lipat | meja | depan | pop-up kertas | koral, mint | atas
 - C0255-WingedEnvelopes: sampul bersayap terbang berkumpulan | sayap mengepak | langit pagi | sisi | buku cerita | krem, biru, pink | kiri
 - C0256-NestedBoxZoom: kotak dalam kotak tanpa henti | zum masuk melalui kotak terbuka | ruang | atas tegak | zum rekursif | pelangi bergilir | tengah
 - C0257-HatBoxTurntable: kotak bulat bertingkat | tingkat berputar berlawanan, jalur bergerak | butik | depan | art deco | hitam-putih, pink, emas | kiri
-- C0258-GiftVending: mesin layan diri berisi kotak hadiah | gegelung berputar, kotak jatuh | koridor malam | hadapan | vaporwave | ungu, cyan, pink | kanan
+- C0258-SunsetPresent: kotak hadiah krom di ufuk grid | grid meluncur, kotak berputar, matahari berjalur | dunia retro digital | depan | vaporwave | ungu, cyan, pink | atas
 - C0259-SnailParcel: siput dengan hadiah sebagai cangkerang | merayap, sesungut mengayun | daun lembap | sisi dekat | makro ilustrasi | hijau, kuning | atas
-- C0260-PaperBoatGift: bot kertas membawa hadiah | terapung turun sungai, riak | sungai taman | 3/4 atas | origami | putih, biru, merah | kanan
+- C0260-OtterRaft: memerang terapung telentang memegang hadiah | terayun ombak, riak membesar | sungai | atas 3/4 | cat air gradient | biru hijau, coklat, merah | kanan
 - C0261-BowVan: van penghantaran beriben gergasi | jalan bergulir, reben berkibar | pinggir bandar | sisi | retro poster | kuning mustard, biru | atas
-- C0262-DroneDelivery: dron menurunkan hadiah ke bumbung | kipas berputar, kotak turun naik dengan kabel | bumbung bandar | 3/4 atas | isometrik | kelabu biru, jingga | kiri
+- C0262-GiftForklift: forklift mengangkat hadiah gergasi | garpu naik turun, roda berputar | gudang | isometrik | isometrik | kuning, kelabu biru, merah | kiri
 - C0263-RibbonLattice: anyaman reben grosgrain | reben bergerak atas-bawah bersilang | rata | hadapan | tekstil anyaman | hijau pain, krem, karat | corak penuh
 - C0264-BowChart: koleksi jenis simpul reben | setiap simpul mengembang dan berputar bergilir | kertas | hadapan | ilustrasi botani gaya carta | merah bata, sage | bawah
 - C0265-WandRibbon: reben pada tongkat melukis spiral udara | reben berpusar mengikut tongkat | pentas kosong | depan | reben 3D canvas | fuchsia, gelap ungu | kanan
 - C0266-TissueNest: kotak terbuka dengan kertas tisu dan cahaya | tisu beralun, bintang naik | lantai kayu | atas tegak | top-down gradient | pink pucat, emas | kiri
 - C0267-BagHop: beg kertas hadiah melompat beratur | melompat, tisu bergoyang | pentas warna | sisi | kartun garis tebal | oren, biru, hijau | atas
 - C0268-WashiRoll: gulungan pita washi membentang jalur | gulungan berputar bentangkan pita bercorak | papan putih | atas | grafik rata | pastel Jepun | kanan
-- C0269-PaperPrintRoll: penggelek mencetak corak kertas balut | silinder berputar, kertas mengalir | percetakan | 3/4 | isometrik mekanikal | cyan, magenta, kuning | atas
+- C0269-RibbonLoom: mesin tenun reben jacquard | benang naik turun, torak melintas, reben keluar | bengkel tenun | 3/4 | isometrik mekanikal | nila, merah, gading | atas
 - C0270-BoxTown: bandar daripada kotak hadiah | kereta kotak lalu, tudung terangkat seperti bumbung | bandar mini | isometrik | isometrik | pastel | kanan
 - C0271-RibbonPeak: gunung diikat reben dengan simpul di puncak | awan lalu, hujung reben berkibar | banjaran fajar | lebar | papercut berlapis | ungu, pic, merah | langit
 - C0272-WrappedPlanet: planet dibalut kertas hadiah | berputar, reben orbit beralun | angkasa | depan | 3D sfera canvas | merah, emas, navy | kiri

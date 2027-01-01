@@ -26,7 +26,7 @@
 - C0224-StaticAttract: belon bercas menarik cebisan kertas | cebisan melompat melekat dan gugur | meja sains | sisi | infografik sains | kuning air, ungu | kanan
 - C0225-StringRocket: belon roket pada tali | melesat melepaskan udara, tali bergetar | halaman | sisi | komik garis laju | merah, biru pucat | bawah
 - C0226-BalloonRacer: kereta mainan berkuasa belon | roda berputar, belon menghembus | trek kadbod | sisi | claymation-look | hijau limau, ungu | atas
-- C0227-BalloonCradle: ayunan Newton daripada belon | belon hujung berayun bergilir | bingkai logam | depan | minimal 3D | pastel lima warna, putih | atas
+- C0227-InchwormBalloon: ulat jengkal belon pilin | badan melengkung dan merayap maju | daun gergasi | sisi | render lembut 3D-look | hijau limau, biru | atas
 - C0228-NailBedTest: belon ditekan atas katil paku | papan turun, belon memipih tanpa letup | makmal | sisi | keratan teknikal | kelabu, merah jambu | kanan
 - C0229-CactusRomance: belon menghampiri kaktus | teragak-agak maju undur, kaktus condong | gurun kertas | sisi | papercut | terakota, hijau, merah | tengah
 - C0230-PixelBalloonRun: belon piksel di dunia sisi | latar menatal, belon naik turun | tingkat awan | sisi | pixel art | 16 warna retro | atas
@@ -46,7 +46,7 @@
 - C0244-DuneBalloon: sebiji belon merah merentas gumuk | hanyut, bayang meluncur atas pasir | gurun senja | lebar | minimal landskap | merah, aprikot | kanan
 - C0245-LatexFactory: acuan belon dicelup dalam lateks | rantai bergerak, acuan turun ke tangki | kilang | sisi | keratan mesin vektor | kuning, biru, krem | atas
 - C0246-HedgehogFloat: landak terapung dengan belon, duri bersumbat gabus | terayun, kaki menendang | padang bunga | sisi | cat air gradient | hijau lembut, merah | kiri
-- C0247-PoolRaftBalloons: belon terapung di kolam renang | berputar hanyut, kaustik air | kolam | atas tegak | top-down kaustik | aqua, kuning, pink | tengah
+- C0247-RainyWindowBalloons: belon di luar tingkap hujan | titisan mengalir, belon kabur terayun | bilik petang hujan | dari dalam | kaca basah bokeh | kelabu biru, merah, kuning | kiri
 - C0248-BalloonKaleido: kaleidoskop belon | cermin berputar enam lipatan | abstrak | hadapan | kaleidoskop | permen | corak penuh
 - C0249-KamifusenBounce: belon kertas Jepun berjalur | melantun dan berputar | lantai tatami | sisi | kertas washi | merah, hijau, putih, kuning | kanan
 - C0250-BalloonRing: gelang penuh belon | torus berputar condong | ruang gelap lembut | 3/4 | 3D unjuran canvas | mutiara, emas, biru malam | tengah
