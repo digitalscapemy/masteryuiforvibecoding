@@ -1,0 +1,51 @@
+# interface-03: dashboard dan carta (U0101–U0150)
+- U0101-NightAnalytics: panel dashboard lengkap mod gelap | garis, bar dan donat kemas kini berperingkat | skrin penuh | depan | UI gelap | navy, teal, ungu | tiada
+- U0102-GlazedDonutChart: donat sebenar sebagai carta donat | hirisan berglis terpisah dan kembali, taburan gula | pinggan | atas | makanan realistik | merah jambu, coklat, krim | kanan
+- U0103-OrganPipeBars: carta bar sebagai paip organ | paip naik turun, udara keluar | dewan muzik | depan | logam realistik | emas, merah tua | atas
+- U0104-OceanAreaChart: carta kawasan sebagai ombak laut | ombak berlapis, bot kecil naik turun | laut senja | sisi | papercut | biru, oren, krim | atas
+- U0105-CherryPieShare: pai ceri dipotong nisbah carta pai | sepotong ditarik keluar, wap naik | meja kotak-kotak | atas | ilustrasi hangat bertekstur | merah, emas, biru | kanan
+- U0106-StringLineChart: carta garis daripada benang pada paku | benang bergetar, paku beralih tinggi | papan kayu | depan | string art | kayu, putih, merah | atas
+- U0107-HeatmapQuilt: peta haba jam lawan hari | sel berubah hangat sejuk mengikut gelombang | kad | depan | flat vector | krim, oren, merah tua | atas
+- U0108-BubbleTank: carta gelembung dalam akuarium | gelembung bersaiz nilai naik dan terapung, ikan lalu | akuarium | depan | bubble iridescent | biru, cyan, koral | kiri
+- U0109-KiteRadar: carta radar sebagai layang-layang | bucu layang-layang memanjang memendek ikut nilai, ekor berkibar | langit petang | depan | kolaj kertas | biru langit, oren, merah | kiri
+- U0110-LighthouseGauge: rumah api yang sinarnya jadi jarum tolok | sinar menyapu skala arka | teluk malam | depan | lukisan malam | nila, kuning, merah | kanan
+- U0111-WaterslideFunnel: corong penukaran sebagai gelongsor air bertingkat | bola pantai masuk banyak, keluar sedikit | taman air | depan | kartun industri | turquoise, kuning, merah | kanan
+- U0112-SankeyRibbons: aliran Sankey reben lebar | zarah mengalir, lebar reben berubah | latar gelap | depan | aliran gradien | teal, ungu, koral | atas
+- U0113-TreemapFarmland: treemap dilihat sebagai petak ladang | sempadan petak beralih, bayang awan lalu | udara | atas | pemandangan udara bertekstur | hijau, kuning, coklat | kanan bawah
+- U0114-ArcLinkDiagram: rajah lengkok menyambung titik atas satu garis | zarah melompat ikut lengkok | latar krim | depan | infografik geometri | lima warna, krim | bawah
+- U0115-SunburstBloom: carta sunburst mekar sebagai bunga | segmen kelopak memanjang berlapis | latar gelap hijau | depan | flat botani | kuning, pic, merah | kiri
+- U0116-GanttRailway: carta Gantt sebagai landasan selari | kereta api tugas menyusur jadual | peta rel | atas | peta metro flat | hijau gelap, kuning, putih | atas
+- U0117-FireflyScatter: carta serakan kelip-kelip | titik bergerak ke arah garis trend | padang malam | depan | lukisan malam | nila, kuning hijau | atas
+- U0118-LedMatrixBars: panel matriks LED menunjuk bar | lajur LED melompat, puncak jatuh | panel hitam | depan dekat | LED matriks canvas | hijau, kuning, merah | atas
+- U0119-BarChartCity: bar sebagai bangunan bandar | bangunan membesar, kereta lalu | bandar | isometrik | isometrik | ungu, pic, biru | atas kiri
+- U0120-HexRegionMap: peta wilayah jubin heks | jubin naik ikut nilai | meja | tiga suku | 3D unjuran canvas | biru muda ke nila | kanan
+- U0121-SilkStreamgraph: graf strim sebagai sutera | lapisan berombak mengalir | ruang cerah | depan | sutera gradien | pic, merah anggur, emas | atas
+- U0122-DeltaDendrogram: dendrogram sebagai delta sungai bercabang | air mengalir ke setiap cabang, tebing berkilau | dataran | atas | pemandangan udara bertekstur | teal, tembaga, pasir | atas
+- U0123-WaffleGridChart: wafel sebagai carta wafel | sirap mengisi petak satu demi satu | pinggan sarapan | atas | makanan realistik | emas, ambar, biru | kiri
+- U0124-CrayonHistogram: histogram daripada krayon | krayon naik turun dalam kotak | meja lukisan | depan | claymation | pelangi, krim | atas
+- U0125-ConcentricProgress: gelang kemajuan sepusat | gelang terisi pada kadar berlainan | ruang putih | depan | 3D plastik lembut | biru, kuning, merah | kiri
+- U0126-KpiSparkCards: kad penunjuk utama dengan sparkline | garis mengalir, anak panah naik turun | latar cerah | serong | kad kertas berbayang | putih, hijau, biru | kiri bawah
+- U0127-SoftArcGauge: tolok separuh bulat lembut | jarum menyapu, arka terisi | permukaan lembut | depan | neumorphic | krim, oren | kanan
+- U0128-ThermometerBars: bar sebagai termometer kaca | cecair naik turun ikut nilai | dinding putih | depan | kaca dan cecair | merah, biru, putih | kanan
+- U0129-NeonRadialBars: bar jejari neon | bar memanjang ikut irama keliling bulatan | gelap | depan | neon | ungu, cyan, kuning | tengah
+- U0130-SurfaceMesh: plot permukaan tiga dimensi | permukaan beralun dan berputar | grid koordinat | tiga suku | 3D unjuran canvas | biru ke kuning | atas
+- U0131-ContourLines: plot kontur topografi | garis kontur mengalir | kertas peta | atas | line art | hijau sage, krim, tembaga | kanan
+- U0132-TapeMeasureBars: pita ukur sebagai bar carta | pita keluar masuk dari bekasnya | bangku tukang | depan | logam realistik | kuning, hitam, kayu | atas
+- U0133-HarpCoordinates: koordinat selari sebagai tali harpa | garis data bergetar antara paksi | pentas | depan | garis gradien halus | emas, nila | atas
+- U0134-StudioWallScreens: dinding skrin dashboard dalam pejabat berpokok | carta setiap skrin bergerak, matahari petang beralih | pejabat kosong | sudut lebar | interior flat | teal, kayu, krim | kiri
+- U0135-GraphPaperPlot: lengkung fungsi atas kertas graf | pensel memplot titik dan lengkung | meja | atas | lakaran pensel | krim, biru, merah | atas
+- U0136-ChalkboardChart: carta kapur | bar dan garis kapur dilukis dan dipadam, habuk | bilik darjah kosong | depan | kapur | hijau papan, putih, kuning | kanan
+- U0137-MarimekkoTiles: carta marimekko daripada jubin | lebar lajur dan pecahan beralih | dinding mandian | depan | mozek | biru, putih, hijau | atas
+- U0138-IsotypeBoats: carta ikon kapal layar | baris kapal muncul bertambah | laut flat | depan | isotype 1930-an | merah, biru tua, krim | kanan
+- U0139-LollipopChart: carta lolipop gula-gula | batang memanjang, lingkaran gula berputar | kedai gula-gula | depan | ilustrasi manis berkilat | merah jambu, putih, pudina | atas
+- U0140-SoapFilmVenn: gambar rajah Venn daripada selaput sabun | gelang bertindih, warna selaput mengalir | ruang cerah | depan | bubble iridescent | pelangi lembut, putih | kiri
+- U0141-StepFallsChart: carta waterfall dengan air mengalir pada tangga bar | bar terapung, air turun | batu dan lumut | depan | low-poly | hijau, biru, kelabu | kanan
+- U0142-RankingRibbons: carta bump kedudukan | reben bersilang bertukar tempat, berjalan ke kiri | latar gelap | depan | aliran gradien | biru, kuning, merah jambu | atas
+- U0143-ViolinPlotRow: plot violin sebagai badan violin | bentuk mengembang, gesekan melintas | bengkel violin | depan | kayu lukis | madu, coklat, merah | atas
+- U0144-PinArtChart: papan pin keluli membentuk bar dan lengkung | pin timbul tenggelam | ruang gelap | tiga suku | 3D unjuran canvas | perak, biru | atas
+- U0145-KnittedTrend: carta garis dikait pada baju panas | gelung benang muncul baris demi baris | kain kait | atas makro | sulaman | merah, hijau tua, krim | tiada
+- U0146-GlassColumnBars: lajur kaca berisi cecair berwarna | paras berubah, caustic beralih | pentas putih | depan | kaca frosted | cyan, magenta, kuning | atas
+- U0147-UmbrellaPie: payung berwarna dari atas sebagai carta pai | payung berputar, satu panel beralih, titis hujan | jalan basah | atas | flat vector | merah, kuning, biru, kelabu | kanan
+- U0148-RidgelineHills: plot ridgeline sebagai banjaran bukit | puncak beralih, kabus lalu | lembah pagi | sisi | flat vector | ungu, pic, krim | atas
+- U0149-NautilusTimeline: garis masa lingkaran cangkerang nautilus | ruang cangkerang terisi, berputar | pasir | atas | ilustrasi sains | pic, krim, teal | kanan
+- U0150-GaugeBlueprint: reka bentuk panel tolok atas pelan | jarum, arka dan dimensi bergerak | pelan | depan | blueprint | biru, putih, kuning | kanan

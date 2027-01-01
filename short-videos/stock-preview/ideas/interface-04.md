@@ -1,0 +1,51 @@
+# interface-04: app telefon, aliran skrin generik (U0151–U0200)
+- U0151-NoodleOrderApp: mangkuk mi keluar dari skrin telefon pesanan | mi diangkat penyepit sendiri, wap, kad menu berganti | meja makan | tiga suku | ilustrasi hangat bertekstur | merah, kuning, biru tua | kanan
+- U0152-RouteMapApp: telefon rebah dengan bandar mini di atas peta | kereta ikut laluan, pin melantun | meja | isometrik | isometrik | hijau, putih, oren | atas
+- U0153-VinylPlayerApp: app muzik dengan piring hitam keluar tepi telefon | piring berputar, bar equalizer | latar studio | depan | 3D plastik lembut | ungu, oren, krim | kiri
+- U0154-ActivityShoeApp: app kecergasan dengan kasut lari dan gelang aktiviti | kasut berlari, gelang terisi | latar balapan | sisi | flat vector | limau, hitam, koral | kanan
+- U0155-BreathingApp: app meditasi bulatan nafas | bulatan mengembang mengecut, teratai | kabus gunung | depan | cat air | biru kabus, lavender | kiri
+- U0156-WeatherCardApp: telefon sebagai tingkap cuaca | cerah, mendung, hujan, pelangi bergilir | kertas | depan | papercut | biru, kuning, putih | kanan
+- U0157-RecipeStepsApp: telefon bersandar di dapur, bahan melayang | bahan berputar masuk mangkuk, langkah bertukar | dapur | depan | retro 50-an | pudina, tomato, krim | kiri
+- U0158-ChatBalloonApp: gelembung sembang sebagai belon | gelembung naik dari telefon, titik menaip | langit | depan | 3D lembut | biru, kuning, putih | kanan
+- U0159-TripPlannerApp: app perjalanan dengan kapal terbang kertas mengelilingi telefon | pesawat mengorbit, kad destinasi bertukar | awan | depan | kolaj kertas | biru langit, kraft, merah | kiri
+- U0160-PlantCareApp: app jaga pokok dengan pokok keluar dari skrin | pokok tumbuh, titisan air, bar lembapan | rak tingkap | depan | flat botani | hijau, terakota, krim | kanan
+- U0161-GalleryPrints: app galeri, cetakan foto jatuh bertindih | cetakan meluncur masuk keluar telefon | meja kayu | atas | fotografik lukis | kayu, putih, warna foto | kanan
+- U0162-PodcastStudioApp: app podcast dengan mikrofon kondenser | gelombang bunyi bergerak, putaran senarai | studio | depan | retro 70-an | oren, coklat, teal | kiri
+- U0163-TapPayCard: telefon dan kad kosong bersentuhan | kad mendekat, gelombang tanpa sentuh, semak | kaunter | depan | kaca frosted | hijau, biru tua, putih | kanan
+- U0164-BasketShopApp: app beli-belah, barang jatuh ke bakul | barang keluar dari skrin ke bakul, lencana titik | latar pastel | depan | claymation | pic, biru, hijau | kiri
+- U0165-SleepTrackerApp: app tidur dengan katil awan | graf tidur berombak, bulan kecil terangguk | malam | depan | ilustrasi buku cerita | nila, lavender, kuning | kiri
+- U0166-AnimalFlashcards: app kad imbas haiwan | kad terbalik, haiwan kertas berganti | bilik kanak-kanak | depan | kraf rakyat lukis | kuning, merah, hijau | kanan
+- U0167-ParkingSpotApp: app cari parkir, petak parkir dari atas | kereta masuk petak, petak bertukar hijau | tempat letak kereta | atas | flat vector | asfalt, hijau, putih | kanan
+- U0168-HotelKeyApp: telefon membuka kunci pintu hotel | lampu kunci menyala, pintu terbuka sedikit, cahaya | koridor art deco | depan | art deco | emas, hijau zamrud, hitam | kiri
+- U0169-KittenSwipeApp: app anak angkat kucing, kad geser | kad diseret kanan, kucing seterusnya berkelip | bilik ceria | depan | kartun garis tebal | oren, pudina, krim | kanan
+- U0170-CalendarPlannerApp: app kalendar, blok acara | blok acara jatuh ke sel, hari semasa bergerak | meja | serong | kad kertas berbayang | merah, putih, biru | atas
+- U0171-SketchNotesApp: app nota dengan stilus sendiri | stilus melukis gunung lalu kosong | tablet telefon | atas | lakaran pensel | krim, hitam, biru | kiri
+- U0172-ViewfinderApp: app kamera menghadap tasik gunung | bingkai fokus berpindah, bilah diafragma berputar | tasik | depan | lukisan lanskap | biru, hijau, putih | kiri
+- U0173-CompassTrailApp: app kompas atas batu denai | jarum berputar, kontur mengalir | hutan pain | atas | ukiran kayu woodcut | hijau tua, krim, merah | kanan
+- U0174-StarFinderApp: telefon diangkat ke langit, garis buruj dalam skrin | langit berputar, buruj haiwan menyala | bukit malam | depan | lukisan malam | nila, putih, emas | kiri
+- U0175-TransitPassApp: app transit, tren keluar masuk telefon | tren melintas menembusi skrin | platform | sisi | konstruktivis geometri | merah, kuning air, hitam | atas
+- U0176-GroceryChecklistApp: app senarai runcit dengan sayur | item disemak, sayur melompat ke beg | dapur | depan | pop art halftone | hijau, kuning, merah | kanan
+- U0177-WaterIntakeApp: telefon separuh berisi air minum | paras naik setiap teguk, gelembung, limau | latar segar | depan | kaca dan cecair | biru, limau, putih | kanan
+- U0178-PawStepsApp: app kiraan langkah dengan tapak kaki haiwan | tapak muncul sepanjang denai, arka langkah terisi | padang salji | atas serong | flat gradien | putih, biru, koral | atas
+- U0179-FlyingBooksApp: app buku, buku terbang seperti burung dari telefon | buku mengepak mengelilingi telefon | senja | depan | ilustrasi hangat bertekstur | ungu, kuning, krim | atas
+- U0180-VoiceMemoApp: app memo suara | bentuk gelombang mengalir, pita kecil berputar | latar gelap | depan | UI gelap | merah, arang, putih | kiri
+- U0181-PinballApp: permainan pinball rekaan atas telefon | bola melantun antara bumper, lampu menyala | meja | atas | kartun garis tebal | ungu, kuning, cyan | kanan
+- U0182-EventPassApp: pas acara koyak tepi keluar dari telefon | pas meluncur, sinar imbasan lalu | lobi konsert | depan | flat gradien | ungu, merah jambu, emas | kiri
+- U0183-MovieNightApp: app filem dengan popcorn | popcorn meletup, panggung mini dalam telefon | bilik gelap | depan | vintaj lukis | merah, emas, hitam | kanan
+- U0184-ParcelTrackApp: app jejak bungkusan, kotak atas laluan skrin panjang | kotak bergerak stesen ke stesen | dunia kecil | sisi | kartun industri | kraft, biru, kuning | atas
+- U0185-SurfForecastApp: app ramalan ombak, ombak melimpah keluar telefon | ombak bergulung, papan luncur, graf pasang | pantai | depan | retro poster luncur | teal, oren, krim | kanan
+- U0186-OnboardingTrio: tiga skrin pengenalan berilustrasi | telefon bergilir maju, titik halaman beralih | latar gradien | depan | flat gradien | ungu, koral, kuning | bawah
+- U0187-PhoneAssemblyArms: dua lengan mesin memasang skrin dan kad app pada telefon | lengan mengambil dan meletak bahagian | stesen pemasangan | depan | 3D plastik lembut | putih, kuning, grafit | atas
+- U0188-PhoneAquarium: telefon sebagai akuarium | ikan berenang dalam dan luar bingkai | rak | depan | ilustrasi bawah laut | teal, oren, ungu | kiri
+- U0189-PaperPhoneFold: helaian kertas dilipat jadi telefon | lipatan demi lipatan, ikon kertas timbul | meja | depan | origami | kuning, putih, biru | kanan
+- U0190-PixelPetPhone: haiwan peliharaan piksel dalam telefon lama | melompat, makan, tidur | latar piksel | depan | pixel art | hijau limau, ungu, krim | kanan
+- U0191-FeltPhoneApps: telefon kain felt dengan ikon butang | ikon berdenyut, jahitan berjalan | selimut | atas | sulaman | merah jambu, mint, krim | kiri
+- U0192-NeonPhoneSign: papan tanda telefon neon | notis ikon menyala bergilir | dinding konkrit malam | depan | neon | hijau, merah jambu | kiri
+- U0193-AppFlowBlueprint: aliran skrin app atas pelan | laluan pengguna bergerak antara skrin | pelan | atas | blueprint | biru, putih, kuning | bawah
+- U0194-LeadlightPhone: telefon besar daripada panel kaca warna | cahaya beralih, ikon bercahaya | bilik senja | depan | kaca warna | hijau, ambar, biru | kanan
+- U0195-PhoneTown: bandar kecil hidup atas skrin telefon | roda air, kereta kabel, lampu rumah | permukaan | tiga suku | low-poly | pic, teal, hijau | atas
+- U0196-PhoneCarouselRing: telefon tersusun bulatan | gelang berputar, skrin bertukar warna | pentas | depan | 3D unjuran SVG | biru, putih, oren | atas
+- U0197-OverprintPhones: telefon bertindih dakwat dua warna | bergeser daftar, bentuk tindih berubah | kertas | depan | risograph | oren, biru, krim | kanan
+- U0198-CoffeeStampApp: app kad setia kopi | cap cawan muncul satu demi satu, latte berpusar | kaunter kafe | atas | makanan realistik | coklat, krim, hijau | kanan
+- U0199-BikeShareApp: app sewa basikal, basikal keluar dari dok telefon | basikal meluncur, roda berputar, peta titik | jalan bandar | sisi | poster Swiss | merah, putih, biru | atas
+- U0200-MoodJournalApp: app jurnal mood taman warna | petak hari mekar jadi bunga warna | padang | depan | gradien aurora | pic, lavender, pudina | kiri

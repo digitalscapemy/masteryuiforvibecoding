@@ -1,0 +1,51 @@
+# interface-01: butang, suis, slider, input, mikro-interaksi (U0001–U0050)
+- U0001-DayNightToggle: suis pil gergasi, tombol jadi matahari lalu bulan | tombol meluncur, langit dalam suis bertukar | bukit lembut | depan | flat vector | biru langit, nila, kuning | atas
+- U0002-LiftButtons: panel butang lif loyang bulat | cincin lampu menyala naik turun ikut tingkat | dinding marmar lif | depan dekat | logam realistik | loyang, hijau tua, krim | kanan
+- U0003-ArcadePlunger: butang arked kubah merah dibelah | omboh menekan, spring mampat, plat sentuh bertemu | meja kerja gelap | keratan sisi | keratan rentas | merah, kuning, kelabu arang | kiri
+- U0004-RockerWave: barisan suis jongkang | setiap suis berayun membentuk ombak | lantai pastel | isometrik | isometrik | pic, teal, putih | atas kiri
+- U0005-TromboneSlider: slider sebagai gelongsor trombon | gelongsor keluar masuk, gelembung bunyi | pentas jazz | sisi | poster jazz potongan | loyang, biru tua, merah | atas
+- U0006-AluminiumKnob: tombol bunyi aluminium berus | berputar, titik LED mengikut sudut | panel hitam | atas makro | logam realistik | perak, hitam, oren | kiri
+- U0007-SubmitMorph: butang hantar jadi bulatan muat lalu tanda semak | melebar, mengecil, tanda dilukis | kanvas kosong | depan | flat vector | putih, ungu, hijau pudina | bawah
+- U0008-HeartPopArt: butang suka berbentuk hati | membesar, letupan garis dan titik | kertas komik | depan | pop art halftone | merah jambu, kuning, biru | kanan
+- U0009-PondPushButton: butang cakera batu di kolam | tenggelam timbul, riak air berganda | kolam cetek | atas | air canvas | turquoise, pasir | penjuru kanan
+- U0010-RadioPlanets: pilihan radio sebagai cincin orbit | titik pilihan melompat antara planet | angkasa | depan | ilustrasi angkasa bertekstur | ungu tua, jingga, krim | atas
+- U0011-SproutCheckbox: kotak semak tanah | tunas tumbuh jadi tanda semak | kebun kertas | depan | papercut | hijau, krim, coklat | atas
+- U0012-DotKeypad: pad kekunci kosong dan empat titik isi | kekunci tenggelam bergilir, titik terisi | permukaan lembut | depan | neumorphic | kelabu lavender, biru | kiri
+- U0013-ClaySearchBar: bar carian tanah liat dengan kanta | bar memanjang, kanta menoleh, mangkuk hasil muncul | studio mini | depan | claymation | kuning mustard, biru lembut, merah | atas
+- U0014-RangeHistogram: slider julat dua tombol di bawah histogram | dua tombol merapat, bar dalam julat berwarna | kad putih | depan | flat vector | indigo, kelabu muda | atas
+- U0015-StepperCubes: butang tambah tolak menambah kiub | timbunan kiub naik turun langkah demi langkah | pentas | isometrik | isometrik | koral, navy, krim | kanan
+- U0016-AccordionDropdown: menu jatuh sebagai kertas lipat akordion | lipatan membuka dan menutup | meja kertas | serong | origami | hijau zaitun, krim, terakota | kanan
+- U0017-FaderConsole: barisan fader konsol studio | fader naik turun berombak, meter LED ikut | bilik studio gelap | perspektif rendah | 3D unjuran canvas | hitam, hijau, ambar | atas
+- U0018-TrainToggle: suis pil sebagai terowong kereta api kecil | kereta bulat menyusur, lampu isyarat bertukar | lembah mainan | depan | ilustrasi buku cerita | hijau pudina, merah, krim | atas
+- U0019-BrickDoorbell: butang loceng pintu tembaga | berdenyut, gelombang bunyi cat air | dinding bata berbunga | depan dekat | cat air | bata, biru kelabu, hijau | kiri
+- U0020-KeycapExplode: suis kekunci mekanikal terurai | lapisan terpisah lalu bercantum dan ditekan | ruang studio | tiga suku | exploded view | putih, biru, tembaga | kanan
+- U0021-PullRefreshSheet: helaian getah ditarik ke bawah | permukaan meregang, lingkaran berputar, melantun | latar gradien | depan | gooey elastik | magenta, oren | bawah
+- U0022-SlideArrowTrack: trek geser dengan anak panah | tombol kaca menyusur, kilauan lalu | latar gradien biru | depan | kaca frosted | biru, putih, ungu | atas
+- U0023-LiquidStars: lima bintang penilaian | cecair emas mengisi setiap bintang bergilir | rak marmar | depan | cecair dalam bekas | emas, putih, nila | atas
+- U0024-ReactionBubbles: gelembung ikon reaksi naik dari butang | gelembung membesar, bergoyang, pecah | langit ungu | depan | bubble iridescent | ungu, biru, merah jambu | kiri
+- U0025-PixelPointer: penunjuk anak panah piksel menekan butang | bergerak, klik, butang mendap, bunga piksel | desktop rekaan | depan | pixel art | teal, kuning, ungu gelap | atas
+- U0026-CaretTyping: medan input satu garis dengan karet | bar kata muncul dan dipadam, karet berkelip | halaman kosong | depan | line art | hitam, putih gading, merah | atas bawah
+- U0027-DragReorder: senarai baris boleh diseret | satu baris diangkat dan bertukar tempat | papan krim | serong | kad kertas berbayang | krim, biru, oren | kanan
+- U0028-PetalMenu: butang bulat terapung membuka menu kelopak | kelopak ikon mekar dan kuncup | daun tropika | atas | flat botani | hijau tua, koral, kuning | kiri
+- U0029-MushroomTooltips: cendawan hutan dengan gelembung petunjuk | topi cendawan ditekan, tooltip timbul | lantai hutan | aras tanah | ilustrasi buku cerita | hijau lumut, merah, krim | atas
+- U0030-LaserCheckmark: laser mengukir tanda semak pada plat | sinar bergerak, percikan, alur bercahaya lalu sejuk | bengkel | serong | ukiran logam | keluli, oren | kanan
+- U0031-ClayCodeBoxes: enam kotak kod pengesahan berisi bola | bola jatuh masuk setiap kotak lalu melantun keluar | meja pastel | depan | claymation | pic, biru, putih | atas
+- U0032-HoldWeight: butang tekan lama ditindih pemberat | pemberat turun, cincin kemajuan penuh, lepas | lantai galeri | depan | 3D lembut | kuning, hitam, putih | kiri
+- U0033-GooeyTabBar: bar tab dengan penunjuk gooey | titik cecair berpindah antara ikon, lekuk mengikut | latar gelap | depan | gooey elastik | limau, hitam | atas
+- U0034-SegmentPill: kawalan bersegmen jed | pil meluncur atas segmen | dulang batu | atas | batu dan jed | hijau jed, putih, emas | bawah
+- U0035-HamburgerSculpture: tiga bar menu jadi silang | bar konkrit berputar | plaza matahari petang | depan | konkrit brutalis | kelabu, biru langit, oren | kanan
+- U0036-NeonPlayPause: segi tiga main jadi jeda | tiub bermorf dan berkelip | dinding bata gelap | depan | neon | merah jambu, cyan | kiri
+- U0037-StitchedBookmark: reben penanda disulam | jahitan berjalan, reben terisi | linen | atas makro | sulaman | merah, linen, biru tua | kanan
+- U0038-KnifeSwitch: suis pisau tembaga makmal | tuil turun, mentol menyala | makmal lama | depan | ukiran kayu woodcut | hitam, krim, oren | kanan
+- U0039-TunerDial: penala jarum radio tahun 70-an | jarum menyusur, tombol berputar | kabinet kayu | depan | retro 70-an | oren, coklat, krim | atas
+- U0040-DirectionPad: pad arah silang | tekan empat arah bergilir, pergeseran warna | kertas | isometrik | risograph | merah jambu fluoresen, biru, krim | kiri
+- U0041-PinchFrames: dua titik sentuh dan bingkai | titik merapat menjauh, bingkai mengecil membesar | kanvas suprematis | depan | konstruktivis geometri | merah, hitam, krim | kanan
+- U0042-TemperatureSlider: slider suhu merentas lanskap ais ke lava | tombol bergerak, dunia beku dan panas bertukar sempadan | gunung | depan | low-poly | biru ais, oren lava | atas
+- U0043-VectorArrowField: butang dikelilingi medan anak panah kecil | semua anak panah berpusing menghala ke butang yang beredar | kertas putih | atas | medan vektor canvas | putih, arang, merah | penjuru
+- U0044-ButtonStampLine: kilang mengecap butang pil | penekan turun, pil siap bergerak atas tali sawat | kilang ceria | sisi | kartun industri | kuning, biru, kelabu | atas
+- U0045-SwitchField: ratusan suis kecil | terbalik membentuk gelombang bulat | dinding penuh | depan | corak canvas | hijau pudina, kelabu gelap | tiada
+- U0046-SewnButtons: butang baju sebagai butang tekan UI | benang masuk lubang, butang ditekan | kain denim | atas makro | tekstil realistik | denim, merah, kuning | kiri
+- U0047-FocusRingBlueprint: cincin fokus melompat antara medan borang | cincin bermorf saiz ikut medan | pelan | depan | blueprint | biru pelan, putih | kanan
+- U0048-MicAurora: butang mikrofon dengan gelombang suara | cincin gelombang lembut mengembang | ruang gelap | depan | gradien aurora | hijau, ungu, nila | atas
+- U0049-SpringToggle: mekanisme dalam suis togol | tuil terbalik melalui titik mati spring | helaian teknikal | sisi | lukisan teknikal | hitam, krim, merah | kanan
+- U0050-PowerMosaic: ikon kuasa daripada tesera | cahaya mengalir keliling ikon, tesera berkilau | dinding mozek | depan | mozek | biru laut, emas, putih | tepi kiri
