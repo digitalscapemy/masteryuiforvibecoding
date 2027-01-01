@@ -1,0 +1,25 @@
+import React from 'react';
+import {TAU, useT, wave} from '../lib';
+import {arr, C, G, lerp, mod, P2, rnd, S, win} from './kit1720';
+
+/** Botol sukan telus diisi minuman hijau limau: tuangan, buih, ombak permukaan, kemudian surut. */
+const BO = 'M-118 -250Q-150 -236 -150 -196V-60Q-150 -36 -136 -20Q-150 -4 -150 20V250Q-150 292 -108 292H108Q150 292 150 250V20Q150 -4 136 -20Q150 -36 150 -60V-196Q150 -236 118 -250Z';
+export const P0907BottleFill: React.FC = () => {
+  const t = mod(useT() + 0.36), lv = lerp(0.04, 0.9, win(t, 0.1, 0.52, 0.68, 0.97)), pour = win(t, 0.07, 0.11, 0.48, 0.53), dr = win(t, 0.67, 0.7, 0.93, 0.97), CX = 700, CY = 620, y = lerp(286, -240, lv), am = 5 + 12 * pour + 3 * dr, top = arr(25, (i) => { const x = -160 + i * 13.34; return [x, y + am * Math.sin(x / 42 + t * TAU * 6) * Math.exp(-(((Math.abs(x) - 70) / 120) ** 2)) + (am * 0.4) * Math.sin(x / 23 - t * TAU * 9) + pour * 14 * Math.exp(-((x / 24) ** 2))] as P2; });
+  return <S bg="#bfe6f5">
+    <defs><G id="b" s={[[0, '#8fd2ee'], [0.7, '#e2f5fb'], [1, '#f6fcfd']]} /><G id="li" s={[[0, '#d8f550'], [0.5, '#a5dc1f'], [1, '#5f9e0d']]} /><G id="gl" s={[[0, '#ffffff', 0.75], [0.12, '#ffffff', 0.12], [0.5, '#ffffff', 0.05], [0.86, '#bfe6f5', 0.16], [1, '#3f86a8', 0.4]]} v={[0, 0, 1, 0]} /><G id="st" s={[[0, '#c6ec3a'], [0.4, '#eaff8f'], [1, '#8cc414']]} v={[0, 0, 1, 0]} /><clipPath id="c"><path d={BO} /></clipPath><G id="tb" s={[[0, '#ffffff'], [1, '#cfe2ea']]} /><G id="bl" s={[[0, '#2f7fc4'], [1, '#174f86']]} /></defs>
+    <rect width={1920} height={1080} fill="url(#b)" />{rnd(4, 14, (r, i) => <circle key={i} cx={r() * 1920 + 30 * wave(t, 1, r())} cy={r() * 700} r={40 + r() * 90} fill="#fff" opacity={0.22} />)}
+    <rect y={916} width={1920} height={170} fill="url(#tb)" /><path d="M0 916H1920" stroke="#fff" strokeWidth={8} />
+    {/* botol lain di belakang */}
+    {[[1180, '#ff7a59'], [1420, '#2f7fc4'], [1660, '#f4c33c']].map(([x, c], i) => <g key={i} transform={`translate(${x} ${716}) scale(0.68)`}><ellipse cx={20} cy={296} rx={170} ry={16} fill="#7fa9ba" opacity={0.5} /><path d={BO} fill={c as string} /><path d={BO} fill="url(#gl)" /><path d="M-126 -250H126V-300Q126 -318 108 -318H-108Q-126 -318 -126 -300Z" fill="#23394a" /><path d="M-40 -318V-360Q-40 -378 -22 -378H22Q40 -378 40 -360V-318Z" fill="#f6fcfd" /><path d={`M-150 60Q0 ${84 + 8 * wave(t, 1, i * 0.3)} 150 60V120Q0 ${144 + 8 * wave(t, 1, i * 0.3)} -150 120Z`} fill="#fff" opacity={0.85} /></g>)}
+    {/* muncung bekas air */}
+    <g transform="translate(700 40)"><path d="M-330 -60H210Q262 -60 262 0V86H-330Z" fill="url(#bl)" /><path d="M-330 -40H190Q230 -40 236 0" stroke="#7fc0ee" strokeWidth={10} fill="none" /><path d="M-40 86H40L30 142H-30Z" fill="#23394a" /><g transform={`rotate(${-46 * pour} 70 70)`}><rect x={54} y={-10} width={32} height={110} rx={14} fill="#ff7a59" stroke="#b5452a" strokeWidth={5} /></g></g>
+    {pour > 0.02 && <path d={`M${CX - 15 * pour} 180C${CX - 12 * pour} 300 ${CX - 20 * pour} 420 ${CX - (17 + 3 * wave(t, 12)) * pour} ${CY + y}H${CX + (17 + 3 * wave(t, 12, 0.3)) * pour}C${CX + 20 * pour} 420 ${CX + 11 * pour} 300 ${CX + 15 * pour} 180Z`} fill="url(#st)" />}
+    <g transform={`translate(${CX} ${CY})`}><ellipse cx={26} cy={300} rx={220} ry={20} fill="#7fa9ba" opacity={0.55} /><path d={BO} fill="#fff" opacity={0.3} />
+      <g clipPath="url(#c)"><path d={C(top) + 'L170 310L-170 310Z'} fill="url(#li)" opacity={0.93} /><path d={C(top)} stroke="#f4ffc4" strokeWidth={9} fill="none" />{rnd(8, 54, (r, i) => { const q = mod(r() + t * (3 + (i % 4))), x = (r() - 0.5) * 270, yy = lerp(290, y + 12, q); return <circle key={i} cx={x + 8 * wave(t, 5, r())} cy={yy} r={(3 + r() * 9) * (0.5 + q * 0.6)} fill="#f4ffc4" opacity={0.75 * Math.min(1, q * 6) * (0.35 + 0.65 * Math.max(pour, 0.25))} />; })}{pour > 0.1 && arr(18, (i) => { const a = i * 2.4, q = mod(t * 10 + i / 18); return <circle key={i} cx={(18 + 74 * q) * Math.cos(a)} cy={y + 10 + 46 * q * Math.abs(Math.sin(a)) + 10} r={13 * (1 - q)} fill="#fbffe6" opacity={0.8 * pour} />; })}</g>
+      {/* jejak aras */}{arr(8, (i) => <path key={i} d={`M118 ${236 - i * 56}h${i % 2 ? 16 : 28}`} stroke="#23394a" strokeWidth={5} opacity={0.5} strokeLinecap="round" />)}
+      <path d={BO} fill="url(#gl)" stroke="#5fa3bf" strokeWidth={6} /><path d="M-122 -190V-70M-122 40V230" stroke="#fff" strokeWidth={17} strokeLinecap="round" opacity={0.8} /><path d="M-124 -250H124V-272H-124Z" fill="#23394a" />{arr(9, (i) => <path key={i} d={`M${-112 + i * 28} -270v18`} stroke="#4f6b7f" strokeWidth={4} />)}</g>
+    {dr > 0.02 && arr(4, (i) => { const q = mod(t * 6 + i / 4); return <path key={i} d={`M${CX} ${CY + y - 40 - q * 130}q-10 -18 0 -36t0 -36`} stroke="#a5dc1f" strokeWidth={8 * (1 - q)} fill="none" opacity={dr * (1 - q)} strokeLinecap="round" transform={`translate(${(i - 1.5) * 44} 0)`} />; })}
+    {arr(10, (i) => { const q = mod(i * 0.618 + t * 2), x = CX - 130 + mod(i * 0.377) * 290; return <circle key={i} cx={x} cy={CY - 120 + i * 36 + q * 22} r={5 + (i % 3) * 2} fill="#fff" stroke="#8fc7de" strokeWidth={2} opacity={0.75 * Math.sin(Math.PI * q)} />; })}
+  </S>;
+};

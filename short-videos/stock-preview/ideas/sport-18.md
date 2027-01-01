@@ -1,0 +1,52 @@
+# sport-18: basikal dan komponen (P0851–P0900)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- P0851-ChainDrive: rantai melilit piring engkol dan gear belakang | pautan bergerak tepat ikut gigi | panel gelap | makro sisi | 3D metal gradient | grafit, emas | atas
+- P0852-CassetteShift: penukar gear memindahkan rantai merentas kaset | rantai beralih gear kecil ke besar | zon teknikal lumba | belakang | keratan teknikal | perak, jingga | kiri
+- P0853-DiscRotorGlow: rotor brek cakera membara di turunan | rotor berputar, caliper mengapit, warna panas surut | gunung malam | makro tiga suku | canvas haba | hitam, jingga bara | kiri
+- P0854-RimBrakePads: pad brek rim mengapit rim | lengan caliper menutup membuka, kabel tertarik | latar terang | depan | vektor instruksional | krim, merah, biru | sisi
+- P0855-HubCutaway: hab belakang dibelah menunjukkan bebola dan pawl | bebola bergolek, pawl berdetik | bangku kerja | keratan | keratan rentas berwarna | tembaga, teal | atas
+- P0856-SpokeLacing: roda dijalin jejari satu demi satu | benang jejari muncul silang dan berkurang | meja pembina roda | depan | string art | hitam, putih, merah | sisi
+- P0857-TruingStand: roda lurus semula dalam dirian penjajar | goyangan rim mengecil dan kembali | khemah mekanik | depan | pensil teknikal | kertas, grafit, merah | kiri
+- P0858-CarbonWrap: kain gentian karbon membalut tiub rangka | anyaman berputar meliputi tiub | kilang komposit | makro | tekstur anyaman 3D | hitam, sian | atas
+- P0859-FrameWeld: rangka keluli dikimpal pada jig | percikan api bergerak dari sambungan ke sambungan | bengkel gelap | sisi | percikan canvas | hitam, biru arka, kuning | kiri
+- P0860-PaintBooth: rangka basikal bertukar warna dalam kabin semburan | dua muncung menyapu, warna bertukar | kabin cat | sisi | gradient produk | putih, warna bertukar | atas
+- P0861-ExplodedBike: semua komponen basikal jalan raya berpecah dan bercantum | komponen berterbangan keluar masuk | studio kelabu | sisi | exploded view | kelabu muda, merah | atas
+- P0862-MechanicTent: khemah mekanik lumba dengan basikal di dirian | roda diuji berputar, alat bergerak | paddock lumba | isometrik | isometrik terperinci | biru, kuning | sudut
+- P0863-TeamCarRoof: kereta sokongan membawa enam basikal di bumbung | kereta bergerak, roda berputar perlahan | jalan peringkat | sisi pan | vektor retro | merah, krim, hijau | langit
+- P0864-ServiceTruck: lori servis lumba dibelah menunjukkan rak roda, alat dan mesin basuh | bahagian dalam beroperasi | paddock malam | sisi keratan | rumah patung keratan | navy, amber | atas
+- P0865-WindTunnel: basikal aero dalam terowong angin asap | garis asap melengkung mengikut bentuk | makmal | sisi | garis aliran canvas | hitam, putih, biru | atas
+- P0866-SlipstreamField: medan gelincir udara dua basikal sebaris | warna tekanan mengalir di belakang | simulasi | tegak atas | heatmap data | viridis | sudut
+- P0867-BmxGateDrop: pagar mula BMX jatuh dengan lapan basikal | pagar jatuh, basikal meluncur turun cerun | trek BMX | depan tinggi | pop art titik | sian, merah jambu, kuning | atas
+- P0868-TripleJump: basikal BMX melayang melepasi tiga bonggol | jejak strob mengikut parabola | trek tanah senja | sisi | strobo kronofotografi | krim, hitam, jingga | atas
+- P0869-BowlPendulum: BMX berayun dalam mangkuk konkrit | dari bibir ke bibir, putar di udara | taman skate | keratan sisi | grafik poster kelabu | konkrit, hijau neon | atas
+- P0870-PumpTrackLoop: trek pam beralun dengan basikal berpusing | basikal naik turun gelombang | taman | 3D udara | terrain jaring 3D | terakota, pudina | tengah
+- P0871-RockGarden: basikal gunung merentas taman batu | suspensi memampat ikut batu | denai turun bukit | sisi | vektor fizik | hijau, slate, kuning | atas
+- P0872-ForkDamper: fork suspensi dibelah menunjukkan spring dan minyak | tiub masuk keluar, minyak melalui injap | latar teknikal | keratan depan | x-ray | sian gelap, magenta | sisi
+- P0873-GravelDust: basikal gravel menimbulkan awan debu | debu mengembang di belakang dua basikal | dataran tinggi | belakang rendah | zarah canvas | oker, biru pudar | langit
+- P0874-PineSingletrack: denai sempit di hutan pain dengan basikal gunung | basikal muncul hilang di belakang pokok | hutan | isometrik | low-poly isometrik | hijau pain, ungu | sudut
+- P0875-TreadImprint: tayar berbunga meninggalkan corak pada tanah liat | tayar bergolek, jejak terbentuk | tanah liat lembap | tegak atas | relief timbul | terakota, hitam | kiri kanan
+- P0876-SealantPuncture: tayar tubeless bocor ditutup cecair | duri masuk, cecair berpusar menyumbat | keratan tayar | makro keratan | cecair canvas | hijau pudina, hitam | atas
+- P0877-PumpInflate: pam lantai mengembangkan tayar | omboh naik turun, tolok naik, tayar membulat | garaj | sisi | kartun getah | kuning, ungu | kanan
+- P0878-CleatPedal: pedal klip berpusing dengan kasut kosong masuk kunci | kasut klik masuk dan berpusing | latar bulatan | makro sisi | grafik rata berani | merah, putih, hitam | sudut
+- P0879-PowerCrank: graf kutub tork mengelilingi engkol | kelopak tork mengembang ikut engkol | paparan data | sisi | infografik kutub | gelap, hijau limau | kanan
+- P0880-SaddleKnolling: susunan pelbagai pelana | pelana berputar bergilir dalam grid | kain meja | tegak atas | knolling | karamel, biru debu | tepi
+- P0881-CockpitView: kokpit hendal dengan komputer meter ke jalan gunung | jalan meluncur, hendal condong, skrin graf | pas gunung | POV | perspektif vektor | biru, hijau, hitam | langit
+- P0882-GearRatioFan: kipas nisbah gear menunjukkan jarak setiap kayuh | bulatan gear mengembang berturutan | poster ilmiah | depan | infografik moden | krim, koral, navy | bawah
+- P0883-PlanetaryHub: hab gear dalaman planet | gear matahari, planet dan gelang berputar tepat | panel loyang | depan | steampunk ukiran | loyang, hijau tua | sisi
+- P0884-ToolRoll: gulungan alat kain dibuka menunjukkan sepana | gulungan membuka menutup, alat berkilat | bangku kerja | tegak atas | tekstur kain | kanvas, keluli | atas
+- P0885-MultitoolUnfold: alat poket pelbagai guna membuka bilah | setiap kunci terbuka seperti kipas | latar jingga | sisi | 3D ortografik | jingga, keluli | kiri
+- P0886-WorkshopWall: dinding alat bengkel dengan siluet kosong | alat kembali ke tempat satu demi satu | bengkel event | depan | papan berlubang rata | hijau, putih | tengah
+- P0887-BikeWash: basikal dibasuh buih selepas lumba berlumpur | buih tumbuh, air membilas, lumpur hilang | zon basuh | sisi | cecair kartun | biru air, putih, lumpur | atas
+- P0888-RollerWarmup: basikal di atas penggelek pemanas badan | tiga penggelek dan roda berputar bersama | kawasan pemanasan velodrom | tiga suku | wireframe 3D | hitam, putih, hijau | atas
+- P0889-EbikeMotor: motor tengah e-basikal dibelah dengan tenaga bateri | stator berkelip, gear berputar, aliran tenaga | latar kaca | sisi | hologram | biru elektrik, putih | kanan
+- P0890-BambooFrame: rangka basikal daripada buluh tumbuh | ruas buluh memanjang jadi rangka, daun berayun | halaman buluh | sisi | dakwat gaya sumi lembut | hijau buluh, kertas | langit
+- P0891-DiscWheelHypno: roda cakera dengan corak pusaran | putaran menghasilkan ilusi kembang | studio | depan | op art | hitam, putih, merah | sudut
+- P0892-SpokeSunShadow: bayang basikal parkir bergerak ikut matahari | bayang memanjang dan berputar | dataran berbatu | tegak serong | cahaya minimal | terakota, lembayung | kanan
+- P0893-BellRing: loceng basikal berdering | tuil menjentik, gelombang bunyi mengembang | hendal krom | makro | seni garis retro | pudina, krom, merah | kiri
+- P0894-LampBeam: lampu depan basikal antik menerangi laluan kabus | pancaran mengimbas, rama-rama berlegar | lorong malam | sisi | cahaya volumetrik gradient | nila, kuning | kanan
+- P0895-TravelCase: basikal dibuka dan masuk dalam kotak perjalanan | bahagian melipat masuk, penutup tertutup | lapangan terbang lumba | atas serong | stop-motion kertas | biru, jingga | atas
+- P0896-WheelShowroom: pameran roda lumba pelbagai profil | roda berputar di rak pameran ekspo | dewan ekspo | depan | produk kaca gelap | hitam, putih, warna hab | atas
+- P0897-FatBikeSnow: basikal tayar gemuk melalui laluan salji perlumbaan | tayar memijak salji, penanda laluan lalu | tundra | sisi | kraf kapas dan kertas | putih, biru, oren | langit
+- P0898-SlopestyleRamps: tanjakan kayu slopestyle bertingkat di bukit | basikal kecil melompat antara menara kayu | pusat gunung musim panas | jauh sisi | kayu balsa model | kayu, hijau, langit | langit
+- P0899-DroneWheelDrop: dron menghantar roda ganti kepada basikal rosak | dron turun, roda masuk, basikal tegak | tepi jalan lumba | sisi | vektor futuristik | putih, lilac, hijau | atas
+- P0900-TrialsLogs: basikal trials melompat antara gelendong kayu | lantunan roda belakang dari log ke log | arena trials | sisi | pixel art | hijau, perang, biru | atas

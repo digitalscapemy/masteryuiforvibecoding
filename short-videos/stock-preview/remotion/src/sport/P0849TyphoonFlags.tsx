@@ -1,0 +1,16 @@
+import React from 'react';
+import {H, TAU, W, wave} from '../lib';
+import {arr, bike3, cam, clipP, Ctx, Cv, draw3, lg, mix, mod, P3, poly, sh} from './kit1720';
+
+/** Panji tinggi tepi jalan laut berkibar kuat ketika peloton melintas. */
+const FC = ['#f7f8fa', '#2c7be5', '#ff6b5e', '#f7f8fa', '#19b5b0'];
+const draw = (c: Ctx, t: number) => {
+  c.fillStyle = lg(c, 0, 0, 0, 640, [[0, '#2f80c8'], [0.7, '#a9d8ee'], [1, '#e9f6f7']]); c.fillRect(0, 0, W, H); const cm = cam([0, 120, 210], -0.62 + 0.05 * wave(t, 1), -0.02, 1150, 980, 960, 640), g = (p: P3[]) => clipP(cm, p);
+  for (let i = 0; i < 5; i++) { const x = mod(i / 5 + t) * 2700 - 400, y = 130 + ((i * 83) % 210); c.fillStyle = '#ffffffb5'; for (const [a, b, r] of [[0, 0, 46], [64, 12, 34], [-64, 14, 36], [20, -26, 40], [-30, -18, 34]]) { c.beginPath(); c.ellipse(x + a * 1.7, y + b, r * 1.5, r * 0.8, 0, 0, TAU); c.fill(); } }
+  const hz = cm([-1e6, 4e5, 0])[1]; c.fillStyle = lg(c, 0, hz, 0, hz + 260, [[0, '#4fb3cf'], [1, '#1a6f9a']]); c.fillRect(0, hz, W, H - hz); for (let i = 0; i < 40; i++) { const y = hz + 4 + i * 5; c.fillStyle = '#e9fbff66'; c.fillRect(mod(Math.sin(i * 7.7) * 43 + t * (i % 2 ? 1 : -1)) * (W + 300) - 200, y, 40 + (i * 47) % 120, 1.5 + i * 0.05); }
+  poly(c, g([[-12000, -700, 0], [900, -700, 0], [900, 2400, 0], [-12000, 2400, 0]]), '#d9c9a0'); poly(c, g([[-12000, -420, 1], [900, -420, 1], [900, 420, 1], [-12000, 420, 1]]), lg(c, 0, hz, 0, H, [[0, '#8793a3'], [1, '#556172']])); for (const y of [-400, 400]) poly(c, g([[-12000, y - 8, 2], [900, y - 8, 2], [900, y + 8, 2], [-12000, y + 8, 2]]), '#fff'); for (let i = 0; i < 40; i++) { const x = 900 - i * 300 + mod(t * 16) * 300; poly(c, g([[x, -6, 2], [x - 150, -6, 2], [x - 150, 6, 2], [x, 6, 2]]), '#fff'); }
+  const flag = (x: number, y: number, n: number) => { const am = 26 + 40 * (0.5 + 0.5 * Math.sin(TAU * (t * 2 + x / 3200))), col = FC[n % 5]; draw3(c, [{p: [[x, y, 0], [x, y, 760]], w: 15, c: '#e3e8ee'}], cm, {hi: 0.4}); const N = 14, pu = (u: number, v: number): P3 => [x + u * 290 * (0.97 - 0.05 * Math.sin(u * 6)), y + am * u ** 0.7 * Math.sin(TAU * (u * 1.5 - t * 8 + n * 0.17 + v * 0.16)), 745 - v * 470 - 26 * u * Math.sin(TAU * (u - t * 4 + n * 0.2)) - u * 20]; for (let i = 0; i < N; i++) { const u = i / N, w = (i + 1) / N, s = Math.cos(TAU * (u * 1.5 - t * 8 + n * 0.17 + 0.08)), q = (a: number, b: number, k: string) => poly(c, g([pu(u, a), pu(w, a), pu(w, b), pu(u, b)]), sh(k, s * 0.2 - 0.04), sh(k, s * 0.2 - 0.04), 1); q(0, 1, col); q(0.66, 0.82, n % 5 === 0 || n % 5 === 3 ? '#2c7be5' : '#f7f8fa'); q(0.86, 0.92, '#ffd166'); } };
+  for (let i = 9; i >= 0; i--) flag(-4300 + (9 - i) * 560, 620, i);
+  arr(8, (i) => i).forEach((i) => { const q = mod(i / 8 + t), x = -6200 + q * 7400, y = -170 + (i % 3) * 170 + 40 * wave(t, 1, i * 0.3); poly(c, g([[x - 200, y - 26, 3], [x + 230, y - 26, 3], [x + 200, y + 90, 3], [x - 160, y + 90, 3]]), '#2a344299'); draw3(c, bike3({x, y, s: 1.15, a: q * 360 * 10, k: q * 360 * 5 + i * 50, lean: 0.05 * wave(t, 3, i * 0.2), c: {f: ['#ff6b5e', '#ffd166', '#2c7be5', '#ffffff'][i % 4], tire: '#1d2430', rim: '#48566a', sp: '#eaf2f8'}, n: 10}), cm, {hi: 0.45, fog: (z, k) => mix(k, '#bfe0ee', Math.min(0.6, Math.max(0, (z - 2500) / 9000)))}); });
+};
+export const P0849TyphoonFlags: React.FC = () => <Cv draw={draw} />;

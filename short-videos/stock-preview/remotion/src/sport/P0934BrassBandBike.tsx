@@ -1,0 +1,29 @@
+import React from 'react';
+import {useT, wave} from '../lib';
+import {arr, Bike, C, mod, P2, pulseSafe, rnd, S} from './kit1720';
+
+/** Kolaj retro: basikal membawa gramofon dan trompet, corong berdenyut, bentuk bunyi melayang. */
+const cut = (pts: P2[]) => 'M' + pts.map((p) => p.join(' ')).join('L') + 'Z';
+export const P0934BrassBandBike: React.FC = () => {
+  const t = useT(), GY = 880, M = '#e9a928', T = '#1f7f86', K = '#1d1a1c', R = '#d9482f', CR = '#f6ead2', b = pulseSafe(t, 8, 0), pu = 1 + 0.07 * b;
+  const dots = (id: string, c: string, r: number, g: number) => <pattern id={id} width={g} height={g} patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx={g / 2} cy={g / 2} r={r} fill={c} /></pattern>;
+  const sha = (d: string, f: string, k: React.Key, o = 9) => <g key={k}><path d={d} fill={K} opacity={0.22} transform={`translate(${o} ${o})`} /><path d={d} fill={f} stroke={CR} strokeWidth={5} strokeLinejoin="round" /></g>;
+  return <S bg={CR}>
+    <defs>{dots('d1', R, 4.5, 20)}{dots('d2', T, 5, 24)}{dots('d3', '#b87f12', 3, 13)}</defs>
+    {rnd(3, 160, (r, i) => <path key={i} d={`M${r() * 1920} ${r() * 1080}l${r() * 30} ${r() * 8}`} stroke="#d9c7a2" strokeWidth={2} opacity={0.6} />)}
+    {/* sinaran potongan kertas */}
+    <g transform="translate(560 430)">{arr(20, (i) => <path key={i} d={`M0 0L${(660 + 40 * (i % 2) + 70 * pulseSafe(t, 8, 0.1)) * Math.cos(i * 0.314 - 0.07)} ${(660 + 40 * (i % 2)) * Math.sin(i * 0.314 - 0.07)}L${(660 + 40 * (i % 2)) * Math.cos(i * 0.314 + 0.07)} ${(660 + 40 * (i % 2)) * Math.sin(i * 0.314 + 0.07)}Z`} fill={i % 2 ? '#f3c95e' : 'url(#d1)'} />)}<circle r={360} fill={T} /><circle r={360} fill="url(#d3)" opacity={0.25} /><circle r={300} fill="none" stroke={CR} strokeWidth={6} strokeDasharray="6 18.17" transform={`rotate(${t * 360})`} /></g>
+    {sha(cut([[-20, 770], [210, 748], [430, 772], [760, 744], [1100, 770], [1450, 742], [1940, 766], [1940, 1100], [-20, 1100]]), M, 'g1', -8)}<path d="M-20 772L210 752L430 776L760 748L1100 774L1450 746L1940 770V1100H-20Z" fill="url(#d3)" />{sha(cut([[-20, 902], [300, 886], [700, 906], [1180, 884], [1600, 904], [1940, 888], [1940, 1100], [-20, 1100]]), K, 'g2', -8)}{arr(16, (i) => <path key={i} d={`M${mod(i * 160 - t * 2560, 2560) - 320} 978l96 -5l3 15l-96 4z`} fill={CR} />)}
+    <g transform={`rotate(${0.9 * wave(t, 4)} 700 ${GY})`}>
+      <Bike x={640} y={GY} s={1.75} kind="city" a={t * 360 * 5} k={t * 360 * 2} n={16} fender={R} c={{f: R, tire: K, rim: CR, sp: '#8d8373', seat: '#6b3d22', bar: '#6b3d22', metal: '#8d8373'}} />
+      {/* gramofon di pelantar belakang */}
+      <g transform={`translate(430 ${GY - 290})`}>{sha('M-150 0H110V-96H-150Z', '#7a4526', 'box')}<path d="M-140 -20H100M-140 -76H100" stroke="#a8683c" strokeWidth={6} /><circle cx={-20} cy={-48} r={20} fill={M} /><path d="M120 -50H166V-84" stroke="#8d8373" strokeWidth={9} fill="none" /><circle cx={166} cy={-88} r={11} fill={K} /><ellipse cx={-20} cy={-106} rx={112} ry={22} fill={K} /><ellipse cx={-20} cy={-106} rx={74} ry={14} fill="none" stroke="#575055" strokeWidth={3} strokeDasharray="60 24" strokeDashoffset={-t * 84 * 10} /><ellipse cx={-20} cy={-106} rx={34} ry={7} fill={M} />
+        <path d="M66 -112Q120 -170 74 -232Q36 -286 -10 -300" stroke="#b87f12" strokeWidth={26} fill="none" strokeLinecap="round" /><g transform={`translate(-10 -300) rotate(-32) scale(${pu})`}>{arr(8, (i) => { const a0 = Math.PI + (i - 4) * 0.255, a1 = a0 + 0.255; return <path key={i} d={`M0 0L${250 * Math.cos(a0)} ${250 * Math.sin(a0)}Q${286 * Math.cos((a0 + a1) / 2)} ${286 * Math.sin((a0 + a1) / 2)} ${250 * Math.cos(a1)} ${250 * Math.sin(a1)}Z`} fill={i % 2 ? M : '#f6c95a'} stroke="#8f6210" strokeWidth={4} strokeLinejoin="round" />; })}<path d={`M${250 * Math.cos(Math.PI - 1.02)} ${250 * Math.sin(Math.PI - 1.02)}Q-330 0 ${250 * Math.cos(Math.PI + 1.02)} ${250 * Math.sin(Math.PI + 1.02)}Q-90 0 ${250 * Math.cos(Math.PI - 1.02)} ${250 * Math.sin(Math.PI - 1.02)}Z`} fill="#8f6210" opacity={0.28} /></g></g>
+      {/* trompet pada hendal */}
+      <g transform={`translate(700 ${GY - 470}) rotate(${-14 + 2.5 * wave(t, 4, 0.2)})`}><path d="M-110 0H250" stroke={M} strokeWidth={23} strokeLinecap="round" /><path d="M-10 0V62Q-10 88 20 88H150Q180 88 180 62V0" stroke={M} strokeWidth={19} fill="none" /><path d="M-132 -17H-106V17H-132Z" fill="#b87f12" />{[36, 76, 116].map((x, i) => <g key={x}><rect x={x - 14} y={-40} width={28} height={128} rx={7} fill="#f6c95a" stroke="#8f6210" strokeWidth={4} /><rect x={x - 5} y={-66 + 20 * pulseSafe(t, 4, i / 3)} width={10} height={30} fill="#8d8373" /><rect x={x - 15} y={-76 + 20 * pulseSafe(t, 4, i / 3)} width={30} height={13} rx={6} fill={CR} stroke={K} strokeWidth={3} /></g>)}<g transform={`translate(250 0) scale(${pu})`}><path d="M0 -13Q90 -18 150 -98V98Q90 18 0 13Z" fill={M} stroke="#8f6210" strokeWidth={4} /><ellipse cx={152} rx={24} ry={98} fill="#8f6210" /><ellipse cx={156} rx={15} ry={80} fill={K} /></g></g>
+    </g>
+    {/* bentuk bunyi */}
+    {arr(9, (i) => { const q = mod(t * 2 + i / 9), x = 1110 + q * 800, y = 340 - 150 * q + (i % 3 - 1) * 210 * q + 24 * wave(t, 4, i * 0.3), s = Math.min(1, q * 6) * Math.min(1, (1 - q) * 6) * (0.7 + q * 0.6), c = [R, T, K, M][i % 4]; return <g key={i} transform={`translate(${x} ${y}) rotate(${26 * wave(t, 2, i * 0.21)}) scale(${Math.max(0.001, s)})`}>{i % 3 === 0 ? sha('M-50 38A28 22 0 1 0 -14 52V-52L60 -72V16A28 22 0 1 0 84 34V-116L-38 -84V24A30 24 0 0 0 -50 38Z', c, 0) : i % 3 === 1 ? sha(cut([[-52, -40], [44, -56], [58, 42], [-38, 54]]), c, 0) : sha('M-60 0A60 60 0 0 1 60 0L30 0A30 30 0 0 0 -30 0Z', c, 0)}</g>; })}
+    {arr(3, (i) => { const q = mod(t * 4 + i / 3); return <path key={i} d={C(arr(7, (j) => { const a = -0.62 + j * 0.16, r = 60 + q * 260; return [1090 + r * Math.cos(a), 306 + r * Math.sin(a)] as P2; }))} stroke={R} strokeWidth={13 * (1 - q)} fill="none" strokeLinecap="round" strokeDasharray="30 14" />; })}
+  </S>;
+};

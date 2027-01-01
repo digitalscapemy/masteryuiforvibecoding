@@ -1,0 +1,25 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, useT, W, wave} from '../lib';
+import {arr, cam, clipP, Ctx, Cv, G, lg, mod, P3, poly, S} from './kit1720';
+
+/** Sudut pandang pengendali: kokpit hendal dengan komputer meter menuruni pas gunung. */
+const bd = (t: number) => 0.8 * wave(t, 1) + 0.35 * wave(t, 2, 0.2);
+const draw = (c: Ctx, t: number) => {
+  c.fillStyle = lg(c, 0, 0, 0, 560, [[0, '#2f7fc4'], [1, '#d9eef2']]); c.fillRect(0, 0, W, H); const b = bd(t), ox = -b * 150;
+  const mt = (y: number, a: number, col: string, k: number) => { poly(c, [[0, 700], ...arr(41, (i) => [i * 60 - 240 + ox * k, y - a * Math.abs(Math.sin(i * 0.61 + a)) * (0.6 + 0.4 * Math.sin(i * 1.7))] as [number, number]), [1920, 700]], col); }; mt(430, 260, '#8fb3cf', 0.5); mt(480, 190, '#5f8fae', 0.8); mt(520, 120, '#3f7a6a', 1.1); c.fillStyle = '#4f9a5a'; c.fillRect(0, 500, W, 580);
+  const cm = cam([0, 0, 170], Math.PI, 0.1, 400, 900, 960, 470), g = (p: P3[]) => clipP(cm, p, 24), G0 = 160, sc = mod(t * 40) * G0, X = (d: number) => b * 0.00022 * d * d, N = 46, q = (i: number, y: number, z = 0): P3 => { const d = i * G0 - sc - 380; return [d, X(Math.max(0, d)) + y, z]; };
+  for (let i = N; i >= 0; i--) { const k = mod(i + Math.floor(t * 40 + 1e-6), 2), id = mod(i + Math.floor(t * 40 + 1e-6), 40); poly(c, g([q(i, -4000), q(i + 1, -4000), q(i + 1, 4000), q(i, 4000)]), k ? '#57a561' : '#4f9a5a'); poly(c, g([q(i, -330), q(i + 1, -330), q(i + 1, 330), q(i, 330)]), k ? '#59626d' : '#545d68'); for (const s of [-1, 1]) poly(c, g([q(i, s * 310), q(i + 1, s * 310), q(i + 1, s * 322), q(i, s * 322)]), '#f4f4ee'); if (k) poly(c, g([q(i, -7), q(i + 1, -7), q(i + 1, 7), q(i, 7)]), '#f4f4ee'); if (id % 2 === 0) { const a = q(i, 400), e = q(i, 400, 90); poly(c, g([a, e, [e[0], e[1] + 14, 90], [a[0], a[1] + 14, 0]]), '#e9ecef'); poly(c, g([[a[0], a[1], 60], [e[0], e[1], 76], [e[0], e[1] + 14, 76], [a[0], a[1] + 14, 60]]), '#e63946'); } if (id % 5 === 0) { const s = id % 10 ? 1 : -1, a = q(i, s * (620 + (id % 3) * 120)), p = cm(a); if (p[3] > 90) { const w = 130 * p[2], h = 420 * p[2]; for (let j = 0; j < 3; j++) { const y = p[1] - h * (0.12 + j * 0.24); poly(c, [[p[0] - w * (1 - j * 0.24), y], [p[0], y - h * 0.44], [p[0] + w * (1 - j * 0.24), y]], j % 2 ? '#2f7550' : '#286646'); } } } }
+};
+export const P0881CockpitView: React.FC = () => {
+  const t = useT(), b = bd(t), r = b * 11, BK = '#15191e', sh_ = 3 * wave(t, 14);
+  return <AbsoluteFill><Cv draw={draw} /><S bg="transparent"><defs><G id="t" s={[[0, '#5a646f'], [0.35, '#23292f'], [1, '#0b0d10']]} /><G id="st" s={[[0, '#4b545e'], [1, '#14181c']]} v={[0, 0, 1, 0]} /><G id="sc" s={[[0, '#0f2a33'], [1, '#07151a']]} /><G id="ty" s={[[0, '#3a4149'], [0.5, '#15191e'], [1, '#2b3138']]} v={[0, 0, 1, 0]} /></defs>
+    <g transform={`translate(0 ${sh_}) rotate(${r} 960 1300)`}>
+      <path d="M925 600Q960 560 995 600L1006 900H914Z" fill="url(#ty)" />{arr(7, (i) => <path key={i} d={`M932 ${600 + mod(i / 7 + t * 20) * 260}l28 12l28 -12`} stroke="#0b0d10" strokeWidth={6} fill="none" />)}
+      <path d="M905 1100L925 840H995L1015 1100Z" fill="url(#st)" /><path d="M360 905C600 850 760 842 960 842S1320 850 1560 905" stroke={BK} strokeWidth={70} fill="none" strokeLinecap="round" /><path d="M360 905C600 850 760 842 960 842S1320 850 1560 905" stroke="url(#t)" strokeWidth={58} fill="none" strokeLinecap="round" /><path d="M420 880C640 836 780 828 960 828S1280 836 1500 880" stroke="#8a97a3" strokeWidth={6} fill="none" opacity={0.6} strokeLinecap="round" />
+      {[-1, 1].map((s) => <g key={s} transform={`translate(960 0) scale(${s} 1)`}><path d="M520 888C640 900 700 800 690 716C686 660 640 640 610 664C590 690 600 760 560 830Z" fill="#20262c" stroke={BK} strokeWidth={8} /><path d="M610 664C636 640 680 660 686 712" stroke="#77838f" strokeWidth={7} fill="none" strokeLinecap="round" /><path d="M590 900C680 960 690 1040 660 1120" stroke={BK} strokeWidth={66} fill="none" /><path d="M590 900C680 960 690 1040 660 1120" stroke="#c9382f" strokeWidth={52} fill="none" />{arr(7, (i) => <path key={i} d={`M${600 + i * 11} ${930 + i * 27}l56 -24`} stroke="#8f221b" strokeWidth={7} />)}<path d="M610 700C560 760 420 800 250 842" stroke={BK} strokeWidth={11} fill="none" /></g>)}
+      <rect x={846} y={640} width={228} height={212} rx={28} fill="#0d1013" stroke="#4b545e" strokeWidth={6} /><rect x={862} y={656} width={196} height={176} rx={14} fill="url(#sc)" />
+      <path d={'M870 764' + arr(23, (i) => `L${870 + i * 8.2} ${(752 - 22 * Math.sin(i * 0.5 + 6.2832 * t * 2) - 9 * Math.sin(i * 1.1 + 6.2832 * t * 3)).toFixed(1)}`).join('') + 'L1050 790H870Z'} fill="#3ddc97" opacity={0.85} /><circle cx={960} cy={752} r={8} fill="#fff" />{arr(8, (i) => <rect key={i} x={872 + i * 23} y={700 - (i < 5 + 2 * wave(t, 1) ? 22 : 8)} width={15} height={i < 5 + 2 * wave(t, 1) ? 22 : 8} rx={3} fill={i > 5 ? '#ff6a4d' : '#ffd166'} />)}<rect x={872} y={804} width={176} height={13} rx={6} fill="#1f3f4a" /><rect x={872} y={804} width={100 + 50 * wave(t, 1, 0.3)} height={13} rx={6} fill="#4db7ff" />
+    </g>
+  </S></AbsoluteFill>;
+};

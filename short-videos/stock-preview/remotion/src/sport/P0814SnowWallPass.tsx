@@ -1,0 +1,22 @@
+import React from 'react';
+import {H, useT, W, wave} from '../lib';
+import {AbsoluteFill} from 'remotion';
+import {arr, bike3, cam, Ctx, Cv, draw3, G, L, mod, P2, rnd, S} from './kit1720';
+
+/** Papercut: pas alpine antara dinding salji, basikal mendaki ke arah kamera. */
+const edge = (seed: number, side: number, x0: number, x1: number): P2[] => rnd(seed, 15, (r, i) => { const k = i / 14; return [side * (x0 + (x1 - x0) * k ** 1.6) + 960 + (r() - 0.5) * 34 * (0.4 + k), 380 + k * 720] as P2; });
+const SNOW = rnd(44, 130, (r) => ({x: r(), y: r(), s: 3 + r() * 9, k: 1 + Math.floor(r() * 3), p: r()}));
+const draw = (c: Ctx, t: number) => { const cm = cam([0, 0, 120], 0, 0.11, 1000, 1000, 960, 640); const bs = [[-2600, -60, '#f6b93b'], [-1750, 130, '#1e90ff'], [-1000, -140, '#e55039'], [-280, 120, '#38ada9']] as const;
+  c.globalAlpha = 1; bs.forEach(([x, y, f], i) => { const xx = x + 90 * wave(t, 1, i * 0.3), yy = y + 46 * wave(t, 2, i * 0.27), q = cm([xx - 40, yy, 0]), w = 170 * q[2]; c.fillStyle = '#5d84a655'; c.beginPath(); c.ellipse(q[0] + w * 0.3, q[1], w * 0.7, w * 0.12, 0, 0, 7); c.fill(); draw3(c, bike3({x: xx, y: yy, lean: 0.11 * wave(t, 4, i * 0.27), a: t * 360 * 9, k: t * 360 * 4 + i * 90, s: 1.6, c: {f, tire: '#22303d', rim: '#8aa4b8', sp: '#dbe8f0', seat: '#22303d', bar: '#22303d'}, n: 10}), cm, {hi: 0.25, ink: '#ffffff', iw: 2.2}); }); };
+export const P0814SnowWallPass: React.FC = () => {
+  const t = useT();
+  const LY = [['#eaf4fa', 330, 760, 5], ['#d3e7f3', 250, 620, 6], ['#b6d6ea', 180, 490, 7], ['#96c0dc', 120, 370, 8]] as const;
+  return <AbsoluteFill style={{background: '#8ec1e0'}}><S bg="transparent">
+    <defs><G id="s" s={[[0, '#3f7fb0'], [0.7, '#a7d3ea'], [1, '#e6f4fb']]} /><G id="r" s={[[0, '#8fa3b3'], [1, '#5f7282']]} />{LY.map(([c], i) => <G key={i} id={'l' + i} s={[[0, '#ffffff'], [0.3, c], [1, c]]} />)}</defs>
+    <rect width={W} height={600} fill="url(#s)" /><circle cx={1330} cy={190} r={84} fill="#fff" opacity={0.95} /><circle cx={1330} cy={190} r={120} fill="#fff" opacity={0.25} />
+    {[['#7fb2d2', 0], ['#5f97bd', 90]].map(([c, o], j) => <g key={j}><path d={L([[-10, 560], [160, 300 + (o as number)], [300, 420], [520, 180 + (o as number)], [700, 400], [860, 320 + (o as number)], [1000, 420], [1180, 230 + (o as number)], [1380, 420], [1560, 210 + (o as number)], [1760, 400], [1930, 280], [1930, 640], [-10, 640]], true)} fill={c as string} />{[[160, 300], [520, 180], [1180, 230], [1560, 210]].map(([x, y], k) => <path key={k} d={`M${x} ${y + (o as number)}l46 62l-26 -8l-20 26l-22 -24l-26 10z`} fill="#fff" />)}</g>)}
+    <path d="M870 400H1050L1560 1090H360Z" fill="url(#r)" />{arr(7, (i) => { const k = mod(i / 7 + t * 3) ** 2.2; return <path key={i} d={`M${960 - 3 - 7 * k} ${404 + 690 * k}H${960 + 3 + 7 * k}L${960 + 4 + 9 * k} ${404 + 690 * k + 8 + 62 * k}H${960 - 4 - 9 * k}Z`} fill="#fff" />; })}
+    {LY.slice().reverse().map(([, a, b], r) => { const i = 3 - r; return [-1, 1].map((s) => { const e = edge(LY[i][3] * 10 + s, s, 92 + (3 - i) * 0 + i * -2, 640 - 0 * a).map((p) => [p[0] + s * (330 - a) * ((p[1] - 380) / 720) * -1.0 - s * 330 * ((p[1] - 380) / 720) + s * b * 0.35 * ((p[1] - 380) / 720), p[1] - 0] as P2), top = [[960 + s * 1000, 1100], [960 + s * 1000, 40 + i * 60], [960 + s * 620, 150 + i * 52], [960 + s * 360, 260 + i * 36], [960 + s * 180, 340 + i * 14]] as P2[]; const sx = s * 6 * wave(t, 1, i * 0.2); return <g key={r + '-' + s} transform={`translate(${sx} 0)`}><path d={L([...e, ...top], true)} fill="#2f5f86" opacity={0.22} transform={`translate(${-s * 12} 12)`} /><path d={L([...e, ...top], true)} fill={`url(#l${i})`} />{arr(3, (k) => <path key={k} d={L(top.slice(1).map((p) => [p[0], p[1] + 70 + k * 78 * ((Math.abs(p[0] - 960)) / 700)]))} fill="none" stroke="#7fb0d0" strokeWidth={3} opacity={0.35} />)}</g>; }); })}
+    {[-1, 1].map((s) => arr(5, (i) => { const k = (mod(i / 5 + t) * 1.45) ** 2.4, x = 960 + s * (104 + 560 * k), y = 410 + 690 * k; return <g key={s + '-' + i} transform={`translate(${x} ${y}) scale(${0.12 + k * 1.2})`}><rect x={-7} y={-300} width={14} height={300} fill="#e55039" /><rect x={-7} y={-250} width={14} height={44} fill="#fff" /><rect x={-7} y={-150} width={14} height={44} fill="#fff" /></g>; }))}
+  </S><Cv draw={draw} /><S bg="transparent">{SNOW.map((f, i) => <circle key={i} cx={f.x * W + 50 * wave(t, 2, f.p)} cy={mod(f.y + t * f.k) * (H + 60) - 30} r={f.s} fill="#fff" opacity={0.9} />)}</S></AbsoluteFill>;
+};

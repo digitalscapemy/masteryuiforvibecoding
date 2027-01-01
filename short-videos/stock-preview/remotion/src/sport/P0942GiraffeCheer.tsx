@@ -1,0 +1,29 @@
+import React from 'react';
+import {useT, wave} from '../lib';
+import {arr, Bike, blob, C, mod, P2, rnd, S, sh} from './kit1720';
+
+/** Potongan kain felt: zirafah mengangguk mengikut peloton basikal yang melintas savana. */
+export const P0942GiraffeCheer: React.FC = () => {
+  const t = useT(), Y = '#e9b04a', BN = '#a35a26', GY = 890;
+  const Fe: React.FC<{d: string; f: string; o?: number; st?: string}> = ({d, f, o = 7, st}) => <g><path d={d} fill="#3c2a12" opacity={0.2} transform={`translate(${o} ${o + 2})`} /><path d={d} fill={f} /><path d={d} fill="none" stroke={st ?? sh(f, 0.45)} strokeWidth={3} strokeDasharray="13 9" opacity={0.85} strokeLinejoin="round" /></g>;
+  const gir = (x: number, y: number, s: number, k: number, fl: number) => { const nod = 7 * wave(t, 4, k * 0.25), sw = 4 * wave(t, 2, k * 0.3), T: P2 = [150 + sw * 3, -620], spot = (a: number, b: number, r: number, q: number) => <path key={`${a}-${b}`} d={blob(q, a, b, r, r * 1.15, 6, 0.17)} fill={BN} />; return <g key={k} transform={`translate(${x} ${y}) scale(${s * fl} ${s})`}><ellipse cy={6} rx={190} ry={16} fill="#3c2a12" opacity={0.22} />
+    {[-104, -66, 60, 96].map((u, i) => <g key={u}><Fe d={`M${u - 17} -250H${u + 19}L${u + 11} -14H${u - 11}Z`} f={i % 2 ? Y : '#d99c38'} /><path d={`M${u - 15} -16H${u + 15}V4H${u - 15}Z`} fill="#5a3216" /></g>)}
+    <path d={`M-132 -300Q-190 -250 ${-176 + 15 * wave(t, 3, k * 0.2)} -170`} stroke={Y} strokeWidth={10} fill="none" strokeLinecap="round" /><circle cx={-176 + 15 * wave(t, 3, k * 0.2)} cy={-160} r={17} fill="#5a3216" />
+    <Fe d={`M-140 -270Q-136 -350 -40 -364Q50 -372 ${78} -420Q${104 + sw} -520 ${T[0] - 34} ${T[1]}L${T[0] + 24} ${T[1] + 6}Q${150 + sw} -470 134 -340Q128 -222 30 -216H-88Q-138 -220 -140 -270Z`} f={Y} />
+    {spot(-96, -290, 30, 3)}{spot(-34, -306, 34, 4)}{spot(-64, -246, 24, 5)}{spot(32, -310, 34, 6)}{spot(8, -248, 26, 7)}{spot(88, -290, 28, 8)}{spot(74, -236, 18, 9)}{spot(102 + sw * 0.4, -378, 25, 10)}{spot(118 + sw * 0.9, -442, 21, 11)}{spot(126 + sw * 1.5, -500, 19, 12)}{spot(138 + sw * 2.2, -556, 15, 13)}
+    <g transform={`translate(${T[0] - 4} ${T[1]}) rotate(${nod})`}><path d="M-10 -52L-14 -96M18 -54L24 -96" stroke={Y} strokeWidth={10} /><circle cx={-14} cy={-100} r={11} fill="#5a3216" /><circle cx={24} cy={-100} r={11} fill="#5a3216" /><Fe d="M-32 -38Q-78 -56 -84 -30Q-60 -12 -30 -20Z" f="#d99c38" /><Fe d="M-38 10Q-46 -56 8 -62Q56 -62 84 -22Q134 -10 128 18Q120 42 70 36Q20 42 -10 34Q-34 30 -38 10Z" f={Y} /><path d="M84 -18Q134 -8 126 20Q118 40 78 34Q66 4 84 -18Z" fill="#f6d79a" /><circle cx={112} cy={4} r={4} fill="#5a3216" /><path d="M84 24q16 8 32 -2" stroke="#5a3216" strokeWidth={5} fill="none" strokeLinecap="round" /><ellipse cx={34} cy={-26} rx={9} ry={mod(t * 2 + k * 0.35) > 0.95 ? 2 : 12} fill="#3a2010" /><circle cx={37} cy={-31} r={4} fill="#fff" /><path d="M20 -42q14 -8 28 0" stroke="#5a3216" strokeWidth={4} fill="none" /></g>
+    <g transform={`translate(${128 + sw * 1.6} -500) rotate(${6 * wave(t, 3, k * 0.2)})`}><Fe d="M-44 -6Q0 20 44 -14L48 14Q0 46 -48 22Z" f={['#c9503a', '#5f7f3a'][k % 2]} /><Fe d="M-20 20L-34 96L2 92L6 24Z" f={['#c9503a', '#5f7f3a'][k % 2]} /></g></g>; };
+  const ac = (x: number, y: number, s: number, k: number) => <g key={k} transform={`translate(${x} ${y}) scale(${s})`}><Fe d="M-10 0L-16 -130L-90 -210L-74 -218L-8 -160L6 -220L18 -218L14 -150L80 -212L92 -202L16 -126L14 0Z" f="#7a5230" /><g transform={`translate(${3 * wave(t, 2, k * 0.2)} 0)`}><Fe d={blob(k + 20, -60, -226, 150, 36, 12, 0.1)} f="#7c8f3d" /><Fe d={blob(k + 30, 50, -258, 160, 38, 12, 0.1)} f="#98a84c" /></g></g>;
+  const ride = (i: number) => { const x = mod(i / 7 + t) * 2660 - 360, u = 3 * Math.abs(wave(t, 7, i * 0.17)); return <g key={i}>{arr(3, (j) => { const q = mod(t * 7 + i * 0.3 + j / 3); return <path key={j} d={blob(i * 3 + j, x - 150 - q * 110, GY - 14 - q * 42, 14 + q * 34, 11 + q * 24, 8, 0.14)} fill="#e5c083" opacity={0.8 * (1 - q)} />; })}<Bike x={x} y={GY - u + (i % 2) * 34} s={0.98} kind="road" a={t * 360 * 5} k={t * 360 * 3 + i * 51} n={10} deep={10} c={{f: ['#c9503a', '#3f7d86', '#e9e0c8', '#5f7f3a', '#d9772e', '#7a4a7a', '#c9503a'][i], tire: '#3a2b20', rim: '#f2e6cc', sp: '#f2e6cc', seat: '#3a2b20', bar: '#3a2b20', metal: '#cbb994'}} /></g>; };
+  return <S bg="#f3d9a0">
+    <rect width={1920} height={1080} fill="#f6dfae" /><Fe d={blob(2, 1180, 330, 150, 150, 16, 0.03)} f="#f08a3c" />
+    {arr(3, (i) => { const x = mod(i / 3 + t) * 2500 - 290, y = 130 + i * 72; return <Fe key={i} d={`M${x - 130} ${y}Q${x - 130} ${y - 42} ${x - 76} ${y - 40}Q${x - 46} ${y - 92} ${x + 10} ${y - 62}Q${x + 70} ${y - 80} ${x + 88} ${y - 34}Q${x + 140} ${y - 30} ${x + 132} ${y}Z`} f="#fff6e0" st="#d9c090" />; })}
+    <Fe d={C([[-60, 640], [300, 560], [700, 630], [1150, 570], [1600, 630], [1980, 580]]) + 'V1100H-60Z'} f="#d9b55e" /><Fe d={C([[-60, 720], [400, 680], [900, 730], [1400, 680], [1980, 730]]) + 'V1100H-60Z'} f="#c2a24a" />
+    {ac(960, 720, 0.9, 1)}{ac(1290, 706, 0.6, 2)}
+    {gir(330, 806, 1.02, 0, 1)}{gir(1640, 800, 0.96, 1, -1)}{gir(700, 770, 0.62, 2, 1)}
+    <Fe d="M-60 812Q900 776 1980 812V1100H-60Z" f="#b98a50" /><path d="M-20 1000H1940" stroke="#f2e6cc" strokeWidth={5} strokeDasharray="44 40" />
+    {arr(7, (i) => i).sort((a, b) => (a % 2) - (b % 2)).map(ride)}
+    {rnd(6, 15, (r, i) => { const x = i * 136 + r() * 50; return <g key={i}>{arr(5, (j) => <path key={j} d={`M${x + j * 15} 1090Q${x + j * 15 + (j - 2) * 6} 1040 ${x + j * 15 + (j - 2) * 15 + 7 * wave(t, 3, r())} ${1010 + Math.abs(j - 2) * 13}L${x + j * 15 + 13} 1090Z`} fill={j % 2 ? '#7c8f3d' : '#98a84c'} />)}</g>; })}
+    {rnd(40, 200, (r, i) => <path key={i} d={`M${r() * 1920} ${r() * 1080}q${r() * 16} ${-8 + r() * 16} ${14 + r() * 16} ${r() * 9}`} stroke={i % 2 ? '#fff' : '#3c2a12'} strokeWidth={1.6} fill="none" opacity={0.16} />)}
+  </S>;
+};

@@ -1,0 +1,31 @@
+import React from 'react';
+import {useT, wave} from '../lib';
+import {arr, Bike, C, G, lerp, Limb, mod, P2, rnd, S, sm} from './kit1720';
+
+/** Kartun 90an: monyet membuat putaran BMX penuh di atas tanjakan taman jeti. */
+const BR = '#8a5230', SK = '#f2c08f', IK = '#24123d', YE = '#ffd42e', PU = '#7a3ff0', TE = '#18c7b8';
+export const P0921MonkeyBmx: React.FC = () => {
+  const t = useT(), q = mod(t * 2 + 0.36), RY = 890; let x: number, y: number, r: number;
+  const rx = (u: number): [number, number, number] => { const a = u * 1.15; return [360 + 330 * Math.sin(a), RY - 330 * (1 - Math.cos(a)), -a * 57.3]; };
+  if (q < 0.2) { const k = q / 0.2; x = lerp(-260, 360, k); y = RY; r = 0; } else if (q < 0.32) { [x, y, r] = rx((q - 0.2) / 0.12); } else if (q < 0.74) { const k = (q - 0.32) / 0.42, a = rx(1); x = lerp(a[0], 1480, k); y = lerp(a[1], RY - 195, k) - 4 * 470 * k * (1 - k); r = lerp(-66, -360 + 30, sm(0, 1, k)); } else { const k = (q - 0.74) / 0.26; x = lerp(1480, 2240, k ** 0.9); y = k < 0.4 ? lerp(RY - 195, RY, k / 0.4) : RY; r = -360 + 30 * (1 - sm(0.25, 0.5, k)); }
+  const air = q > 0.32 && q < 0.74 ? Math.sin(((q - 0.32) / 0.42) * Math.PI) : 0, tl = 30 * wave(t, 8);
+  return <S bg={TE}>
+    <defs><G id="s" s={[[0, '#3b1fa8'], [0.6, '#ff5fa2'], [1, '#ffc46b']]} /><pattern id="d" width={30} height={30} patternUnits="userSpaceOnUse"><circle cx={15} cy={15} r={5} fill="#fff" opacity={0.22} /></pattern></defs>
+    <rect width={1920} height={1080} fill="url(#s)" /><rect width={1920} height={640} fill="url(#d)" /><circle cx={1120} cy={430} r={230} fill={YE} />
+    {arr(5, (i) => <path key={i} d={`M${120 + i * 420 + 30 * wave(t, 1, i * 0.2)} ${120 + (i % 3) * 90}l40 -34l40 34l40 -34l40 34`} stroke={[TE, YE, '#fff'][i % 3]} strokeWidth={14} fill="none" strokeLinejoin="round" strokeLinecap="round" />)}{arr(5, (i) => <g key={i} transform={`translate(${300 + i * 380} ${260 + (i % 2) * 150}) rotate(${t * 360 * (i % 2 ? 1 : -1)})`}><path d="M-26 20L0 -28L26 20Z" fill="none" stroke={[YE, '#fff', TE][i % 3]} strokeWidth={11} strokeLinejoin="round" /></g>)}
+    <rect y={690} width={1920} height={130} fill="#1b8fd0" />{rnd(3, 20, (g, i) => <path key={i} d={`M${mod(g() - t) * 2100 - 100} ${706 + i * 5.4}h${50 + g() * 110}`} stroke="#9fe4ff" strokeWidth={6} strokeLinecap="round" opacity={0.8} />)}<g transform="translate(1640 690)"><path d="M-130 0V-90H130V0Z" fill={PU} stroke={IK} strokeWidth={9} /><path d="M-150 -90L0 -190L150 -90Z" fill={YE} stroke={IK} strokeWidth={9} strokeLinejoin="round" />{[-80, 0, 80].map((a) => <rect key={a} x={a - 22} y={-66} width={44} height={66} fill={IK} />)}</g>
+    {/* jeti kayu */}
+    <path d={`M-20 ${RY}H1940V1100H-20Z`} fill="#c97b3f" /><path d={`M-20 ${RY}H1940V${RY + 34}H-20Z`} fill="#e9a05c" stroke={IK} strokeWidth={9} />{arr(17, (i) => <path key={i} d={`M${i * 120} ${RY + 34}V1100`} stroke={IK} strokeWidth={7} opacity={0.5} />)}
+    {/* tanjakan */}
+    <path d={`M360 ${RY}${arr(13, (i) => { const [a, b] = rx(i / 12); return `L${a} ${b}`; }).join('')}V${RY}Z`} fill={PU} stroke={IK} strokeWidth={10} strokeLinejoin="round" /><path d={`M430 ${RY - 12}L640 ${RY - 130}V${RY - 12}Z`} fill={YE} stroke={IK} strokeWidth={7} strokeLinejoin="round" /><path d={`M1360 ${RY}V${RY - 210}H1480L1790 ${RY}Z`} fill="#ff4f7d" stroke={IK} strokeWidth={10} strokeLinejoin="round" />{arr(4, (i) => <path key={i} d={`M${1410 + i * 74} ${RY - 20}l30 -${130 - i * 30}`} stroke={YE} strokeWidth={17} strokeLinecap="round" />)}
+    {air > 0 && arr(6, (i) => { const k = q - 0.014 * (i + 1); if (k < 0.33) return null; const u = (k - 0.32) / 0.42, a = rx(1), X = lerp(a[0], 1480, u), Y = lerp(a[1], RY - 195, u) - 4 * 470 * u * (1 - u); return <circle key={i} cx={X} cy={Y - 90} r={60 - i * 8} fill="none" stroke="#fff" strokeWidth={9} opacity={0.5 - i * 0.07} />; })}
+    <ellipse cx={x} cy={RY + 8} rx={190 - 90 * air} ry={12} fill={IK} opacity={0.4 - 0.2 * air} />
+    <Bike x={x} y={y} s={1.5} kind="bmx" rot={r} a={q * 360 * 7} k={18} n={10} deep={7} c={{f: YE, f2: '#fff', tire: IK, rim: TE, sp: '#fff', seat: IK, bar: '#fff', metal: '#fff'}} back={<Limb h={[-44, -124]} p={[-46, 8]} a={74} b={80} w={25} c="#5f351c" s={-1} foot="#ff4f7d" />} kids={<g strokeLinejoin="round" stroke={IK} strokeWidth={6}>
+      <path d={`M-66 -118C-120 -100 ${-170 - tl} -130 ${-160 - tl} -190S${-110 - tl} -230 ${-104 - tl} -196`} fill="none" strokeWidth={24} strokeLinecap="round" /><path d={`M-66 -118C-120 -100 ${-170 - tl} -130 ${-160 - tl} -190S${-110 - tl} -230 ${-104 - tl} -196`} fill="none" stroke={BR} strokeWidth={13} strokeLinecap="round" />
+      <path d={C([[-80, -110], [-84, -170], [-50, -222], [0, -226], [20, -190], [6, -136], [-34, -102]], true)} fill="#18c7b8" /><path d="M-78 -160Q-30 -140 14 -164L10 -144Q-32 -120 -80 -140Z" fill="#fff" stroke="none" />
+      <g stroke="none"><Limb h={[-4, -200]} p={[80, -196]} a={50} b={52} w={22} c={BR} s={-1} /></g><circle cx={82} cy={-196} r={14} fill={SK} />
+      <g transform={`translate(20 -268) rotate(${-r * 0.16 + 6 * wave(t, 4)})`}><circle cx={-52} cy={4} r={25} fill={BR} /><circle cx={-52} cy={4} r={13} fill={SK} stroke="none" /><path d={C([[-50, 10], [-46, -40], [0, -60], [48, -40], [54, 8], [34, 44], [-30, 44]], true)} fill={BR} /><path d={C([[-10, 2], [-4, -26], [20, -24], [44, -24], [56, 4], [66, 26], [40, 48], [0, 42]], true)} fill={SK} stroke="none" /><circle cx={12} cy={-6} r={8} fill={IK} stroke="none" /><circle cx={38} cy={-6} r={8} fill={IK} stroke="none" /><path d="M6 20Q34 46 58 16Q34 26 6 20Z" fill="#fff" strokeWidth={5} /><path d="M-54 -14Q-46 -74 6 -74T58 -22Q4 -44 -54 -14Z" fill="#ff4f7d" />{[-20, 8, 34].map((a) => <path key={a} d={`M${a - 9} -44q9 -20 18 -2`} fill={IK} stroke="none" />)}</g>
+      <g stroke="none"><Limb h={[-44, -124]} p={[46, 20]} a={80} b={88} w={27} c={BR} s={-1} foot="#ff4f7d" /></g></g>} />
+    {q > 0.74 && q < 0.86 && arr(7, (i) => { const k = (q - 0.74) / 0.12, a = Math.PI + (i / 6) * Math.PI; return <path key={i} d={`M${1480 + Math.cos(a) * (60 + 130 * k)} ${RY - 200 + Math.sin(a) * (40 + 90 * k)}l${40 * Math.cos(a)} ${30 * Math.sin(a)}`} stroke="#fff" strokeWidth={14 * (1 - k)} strokeLinecap="round" />; })}
+  </S>;
+};

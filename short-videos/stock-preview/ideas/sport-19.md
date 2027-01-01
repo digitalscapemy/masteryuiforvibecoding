@@ -1,0 +1,52 @@
+# sport-19: trofi, jersi, haiwan, komuniti basikal (P0901–P0950)
+subjek | gerakan | tempat | sudut | teknik | palet | copy space
+- P0901-WheelTrophy: trofi generik berbentuk roda atas tiang marmar | roda trofi berputar, kilauan menyapu | pentas gelap | depan | emas 3D gradient | emas, hitam | sisi
+- P0902-GearMedal: pingat berbentuk gear di reben | pingat berpusing pada paksi reben | latar baldu | depan | logam timbul | gangsa, merah | kiri
+- P0903-JerseyClothesline: jersi kosong polos tersidai antara dua basikal | jersi berkibar angin | halaman kampung | sisi | gouache ceria | warna campur, langit | langit
+- P0904-JerseyDesigner: jersi kosong bertukar corak panel | corak gelombang, jalur, titik mengalir | latar studio | depan | templat fesyen vektor | neutral, aksen berubah | sisi
+- P0905-HelmetTurntable: topi keledar basikal berputar | putaran penuh, lubang udara bercahaya | pentas bulat | tiga suku | mesh 3D berlorek | putih, lime | kanan
+- P0906-HelmetLayers: lapisan topi keledar terpisah | cangkerang, busa, pad, tali naik turun | latar ilmiah | sisi | exploded berlapis | sian, kelabu | kiri
+- P0907-BottleFill: botol sukan telus diisi minuman | cecair menuang, buih naik, surut | meja stesen minuman | sisi | cecair kaca | hijau limau, biru | kanan
+- P0908-BottleConveyor: botol sukan berbaris di tali sawat penaja | botol bergerak, penutup ditekan | kilang event | sisi | kilang rata comel | pic, teal | atas
+- P0909-BikePodium: tiga basikal atas podium tiga tingkat | podium naik, lampu sorot bersilang | pentas anugerah | depan | panggung teater kertas | ungu, emas | atas
+- P0910-PodiumFizz: botol minuman berkilau meletup di podium | gabus terbang, buih memancut | pentas senja | sisi | vektor percikan | merah jambu, emas | atas
+- P0911-FoxTandem: dua musang mengayuh tandem | kaki mengayuh, ekor beralun | jalan hutan luruh | sisi | buku bergambar | jingga, maroon | langit
+- P0912-FrogPenny: katak mengayuh basikal roda besar antik | roda besar berputar, topi melambung | tepi kolam | sisi | gravur vintaj | hijau, sepia | kanan
+- P0913-SnailSprint: siput berlumba dengan roda kecil pada cangkerang | dua siput bergilir mendahului di garisan penamat | taman | makro sisi | claymation | hijau daun, koral | atas
+- P0914-BearCruiser: beruang menunggang basikal pantai | mengayuh, bakul madu bergoyang | laluan pantai | sisi | tekstur crayon | biru, madu, pic | langit
+- P0915-PenguinIceBike: penguin menunggang basikal atas ais | penguin berkayuh, pantulan ais, aurora | kutub | sisi | vektor malam sejuk | biru gelap, hijau | langit
+- P0916-CatBasket: kucing duduk dalam bakul basikal | kucing menoleh, telinga bergerak, lorong berlalu | lorong bunga | depan | lukisan lembut anime | pic, hijau | sisi
+- P0917-SquirrelSprint: tupai mengayuh basikal kecil membawa buah ek dalam bakul | ekor beralun, buah ek melantun | dahan pokok gergasi | sisi | vektor mikro dunia | kuning, biru | atas
+- P0918-OwlNightRide: burung hantu mengayuh dengan lampu bulan | sayap mengibas, lampu menerangi jalan | hutan malam | sisi | papercut malam | nila, kuning | langit
+- P0919-FlamingoPeloton: flamingo berbaris mengayuh basikal | leher beralun serentak | lagun merah jambu | sisi | grafik tropika | merah jambu, teal | atas
+- P0920-TurtleCargo: kura-kura mengayuh basikal kargo membawa taman | tumbuhan bergoyang, kayuh perlahan | laluan pantai | sisi | watak felt | hijau, pasir | langit
+- P0921-MonkeyBmx: monyet membuat putaran BMX di udara | lompat dan putar penuh dari tanjakan | taman jeti | sisi | kartun 90an | ungu, kuning | kiri
+- P0922-RobotMechanic: robot kecil membaiki basikal di zon servis | lengan memutar sepana, roda diuji | bengkel event | sisi | 3D ortografik lembut | putih, jingga | kiri
+- P0923-DogTrailer: anjing duduk dalam treler di belakang basikal kosong tarik sendiri | telinga berkibar, roda berputar | denai sungai | sisi | cat air garis | biru, kunyit | langit
+- P0924-MouseCheeseWheels: tikus mengayuh basikal beroda keju | roda keju berputar, serbuk jatuh | dapur gergasi | sisi | miniatur makro | kuning, merah | atas
+- P0925-OctopusCycle: sotong kurita mengayuh empat pedal serentak | lapan lengan berselang, gelembung naik | dasar laut | sisi | vektor bawah laut | ungu, turquoise | atas
+- P0926-LanternRide: konvoi basikal berhias tanglung kertas waktu malam | tanglung berayun, bergerak serentak | tepi sungai bandar lama | sisi | cahaya gradient | merah, nila | langit
+- P0927-FlowerFloatBikes: basikal diselaputi bunga untuk perarakan | kelopak jatuh, roda bunga berputar | jalan pesta bunga | tiga suku | floral papercut | merah jambu, hijau | atas
+- P0928-BikeFerris: roda ria dengan gondola basikal kecil | roda ria berputar, lampu berkelip | tapak pesta | rendah | vektor karnival | ungu senja, emas | sisi
+- P0929-PicnicRide: tikar piknik komuniti dikelilingi basikal | bayang daun bergerak, belon ringan | taman | tegak atas | top-down ilustrasi | hijau, merah petak | tepi
+- P0930-BeachKites: basikal pantai parkir dengan layang-layang | layang menari, ombak datang pergi | pantai petang | sisi jauh | poster pelancongan | turquoise, koral | langit
+- P0931-FestiveTrishaw: beca roda tiga berhias lampu dan bunga kain | lampu berlari, roda berputar | bandar warisan | sisi | ornamen warna | magenta, kuning, hijau | langit
+- P0932-IceCreamTrike: tiga roda aiskrim di tepi litar komuniti | payung berputar, kon muncul | taman musim panas | depan tiga suku | vektor pastel gula | pudina, strawberi | kiri
+- P0933-CoffeeBike: basikal gerai kopi di garisan mula pagi | wap naik, kopi menitis | dataran subuh | sisi | line art hangat | kopi, krim, teal | atas
+- P0934-BrassBandBike: basikal membawa gramofon dan trompet | corong berdenyut, nota bentuk melayang | pesta jalan | sisi | kolaj retro | mustard, teal, hitam | kanan
+- P0935-GlowWheels: armada basikal dengan jejari bercahaya waktu malam | corak cahaya roda berputar | dataran gelap | sisi grid | neon | hitam, pelangi | tengah
+- P0936-AutumnLeafPath: basikal bersandar di pokok luruh | daun gugur berpusar mengelilingi roda | taman luruh | sisi | cat minyak impasto | jingga, merah | kanan
+- P0937-BlossomTunnel: terowong bunga musim bunga dilalui basikal | kelopak jatuh, kamera maju | laluan taman | satu titik lenyap | canvas bunga | merah jambu, putih | tengah
+- P0938-SnowGlobeBike: glob salji berisi basikal kecil | salji berputar, tapak berpusing | meja kayu | depan | kaca 3D gradient | biru, putih, kayu | sisi
+- P0939-MonsoonKampung: basikal tua di tangga rumah kampung ketika hujan | hujan, titis dari atap, lopak beriak | kampung | sisi | cat air hujan | hijau, kelabu, kayu | atas
+- P0940-CamelConvoy: konvoi basikal bersama unta di bukit pasir | bayang panjang bergerak di rabung | gurun senja | sisi jauh | siluet panjang | oker, ungu | langit
+- P0941-LlamaPass: llama memakai tali leher berwarna menonton basikal melintas | llama mengunyah, kepala mengikut | pas Andes | sisi | tenunan Andes | fuchsia, turquoise, kuning | langit
+- P0942-GiraffeCheer: zirafah mengangguk mengikut peloton di savana | leher berayun, debu naik | savana | sisi | potongan kain felt | oker, zaitun | langit
+- P0943-ToriiPath: basikal melalui barisan gerbang kayu merah | gerbang meluncur ke kamera | bukit hutan | satu titik lenyap | woodblock | vermilion, hijau pain | tengah
+- P0944-TulipStripes: basikal di antara jalur tulip | jalur warna mengalir, bunga bergoyang | ladang tulip | serong rendah | jalur geometri | merah, kuning, ungu | langit
+- P0945-AuroraCamp: basikal bikepacking di sebelah khemah bercahaya | aurora beralun, unggun berkelip | tundra | depan jauh | gradient malam | hijau, nila, jingga | langit
+- P0946-LagoonBridge: basikal di jeti kayu atas lagun | ikan berenang, air telus beriak | pulau tropika | tegak atas | top-down air | aqua, pasir | air
+- P0947-CowbellCheer: lembu loceng bersorak di tepi jalan pendakian | loceng berayun, lembu mengangguk saat basikal lalu | padang rumput | sisi | potongan kertas Scherenschnitt | hitam, merah, krim | atas
+- P0948-SheepBlock: kawanan biri-biri memenuhi jalan di hadapan basikal | biri-biri mengalir mengelilingi basikal | bukit hijau | tegak atas | tekstur bebola kapas | hijau, putih | sudut
+- P0949-BalanceBikeCup: basikal imbang kanak-kanak tanpa penunggang berlumba di trek mainan | berkejaran pada trek kayu lengkung | bilik permainan | isometrik | mainan kayu | warna primer, kayu | tengah
+- P0950-CapParade: barisan topi kasket basikal polos dengan jalur warna | muncung topi terangkat berombak | dinding kelab | depan | corak berulang rata | navy, krim, merah | tepi

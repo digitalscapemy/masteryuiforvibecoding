@@ -1,0 +1,25 @@
+import React from 'react';
+import {H, mulberry32, TAU, W} from '../lib';
+import {al, arr, Ctx, Cv, lg, mix, mod, P2, poly, rg, sm, win} from './kit1720';
+
+/** Keratan tayar tubeless: duri menembusi bunga tayar, sealant berpusar dan menyumbat. */
+const draw = (c: Ctx, t: number) => {
+  const inn = sm(0.06, 0.16, t) * (1 - sm(0.3, 0.4, t)), leak = win(t, 0.33, 0.39, 0.5, 0.62), plug = win(t, 0.44, 0.64, 0.9, 0.985), G1 = '#8ff0c4', G2 = '#2fbf8f';
+  c.fillStyle = lg(c, 0, 0, 0, H, [[0, '#0e1a1f'], [1, '#070c0f']]); c.fillRect(0, 0, W, H); c.fillStyle = rg(c, 960, 700, 1000, [[0, '#14554688'], [1, '#00000000']]); c.fillRect(0, 0, W, H);
+  const CX = 960, CY = -520, RO = 1400, RI = 1250, hole = 26 * Math.max(inn * 0.9, (t > 0.3 ? 1 : 0) * (1 - plug) * sm(0.3, 0.34, t) * (1 - sm(0.97, 1, t)));
+  // rongga udara dan zarah
+  c.beginPath(); c.arc(CX, CY, RI, 0, TAU); c.fillStyle = rg(c, CX, 500, 900, [[0, '#1c3f3b'], [1, '#0b1c1d']]); c.fill();
+  const r = mulberry32(3); for (let i = 0; i < 110; i++) { const a = Math.PI / 2 + (r() - 0.5) * 1.35, k = r(), q = mod(k + t * (1 + Math.floor(r() * 2))), rr = RI - 110 - r() * 620, aa = a + (q - 0.5) * 0.28, x = CX + rr * Math.cos(aa), y = CY + rr * Math.sin(aa); const pull = leak * Math.exp(-(((x - CX) / 320) ** 2)) * 0.7; c.strokeStyle = al('#b8f5e2', 0.35 * Math.sin(Math.PI * q)); c.lineWidth = 3; c.lineCap = 'round'; c.beginPath(); c.moveTo(x + (CX - x) * pull, y + (CY + RI - y) * pull * 0.6); c.lineTo(x + 26 + (CX - x) * pull, y + 3 + (CY + RI - y) * pull * 0.6); c.stroke(); }
+  // sealant kolam: permukaan beralun + pusaran ke lubang
+  const surf = (x: number) => { const edge = CY + Math.sqrt(Math.max(0, RI * RI - (x - CX) ** 2)); return edge - 96 - 12 * Math.sin(x / 90 + t * TAU * 3) - 7 * Math.sin(x / 47 - t * TAU * 5) + leak * 84 * Math.exp(-(((x - CX) / 76) ** 2)) - plug * 26 * Math.exp(-(((x - CX) / 120) ** 2)); };
+  const xs = arr(121, (i) => i * 16), bed = xs.map((x) => [x, CY + Math.sqrt(Math.max(0, RI * RI - (x - CX) ** 2)) + 4] as P2); poly(c, [...xs.map((x) => [x, surf(x)] as P2), ...bed.slice().reverse()], lg(c, 0, 600, 0, 760, [[0, G1], [1, G2]])); poly(c, xs.map((x) => [x, surf(x)] as P2), undefined, '#e8fff5', 5, false); for (let i = 0; i < 60; i++) { const x = mod(r() * W + t * W * (i % 2 ? 1 : -1), W), k = r(), y = surf(x) + 18 + k * 64, px = x + (CX - x) * leak * Math.exp(-(((x - CX) / 260) ** 2)) * 0.5; c.fillStyle = i % 3 ? '#1f9c74' : '#f0fff9'; c.beginPath(); c.arc(px, y, 2.5 + k * 5, 0, TAU); c.fill(); }
+  // lapisan getah
+  const ring = (a: number, b: number, col: string | CanvasGradient) => { c.beginPath(); c.arc(CX, CY, b, 0.2, Math.PI - 0.2); c.arc(CX, CY, a, Math.PI - 0.2, 0.2, true); c.closePath(); c.fillStyle = col; c.fill(); }; ring(RI, RI + 22, '#5b6a70'); ring(RI + 22, RI + 52, '#2b3338'); ring(RI + 52, RO, '#171c1f'); for (let i = -60; i <= 60; i++) { const a = Math.PI / 2 + i * 0.0125; c.strokeStyle = '#d9a441'; c.lineWidth = 3.5; c.beginPath(); c.moveTo(CX + (RI + 27) * Math.cos(a), CY + (RI + 27) * Math.sin(a)); c.lineTo(CX + (RI + 47) * Math.cos(a + 0.008), CY + (RI + 47) * Math.sin(a + 0.008)); c.stroke(); } for (let i = -7; i <= 7; i++) { const a = Math.PI / 2 + i * 0.097 + 0.0485, w = 0.034; poly(c, [[CX + (RO - 4) * Math.cos(a - w), CY + (RO - 4) * Math.sin(a - w)], [CX + (RO + 62) * Math.cos(a - w * 0.8), CY + (RO + 62) * Math.sin(a - w * 0.8)], [CX + (RO + 62) * Math.cos(a + w * 0.8), CY + (RO + 62) * Math.sin(a + w * 0.8)], [CX + (RO - 4) * Math.cos(a + w), CY + (RO - 4) * Math.sin(a + w)]], '#20272b', '#39444a', 3); }
+  // lubang
+  if (hole > 0.5) poly(c, [[CX - hole, CY + RI - 4], [CX + hole, CY + RI - 4], [CX + hole * 0.7, CY + RO + 6], [CX - hole * 0.7, CY + RO + 6]], '#07100f'); const fl = Math.max(leak, plug); if (fl > 0.02) { const h = (RO - RI + 8) * (plug > 0.02 ? 1 : leak); poly(c, [[CX - 24, CY + RI - 6], [CX + 24, CY + RI - 6], [CX + 17, CY + RI + h], [CX - 17, CY + RI + h]], mix(G1, '#3f9f7d', plug)); for (let i = 0; i < 9; i++) { c.fillStyle = al(i % 2 ? '#1f8f6b' : '#dffff2', 0.9 * plug); c.beginPath(); c.arc(CX - 14 + ((i * 11) % 30), CY + RI + 12 + i * 16, 6, 0, TAU); c.fill(); } }
+  for (let i = 0; i < 16; i++) { const q = mod(i * 0.618 + t * 14), y = CY + RO + 8 + q * 160; c.fillStyle = al(G1, leak * (1 - q)); c.beginPath(); c.arc(CX + (mod(i * 0.377) - 0.5) * 90 * q, y, 7 * (1 - q * 0.5), 0, TAU); c.fill(); }
+  // duri
+  const ty = CY + RO + 190 - 330 * inn + 240 * (1 - sm(0.0, 0.08, t)) + 260 * sm(0.4, 0.5, t); if (t < 0.52) { poly(c, [[CX, ty - 30], [CX + 24, ty + 110], [CX + 60, ty + 300], [CX - 60, ty + 300], [CX - 24, ty + 110]], lg(c, CX - 50, 0, CX + 50, 0, [[0, '#f0c27a'], [0.5, '#b9793a'], [1, '#6b3f18']])); poly(c, [[CX - 4, ty - 8], [CX - 14, ty + 120], [CX - 34, ty + 290]], undefined, '#ffe7b8', 5, false); }
+  if (plug > 0.9) { const q = (t - 0.62) / 0.28; c.strokeStyle = al('#ffffff', Math.max(0, 1 - q)); c.lineWidth = 6; c.beginPath(); c.arc(CX, CY + RI + 60, 40 + 130 * Math.max(0, q), 0, TAU); c.stroke(); }
+};
+export const P0876SealantPuncture: React.FC = () => <Cv draw={(c, t) => draw(c, mod(t + 0.5))} />;

@@ -1,0 +1,25 @@
+import React from 'react';
+import {useT, wave} from '../lib';
+import {arr, Bike, blob, C, G, mod, P2, rnd, S, sh} from './kit1720';
+
+/** Gouache ceria: jersi polos tersidai pada tali antara dua basikal di halaman kampung. */
+const JC = ['#ef6a4c', '#f7c548', '#3f9f92', '#fdf3e0', '#4f7fc4', '#e58fb0'];
+export const P0903JerseyClothesline: React.FC = () => {
+  const t = useT(), ly = (x: number) => 396 + 84 * (1 - ((x - 960) / 620) ** 2) + 3 * wave(t, 2, x / 900);
+  return <S bg="#bfe4ea">
+    <defs><G id="s" s={[[0, '#7fc8e2'], [0.7, '#d6f0e6'], [1, '#f6f2d4']]} /><G id="g" s={[[0, '#a9cf6e'], [1, '#6fa24a']]} /></defs>
+    <rect width={1920} height={1080} fill="url(#s)" />{rnd(3, 26, (r, i) => <path key={i} d={`M${r() * 1900 - 100} ${30 + r() * 420}q${120 + r() * 160} ${-20 + r() * 40} ${280 + r() * 260} 0`} stroke={i % 2 ? '#fff' : '#5fb4d6'} strokeWidth={22 + r() * 24} strokeLinecap="round" fill="none" opacity={0.1} />)}
+    {arr(4, (i) => { const x = mod(i / 4 + t) * 2500 - 300, y = 110 + (i * 71) % 170; return <g key={i}>{arr(5, (j) => <path key={j} d={blob(i * 5 + j, x + (j - 2) * 62, y - (j % 2) * 30, 74, 48)} fill="#fff" />)}<path d={blob(i + 40, x + 10, y + 34, 160, 15)} fill="#cfe4ea" /></g>; })}
+    <path d={C([[-20, 640], [300, 570], [700, 620], [1200, 560], [1940, 620]]) + 'V1100H-20Z'} fill="#8fbf7d" />
+    {/* rumah kampung bertiang */}
+    <g transform="translate(1500 640)"><path d="M-170 120V-10H190V120" stroke="#7a5236" strokeWidth={14} fill="none" /><rect x={-190} y={-120} width={400} height={124} fill="#c98f5a" />{arr(13, (i) => <path key={i} d={`M${-176 + i * 30} -118V2`} stroke="#a87040" strokeWidth={4} />)}<path d="M-240 -112L-110 -250H130L260 -112Z" fill="#b5533c" /><path d="M-240 -112L-110 -250H-60L-150 -112Z" fill="#8f3d2b" opacity={0.6} /><rect x={-120} y={-88} width={74} height={62} fill="#3f6f7a" /><rect x={60} y={-88} width={74} height={92} fill="#6a452c" /><path d="M60 4L40 120M134 4L154 120M56 40H138M50 80H146" stroke="#7a5236" strokeWidth={9} /></g>
+    {[[150, 660, 1.1], [1810, 640, 0.9], [1130, 610, 0.7]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><path d="M-10 120C0 0 -14 -120 20 -240" stroke="#8a6a48" strokeWidth={24} fill="none" />{[-170, -140, -100, -60, -25, 10].map((a, j) => <path key={j} d="M0 0C60 -50 130 -40 190 20C120 -4 60 4 0 14Z" fill={j % 2 ? '#3f8a55' : '#57a562'} transform={`translate(20 -240) rotate(${a + 5 * wave(t, 2, i * 0.3 + j * 0.1)})`} />)}</g>)}
+    <path d={C([[-20, 800], [500, 760], [1000, 790], [1500, 750], [1940, 790]]) + 'V1100H-20Z'} fill="url(#g)" />{rnd(6, 120, (r, i) => <path key={i} d={`M${r() * 1920} ${800 + r() * 270}q${4 * wave(t, 2, r())} -14 ${8} ${-22 - r() * 12}`} stroke={i % 3 ? '#5b8f3c' : '#c6e08a'} strokeWidth={6} strokeLinecap="round" fill="none" opacity={0.7} />)}
+    {/* basikal hujung */}
+    {[[340, '#3f9f92', false], [1580, '#ef6a4c', true]].map(([x, c, f], i) => <g key={i}><ellipse cx={x as number} cy={906} rx={250} ry={16} fill="#3f6a2f" opacity={0.45} /><Bike x={x as number} y={900} s={1.3} kind="city" flip={f as boolean} fender="#fdf3e0" a={4 * wave(t, 1)} k={30} n={16} c={{f: c as string, tire: '#3b3540', rim: '#fdf3e0', seat: '#8a5330', bar: '#8a5330', sp: '#fdf3e0'}} /><path d={`M${(x as number) + (f ? -1 : 1) * 2} ${612}V${ly(x as number)}`} stroke="#7a5236" strokeWidth={11} strokeLinecap="round" /></g>)}
+    <path d={C(arr(21, (i) => [340 + i * 62, ly(340 + i * 62)] as P2))} stroke="#fdf3e0" strokeWidth={6} fill="none" />
+    {/* jersi */}
+    {JC.map((c, i) => { const x = 470 + i * 196, y = ly(x), sw = 9 * wave(t, 2, i * 0.13) + 3 * wave(t, 5, i * 0.21), u = 12 * wave(t, 3, i * 0.17), v = 12 * wave(t, 3, i * 0.17 + 0.25), d = `M-26 2Q0 22 26 2L50 8L104 62L74 92L54 74L${58 + u} 214Q${28 + v} ${226 + u * 0.5} 0 216T${-58 + u} 214L-54 74L-74 92L-104 62L-50 8Z`; return <g key={i} transform={`translate(${x} ${y}) rotate(${sw})`}><path d={d} fill={c} /><path d={`M20 20L54 74L${58 + u} 214Q${36 + v} 224 ${20 + v * 0.6} 218Q${34 + u} 120 20 20Z`} fill={sh(c, -0.16)} opacity={0.6} /><path d={`M-55 110Q0 ${124 + v * 0.4} 55 110L56 142Q0 ${156 + v * 0.4} -56 142Z`} fill={i === 3 ? '#ef6a4c' : '#fff7e6'} opacity={0.9} /><path d="M-26 2Q0 22 26 2L22 -8Q0 8 -22 -8Z" fill={sh(c, -0.3)} /><path d="M0 16V74" stroke={sh(c, -0.3)} strokeWidth={4} /><path d="M-86 54L-62 80M86 54L62 80" stroke={i === 3 ? '#ef6a4c' : '#fff7e6'} strokeWidth={9} />{[-40, 40].map((p) => <rect key={p} x={p - 6} y={-16} width={12} height={34} rx={4} fill="#c98f5a" stroke="#7a5236" strokeWidth={2.5} />)}</g>; })}
+    {rnd(12, 9, (r, i) => <g key={i} transform={`translate(${120 + i * 210 + r() * 60} ${1010 + r() * 50})`}><path d={`M0 0q${4 * wave(t, 2, r())} -26 2 -46`} stroke="#4f8a3a" strokeWidth={7} fill="none" />{arr(5, (k) => <circle key={k} cx={2 + 15 * Math.cos(k * 1.257)} cy={-50 + 15 * Math.sin(k * 1.257)} r={11} fill={['#fff', '#f7c548', '#e58fb0'][i % 3]} />)}<circle cx={2} cy={-50} r={9} fill="#d98a2b" /></g>)}
+  </S>;
+};

@@ -1,0 +1,22 @@
+import React from 'react';
+import {useT, wave} from '../lib';
+import {arr, Bike, G, S, sh} from './kit1720';
+
+/** Undangan lipat akordion: panel zigzag membuka menutup seperti nafas, gunung dan basikal timbul di tengah. */
+export const P0992AccordionInvite: React.FC = () => {
+  const t = useT(), o = 0.5 + 0.5 * Math.cos(t * 6.2832), N = 8, PW = 118 + 62 * o, DY = 74 * (1.25 - o), X0 = 960 - (N / 2) * PW, CR = '#f7ecd6', R = '#c0392b', GD = '#d9a441';
+  const panel = (i: number, top: (u: number) => number, base: number, f: string, key: string, deco?: (x: (u: number, v: number) => string) => React.ReactNode) => { const a = i % 2 ? DY : 0, b = i % 2 ? 0 : DY, x0 = X0 + i * PW, P = (u: number, v: number) => { const bx = x0 + u * PW, sk = a + (b - a) * u, y0 = base + sk, h = top(i + u); return `${bx.toFixed(1)} ${(y0 - h * v).toFixed(1)}`; }; return <g key={key + i}><path d={`M${P(0, 0)}` + arr(9, (k) => `L${P(k / 8, 1)}`).join('') + `L${P(1, 0)}Z`} fill={sh(f, i % 2 ? -0.13 : 0.08)} stroke={sh(f, i % 2 ? -0.24 : -0.05)} strokeWidth={2} strokeLinejoin="round" />{deco?.(P)}</g>; };
+  const mt = (u: number) => 400 - 46 * Math.abs(u - 4) + 74 * Math.abs(Math.sin(u * 1.25 + 0.4)) + 34 * Math.sin(u * 2.9), hl = (u: number) => 214 - 30 * Math.abs(u - 4) * 0.5 + 34 * Math.sin(u * 1.1 + 1), fr = (u: number) => 96 + 15 * Math.sin(u * 1.7);
+  return <S bg="#8c2a22">
+    <defs><G id="b" r v={[0.5, 0.35, 0.8]} s={[[0, '#b8463a'], [0.6, '#8c2a22'], [1, '#4f140f']]} /><G id="t" s={[[0, '#6b1e18'], [1, '#3d0f0b']]} /></defs><rect width={1920} height={1080} fill="url(#b)" /><rect y={790} width={1920} height={290} fill="url(#t)" /><path d="M0 790H1920" stroke="#a83a30" strokeWidth={4} />
+    {arr(9, (i) => { const y = 120 + 40 * Math.sin(i * 1.9) + 14 * wave(t, 2, i * 0.13), x = 90 + i * 218; return <g key={i}><path d={`M${x} -10V${y}`} stroke={GD} strokeWidth={2.5} /><g transform={`translate(${x} ${y + 26}) scale(${0.35 + 0.65 * Math.abs(wave(t, 1, i * 0.17))} 1)`}><circle r={26} fill={i % 2 ? GD : CR} /><circle r={17} fill="none" stroke={i % 2 ? CR : R} strokeWidth={4} /><path d="M0 -17V17M-17 0H17" stroke={i % 2 ? CR : R} strokeWidth={3} /></g></g>; })}
+    <path d={`M${X0 - 40} 930H${X0 + N * PW + 40}L${X0 + N * PW + 130} 984H${X0 + 60}Z`} fill="#230806" opacity={0.5} />
+    {/* kulit muka belakang dan depan */}<g>{arr(N, (i) => panel(i, () => 560, 800, CR, 'bg', (P) => <><path d={`M${P(0.06, 0.03)}L${P(0.06, 0.97)}L${P(0.94, 0.97)}L${P(0.94, 0.03)}Z`} fill="none" stroke={GD} strokeWidth={4} />{[0.9, 0.82].map((v, k) => <path key={k} d={`M${P(0.3, v)}L${P(0.5, v + 0.02)}L${P(0.7, v)}L${P(0.5, v - 0.02)}Z`} fill={k ? R : GD} />)}</>))}</g>
+    <circle cx={960 + 110 * wave(t, 1, 0.1)} cy={370} r={66} fill={GD} /><circle cx={960 + 110 * wave(t, 1, 0.1)} cy={370} r={52} fill="#f2cf7c" />
+    {arr(N, (i) => panel(i, mt, 838, '#d98a76', 'mt', (P) => <path d={`M${P(0, 0.84)}` + arr(9, (k) => `L${P(k / 8, 1)}`).join('') + arr(5, (k) => `L${P(1 - k / 4, 0.84 - (k % 2) * 0.06)}`).join('') + 'Z'} fill={i % 2 ? '#e9dfcb' : '#fffaf0'} />))}
+    {arr(N, (i) => panel(i, hl, 872, R, 'hl', (P) => <>{[0.22, 0.56, 0.84].map((u, k) => <path key={k} d={`M${P(u - 0.13, 0.86)}L${P(u, 1.5 + (k % 2) * 0.16)}L${P(u + 0.13, 0.86)}Z`} fill={i % 2 ? '#7f2018' : '#9a2c22'} stroke={GD} strokeWidth={2} />)}</>))}
+    <ellipse cx={960} cy={910 + DY * 0.5} rx={230 + 60 * o} ry={14} fill="#230806" opacity={0.3} /><g transform={`translate(960 ${902 + DY * 0.35}) scale(${0.72 + 0.28 * o} 1)`}><g>{[[-4, 0], [4, 0], [0, -4], [0, 4]].map(([u, v], k) => <Bike key={k} x={u} y={v} s={1.05} kind="road" a={-t * 360} k={-t * 360} n={10} deep={8} c={{f: CR, tire: CR, rim: CR, sp: CR, seat: CR, bar: CR, metal: CR}} />)}<Bike x={0} y={0} s={1.05} kind="road" a={-t * 360} k={-t * 360} n={10} deep={8} c={{f: GD, tire: '#4f140f', rim: R, sp: '#a8823a', seat: '#4f140f', bar: '#4f140f', metal: '#a8823a'}} /></g></g>
+    {arr(N, (i) => panel(i, fr, 934, GD, 'fr', (P) => <>{[0.25, 0.75].map((u, k) => <g key={k}><path d={`M${P(u - 0.12, 0.5)}L${P(u, 0.68)}L${P(u + 0.12, 0.5)}L${P(u, 0.32)}Z`} fill={CR} /></g>)}</>))}
+    {[-1, 1].map((s) => { const x = s < 0 ? X0 : X0 + N * PW, w = 64 * s; return <g key={s}><path d={`M${x} 240L${x + w} ${228}V${926}L${x} 938Z`} fill={s < 0 ? '#d6493a' : '#a3302a'} stroke={GD} strokeWidth={4} /><path d={`M${x + w * 0.5} 560l${w * 0.3} 22l${-w * 0.3} 22l${-w * 0.3} -22z`} fill={GD} /></g>; })}
+  </S>;
+};

@@ -1,0 +1,26 @@
+import React from 'react';
+import {H, TAU, W, wave} from '../lib';
+import {al, arr, bike3, cam, clipP, Ctx, Cv, draw3, lg, mix, mod, poly, P2, P3, rg, rnd, sh} from './kit1720';
+
+/** Low-poly: skuter elektrik pacer mendahului enam basikal trek pada waktu senja. */
+const HX = 42, HY = 9, hz = rnd(5, (HX + 1) * (HY + 1), (r) => r()), TR = rnd(8, 44, (r) => ({x: r(), y: r(), s: 0.7 + r() * 0.9, d: r() > 0.5 ? 1 : -1}));
+const draw = (c: Ctx, t: number) => {
+  c.fillStyle = lg(c, 0, 0, 0, 620, [[0, '#2b1b57'], [0.45, '#8a3f8f'], [0.8, '#f2815f'], [1, '#ffd08a']]); c.fillRect(0, 0, W, H);
+  const cm = cam([250, 0, 120], Math.PI - 0.62 + 0.08 * wave(t, 1), 0.2, 1500, 1350, 900, 640), g = (p: P3[]) => clipP(cm, p), sun = [1390, 470]; c.fillStyle = rg(c, sun[0], sun[1], 460, [[0, '#fff3cf'], [0.16, '#ffdf9a'], [0.17, '#ffb56e88'], [1, '#ff7a5a00']]); c.fillRect(0, 0, W, 900);
+  // gunung segi tiga
+  const M = rnd(3, 16, (r, i) => [i * 140 - 90, 380 + r() * 130 - (i % 2) * 70] as P2); for (let i = 0; i < 15; i++) { const a = M[i], b = M[i + 1]; poly(c, [a, b, [b[0], 640], [a[0], 640]], i % 2 ? '#5b2f78' : '#6d3a86', i % 2 ? '#5b2f78' : '#6d3a86', 1); poly(c, [a, b, [(a[0] + b[0]) / 2, 600]], i % 2 ? '#7c4592' : '#4c2768'); }
+  c.fillStyle = '#2f6a4f'; c.fillRect(0, 590, W, 500); const sp = 600, P = 7200, sc = mod(t * 4) * P;
+  const tri = (a: P3, b: P3, d: P3, col: string) => { const q = clipP(cm, [a, b, d]); if (q.length > 2) poly(c, q, col, col, 1); };
+  for (const s of [1, -1]) for (let i = 0; i < 15; i++) for (let j = 0; j < HY; j++) { const n = 12, ii = mod(i + Math.floor(sc / sp), n), sx = (k: number) => -1500 + k * sp - mod(sc, sp), o = i, X0 = sx(o), X1 = sx(o + 1), Y0 = s * (430 + j * 420), Y1 = s * (430 + (j + 1) * 420), hh = (a: number, b: number) => (b === 0 ? 0 : hz[mod(a, n) * (HY + 1) + b] * 120 + b * 16), A: P3 = [X0, Y0, hh(ii, j)], B: P3 = [X1, Y0, hh(ii + 1, j)], D: P3 = [X0, Y1, hh(ii, j + 1)], E: P3 = [X1, Y1, hh(ii + 1, j + 1)], k = hz[(ii * 7 + j * 3) % hz.length]; if (X0 > 7000) continue; tri(A, B, D, mix('#3f8f5f', '#c9875a', k * 0.5)); tri(B, E, D, mix('#2c6f50', '#8d4f72', k * 0.5)); }
+  const strip = (y0: number, y1: number, col: string) => poly(c, g([[-1000, y0, 0], [8000, y0, 0], [8000, y1, 0], [-1000, y1, 0]]), col); strip(-430, 430, '#4a4468'); strip(-430, -410, '#f6d8b0'); strip(410, 430, '#f6d8b0'); strip(-150, -138, '#7be495'); for (let i = 0; i < 26; i++) { const x = -900 + i * 300 - mod(t * 4 * 24) * 300; poly(c, g([[x, 124, 0], [x + 150, 124, 0], [x + 150, 136, 0], [x, 136, 0]]), '#f6d8b0'); }
+  // pokok
+  TR.map((q) => ({...q, X: mod(q.x * P - sc, P) - 1900})).sort((a, b) => b.X - a.X).forEach((q) => { const y = q.d * (560 + q.y * 1300), b = cm([q.X, y, 30]); if (b[3] < 200) return; const k = b[2] * q.s * Math.min(1, (5300 - q.X) / 900), x = b[0], yy = b[1]; for (let i = 0; i < 3; i++) { const w = (130 - i * 30) * k, by = yy - (50 + i * 90) * k, ty = by - 170 * k; poly(c, [[x - w, by], [x, by + 22 * k], [x, ty]], '#3fae74'); poly(c, [[x + w, by], [x, by + 22 * k], [x, ty]], '#1f6b58'); } poly(c, [[x - 12 * k, yy], [x + 12 * k, yy], [x + 12 * k, yy - 50 * k], [x - 12 * k, yy - 50 * k]], '#5b3a4f'); });
+  // basikal + pacer (jauh ke dekat)
+  const px = 1010 + 20 * wave(t, 1), box = (x: number, y: number, z: number, a: number, b: number, h: number, col: string) => { const f = (q: P3[], k: number) => poly(c, g(q), sh(col, k), sh(col, k), 1); f([[x, y - b, z + h], [x + a, y - b, z + h], [x + a, y + b, z + h], [x, y + b, z + h]], 0.25); f([[x, y - b, z], [x + a, y - b, z], [x + a, y - b, z + h], [x, y - b, z + h]], -0.05); f([[x, y - b, z], [x, y + b, z], [x, y + b, z + h], [x, y - b, z + h]], -0.3); };
+  const shd = (x: number, y: number, l: number, w: number) => poly(c, g([[x - l, y - w, 1], [x + l, y - w, 1], [x + l + 60, y + w + 50, 1], [x - l + 60, y + w + 50, 1]]), '#1b163666');
+  shd(px + 60, 0, 190, 40); const whl = (x: number) => { const r = 62; draw3(c, [{p: arr(25, (i) => [x + r * Math.cos((i / 24) * TAU), 0, r + r * Math.sin((i / 24) * TAU)] as P3), w: 34, c: '#1e1a33'}, {p: arr(4, (i) => [x + 34 * Math.cos((i / 3) * TAU + t * TAU * 20), 0, r + 34 * Math.sin((i / 3) * TAU + t * TAU * 20)] as P3), w: 12, c: '#b9b4d8'}], cm); }; whl(px + 220); box(px + 190, 0, 60, 50, 30, 260, '#35c27a'); whl(px - 60); box(px - 110, 0, 110, 300, 44, 40, '#35c27a'); box(px - 120, 0, 150, 190, 52, 110, '#f5efe0'); box(px - 110, 0, 260, 170, 40, 34, '#1e1a33'); draw3(c, [{p: [[px + 212, -100, 350], [px + 212, 100, 350]], w: 16, c: '#1e1a33'}], cm);
+  const L3 = cm([px - 122, 0, 210]), pr = 90 + 50 * wave(t, 8); c.fillStyle = rg(c, L3[0], L3[1], pr, [[0, '#ffffff'], [0.15, '#7dffb0'], [1, '#35ff9000']]); c.fillRect(L3[0] - pr, L3[1] - pr, pr * 2, pr * 2);
+  const C6 = ['#ffd166', '#ef476f', '#f8f9fa', '#06d6a0', '#ff9f1c', '#9bf6ff']; arr(6, (i) => i).forEach((i) => { const x = 590 - i * 300 + 24 * wave(t, 2, i * 0.15), y = (i % 2 ? 24 : -16) + 16 * wave(t, 1, i * 0.2); shd(x + 20, y, 200, 14); draw3(c, bike3({x, y, kind: 'track', a: t * 360 * 20, k: t * 360 * 8 + i * 30, c: {f: C6[i], tire: '#1e1a33', rim: '#3a3360', sp: '#d9d2f5', bar: '#1e1a33'}, n: 8}), cm, {hi: 0.3}); });
+  c.fillStyle = al('#2b1b57', 0.15); c.fillRect(0, 0, W, H);
+};
+export const P0819ElectricPacer: React.FC = () => <Cv draw={draw} />;

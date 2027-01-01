@@ -1,0 +1,25 @@
+import React from 'react';
+import {useT, wave} from '../lib';
+import {arr, Bike, C, G, mod, P2, rnd, S} from './kit1720';
+
+/** Poster pelancongan: dua basikal pantai parkir dan layang-layang menari di langit petang. */
+export const P0930BeachKites: React.FC = () => {
+  const t = useT(), tide = wave(t, 1), NV = '#17456b';
+  const K = [[520, 210, 1.15, '#ef5d50', '#ffd35c', 0, 760], [930, 330, 0.8, '#fff4dd', '#ef5d50', 0.35, 1180], [1290, 170, 1, '#2bb5a8', '#fff4dd', 0.6, 1180], [240, 400, 0.62, '#ffd35c', '#2bb5a8', 0.8, 760]] as const;
+  return <S bg="#8fe0dc">
+    <defs><G id="s" s={[[0, '#1fa3b8'], [0.45, '#8fe0dc'], [0.8, '#ffe9bf'], [1, '#ffcf9a']]} /><G id="w" s={[[0, '#1b8fb0'], [0.6, '#3cc4c0'], [1, '#a5eadb']]} /><G id="sd" s={[[0, '#ffe3ad'], [1, '#f2bd78']]} /></defs>
+    <rect width={1920} height={1080} fill="url(#s)" /><circle cx={1560} cy={540} r={120} fill="#fff6dc" />{arr(4, (i) => <rect key={i} x={1400} y={570 + i * 19} width={320} height={4 + i * 2} fill="#ffe0ac" />)}
+    {arr(4, (i) => { const x = mod(i / 4 + t) * 2500 - 300, y = 90 + ((i * 97) % 240); return <path key={i} d={`M${x - 160} ${y}Q${x - 110} ${y - 30} ${x - 60} ${y - 22}Q${x - 10} ${y - 62} ${x + 50} ${y - 26}Q${x + 120} ${y - 30} ${x + 170} ${y}Z`} fill="#fff" opacity={0.85} />; })}
+    <path d="M0 620L180 560L330 590L520 530L700 610L860 630H0Z" fill="#2f7f8f" /><path d="M0 620L180 560L330 590L260 600L120 626Z" fill="#4fa39f" /><rect y={618} width={1920} height={230} fill="url(#w)" />
+    {rnd(5, 44, (r, i) => <path key={i} d={`M${r() * 1900 + 36 * wave(t, 1, r())} ${632 + (i / 44) * 160}h${30 + r() * 120}`} stroke="#fff" strokeWidth={2 + (i / 44) * 4} strokeLinecap="round" opacity={0.5} />)}<g transform={`translate(${1180 + 60 * tide} 628)`}><path d="M-50 0H54L36 20H-34Z" fill={NV} /><path d="M0 -4V-96L50 -10ZM-6 -4V-78L-42 -10Z" fill="#fff4dd" /></g>
+    {/* ombak pantai */}
+    {[['#bff2e6', 0, 24], ['#ffffff', 16, 34]].map(([c, d, a], j) => <path key={j} d={C(arr(13, (i) => [i * 170 - 60, 800 + (d as number) + 26 * tide + (a as number) * 0.5 * Math.sin(i * 1.3 + j) + 8 * wave(t, 2, i * 0.13)] as P2)) + 'V1100H-60Z'} fill={c as string} />)}<path d={C(arr(13, (i) => [i * 170 - 60, 842 + 14 * Math.sin(i * 1.3 + 1) + 4] as P2)) + 'V1100H-60Z'} fill="#dba968" opacity={0.6} /><path d={C(arr(13, (i) => [i * 170 - 60, 832 + 26 * Math.max(-0.2, tide) + 17 * Math.sin(i * 1.3 + 1) + 8 * wave(t, 2, i * 0.13)] as P2)) + 'V1100H-60Z'} fill="url(#sd)" />
+    {rnd(8, 90, (r, i) => <path key={i} d={`M${r() * 1920} ${890 + r() * 180}q16 -7 36 0`} stroke="#d99c55" strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.5} />)}
+    {/* basikal */}
+    {[[760, 966, 1.15, '#ef5d50', false], [1180, 990, 1.25, '#2bb5a8', true]].map(([x, y, s, c, f], i) => <g key={i}><path d={`M${(x as number) - 190} ${(y as number) + 4}H${(x as number) + 210}L${(x as number) + 420} ${(y as number) + 50}H${(x as number) + 20}Z`} fill="#a86f34" opacity={0.28} /><Bike x={x as number} y={y as number} s={s as number} kind="city" flip={f as boolean} fender="#fff4dd" a={3 * wave(t, 1, i * 0.4)} k={30} n={16} deep={8} c={{f: c as string, tire: '#fff4dd', rim: NV, sp: '#8fa9b5', seat: '#a5623a', bar: '#a5623a'}} /></g>)}
+    {/* layang-layang */}
+    {K.map(([x0, y0, s, a, b, p, ax], i) => { const x = x0 + 70 * wave(t, 1, p) + 18 * wave(t, 3, p), y = y0 + 44 * wave(t, 2, p) + 10 * wave(t, 5, p), r = 16 * wave(t, 1, p + 0.25) + 9 * wave(t, 3, p), q = (r * Math.PI) / 180, tail = arr(9, (j) => [x - Math.sin(q) * 110 * s + (j * 9 + 14 * Math.sin(j * 0.8 - t * 6.2832 * 4 + i)) * (i % 2 ? -1 : 1), y + Math.cos(q) * 110 * s + j * 25 * s] as P2), by = ax === 760 ? 760 : 780; return <g key={i}><path d={`M${x} ${y}Q${(x + ax) / 2 - 60} ${(y + by) / 2 + 90} ${ax} ${by}`} stroke="#fff" strokeWidth={2.5} fill="none" opacity={0.9} /><path d={C(tail)} stroke={NV} strokeWidth={4} fill="none" />{tail.filter((_, j) => j % 2 === 1).map(([u, v], j) => <path key={j} d={`M${u} ${v}l-20 -11v22zM${u} ${v}l20 -11v22z`} fill={j % 2 ? b : a} />)}<g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}><path d="M0 -120L-86 -20L0 112Z" fill={a} /><path d="M0 -120L86 -20L0 112Z" fill={b} /><path d="M0 -120L-86 -20H0Z" fill="#fff" opacity={0.28} /><path d="M0 112L86 -20H0Z" fill={NV} opacity={0.16} /><path d="M0 -120V112M-86 -20H86" stroke={NV} strokeWidth={5} /></g></g>; })}
+    {[[1650, 1020, 1], [180, 1010, 0.8]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><path d="M-6 0L14 -230" stroke="#fff4dd" strokeWidth={12} /><path d="M-170 -180Q-130 -330 26 -336Q170 -310 190 -150Z" fill="#ef5d50" /><path d="M-90 -174Q-50 -310 26 -336Q70 -300 60 -164ZM136 -156Q120 -270 26 -336Q190 -290 190 -150Z" fill="#fff4dd" /><ellipse cx={20} cy={6} rx={150} ry={15} fill="#a86f34" opacity={0.3} /></g>)}
+    {rnd(12, 5, (r, i) => { const x = mod(r() + t) * 2200 - 140, y = 420 + r() * 130, f = 15 * wave(t, 5, r()); return <path key={i} d={`M${x - 40} ${y - f}Q${x - 14} ${y - 15} ${x} ${y}Q${x + 14} ${y - 15} ${x + 40} ${y - f}`} stroke={NV} strokeWidth={6} fill="none" strokeLinecap="round" />; })}
+  </S>;
+};
