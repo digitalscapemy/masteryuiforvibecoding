@@ -28,3 +28,13 @@ U0327-BrassConsoleUI
 U0328-AtomicAgeConsole
 U0329-ShojiScreenUI
 U0330-JellyControls
+U0331-FrostPanelUI
+U0332-MarbleReliefUI
+U0333-ScanlineArcade
+U0334-BlisterPackUI
+U0335-ComicFrameUI
+U0336-LoomedInterface
+U0337-LinocutControls
+U0338-CloisonneUI
+U0339-MacaronControls
+U0340-LeafShadowUI
