@@ -18,3 +18,13 @@ X0967-HalftoneSunburst
 X0968-SteppedJadeTowers
 X0969-PlayfulShapesCNY
 X0970-SemicircleTotems
+X0971-CubeFieldWave
+X0972-FacetShimmer
+X0973-JadeCellGlow
+X0974-CloudTrailWeave
+X0975-DrapedStripeBands
+X0976-PuzzleBallSpheres
+X0977-LiquidMercuryRipples
+X0978-PinArtCloudWall
+X0979-GoldThreadRain
+X0980-RollingSphereTracks
