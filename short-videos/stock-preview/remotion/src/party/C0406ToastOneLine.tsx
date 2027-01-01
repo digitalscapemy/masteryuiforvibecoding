@@ -32,8 +32,8 @@ const crv = (p: number[][], n = 10) => { const o: number[][] = []; for (let i = 
 /** Satu garisan berterusan melukis dua gelas tulip yang berlaga, percikan emas keluar pada saat bertemu. */
 const GLS = crv([[-300, 0], [-190, 4], [-90, 2], [0, 0], [-4, -60], [-6, -200], [-16, -250], [-78, -330], [-92, -440], [-76, -560], [-40, -572], [40, -572], [76, -560], [92, -440], [78, -330], [16, -250], [6, -200], [4, -60], [0, -2], [60, 1]], 12);
 const bg = (c: C) => { full(c, lg(c, 0, 0, W, H, '#fbf5e6', '#f3e8d0')); grain(c, 0.06, 9, 20000, '#8a6a3a'); };
-const draw = (c: C, t: number) => {
-  const p = ud(t, 0, 0.3, 0.8, 0.99), cl = pulse(t, 0.5, 0.05) + pulse(t, 0.64, 0.04) * 0.5, tl = 0.1 + 0.09 * cl, Y = 905;
+const draw = (c: C, t0: number) => {
+  const t = fr(t0 + 0.5), p = ud(t, 0, 0.3, 0.8, 0.99), cl = pulse(t, 0.5, 0.05) + pulse(t, 0.64, 0.04) * 0.5, tl = 0.1 + 0.09 * cl, Y = 905;
   const pose = (x0: number, s: number) => GLS.map(([x, y]) => { const k = sm(0, 1, Math.min(1, -y / 120)), a = -s * (0.02 + tl * 0.75) * k; const X = x * (s > 0 ? 1 : 1); return [x0 + X * Math.cos(-a) - y * Math.sin(-a) * 1, Y + y * Math.cos(a) + X * Math.sin(-a)]; });
   const A = pose(800, 1), B = pose(1120, -1), pts = [...crv([[40, Y + 8], [180, Y - 30], [300, Y + 18], [500, Y]], 10), ...A, ...B.slice(36), ...crv([[1190, Y + 1], [1420, Y + 10], [1560, Y - 46], [1640, Y + 24], [1740, Y - 20], [1890, Y + 4]], 10)];
   const n = Math.max(2, Math.round(pts.length * p)), sub = pts.slice(0, n); ln(c, sub.map((q) => [q[0] + 7, q[1] + 10]), 'rgba(140,100,50,.14)', 7); ln(c, sub, '#1b2c55', 7);

@@ -37,7 +37,7 @@ const clip = (c: C, d: string, f: () => void) => { c.save(); c.clip(new Path2D(d
 /** Ukiran ais angsa low-poly: minuman biru mengalir dalam saluran ais dari sayap ke gelas. */
 const SW = 'M400 800C330 700 380 560 520 520C640 480 760 500 850 560C880 470 860 400 800 350C730 290 720 190 800 150C880 112 960 160 952 250C948 300 930 330 940 380C960 470 1000 560 960 680C930 770 860 830 780 850L460 850Z';
 const WG = 'M420 640C340 560 250 480 210 360C300 400 380 410 450 430C400 360 380 290 390 220C480 330 600 380 690 470C750 530 770 620 720 690C640 760 500 730 420 640Z';
-const T1 = tris(360, 120, 640, 750, 12, 14, 7), T2 = tris(190, 200, 600, 540, 11, 11, 19), BK = tris(-120, -60, 2180, 1260, 11, 7, 3);
+const T1 = tris(360, 120, 640, 750, 12, 14, 7), T2 = tris(190, 200, 600, 540, 11, 11, 19), BK = tris(-400, -200, 2700, 1540, 13, 9, 3);
 const bg = (c: C) => { for (const q of BK) pg(c, q.p, mx(mx('#0d2a52', '#2c6fa8', q.y / H), '#8fd0f0', q.n * 0.16), undefined); glow(c, 660, 480, 760, '#6ec8ff', 0.4); c.fillStyle = lg(c, 0, 880, 0, H, '#dcecf8', '#7ba6c8'); c.fillRect(0, 880, W, 200); for (const q of BK) if (q.y > 820) { c.save(); c.beginPath(); c.rect(0, 880, W, 200); c.clip(); pg(c, q.p, ca('#ffffff', q.n * 0.2)); c.restore(); } sh(c, 700, 925, 560, 38, 0.5, '#0a2a50'); };
 const CH = crv([[700, 300], [640, 420], [560, 520], [640, 600], [790, 640], [900, 700], [1010, 740], [1090, 770]], 14);
 const draw = (c: C, t: number) => {
