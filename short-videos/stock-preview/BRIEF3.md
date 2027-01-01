@@ -4,7 +4,7 @@ Tiada orang memantau: jangan tanya soalan, jangan berhenti separuh, jangan guna 
 
 | Tema | Unit | Prefix | Folder scene | Nama file |
 |---|---|---|---|---|
-| Golf, pickleball, badminton | `sport-01`…`20` | `P` | `src/sport/` | `Sport-P0001-…` |
+| Golf, pickleball, badminton, larian, basikal (event) | `sport-01`…`20` | `P` | `src/sport/` | `Sport-P0001-…` |
 | Confetti, birthday, majlis, celebration | `party-01`…`20` | `C` | `src/party/` | `Party-C0001-…` |
 | Christmas (01–10), Chinese New Year (11–20) | `festive-01`…`20` | `X` | `src/festive/` | `Festive-X0001-…` |
 | Tahun Baru 2028 | `newyear-01`…`20` | `N` | `src/newyear/` | `NewYear-N0001-…` |
@@ -37,36 +37,38 @@ Tiada orang memantau: jangan tanya soalan, jangan berhenti separuh, jangan guna 
 - TIADA orang, muka, tangan, siluet manusia (watak haiwan/robot/objek boleh), logo, jenama, bendera negara, simbol mata wang, teks/huruf/tulisan. Digit hanya seperti di bawah.
 - **Stok tolak rupa berjenama:** jangan tiru Lego (bata bertombol), kiub Rubik, Tetris, Space Invaders, Pac-Man, Monopoly, Windows/macOS/iOS/Android, app atau laman sebenar, Oscar, Olimpik (gelang), piala atau trofi sebenar, watak filem/kartun, robot filem, Santa minuman cola, bangunan moden berhak cipta (Opera House Sydney, lampu Eiffel malam, Burj). Mercu tanda lama boleh.
 - Kalau copy space tak ada (corak penuh), tajuk jangan sebut "copy space"; tulis "full frame background".
-- **sport:** peralatan dan gelanggang mesti betul: bola pickleball berlubang dan paddle pejal tanpa tali; raket badminton bertali, bulu tangkis 16 bulu; bola golf berlekuk. Gelanggang ikut ukuran sebenar. Papan mata guna titik/bar, bukan digit.
+- **sport:** keyword sukan (golf, running, cycling…) mesti anda tulis sendiri; keyword automatik hanya umum. Peralatan dan gelanggang mesti betul: bola pickleball berlubang dan paddle pejal tanpa tali; raket badminton bertali, bulu tangkis 16 bulu; bola golf berlekuk. Gelanggang ikut ukuran sebenar. Papan mata guna titik/bar, bukan digit.
 - **party:** mesti sesuai untuk pelbagai majlis; umur pada lilin/belon hanya sekali-sekala dan dilukis sebagai path (1, 18, 21, 50), maksimum 4 setiap unit.
 - **festive:** Christmas boleh suasana agama yang hormat (kandang, bintang) tanpa muka. CNY tanpa aksara Cina; corak awan, syiling lubang segi empat, bunga, haiwan zodiak boleh. CNY 2028 = tahun Monyet: maksimum 12 monyet setiap unit 14; unit lain malar segar. Hormat.
-- **newyear:** tahun "2028" DIBENARKAN, digit dilukis sendiri sebagai path/bentuk (bukan `<text>`, bukan font). 60% video ada 2028 yang jelas dan betul dibaca (semak: 2-0-2-8, tidak terbalik), setiap satu bahan/pembinaan/gerakan berlainan; 40% tanpa tahun (malar segar). Tajuk sebut "2028" hanya bila ia kelihatan. Countdown 3-2-1 dan jam tanpa angka boleh.
+- **newyear:** tahun "2028" DIBENARKAN, digit dilukis sendiri sebagai path/bentuk (bukan `<text>`, bukan font). 60% video ada 2028 yang jelas dan betul dibaca (semak: 2-0-2-8, tidak terbalik), setiap satu bahan/pembinaan/gerakan berlainan; 40% tanpa tahun (malar segar). Tajuk DAN keyword ("2028", "new year 2028") sebut tahun hanya bila ia kelihatan; keyword automatik tiada tahun. Countdown 3-2-1 dan jam tanpa angka boleh.
 - **superai:** konsep visual asli. Elak klise berulang: maksimum 2 otak bercahaya, 2 muka robot, 2 rangkaian nod setiap unit. Tiada robot filem. Nada kagum, bukan ngeri.
 - **agro:** 500 video agrofarm `F###` dah ada. `grep -hE "F[0-9]{3}-" ideas/SEMUA.md` WAJIB dibaca sebelum menulis idea; pilih subjek, spesies, alat, proses dan negara yang belum ada.
 - **interface:** UI rekaan sendiri; bar, titik, ikon, tiada tulisan. Jangan ulang video siber `Y###` (pertahanan/serangan); fokus produk, reka bentuk, hosting, cloud.
 - Kategori Adobe tambahan: 3 Business, 9 Hobbies and Leisure, 12 Lifestyle, 18 Sports, 21 Travel. Shutterstock tambahan: Sports/Recreation, Business/Finance, Holidays, Signs/Symbols.
 
-## Wilayah sport
-- 01 golf: bola, tee, kayu golf, beg, sarung, glove, alat; makro dan still life
-- 02 golf: padang dan lubang di iklim/negara berlainan (pulau, gurun, gunung, tepi laut, salji, hutan), pin, bunker, air
-- 03 golf: fizik dan gerakan: trajektori, putaran, putt melengkung, lantunan, percikan pasir/air, litar Rube Goldberg
-- 04 golf: haiwan dan watak lucu, mini golf, golf fantasi (bulan, bawah laut, meja, dapur), kereta golf
-- 05 golf: seni dan teknik: poster retro, papercut, kaca, corak, isometrik, infografik, hadiah dan kejohanan
-- 06 golf: kawasan latihan, simulator, penyelenggaraan padang, mesin rumput, kelab, cuaca, waktu hari, data ayunan
-- 07 campuran tiga sukan: perbandingan, corak bersama, rak peralatan, kedai, pemanasan, minuman, trofi generik, kalendar
-- 08 pickleball: bola dan paddle, makro, bahan, warna, pembinaan, kilang
-- 09 pickleball: gelanggang: atas, isometrik, tepi laut, bumbung, taman, malam, dalam dewan, garisan dilukis
-- 10 pickleball: gerakan: rali, dink, lob, putaran, strobo, fizik, mesin bola
-- 11 pickleball: watak haiwan/sayur/objek bermain, jeruk timun lucu, fantasi, mini
-- 12 pickleball: seni dan corak: poster, riso, neon, pop art, kertas, tekstil, jubin, tipografi tanpa huruf
-- 13 pickleball: majlis, kejohanan, trofi generik, beg, kasut, botol, jaring, papan mata titik, musim
-- 14 badminton: bulu tangkis: makro, anatomi, bulu, gabus, kilang, tiub, exploded
-- 15 badminton: raket: tali, tegangan, bingkai, grip, rak, pembuatan, getaran
-- 16 badminton: gelanggang dan dewan: lantai, lampu, jaring, kampung, pantai, bumbung, isometrik
-- 17 badminton: gerakan: smash, drop, net shot, trajektori, aliran udara, strobo, rali tanpa pemain
-- 18 badminton: watak haiwan/serangga/objek, fantasi, mini, bulu tangkis sebagai benda lain (roket, lampu, bunga)
-- 19 badminton: seni, corak, budaya Asia: batik, woodblock, dakwat, papercut, pixel, mozek
-- 20 badminton: kejohanan, trofi generik, pingat, peralatan, beg, kasut, latihan, data sukan, cuaca
+## Wilayah sport (fokus EVENT: kejohanan, hari perlumbaan, suasana venue)
+Minimum 35 daripada 50 video setiap unit berlatar atau bertema event: venue, garisan mula/penamat, arena, podium, trofi dan pingat generik, lampu, tirai, sepanduk kosong, khemah, papan mata titik, confetti kemenangan, persediaan, siaran, laluan. Tempat duduk penonton kosong atau diisi objek/haiwan, bukan orang.
+- 01 golf event: lubang kejohanan, tee pembukaan, pin akhir, grandstand, khemah kelab, papan kedudukan titik, pelbagai iklim dan negara
+- 02 golf: gerakan dan fizik dalam saat penentu: putt akhir, hole-in-one, bunker, air, trajektori, drone view
+- 03 golf: trofi, pingat, beg, bola, kayu, kereta golf, penyediaan padang, golf malam, mini golf, haiwan bertanding
+- 04 golf: poster event, pas masuk, undangan, latar sepanduk, seni retro/papercut/isometrik/corak
+- 05 pickleball event: gelanggang kejohanan, dalam dewan, tepi laut, bumbung, malam, garisan dilukis, arena
+- 06 pickleball: rali, dink, lob, strobo, mesin bola, match point, fizik tanpa pemain
+- 07 pickleball: trofi, peralatan, bahan, kilang, beg, papan mata titik, haiwan/objek bertanding, jeruk timun lucu
+- 08 pickleball: poster event, seni, corak, pop art, riso, neon, festival komuniti
+- 09 badminton event: dewan, lantai, lampu, jaring, arena akhir, kampung, pantai, tirai pembukaan
+- 10 badminton: smash, drop, net shot, trajektori, aliran udara, strobo, mata kejohanan tanpa pemain
+- 11 badminton: bulu tangkis dan raket (makro, anatomi, kilang, tali), trofi, pingat, haiwan/serangga bertanding
+- 12 badminton: poster event, batik, woodblock, dakwat, papercut, pixel, corak
+- 13 larian event: garisan mula, gerbang penamat kosong, pita penamat, laluan bandar/trail/pantai/gurun/malam, balapan stadium
+- 14 larian: kasut berlari sendiri, jejak, pacer belon, stesen air, cip masa, jam, peta laluan, profil ketinggian, estafet baton, halangan, obor generik
+- 15 larian: pingat, bib tanpa nombor, podium, fun run warna, larian amal, haiwan berlumba, ultra, hujan, musim, negara
+- 16 larian: poster event, seni, isometrik, infografik, corak, abstrak kelajuan
+- 17 basikal event: garisan mula, velodrom, pendakian gunung, pecut akhir, laluan batu, peloton basikal tanpa penunggang, gerbang penamat
+- 18 basikal: basikal dan komponen (rantai, gear, roda, brek), bengkel event, mesin, aerodinamik, kenderaan sokongan, BMX, gunung, gravel
+- 19 basikal: trofi, jersi kosong, helmet, botol, podium, haiwan berbasikal, pesta basikal komuniti, malam, musim, negara
+- 20 basikal: poster event, seni, isometrik, corak, infografik laluan, retro
+Tiada nama, jersi kuning/polka atau laluan perlumbaan sebenar. Basikal mesti betul: dua roda sama garis, rantai dari engkol ke gear belakang, jejari bersambung ke hab.
 
 ## Wilayah party
 - 01 confetti jatuh/letup: bentuk, bahan dan fizik berlainan (kertas, kerajang, bintang, hati, daun, pita) latar kosong

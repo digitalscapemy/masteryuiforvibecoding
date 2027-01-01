@@ -58,7 +58,7 @@ dialog video{display:block;width:100%;aspect-ratio:16/9;max-height:64dvh;backgro
 const $ = (i) => document.getElementById(i), saiz = (b) => b >= 1e9 ? (b / 1e9).toFixed(2) + ' GB' : (b / 1e6).toFixed(1) + ' MB';
 const pv = (v, e) => '/v/preview/' + v.name.replace(/\.mp4$/, e) + '?t=' + v.at;
 let D = [], T = [], per = 100, B = 1, cur, big = false;
-const TEMA = [[10, 'Agro + Ramadan'], [15, 'Perubatan'], [20, 'Aidiladha'], [25, 'Krisis kewangan'], [30, 'Krisis siber'], [40, 'Golf, Pickleball, Badminton'], [50, 'Majlis & birthday'], [60, 'Christmas & CNY'], [70, 'Tahun Baru 2028'], [80, 'Super Intelligence'], [90, 'Agro Farm'], [100, 'UI, Hosting, Cloud']];
+const TEMA = [[10, 'Agro + Ramadan'], [15, 'Perubatan'], [20, 'Aidiladha'], [25, 'Krisis kewangan'], [30, 'Krisis siber'], [40, 'Sukan'], [50, 'Majlis & birthday'], [60, 'Christmas & CNY'], [70, 'Tahun Baru 2028'], [80, 'Super Intelligence'], [90, 'Agro Farm'], [100, 'UI, Hosting, Cloud']];
 const kump = (b) => TEMA.findIndex(([z]) => b <= z);
 const el = (t, p = {}, ...c) => { const e = Object.assign(document.createElement(t), p); e.append(...c); return e; };
 function lukis() {
