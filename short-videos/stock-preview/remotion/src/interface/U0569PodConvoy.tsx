@@ -1,0 +1,27 @@
+// @ts-nocheck
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W, mulberry32, useT, wave} from '../lib';
+
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const A = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const LG: any = ({id, c, h, d}: any) => <linearGradient id={id} x1="0" y1="0" x2={h || d ? 1 : 0} y2={h ? 0 : 1}>{c.split(',').map((s: string, i: number, a: string[]) => <stop key={i} offset={i / (a.length - 1)} stopColor={s} />)}</linearGradient>;
+
+/** konvoi lori membawa modul data | lori bergerak ikut jalan pantai, roda berputar | jalan tebing | sisi | flat tekstur | koral, teal | atas */
+export const U0569PodConvoy: React.FC = () => {
+  const t = useT();
+  const lay = (y, a, n, sp, c, k, tr) => { const o = fr(t * sp) * 1920; return <g key={k} transform={`translate(${-o} 0)`}>{[0, 1].map((q) => <path key={q} transform={`translate(${q * 1920} 0)`} d={`M0 1090V${y}` + A(49, (i) => `L${i * 40} ${(y + a * Math.sin(TAU * i / 48 * n + k) + a * 0.5 * Math.sin(TAU * i / 48 * (n * 2 + 1) + k * 2)).toFixed(1)}`).join('') + 'L1921 1090Z'} fill={c} />)}{tr && [0, 1].map((q) => A(9, (i) => { const r = mulberry32(i + k * 30), x = (i + r() * 0.7) * 213, yy = y + a * Math.sin(TAU * x / 1920 * n + k) + a * 0.5 * Math.sin(TAU * x / 1920 * (n * 2 + 1) + k * 2); return <g key={`${q}${i}`} transform={`translate(${q * 1920 + x} ${yy + 6}) scale(${0.8 + r() * 0.7})`}><rect x={-4} y={-30} width={8} height={34} fill="#7a4438" /><ellipse cy={-58} rx={24} ry={40} fill={i % 2 ? '#1f7f78' : '#2a958a'} /></g>; }))}</g>; };
+  const wh = (x, y, r) => <g key={`${x}`}><circle cx={x} cy={y} r={r} fill="#22303c" /><circle cx={x} cy={y} r={r * 0.52} fill="#cfd9df" /><g transform={`rotate(${360 * 22 * t} ${x} ${y})`}>{[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={x + r * 0.32 * Math.cos(i * TAU / 5)} cy={y + r * 0.32 * Math.sin(i * TAU / 5)} r={r * 0.08} fill="#22303c" />)}</g></g>;
+  const trk = (x, c, i) => { const b = 3 * wave(t, 14, i * 0.3); return <g key={i} transform={`translate(${x} 0)`}><ellipse cx={280} cy={934} rx={330} ry={15} fill="#22303c" opacity={0.35} /><g transform={`translate(0 ${b})`}><rect x={0} y={856} width={430} height={20} rx={6} fill="#22303c" /><rect x={6} y={664} width={416} height={192} rx={12} fill="#fdf7ec" /><rect x={6} y={664} width={416} height={28} rx={12} fill={c} /><rect x={6} y={826} width={416} height={14} fill={c} />{A(6, (j) => <g key={j}><rect x={26 + j * 48} y={712} width={34} height={96} rx={6} fill="#35505c" />{[0, 1, 2].map((k) => <circle key={k} cx={43 + j * 48} cy={734 + k * 24} r={5} fill={['#7df0c0', '#ffd36a', '#8fd6f2'][k]} opacity={0.4 + 0.6 * Math.max(0, wave(t, 3, j * 0.17 + k * 0.3 + i * 0.2))} />)}</g>)}<g transform="translate(362 760)"><circle r={38} fill="#35505c" /><g transform={`rotate(${360 * t * 6})`}>{A(5, (j) => <path key={j} d="M0 0Q20 -6 23 -30Q4 -33 0 0Z" fill="#cfd9df" transform={`rotate(${j * 72})`} />)}</g></g><path d="M440 876V720Q440 690 470 690H536Q560 690 570 716L596 790Q612 796 612 820V876Z" fill={c} /><path d="M480 712H532Q546 712 552 730L570 784H480Z" fill="#bfe8ee" /><path d="M486 776L520 716H540L508 776Z" fill="#fff" opacity={0.5} /><rect x={596} y={834} width={20} height={16} rx={5} fill="#fff3b0" /><rect x={446} y={806} width={30} height={8} rx={4} fill="#22303c" /></g>{[wh(70, 892, 40), wh(160, 892, 40), wh(330, 892, 40), wh(520, 892, 42)]}</g>; };
+  return (
+    <AbsoluteFill style={{background: '#ffd8b8'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        <defs><LG id="sk" c="#ff9f86,#ffc4a0,#ffe4c4" /><LG id="se" c="#57b8b4,#2f9299" /><pattern id="tx" width="120" height="120" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">{A(26, (i) => <path key={i} d={`M${(i * 47) % 120} ${(i * 31) % 120}h${8 + i % 14}`} stroke="#fff" strokeWidth="2.4" opacity=".13" strokeLinecap="round" />)}</pattern></defs>
+        <rect width={W} height={H} fill="url(#sk)" /><circle cx={480} cy={330} r={110} fill="#fff4dc" />{[0, 1, 2].map((i) => { const u = fr(i / 3 - t); return <path key={i} d="M-110 24a30 30 0 0 1 10 -58a58 58 0 0 1 106 -12a44 44 0 0 1 66 70Z" fill="#fff4e4" opacity={0.85} transform={`translate(${-220 + u * 2360} ${170 + i * 84})`} />; })}
+        <rect y={520} width={W} height={300} fill="url(#se)" />{A(12, (i) => <path key={i} d={`M${fr(i * 0.137 - t * 1) * 2200 - 160} ${546 + i * 18}h${80 + (i * 53) % 120}`} stroke="#dff6f0" strokeWidth={5} strokeLinecap="round" opacity={0.55} />)}{lay(540, 46, 2, 1, '#e88a76', 1)}{lay(660, 40, 2, 2, '#d9695e', 2, true)}{lay(770, 26, 3, 4, '#2a958a', 3, true)}
+        <path d="M0 840H1920V960H0Z" fill="#59656f" /><path d="M0 838H1920V850H0Z" fill="#dfe6e8" />{A(28, (i) => <rect key={i} x={(i - fr(t * 12)) * 74 - 10} y={796} width={10} height={44} fill="#dfe6e8" />)}<path d="M0 806H1920" stroke="#dfe6e8" strokeWidth={11} /><path d="M0 902H1920" stroke="#fff" strokeWidth={9} strokeDasharray="90 70" strokeDashoffset={160 * 18 * t} opacity={0.0} />
+        {trk(-120, '#ff7a63', 0)}{trk(600, '#1f9a94', 1)}{trk(1320, '#ffb03d', 2)}<path d="M0 946H1920V1080H0Z" fill="#1f7f78" /><path d="M0 946H1920V960H0Z" fill="#dfe6e8" />{A(20, (i) => <path key={i} d={`M${(i - fr(t * 10)) * 110 - 40} 1080q-10 -60 14 -90q16 40 10 90q14 -50 40 -66q-4 40 -26 66Z`} fill="#2fa59a" />)}<rect width={W} height={H} fill="url(#tx)" />
+      </svg>
+    </AbsoluteFill>
+  );
+};

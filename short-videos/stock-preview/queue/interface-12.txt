@@ -8,3 +8,13 @@ U0557-RoofFanArray
 U0558-ChilledLoop
 U0559-DryCoolerV
 U0560-DuneHall
+U0561-PineHall
+U0562-LavaHall
+U0563-HarborBarge
+U0564-QuarryContours
+U0565-LighthouseNode
+U0566-GeneratorRow
+U0567-InsulatorYard
+U0568-CraneFloors
+U0569-PodConvoy
+U0570-LouverWall
