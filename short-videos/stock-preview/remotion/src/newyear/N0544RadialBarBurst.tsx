@@ -1,0 +1,17 @@
+import React from 'react';
+import {TAU, useT, wave} from '../lib';
+import {cl, fr, LG, mix, row, Svg} from './N0401Kit';
+
+/** Infografik: 72 bar jejari bulat pelangi berdenyut seperti letupan data mengelilingi 2028; penunjuk titik, gelang skala; tiada tulisan lain. */
+const H = (q: number) => { const S = ['#ff4f6d', '#ff8a3a', '#ffc93a', '#4fcf7a', '#29b8d8', '#4a78ff', '#a45cff', '#ff4f6d'], x = fr(q) * 7, i = Math.floor(x); return mix(S[i], S[i + 1], x - i); };
+export const N0544RadialBarBurst: React.FC = () => {
+  const t = fr(useT() + 0.2), N = 72, CX = 1200, CY = 540;
+  return (
+    <Svg bg="#f7f8fb">
+      <defs><LG i="b" s={['#ffffff', '#eceff6']} v={[0, 0, 1, 1]} /></defs><rect width={1920} height={1080} fill="url(#b)" />{[300, 370, 440, 510].map((r, i) => <circle key={r} cx={CX} cy={CY} r={r} fill="none" stroke="#c9d0de" strokeWidth={2} strokeDasharray={i % 2 ? '3 11' : undefined} opacity={0.8} />)}{Array.from({length: 24}, (_, i) => <path key={i} d={`M${CX + 290} ${CY}H${CX + 530}`} stroke="#d9deea" strokeWidth={1.5} transform={`rotate(${i * 15} ${CX} ${CY})`} />)}
+      {Array.from({length: N}, (_, i) => { const q = i / N, a = q * 360 - 90, h = 46 + 150 * (0.5 + 0.28 * wave(t, 1, q * 3) + 0.22 * wave(t, -2, q * 5)) + 46 * Math.max(0, Math.cos(TAU * (q - t))) ** 12, v = h, c = H(q + 0.0), R0 = 272; return <g key={i} transform={`translate(${CX} ${CY}) rotate(${a})`}><path d={`M${R0} 0H${R0 + 236}`} stroke="#e3e8f1" strokeWidth={13} strokeLinecap="round" /><path d={`M${R0} 0H${R0 + v}`} stroke={c} strokeWidth={15} strokeLinecap="round" /><path d={`M${R0 + 4} -3H${R0 + v}`} stroke="#fff" strokeOpacity={0.4} strokeWidth={3} strokeLinecap="round" /><circle cx={R0 + v + 24} r={4.5 + 2.5 * wave(t, 3, q * 6)} fill={c} /></g>; })}
+      <circle cx={CX} cy={CY + 10} r={244} fill="#9aa6c0" opacity={0.25} /><circle cx={CX} cy={CY} r={240} fill="#fff" />{Array.from({length: 60}, (_, i) => <path key={i} d={`M${CX + 222} ${CY}H${CX + (i % 5 ? 230 : 236)}`} stroke={fr(t - i / 60) < 0.25 ? H(i / 60 + 0.25) : '#cdd4e2'} strokeWidth={5} strokeLinecap="round" transform={`rotate(${i * 6 - 90} ${CX} ${CY})`} />)}{row('R', '2028', CX, CY - 64, 68, 128, 30).map((g) => <g key={g.i} fill="none" strokeLinecap="round" strokeLinejoin="round"><path d={g.d} stroke="#1b2340" strokeWidth={25} /></g>)}
+      {/* lajur kad kiri: mini carta tanpa tulisan */}{[0, 1, 2].map((k) => { const y = 250 + k * 210, c = H(0.02 + k * 0.28); return <g key={k} transform={`translate(110 ${y})`}><rect x={4} y={10} width={400} height={170} rx={26} fill="#9aa6c0" opacity={0.18} /><rect width={400} height={170} rx={26} fill="#fff" />{k === 0 && <path d={`M30 ${120 + 14 * wave(t, 1)}${Array.from({length: 17}, (_, i) => `L${30 + (i + 1) * 20} ${(112 - 44 * Math.sin(TAU * (i / 17 * 1.5 + t)) * (0.5 + i / 34) - i * 1.5).toFixed(1)}`).join('')}`} stroke={c} strokeWidth={9} fill="none" strokeLinecap="round" strokeLinejoin="round" />}{k === 1 && Array.from({length: 9}, (_, i) => { const h = 34 + 76 * (0.5 + 0.5 * wave(t, 1, i * 0.13)); return <rect key={i} x={32 + i * 39} y={142 - h} width={24} height={h} rx={9} fill={i % 3 === 1 ? H(0.45) : c} />; })}{k === 2 && [0, 1, 2].map((i) => { const v = 0.35 + 0.3 * (1 + wave(t, 1, i * 0.3)); return <g key={i} transform={`translate(${78 + i * 122} 86) rotate(-90)`} fill="none" strokeWidth={15} strokeLinecap="round"><circle r={42} stroke="#e8ecf4" /><circle r={42} stroke={H(0.58 + i * 0.13)} pathLength={1} strokeDasharray={`${cl(v)} 2`} /></g>; })}</g>; })}
+    </Svg>
+  );
+};

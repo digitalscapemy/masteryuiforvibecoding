@@ -33,3 +33,8 @@ N0535-CrystalShatterYear
 N0536-LagoonRafts
 N0533-RocketCrate
 N0537-StoneCircle
+N0539-ChalkPavement
+N0540-RainyPaneBursts
+N0541-GalaxyShells
+N0542-FernShellBurst
+N0543-TeaTinYear
