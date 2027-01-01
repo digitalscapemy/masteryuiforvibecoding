@@ -1,0 +1,26 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, useT, W, wave} from '../lib';
+import {Cv, ease, gait, gate, hairs, ik, lg, mix, R, rg, rot, sm, Svg, sym, tube} from './G0001TexasLonghorn';
+
+/** Makro: ulat sutera menggigit tepi daun mulberi; lubang gigitan bergerak dan daun pulih. */
+export const G0067MulberrySilkworm: React.FC = () => {
+  const t = useT(), cr = wave(t, 4);
+  const LEAF = [300, 540, 420, 260, 700, 150, 1020, 170, 1300, 300, 1560, 520, 1300, 760, 1020, 900, 700, 930, 420, 830];
+  const bite = (x: number, y: number, r: number, a: number, b: number) => { const g = gate(t, a, a + 0.22, b, b + 0.16); return g < 0.02 ? '' : Array.from({length: 7}, (_, i) => { const q = (i / 6 - 0.5) * 1.5, rr = r * g * (0.5 + 0.12 * Math.sin(i * 2.3)), X = x + q * r * 1.5 * g, Y = y + Math.abs(q) * 12; return `M${X - rr} ${Y}a${rr} ${rr} 0 1 0 ${2 * rr} 0a${rr} ${rr} 0 1 0 ${-2 * rr} 0`; }).join(''); };
+  const worm = (x: number, y: number, s: number, ro: number, ph: number, k: number) => { const n = 13, P = Array.from({length: n}, (_, i) => { const u = i / (n - 1), w1 = Math.max(0, wave(t, 3, ph - u * 0.9)); return [(-u * 560 + 280) + wave(t, 3, ph - u * 0.9) * 10, Math.sin(u * 3.4 + 0.5) * 40 - w1 * 24, (u < 0.12 ? 44 + u * 120 : 58 - Math.max(0, u - 0.75) * 60) * (1 + w1 * 0.1)]; }), hd = wave(t, 8, ph) * 16; return <g key={k} transform={`translate(${x} ${y}) rotate(${ro}) scale(${s})`}><g transform="translate(18 30)" opacity={0.28}>{P.map(([X, Y, r], i) => <ellipse key={i} cx={X} cy={Y} rx={r} ry={r * 0.9} fill="#12381c" />)}</g>
+    {[3, 4, 7, 8, 9, 10].map((i) => <ellipse key={i} cx={P[i][0]} cy={P[i][1] + P[i][2] * 0.86} rx={12} ry={16} fill="#d9cdb0" />)}{P.slice().reverse().map(([X, Y, r], j) => { const i = n - 1 - j; return <g key={i}><circle cx={X} cy={Y} r={r} fill="url(#wm)" /><path d={`M${X - r * 0.5} ${Y - r * 0.82}Q${X - r * 0.9} ${Y} ${X - r * 0.5} ${Y + r * 0.82}`} stroke="#b9ab8c" strokeWidth={4} fill="none" opacity={0.7} /><circle cx={X} cy={Y + r * 0.35} r={4.5} fill="#7a6a52" opacity={0.8} />{i === 2 && <g><path d={`M${X - 20} ${Y - r * 0.5}q10 -14 22 0`} stroke="#8a6a4a" strokeWidth={6} fill="none" strokeLinecap="round" /></g>}</g>; })}
+    <path d={`M${P[11][0]} ${P[11][1] - 40}q-16 -34 -30 -40`} stroke="#e9dfc6" strokeWidth={11} strokeLinecap="round" fill="none" /><g transform={`translate(${P[0][0] + 40} ${P[0][1] + hd}) rotate(${hd * 0.8})`}><ellipse rx={34} ry={31} fill="#c9a676" /><ellipse cx={-6} cy={-8} rx={20} ry={14} fill="#e9cf9f" opacity={0.7} /><circle cx={14} cy={-10} r={5.5} fill="#1a1008" /><circle cx={17} cy={4} r={4.5} fill="#1a1008" /><path d={`M26 8q16 ${4 + hd * 0.3} 12 14M26 16q8 8 0 12`} stroke="#6b4a2a" strokeWidth={6} fill="none" strokeLinecap="round" /></g></g>; };
+  return (
+    <AbsoluteFill style={{background: '#cfe3a8'}}><Svg>
+      <defs>{rg('b', [[0, '#f2f7d9'], [0.5, '#b5d182'], [1, '#5f8f42']], 0.72, 0.3, 0.85)}{lg('lf', [[0, '#7fc04a'], [0.5, '#4f9a38'], [1, '#2f7030']], 0.7, 1)}{rg('wm', [[0, '#ffffff'], [0.55, '#f6f0e0'], [1, '#c2b594']], 0.42, 0.28, 0.75)}<mask id="bt"><rect width={W} height={H} fill="#fff" /><path d={bite(980, 176, 116, 0.05, 0.62) + bite(1400, 400, 104, 0.3, 0.8) + bite(620, 190, 92, 0.48, 0.84)} fill="#000" /></mask></defs>
+      <rect width={W} height={H} fill="url(#b)" />{R(3, 22, (r, i) => <circle key={i} cx={r() * W + wave(t, 1, r()) * 20} cy={r() * H} r={30 + r() * 90} fill="#fff" opacity={0.1} />)}
+      {Array.from({length: 15}, (_, i) => <path key={i} d={`M${i * 150 - 60} 1100L${i * 150 + 160} -20M${i * 150 + 160} 1100L${i * 150 - 60} -20`} stroke="#c9a868" strokeWidth={22} opacity={0.32} />)}
+      <g mask="url(#bt)"><path d={sm(LEAF)} fill="#1f4a20" opacity={0.3} transform="translate(26 40)" /></g>
+      <g mask="url(#bt)"><path d={sm(LEAF)} fill="url(#lf)" stroke="#2a6a2c" strokeWidth={7} /><path d="M120 560C500 530 1000 520 1540 520" stroke="#c9e69a" strokeWidth={17} fill="none" strokeLinecap="round" /><path d="M470 536C560 420 640 300 720 190M700 530C820 420 930 300 1010 200M940 526C1060 450 1170 380 1270 320M500 548C600 640 680 760 740 900M740 542C860 640 960 760 1040 870M980 536C1100 610 1190 680 1270 750M1200 526C1290 480 1370 450 1430 420" stroke="#c9e69a" strokeWidth={9} fill="none" strokeLinecap="round" /><path d={R(5, 130, (r) => { const x = 440 + r() * 960, y = 260 + r() * 560; return `M${x} ${y}l${20 + r() * 26} ${-20 + r() * 40}l${10 + r() * 20} ${14 - r() * 26}`; }).join('')} stroke="#a5cf72" strokeWidth={3} opacity={0.5} fill="none" /><path d={sm([360, 500, 480, 300, 720, 200, 980, 210, 900, 300, 640, 380, 460, 500])} fill="#fff" opacity={0.13} /></g>
+      <path d="M-20 600C60 570 120 566 180 560" stroke="#8fb05a" strokeWidth={22} fill="none" strokeLinecap="round" />
+      {worm(900, 300 + cr * 3, 0.95, -6, 0, 1)}{worm(1120, 660, 0.78, 158, 0.4, 2)}{worm(560, 700, 0.62, 24, 0.7, 3)}
+      {R(9, 26, (r, i) => { const u = (t * 2 + r()) % 1, b = i % 2; return <path key={i} transform={`translate(${(b ? 1000 : 1400) + (r() - 0.5) * 240} ${(b ? 210 : 420) + u * u * 600}) rotate(${u * 300})`} d="M-8 0L0 -9L9 2L-2 8Z" fill="#3f7f30" opacity={(1 - u) * (b ? gate(t, 0.05, 0.1, 0.24, 0.32) : gate(t, 0.3, 0.34, 0.5, 0.58))} />; })}
+    </Svg></AbsoluteFill>
+  );
+};
