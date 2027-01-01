@@ -28,3 +28,13 @@ C0727-MazeLights
 C0728-TikiTorches
 C0729-CrabLimbo
 C0730-SquirrelTea
+C0731-SunflowerArch
+C0732-UmbrellaCanopy
+C0733-BouncyCastle
+C0734-HayrideWagon
+C0735-TurtleBalloons
+C0736-MarqueeDrape
+C0737-WheelbarrowBlooms
+C0738-FlyingDiscs
+C0739-PlayParachute
+C0740-MaypoleWeave
