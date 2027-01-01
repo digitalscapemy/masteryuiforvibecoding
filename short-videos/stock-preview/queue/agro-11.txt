@@ -39,3 +39,9 @@ G0540-ClaySeedJars
 G0541-HorseCollarHarness
 G0542-PaddyClappers
 G0543-PindekanPinwheels
+G0537-BasketStack
+G0538-KsarGranary
+G0544-TurfSpade
+G0545-WheelwrightSpokes
+G0546-LassoLoop
+G0547-WattleFence
