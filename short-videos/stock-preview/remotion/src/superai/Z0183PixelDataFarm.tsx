@@ -1,0 +1,22 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {H, TAU, useT, W} from '../lib';
+
+/** Ladang dengan kincir, rak dan lembu: bilah berputar, lampu kelip, lembu kunyah. Teknik: pixel art. */
+type Ctx = CanvasRenderingContext2D;
+type Paint = string | CanvasGradient | CanvasPattern;
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const PX = 10;
+
+const draw = (c: Ctx, t: number) => {
+  const b = (x: number, y: number, w: number, h: number, k: string) => { c.fillStyle = k; c.fillRect(Math.round(x) * PX, Math.round(y) * PX, Math.round(w) * PX, Math.round(h) * PX); }; for (let i = 0; i < 9; i++) b(0, i * 8, 192, 8, ['#4aa8ec', '#58b2ee', '#68bcf0', '#78c6f2', '#88cef4', '#98d8f5', '#a8e0f6', '#b8e8f8', '#c8eef8'][i]); b(160, 9, 14, 14, '#ffe27a'); b(158, 11, 18, 10, '#ffe27a'); b(162, 11, 8, 8, '#fff3b8'); const cl2 = (x: number, y: number) => { b(x + 4, y, 12, 3, '#ffffff'); b(x, y + 3, 24, 4, '#ffffff'); b(x + 2, y + 7, 20, 1, '#d8eefa'); }; for (let i = 0; i < 4; i++) cl2(fr(i / 4 + t) * 224 - 28, [8, 20, 4, 27][i]); for (let x = 0; x < 192; x += 2) { const h1 = 7 * Math.sin(x * 0.05) + 4 * Math.sin(x * 0.11 + 1); b(x, 56 - h1, 2, 30 + h1, '#7ac86a'); const h2 = 5 * Math.sin(x * 0.04 + 2); b(x, 66 - h2, 2, 30 + h2, '#5ab45a'); } b(0, 74, 192, 40, '#4aa04e'); for (let i = 0; i < 90; i++) b((i * 37) % 192, 76 + (i * 23) % 32, 2, 1, i % 2 ? '#5cb85c' : '#3f8f46'); { b(18, 48, 34, 26, '#c8402c'); for (let i = 0; i < 9; i++) b(14 + i * 2.2, 47 - i * 2, 42 - i * 4.4, 2, '#8a2a1e'); b(18, 48, 34, 1, '#ffffff'); b(29, 58, 12, 16, '#ffffff'); b(30, 59, 10, 15, '#7a2418'); for (let i = 0; i < 10; i++) { b(30 + i, 59 + i * 1.5, 1, 2, '#ffffff'); b(39 - i, 59 + i * 1.5, 1, 2, '#ffffff'); } b(33, 38, 4, 5, '#ffe27a'); b(33, 40, 4, 1, '#7a2418'); } { const x = 78, y = 40; for (let i = 0; i < 34; i++) { const w = 8 + i * 0.22; b(x - w / 2, y + i, w, 1, i % 6 ? '#f2ead8' : '#d8cdb4'); b(x + w / 2 - 2, y + i, 2, 1, '#cfc2a4'); } for (let i = 0; i < 5; i++) b(x - 6 + i, y - 1 - i, 12 - i * 2, 1, '#8a4a2a'); b(x - 2, 66, 5, 8, '#6a3a22'); b(x - 2, 52, 4, 4, '#5f9fd0'); const st = Math.floor(fr(t) * 64 + 0.0001), an = (st / 64) * TAU; for (let k = 0; k < 4; k++) { const a = an * 2 + (k * TAU) / 4; for (let r = 2; r < 20; r++) { b(x + Math.cos(a) * r, y + 4 + Math.sin(a) * r, 1, 1, '#6a3a22'); if (r > 5) for (let q = 1; q < 4; q++) b(x + Math.cos(a) * r - Math.sin(a) * q, y + 4 + Math.sin(a) * r + Math.cos(a) * q, 1, 1, q === 3 || r % 5 === 0 ? '#d8cdb4' : '#ffffff'); } } b(x - 1, y + 3, 3, 3, '#c8402c'); } const fk = Math.floor(fr(t) * 40 + 0.0001); for (let r = 0; r < 2; r++) for (let i = 0; i < 7; i++) { const x = 102 + i * 12 - r * 4, y = 62 + r * 19; b(x - 2, y + 17, 12, 3, '#7a4a2a'); b(x - 2, y + 17, 12, 1, '#9a6438'); b(x, y, 8, 17, '#2c3a58'); b(x, y, 8, 1, '#5a6f98'); b(x + 7, y, 1, 17, '#1c2640'); for (let k = 0; k < 5; k++) { b(x + 1, y + 2 + k * 3, 6, 2, '#44587e'); b(x + 5, y + 2 + k * 3, 1, 1, (fk * (1 + ((i + k) % 2)) + i * 3 + k * 7 + r * 5) % 5 < 2 ? '#7affa0' : '#2c4a40'); b(x + 3, y + 2 + k * 3, 1, 1, (fk + i * 5 + k * 3) % 8 < 2 ? '#ffd84a' : '#4a4a38'); } b(x + 1, y - 2, 2, 2, '#5cc85a'); b(x + 5, y - 3, 2, 3, '#5cc85a'); b(x + 3, y - 1, 2, 1, '#3f8f46'); } const cow = (x: number, y: number, ph: number, f: number) => { const e = (fk + ph) % 20 < 12 ? 3 : 0, m = e && (fk + ph) % 4 < 2 ? 1 : 0, q = (a: number, yy: number, w: number, h: number, k: string) => b(f > 0 ? x + a : x + 22 - a - w, y + yy, w, h, k); q(2, 0, 15, 8, '#ffffff'); q(4, 1, 4, 4, '#2a2420'); q(11, 3, 4, 4, '#2a2420'); q(2, 8, 2, 5, '#e6e0d8'); q(6, 8, 2, 5, '#ffffff'); q(12, 8, 2, 5, '#e6e0d8'); q(15, 8, 2, 5, '#ffffff'); q(9, 8, 3, 1, '#ffb0a8'); q(0, 1 + ((fk + ph) % 10 < 5 ? 0 : 1), 2, 5, '#2a2420'); q(16, -1 + e, 6, 5, '#ffffff'); q(16, -2 + e, 1, 1, '#d9b46a'); q(20, -2 + e, 1, 1, '#d9b46a'); q(20, e, 1, 1, '#2a2420'); q(19 + m, 3 + e, 4 - m, 2, '#ffb0a8'); }; cow(18, 84, 0, 1); cow(56, 90, 9, -1); cow(70, 79, 4, 1); for (let i = 0; i < 20; i++) { b(i * 10, 101, 2, 8, '#f2ead8'); } b(0, 103, 192, 1, '#f2ead8'); b(0, 106, 192, 1, '#f2ead8');
+};
+
+export const Z0183PixelDataFarm: React.FC = () => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => {
+    const c = ref.current!.getContext('2d', {willReadFrequently: true})!;
+    c.setTransform(2, 0, 0, 2, 0, 0); c.lineCap = 'round'; c.lineJoin = 'round'; c.globalAlpha = 1;
+    draw(c, t);
+  });
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} />;
+};

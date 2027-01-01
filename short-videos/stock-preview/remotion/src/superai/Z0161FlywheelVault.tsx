@@ -1,0 +1,38 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {H, mulberry32, TAU, useT, W, wave} from '../lib';
+
+/** Roda tenaga berat berputar dalam vakum: roda berputar, kilau bergerak. Teknik: render produk. */
+type Ctx = CanvasRenderingContext2D;
+type Paint = string | CanvasGradient | CanvasPattern;
+const A = <T,>(n: number, f: (i: number) => T) => Array.from({length: n}, (_, i) => f(i));
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const os = (t: number, k = 1, ph = 0) => 0.5 - 0.5 * Math.cos(TAU * (k * t + ph));
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const M = (a: string, b: string, u: number) => { const v = Math.min(1, Math.max(0, u)), p = (s: string, i: number) => parseInt(s.slice(i, i + 2), 16); return '#' + [1, 3, 5].map((i) => Math.round(p(a, i) + (p(b, i) - p(a, i)) * v).toString(16).padStart(2, '0')).join(''); };
+const FS = (c: Ctx, f?: Paint, s?: Paint, w = 2) => { if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const P = (c: Ctx, p: number[][], f?: Paint, s?: Paint, w = 2) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.closePath(); FS(c, f, s, w); };
+const L = (c: Ctx, p: number[][], s: Paint, w = 2) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.strokeStyle = s; c.lineWidth = w; c.stroke(); };
+const C = (c: Ctx, x: number, y: number, r: number, f?: Paint, s?: Paint, w = 2) => { c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); FS(c, f, s, w); };
+const E = (c: Ctx, x: number, y: number, a: number, b: number, k: number, f?: Paint, s?: Paint, w = 2) => { c.beginPath(); c.ellipse(x, y, Math.max(0, a), Math.max(0, b), k, 0, TAU); FS(c, f, s, w); };
+const R = (c: Ctx, x: number, y: number, w: number, h: number, r: number, f?: Paint, s?: Paint, l = 2) => { c.beginPath(); c.roundRect(x, y, w, h, r); FS(c, f, s, l); };
+const RG = (c: Ctx, x: number, y: number, r: number, ...k: string[]) => { const g = c.createRadialGradient(x, y, 0, x, y, Math.max(0.01, r)); k.forEach((v, i) => g.addColorStop(i / (k.length - 1), v)); return g; };
+const LG = (c: Ctx, x0: number, y0: number, x1: number, y1: number, ...k: string[]) => { const g = c.createLinearGradient(x0, y0, x1, y1); k.forEach((v, i) => g.addColorStop(i / (k.length - 1), v)); return g; };
+const BG = (c: Ctx, ...k: string[]) => { c.fillStyle = k.length > 1 ? LG(c, 0, 0, 0, H, ...k) : k[0]; c.fillRect(0, 0, W, H); };
+const G = (c: Ctx, x: number, y: number, r: number, k: string, a = 1) => { const h = (v: number) => Math.round(Math.min(1, Math.max(0, v)) * 255).toString(16).padStart(2, '0'); c.fillStyle = RG(c, x, y, r, k + h(a), k + h(a * 0.38), k + h(a * 0.1), k + '00'); c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); c.fill(); };
+let grain: HTMLCanvasElement | null = null;
+const GR = (c: Ctx, a = 0.08) => { if (!grain) { grain = document.createElement('canvas'); grain.width = grain.height = 512; const g = grain.getContext('2d')!, d = g.createImageData(512, 512), r = mulberry32(99); for (let i = 0; i < d.data.length; i += 4) { d.data[i] = d.data[i + 1] = d.data[i + 2] = r() < 0.5 ? 0 : 255; d.data[i + 3] = r() * 255; } g.putImageData(d, 0, 0); } c.save(); c.globalAlpha = a; c.fillStyle = c.createPattern(grain, 'repeat')!; c.fillRect(0, 0, W, H); c.restore(); };
+
+const draw = (c: Ctx, t: number) => {
+  BG(c, '#23262d', '#333842', '#17191e'); for (let i = 0; i < 9; i++) for (let j = 0; j < 6; j++) { const x = i * 230 - (j % 2) * 115, y = j * 190; R(c, x + 3, y + 3, 224, 184, 4, LG(c, x, y, x + 224, y + 184, '#3a404b', '#2a2e36')); } G(c, 1300, 300, 900, '#ffb07a', 0.14); const X = 1200, Y = 560, a0 = TAU * t * 12; E(c, X, 950, 660, 92, 0, '#0c0d10aa'); E(c, X, Y + 160, 620, 330, 0, LG(c, X - 620, 0, X + 620, 0, '#4a515e', '#8f99a8', '#3a404b'), '#15171b', 6); E(c, X, Y + 140, 580, 300, 0, '#101216'); E(c, X, Y + 140, 580, 300, 0, undefined, '#ff5a3a55', 5); for (let i = 0; i < 20; i++) { const a = (i / 20) * TAU, x = X + Math.cos(a) * 600, y = Y + 152 + Math.sin(a) * 314; C(c, x, y, 13, LG(c, x - 10, y - 10, x + 10, y + 10, '#dfe5ec', '#5a6270'), '#15171b', 3); } for (let k = 0; k < 24; k++) { const g = Math.pow(0.5 + 0.5 * Math.cos(TAU * (k / 24 - t * 4)), 6), a = (k / 24) * TAU; G(c, X + Math.cos(a) * 530, Y + 140 + Math.sin(a) * 268, 70, '#ff6a3a', 0.25 + 0.5 * g); R(c, X + Math.cos(a) * 530 - 14, Y + 134 + Math.sin(a) * 268, 28, 12, 4, M('#7a2c1a', '#ffb08a', g)); }
+  const RX = 470, RY = 236, th = 130, dk = (y: number, rx: number, ry: number, h: number, kk: string[]) => { P(c, [...A(40, (i) => { const a = Math.PI - (i / 39) * Math.PI; return [X + Math.cos(a) * rx, y + Math.sin(a) * ry]; }), ...A(40, (i) => { const a = (i / 39) * Math.PI; return [X + Math.cos(a) * rx, y + h + Math.sin(a) * ry]; })], LG(c, X - rx, 0, X + rx, 0, ...kk), '#15171b', 4); }; const FY = Y - 30 + 3 * wave(t, 6); dk(FY, RX, RY, th, ['#3a404b', '#8f99a8', '#e8edf3', '#7f8998', '#f4f7fa', '#5f6876', '#2a2e36']); for (let k = 0; k < 9; k++) { const a = a0 + (k / 9) * TAU, s = Math.sin(a); if (s > 0.02) { const x = X + Math.cos(a) * RX, y = FY + s * RY; L(c, [[x, y + 20], [x, y + th - 16]], '#c9341ecc', 12 * s + 2); } } L(c, A(40, (i) => { const a = (i / 39) * Math.PI; return [X + Math.cos(a) * RX, FY + 64 + Math.sin(a) * RY]; }), '#ffffff33', 7); c.save(); c.beginPath(); c.ellipse(X, FY, RX, RY, 0, 0, TAU); c.fillStyle = '#9aa4b2'; c.fill(); c.clip(); for (let i = 0; i < 72; i++) { const a = (i / 72) * TAU, l = Math.pow(0.5 + 0.5 * Math.cos(a * 2 - 1.3), 3) + 0.25 * Math.pow(0.5 + 0.5 * Math.cos(a * 4 + 0.6), 6); P(c, [[X, FY], [X + Math.cos(a) * RX * 1.02, FY + Math.sin(a) * RY * 1.02], [X + Math.cos(a + 0.095) * RX * 1.02, FY + Math.sin(a + 0.095) * RY * 1.02]], M('#6a7482', '#ffffff', cl(l))); } for (let i = 0; i < 16; i++) E(c, X, FY, RX * (1 - i * 0.06), RY * (1 - i * 0.06), 0, undefined, i % 2 ? '#ffffff22' : '#20242c1c', 3); for (let k = 0; k < 5; k++) for (let b = 0; b < 9; b++) { const a = a0 + (k / 5) * TAU - b * 0.05; E(c, X + Math.cos(a) * RX * 0.66, FY + Math.sin(a) * RY * 0.66, 62, 31, 0, `rgba(24,27,33,${b ? 0.07 : 0.55})`); } c.restore(); E(c, X, FY, RX, RY, 0, undefined, '#ffffffaa', 5); E(c, X, FY, 150, 75, 0, LG(c, X - 150, FY - 60, X + 150, FY + 60, '#ff7a5a', '#c9341e', '#7a1c10'), '#15171b', 4); dk(FY - 120, 62, 30, 118, ['#3a404b', '#e8edf3', '#6a7482', '#c9d1da', '#2a2e36']); E(c, X, FY - 120, 62, 30, 0, '#c9d1da', '#15171b', 3); for (let k = 0; k < 3; k++) { const a = a0 + (k * TAU) / 3; L(c, [[X, FY - 120], [X + Math.cos(a) * 52, FY - 120 + Math.sin(a) * 25]], '#3a404b', 7); } R(c, X - 110, -20, 220, 190, 14, LG(c, X - 110, 0, X + 110, 0, '#4a515e', '#aab4c2', '#3a404b'), '#15171b', 5); R(c, X - 78, 166, 156, 40, 8, LG(c, X - 78, 0, X + 78, 0, '#7a2c1a', '#ff8f6a', '#7a2c1a'), '#15171b', 4); const pu = os(t, 4); G(c, X, 250, 190, '#8fc8ff', 0.3 + 0.3 * pu); for (let i = 0; i < 4; i++) { const u = fr(t * 4 + i / 4); E(c, X, 214 + u * 90, 66, 18, 0, undefined, `rgba(150,205,255,${0.7 * Math.sin(u * Math.PI)})`, 4); } c.beginPath(); c.ellipse(X, Y + 140, 580, 300, 0, 0.1, Math.PI - 0.1); c.strokeStyle = '#8f99a8'; c.lineWidth = 9; c.stroke(); GR(c, 0.06);
+};
+
+export const Z0161FlywheelVault: React.FC = () => {
+  const t = useT(), ref = useRef<HTMLCanvasElement>(null);
+  useLayoutEffect(() => {
+    const c = ref.current!.getContext('2d', {willReadFrequently: true})!;
+    c.setTransform(2, 0, 0, 2, 0, 0); c.lineCap = 'round'; c.lineJoin = 'round'; c.globalAlpha = 1;
+    draw(c, t);
+  });
+  return <canvas ref={ref} width={W * 2} height={H * 2} style={{width: W, height: H}} />;
+};
