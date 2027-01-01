@@ -1,0 +1,15 @@
+// @ts-nocheck
+import React from 'react';
+import {W, H, TAU, mulberry32} from '../lib';
+import {Scene, PI, sin, cos, abs, hypot, atan2, fr, rgb, LG, P, C, E, R, leaf, small, N, once, rn, hill, band, fill} from './G0801CaneRollers';
+
+/* kebun buah impresionis: ribuan sapuan berus */
+const TR = [[-60, 560, 430], [1990, 590, 450], [330, 520, 260], [1590, 525, 265], [560, 505, 165], [1365, 508, 168], [690, 498, 110], [1232, 499, 112], [775, 494, 76], [1146, 495, 78]];
+const PC = once(() => small(480, 270, (c) => { c.scale(0.25, 0.25); fill(c, LG(c, 0, 0, 0, 620, '#8f9fe0', '#c9bfee', '#fbe3b8', '#ffd98a')); band(c, (x) => 486 + 12 * hill(x, 3), '#9a8fd0', H); R(c, 0, 520, W, 600, LG(c, 0, 520, 0, H, '#b9d25a', '#7fb040', '#4f8a3a')); P(c, [[930, 500], [990, 500], [1330, 1090], [520, 1090]], LG(c, 0, 500, 0, H, '#ffe7ac', '#d9b0c9', '#a98fc9')); [...TR].reverse().forEach(([x, y, r]) => { E(c, x + (x < 960 ? 1 : -1) * r * 0.5, y + r * 0.62, r * 1.1, r * 0.16, '#5f56a8'); P(c, [[x - r * 0.08, y + r * 0.6], [x + r * 0.08, y + r * 0.6], [x + r * 0.05, y - r * 0.2], [x - r * 0.05, y - r * 0.2]], '#5b4a7a'); N(9, (i) => C(c, x + r * 0.55 * cos(i * 2.4), y - r * 0.42 + r * 0.36 * sin(i * 2.4), r * 0.46, ['#3f7f3f', '#5a9a3c', '#8fbf45', '#4a8a5a'][i % 4])); C(c, x + (x < 960 ? 1 : -1) * r * 0.3, y - r * 0.6, r * 0.34, '#dfe36a'); N(12, (i) => C(c, x + r * 0.8 * cos(i * 4.1) * ((i % 5) / 5 + 0.2), y - r * 0.4 + r * 0.6 * sin(i * 4.1) * ((i % 4) / 4 + 0.2), r * 0.055, '#e8503a')); }); }));
+const ang = (x, y) => { for (const [a, b, r] of TR) { const d = hypot(x - a, (y - b + r * 0.42) * 1.1); if (d < r) return atan2(y - b + r * 0.42, x - a) + PI / 2 + 0.4; } if (y < 500) return 0.25 * sin(x / 190 + y / 90) - 0.12; const v = atan2(y - 490, x - 960); return abs(x - 960) < (y - 480) * 0.7 ? v : v * 0.25 + (x < 960 ? 0.75 * PI : 0) + 0.1; };
+const ST = (n, seed, l) => once(() => { const r = mulberry32(seed); return N(n, () => { const x = r() * W, y = r() * H, p = PC()(x / 4, y / 4), g = () => (r() - 0.5) * 64, a = ang(x, y) + (r() - 0.5) * 0.35, k = l * (0.6 + r() * 0.8) * (0.55 + abs(y - 480) / 620); return [x, y, cos(a) * k, sin(a) * k, `rgb(${p[0] + g()},${p[1] + g()},${p[2] + g()})`, 3.5 + r() * 4 + abs(y - 480) / 200, r()]; }); });
+const S1 = ST(15000, 7, 24), S2 = ST(6500, 12, 19);
+const dab = (c, [x, y, u, v, k, w]) => { c.strokeStyle = k; c.lineWidth = w; c.beginPath(); c.moveTo(x - u, y - v); c.quadraticCurveTo(x + v * 0.2, y - u * 0.2, x + u, y + v); c.stroke(); };
+const BG = (c) => { fill(c, '#c9b6d9'); S1().forEach((s) => dab(c, s)); };
+const DRAW = (c, t) => { S2().forEach((s) => { const a = TAU * (t + s[6]), f = 0.55 * sin(a) + 0.15; c.globalAlpha = 0.5 + 0.5 * sin(TAU * (2 * t + s[6] * 3)); dab(c, [s[0] + s[2] * f, s[1] + s[3] * f, s[2], s[3], s[4], s[5]]); }); c.globalAlpha = 1; rn(150, 5).forEach((d) => { const u = fr(d.a + t), x = 560 + d.b * 800 + 60 * sin(TAU * (u + d.c)), y = 420 + u * 640; c.globalAlpha = sin(PI * u); leaf(c, x, y, TAU * (u * 2 + d.d), 14 + d.e * 10, 7, ['#ffe9a0', '#f7c9d9', '#dfe36a'][d.i % 3]); }); c.globalAlpha = 1; };
+export const G0956BrushOrchard = () => <Scene bg={BG} d={DRAW} />;
