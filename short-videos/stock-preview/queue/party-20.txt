@@ -39,3 +39,8 @@ C0997-PearlescentSwirl
 C0998-AuroraMesh
 C0999-IconLinePattern
 C1000-StreamerFrame
+C0962-GoldWireKnot
+C0971-SpiroBloom
+C0972-MoireSuns
+C0974-GlassPearls
+C0975-IrisZoom
