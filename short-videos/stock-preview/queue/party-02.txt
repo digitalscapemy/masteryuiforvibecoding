@@ -18,3 +18,13 @@ C0067-LeafBlower
 C0068-PoolFloaters
 C0069-HandFan
 C0070-ElevatorDoors
+C0071-PencilSharpener
+C0072-WindChimneys
+C0073-CuckooClock
+C0074-RaffleDrum
+C0075-FunnelCascade
+C0076-OpenBookRise
+C0077-TickerTapeCanyon
+C0078-TapStream
+C0079-SlingshotLaunch
+C0080-ToyCatapult

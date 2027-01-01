@@ -9,7 +9,7 @@ export const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
 export const cl = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 export const sm = (a: number, b: number, x: number) => { const k = cl((x - a) / (b - a)); return k * k * (3 - 2 * k); };
 const pc = new Map<string, number[]>();
-const P = (s: string) => { let v = pc.get(s); if (!v) { const h = s.length === 4 ? [...s.slice(1)].map((q) => q + q).join('') : s.slice(1); v = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16)); pc.set(s, v); } return v; };
+const P = (s: string) => { if (s[0] !== '#') return s.slice(5, -1).split(',').slice(0, 3).map(Number); let v = pc.get(s); if (!v) { const h = s.length === 4 ? [...s.slice(1)].map((q) => q + q).join('') : s.slice(1); v = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16)); pc.set(s, v); } return v; };
 /** Campur dua warna hex; k 0..1, al = alfa. */
 export const mix = (a: string, b: string, k: number, al = 1) => { const p = P(a), q = P(b); return `rgba(${p.map((v, i) => Math.round(lerp(v, q[i], cl(k)))).join(',')},${al})`; };
 /** Gelap (-1) atau cerah (+1). */
