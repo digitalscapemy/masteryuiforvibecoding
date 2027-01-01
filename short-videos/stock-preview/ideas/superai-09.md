@@ -1,0 +1,51 @@
+# superai-09: bahasa, pengetahuan, perpustakaan, buku, peta ilmu (Z0401–Z0450)
+- Z0401-OrbitLibrary: rak perpustakaan berbentuk gelang mengelilingi teras cahaya | gelang rak berputar | ruang gelap | serong atas | 3D canvas | biru malam, ambar | kiri atas
+- Z0402-BookLighthouse: rumah api dibina daripada timbunan buku | alur cahaya menyapu, ombak halaman bergolek | laut halaman | sisi | papercut | teal, krim, jingga | kanan
+- Z0403-SymbolTrain: kereta api mainan membawa blok bentuk | gerabak bergerak, roda berputar | bukit garis perenggan | sisi | flat vektor | kuning mustard, biru, merah bata | langit atas
+- Z0404-SpeechLoom: alat tenun menenun buih pertuturan jadi kain | torak ulang-alik, kain bergerak | bengkel | depan | tekstil | nila, koral, gading | atas
+- Z0405-SymbolPond: simbol abstrak menitis ke kolam jadi riak | titisan jatuh, riak berkembang | kolam berkabus | serong | dakwat ink wash | hitam kelabu, merah cop | kanan atas
+- Z0406-PageSphere: halaman terbang dari buku terbuka membentuk sfera | halaman berputar naik dan kembali | meja gelap | depan | 3D canvas | krim, biru gelap | kiri
+- Z0407-LibraryTortoise: kura-kura gergasi membawa perpustakaan di cengkerang | kaki melangkah, cahaya tingkap berkelip | padang | sisi | ukiran kayu | hitam, krim, merah | kanan atas
+- Z0408-CardCatalog: almari laci katalog kayu | laci terbuka bergilir, cahaya keluar | bilik arkib | depan | fotorealistik gradient | walnut, loyang, ambar | bawah kanan
+- Z0409-ShelfRetriever: robot rel mengambil buku dari gudang rak | troli bergerak, buku dihantar | gudang | isometrik | isometrik | putih, ungu, kuning | kiri atas
+- Z0410-SpiralTower: menara lingkaran bahasa dengan tingkat berwarna | bola cahaya mendaki lingkaran | dataran | depan | low-poly | terakota, turquoise, pasir | kiri
+- Z0411-TranslationBridge: bentuk bulat menyeberang jambatan jadi bentuk segi | bentuk bergerak dan bertukar | dua tebing | sisi | papercut | merah jambu, hijau botol, krim | atas
+- Z0412-TopicIslands: kepulauan topik sebagai peta kontur | kontur bernafas, laluan bot bergerak | laut | atas | peta topografi | hijau pudar, biru laut | kiri bawah
+- Z0413-HeronScribe: burung pucung menulis corak dengan paruh berdakwat | leher menunduk, garis dakwat mengalir | tepi air | sisi | gouache | biru kelabu, peach, dakwat | atas kiri
+- Z0414-RotaryPress: mesin cetak silinder mencetak corak bentuk | silinder berputar, jalur kertas berjalan | bengkel cetak | sisi | cetakan retro | krim, oren, biru pudar | atas
+- Z0415-CelestialIndex: carta bintang ilmu, objek dihubung garis | cincin carta berputar, bintang berkelip | langit | atas | ukiran tembaga | biru tua, emas | tengah kosong
+- Z0416-HoneycombShelves: rak heksagon berisi buku | sel menyala bergilir, buku keluar masuk | dinding | depan | flat vektor | madu, arang, putih | kanan
+- Z0417-AttentionArcs: lengkung perhatian menghubung bar perkataan | lengkung menyala ikut fokus | latar putih | depan | infografik minimal | putih, kobalt, koral | atas
+- Z0418-EmbeddingCloud: awan titik makna berkelompok | awan berputar, kelompok berdenyut | ruang gelap | depan | awan titik | hitam, lima warna | sudut kiri
+- Z0419-PaperWhale: ikan paus lipatan halaman buku berenang | ekor dan sirip melambai | laut kertas | sisi | origami | putih, biru pucat | kanan atas
+- Z0420-KnowledgeWell: perigi menimba cahaya dari lapisan buku bawah tanah | baldi naik turun, takal berputar | keratan tanah | sisi | keratan rentas | tanah, teal, kuning | langit kanan
+- Z0421-InkwellBloom: bekas dakwat menumbuhkan bunga | tangkai tumbuh, kelopak kembang | meja | depan | risograph | merah jambu, hijau, biru | kiri
+- Z0422-ShelfElevator: lif di perpustakaan tinggi | lif naik turun, lampu berkelip | dewan buku | depan | pixel art | ungu, ambar, hijau | kanan
+- Z0423-TabletScan: papan batu berukir corak diimbas cahaya | garis cahaya menyapu, ukiran menyala | gua | depan | ukiran batu timbul | batu pasir, cyan | kiri
+- Z0424-ScrollRiver: skrol panjang terbuka menjadi sungai | arus mengalir, bot hanyut | lembah | serong | cat air | hijau lumut, biru, peach | langit
+- Z0425-LibraryOwl: burung hantu mekanikal di atas buku | mata berputar, kepala menoleh | bilik gelap | depan | scratchboard | hitam, putih, jingga | kiri
+- Z0426-AccordionAtlas: atlas lipatan akordion terbuka jadi gunung | lipatan buka tutup, awan kertas | meja | serong depan | kertas pop-up | pastel, merah | atas
+- Z0427-SentenceMachine: mesin tatabahasa dengan dram, tali sawat dan bentuk | gear berputar, bentuk diproses | pelan | sisi | blueprint | biru, putih | kanan atas
+- Z0428-MemoryPalace: lorong gerbang tak berkesudahan dengan objek dalam ceruk | kamera maju | istana | perspektif satu titik | 3D canvas | peach, ungu, emas | tengah
+- Z0429-PhoneticStrings: gelombang bunyi dibina daripada benang dan paku | benang menggelombang | papan kayu | depan | seni benang | nila, neon lembut, kayu | bawah
+- Z0430-SummaryFunnel: ratusan helaian masuk corong jadi satu kad bercahaya | helaian berpusar, kad keluar | studio | depan | claymation | lilac, kuning, putih | kanan
+- Z0431-RotaryIndex: indeks kad berputar | kad berselak mengelilingi gandar | meja | sisi makro | fotorealistik gradient | krom, krim, merah | kiri
+- Z0432-CampfireTales: asap unggun membentuk kapal, istana dan paus | asap naik, api menari | hutan malam | depan | gouache | nila, jingga | kiri kanan atas
+- Z0433-DandelionSymbols: dandelion menerbangkan benih simbol | benih lepas dan hanyut | padang | sisi dekat | line art botani | krim, hijau tua, emas | kanan
+- Z0434-MosaicPen: mata pena melukis ombak | jubin ombak menyala mengikut pena | dinding | depan | mozek | biru, emas, gading | atas
+- Z0435-BookEqualizer: barisan buku turun naik seperti equaliser | buku melonjak | rak | depan | bauhaus | merah, kuning, biru, krim | atas
+- Z0436-ArchiveNautilus: cengkerang nautilus, setiap bilik menyimpan buku dan skrol | cahaya bergerak dari bilik ke bilik | latar kertas | keratan | keratan rentas | gading, koral, teal | kiri
+- Z0437-ToucanDialogue: dua tukan mekanikal bertukar buih warna | paruh bergerak, buih terbang | dahan tropika | sisi | flat vektor | hitam, jingga, turquoise | atas
+- Z0438-ParterreOfIdeas: taman formal sebagai peta ilmu | cahaya berjalan di laluan, air pancut | taman istana | atas | peta taman | hijau, batu, ros | kanan
+- Z0439-TactileDots: medan titik timbul beralun untuk dibaca sentuhan | titik naik turun ikut gelombang | panel | serong | neumorphic | kelabu cerah, peach | atas
+- Z0440-BookmarkRibbons: reben penanda mengalir dari buku gergasi | reben beralun | studio | depan | sutera gradient | merah wain, emas, ros | kiri
+- Z0441-CodexExploded: buku diurai: kulit, tulang, halaman, cip | lapisan berpisah dan bercantum | studio | isometrik | exploded view | putih, kobalt, tembaga | kanan
+- Z0442-FilingsSketch: magnet melukis bentuk dengan serbuk besi | magnet bergerak, duri serbuk bangun | papan putih | atas | serbuk besi | putih, grafit, merah | kanan
+- Z0443-StudyWindow: tingkap gerbang dengan glob, pena dan pelita | cahaya bergerak di kaca | dinding gelap | depan | kaca warna | delima, nilam, ambar | sisi
+- Z0444-NeonPages: buku terbuka tiub neon berselak | halaman neon berganti nyala | dinding bata | depan | neon | magenta, cyan, bata gelap | atas
+- Z0445-StitchedAtlas: peta dunia ilmu daripada jahitan | benang dijahit sepanjang laluan | kain linen | atas | sulaman | linen, merah, hijau, biru | bawah
+- Z0446-ChalkProof: bukti geometri dilukis sendiri dengan kapur | garis dan bulatan dilukis, dipadam | papan hijau | depan | papan kapur | hijau gelap, putih, kuning | kanan
+- Z0447-QuillComet: pena bulu meluncur sebagai komet | ekor dakwat bintang beralun | langit malam | sisi | gradient fantasi | ungu, emas, pink | bawah kiri
+- Z0448-MicrofilmReader: gegelung mikrofilem melalui kanta | gegelung berputar, bingkai bergerak | arkib | depan | vintaj sepia | sepia, hijau botol | atas
+- Z0449-ForestLibrary: pokok gergasi berongga dengan rak lingkaran | daun gugur, lampu turun naik | hutan | keratan depan | buku cerita | hijau, emas, ungu | kiri
+- Z0450-SynonymTiles: jubin bertukar antara bentuk berkaitan | jubin berputar dan berubah bentuk | grid | depan | bauhaus | putih gading, hitam, merah, biru | bar kanan

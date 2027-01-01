@@ -1,0 +1,51 @@
+# superai-10: penglihatan, pendengaran, deria mesin (Z0451–Z0500)
+- Z0451-CompoundEye: mata majmuk mesin, setiap faset melihat bunga berlainan | faset menyala beralun | makro | dekat | makro gradient | hijau zamrud, magenta | kanan
+- Z0452-HairCellMeadow: padang bulu deria yang melentur oleh bunyi | gelombang melentur bulu, hujung menyala | mikroskopik | serong | 3D canvas | tembaga, biru | langit
+- Z0453-LidarCavern: gua stalaktit sebagai awan titik | satah imbasan menyapu, kamera beralun | gua | dalam | awan titik | hitam, hijau ke ungu | tengah
+- Z0454-EdgeWiper: bekas buah dan jag ditukar jadi garis tepi | bar menyapu, sebelah lukisan sebelah garis | meja | depan | lukisan lawan garis | oker, zaitun, putih | atas
+- Z0455-FruitFrames: kotak pengesanan mengikuti buah atas tali sawat | buah bergerak, kotak mengunci | kilang | sisi | flat vektor | pudina, jingga, merah | atas
+- Z0456-SonarManta: pari robot memancar gelombang sonar | sayap mengepak, gelang gema | laut dalam | atas serong | gradient fantasi | biru dalam, cyan | kiri atas
+- Z0457-PressureSkin: kulit sensor memetakan tekanan bola bergolek | bola bergerak, tiang turun | makmal | isometrik | isometrik | ungu ke kuning | kiri atas
+- Z0458-ScentRibbons: hidung elektronik menghidu bunga ros | pita bau mengalir ke sensor | latar krim | sisi | botani vintaj | krim, merah, hijau | kanan atas
+- Z0459-ThermalFox: musang dilihat kamera terma di salji | musang berjalan, haba berdenyut | salji malam | sisi | peta terma | ungu, jingga, kuning | atas
+- Z0460-KernelWindow: tetingkap kernel meluncur atas imej piksel | tetingkap bergerak, peta ciri terisi | ruang kosong | isometrik | isometrik | arang, limau, putih | kanan
+- Z0461-FeatureStack: lapisan dari garis ke rama-rama lengkap | lapisan bernafas, cahaya menembusi | studio | serong | exploded view | putih, biru, oren | kiri
+- Z0462-OrigamiBat: kelawar origami menghantar gema | sayap mengepak, lengkung gema berbalik | bulan | depan | origami | ungu, kelabu, kuning | sudut
+- Z0463-SpectrogramRidge: gunung spektrogram bunyi | rabung bergerak ke depan | ruang gelap | perspektif | garis rabung | hitam, putih, merah | langit
+- Z0464-ApertureGalaxy: bilah apertur membuka kepada galaksi | bilah buka tutup, galaksi berputar | studio | depan | fotorealistik gradient | titanium, ungu, biru | tepi
+- Z0465-SegmentStreet: jalan bandar diwarnakan ikut kelas objek | kereta bergerak, sempadan warna menyapu | jalan | depan | flat vektor | pastel, warna tepu | langit
+- Z0466-TasteChip: lima titisan rasa jatuh atas cip perasa | titisan jatuh, petak berubah warna | dapur makmal | serong | claymation | pink, kuning, pudina | atas
+- Z0467-FlowField: medan anak panah aliran optik mengikuti daun berpusar | anak panah berpusing, daun hanyut | latar cerah | atas | medan vektor | krim, teal, karat | sudut
+- Z0468-TwinPeriscopes: dua periskop melihat satu pulau dalam 3D | periskop menoleh, ombak | laut | sisi | poster retro | teal, merah, krim | atas
+- Z0469-SpiderEightEyes: labah-labah pelompat robot dengan lapan kanta | kanta berputar dan memfokus | dahan | depan dekat | gouache | pirus, jingga, magenta | atas
+- Z0470-ConchReceiver: cengkerang kerang dengan litar mendengar laut | gelombang masuk lingkaran, cahaya bergerak | pantai | sisi | ukiran tembaga | krim, sepia, biru | kiri
+- Z0471-PoseHorse: kuda berlari dengan titik sendi dan rangka | kaki berlari, titik berkesan | padang kelabu | sisi | line art | putih, hitam, hijau terang | atas
+- Z0472-EventHummingbird: burung kelip-kelip dilihat kamera peristiwa | titik perubahan di sayap sahaja | gelap | sisi | pointillisme | hitam, merah, biru | kiri
+- Z0473-WhiskerMouse: tikus robot meraba dinding dengan misai | misai membengkok, roda bergerak | lorong kertas | sisi | papercut | kelabu, pink, mustard | atas
+- Z0474-GroundHorn: corong pendengar di atas tanah mendengar lapisan bumi | gelombang naik, batu bergetar | padang | keratan | keratan rentas | oker, maroon, biru | langit
+- Z0475-MagnetPigeon: merpati melihat garis medan magnet | sayap mengepak, garis medan mengalir | langit | sisi | woodblock | biru indigo, krim, merah | kiri atas
+- Z0476-UltravioletMeadow: padang bunga bertukar dari warna biasa ke ultraungu | tirai cahaya menyapu, bunga bergoyang | padang | sisi | flat gradient | kuning, hijau, ungu elektrik | langit
+- Z0477-LensExploded: mata mesin diurai kepada kanta, penapis dan sensor | komponen berpisah, sinar lalu | studio | sisi | exploded view | putih, grafit, hijau kaca | atas
+- Z0478-MicArray: tatasusunan mikrofon mengesan jangkrik berpindah | alur berpusing mengikut sumber | bumbung | isometrik | isometrik | biru pucat, koral | kanan atas
+- Z0479-GalleryGaze: peta haba perhatian di atas lukisan pemandangan | titik haba merayau | galeri | depan | fotorealistik gradient | dinding hijau tua, emas | kanan
+- Z0480-SuperResolution: istana kasar menjadi halus lapisan demi lapisan | piksel mengecil dan membesar | bukit | depan | pixel art | peach, ungu, teal | langit
+- Z0481-RetinaLayers: lapisan retina silikon, batang dan kon | foton jatuh, isyarat mengalir | mikroskopik | keratan | ilustrasi saintifik | merah jambu, biru, kuning | atas
+- Z0482-KnifeFish: ikan pisau elektrik dengan garis medan | sirip beralun, garis medan berdenyut | sungai gelap | sisi | line art bercahaya | hitam kehijauan, kuning | atas
+- Z0483-HazeCaravan: kanta menembusi ribut pasir menampakkan karavan | bulatan jelas bergerak, pasir bertiup | gurun | sisi | poster gradient | pasir, biru langit | atas
+- Z0484-HydrophoneBuoy: boya hidrofon mendengar paus | boya terapung, gelombang lagu | laut | keratan | cat air | biru, hijau laut, kuning | kiri
+- Z0485-DishGarden: piring radar mekar seperti bunga mengikut langit | piring menoleh serentak | bukit | serong | low-poly | putih, hijau, pink senja | langit
+- Z0486-SwatchReader: kepala sensor membaca jalur warna | kepala bergerak, graf berubah | latar putih | depan | gaya swiss | putih, hitam, spektrum | bawah
+- Z0487-PhotonWells: foton jatuh ke telaga piksel sensor | foton jatuh, telaga terisi | mikroskopik | isometrik | isometrik | nila, pink, emas | atas
+- Z0488-ChladniSand: corak pasir getaran pada plat logam | pasir berpindah antara corak | makmal gelap | atas serong | simulasi zarah | tembaga hitam, pasir | kiri
+- Z0489-CanyonEcho: gelang bunyi memantul di ngarai berlapis | lapisan kertas bergema warna | ngarai | depan | papercut | jingga, merah, ungu | tengah atas
+- Z0490-WebListener: labah-labah robot merasa getaran jaring berembun | getaran merambat, embun berkilau | subuh | depan | dakwat ink wash | kelabu biru, perak | kanan
+- Z0491-ReefScanner: kapal selam kecil memetakan terumbu karang | jalur imbasan bergerak, warna analisis muncul | terumbu | atas | pemetaan atas | turquoise, koral, magenta | kanan bawah
+- Z0492-GlassIris: iris mata kaca warna berputar | panel iris berputar, pupil mengembang | dinding | depan | kaca warna | nilam, hijau, emas | sisi
+- Z0493-NeonTuner: penala isyarat dengan tiub neon gelombang | gelombang neon bertukar frekuensi | dinding konkrit | depan | neon | oren, biru, kelabu | atas
+- Z0494-PeacockSensors: bulu merak bersulam dengan mata sensor | mata bulu berkelip, bulu beralun | kain satin | depan | sulaman | biru merak, emas, hijau | bawah
+- Z0495-KnittedSound: kain kait yang coraknya mengikut gelombang bunyi | jahitan berubah warna beralun | kain | dekat | kait | krim, merah bata, hijau pain | tiada
+- Z0496-FruitSlices: delima diimbas hirisan demi hirisan | satah imbasan turun, hirisan terpapar | latar gelap | serong | volumetrik | delima, cyan, hitam | kanan
+- Z0497-IllusionRings: cincin ilusi optik menguji mata mesin | jubin cincin berputar berlawanan | latar | depan | op art | hitam, putih, kuning | sudut
+- Z0498-NormalMapElephant: gajah poligon diwarna ikut arah permukaan | gajah berputar | ruang kosong | depan | low-poly | lilac, hijau, pink | kiri
+- Z0499-GlassHarp: gelas air beresonans dan dibaca sensor | permukaan air beriak, gelombang udara | meja | depan | fotorealistik gradient | kaca, maroon, emas | atas
+- Z0500-MimosaTouch: daun semalu menguncup bila disentuh titisan | daun lipat buka berantai | latar lembut | depan | cat air | hijau, ros, krim | kiri

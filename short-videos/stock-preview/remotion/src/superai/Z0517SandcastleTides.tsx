@@ -1,0 +1,45 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W, mulberry32, pulse, useT, wave} from '../lib';
+
+const RGB = (h: string) => { const s = h.slice(1), f = s.length === 3 ? s.replace(/./g, '$&$&') : s; return [0, 2, 4].map((i) => parseInt(f.slice(i, i + 2), 16)); };
+const clamp = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ss = (a: number, b: number, x: number) => { const k = clamp((x - a) / (b - a)); return k * k * (3 - 2 * k); };
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const al = (h: string, a: number) => `rgba(${RGB(h).join(',')},${clamp(a)})`;
+const stops = (g: any, s: any[]) => { s.forEach((v, i) => (Array.isArray(v) ? g.addColorStop(v[0], v[1]) : g.addColorStop(i / (s.length - 1), v))); return g; };
+const lin = (c: any, x0: number, y0: number, x1: number, y1: number, ...s: any[]) => stops(c.createLinearGradient(x0, y0, x1, y1), s);
+const rad = (c: any, x: number, y: number, r: number, ...s: any[]) => stops(c.createRadialGradient(x, y, 0, x, y, r), s);
+const fill = (c: any, f: any) => { c.fillStyle = f; c.fillRect(0, 0, W, H); };
+const paint = (c: any, f?: any, s?: any, w = 2) => { if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const poly = (c: any, p: any[], f?: any, s?: any, w?: number) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.closePath(); paint(c, f, s, w); };
+const line = (c: any, p: any[], s: any, w = 2) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); paint(c, null, s, w); };
+const circ = (c: any, x: number, y: number, r: number, f?: any, s?: any, w?: number) => { c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); paint(c, f, s, w); };
+const ell = (c: any, x: number, y: number, rx: number, ry: number, a = 0, f?: any, s?: any, w?: number) => { c.beginPath(); c.ellipse(x, y, Math.max(0, rx), Math.max(0, ry), a, 0, TAU); paint(c, f, s, w); };
+const arc = (c: any, x: number, y: number, r: number, a: number, b: number, s: any, w = 2) => { c.beginPath(); c.arc(x, y, Math.max(0, r), a, b); paint(c, null, s, w); };
+const rr = (c: any, x: number, y: number, w: number, h: number, r: number, f?: any, s?: any, lw?: number) => { c.beginPath(); c.roundRect(x, y, w, h, r); paint(c, f, s, lw); };
+const path = (c: any, d: string, f?: any, s?: any, w = 2) => { const p = new Path2D(d); if (f) { c.fillStyle = f; c.fill(p); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(p); } };
+const at = (c: any, x: number, y: number, r: number, s: any, fn: () => void) => { c.save(); c.translate(x, y); if (r) c.rotate(r); if (Array.isArray(s)) c.scale(s[0], s[1]); else if (s !== 1) c.scale(s, s); fn(); c.restore(); };
+const sh = (c: any, x: number, y: number, rx: number, ry: number, a = 0.35, h = '#000000') => at(c, x, y, 0, [1, ry / rx], () => { c.fillStyle = rad(c, 0, 0, rx, al(h, a), [0.5, al(h, a * 0.6)], al(h, 0)); c.fillRect(-rx, -rx, rx * 2, rx * 2); });
+const grain = (c: any, n: number, h: string, a: number, z = 1.4, seed = 7) => { const r = mulberry32(seed); for (let i = 0; i < n; i++) { c.fillStyle = al(h, a * r()); c.fillRect(r() * W, r() * H, z * (0.5 + r()), z * (0.5 + r())); } };
+const Scene: React.FC<{bg: (c: any) => void; draw: (c: any, t: number) => void}> = ({bg, draw}) => {
+  const t = useT(), a = useRef<HTMLCanvasElement>(null), b = useRef<HTMLCanvasElement>(null);
+  const begin = (r: any) => { const c = r.current.getContext('2d', {willReadFrequently: true}); c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); c.lineJoin = 'round'; c.lineCap = 'round'; return c; };
+  useLayoutEffect(() => bg(begin(a)), [bg]);
+  useLayoutEffect(() => draw(begin(b), t), [draw, t]);
+  return <AbsoluteFill>{[a, b].map((r, i) => <canvas key={i} ref={r} width={W * 2} height={H * 2} style={{position: 'absolute', width: W, height: H}} />)}</AbsoluteFill>;
+};
+
+/** istana pasir makin kukuh setiap ombak; ombak datang, istana berubah. Teknik: gouache. */
+const BG = (c: any) => { fill(c, lin(c, 0, 0, 0, 420, '#7fc8e8', '#f8ecd4')); circ(c, 1520, 170, 70, '#fff6d8'); const r = mulberry32(3); for (let i = 0; i < 60; i++) ell(c, r() * W, r() * 330, 90 + r() * 180, 9 + r() * 20, 0, al(['#ffffff', '#f8c8b0', '#a8d8ec'][i % 3], 0.24)); c.fillStyle = lin(c, 0, 400, 0, 620, '#3f9fc0', '#6fc8c8'); c.fillRect(0, 400, W, 260); for (let i = 0; i < 120; i++) ell(c, r() * W, 410 + r() * 170, 30 + r() * 90, 2 + r() * 3, 0, al(r() > 0.5 ? '#ffffff' : '#2a7a9a', 0.3)); c.fillStyle = lin(c, 0, 560, 0, H, '#f0d8a0', '#d8b070'); c.beginPath(); c.moveTo(0, 610); c.quadraticCurveTo(960, 540, W, 600); c.lineTo(W, H); c.lineTo(0, H); c.fill(); for (let i = 0; i < 260; i++) { const y = 610 + r() * 460; ell(c, r() * W, y, 24 + r() * 90, 3 + r() * 8, 0, al(['#f8e8bc', '#c89a58', '#e8c484'][i % 3], 0.3)); } grain(c, 9000, '#8a6430', 0.25, 2.4); };
+const SA = ['#f0cf8e', '#d8ac66', '#b8864a'];
+const cas = (c: any, L: number, g: number, t: number) => { // L tahap 0..3, g naik 0..1, tapak di 0,0
+  const tw = (x: number, w: number, h: number, sp: boolean) => { const H2 = h * g; poly(c, [[x - w * 1.12, 8], [x - w, -H2], [x + w, -H2], [x + w * 1.12, 8]], lin(c, x - w, 0, x + w, 0, SA[0], [0.45, SA[1]], SA[2])); for (let i = 0; i < 4; i++) rr(c, x - w + i * (w * 2 / 3.6), -H2 - 20 * g, w * 0.34, 24 * g, 2, i < 2 ? SA[0] : SA[1]); for (let i = 1; i < H2 / 34; i++) for (let k = 0; k < 3; k++) line(c, [[x - w * 0.8 + k * w * 0.6 + (i % 2) * w * 0.2, -i * 34], [x - w * 0.5 + k * w * 0.6 + (i % 2) * w * 0.2, -i * 34]], al('#8a6030', 0.4), 3); if (h > 130 && g > 0.6) rr(c, x - 11, -H2 + 40, 22, 38, [11, 11, 2, 2] as any, '#7a5228'); if (sp) { poly(c, [[x - w * 1.1, -H2 - 8], [x, -H2 - 110 * g], [x + w * 1.1, -H2 - 8]], lin(c, x - w, 0, x + w, 0, '#f08a6a', '#c8503a')); line(c, [[x, -H2 - 108 * g], [x, -H2 - 170 * g]], '#8a6030', 5); poly(c, [[x, -H2 - 168 * g], [x + 54 * g + 6 * wave(t, 6), -H2 - 150 * g], [x, -H2 - 130 * g]], '#2fa8b8'); } }; const wl = (x0: number, x1: number, h: number) => { const H2 = h * g; poly(c, [[x0, 8], [x0, -H2], [x1, -H2], [x1, 8]], lin(c, x0, 0, x1, 0, SA[0], SA[1])); for (let x = x0; x < x1 - 10; x += 38) rr(c, x + 4, -H2 - 15 * g, 22, 18 * g, 2, SA[0]); }; if (L === 0) { tw(0, 60, 90, false); } else if (L === 1) { wl(-120, 120, 70); tw(-130, 44, 120, false); tw(130, 44, 120, false); } else if (L === 2) { tw(0, 64, 220, true); wl(-180, 180, 96); tw(-190, 50, 160, false); tw(190, 50, 160, false); path(c, `M-34 8 L-34 ${-44 * g} Q0 ${-86 * g} 34 ${-44 * g} L34 8Z`, '#7a5228'); } else { tw(-90, 46, 280, true); tw(90, 46, 280, true); tw(0, 66, 350, true); wl(-260, 260, 112); tw(-270, 56, 210, true); tw(270, 56, 210, true); path(c, `M-38 8 L-38 ${-50 * g} Q0 ${-98 * g} 38 ${-50 * g} L38 8Z`, '#7a5228'); for (let i = 0; i < 9; i++) if (Math.abs(i - 4) > 0) circ(c, -232 + i * 58, -26 * g, 12 * g, i % 2 ? '#f8f0e0' : '#f0a890'); } };
+const DR = (c: any, t0: number) => {
+  const t = fr(t0 + .9);
+  const q = fr(t) * 4, L = Math.floor(q), u = q - L, g = ss(0.06, 0.34, u) * (1 - ss(0.8, 0.94, u) * [0.96, 0.96, 0.96, 0.96][L]), ti = Math.max(pulse(u, 0.86, 0.15), pulse(u + 1, 0.86, 0.15), pulse(u - 1, 0.86, 0.15)); sh(c, 900, 880, 420 * (0.3 + 0.24 * L), 40, 0.3, '#5a3a10'); at(c, 860, 870, 0, 1, () => { ell(c, 0, 12, 130 + L * 70, 26, 0, SA[1]); cas(c, L, Math.max(0.04, g), t); });
+  // baldi & sekop mengikut
+  at(c, 1480, 850, 0, 1, () => { sh(c, 20, 44, 110, 20, 0.35, '#5a3a10'); poly(c, [[-72, -60], [72, -60], [54, 44], [-54, 44]], lin(c, -72, 0, 72, 0, '#f48a6a', '#c8503a')); ell(c, 0, -60, 72, 17, 0, '#8a2f20'); ell(c, 0, -58, 60, 12, 0, SA[0]); arc(c, 0, -60, 72, Math.PI * 1.1, Math.PI * 1.9, '#f8f0e0', 8); at(c, 150, 26, -0.5 + 0.1 * wave(t, 4), 1, () => { rr(c, -8, -120, 16, 110, 6, '#2fa8b8'); path(c, 'M-28 -14 L28 -14 Q30 40 0 56 Q-30 40 -28 -14Z', '#3fc0d0'); rr(c, -24, -134, 48, 18, 8, '#2fa8b8'); }); });
+  const y0 = 650 + ti * 290; c.beginPath(); c.moveTo(0, 590); for (let x = 0; x <= W; x += 14) c.lineTo(x, y0 + 18 * Math.sin((x / W) * TAU * 3 + TAU * t * 2) + 9 * Math.sin((x / W) * TAU * 8 - TAU * t * 4) - 60 * (1 - ti) * (x / W)); c.lineTo(W, 560); c.closePath(); c.fillStyle = lin(c, 0, 560, 0, y0 + 30, al('#6fc8c8', 0.15), [0.6, al('#8fdcd8', 0.6)], al('#c8f0ec', 0.75)); c.fill(); for (let m = 0; m < 2; m++) line(c, Array.from({length: 138}, (_, i) => { const x = i * 14; return [x, y0 - m * 22 + 18 * Math.sin((x / W) * TAU * 3 + TAU * t * 2) + 9 * Math.sin((x / W) * TAU * 8 - TAU * t * 4) - 60 * (1 - ti) * (x / W)]; }), al('#ffffff', 0.95 - m * 0.5), 15 - m * 7); for (let i = 0; i < 50; i++) { const r = mulberry32(i + 9), x = r() * W; circ(c, x, y0 - r() * 46 + 18 * Math.sin((x / W) * TAU * 3 + TAU * t * 2), 3 + r() * 7, al('#ffffff', 0.6)); } for (let i = 0; i < 3; i++) { const v = fr(t + i / 3), x = -60 + v * 2040; path(c, `M${x} ${110 + i * 60} q20 ${-24 + 8 * wave(t, 8, i / 3)} 40 0 q20 ${-24 + 8 * wave(t, 8, i / 3)} 40 0`, null, '#5a6a7a', 5); }
+};
+export const Z0517SandcastleTides: React.FC = () => <Scene bg={BG} draw={DR} />;

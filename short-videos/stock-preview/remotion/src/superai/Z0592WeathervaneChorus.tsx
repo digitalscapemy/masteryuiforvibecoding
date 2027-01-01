@@ -1,0 +1,40 @@
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill} from 'remotion';
+import {H, TAU, W, mulberry32, useT, wave} from '../lib';
+
+const RGB = (h: string) => { const s = h.slice(1), f = s.length === 3 ? s.replace(/./g, '$&$&') : s; return [0, 2, 4].map((i) => parseInt(f.slice(i, i + 2), 16)); };
+const clamp = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const fr = (x: number) => ((x % 1) + 1) % 1;
+const mix = (a: string, b: string, k: number) => { const p = RGB(a), q = RGB(b), j = clamp(k); return '#' + p.map((v, i) => Math.round(v + (q[i] - v) * j).toString(16).padStart(2, '0')).join(''); };
+const al = (h: string, a: number) => `rgba(${RGB(h).join(',')},${clamp(a)})`;
+const stops = (g: any, s: any[]) => { s.forEach((v, i) => (Array.isArray(v) ? g.addColorStop(v[0], v[1]) : g.addColorStop(i / (s.length - 1), v))); return g; };
+const lin = (c: any, x0: number, y0: number, x1: number, y1: number, ...s: any[]) => stops(c.createLinearGradient(x0, y0, x1, y1), s);
+const fill = (c: any, f: any) => { c.fillStyle = f; c.fillRect(0, 0, W, H); };
+const paint = (c: any, f?: any, s?: any, w = 2) => { if (f) { c.fillStyle = f; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+const poly = (c: any, p: any[], f?: any, s?: any, w?: number) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); c.closePath(); paint(c, f, s, w); };
+const line = (c: any, p: any[], s: any, w = 2) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); paint(c, null, s, w); };
+const circ = (c: any, x: number, y: number, r: number, f?: any, s?: any, w?: number) => { c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); paint(c, f, s, w); };
+const ell = (c: any, x: number, y: number, rx: number, ry: number, a = 0, f?: any, s?: any, w?: number) => { c.beginPath(); c.ellipse(x, y, Math.max(0, rx), Math.max(0, ry), a, 0, TAU); paint(c, f, s, w); };
+const arc = (c: any, x: number, y: number, r: number, a: number, b: number, s: any, w = 2) => { c.beginPath(); c.arc(x, y, Math.max(0, r), a, b); paint(c, null, s, w); };
+const rr = (c: any, x: number, y: number, w: number, h: number, r: number, f?: any, s?: any, lw?: number) => { c.beginPath(); c.roundRect(x, y, w, h, r); paint(c, f, s, lw); };
+const path = (c: any, d: string, f?: any, s?: any, w = 2) => { const p = new Path2D(d); if (f) { c.fillStyle = f; c.fill(p); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(p); } };
+const at = (c: any, x: number, y: number, r: number, s: any, fn: () => void) => { c.save(); c.translate(x, y); if (r) c.rotate(r); if (Array.isArray(s)) c.scale(s[0], s[1]); else if (s !== 1) c.scale(s, s); fn(); c.restore(); };
+const drop = (c: any, a = 0.35, b = 18, x = 6, y = 10, h = '#000000') => { c.shadowColor = al(h, a); c.shadowBlur = b * 2; c.shadowOffsetX = x * 2; c.shadowOffsetY = y * 2; };
+const undrop = (c: any) => { c.shadowColor = 'transparent'; c.shadowBlur = 0; c.shadowOffsetX = 0; c.shadowOffsetY = 0; };
+const gear = (x: number, y: number, n: number, R: number, d: number, a = 0) => Array.from({length: n * 4}, (_, i) => { const u = a + ((Math.floor(i / 4) + [0, 0.2, 0.5, 0.7][i % 4]) * TAU) / n, r = i % 4 === 1 || i % 4 === 2 ? R : R - d; return [x + Math.cos(u) * r, y + Math.sin(u) * r]; });
+const Scene: React.FC<{bg: (c: any) => void; draw: (c: any, t: number) => void}> = ({bg, draw}) => {
+  const t = useT(), a = useRef<HTMLCanvasElement>(null), b = useRef<HTMLCanvasElement>(null);
+  const begin = (r: any) => { const c = r.current.getContext('2d', {willReadFrequently: true}); c.setTransform(2, 0, 0, 2, 0, 0); c.clearRect(0, 0, W, H); c.lineJoin = 'round'; c.lineCap = 'round'; return c; };
+  useLayoutEffect(() => bg(begin(a)), [bg]);
+  useLayoutEffect(() => draw(begin(b), t), [draw, t]);
+  return <AbsoluteFill>{[a, b].map((r, i) => <canvas key={i} ref={r} width={W * 2} height={H * 2} style={{position: 'absolute', width: W, height: H}} />)}</AbsoluteFill>;
+};
+
+/** penunjuk angin di bumbung bergerak beralun; anak panah menoleh berantai. Teknik: kertas berlapis. */
+const BG = (c: any) => { fill(c, lin(c, 0, 0, 0, H, '#b8a0d8', [0.4, '#f0b0c0'], [0.7, '#ffd0a8'], '#ffe4c0')); drop(c, 0.14, 26, 0, 8, '#6a3a5a'); circ(c, 1380, 400, 140, '#fff0c8'); undrop(c); const row = (y: number, k: string, sd: number, n: number) => { const r = mulberry32(sd); drop(c, 0.22, 24, 0, -4, '#4a2a5a'); c.beginPath(); c.moveTo(-20, H); let x = -20; for (let i = 0; i < n; i++) { const w = (W + 60) / n, h = y - r() * 130, g = 50 + r() * 60; c.lineTo(x, h); c.lineTo(x + w / 2, h - g); c.lineTo(x + w, h); x += w; } c.lineTo(W + 20, H); c.fillStyle = k; c.fill(); undrop(c); }; row(640, '#d8a0c0', 3, 12); row(760, '#b880b0', 6, 10); };
+const HS2 = [[130, 770, 260, 0], [400, 690, 250, 1], [660, 800, 250, 2], [930, 660, 270, 3], [1210, 780, 260, 4], [1480, 690, 250, 5], [1760, 790, 290, 6]] as any[];
+const TP_ = (c: any, k: number) => { const K = '#4a3468'; if (k === 0) path(c, 'M-34 0 Q-44 -34 -20 -36 Q-4 -24 8 -30 L16 -56 Q28 -62 32 -50 L42 -46 L32 -42 Q34 -14 14 0Z', K); else if (k === 1) { path(c, 'M46 -16 Q12 -44 -18 -18 L-44 -36 L-38 -16 L-44 4 L-18 -12 Q12 12 46 -16Z', K); } else if (k === 2) { path(c, 'M-44 -10 L44 -10 L28 8 L-28 8Z', K); path(c, 'M-2 -14 L-2 -62 L34 -18Z', K); path(c, 'M-8 -14 L-8 -52 L-34 -18Z', K); } else if (k === 3) { rr(c, -40, -34, 50, 30, 4, K); rr(c, 8, -26, 26, 22, 4, K); rr(c, 20, -46, 9, 22, 1, K); for (const x of [-26, 0, 24]) circ(c, x, 0, 9, K); } else if (k === 4) { c.beginPath(); c.arc(0, -26, 30, 0.7, 5.6); c.arc(13, -30, 24, 5.2, 1.1, true); c.fillStyle = K; c.fill(); } else if (k === 5) { ell(c, 0, -20, 40, 24, 0, K); ell(c, 36, -34, 15, 13, 0, K); path(c, 'M48 -36 L62 -30 L48 -28Z', K); path(c, 'M-36 -26 L-62 -40 L-52 -14Z', K); } else poly(c, gear(0, -26, 8, 32, 9), K); };
+const DR = (c: any, t: number) => {
+  for (let i = 0; i < 12; i++) { const r = mulberry32(i + 7), u = fr(r() + t * (1 + (i % 2))), x = u * (W + 700) - 350, y = 130 + r() * 380; path(c, `M${x} ${y} q70 -26 140 0 t140 0 q36 -8 30 -30 q-12 -18 -26 -2`, null, al('#ffffff', 0.55), 6); } HS2.forEach(([x, y, w, k], i) => { const ang = (q: number) => 0.9 * Math.sin(TAU * q) + 0.35 * Math.sin(TAU * 2 * q + 1), a = ang(t - i * 0.06), b = ang(t - i * 0.06 - 0.03), cs = Math.cos(a * 1.15), dx = a - b; drop(c, 0.28, 22, 0, 4, '#3a1a4a'); rr(c, x - w / 2, y, w, H - y + 20, 0, ['#8a5a9a', '#a06a9a', '#7a4f94'][i % 3]); undrop(c); drop(c, 0.28, 18, 0, 5, '#3a1a4a'); poly(c, [[x - w / 2 - 20, y + 8], [x, y - 120], [x + w / 2 + 20, y + 8]], ['#f08a7a', '#e87a90', '#f4a070'][i % 3]); undrop(c); for (let m = 0; m < 3; m++) line(c, [[x - (w / 2) * (0.2 + m * 0.26), y - 84 + m * 32], [x + (w / 2) * (0.2 + m * 0.26), y - 84 + m * 32]], al('#a04a60', 0.3), 5); for (let m = 0; m < 2; m++) for (let n = 0; n < 3; n++) { const on = (m + n + i) % 3 !== 0; rr(c, x - 66 + m * 84, y + 46 + n * 100, 48, 62, 22, on ? mix('#ffd880', '#ffeeb8', 0.5 + 0.5 * wave(t, 2, (m + n + i) * 0.2)) : '#5a3a70'); } const py = y - 120; rr(c, x - 4, py - 96, 8, 104, 3, '#4a3468'); circ(c, x, py - 4, 12, '#4a3468'); circ(c, x, py - 100, 9, '#f4c060'); for (const s of [-1, 1]) { line(c, [[x, py - 34], [x + s * 34, py - 34]], '#4a3468', 5); circ(c, x + s * 36, py - 34, 6, '#f4c060'); } const sw = Math.abs(cs) < 0.12 ? 0.12 * Math.sign(cs || 1) : cs; at(c, x, py - 72, dx * 0.3, [sw, 1], () => { rr(c, -84, -4, 168, 8, 3, '#4a3468'); poly(c, [[78, -19], [116, 0], [78, 19]], '#f4c060'); poly(c, [[-84, -3], [-112, -24], [-96, 0], [-112, 24], [-84, 3]], '#f4c060'); }); at(c, x, py - 104, 0, [sw, 1], () => TP_(c, k)); }); for (let i = 0; i < 18; i++) { const r = mulberry32(i + 90), u = fr(t * (1 + (i % 2)) + r()); at(c, u * (W + 200) - 100, 200 + r() * 620 + 50 * Math.sin(u * 9 + i), u * 14, 1, () => path(c, 'M0 -14 Q14 0 0 15 Q-14 0 0 -14Z', al(i % 2 ? '#f08a7a' : '#ffffff', 0.85))); }
+};
+export const Z0592WeathervaneChorus: React.FC = () => <Scene bg={BG} draw={DR} />;
