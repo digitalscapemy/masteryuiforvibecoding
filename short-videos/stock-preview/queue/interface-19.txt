@@ -41,3 +41,10 @@ U0940-SortingCubbies
 U0941-ApartmentPanes
 U0942-CaravanPark
 U0943-ColdStartKettle
+U0944-CruiseCabins
+U0945-AddressDoors
+U0946-BambooSpouts
+U0947-AquariumRack
+U0948-OrigamiTown
+U0949-AirshipHamlet
+U0950-ServerHeatPool
