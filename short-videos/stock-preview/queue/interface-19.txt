@@ -32,3 +32,12 @@ U0931-BootHouses
 U0932-StiltVillage
 U0933-RoadsideMotel
 U0934-PotteryWheels
+U0935-GateJetways
+U0936-RooftopTanks
+U0937-KoalaBranches
+U0938-TinyPlanetPlots
+U0939-EggCarton
+U0940-SortingCubbies
+U0941-ApartmentPanes
+U0942-CaravanPark
+U0943-ColdStartKettle
