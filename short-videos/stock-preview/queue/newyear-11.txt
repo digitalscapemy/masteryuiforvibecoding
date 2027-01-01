@@ -28,3 +28,6 @@ N0527-HotSpringSnow
 N0528-DesertPyramids
 N0529-RegattaSails
 N0530-BaobabSavanna
+N0534-ShellBlueprint
+N0535-CrystalShatterYear
+N0536-LagoonRafts
