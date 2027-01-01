@@ -1,0 +1,51 @@
+# agro-11: alat tradisional dunia
+- G0501-AniAniKnife: Javanese ani-ani finger knife cutting rice panicles one by one | blade nods, panicle tips over, regrows | rice field | macro | batik dots | brown, indigo, cream | left
+- G0502-TajakSwing: Kedah tajak blade slashing sedge in a flooded paddy | pendulum swing, water splashes | bendang | side | bold screen print | teal, rust, sand | sky
+- G0503-AndeanFootPlough: chaki taklla foot plough turning terrace sod | plough dips and levers, clod flips | Andean terrace | side | Andean textile | magenta, orange, black | borders
+- G0504-WoodenArd: wooden ard plough pulled by two zebu cutting a furrow | oxen walk, soil rolls, trees pass | Deccan plain | side | terracotta relief frieze | terracotta, cream | top
+- G0505-FlintThreshingSledge: threshing sledge studded with flints circling straw | sledge circles, straw chops | stone threshing floor | top down | Roman mosaic | ochre, grey, blue | centre
+- G0506-FlailRhythm: two wooden flails striking wheat sheaves in turn | flails hinge and strike, grain jumps | barn floor | side | linocut | black, straw | top
+- G0507-ThousandToothThresher: senba koki comb pulling rice grain off stalks | sheaf drawn through teeth, grains rain | farm yard | three quarter | ukiyo-e woodblock | prussian blue, straw | right
+- G0508-DeerScarerFountain: bamboo shishi odoshi filling, tipping and knocking on stone | tube fills, tips, returns, ripples | Japanese garden field | side | ink and gold | ink, moss, gold | left
+- G0509-CrankWinnower: wooden winnowing machine blowing chaff from grain | fan spins, chaff flies, grain falls | barn | section | antique engraving | sepia, red accent | top right
+- G0510-PersianWheel: ox turned Persian wheel raising clay pots of water | gears mesh, pots rise and pour | Punjab well | section | miniature painting flat | turquoise, saffron, rose | sky
+- G0511-DragonBonePump: wooden chain pallet pump lifting water up a trough | pallets travel, sprockets turn | canal bank | side | ink line with wash | grey ink, jade | top
+- G0512-LoyLazyBeds: Irish loy spade folding sods into lazy bed ridges | spade lifts, sod folds, ridges scroll | Atlantic hillside | side | felt patchwork | emerald, peat, sea blue | sky
+- G0513-MetateGrinding: volcanic metate and mano grinding blue maize | mano slides, flour gathers | clay floor | high close | oil pastel | blue maize, terracotta | right
+- G0514-TipitiPress: woven tipiti tube stretching to squeeze cassava juice | tube stretches and thins, drops fall | forest house post | front | basket weave graphic | palm straw, black, red | sides
+- G0515-TwinPestles: two tall pestles pounding millet in one carved mortar | pestles alternate, grain hops | Sahel courtyard | front | African print geometric | orange, indigo, yellow | sides
+- G0516-CalabashBowls: carved calabash bowls floating and turning on water | bowls drift and bump, ripples | water jar | top down | scratch engraving | ochre, dark brown | corners
+- G0517-ButterWorkerTable: fluted wooden roller working fresh butter on a sloping table | roller travels and turns, buttermilk drips | dairy room | high angle | isometric wood | butter yellow, oak, blue tile | top
+- G0518-BasketWinePress: ratchet basket press squeezing grape must through staves | screw turns, press lowers, juice runs | cellar | front | woodblock poster | wine red, oak, cream | left
+- G0519-NashtifanWindmills: vertical axis mud and reed windmills turning in desert wind | sails rotate, dust flows | Khorasan ridge | wide | clay relief | sand, sky | sky
+- G0520-CretanSailWindmills: white cloth sail windpumps on a plateau | sails spin, orchards wave | Lasithi plateau | wide | flat mid century | white, cobalt, lemon | sky
+- G0521-ChaffCutterWheel: iron flywheel fodder cutter slicing straw into chaff | wheel blades spin, straw feeds, chaff piles | shed | side | linocut two colour | green, brown, cream | right
+- G0522-HandCottonGin: hand roller gin separating seeds from cotton | rollers turn, fluff passes, seeds drop | veranda | macro | soft pastel | white, peach, walnut | top
+- G0523-WorldSickles: fan of harvest sickles from many lands unfolding | sickles fan out, rotate | dark cloth | top down | radial emblem | brass, oxblood | centre
+- G0524-SpringShears: wool shears snipping a curl of fleece | blades close, fleece falls in waves | studio | close | fleece canvas | cream, steel, sage | left
+- G0525-DryStoneWalling: dry stone field wall assembling stone by stone | stones drop into place course by course then lift away | moorland pasture | front | vintage ad halftone | copper, cream, blue | sky
+- G0526-ClayTubeHives: wall of stacked Nile clay tube hives with bees | bees shuttle between tubes | mud wall | front | repeating relief | clay, gold, sky | none
+- G0527-KozolecHayrack: Slovenian double hayrack filling with hay | hay bundles slide in, clouds drift | alpine meadow | front | folk painting | green, red, brown | sky
+- G0528-ToothHarrow: wooden spike harrow combing soil into lines | harrow passes, lines form | field | top down | sand drawing | umber, sand | none
+- G0529-DibbleBoard: peg dibble board pressing planting holes and seeds dropping | board presses, seeds fall, soil closes | seed bed | isometric | wooden toy render | oak, soil, green | top
+- G0530-SeedFiddle: seed fiddle bow spinning a disc that scatters seed | bow slides, disc spins, seed arcs | spring field | front | musical notation lines | cream, black, green | right
+- G0531-CornShellerCrank: cast iron hand sheller stripping maize kernels | wheel spins, cob turns, kernels fly | barn | side | cast iron technical print | black, yellow | left
+- G0532-ApplePeelerSpiral: cast iron apple peeler cutting one endless spiral | apple turns, peel drops in curl | kitchen table | side | classic still life | red, cream, black | top
+- G0533-GrainMeasures: nested wooden grain measures being filled and levelled | grain pours, strickle levels, empties | market table | front | tadelakt soft 3D | wheat, plum | top
+- G0534-SteelyardScale: steelyard balance weighing a basket of chillies | beam tilts, counterweight slides | market | front | woodcut silhouettes | red, black, cream | right
+- G0535-QuipuHarvest: Andean quipu knotted cords recording the harvest | cords wave, knots slide along | stone wall | front | thread drawing | natural dye colours | bottom
+- G0536-ConicalHats: woven conical farm hats spinning on a pattern | hats rotate, rows drift | flat | top down | concentric op art | straw, jade | none
+- G0537-BasketStack: harvest carrying baskets of the world with weave rising | weave builds upward ring by ring | studio | front | cross stitch | straw, red, navy | sides
+- G0538-KsarGranary: honeycomb ksar granary vaults with doors opening | doors open, swallows fly, shadow sweeps | Tunisian desert | front | adobe paper model | sand, blue | sky
+- G0539-HorreoStilts: Galician horreo granary on stilts in Atlantic rain | rain falls, maize sways inside | Galicia | three quarter | etching with tint | granite, moss | left
+- G0540-ClaySeedJars: painted clay seed storage jars with lids lifting and seeds streaming in | lids hover, seeds pour, patterns glow | Anatolian storeroom | front | terracotta cutout | terracotta, aqua, cream | top
+- G0541-HorseCollarHarness: carved wooden horse collar and harness parts assembling around brass bells | parts fly together and apart, bells shake | folk museum wall | front | folk ornament | sand, turquoise, red | sides
+- G0542-PaddyClappers: strings of bamboo clappers and palm leaf strips scaring birds over paddy | strings jerk in wave, sparrows lift | Bali terraces | wide | batik tulis lines | soga brown, green | sky
+- G0543-PindekanPinwheels: tall Balinese bamboo pinwheels humming above rice terraces | propellers spin, poles sway | hill | low angle | tropical flat | cyan, lime, yellow | sky
+- G0544-TurfSpade: peat spade slicing turf blocks and stacking them to dry | block slides, stacks grow | bog | section | rough wool texture | peat, heather | sky
+- G0545-WheelwrightSpokes: wooden cart wheel coming together from hub, spokes and felloes | parts converge and separate, wheel turns | workshop | front exploded | exploded view | ash wood, iron, sage | sides
+- G0546-LassoLoop: spinning lasso rope loop drawing shapes above a corral | rope spins flat and vertical | ranch dusk | front | ribbon line | rope, dusk purple, orange | centre
+- G0547-WattleFence: willow rods weaving between stakes into a fence | rods slide in, ends curl, sprout leaves | cottage garden | front | hand drawn cel | willow, sky blue | top
+- G0548-PlantingVolvelle: paper almanac volvelle with moon phases and crop icons turning | discs turn at different speeds | parchment | top down | antique paper instrument | parchment, blue, gold | sides
+- G0549-LivingPitchforks: hackberry trees trained to grow three pronged pitchforks | branches grow and fork, leaves flutter | Languedoc orchard | front | botanical deco | sage, cream, brown | sides
+- G0550-MilkDogCart: dog pulling a small cart of brass milk cans along a canal | dog trots, wheels roll, poplars pass | Flanders | side | vintage children's book | cream, brick, green | sky
