@@ -23,3 +23,16 @@ G0972-MarquetryPears
 G0973-WireRooster
 G0974-MarbledFields
 G0975-FlowBarley
+G0976-FractalOrchard
+G0977-MelonTuring
+G0978-RidgelineCrop
+G0979-CornEqualizer
+G0980-IsoFarmScroll
+G0981-VenusAerostat
+G0982-CylinderHabitat
+G0983-AsteroidTrees
+G0984-OceanHexFarm
+G0985-SkyIslandPaddy
+G0986-SolarpunkTower
+G0987-RobotScarecrow
+G0988-VeggieVillage
