@@ -28,3 +28,13 @@ U0527-CableRamen
 U0528-StripeRebuild
 U0529-PlatterSeek
 U0530-FlashCells
+U0531-OrigamiRack
+U0532-VentPerforation
+U0533-RoadCaseRack
+U0534-SlothServer
+U0535-PigeonholeDesk
+U0536-RaisedFloor
+U0537-ThermalRack
+U0538-FerrisServers
+U0539-LoadingDock
+U0540-StreetEdgeBox
