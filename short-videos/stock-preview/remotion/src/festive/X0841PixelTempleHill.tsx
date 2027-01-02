@@ -18,7 +18,7 @@ const pix = (c, w, h, fn, smooth = false) => { const k = `p${w}`; if (!memo[k]) 
 
 const draw = (c, t) => {
 pix(c, 320, 180, (g) => { const R = (x, y, w, h, f) => re(g, Math.round(x), Math.round(y), Math.round(w), Math.round(h), f), T = ['#2b1d4f', '#4a2a6b', '#7a3a7c', '#b34d78', '#e36b63', '#f59a5a', '#fcc86b'];
-  for (let y = 0; y < 180; y++) { const v = y / 24, i = Math.min(6, Math.floor(v)), f = v - i; for (let x = 0; x < 320; x += 1) { if (f > 0.5 && i < 6 && ((x + y) % 2 === 0 || (f > 0.8 && x % 2 === 0))) R(x, y, 1, 1, T[i + 1]); else if (x === 0 || 1) { if (x % 320 === 0) R(0, y, 320, 1, T[i]); } } }
+  for (let y = 0; y < 180; y++) { const v = y / 24, i = Math.min(6, Math.floor(v)), f = v - i; R(0, y, 320, 1, T[i]); for (let x = 0; x < 320; x += 1) if (f > 0.5 && i < 6 && ((x + y) % 2 === 0 || (f > 0.8 && x % 2 === 0))) R(x, y, 1, 1, T[i + 1]); }
   for (let y = -26; y <= 26; y++) { const w = Math.round(Math.sqrt(26 * 26 - y * y)); R(232 - w, 84 + y, w * 2, 1, y > 6 && y % 4 === 0 ? '#f59a5a' : '#ffe9a8'); }
   for (let i = 0; i < 26; i++) if (wave(t, 1 + (i % 3), hs(i, 3)) > -0.3) R(hs(i, 1) * 320, hs(i, 2) * 50, 1, 1, '#ffe9c8');
   const cl3 = (sp, y, n, f, f2, s) => { for (let i = 0; i < n; i++) { const x = Math.floor(fr(i / n + hs(i, y) * 0.12 + t * sp) * 420) - 70, yy = y + Math.floor(hs(y, i) * 14); for (const [a, b, w, h] of [[0, 0, 46, 5], [6, -4, 26, 5], [14, -8, 12, 5], [-8, 3, 30, 3]]) { R(x + a * s, yy + b * s, w * s, h * s, f); R(x + a * s, yy + b * s, w * s, 1, f2); } } };
